@@ -214,7 +214,11 @@ export default function Home() {
                 href={sessionReady && displayName ? "/dashboard" : "/signup?redirect=%2Fdashboard"}
                 className="mt-2.5 inline-flex w-full items-center justify-center rounded-lg border border-cyan-200/35 bg-white/5 px-4 py-2 text-xs font-semibold text-cyan-100 transition hover:bg-white/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-200 focus-visible:ring-offset-2 focus-visible:ring-offset-[#0f0f1a] sm:text-sm"
               >
+<<<<<<< Updated upstream
                 Try for Free
+=======
+                ফ্রি ট্রাই করুনরুন
+>>>>>>> Stashed changes
               </Link>
 
               <p className="mt-2.5 px-1 text-center text-[11px] leading-5 text-slate-300/85 [word-break:break-word] sm:text-xs">
