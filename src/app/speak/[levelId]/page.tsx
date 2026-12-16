@@ -9,6 +9,7 @@ import { trackModuleActivity } from "@/lib/activityTracker";
 import { playBanglaMeaning, preloadBanglaAudio, stopBanglaAudio } from "@/lib/banglaAudio";
 import { saveLevelProgress } from "@/lib/progressSync";
 import { playSound } from "@/lib/sounds";
+import { isBanglaTranscriptMatch, isEnglishTranscriptMatch } from "@/lib/speechMatch";
 import { useWordData } from "@/lib/useWordData";
 import { recordWeakWord } from "@/lib/weakWords";
 
@@ -59,6 +60,7 @@ declare global {
 }
 
 type Mode = "practice" | "exam";
+type SpeakDirection = "bn-to-en" | "en-to-bn";
 type ListenState = "idle" | "listening";
 type ResultState = "none" | "correct" | "wrong";
 
@@ -78,6 +80,7 @@ export default function SpeakLevelPage() {
 	const initialPremium = needsPremium ? getCachedPremiumSnapshotSync() : null;
 
 	const [mode, setMode] = useState<Mode>("practice");
+	const [direction, setDirection] = useState<SpeakDirection>("bn-to-en");
 	const [currentIndex, setCurrentIndex] = useState(0);
 	const [listenState, setListenState] = useState<ListenState>("idle");
 	const [resultState, setResultState] = useState<ResultState>("none");
@@ -258,6 +261,19 @@ export default function SpeakLevelPage() {
 		resetWordState();
 	};
 
+	const handleDirectionChange = (nextDirection: SpeakDirection) => {
+		if (nextDirection === direction) return;
+		try {
+			recognitionRef.current?.abort?.();
+		} catch {
+			// ignore
+		}
+		setDirection(nextDirection);
+		setCurrentIndex(0);
+		setExamCorrectCount(0);
+		resetWordState();
+	};
+
 	const speakWord = () => {
 		if (!activeWord || typeof window === "undefined" || !("speechSynthesis" in window)) {
 			return;
@@ -310,78 +326,12 @@ export default function SpeakLevelPage() {
 		setAttempts((prev) => prev + 1);
 	};
 
-		const normalizeForCompare = (value: string) => {
-			return value
-				.toLowerCase()
-				.trim()
-				.replace(/^["'`]+|["'`]+$/g, "")
-				.replace(/[^a-z0-9\s'-]/g, "")
-				.replace(/\s+/g, " ")
-				.replace(/^(a|an|the)\s+/, "");
-		};
-
-		const compactForm = (value: string) => value.replace(/[\s'-]/g, "");
-
-		const levenshteinDistance = (a: string, b: string) => {
-			if (a === b) return 0;
-			if (!a.length) return b.length;
-			if (!b.length) return a.length;
-
-			const matrix: number[][] = Array.from({ length: a.length + 1 }, () => Array(b.length + 1).fill(0));
-			for (let i = 0; i <= a.length; i++) matrix[i][0] = i;
-			for (let j = 0; j <= b.length; j++) matrix[0][j] = j;
-
-			for (let i = 1; i <= a.length; i++) {
-				for (let j = 1; j <= b.length; j++) {
-					const cost = a[i - 1] === b[j - 1] ? 0 : 1;
-					matrix[i][j] = Math.min(
-						matrix[i - 1][j] + 1,
-						matrix[i][j - 1] + 1,
-						matrix[i - 1][j - 1] + cost,
-					);
-				}
-			}
-
-			return matrix[a.length][b.length];
-		};
-
-		const isTranscriptMatch = (transcript: string, targetWord: string) => {
-			const normalizedTranscript = normalizeForCompare(transcript);
-			const normalizedTarget = normalizeForCompare(targetWord);
-
-			if (!normalizedTranscript || !normalizedTarget) return false;
-
-			if (normalizedTranscript === normalizedTarget) return true;
-
-			const compactTranscript = compactForm(normalizedTranscript);
-			const compactTarget = compactForm(normalizedTarget);
-			if (compactTranscript === compactTarget) return true;
-
-			if (normalizedTranscript.includes(normalizedTarget)) return true;
-
-			// For single-word targets, check each spoken token so background noise
-			// before/after the word still triggers an instant interim match.
-			const targetWords = normalizedTarget.split(" ").filter(Boolean);
-			if (targetWords.length === 1) {
-				const spokenTokens = normalizedTranscript.split(" ").filter(Boolean);
-				const singleTarget = compactTarget;
-				const limit = singleTarget.length <= 5 ? 1 : singleTarget.length <= 9 ? 2 : Math.min(4, Math.ceil(singleTarget.length * 0.28));
-				if (spokenTokens.some((tok) => {
-					const c = compactForm(tok);
-					return Math.abs(c.length - singleTarget.length) <= limit && levenshteinDistance(c, singleTarget) <= limit;
-				})) {
-					return true;
-				}
-			}
-
-			const distance = levenshteinDistance(compactTranscript, compactTarget);
-			const maxLen = Math.max(compactTranscript.length, compactTarget.length);
-			const dynamicLimit = Math.max(1, Math.min(5, Math.ceil(maxLen * 0.28)));
-
-			if (maxLen <= 5) return distance <= 1;
-			if (maxLen <= 9) return distance <= 2;
-			return distance <= dynamicLimit;
-		};
+	const isTranscriptMatch = (transcript: string, wordObj: Word, dir: SpeakDirection) => {
+		if (dir === "en-to-bn") {
+			return isBanglaTranscriptMatch(transcript, wordObj.bangla);
+		}
+		return isEnglishTranscriptMatch(transcript, wordObj.word);
+	};
 
 	const handleRecognitionResult = (transcript: string) => {
 		if (!activeWord) {
@@ -391,7 +341,7 @@ export default function SpeakLevelPage() {
 			trackModuleActivity("speak");
 		}
 
-			if (isTranscriptMatch(transcript, activeWord.word)) {
+		if (isTranscriptMatch(transcript, activeWord, direction)) {
 			setResultState("correct");
 			return;
 		}
@@ -437,14 +387,16 @@ export default function SpeakLevelPage() {
 		setResultState("none");
 		setListenState("listening");
 
-		const targetWord = activeWord.word;
-		const isPhrase = targetWord.trim().includes(" ");
+		const targetWordObj = activeWord;
+		const activeDirection = direction;
+		const targetText = activeDirection === "en-to-bn" ? targetWordObj.bangla : targetWordObj.word;
+		const isPhrase = targetText.trim().includes(" ");
 		// Settle faster after speech pauses: 650ms for single words, 1150ms for phrases
 		const silenceSettleMs = isPhrase ? 1150 : 650;
 
 		const SpeechRecognitionCtor = window.SpeechRecognition || window.webkitSpeechRecognition;
 		const recognition = new SpeechRecognitionCtor();
-		recognition.lang = "en-US";
+		recognition.lang = activeDirection === "en-to-bn" ? "bn-BD" : "en-US";
 		recognition.continuous = false;
 		// Interim results let us accept a correct answer the instant it is heard,
 		// instead of waiting for the browser to detect end-of-speech (~1-2s).
@@ -496,7 +448,9 @@ export default function SpeakLevelPage() {
 				lastHeard = alternatives[0];
 			}
 
-			const matchedTranscript = alternatives.find((t) => isTranscriptMatch(t, targetWord));
+			const matchedTranscript = alternatives.find((t) =>
+				isTranscriptMatch(t, targetWordObj, activeDirection)
+			);
 			if (matchedTranscript) {
 				// Correct — respond immediately, even on an interim result.
 				settle(matchedTranscript);
@@ -719,7 +673,7 @@ export default function SpeakLevelPage() {
 						<button
 							type="button"
 							onClick={() => handleModeChange("practice")}
-							className={`rounded-lg px-4 py-2.5 text-sm font-semibold transition ${
+							className={`rounded-lg px-4 py-2.5 text-sm font-semibold transition cursor-pointer ${
 								mode === "practice"
 									? "border border-cyan-200/45 bg-cyan-200/28 text-cyan-100"
 									: "border border-white/25 bg-white/15 text-slate-200 hover:bg-white/20"
@@ -730,13 +684,39 @@ export default function SpeakLevelPage() {
 						<button
 							type="button"
 							onClick={() => handleModeChange("exam")}
-							className={`rounded-lg px-4 py-2.5 text-sm font-semibold transition ${
+							className={`rounded-lg px-4 py-2.5 text-sm font-semibold transition cursor-pointer ${
 								mode === "exam"
 									? "border border-amber-300/45 bg-amber-300/28 text-amber-100"
 									: "border border-white/25 bg-white/15 text-slate-200 hover:bg-white/20"
 							}`}
 						>
 							📋 Exam Mode
+						</button>
+					</div>
+
+					{/* Two-way Speak Direction Toggle */}
+					<div className="mt-2.5 grid grid-cols-2 gap-2 rounded-xl border border-white/10 bg-slate-950/60 p-1">
+						<button
+							type="button"
+							onClick={() => handleDirectionChange("bn-to-en")}
+							className={`rounded-lg px-3 py-2 text-xs font-bold transition cursor-pointer sm:text-sm ${
+								direction === "bn-to-en"
+									? "bg-cyan-400/25 text-cyan-100 shadow-sm"
+									: "text-slate-300 hover:bg-white/10"
+							}`}
+						>
+							BN → EN (ইংরেজি বলুন)
+						</button>
+						<button
+							type="button"
+							onClick={() => handleDirectionChange("en-to-bn")}
+							className={`rounded-lg px-3 py-2 text-xs font-bold transition cursor-pointer sm:text-sm ${
+								direction === "en-to-bn"
+									? "bg-emerald-400/25 text-emerald-100 shadow-sm"
+									: "text-slate-300 hover:bg-white/10"
+							}`}
+						>
+							EN → BN (বাংলা বলুন)
 						</button>
 					</div>
 
@@ -807,7 +787,7 @@ export default function SpeakLevelPage() {
 											</div>
 										</div>
 									</>
-								) : (
+								) : direction === "bn-to-en" ? (
 									<div className="flex items-start justify-between gap-4">
 										<div>
 											<p className="text-sm uppercase tracking-[0.2em] text-slate-400">বাংলা অর্থ</p>
@@ -824,6 +804,28 @@ export default function SpeakLevelPage() {
 												<img src="/icons/premium/megaphone-front-premium.svg" alt="Bangla" className="h-6 w-6" />
 											</button>
 											<p className="text-xs font-semibold text-emerald-300">বাংলা</p>
+										</div>
+									</div>
+								) : (
+									<div className="flex items-start justify-between gap-4">
+										<div>
+											<p className="text-sm uppercase tracking-[0.2em] text-cyan-200/80">English Word</p>
+											<h1 className="mt-2 text-3xl font-extrabold text-slate-100 sm:text-4xl">{activeWord.word}</h1>
+											{activeWord.phonetic ? (
+												<p className="mt-1.5 text-xs text-slate-400 sm:text-sm">{activeWord.phonetic}</p>
+											) : null}
+											<p className="mt-3 text-sm font-semibold text-emerald-200/90">বাংলা অর্থ মুখে বলুন, hint দেখানো হবে না।</p>
+										</div>
+										<div className="flex flex-col items-center gap-1 self-start">
+											<button
+												type="button"
+												onClick={speakWord}
+												className="inline-flex h-12 w-12 items-center justify-center rounded-2xl border border-white/25 bg-white/15 transition hover:bg-white/20 active:scale-95 cursor-pointer sm:h-14 sm:w-14 sm:hover:scale-105 sm:active:scale-95"
+												aria-label="Play English pronunciation"
+											>
+												<img src="/icons/premium/megaphone-front-premium.svg" alt="English" className="h-6 w-6" />
+											</button>
+											<p className="text-xs font-semibold text-white">EN শুনুন</p>
 										</div>
 									</div>
 								)}
@@ -849,18 +851,26 @@ export default function SpeakLevelPage() {
 									{attempts > 0 ? <p className="text-xs text-slate-400">চেষ্টা: {attempts} / 3</p> : null}
 
 									{listenState === "listening" ? (
-										<p className="text-sm text-rose-300 animate-pulse">🔴 শুনছি... বলুন!</p>
+										<p className="text-sm text-rose-300 animate-pulse">
+											{direction === "en-to-bn" ? "🔴 শুনছি... বাংলায় বলুন!" : "🔴 শুনছি... ইংরেজিতে বলুন!"}
+										</p>
 									) : resultState === "correct" ? (
 										<p className="text-lg font-bold text-emerald-300">✅ সঠিক!</p>
 									) : resultState === "wrong" ? (
 										<p className="text-sm text-rose-300">❌ ভুল হয়েছে</p>
 									) : (
-										<p className="text-sm text-slate-300">👆 মাইক্রোফোন চাপুন এবং বলুন</p>
+										<p className="text-sm text-slate-300">
+											{direction === "en-to-bn"
+												? "👆 মাইক্রোফোন চাপুন এবং বাংলা অর্থ বলুন"
+												: "👆 মাইক্রোফোন চাপুন এবং ইংরেজিতে বলুন"}
+										</p>
 									)}
 
 									{showHint ? (
 										<p className="text-sm text-amber-200">
-											সঠিক শব্দ: {activeWord.word} ({activeWord.phonetic})
+											{direction === "en-to-bn"
+												? `সঠিক বাংলা অর্থ: ${activeWord.bangla}`
+												: `সঠিক শব্দ: ${activeWord.word} (${activeWord.phonetic})`}
 										</p>
 									) : null}
 

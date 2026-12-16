@@ -3,7 +3,8 @@
 import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
 import { useRouter } from "next/navigation";
-import { getLocalStreakSync, syncStreakFromCloud } from "@/lib/activityTracker";
+import StreakModal from "@/components/StreakModal";
+import { getLocalStreakSync, getStudyDaysSync, syncStreakFromCloud } from "@/lib/activityTracker";
 import { fetchPremiumSnapshot } from "@/lib/premium";
 import { syncProgressWithCloud } from "@/lib/progressSync";
 import { getActiveWeakWordsSync, syncWeakWordsWithCloud } from "@/lib/weakWords";
@@ -52,6 +53,8 @@ export default function DashboardPage() {
   const [lastStudiedTime, setLastStudiedTime] = useState<string | null>(null);
   const [weakWordsCount, setWeakWordsCount] = useState<number>(() => getActiveWeakWordsSync().length);
   const [dailyStreak, setDailyStreak] = useState<number>(() => getLocalStreakSync());
+  const [studyDays, setStudyDays] = useState<string[]>(() => getStudyDaysSync());
+  const [streakModalOpen, setStreakModalOpen] = useState(false);
 
   const refreshStatus = async (userId: string) => {
     try {
@@ -243,7 +246,10 @@ export default function DashboardPage() {
       }
     });
     void syncStreakFromCloud().then((streak) => {
-      if (active) setDailyStreak(streak);
+      if (active) {
+        setDailyStreak(streak);
+        setStudyDays(getStudyDaysSync());
+      }
     });
 
     // Silently prefetch key routes & warm premium snapshot so every click feels instant
@@ -458,14 +464,21 @@ export default function DashboardPage() {
               </div>
 
               <div className="space-y-4">
-                {/* Premium & Streak Badges - Top Right of Stats Section */}
+                {/* Premium & Interactive Streak Badges - Top Right of Stats Section */}
                 {premiumState !== "loading" && (
                   <div className="flex flex-wrap items-center justify-end gap-2">
-                    {dailyStreak > 0 ? (
-                      <div className="rounded-full border border-amber-300/45 bg-amber-400/15 px-3 py-1 text-xs font-bold text-amber-200">
-                        🔥 {dailyStreak} দিন স্ট্রিক
-                      </div>
-                    ) : null}
+                    <button
+                      type="button"
+                      onClick={() => {
+                        setStudyDays(getStudyDaysSync());
+                        setStreakModalOpen(true);
+                      }}
+                      className="inline-flex items-center gap-1.5 rounded-full border border-amber-300/50 bg-amber-400/15 px-3 py-1 text-xs font-bold text-amber-200 shadow-sm transition hover:bg-amber-400/25 cursor-pointer touch-feedback"
+                      title="মাসিক স্ট্রিক ক্যালেন্ডার দেখুন"
+                    >
+                      <span>🔥 {dailyStreak} দিন স্ট্রিক</span>
+                      <span className="text-[10px] opacity-75">▾</span>
+                    </button>
                     <div className="rounded-full border px-3 py-1 text-xs font-semibold" style={{
                       borderColor: premiumState === "premium" ? "rgb(16 185 129 / 0.45)" : "rgb(217 119 6 / 0.45)",
                       backgroundColor: premiumState === "premium" ? "rgb(16 185 129 / 0.15)" : "rgb(217 119 6 / 0.15)",
@@ -702,6 +715,13 @@ export default function DashboardPage() {
           </div>
         </section>
       </main>
+
+      <StreakModal
+        open={streakModalOpen}
+        onClose={() => setStreakModalOpen(false)}
+        currentStreak={dailyStreak}
+        studyDays={studyDays}
+      />
     </div>
   );
 }

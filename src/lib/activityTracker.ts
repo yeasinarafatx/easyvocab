@@ -64,6 +64,29 @@ export function getLocalStreakSync(): number {
   return computeStreakFromDates(readStudyDays());
 }
 
+export function getStudyDaysSync(): string[] {
+  return readStudyDays();
+}
+
+export function computeBestStreak(dates: string[]): number {
+  if (dates.length === 0) return 0;
+  const sorted = Array.from(new Set(dates)).sort();
+  let best = 1;
+  let current = 1;
+  for (let i = 1; i < sorted.length; i++) {
+    const prev = new Date(`${sorted[i - 1]}T00:00:00`);
+    const curr = new Date(`${sorted[i]}T00:00:00`);
+    const diffDays = Math.round((curr.getTime() - prev.getTime()) / 86400000);
+    if (diffDays === 1) {
+      current += 1;
+      if (current > best) best = current;
+    } else if (diffDays > 1) {
+      current = 1;
+    }
+  }
+  return best;
+}
+
 /**
  * Records module activity locally (for instant streak) and sends a throttled
  * lightweight RPC to Supabase for admin retention & module usage analytics.
@@ -114,7 +137,7 @@ export async function syncStreakFromCloud(): Promise<number> {
         .select("activity_date")
         .eq("user_id", session.user.id)
         .order("activity_date", { ascending: false })
-        .limit(90);
+        .limit(365);
 
       if (error || !data) return getLocalStreakSync();
 
