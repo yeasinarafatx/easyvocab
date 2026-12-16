@@ -218,18 +218,6 @@ export default function LearnLevelPage() {
   };
 
   useEffect(() => {
-    if (isCompleted || !activeWord) return;
-    playEnglishWord({
-      stage,
-      file,
-      index: currentIndex % Math.max(words.length, 1),
-      text: activeWord.word,
-      rate: speechRate,
-      voiceURI: selectedVoiceURI,
-    });
-  }, [isCompleted, activeWord, stage, file, currentIndex, words.length, speechRate, selectedVoiceURI]);
-
-  useEffect(() => {
     if (!restartNotice) return;
     const t = window.setTimeout(() => setRestartNotice(false), 1800);
     return () => window.clearTimeout(t);
