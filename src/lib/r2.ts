@@ -68,7 +68,9 @@ export async function createR2DownloadUrl(objectKey: string): Promise<string> {
 }
 
 export async function getR2AudioObject(objectKey: string) {
-  if (!objectKey.startsWith("audio/bn/") || !objectKey.endsWith(".mp3") || objectKey.includes("..")) {
+  const isAllowedPrefix =
+    objectKey.startsWith("audio/bn/") || objectKey.startsWith("audio/en/");
+  if (!isAllowedPrefix || !objectKey.endsWith(".mp3") || objectKey.includes("..")) {
     throw new Error("Invalid audio key");
   }
 

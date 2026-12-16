@@ -8,6 +8,7 @@ import { fetchPremiumSnapshot, getCachedPremiumSnapshotSync, requiresPremium } f
 import { useWordData } from "@/lib/useWordData";
 import { trackModuleActivity } from "@/lib/activityTracker";
 import { playBanglaMeaning, preloadBanglaAudio, stopBanglaAudio } from "@/lib/banglaAudio";
+import { playEnglishWord, preloadEnglishAudio, stopEnglishAudio } from "@/lib/englishAudio";
 import { playSound } from "@/lib/sounds";
 
 interface Word {
@@ -141,35 +142,22 @@ export default function FlashcardLevelPage() {
   }, [isDemoLevel, isCompleted, router, backHref]);
 
   const speakWord = () => {
-    if (!activeWord || typeof window === "undefined" || !("speechSynthesis" in window)) {
-      return;
-    }
-
-    stopBanglaAudio();
-    window.speechSynthesis.cancel();
-    const utterance = new SpeechSynthesisUtterance(activeWord.word);
-    utterance.lang = "en-US";
-    utterance.rate = 0.9;
-
-    if (selectedVoiceURI) {
-      const matchedVoice = window.speechSynthesis
-        .getVoices()
-        .find((voice) => voice.voiceURI === selectedVoiceURI);
-      if (matchedVoice) {
-        utterance.voice = matchedVoice;
-      }
-    }
-
-    window.speechSynthesis.speak(utterance);
+    if (!activeWord) return;
+    playEnglishWord({
+      stage,
+      file,
+      index: currentIndex,
+      text: activeWord.word,
+      rate: 0.92,
+      voiceURI: selectedVoiceURI,
+    });
   };
 
   useEffect(() => {
     if (isCompleted || totalWords === 0) return;
-    preloadBanglaAudio(
-      stage,
-      file,
-      [currentIndex, currentIndex + 1, currentIndex + 2].filter((i) => i < totalWords)
-    );
+    const upcoming = [currentIndex, currentIndex + 1, currentIndex + 2].filter((i) => i < totalWords);
+    preloadBanglaAudio(stage, file, upcoming);
+    preloadEnglishAudio(stage, file, upcoming);
   }, [stage, file, currentIndex, totalWords, isCompleted]);
 
   const speakTerm = (term: string) => {
@@ -192,6 +180,7 @@ export default function FlashcardLevelPage() {
 
   const speakBangla = () => {
     if (!activeWord) return;
+    stopEnglishAudio();
     playBanglaMeaning({
       stage,
       file,

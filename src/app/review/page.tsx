@@ -5,6 +5,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import CustomKeyboard from "@/components/CustomKeyboard";
 import { trackModuleActivity } from "@/lib/activityTracker";
 import { playBanglaMeaning, preloadBanglaAudio, stopBanglaAudio } from "@/lib/banglaAudio";
+import { playEnglishWord, preloadEnglishAudio, stopEnglishAudio } from "@/lib/englishAudio";
 import { playSound } from "@/lib/sounds";
 import {
   getActiveWeakWordsSync,
@@ -33,6 +34,7 @@ export default function WeakWordsReviewPage() {
     return () => {
       active = false;
       stopBanglaAudio();
+      stopEnglishAudio();
     };
   }, []);
 
@@ -75,6 +77,7 @@ export default function WeakWordsReviewPage() {
     if (queue.length === 0) return;
     for (const item of queue.slice(0, 3)) {
       preloadBanglaAudio(item.stage, item.file, [item.word_index]);
+      preloadEnglishAudio(item.stage, item.file, [item.word_index]);
     }
   }, [queue]);
 
@@ -83,9 +86,21 @@ export default function WeakWordsReviewPage() {
   const isCorrect = expected.length > 0 && normalizedTyped === expected;
 
   const speakEnglish = (text?: string) => {
+    if (!text && activeWord) {
+      playEnglishWord({
+        stage: activeWord.stage,
+        file: activeWord.file,
+        index: activeWord.word_index,
+        text: activeWord.word,
+        rate: 0.92,
+        voiceURI: selectedVoiceURI,
+      });
+      return;
+    }
     const target = (text ?? activeWord?.word ?? "").trim();
     if (!target || typeof window === "undefined" || !("speechSynthesis" in window)) return;
     stopBanglaAudio();
+    stopEnglishAudio();
     window.speechSynthesis.cancel();
     const utterance = new SpeechSynthesisUtterance(target);
     utterance.lang = "en-US";
@@ -99,6 +114,7 @@ export default function WeakWordsReviewPage() {
 
   const speakBangla = () => {
     if (!activeWord) return;
+    stopEnglishAudio();
     playBanglaMeaning({
       stage: activeWord.stage,
       file: activeWord.file,

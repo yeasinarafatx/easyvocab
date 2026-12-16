@@ -8,6 +8,7 @@ import { fetchPremiumSnapshot, getCachedPremiumSnapshotSync, requiresPremium } f
 import { useWordData } from "@/lib/useWordData";
 import { trackModuleActivity } from "@/lib/activityTracker";
 import { playBanglaMeaning, preloadBanglaAudio, stopBanglaAudio } from "@/lib/banglaAudio";
+import { playEnglishWord, preloadEnglishAudio, stopEnglishAudio } from "@/lib/englishAudio";
 import { dataLoader } from "@/lib/dataLoader";
 import { saveLevelProgress } from "@/lib/progressSync";
 import { playSound } from "@/lib/sounds";
@@ -157,23 +158,15 @@ export default function LearnLevelPage() {
   }, []);
 
   const speakWord = () => {
-    if (typeof window === "undefined" || !("speechSynthesis" in window) || isCompleted || !activeWord) return;
-    stopBanglaAudio();
-    window.speechSynthesis.cancel();
-    const utterance = new SpeechSynthesisUtterance(activeWord.word);
-    utterance.lang = "en-US";
-    utterance.rate = speechRate;
-    if (selectedVoiceURI) {
-      const matchedVoice = window.speechSynthesis.getVoices().find((v) => v.voiceURI === selectedVoiceURI);
-      if (matchedVoice) utterance.voice = matchedVoice;
-    }
-    // Refocus input after speech ends to keep keyboard open
-    utterance.onend = () => {
-      if (inputRef.current) {
-        inputRef.current.focus();
-      }
-    };
-    window.speechSynthesis.speak(utterance);
+    if (isCompleted || !activeWord) return;
+    playEnglishWord({
+      stage,
+      file,
+      index: currentIndex % Math.max(words.length, 1),
+      text: activeWord.word,
+      rate: speechRate,
+      voiceURI: selectedVoiceURI,
+    });
     // Immediately refocus to prevent keyboard dismissal
     if (inputRef.current) {
       inputRef.current.focus();
@@ -183,11 +176,9 @@ export default function LearnLevelPage() {
   useEffect(() => {
     if (isCompleted || words.length === 0) return;
     const idx = currentIndex % words.length;
-    preloadBanglaAudio(
-      stage,
-      file,
-      [idx, idx + 1, idx + 2].filter((i) => i < words.length)
-    );
+    const upcoming = [idx, idx + 1, idx + 2].filter((i) => i < words.length);
+    preloadBanglaAudio(stage, file, upcoming);
+    preloadEnglishAudio(stage, file, upcoming);
     // Warm next level JSON when nearing completion so "Next Level" is instant
     if (!isDemoLevel && idx >= words.length - 4 && Number.isFinite(levelNumber)) {
       const nextFile = `level_${String(levelNumber + 1).padStart(2, "0")}`;
@@ -214,6 +205,7 @@ export default function LearnLevelPage() {
 
   const speakBangla = () => {
     if (isCompleted || !activeWord) return;
+    stopEnglishAudio();
     playBanglaMeaning({
       stage,
       file,
@@ -226,17 +218,16 @@ export default function LearnLevelPage() {
   };
 
   useEffect(() => {
-    if (typeof window === "undefined" || !("speechSynthesis" in window) || isCompleted || !activeWord) return;
-    window.speechSynthesis.cancel();
-    const utterance = new SpeechSynthesisUtterance(activeWord.word);
-    utterance.lang = "en-US";
-    utterance.rate = speechRate;
-    if (selectedVoiceURI) {
-      const matchedVoice = window.speechSynthesis.getVoices().find((v) => v.voiceURI === selectedVoiceURI);
-      if (matchedVoice) utterance.voice = matchedVoice;
-    }
-    window.speechSynthesis.speak(utterance);
-  }, [isCompleted, activeWord, speechRate, selectedVoiceURI]);
+    if (isCompleted || !activeWord) return;
+    playEnglishWord({
+      stage,
+      file,
+      index: currentIndex % Math.max(words.length, 1),
+      text: activeWord.word,
+      rate: speechRate,
+      voiceURI: selectedVoiceURI,
+    });
+  }, [isCompleted, activeWord, stage, file, currentIndex, words.length, speechRate, selectedVoiceURI]);
 
   useEffect(() => {
     if (!restartNotice) return;

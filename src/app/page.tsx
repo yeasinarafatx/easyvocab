@@ -115,9 +115,9 @@ export default function Home() {
   };
 
   const primaryHref = !sessionReady
-    ? "/signup?redirect=%2Fpayment"
+    ? "/login?redirect=%2Fpayment"
     : userTier === "guest"
-      ? "/signup?redirect=%2Fpayment"
+      ? "/login?redirect=%2Fpayment"
       : "/dashboard";
 
   const primaryLabel = userTier === "guest" ? "এখনই শুরু করুন ৫০% ছাড়ে" : "এখনই App এ যান";
@@ -211,10 +211,10 @@ export default function Home() {
                 </button>
               </Link>
               <Link
-                href={sessionReady && displayName ? "/dashboard" : "/signup?redirect=%2Fdashboard"}
+                href={sessionReady && displayName ? "/dashboard" : "/login?redirect=%2Fdashboard"}
                 className="mt-2.5 inline-flex w-full items-center justify-center rounded-lg border border-cyan-200/35 bg-white/5 px-4 py-2 text-xs font-semibold text-cyan-100 transition hover:bg-white/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-200 focus-visible:ring-offset-2 focus-visible:ring-offset-[#0f0f1a] sm:text-sm"
               >
-                ফ্রি ট্রাই করুন
+                {sessionReady && displayName ? "Dashboard-এ যান" : "Login / ফ্রি ট্রাই করুন"}
               </Link>
 
               <p className="mt-2.5 px-1 text-center text-[11px] leading-5 text-slate-300/85 [word-break:break-word] sm:text-xs">
@@ -247,7 +247,10 @@ export default function Home() {
                   </span>
                 </div>
               </div>
-              <Link href="/signup" className="inline-flex flex-shrink-0">
+              <Link
+                href={sessionReady && displayName ? "/resources/free" : "/login?redirect=%2Fresources%2Ffree"}
+                className="inline-flex flex-shrink-0"
+              >
                 <button
                   type="button"
                   onClick={() => trackMetaEvent("Lead", { content_name: "Free Resource CTA" })}
@@ -472,7 +475,7 @@ export default function Home() {
             </div>
 
             <p className="mt-5 font-semibold text-slate-100">
-              Vocab Speak <span className="ml-1.5 rounded-full border border-cyan-300/35 bg-cyan-400/15 px-2 py-0.5 text-[11px] font-bold text-cyan-200">Version 2.1</span>
+              Vocab Speak <span className="ml-1.5 rounded-full border border-cyan-300/35 bg-cyan-400/15 px-2 py-0.5 text-[11px] font-bold text-cyan-200">Version 2.3</span>
             </p>
             <p className="mt-1">© 2026 Vocab Speak. All rights reserved.</p>
 

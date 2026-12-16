@@ -7,6 +7,7 @@ import PremiumLockedNotice from "@/components/PremiumLockedNotice";
 import { fetchPremiumSnapshot, getCachedPremiumSnapshotSync, requiresPremium } from "@/lib/premium";
 import { trackModuleActivity } from "@/lib/activityTracker";
 import { playBanglaMeaning, preloadBanglaAudio, stopBanglaAudio } from "@/lib/banglaAudio";
+import { playEnglishWord, preloadEnglishAudio, stopEnglishAudio } from "@/lib/englishAudio";
 import { saveLevelProgress } from "@/lib/progressSync";
 import { playSound } from "@/lib/sounds";
 import { isBanglaTranscriptMatch, isEnglishTranscriptMatch } from "@/lib/speechMatch";
@@ -120,11 +121,9 @@ export default function SpeakLevelPage() {
 
 	useEffect(() => {
 		if (words.length === 0 || currentIndex >= words.length) return;
-		preloadBanglaAudio(
-			stage,
-			file,
-			[currentIndex, currentIndex + 1, currentIndex + 2].filter((i) => i < words.length)
-		);
+		const upcoming = [currentIndex, currentIndex + 1, currentIndex + 2].filter((i) => i < words.length);
+		preloadBanglaAudio(stage, file, upcoming);
+		preloadEnglishAudio(stage, file, upcoming);
 	}, [stage, file, currentIndex, words.length]);
 
 	useEffect(() => {
@@ -165,6 +164,7 @@ export default function SpeakLevelPage() {
 			if (listenTimeoutRef.current) window.clearTimeout(listenTimeoutRef.current);
 			if (silenceTimerRef.current) window.clearTimeout(silenceTimerRef.current);
 			stopBanglaAudio();
+			stopEnglishAudio();
 			try {
 				recognitionRef.current?.abort?.();
 			} catch {
@@ -275,30 +275,20 @@ export default function SpeakLevelPage() {
 	};
 
 	const speakWord = () => {
-		if (!activeWord || typeof window === "undefined" || !("speechSynthesis" in window)) {
-			return;
-		}
-
-		stopBanglaAudio();
-		window.speechSynthesis.cancel();
-		const utterance = new SpeechSynthesisUtterance(activeWord.word);
-		utterance.lang = "en-US";
-		utterance.rate = 0.9;
-
-		if (selectedVoiceURI) {
-			const matchedVoice = window.speechSynthesis
-				.getVoices()
-				.find((voice) => voice.voiceURI === selectedVoiceURI);
-			if (matchedVoice) {
-				utterance.voice = matchedVoice;
-			}
-		}
-
-		window.speechSynthesis.speak(utterance);
+		if (!activeWord) return;
+		playEnglishWord({
+			stage,
+			file,
+			index: currentIndex,
+			text: activeWord.word,
+			rate: 0.92,
+			voiceURI: selectedVoiceURI,
+		});
 	};
 
 	const speakBangla = () => {
 		if (!activeWord) return;
+		stopEnglishAudio();
 		playBanglaMeaning({
 			stage,
 			file,
@@ -371,6 +361,7 @@ export default function SpeakLevelPage() {
 		// Stop any playing English/Bangla audio first so mobile audio routing
 		// switches to microphone immediately without a 400-600ms delay.
 		stopBanglaAudio();
+		stopEnglishAudio();
 		if (typeof window !== "undefined" && "speechSynthesis" in window) {
 			window.speechSynthesis.cancel();
 		}
