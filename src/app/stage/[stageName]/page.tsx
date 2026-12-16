@@ -1,9 +1,10 @@
 "use client";
 
 import Link from "next/link";
-import { useParams } from "next/navigation";
+import { useParams, useRouter } from "next/navigation";
 import { useEffect, useMemo, useState } from "react";
-import { fetchPremiumSnapshot, requiresPremium } from "@/lib/premium";
+import { dataLoader } from "@/lib/dataLoader";
+import { fetchPremiumSnapshot, getCachedPremiumSnapshotSync, requiresPremium } from "@/lib/premium";
 import { syncProgressWithCloud } from "@/lib/progressSync";
 import { trackMetaEvent } from "@/lib/metaPixel";
 
@@ -69,10 +70,12 @@ function LockIcon() {
 
 export default function StagePage() {
   const params = useParams<{ stageName: string }>();
+  const router = useRouter();
   const stageName = (params?.stageName?.toLowerCase() ?? "beginner") as StageName;
   const [selectedMode, setSelectedMode] = useState<PracticeMode>("typing");
-  const [premiumReady, setPremiumReady] = useState(false);
-  const [isPremium, setIsPremium] = useState(false);
+  const initialPremium = getCachedPremiumSnapshotSync();
+  const [premiumReady, setPremiumReady] = useState(() => Boolean(initialPremium));
+  const [isPremium, setIsPremium] = useState(() => Boolean(initialPremium?.isPremium));
   const [isMounted, setIsMounted] = useState(false);
   const [completedLevelIds, setCompletedLevelIds] = useState<Set<string>>(new Set());
 
@@ -163,6 +166,24 @@ export default function StagePage() {
   }, [stageName, config.totalLevels, completedLevelIds])
 
   const shouldShowCompleted = isMounted && completedLevelIds.size > 0;
+
+  // Preload the next playable level's routes + JSON data in the background
+  useEffect(() => {
+    if (!isMounted) return;
+    let nextLevelNum = 1;
+    for (let i = 1; i <= config.totalLevels; i++) {
+      if (!completedLevelIds.has(`${stageName}-${i}`)) {
+        nextLevelNum = i;
+        break;
+      }
+    }
+    const nextLevelId = `${stageName}-${nextLevelNum}`;
+    const nextFile = `level_${String(nextLevelNum).padStart(2, "0")}`;
+    router.prefetch(`/learn/${nextLevelId}`);
+    router.prefetch(`/flashcard/${nextLevelId}`);
+    router.prefetch(`/speak/${nextLevelId}`);
+    void dataLoader.loadData(stageName, nextFile).catch(() => {});
+  }, [isMounted, stageName, config.totalLevels, completedLevelIds, router]);
 
   const getModeHref = (levelId: string) => {
     if (selectedMode === "speaking") return `/speak/${levelId}`;

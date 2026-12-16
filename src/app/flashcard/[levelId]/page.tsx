@@ -4,9 +4,10 @@ import Link from "next/link";
 import { useParams, useRouter, useSearchParams } from "next/navigation";
 import { useEffect, useMemo, useState } from "react";
 import PremiumLockedNotice from "@/components/PremiumLockedNotice";
-import { fetchPremiumSnapshot, requiresPremium } from "@/lib/premium";
+import { fetchPremiumSnapshot, getCachedPremiumSnapshotSync, requiresPremium } from "@/lib/premium";
 import { useWordData } from "@/lib/useWordData";
-import { playBanglaMeaning, stopBanglaAudio } from "@/lib/banglaAudio";
+import { trackModuleActivity } from "@/lib/activityTracker";
+import { playBanglaMeaning, preloadBanglaAudio, stopBanglaAudio } from "@/lib/banglaAudio";
 import { playSound } from "@/lib/sounds";
 
 interface Word {
@@ -37,11 +38,12 @@ export default function FlashcardLevelPage() {
   const [isFlipped, setIsFlipped] = useState(false);
   const [cardMode, setCardMode] = useState<CardMode>("english-to-bangla");
   const [selectedVoiceURI, setSelectedVoiceURI] = useState<string | null>(null);
-  const [accessReady, setAccessReady] = useState(false);
-  const [hasSession, setHasSession] = useState(false);
-  const [isPremium, setIsPremium] = useState(false);
-
   const needsPremium = requiresPremium(levelNumber, isDemoLevel);
+  const initialPremium = needsPremium ? getCachedPremiumSnapshotSync() : null;
+  const [accessReady, setAccessReady] = useState(() => !needsPremium || Boolean(initialPremium));
+  const [hasSession, setHasSession] = useState(() => Boolean(initialPremium?.hasSession));
+  const [isPremium, setIsPremium] = useState(() => Boolean(initialPremium?.isPremium));
+
   const { words, isLoading, error, retry } = useWordData(stage, file);
 
   useEffect(() => {
@@ -160,6 +162,15 @@ export default function FlashcardLevelPage() {
 
     window.speechSynthesis.speak(utterance);
   };
+
+  useEffect(() => {
+    if (isCompleted || totalWords === 0) return;
+    preloadBanglaAudio(
+      stage,
+      file,
+      [currentIndex, currentIndex + 1, currentIndex + 2].filter((i) => i < totalWords)
+    );
+  }, [stage, file, currentIndex, totalWords, isCompleted]);
 
   const speakTerm = (term: string) => {
     if (typeof window === "undefined" || !("speechSynthesis" in window) || !term.trim()) return;
@@ -374,6 +385,7 @@ export default function FlashcardLevelPage() {
             className="mt-6 cursor-pointer"
             onClick={() => {
               playSound("swipe");
+              if (!isDemoLevel) trackModuleActivity("flashcard");
               setIsFlipped((prev) => !prev);
             }}
           >

@@ -4,10 +4,13 @@ import Link from "next/link";
 import { useParams, useRouter, useSearchParams } from "next/navigation";
 import { useEffect, useMemo, useRef, useState } from "react";
 import PremiumLockedNotice from "@/components/PremiumLockedNotice";
-import { fetchPremiumSnapshot, requiresPremium } from "@/lib/premium";
-import { playBanglaMeaning, stopBanglaAudio } from "@/lib/banglaAudio";
+import { fetchPremiumSnapshot, getCachedPremiumSnapshotSync, requiresPremium } from "@/lib/premium";
+import { trackModuleActivity } from "@/lib/activityTracker";
+import { playBanglaMeaning, preloadBanglaAudio, stopBanglaAudio } from "@/lib/banglaAudio";
 import { saveLevelProgress } from "@/lib/progressSync";
 import { playSound } from "@/lib/sounds";
+import { useWordData } from "@/lib/useWordData";
+import { recordWeakWord } from "@/lib/weakWords";
 
 interface Word {
 	word: string;
@@ -64,22 +67,6 @@ export default function SpeakLevelPage() {
 	const router = useRouter();
 	const searchParams = useSearchParams();
 	const levelId = params?.levelId ?? "beginner-1";
-	const [mode, setMode] = useState<Mode>("practice");
-	const [words, setWords] = useState<Word[]>([]);
-	const [isLoading, setIsLoading] = useState(true);
-	const [loadError, setLoadError] = useState<string | null>(null);
-	const [currentIndex, setCurrentIndex] = useState(0);
-	const [listenState, setListenState] = useState<ListenState>("idle");
-	const [resultState, setResultState] = useState<ResultState>("none");
-	const [attempts, setAttempts] = useState(0);
-	const [examCorrectCount, setExamCorrectCount] = useState(0);
-	const [selectedVoiceURI, setSelectedVoiceURI] = useState<string | null>(null);
-	const [accessReady, setAccessReady] = useState(false);
-	const [hasSession, setHasSession] = useState(false);
-	const [isPremium, setIsPremium] = useState(false);
-	const recognitionRef = useRef<SpeechRecognition | null>(null);
-	const listenTimeoutRef = useRef<number | null>(null);
-
 	const parts = levelId.split("-");
 	const stage = parts[0] ?? "beginner";
 	const levelNumber = Number(parts[1] ?? "1");
@@ -88,6 +75,21 @@ export default function SpeakLevelPage() {
 	const returnToDashboard = searchParams.get("from") === "dashboard";
 	const backHref = returnToDashboard ? "/dashboard" : stage === "demo" ? "/demo" : `/stage/${stage}`;
 	const needsPremium = requiresPremium(levelNumber, isDemoLevel);
+	const initialPremium = needsPremium ? getCachedPremiumSnapshotSync() : null;
+
+	const [mode, setMode] = useState<Mode>("practice");
+	const [currentIndex, setCurrentIndex] = useState(0);
+	const [listenState, setListenState] = useState<ListenState>("idle");
+	const [resultState, setResultState] = useState<ResultState>("none");
+	const [attempts, setAttempts] = useState(0);
+	const [examCorrectCount, setExamCorrectCount] = useState(0);
+	const [selectedVoiceURI, setSelectedVoiceURI] = useState<string | null>(null);
+	const [accessReady, setAccessReady] = useState(() => !needsPremium || Boolean(initialPremium));
+	const [hasSession, setHasSession] = useState(() => Boolean(initialPremium?.hasSession));
+	const [isPremium, setIsPremium] = useState(() => Boolean(initialPremium?.isPremium));
+	const recognitionRef = useRef<SpeechRecognition | null>(null);
+	const listenTimeoutRef = useRef<number | null>(null);
+	const silenceTimerRef = useRef<number | null>(null);
 
 	useEffect(() => {
 		let mounted = true;
@@ -111,37 +113,16 @@ export default function SpeakLevelPage() {
 		};
 	}, [needsPremium]);
 
+	const { words, isLoading, error: loadError } = useWordData(stage, file);
+
 	useEffect(() => {
-		let cancelled = false;
-
-		const loadWords = async () => {
-			try {
-				setIsLoading(true);
-				setLoadError(null);
-				const data = await import(`@/data/${stage}/${file}.json`);
-				const loadedWords = (data.default ?? []) as Word[];
-				if (!cancelled) {
-					setWords(loadedWords);
-				}
-			} catch (error) {
-				console.error("Failed to load speak data:", error);
-				if (!cancelled) {
-					setLoadError("Word data load করা যায়নি।");
-					setWords([]);
-				}
-			} finally {
-				if (!cancelled) {
-					setIsLoading(false);
-				}
-			}
-		};
-
-		loadWords();
-
-		return () => {
-			cancelled = true;
-		};
-	}, [stage, file]);
+		if (words.length === 0 || currentIndex >= words.length) return;
+		preloadBanglaAudio(
+			stage,
+			file,
+			[currentIndex, currentIndex + 1, currentIndex + 2].filter((i) => i < words.length)
+		);
+	}, [stage, file, currentIndex, words.length]);
 
 	useEffect(() => {
 		if (typeof window === "undefined" || !("speechSynthesis" in window)) {
@@ -179,6 +160,7 @@ export default function SpeakLevelPage() {
 	useEffect(() => {
 		return () => {
 			if (listenTimeoutRef.current) window.clearTimeout(listenTimeoutRef.current);
+			if (silenceTimerRef.current) window.clearTimeout(silenceTimerRef.current);
 			stopBanglaAudio();
 			try {
 				recognitionRef.current?.abort?.();
@@ -310,6 +292,20 @@ export default function SpeakLevelPage() {
 	};
 
 	const finalizeWrongAttempt = () => {
+		if (activeWord && !isDemoLevel) {
+			recordWeakWord({
+				stage,
+				file,
+				wordIndex: currentIndex,
+				word: activeWord.word,
+				bangla: activeWord.bangla,
+				phonetic: activeWord.phonetic,
+				pos: activeWord.pos,
+				example: activeWord.example,
+				synonyms: activeWord.synonyms,
+				antonyms: activeWord.antonyms,
+			});
+		}
 		setResultState("wrong");
 		setAttempts((prev) => prev + 1);
 	};
@@ -363,6 +359,21 @@ export default function SpeakLevelPage() {
 
 			if (normalizedTranscript.includes(normalizedTarget)) return true;
 
+			// For single-word targets, check each spoken token so background noise
+			// before/after the word still triggers an instant interim match.
+			const targetWords = normalizedTarget.split(" ").filter(Boolean);
+			if (targetWords.length === 1) {
+				const spokenTokens = normalizedTranscript.split(" ").filter(Boolean);
+				const singleTarget = compactTarget;
+				const limit = singleTarget.length <= 5 ? 1 : singleTarget.length <= 9 ? 2 : Math.min(4, Math.ceil(singleTarget.length * 0.28));
+				if (spokenTokens.some((tok) => {
+					const c = compactForm(tok);
+					return Math.abs(c.length - singleTarget.length) <= limit && levenshteinDistance(c, singleTarget) <= limit;
+				})) {
+					return true;
+				}
+			}
+
 			const distance = levenshteinDistance(compactTranscript, compactTarget);
 			const maxLen = Math.max(compactTranscript.length, compactTarget.length);
 			const dynamicLimit = Math.max(1, Math.min(5, Math.ceil(maxLen * 0.28)));
@@ -375,6 +386,9 @@ export default function SpeakLevelPage() {
 	const handleRecognitionResult = (transcript: string) => {
 		if (!activeWord) {
 			return;
+		}
+		if (!isDemoLevel) {
+			trackModuleActivity("speak");
 		}
 
 			if (isTranscriptMatch(transcript, activeWord.word)) {
@@ -390,8 +404,25 @@ export default function SpeakLevelPage() {
 			return;
 		}
 
+		// If already listening, tapping the mic again finishes immediately
+		if (listenState === "listening") {
+			try {
+				recognitionRef.current?.stop();
+			} catch {
+				// ignore
+			}
+			return;
+		}
+
 		if (attempts >= 3) {
 			return;
+		}
+
+		// Stop any playing English/Bangla audio first so mobile audio routing
+		// switches to microphone immediately without a 400-600ms delay.
+		stopBanglaAudio();
+		if (typeof window !== "undefined" && "speechSynthesis" in window) {
+			window.speechSynthesis.cancel();
 		}
 
 		// Stop any previous session before starting a new one.
@@ -401,11 +432,16 @@ export default function SpeakLevelPage() {
 			// ignore
 		}
 		if (listenTimeoutRef.current) window.clearTimeout(listenTimeoutRef.current);
+		if (silenceTimerRef.current) window.clearTimeout(silenceTimerRef.current);
 
 		setResultState("none");
 		setListenState("listening");
 
 		const targetWord = activeWord.word;
+		const isPhrase = targetWord.trim().includes(" ");
+		// Settle faster after speech pauses: 650ms for single words, 1150ms for phrases
+		const silenceSettleMs = isPhrase ? 1150 : 650;
+
 		const SpeechRecognitionCtor = window.SpeechRecognition || window.webkitSpeechRecognition;
 		const recognition = new SpeechRecognitionCtor();
 		recognition.lang = "en-US";
@@ -422,6 +458,10 @@ export default function SpeakLevelPage() {
 			if (listenTimeoutRef.current) {
 				window.clearTimeout(listenTimeoutRef.current);
 				listenTimeoutRef.current = null;
+			}
+			if (silenceTimerRef.current) {
+				window.clearTimeout(silenceTimerRef.current);
+				silenceTimerRef.current = null;
 			}
 			try {
 				if (recognition.abort) recognition.abort();
@@ -465,6 +505,18 @@ export default function SpeakLevelPage() {
 
 			if (hasFinal) {
 				settle(lastHeard);
+				return;
+			}
+
+			// If the user stops speaking after a non-matching interim result,
+			// settle promptly instead of waiting 2+ seconds for browser endpointing.
+			if (lastHeard) {
+				if (silenceTimerRef.current) window.clearTimeout(silenceTimerRef.current);
+				silenceTimerRef.current = window.setTimeout(() => {
+					if (!settled && lastHeard) {
+						settle(lastHeard);
+					}
+				}, silenceSettleMs);
 			}
 		};
 
@@ -545,6 +597,7 @@ export default function SpeakLevelPage() {
 
 	const handleRetry = () => {
 		setResultState("none");
+		startListening();
 	};
 
 	const handleNext = () => {
@@ -785,7 +838,7 @@ export default function SpeakLevelPage() {
 										<button
 											type="button"
 											onClick={startListening}
-											disabled={!supportsSpeechRecognition || listenState === "listening" || attempts >= 3}
+											disabled={!supportsSpeechRecognition || (listenState !== "listening" && attempts >= 3)}
 											className={`relative z-10 flex items-center justify-center rounded-full border transition disabled:cursor-not-allowed disabled:opacity-40 active:scale-95 active:bg-opacity-90 cursor-pointer sm:hover:scale-105 sm:active:scale-95 ${micButtonClass}`}
 											aria-label="Start speaking"
 										>

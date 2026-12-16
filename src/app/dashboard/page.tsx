@@ -3,7 +3,10 @@
 import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
 import { useRouter } from "next/navigation";
+import { getLocalStreakSync, syncStreakFromCloud } from "@/lib/activityTracker";
+import { fetchPremiumSnapshot } from "@/lib/premium";
 import { syncProgressWithCloud } from "@/lib/progressSync";
+import { getActiveWeakWordsSync, syncWeakWordsWithCloud } from "@/lib/weakWords";
 import { supabase } from "@/lib/supabase";
 import { trackMetaEvent } from "@/lib/metaPixel";
 
@@ -28,15 +31,27 @@ const stages: StageConfig[] = [
   { name: "Spoken", totalWords: 600, totalLevels: 30, unlockThreshold: 0, dependsOn: null },
 ];
 
+type DashboardCache = {
+  userName: string;
+  premiumState: PremiumState;
+  latestPaymentState: PaymentState;
+  latestPaymentNote: string | null;
+  isAdmin: boolean;
+};
+
+let cachedDashboard: DashboardCache | null = null;
+
 export default function DashboardPage() {
   const router = useRouter();
-  const [authChecked, setAuthChecked] = useState(false);
-  const [userName, setUserName] = useState("");
-  const [premiumState, setPremiumState] = useState<PremiumState>("loading");
-  const [latestPaymentState, setLatestPaymentState] = useState<PaymentState>(null);
-  const [latestPaymentNote, setLatestPaymentNote] = useState<string | null>(null);
-  const [isAdmin, setIsAdmin] = useState(false);
+  const [authChecked, setAuthChecked] = useState(() => Boolean(cachedDashboard));
+  const [userName, setUserName] = useState(() => cachedDashboard?.userName ?? "");
+  const [premiumState, setPremiumState] = useState<PremiumState>(() => cachedDashboard?.premiumState ?? "loading");
+  const [latestPaymentState, setLatestPaymentState] = useState<PaymentState>(() => cachedDashboard?.latestPaymentState ?? null);
+  const [latestPaymentNote, setLatestPaymentNote] = useState<string | null>(() => cachedDashboard?.latestPaymentNote ?? null);
+  const [isAdmin, setIsAdmin] = useState(() => cachedDashboard?.isAdmin ?? false);
   const [lastStudiedTime, setLastStudiedTime] = useState<string | null>(null);
+  const [weakWordsCount, setWeakWordsCount] = useState<number>(() => getActiveWeakWordsSync().length);
+  const [dailyStreak, setDailyStreak] = useState<number>(() => getLocalStreakSync());
 
   const refreshStatus = async (userId: string) => {
     try {
@@ -71,27 +86,27 @@ export default function DashboardPage() {
       ]) as any;
 
       // Handle errors gracefully
-      if (profileError) {
-        console.error("Profile error:", profileError);
-        setPremiumState("free");
-      } else {
-        setPremiumState(profile?.is_premium ? "premium" : "free");
-      }
+      const nextPremium: PremiumState = profileError ? "free" : profile?.is_premium ? "premium" : "free";
+      const nextPaymentState: PaymentState = paymentError ? null : (latestPayment?.status as PaymentState) ?? null;
+      const nextPaymentNote: string | null = paymentError ? null : latestPayment?.review_note ?? null;
+      const nextIsAdmin = adminError ? false : Boolean(adminRow?.user_id);
 
-      if (paymentError) {
-        console.error("Payment error:", paymentError);
-        setLatestPaymentState(null);
-      } else {
-        setLatestPaymentState((latestPayment?.status as PaymentState) ?? null);
-        setLatestPaymentNote(latestPayment?.review_note ?? null);
-      }
+      if (profileError) console.error("Profile error:", profileError);
+      if (paymentError) console.error("Payment error:", paymentError);
+      if (adminError) console.error("Admin error:", adminError);
 
-      if (adminError) {
-        console.error("Admin error:", adminError);
-        setIsAdmin(false);
-      } else {
-        setIsAdmin(Boolean(adminRow?.user_id));
-      }
+      setPremiumState(nextPremium);
+      setLatestPaymentState(nextPaymentState);
+      setLatestPaymentNote(nextPaymentNote);
+      setIsAdmin(nextIsAdmin);
+
+      cachedDashboard = {
+        userName: cachedDashboard?.userName ?? "",
+        premiumState: nextPremium,
+        latestPaymentState: nextPaymentState,
+        latestPaymentNote: nextPaymentNote,
+        isAdmin: nextIsAdmin,
+      };
     } catch (error) {
       console.error("Error refreshing status:", error);
       // Keep existing state on error
@@ -122,6 +137,17 @@ export default function DashboardPage() {
         "User";
 
       setUserName(profileName);
+      if (cachedDashboard) {
+        cachedDashboard.userName = profileName;
+      } else {
+        cachedDashboard = {
+          userName: profileName,
+          premiumState: "loading",
+          latestPaymentState: null,
+          latestPaymentNote: null,
+          isAdmin: false,
+        };
+      }
 
       if (!mounted) return;
 
@@ -134,6 +160,7 @@ export default function DashboardPage() {
 
     const { data: authListener } = supabase.auth.onAuthStateChange((event, session) => {
       if (event === "SIGNED_OUT" || !session) {
+        cachedDashboard = null;
         router.replace("/");
       }
     });
@@ -204,11 +231,38 @@ export default function DashboardPage() {
     };
 
     refreshFromLocal();
+    setWeakWordsCount(getActiveWeakWordsSync().length);
     void syncProgressWithCloud().then((updated) => {
       if (active && updated) {
         refreshFromLocal();
       }
     });
+    void syncWeakWordsWithCloud().then((updated) => {
+      if (active && updated) {
+        setWeakWordsCount(getActiveWeakWordsSync().length);
+      }
+    });
+    void syncStreakFromCloud().then((streak) => {
+      if (active) setDailyStreak(streak);
+    });
+
+    // Silently prefetch key routes & warm premium snapshot so every click feels instant
+    void fetchPremiumSnapshot();
+    const routesToPrefetch = [
+      "/stage/beginner",
+      "/stage/intermediate",
+      "/stage/advanced",
+      "/stage/exam",
+      "/stage/spoken",
+      "/core",
+      "/badges",
+      "/resources/free",
+      "/resources/paid",
+      "/review",
+    ];
+    for (const route of routesToPrefetch) {
+      router.prefetch(route);
+    }
 
     return () => {
       active = false;
@@ -363,6 +417,12 @@ export default function DashboardPage() {
                       >
                         Resources
                       </Link>
+                      <Link
+                        href="/admin/analytics"
+                        className="inline-flex rounded-lg border border-amber-300/35 bg-amber-400/15 px-4 py-2 text-sm font-semibold text-amber-100 transition hover:bg-amber-400/25"
+                      >
+                        Analytics
+                      </Link>
                     </>
                   ) : null}
                   <button
@@ -398,9 +458,14 @@ export default function DashboardPage() {
               </div>
 
               <div className="space-y-4">
-                {/* Premium Badge - Top Right of Stats Section */}
+                {/* Premium & Streak Badges - Top Right of Stats Section */}
                 {premiumState !== "loading" && (
-                  <div className="flex justify-end">
+                  <div className="flex flex-wrap items-center justify-end gap-2">
+                    {dailyStreak > 0 ? (
+                      <div className="rounded-full border border-amber-300/45 bg-amber-400/15 px-3 py-1 text-xs font-bold text-amber-200">
+                        🔥 {dailyStreak} দিন স্ট্রিক
+                      </div>
+                    ) : null}
                     <div className="rounded-full border px-3 py-1 text-xs font-semibold" style={{
                       borderColor: premiumState === "premium" ? "rgb(16 185 129 / 0.45)" : "rgb(217 119 6 / 0.45)",
                       backgroundColor: premiumState === "premium" ? "rgb(16 185 129 / 0.15)" : "rgb(217 119 6 / 0.15)",
@@ -476,6 +541,28 @@ export default function DashboardPage() {
               </div>
             </div>
           </header>
+
+          {weakWordsCount > 0 ? (
+            <Link
+              href="/review"
+              className="mt-5 flex flex-col gap-3 rounded-2xl border border-amber-300/40 bg-gradient-to-r from-amber-400/15 via-rose-500/12 to-slate-900/80 p-4 shadow-lg shadow-black/20 transition hover:border-amber-200/65 sm:flex-row sm:items-center sm:justify-between sm:px-6"
+            >
+              <div>
+                <p className="text-xs font-bold uppercase tracking-wider text-amber-300">
+                  Smart Mistake Review
+                </p>
+                <p className="mt-0.5 text-base font-extrabold text-white sm:text-lg">
+                  🎯 {weakWordsCount}টি কঠিন শব্দ রিভিশনের জন্য অপেক্ষা করছে
+                </p>
+                <p className="mt-0.5 text-xs text-slate-300">
+                  যে শব্দগুলোতে বেশি ভুল হয়েছে সেগুলো আগে ক্লিয়ার করে পরের লেভেলে এগোন।
+                </p>
+              </div>
+              <span className="inline-flex shrink-0 items-center justify-center rounded-xl bg-gradient-to-r from-amber-300 to-emerald-300 px-4 py-2 text-xs font-extrabold text-[#0f0f1a] sm:text-sm">
+                এখনই প্র্যাকটিস করুন →
+              </span>
+            </Link>
+          ) : null}
 
           <div className="mt-6 grid grid-cols-1 gap-4 lg:grid-cols-3">
             <Link

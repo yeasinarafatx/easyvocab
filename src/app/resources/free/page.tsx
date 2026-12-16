@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import Link from "next/link";
+import { trackModuleActivity } from "@/lib/activityTracker";
 import { supabase } from "@/lib/supabase";
 import { trackMetaEvent } from "@/lib/metaPixel";
 
@@ -19,27 +20,20 @@ export default function FreeResourcesPage() {
   useEffect(() => {
     const fetchResources = async () => {
       try {
-        // Check cache first (5 minutes validity)
+        // Stale-while-revalidate: render cached list in 0ms, then always refresh from DB
         const cacheKey = "free_resources_cache";
         const cachedData = localStorage.getItem(cacheKey);
-        const cachedTime = localStorage.getItem(`${cacheKey}_time`);
-        
-        if (cachedData && cachedTime) {
-          const cacheAgeMinutes = (Date.now() - parseInt(cachedTime)) / 1000 / 60;
-          if (cacheAgeMinutes < 5) {
-            // Cache is fresh, use it
-            try {
-              const parsedData = JSON.parse(cachedData) as Resource[];
-              setResources(parsedData);
-              setLoading(false);
-              return;
-            } catch (e) {
-              console.warn("Could not parse cached resources", e);
-            }
+        if (cachedData) {
+          try {
+            const parsedData = JSON.parse(cachedData) as Resource[];
+            setResources(parsedData);
+            setLoading(false);
+          } catch (e) {
+            console.warn("Could not parse cached resources", e);
           }
         }
 
-        // Cache is stale or doesn't exist, fetch from database
+        // Always fetch fresh from database so newly uploaded resources appear immediately
         const { data, error: fetchError } = await supabase
           .from("resources")
           .select("id, title, file_url, size_bytes")
@@ -116,6 +110,7 @@ export default function FreeResourcesPage() {
       }
 
       if (payload?.downloadUrl) {
+        trackModuleActivity("resources");
         // Cache the URL for future downloads
         try {
           localStorage.setItem(cacheKey, payload.downloadUrl);

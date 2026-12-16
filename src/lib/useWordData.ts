@@ -28,14 +28,24 @@ interface UseWordDataResult {
  * Handles caching, errors, and cleanup
  */
 export function useWordData(stage: string, file: string): UseWordDataResult {
-  const [words, setWords] = useState<Word[]>([]);
-  const [isLoading, setIsLoading] = useState(true);
+  const initialCached = dataLoader.getCachedSync(stage, file);
+  const [words, setWords] = useState<Word[]>(() => initialCached ?? []);
+  const [isLoading, setIsLoading] = useState<boolean>(() => !initialCached);
   const [error, setError] = useState<string | null>(null);
   const [isOnline, setIsOnline] = useState<boolean>(typeof navigator === "undefined" ? true : navigator.onLine);
-  const [isCached, setIsCached] = useState(false);
+  const [isCached, setIsCached] = useState<boolean>(() => Boolean(initialCached));
 
   const loadData = useCallback(async (forceRefresh = false) => {
     try {
+      const syncCached = !forceRefresh ? dataLoader.getCachedSync(stage, file) : null;
+      if (syncCached) {
+        setWords(syncCached);
+        setIsCached(true);
+        setIsLoading(false);
+        setError(null);
+        return;
+      }
+
       setIsLoading(true);
       setError(null);
 

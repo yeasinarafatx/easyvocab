@@ -4,11 +4,14 @@ import Link from "next/link";
 import { useParams, useRouter, useSearchParams } from "next/navigation";
 import { useEffect, useMemo, useRef, useState } from "react";
 import PremiumLockedNotice from "@/components/PremiumLockedNotice";
-import { fetchPremiumSnapshot, requiresPremium } from "@/lib/premium";
+import { fetchPremiumSnapshot, getCachedPremiumSnapshotSync, requiresPremium } from "@/lib/premium";
 import { useWordData } from "@/lib/useWordData";
-import { playBanglaMeaning, stopBanglaAudio } from "@/lib/banglaAudio";
+import { trackModuleActivity } from "@/lib/activityTracker";
+import { playBanglaMeaning, preloadBanglaAudio, stopBanglaAudio } from "@/lib/banglaAudio";
+import { dataLoader } from "@/lib/dataLoader";
 import { saveLevelProgress } from "@/lib/progressSync";
 import { playSound } from "@/lib/sounds";
+import { recordWeakWord } from "@/lib/weakWords";
 import CustomKeyboard from "@/components/CustomKeyboard";
 
 interface Word {
@@ -41,9 +44,11 @@ export default function LearnLevelPage() {
   const [showSuccessModal, setShowSuccessModal] = useState(false);
   const [speechRate, setSpeechRate] = useState<0.7 | 1>(1);
   const [selectedVoiceURI, setSelectedVoiceURI] = useState<string | null>(null);
-  const [accessReady, setAccessReady] = useState(false);
-  const [hasSession, setHasSession] = useState(false);
-  const [isPremium, setIsPremium] = useState(false);
+  const needsPremium = requiresPremium(levelNumber, isDemoLevel);
+  const initialPremium = needsPremium ? getCachedPremiumSnapshotSync() : null;
+  const [accessReady, setAccessReady] = useState(() => !needsPremium || Boolean(initialPremium));
+  const [hasSession, setHasSession] = useState(() => Boolean(initialPremium?.hasSession));
+  const [isPremium, setIsPremium] = useState(() => Boolean(initialPremium?.isPremium));
   const [isTouchDevice, setIsTouchDevice] = useState(false);
 
   useEffect(() => {
@@ -63,7 +68,6 @@ export default function LearnLevelPage() {
     }
   }, [isTouchDevice]);
 
-  const needsPremium = requiresPremium(levelNumber, isDemoLevel);
   const { words, isLoading, error, retry } = useWordData(stage, file);
 
   useEffect(() => {
@@ -176,6 +180,21 @@ export default function LearnLevelPage() {
     }
   };
 
+  useEffect(() => {
+    if (isCompleted || words.length === 0) return;
+    const idx = currentIndex % words.length;
+    preloadBanglaAudio(
+      stage,
+      file,
+      [idx, idx + 1, idx + 2].filter((i) => i < words.length)
+    );
+    // Warm next level JSON when nearing completion so "Next Level" is instant
+    if (!isDemoLevel && idx >= words.length - 4 && Number.isFinite(levelNumber)) {
+      const nextFile = `level_${String(levelNumber + 1).padStart(2, "0")}`;
+      void dataLoader.loadData(stage, nextFile).catch(() => {});
+    }
+  }, [stage, file, currentIndex, words.length, isCompleted, isDemoLevel, levelNumber]);
+
   const speakTerm = (term: string) => {
     if (typeof window === "undefined" || !("speechSynthesis" in window) || !term.trim()) return;
     stopBanglaAudio();
@@ -250,6 +269,20 @@ export default function LearnLevelPage() {
   const handleNext = () => {
     if (!activeWord) return;
     if (!isCorrect) {
+      if (!isDemoLevel) {
+        recordWeakWord({
+          stage,
+          file,
+          wordIndex: currentIndex % Math.max(words.length, 1),
+          word: activeWord.word,
+          bangla: activeWord.bangla,
+          phonetic: activeWord.phonetic,
+          pos: activeWord.pos,
+          example: activeWord.example,
+          synonyms: activeWord.synonyms,
+          antonyms: activeWord.antonyms,
+        });
+      }
       if (examMode) { setCurrentIndex(0); setTypedValue(""); setRestartNotice(true); }
       return;
     }
@@ -257,6 +290,7 @@ export default function LearnLevelPage() {
     // Do not record for demo levels. This ensures "Last Studied" reflects actual practice,
     // not just opening/unlocking a level.
     if (!isDemoLevel && typeof window !== "undefined") {
+      trackModuleActivity("learn");
       try {
         const now = new Date().getTime();
         window.localStorage.setItem(`study_timestamp_${levelId}`, now.toString());

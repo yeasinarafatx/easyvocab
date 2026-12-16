@@ -1,5 +1,56 @@
 let activeAudio: HTMLAudioElement | null = null;
 
+// Bounded in-memory blob URL cache so tapping "বাংলা" plays with 0ms delay
+// even on slow mobile networks, without leaking memory on older phones.
+const MAX_CACHED_AUDIO = 60;
+const audioBlobUrlCache = new Map<string, string>();
+const inFlightPreloads = new Set<string>();
+
+function buildAudioUrl(stage: string, file: string, index: number): string {
+  return `/api/audio/bn?stage=${encodeURIComponent(stage)}&file=${encodeURIComponent(file)}&index=${index}`;
+}
+
+function storeCachedUrl(key: string, objectUrl: string) {
+  if (audioBlobUrlCache.size >= MAX_CACHED_AUDIO) {
+    const oldestKey = audioBlobUrlCache.keys().next().value;
+    if (oldestKey) {
+      const oldUrl = audioBlobUrlCache.get(oldestKey);
+      if (oldUrl) URL.revokeObjectURL(oldUrl);
+      audioBlobUrlCache.delete(oldestKey);
+    }
+  }
+  audioBlobUrlCache.set(key, objectUrl);
+}
+
+/**
+ * Silently preloads upcoming Bangla MP3 files into memory so tapping the
+ * speaker button feels instantaneous (0ms). Safe to call freely.
+ */
+export function preloadBanglaAudio(stage: string, file: string, indices: number[]) {
+  if (typeof window === "undefined") return;
+
+  for (const index of indices) {
+    if (index < 0) continue;
+    const url = buildAudioUrl(stage, file, index);
+    if (audioBlobUrlCache.has(url) || inFlightPreloads.has(url)) continue;
+
+    inFlightPreloads.add(url);
+    void fetch(url, { cache: "force-cache" })
+      .then((res) => (res.ok ? res.blob() : null))
+      .then((blob) => {
+        if (blob && blob.size > 200) {
+          storeCachedUrl(url, URL.createObjectURL(blob));
+        }
+      })
+      .catch(() => {
+        // Silent — fallback handles offline playback
+      })
+      .finally(() => {
+        inFlightPreloads.delete(url);
+      });
+  }
+}
+
 function speakBanglaFallback(text: string) {
   if (typeof window === "undefined" || !("speechSynthesis" in window)) return;
   const trimmed = text.trim();
@@ -40,7 +91,8 @@ export function playBanglaMeaning(params: {
     window.speechSynthesis.cancel();
   }
 
-  const url = `/api/audio/bn?stage=${encodeURIComponent(params.stage)}&file=${encodeURIComponent(params.file)}&index=${params.index}`;
+  const url = buildAudioUrl(params.stage, params.file, params.index);
+  const playbackSrc = audioBlobUrlCache.get(url) ?? url;
 
   try {
     if (!activeAudio) {
@@ -59,7 +111,7 @@ export function playBanglaMeaning(params: {
     };
 
     activeAudio.onerror = handleFailure;
-    activeAudio.src = url;
+    activeAudio.src = playbackSrc;
     const playPromise = activeAudio.play();
     if (playPromise && typeof playPromise.catch === "function") {
       playPromise.catch(handleFailure);

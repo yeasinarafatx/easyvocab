@@ -32,6 +32,38 @@ class DataLoader {
   private cacheTTL = 7 * 24 * 60 * 60 * 1000; // 7 days
 
   /**
+   * Synchronously returns cached word data if already available in memory or
+   * localStorage so React renders on frame 0 with zero loading flash/jitter.
+   */
+  getCachedSync(stage: string, file: string): Word[] | null {
+    const cacheKey = `${stage}/${file}`;
+    const mem = this.cache.get(cacheKey);
+    const expiry = this.cacheExpiry.get(cacheKey) ?? 0;
+    if (mem && expiry > Date.now()) {
+      return mem;
+    }
+
+    if (typeof window === "undefined") return null;
+    const storageKey = `word_data_v3_${cacheKey}`;
+    try {
+      const metaRaw = window.localStorage.getItem(`${storageKey}_meta`);
+      if (!metaRaw) return null;
+      const meta = JSON.parse(metaRaw) as { expiry?: number };
+      if (!meta.expiry || meta.expiry <= Date.now()) return null;
+      const stored = window.localStorage.getItem(storageKey);
+      if (!stored) return null;
+      const data = JSON.parse(stored) as Word[];
+      if (Array.isArray(data) && data.length > 0) {
+        this.setCache(cacheKey, data);
+        return data;
+      }
+    } catch {
+      return null;
+    }
+    return null;
+  }
+
+  /**
    * Safely load word data from JSON
    */
   async loadData(stage: string, file: string, options: LoadOptions = {}): Promise<DataLoadResult> {

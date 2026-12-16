@@ -2,6 +2,7 @@
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
+import { trackModuleActivity } from "@/lib/activityTracker";
 import { supabase } from "@/lib/supabase";
 
 interface Resource {
@@ -50,27 +51,20 @@ export default function PaidResourcesPage() {
         }
       }
 
-      // Check cache first (5 minutes validity)
+      // Stale-while-revalidate: render cached list in 0ms, then always refresh from DB
       const cacheKey = "paid_resources_cache";
       const cachedData = localStorage.getItem(cacheKey);
-      const cachedTime = localStorage.getItem(`${cacheKey}_time`);
-      
-      if (cachedData && cachedTime) {
-        const cacheAgeMinutes = (Date.now() - parseInt(cachedTime)) / 1000 / 60;
-        if (cacheAgeMinutes < 5) {
-          // Cache is fresh, use it
-          try {
-            const parsedData = JSON.parse(cachedData) as Resource[];
-            setResources(parsedData);
-            setLoading(false);
-            return;
-          } catch (e) {
-            console.warn("Could not parse cached paid resources", e);
-          }
+      if (cachedData) {
+        try {
+          const parsedData = JSON.parse(cachedData) as Resource[];
+          setResources(parsedData);
+          setLoading(false);
+        } catch (e) {
+          console.warn("Could not parse cached paid resources", e);
         }
       }
 
-      // Fetch paid resources
+      // Always fetch fresh paid resources so new uploads appear immediately
       const { data, error: fetchError } = await supabase
         .from("resources")
         .select("id, title, file_url, size_bytes")
@@ -163,6 +157,7 @@ export default function PaidResourcesPage() {
       }
 
       if (payload?.downloadUrl) {
+        trackModuleActivity("resources");
         // Cache the URL for future downloads
         try {
           localStorage.setItem(cacheKey, payload.downloadUrl);
