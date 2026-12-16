@@ -41,6 +41,7 @@ interface SpeechRecognition {
 	continuous: boolean;
 	interimResults: boolean;
 	maxAlternatives?: number;
+	onstart?: (() => void) | null;
 	onresult: ((event: SpeechRecognitionEvent) => void) | null;
 	onerror: ((event: { error: string }) => void) | null;
 	onend: (() => void) | null;
@@ -202,6 +203,10 @@ export default function SpeakLevelPage() {
 	const supportsSpeechRecognition =
 		typeof window !== "undefined" &&
 		("SpeechRecognition" in window || "webkitSpeechRecognition" in window);
+	const isIOSThirdPartyBrowser =
+		typeof navigator !== "undefined" &&
+		/iPad|iPhone|iPod/.test(navigator.userAgent) &&
+		/CriOS|FxiOS|EdgiOS|OPiOS/.test(navigator.userAgent);
 
 	const progressPercent = useMemo(() => {
 		if (totalWords === 0) {
@@ -366,11 +371,25 @@ export default function SpeakLevelPage() {
 			window.speechSynthesis.cancel();
 		}
 
-		// Stop any previous session before starting a new one.
-		try {
-			recognitionRef.current?.abort?.();
-		} catch {
-			// ignore
+		// Detect iOS / iPadOS Safari: WebKit has known bugs with .abort() and
+		// interimResults=true that freeze the speech daemon after mic permission.
+		const isIOS =
+			typeof navigator !== "undefined" &&
+			(/iPad|iPhone|iPod/.test(navigator.userAgent) ||
+				(navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1));
+
+		// Stop any previous session cleanly (never call .abort() on iOS).
+		if (recognitionRef.current) {
+			try {
+				if (isIOS || !recognitionRef.current.abort) {
+					recognitionRef.current.stop();
+				} else {
+					recognitionRef.current.abort();
+				}
+			} catch {
+				// ignore
+			}
+			recognitionRef.current = null;
 		}
 		if (listenTimeoutRef.current) window.clearTimeout(listenTimeoutRef.current);
 		if (silenceTimerRef.current) window.clearTimeout(silenceTimerRef.current);
@@ -389,15 +408,14 @@ export default function SpeakLevelPage() {
 		const recognition = new SpeechRecognitionCtor();
 		recognition.lang = activeDirection === "en-to-bn" ? "bn-BD" : "en-US";
 		recognition.continuous = false;
-		// Interim results let us accept a correct answer the instant it is heard,
-		// instead of waiting for the browser to detect end-of-speech (~1-2s).
-		recognition.interimResults = true;
-		recognition.maxAlternatives = 5;
+		// Keep instant interimResults on Desktop/Android; use rock-solid final-only mode on iOS Safari.
+		recognition.interimResults = !isIOS;
+		recognition.maxAlternatives = isIOS ? 3 : 5;
 
 		let settled = false;
 		let lastHeard = "";
 
-		const stopRecognition = () => {
+		const clearTimers = () => {
 			if (listenTimeoutRef.current) {
 				window.clearTimeout(listenTimeoutRef.current);
 				listenTimeoutRef.current = null;
@@ -406,11 +424,21 @@ export default function SpeakLevelPage() {
 				window.clearTimeout(silenceTimerRef.current);
 				silenceTimerRef.current = null;
 			}
+		};
+
+		const stopRecognition = () => {
+			clearTimers();
 			try {
-				if (recognition.abort) recognition.abort();
-				else recognition.stop();
+				if (isIOS || !recognition.abort) {
+					recognition.stop();
+				} else {
+					recognition.abort();
+				}
 			} catch {
 				// ignore
+			}
+			if (recognitionRef.current === recognition) {
+				recognitionRef.current = null;
 			}
 		};
 
@@ -420,6 +448,21 @@ export default function SpeakLevelPage() {
 			setListenState("idle");
 			stopRecognition();
 			handleRecognitionResult(transcript);
+		};
+
+		// Start the active listening timeout ONLY after permission is granted and mic actually starts.
+		recognition.onstart = () => {
+			if (settled) return;
+			if (listenTimeoutRef.current) window.clearTimeout(listenTimeoutRef.current);
+			listenTimeoutRef.current = window.setTimeout(() => {
+				if (settled) return;
+				if (lastHeard) settle(lastHeard);
+				else {
+					settled = true;
+					stopRecognition();
+					setListenState("idle");
+				}
+			}, isIOS ? 8000 : 7000);
 		};
 
 		recognition.onresult = (event: SpeechRecognitionEvent) => {
@@ -470,6 +513,12 @@ export default function SpeakLevelPage() {
 			if (settled) return;
 
 			if (event.error === "aborted") {
+				settled = true;
+				clearTimers();
+				if (recognitionRef.current === recognition) {
+					recognitionRef.current = null;
+				}
+				setListenState("idle");
 				return;
 			}
 
@@ -505,13 +554,16 @@ export default function SpeakLevelPage() {
 		};
 
 		recognition.onend = () => {
+			clearTimers();
+			if (recognitionRef.current === recognition) {
+				recognitionRef.current = null;
+			}
 			// Some browsers (notably iOS Safari) end without a final result.
 			if (!settled) {
 				if (lastHeard) {
 					settle(lastHeard);
 				} else {
 					settled = true;
-					if (listenTimeoutRef.current) window.clearTimeout(listenTimeoutRef.current);
 				}
 			}
 			setListenState("idle");
@@ -519,7 +571,7 @@ export default function SpeakLevelPage() {
 
 		recognitionRef.current = recognition;
 
-		// Safety net: never leave the mic hanging (iOS can stall silently).
+		// Generous fallback timeout while waiting for iOS mic permission dialog
 		listenTimeoutRef.current = window.setTimeout(() => {
 			if (settled) return;
 			if (lastHeard) settle(lastHeard);
@@ -528,7 +580,7 @@ export default function SpeakLevelPage() {
 				stopRecognition();
 				setListenState("idle");
 			}
-		}, 7000);
+		}, 15000);
 
 		try {
 			recognition.start();
@@ -713,6 +765,10 @@ export default function SpeakLevelPage() {
 
 					{!supportsSpeechRecognition ? (
 						<p className="mt-4 text-amber-300">আপনার browser এ Speech Recognition সাপোর্ট নেই। Chrome ব্যবহার করুন।</p>
+					) : isIOSThirdPartyBrowser ? (
+						<p className="mt-4 rounded-xl border border-amber-300/30 bg-amber-400/10 px-4 py-2.5 text-xs font-medium text-amber-200 sm:text-sm">
+							💡 iPhone-এ সবচেয়ে ভালো ও ফাস্ট ভয়েস মোডের জন্য <strong>Safari</strong> ব্রাউজার ব্যবহার করুন (Apple-এর সীমাবদ্ধতার কারণে iPhone Chrome-এ মাইক মাঝে মাঝে আটকে যায়)।
+						</p>
 					) : null}
 
 					{isCompleted ? (
