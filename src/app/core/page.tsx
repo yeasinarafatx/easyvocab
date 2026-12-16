@@ -1,7 +1,9 @@
 "use client";
 
 import Link from "next/link";
+import { useRouter } from "next/navigation";
 import { useEffect, useMemo, useState } from "react";
+import { supabase } from "@/lib/supabase";
 import { syncProgressWithCloud } from "@/lib/progressSync";
 
 type CoreLevelKey = "Beginner" | "Intermediate" | "Advanced";
@@ -45,11 +47,28 @@ const coreLevels: Array<{
 ];
 
 export default function CorePage() {
+  const router = useRouter();
+  const [authChecked, setAuthChecked] = useState(false);
   const [completedCount, setCompletedCount] = useState<Record<CoreLevelKey, number>>({
     Beginner: 0,
     Intermediate: 0,
     Advanced: 0,
   });
+
+  useEffect(() => {
+    let active = true;
+    void supabase.auth.getSession().then(({ data }) => {
+      if (!active) return;
+      if (!data.session) {
+        router.replace("/login?redirect=%2Fcore");
+        return;
+      }
+      setAuthChecked(true);
+    });
+    return () => {
+      active = false;
+    };
+  }, [router]);
 
   useEffect(() => {
     if (typeof window === "undefined") return;
@@ -93,6 +112,12 @@ export default function CorePage() {
 
   const intermediateUnlocked = completedCount.Beginner >= 5;
   const advancedUnlocked = completedCount.Intermediate >= 8;
+
+  if (!authChecked) {
+    return (
+      <div className="min-h-screen bg-[#0f0f1a] text-slate-100" />
+    );
+  }
 
   return (
     <div className="relative min-h-screen overflow-hidden bg-[#0f0f1a] text-slate-100">

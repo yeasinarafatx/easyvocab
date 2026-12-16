@@ -732,8 +732,8 @@ export default function SpeakLevelPage() {
 							<Link href="/login" className="inline-flex rounded-xl bg-gradient-to-r from-cyan-300 to-emerald-300 px-5 py-2.5 text-sm font-extrabold text-[#0f0f1a]">
 								Login
 							</Link>
-							<Link href="/dashboard" className="inline-flex rounded-xl border border-white/25 bg-white/15 px-5 py-2.5 text-sm font-semibold text-slate-100">
-								Dashboard
+							<Link href="/" className="inline-flex rounded-xl border border-white/25 bg-white/15 px-5 py-2.5 text-sm font-semibold text-slate-100">
+								← ল্যান্ডিং পেজে ফিরে যান
 							</Link>
 						</div>
 					</section>

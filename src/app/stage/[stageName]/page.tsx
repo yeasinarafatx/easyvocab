@@ -74,7 +74,8 @@ export default function StagePage() {
   const stageName = (params?.stageName?.toLowerCase() ?? "beginner") as StageName;
   const [selectedMode, setSelectedMode] = useState<PracticeMode>("typing");
   const initialPremium = getCachedPremiumSnapshotSync();
-  const [premiumReady, setPremiumReady] = useState(() => Boolean(initialPremium));
+  const [premiumReady, setPremiumReady] = useState(() => Boolean(initialPremium?.hasSession));
+  const [hasSession, setHasSession] = useState(() => Boolean(initialPremium?.hasSession));
   const [isPremium, setIsPremium] = useState(() => Boolean(initialPremium?.isPremium));
   const [isMounted, setIsMounted] = useState(false);
   const [completedLevelIds, setCompletedLevelIds] = useState<Set<string>>(new Set());
@@ -92,6 +93,11 @@ export default function StagePage() {
     const loadPremiumState = async () => {
       const snapshot = await fetchPremiumSnapshot();
       if (!mounted) return;
+      if (!snapshot.hasSession) {
+        router.replace(`/login?redirect=${encodeURIComponent(`/stage/${stageName}`)}`);
+        return;
+      }
+      setHasSession(true);
       setIsPremium(snapshot.isPremium);
       setPremiumReady(true);
     };
@@ -100,7 +106,7 @@ export default function StagePage() {
     return () => {
       mounted = false;
     };
-  }, []);
+  }, [router, stageName]);
 
   useEffect(() => {
     setIsMounted(true);
@@ -207,6 +213,10 @@ export default function StagePage() {
     stageName === "beginner" || stageName === "intermediate" || stageName === "advanced"
       ? "Core এ ফিরে যান"
       : "Dashboard এ ফিরে যান";
+
+  if (!hasSession) {
+    return <div className="min-h-screen bg-[#0f0f1a]" />;
+  }
 
   return (
     <div className="relative min-h-screen overflow-hidden bg-[#0f0f1a] text-slate-100">

@@ -77,12 +77,18 @@ export default function DemoPage() {
             </Link>
           </div>
 
-          <div className="mt-8 flex flex-wrap gap-3">
+          <div className="mt-8 flex flex-wrap items-center gap-3">
             <Link
               href="/"
               className="rounded-xl border border-white/20 bg-white/10 px-5 py-2.5 text-sm font-semibold text-slate-100 transition hover:bg-white/20"
             >
-              Home এ ফিরে যান
+              ← ল্যান্ডিং পেজে ফিরে যান
+            </Link>
+            <Link
+              href="/signup?redirect=%2Fdashboard"
+              className="rounded-xl bg-gradient-to-r from-cyan-300 to-emerald-300 px-5 py-2.5 text-sm font-extrabold text-[#0f0f1a] shadow-md shadow-cyan-500/20 transition hover:brightness-110"
+            >
+              ফ্রি অ্যাকাউন্ট খুলুন →
             </Link>
           </div>
         </section>

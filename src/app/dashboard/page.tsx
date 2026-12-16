@@ -124,12 +124,9 @@ export default function DashboardPage() {
       if (!mounted) return;
 
       if (!data.session) {
-        setUserName("Guest");
-        setPremiumState("free");
-        setLatestPaymentState(null);
-        setLatestPaymentNote(null);
-        setIsAdmin(false);
-        setAuthChecked(true);
+        cachedDashboard = null;
+        setAuthChecked(false);
+        router.replace("/login?redirect=%2Fdashboard");
         return;
       }
 

@@ -463,8 +463,8 @@ export default function LearnLevelPage() {
               <Link href="/login" className="inline-flex rounded-xl bg-gradient-to-r from-cyan-300 to-emerald-300 px-5 py-2.5 text-sm font-extrabold text-[#0f0f1a]">
                 Login
               </Link>
-              <Link href="/dashboard" className="inline-flex rounded-xl border border-white/25 bg-white/15 px-5 py-2.5 text-sm font-semibold text-slate-100">
-                Dashboard
+              <Link href="/" className="inline-flex rounded-xl border border-white/25 bg-white/15 px-5 py-2.5 text-sm font-semibold text-slate-100">
+                ← ল্যান্ডিং পেজে ফিরে যান
               </Link>
             </div>
           </section>
@@ -710,19 +710,38 @@ export default function LearnLevelPage() {
             <p className="mt-3 text-lg font-semibold text-emerald-100">পরের লেভেল আনলক হয়েছে</p>
             <p className="mt-2 text-sm text-slate-300">আপনি Exam Mode সফলভাবে পাস করেছেন।</p>
             <div className="mt-6 flex flex-col gap-3">
-              <button
-                type="button"
-                onClick={handleGoToNextLevel}
-                className="w-full rounded-xl bg-gradient-to-r from-emerald-400 to-cyan-400 px-5 py-3 text-sm font-bold text-[#0f0f1a] transition hover:brightness-110"
-              >
-                পরের লেভেল শুরু করুন →
-              </button>
-              <Link
-                href="/dashboard"
-                className="w-full rounded-xl border border-white/25 bg-white/15 px-5 py-3 text-sm font-semibold text-slate-100 transition hover:bg-white/20 inline-block"
-              >
-                Dashboard এ ফিরে যান
-              </Link>
+              {stage === "demo" ? (
+                <>
+                  <Link
+                    href="/signup?redirect=%2Fdashboard"
+                    className="inline-block w-full rounded-xl bg-gradient-to-r from-emerald-400 to-cyan-400 px-5 py-3 text-sm font-bold text-[#0f0f1a] transition hover:brightness-110"
+                  >
+                    ফ্রি অ্যাকাউন্ট খুলে সব লেভেল দেখুন →
+                  </Link>
+                  <Link
+                    href="/"
+                    className="inline-block w-full rounded-xl border border-white/25 bg-white/15 px-5 py-3 text-sm font-semibold text-slate-100 transition hover:bg-white/20"
+                  >
+                    ← ল্যান্ডিং পেজে ফিরে যান
+                  </Link>
+                </>
+              ) : (
+                <>
+                  <button
+                    type="button"
+                    onClick={handleGoToNextLevel}
+                    className="w-full rounded-xl bg-gradient-to-r from-emerald-400 to-cyan-400 px-5 py-3 text-sm font-bold text-[#0f0f1a] transition hover:brightness-110"
+                  >
+                    পরের লেভেল শুরু করুন →
+                  </button>
+                  <Link
+                    href="/dashboard"
+                    className="inline-block w-full rounded-xl border border-white/25 bg-white/15 px-5 py-3 text-sm font-semibold text-slate-100 transition hover:bg-white/20"
+                  >
+                    Dashboard এ ফিরে যান
+                  </Link>
+                </>
+              )}
             </div>
           </div>
         </div>
