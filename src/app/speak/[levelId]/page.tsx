@@ -363,29 +363,101 @@ export default function SpeakLevelPage() {
 			return;
 		}
 
-		// Stop any playing English/Bangla audio first so mobile audio routing
-		// switches to microphone immediately without a 400-600ms delay.
+		// Detect iOS / iPadOS: use the exact minimal v1.0 WebKit path (no speechSynthesis.cancel,
+		// no maxAlternatives, no manual stop inside onresult) so iPhone never hangs,
+		// while keeping the ultra-fast v2.3 interim engine 100% intact on Android & Desktop.
+		const isIOS =
+			typeof navigator !== "undefined" &&
+			(/iPad|iPhone|iPod/.test(navigator.userAgent) ||
+				(navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1));
+
+		const targetWordObj = activeWord;
+		const activeDirection = direction;
+
+		if (isIOS) {
+			setResultState("none");
+			setListenState("listening");
+
+			const SpeechRecognitionCtor = window.SpeechRecognition || window.webkitSpeechRecognition;
+			const recognition = new SpeechRecognitionCtor();
+			recognition.lang = activeDirection === "en-to-bn" ? "bn-BD" : "en-US";
+			recognition.continuous = false;
+			recognition.interimResults = false;
+
+			let iosHandled = false;
+
+			recognition.onresult = (event: SpeechRecognitionEvent) => {
+				if (iosHandled) return;
+				iosHandled = true;
+				const alternatives: string[] = [];
+				for (let resultIndex = 0; resultIndex < event.results.length; resultIndex++) {
+					const result = event.results[resultIndex];
+					for (let altIndex = 0; altIndex < (result?.length ?? 0); altIndex++) {
+						const transcript = result[altIndex]?.transcript?.trim();
+						if (transcript) alternatives.push(transcript);
+					}
+				}
+
+				const selectedTranscript = alternatives[0] ?? "";
+				const matchedTranscript = alternatives.find((t) =>
+					isTranscriptMatch(t, targetWordObj, activeDirection)
+				);
+
+				setListenState("idle");
+				handleRecognitionResult(matchedTranscript ?? selectedTranscript);
+			};
+
+			recognition.onerror = (event: { error: string }) => {
+				console.log("iOS Speech recognition error:", event.error);
+				setListenState("idle");
+
+				if (event.error === "no-speech" || event.error === "aborted") {
+					return;
+				}
+
+				if (
+					event.error === "not-allowed" ||
+					event.error === "permission-denied" ||
+					event.error === "service-not-allowed"
+				) {
+					alert("মাইক্রোফোন permission দিন। Safari Settings-এ Microphone Allow করুন।");
+					return;
+				}
+
+				if (!iosHandled) {
+					iosHandled = true;
+					finalizeWrongAttempt();
+				}
+			};
+
+			recognition.onend = () => {
+				recognitionRef.current = null;
+				setListenState("idle");
+			};
+
+			recognitionRef.current = recognition;
+			try {
+				recognition.start();
+			} catch (error) {
+				console.log("iOS Speech start error:", error);
+				recognitionRef.current = null;
+				setListenState("idle");
+			}
+			return;
+		}
+
+		// Android & Desktop: stop any playing audio immediately so mic switches cleanly
 		stopBanglaAudio();
 		stopEnglishAudio();
 		if (typeof window !== "undefined" && "speechSynthesis" in window) {
 			window.speechSynthesis.cancel();
 		}
 
-		// Detect iOS / iPadOS Safari: WebKit has known bugs with .abort() and
-		// interimResults=true that freeze the speech daemon after mic permission.
-		const isIOS =
-			typeof navigator !== "undefined" &&
-			(/iPad|iPhone|iPod/.test(navigator.userAgent) ||
-				(navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1));
-
-		// Stop any previous session cleanly (never call .abort() on iOS).
+		// Stop any previous session before starting a new one.
 		if (recognitionRef.current) {
 			try {
-				if (isIOS || !recognitionRef.current.abort) {
-					recognitionRef.current.stop();
-				} else {
-					recognitionRef.current.abort();
-				}
+				if (recognitionRef.current.abort) recognitionRef.current.abort();
+				else recognitionRef.current.stop();
 			} catch {
 				// ignore
 			}
@@ -397,8 +469,6 @@ export default function SpeakLevelPage() {
 		setResultState("none");
 		setListenState("listening");
 
-		const targetWordObj = activeWord;
-		const activeDirection = direction;
 		const targetText = activeDirection === "en-to-bn" ? targetWordObj.bangla : targetWordObj.word;
 		const isPhrase = targetText.trim().includes(" ");
 		// Settle faster after speech pauses: 650ms for single words, 1150ms for phrases
@@ -408,9 +478,8 @@ export default function SpeakLevelPage() {
 		const recognition = new SpeechRecognitionCtor();
 		recognition.lang = activeDirection === "en-to-bn" ? "bn-BD" : "en-US";
 		recognition.continuous = false;
-		// Keep instant interimResults on Desktop/Android; use rock-solid final-only mode on iOS Safari.
-		recognition.interimResults = !isIOS;
-		recognition.maxAlternatives = isIOS ? 3 : 5;
+		recognition.interimResults = true;
+		recognition.maxAlternatives = 5;
 
 		let settled = false;
 		let lastHeard = "";
