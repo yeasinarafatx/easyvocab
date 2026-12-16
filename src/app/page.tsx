@@ -6,6 +6,14 @@ import type { User } from "@supabase/supabase-js";
 import { useEffect, useState } from "react";
 import LandingVideo from "@/components/LandingVideo";
 import TrustStrip from "@/components/TrustStrip";
+import {
+  DEFAULT_HERO_VIDEO,
+  DEFAULT_LANDING_FAQS,
+  extractYouTubeVideoId,
+  fetchLandingContent,
+  type HeroVideoConfig,
+  type LandingFaqItem,
+} from "@/lib/landingContent";
 import { supabase } from "@/lib/supabase";
 import { trackMetaEvent } from "@/lib/metaPixel";
 
@@ -18,6 +26,20 @@ export default function Home() {
   const [sessionReady, setSessionReady] = useState(false);
   const [displayName, setDisplayName] = useState("");
   const [userTier, setUserTier] = useState<"guest" | "free" | "premium">("guest");
+  const [heroVideo, setHeroVideo] = useState<HeroVideoConfig>(DEFAULT_HERO_VIDEO);
+  const [faqItems, setFaqItems] = useState<LandingFaqItem[]>(DEFAULT_LANDING_FAQS);
+
+  useEffect(() => {
+    let active = true;
+    void fetchLandingContent().then(({ heroVideo: hv, faqs }) => {
+      if (!active) return;
+      setHeroVideo(hv);
+      setFaqItems(faqs);
+    });
+    return () => {
+      active = false;
+    };
+  }, []);
 
   useEffect(() => {
     let mounted = true;
@@ -77,32 +99,6 @@ export default function Home() {
     { name: "ADMISSION" },
     { name: "BCS" },
     { name: "Bank" },
-  ];
-  const faqItems = [
-    {
-      question: "অ্যাপটি কি ফ্রিতে ব্যবহার করা যাবে?",
-      answer: "হ্যাঁ, প্রতিটি মডিউলের 'Level 1' (এক্সাম মোডসহ) সবার জন্য একদম ফ্রি।",
-    },
-    {
-      question: "পেমেন্ট করার পদ্ধতি কী?",
-      answer: "বিকাশ বা নগদের 'Send Money' অপশন ব্যবহার করে নিরাপদে পেমেন্ট করতে পারবেন।",
-    },
-    {
-      question: "৪৯৯ টাকা কি প্রতি মাসে দিতে হবে?",
-      answer: "না, এটি এককালীন পেমেন্ট। একবার কিনলে লাইফটাইম অ্যাক্সেস পাবেন।",
-    },
-    {
-      question: "কতক্ষণ পর প্রিমিয়াম অ্যাক্সেস পাবো?",
-      answer: "TrxID সাবমিট করার ১৫-৩০ মিনিটের মধ্যেই আপনার অ্যাকাউন্ট অ্যাক্টিভেট হয়ে যাবে।",
-    },
-    {
-      question: "রিফান্ড পলিসি আছে কি?",
-      answer: "ডিজিটাল প্রোডাক্ট হওয়ায় কোনো রিফান্ড নেই। কেনার আগে ফ্রি লেভেলগুলো ট্রাই করে নিন।",
-    },
-    {
-      question: "৪৯৯ টাকার অফারটি কতদিন থাকবে?",
-      answer: "এটি সীমিত সময়ের 'Early Bird' অফার। অফার শেষ হলে মূল্য আবার ৳৯৯৯ হবে।",
-    },
   ];
   const [openFaqIndex, setOpenFaqIndex] = useState<number | null>(0);
   const faqStructuredData = {
@@ -164,7 +160,11 @@ export default function Home() {
                 ))}
               </div>
 
-              <LandingVideo videoId="bNAsFteCeJE" className="mt-8 lg:max-w-full" />
+              <LandingVideo
+                videoUrl={heroVideo.videoUrl}
+                title={heroVideo.title}
+                className="mt-8 lg:max-w-full"
+              />
             </div>
 
             <div className="flex min-w-0 flex-col rounded-2xl border border-cyan-200/30 bg-gradient-to-b from-slate-900/85 via-slate-900/75 to-slate-950/85 px-4 pb-6 pt-6 shadow-[0_14px_40px_rgba(8,145,178,0.18)] backdrop-blur-xl sm:px-8 sm:pb-8 sm:pt-7">
@@ -214,11 +214,7 @@ export default function Home() {
                 href={sessionReady && displayName ? "/dashboard" : "/signup?redirect=%2Fdashboard"}
                 className="mt-2.5 inline-flex w-full items-center justify-center rounded-lg border border-cyan-200/35 bg-white/5 px-4 py-2 text-xs font-semibold text-cyan-100 transition hover:bg-white/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-200 focus-visible:ring-offset-2 focus-visible:ring-offset-[#0f0f1a] sm:text-sm"
               >
-<<<<<<< Updated upstream
-                Try for Free
-=======
-                ফ্রি ট্রাই করুনরুন
->>>>>>> Stashed changes
+                ফ্রি ট্রাই করুন
               </Link>
 
               <p className="mt-2.5 px-1 text-center text-[11px] leading-5 text-slate-300/85 [word-break:break-word] sm:text-xs">
@@ -378,19 +374,27 @@ export default function Home() {
               <div className="mt-6 space-y-4">
                 {faqItems.map((item, index) => {
                   const isOpen = openFaqIndex === index;
+                  const faqVideoId = extractYouTubeVideoId(item.video_url);
 
                   return (
                     <article
-                      key={item.question}
+                      key={item.id ?? `${item.question}-${index}`}
                       className="rounded-2xl border border-[#00FFFF]/28 bg-gradient-to-br from-slate-900/75 to-[#21303d]/94 text-slate-100 shadow-lg shadow-black/30 backdrop-blur-sm transition-colors duration-300 hover:border-[#00FFFF]/50 sm:backdrop-blur-lg"
                     >
                       <button
                         type="button"
                         onClick={() => setOpenFaqIndex((prev) => (prev === index ? null : index))}
                         aria-expanded={isOpen}
-                        className="flex w-full items-center justify-between gap-4 px-5 py-4 text-left sm:px-6 sm:py-5"
+                        className="flex w-full items-center justify-between gap-4 px-5 py-4 text-left sm:px-6 sm:py-5 cursor-pointer"
                       >
-                        <span className="text-base font-semibold leading-relaxed text-slate-100 sm:text-lg">{item.question}</span>
+                        <span className="flex flex-wrap items-center gap-2 text-base font-semibold leading-relaxed text-slate-100 sm:text-lg">
+                          <span>{item.question}</span>
+                          {faqVideoId ? (
+                            <span className="inline-flex items-center rounded-full border border-amber-300/45 bg-amber-400/15 px-2.5 py-0.5 text-[11px] font-bold text-amber-200">
+                              ▶ ভিডিও
+                            </span>
+                          ) : null}
+                        </span>
                         <span
                           className={`text-xl font-bold leading-none text-[#00FFFF] transition-transform duration-300 ${
                             isOpen ? "rotate-45" : "rotate-0"
@@ -406,9 +410,20 @@ export default function Home() {
                         }`}
                       >
                         <div className="overflow-hidden">
-                          <p className="border-t border-[#00FFFF]/20 px-5 pb-5 pt-4 text-sm leading-7 text-slate-200 sm:px-6 sm:text-base">
-                            {item.answer}
-                          </p>
+                          <div className="border-t border-[#00FFFF]/20 px-5 pb-5 pt-4 sm:px-6">
+                            <p className="whitespace-pre-line text-sm leading-7 text-slate-200 sm:text-base">
+                              {item.answer}
+                            </p>
+                            {isOpen && faqVideoId ? (
+                              <div className="mt-4 max-w-2xl">
+                                <LandingVideo
+                                  videoId={faqVideoId}
+                                  title={item.video_title || "ভিডিও গাইড দেখুন"}
+                                  compact
+                                />
+                              </div>
+                            ) : null}
+                          </div>
                         </div>
                       </div>
                     </article>
@@ -456,7 +471,9 @@ export default function Home() {
               ))}
             </div>
 
-            <p className="mt-5 font-semibold text-slate-100">Vocab Speak</p>
+            <p className="mt-5 font-semibold text-slate-100">
+              Vocab Speak <span className="ml-1.5 rounded-full border border-cyan-300/35 bg-cyan-400/15 px-2 py-0.5 text-[11px] font-bold text-cyan-200">Version 2.0</span>
+            </p>
             <p className="mt-1">© 2026 Vocab Speak. All rights reserved.</p>
 
             <div className="mx-auto mt-4 max-w-xl rounded-3xl border border-cyan-100/14 bg-slate-900/55 px-4 py-4 shadow-lg shadow-black/25 sm:px-6 sm:py-5">

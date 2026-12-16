@@ -6,6 +6,7 @@ import { useEffect, useMemo, useState } from "react";
 import PremiumLockedNotice from "@/components/PremiumLockedNotice";
 import { fetchPremiumSnapshot, requiresPremium } from "@/lib/premium";
 import { useWordData } from "@/lib/useWordData";
+import { playBanglaMeaning, stopBanglaAudio } from "@/lib/banglaAudio";
 import { playSound } from "@/lib/sounds";
 
 interface Word {
@@ -142,6 +143,7 @@ export default function FlashcardLevelPage() {
       return;
     }
 
+    stopBanglaAudio();
     window.speechSynthesis.cancel();
     const utterance = new SpeechSynthesisUtterance(activeWord.word);
     utterance.lang = "en-US";
@@ -157,6 +159,34 @@ export default function FlashcardLevelPage() {
     }
 
     window.speechSynthesis.speak(utterance);
+  };
+
+  const speakTerm = (term: string) => {
+    if (typeof window === "undefined" || !("speechSynthesis" in window) || !term.trim()) return;
+    stopBanglaAudio();
+    window.speechSynthesis.cancel();
+    const utterance = new SpeechSynthesisUtterance(term);
+    utterance.lang = "en-US";
+    utterance.rate = 0.9;
+    if (selectedVoiceURI) {
+      const matchedVoice = window.speechSynthesis
+        .getVoices()
+        .find((voice) => voice.voiceURI === selectedVoiceURI);
+      if (matchedVoice) {
+        utterance.voice = matchedVoice;
+      }
+    }
+    window.speechSynthesis.speak(utterance);
+  };
+
+  const speakBangla = () => {
+    if (!activeWord) return;
+    playBanglaMeaning({
+      stage,
+      file,
+      index: currentIndex,
+      text: activeWord.bangla,
+    });
   };
 
   if (isLoading) {
@@ -314,16 +344,29 @@ export default function FlashcardLevelPage() {
                 BN → EN
               </button>
             </div>
-            <div className="flex flex-col items-center gap-1">
-              <button
-                type="button"
-                onClick={speakWord}
-                className="rounded-xl border border-white/25 bg-white/15 px-3 py-2 text-lg transition-all duration-200 hover:bg-white/20 active:scale-95 active:bg-white/25 cursor-pointer sm:hover:scale-105 sm:active:scale-95 touch-feedback"
-                aria-label="Play pronunciation"
-              >
-                <img src="/icons/premium/megaphone-front-premium.svg" alt="Pronunciation" className="h-5 w-5" />
-              </button>
-              <p className="text-xs font-semibold text-white">শুনুন</p>
+            <div className="flex items-start gap-2.5">
+              <div className="flex flex-col items-center gap-1">
+                <button
+                  type="button"
+                  onClick={speakWord}
+                  className="rounded-xl border border-white/25 bg-white/15 px-3 py-2 text-lg transition-all duration-200 hover:bg-white/20 active:scale-95 active:bg-white/25 cursor-pointer sm:hover:scale-105 sm:active:scale-95 touch-feedback"
+                  aria-label="Play English pronunciation"
+                >
+                  <img src="/icons/premium/megaphone-front-premium.svg" alt="English" className="h-5 w-5" />
+                </button>
+                <p className="text-xs font-semibold text-white">EN শুনুন</p>
+              </div>
+              <div className="flex flex-col items-center gap-1">
+                <button
+                  type="button"
+                  onClick={speakBangla}
+                  className="rounded-xl border border-emerald-300/35 bg-emerald-400/15 px-3 py-2 text-lg transition-all duration-200 hover:bg-emerald-400/25 active:scale-95 cursor-pointer sm:hover:scale-105 sm:active:scale-95 touch-feedback"
+                  aria-label="Play Bangla meaning"
+                >
+                  <img src="/icons/premium/megaphone-front-premium.svg" alt="Bangla" className="h-5 w-5" />
+                </button>
+                <p className="text-xs font-semibold text-emerald-300">বাংলা</p>
+              </div>
             </div>
           </div>
 
@@ -334,8 +377,8 @@ export default function FlashcardLevelPage() {
               setIsFlipped((prev) => !prev);
             }}
           >
-            <div className="relative h-72 w-full rounded-3xl border border-emerald-300/35 bg-gradient-to-br from-emerald-300/24 via-[#244a4f]/92 to-cyan-300/22 p-6 shadow-xl shadow-black/20 transition-transform duration-300">
-              <div className="flex h-full flex-col items-center justify-center text-center">
+            <div className="relative flex min-h-72 w-full flex-col items-center justify-center rounded-3xl border border-emerald-300/35 bg-gradient-to-br from-emerald-300/24 via-[#244a4f]/92 to-cyan-300/22 p-6 shadow-xl shadow-black/20 transition-transform duration-300">
+              <div className="flex w-full flex-col items-center justify-center text-center">
                 {!isFlipped ? (
                   <>
                     <p className="text-sm uppercase tracking-[0.25em] text-cyan-200">{frontLabel}</p>
@@ -350,6 +393,49 @@ export default function FlashcardLevelPage() {
                       <p className="mt-3 text-sm text-slate-300">{activeWord.phonetic}</p>
                     )}
                     <p className="mt-4 text-sm font-bold text-white sm:text-base">{activeWord.example}</p>
+                    {stage !== "spoken" &&
+                    ((activeWord.synonyms && activeWord.synonyms.length > 0) ||
+                      (activeWord.antonyms && activeWord.antonyms.length > 0)) ? (
+                      <div
+                        className="mt-4 flex flex-wrap items-center justify-center gap-x-4 gap-y-2 border-t border-white/15 pt-3"
+                        onClick={(e) => e.stopPropagation()}
+                      >
+                        {activeWord.synonyms && activeWord.synonyms.length > 0 ? (
+                          <div className="flex flex-wrap items-center justify-center gap-2">
+                            <span className="text-xs font-extrabold uppercase tracking-wider text-amber-300">
+                              Synonym:
+                            </span>
+                            {activeWord.synonyms.map((syn) => (
+                              <button
+                                key={syn}
+                                type="button"
+                                onClick={() => speakTerm(syn)}
+                                className="rounded-full border border-amber-300/60 bg-amber-400/20 px-3 py-1 text-sm font-bold text-amber-100 shadow-sm transition hover:bg-amber-400/30 active:scale-95 cursor-pointer"
+                              >
+                                {syn}
+                              </button>
+                            ))}
+                          </div>
+                        ) : null}
+                        {activeWord.antonyms && activeWord.antonyms.length > 0 ? (
+                          <div className="flex flex-wrap items-center justify-center gap-2">
+                            <span className="text-xs font-extrabold uppercase tracking-wider text-rose-300">
+                              Antonym:
+                            </span>
+                            {activeWord.antonyms.map((ant) => (
+                              <button
+                                key={ant}
+                                type="button"
+                                onClick={() => speakTerm(ant)}
+                                className="rounded-full border border-rose-400/65 bg-rose-500/25 px-3 py-1 text-sm font-bold text-rose-100 shadow-sm transition hover:bg-rose-500/35 active:scale-95 cursor-pointer"
+                              >
+                                {ant}
+                              </button>
+                            ))}
+                          </div>
+                        ) : null}
+                      </div>
+                    ) : null}
                   </>
                 )}
               </div>

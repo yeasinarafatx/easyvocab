@@ -8,14 +8,10 @@
     "definition": "(behaviour) Restriction.",
     "example": "To reduce risk, officers must _______ to maintain financial accuracy during routine operations. to explain the idea of (behaviour) restriction.",
     "synonyms": [
-      "army reserve",
-      "ta",
-      "tavr",
-      "territorial army"
+      "stockpile",
+      "backup"
     ],
-    "antonyms": [
-      "not reserve"
-    ],
+    "antonyms": [],
     "examTags": [
       "Bank"
     ],
@@ -31,11 +27,11 @@
     "example": "To reduce risk, officers must _______ before posting the final report in the branch office. with focus on a possible adverse event or outcome.",
     "synonyms": [
       "danger",
-      "hazard",
-      "peril"
+      "hazard"
     ],
     "antonyms": [
-      "not risk"
+      "safety",
+      "security"
     ],
     "examTags": [
       "Bank"
@@ -51,10 +47,12 @@
     "definition": "A reduction in cost or expenditure.",
     "example": "In branch-level training, _______ plays an important role in decision-making in real scenarios. as it is close to nest egg.",
     "synonyms": [
+      "reserves",
       "nest egg"
     ],
     "antonyms": [
-      "non savings"
+      "spending",
+      "debt"
     ],
     "examTags": [
       "Bank"
@@ -70,10 +68,12 @@
     "definition": "The act of settling.",
     "example": "In financial operations, _______ helps explain operational procedures for practical understanding. where a similar notion is arrangement.",
     "synonyms": [
-      "arrangement"
+      "resolution",
+      "payment"
     ],
     "antonyms": [
-      "non settlement"
+      "dispute",
+      "conflict"
     ],
     "examTags": [
       "Bank"
@@ -89,13 +89,11 @@
     "definition": "A portion of something, especially a portion given or allotted to someone.",
     "example": "To reduce risk, officers must _______ before posting the final report in the branch office. with focus on a portion of something, especially a portion given.",
     "synonyms": [
-      "part",
-      "deal",
-      "contribution",
-      "portion"
+      "portion",
+      "part"
     ],
     "antonyms": [
-      "not share"
+      "whole"
     ],
     "examTags": [
       "Bank"
@@ -111,10 +109,12 @@
     "definition": "The state of having enough funds or liquid assets to pay all of one's debts; the state of being solvent.",
     "example": "For professional banking knowledge, _______ is treated as a core concept for candidates. with focus on the state of having enough funds or liquid.",
     "synonyms": [
-      "related to solvency"
+      "liquidity",
+      "stability"
     ],
     "antonyms": [
-      "insolvency"
+      "insolvency",
+      "bankruptcy"
     ],
     "examTags": [
       "Bank"
@@ -130,13 +130,11 @@
     "definition": "A store or supply.",
     "example": "During reconciliation, analysts were asked to _______ for stronger compliance control in daily banking practice. where a similar notion is rudder stock.",
     "synonyms": [
-      "rudder stock",
-      "livestock",
-      "card stock",
-      "rootstock"
+      "supply",
+      "inventory"
     ],
     "antonyms": [
-      "not stock"
+      "shortage"
     ],
     "examTags": [
       "Bank"
@@ -152,14 +150,10 @@
     "definition": "The amount of money taken as sales transacted in a given period.",
     "example": "The board approved a _______ for stable financial operations during loan evaluation. as it is close to upset.",
     "synonyms": [
-      "upset",
-      "overturn",
-      "turnover rate",
-      "dollar volume"
+      "revenue",
+      "sales"
     ],
-    "antonyms": [
-      "non turnover"
-    ],
+    "antonyms": [],
     "examTags": [
       "Bank"
     ],
@@ -174,11 +168,10 @@
     "definition": "To write below or under; subscribe.",
     "example": "The branch manager instructed staff to _______ while checking transaction history for the bank statement. as it is close to related to underwriting.",
     "synonyms": [
-      "related to underwriting"
+      "insuring",
+      "guaranteeing"
     ],
-    "antonyms": [
-      "not underwriting"
-    ],
+    "antonyms": [],
     "examTags": [
       "Bank"
     ],
@@ -193,12 +186,10 @@
     "definition": "An estimation of something's worth.",
     "example": "In financial operations, _______ helps explain operational procedures for practical understanding. where a similar notion is evaluation.",
     "synonyms": [
-      "evaluation",
-      "rating"
+      "appraisal",
+      "assessment"
     ],
-    "antonyms": [
-      "non valuation"
-    ],
+    "antonyms": [],
     "examTags": [
       "Bank"
     ],
@@ -213,11 +204,10 @@
     "definition": "A piece of paper that entitles the holder to a discount, or that can be exchanged for goods and services.",
     "example": "During reconciliation, analysts were asked to _______ for stronger compliance control in daily banking practice. where a similar notion is coupon.",
     "synonyms": [
-      "coupon"
+      "coupon",
+      "receipt"
     ],
-    "antonyms": [
-      "not voucher"
-    ],
+    "antonyms": [],
     "examTags": [
       "Bank"
     ],
@@ -232,13 +222,12 @@
     "definition": "Receiving from someone's care what one has earlier entrusted to them. Usually refers to money.",
     "example": "In bank exam practice, _______ is frequently tested in objective questions during assessments. to explain the idea of receiving from someone's care what one has earlier.",
     "synonyms": [
-      "detachment",
-      "secession",
-      "climb-down",
-      "backdown"
+      "removal",
+      "pullout"
     ],
     "antonyms": [
-      "deposit"
+      "deposit",
+      "addition"
     ],
     "examTags": [
       "Bank"
@@ -254,16 +243,12 @@
     "definition": "To pay, give in payment; repay, recompense; reward; requite.",
     "example": "The branch manager instructed staff to _______ for stronger compliance control in daily banking practice. where a similar notion is bear.",
     "synonyms": [
-      "bear",
-      "capitulate",
-      "cede",
-      "defer"
+      "produce",
+      "return"
     ],
     "antonyms": [
-      "stand",
-      "survive",
-      "make it",
-      "pull through"
+      "withhold",
+      "retain"
     ],
     "examTags": [
       "Bank"
@@ -279,11 +264,10 @@
     "definition": "The reduction of loan principal over a series of payments.",
     "example": "In bank exam practice, _______ is frequently tested in objective questions during assessments. to explain the idea of the reduction of loan principal over a series.",
     "synonyms": [
-      "amortisation"
+      "repayment",
+      "payoff"
     ],
-    "antonyms": [
-      "non amortization"
-    ],
+    "antonyms": [],
     "examTags": [
       "Bank"
     ],
@@ -298,10 +282,11 @@
     "definition": "A right to receive amounts of money regularly over a certain fixed period, in perpetuity, or, especially, over the remaining life or lives of one or more beneficiaries.",
     "example": "In branch-level training, _______ helps explain operational procedures for practical understanding. where a similar notion is rente.",
     "synonyms": [
-      "rente"
+      "pension",
+      "allowance"
     ],
     "antonyms": [
-      "non annuity"
+      "lump sum"
     ],
     "examTags": [
       "Bank"
@@ -317,11 +302,10 @@
     "definition": "A market activity in which a security, commodity, currency or other tradable item is bought in one market and sold simultaneously in another, in order to profit from price differences between the markets.",
     "example": "Before final approval, the audit team had to _______ to maintain financial accuracy during routine operations. to explain the idea of a market activity in which a security, commodity,.",
     "synonyms": [
-      "related to arbitrage"
+      "trading",
+      "speculation"
     ],
-    "antonyms": [
-      "not arbitrage"
-    ],
+    "antonyms": [],
     "examTags": [
       "Bank"
     ],
@@ -336,10 +320,12 @@
     "definition": "Resembling or likened to a bear, typically in being rough, surly, or clumsy.",
     "example": "The bank adopted a _______ to keep credit risk under control across all branches. with focus on resembling or likened to a bear, typically in.",
     "synonyms": [
-      "pessimistic"
+      "pessimistic",
+      "declining"
     ],
     "antonyms": [
-      "bullish"
+      "bullish",
+      "optimistic"
     ],
     "examTags": [
       "Bank"
@@ -355,10 +341,12 @@
     "definition": "Having a muscular physique",
     "example": "The lending desk followed a _______ to keep credit risk under control across all branches. with focus on having a muscular physique.",
     "synonyms": [
-      "optimistic"
+      "optimistic",
+      "rising"
     ],
     "antonyms": [
-      "bearish"
+      "bearish",
+      "pessimistic"
     ],
     "examTags": [
       "Bank"
@@ -374,11 +362,10 @@
     "definition": "The act or process of capitalising.",
     "example": "For professional banking knowledge, _______ is frequently tested in objective questions during assessments. to explain the idea of the act or process of capitalising.",
     "synonyms": [
-      "capitalisation"
+      "funding",
+      "financing"
     ],
-    "antonyms": [
-      "non capitalization"
-    ],
+    "antonyms": [],
     "examTags": [
       "Bank"
     ],
@@ -393,11 +380,10 @@
     "definition": "A central point where clearing banks and other financial firms exchange checks, settle accounts, etc.",
     "example": "In branch-level training, _______ plays an important role in decision-making in real scenarios. as it is close to related to clearinghouse.",
     "synonyms": [
-      "related to clearinghouse"
+      "exchange",
+      "settlement hub"
     ],
-    "antonyms": [
-      "non clearinghouse"
-    ],
+    "antonyms": [],
     "examTags": [
       "Bank"
     ],

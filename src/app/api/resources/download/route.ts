@@ -38,8 +38,13 @@ export async function GET(request: Request) {
       );
     }
 
-    const serverSupabase = await createSupabaseServerClient();
-    const { data: resource, error: resourceError } = await serverSupabase
+    // Use the caller's token when present so RLS sees the real user
+    // (premium users can then read premium rows). Without a token, fall back
+    // to the anon/cookie client, which can still read free visible resources.
+    const dbClient = token
+      ? createSupabaseTokenClient(token)
+      : await createSupabaseServerClient();
+    const { data: resource, error: resourceError } = await dbClient
       .from("resources")
       .select("id, file_url, is_free, visible")
       .eq("id", resourceId)

@@ -10,6 +10,8 @@ interface Word {
   phonetic: string;
   bangla: string;
   example: string;
+  synonyms?: string[];
+  antonyms?: string[];
 }
 
 interface UseWordDataResult {

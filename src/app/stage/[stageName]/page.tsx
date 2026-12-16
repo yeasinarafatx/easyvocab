@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useParams } from "next/navigation";
 import { useEffect, useMemo, useState } from "react";
 import { fetchPremiumSnapshot, requiresPremium } from "@/lib/premium";
+import { syncProgressWithCloud } from "@/lib/progressSync";
 import { trackMetaEvent } from "@/lib/metaPixel";
 
 type StageName = "beginner" | "intermediate" | "advanced" | "exam" | "spoken";
@@ -113,23 +114,37 @@ export default function StagePage() {
 
   useEffect(() => {
     if (!isMounted) return;
+    let active = true;
 
-    const completed = new Set<string>();
-    for (let i = 1; i <= config.totalLevels; i++) {
-      const levelId = `${stageName}-${i}`;
-      const typingCompleted = window.localStorage.getItem(`completed_${levelId}`) === "true";
-      const speakingCompleted = window.localStorage.getItem(`speak_completed_${levelId}`) === "true";
+    const refreshCompleted = () => {
+      const completed = new Set<string>();
+      for (let i = 1; i <= config.totalLevels; i++) {
+        const levelId = `${stageName}-${i}`;
+        const typingCompleted = window.localStorage.getItem(`completed_${levelId}`) === "true";
+        const speakingCompleted = window.localStorage.getItem(`speak_completed_${levelId}`) === "true";
 
-      const isCompletedForMode =
-        selectedMode === "speaking"
-          ? speakingCompleted || typingCompleted
-          : typingCompleted;
+        const isCompletedForMode =
+          selectedMode === "speaking"
+            ? speakingCompleted || typingCompleted
+            : typingCompleted;
 
-      if (isCompletedForMode) {
-        completed.add(levelId);
+        if (isCompletedForMode) {
+          completed.add(levelId);
+        }
       }
-    }
-    setCompletedLevelIds(completed);
+      setCompletedLevelIds(completed);
+    };
+
+    refreshCompleted();
+    void syncProgressWithCloud().then((updated) => {
+      if (active && updated) {
+        refreshCompleted();
+      }
+    });
+
+    return () => {
+      active = false;
+    };
   }, [isMounted, stageName, config.totalLevels, selectedMode]);
 
   const unlockedLevelIds = useMemo(() => {

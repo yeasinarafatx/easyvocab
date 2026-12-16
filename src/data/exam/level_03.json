@@ -8,13 +8,12 @@
     "definition": "Reasonable and convincing; based on evidence.",
     "example": "The critic described the perspective as _______ when compared with standard theories in the text. with focus on reasonable and convincing; based on evidence.",
     "synonyms": [
-      "potent",
-      "powerful",
-      "weighty",
-      "influential"
+      "convincing",
+      "logical"
     ],
     "antonyms": [
-      "non cogent"
+      "weak",
+      "unconvincing"
     ],
     "examTags": [
       "GRE"
@@ -30,14 +29,10 @@
     "definition": "To act in concert with; to conspire",
     "example": "In the final paragraph, the reviewer decided to _______ without weakening the central thesis during the reasoning task. as it is close to cahoots.",
     "synonyms": [
-      "cahoots",
       "conspire",
-      "plot",
       "scheme"
     ],
-    "antonyms": [
-      "not collude"
-    ],
+    "antonyms": [],
     "examTags": [
       "GRE"
     ],
@@ -52,11 +47,12 @@
     "definition": "Uncritically satisfied with oneself or one's achievements; smug.",
     "example": "The writer's position seemed _______ according to the evidence provided within the discussion. where a similar notion is self-satisfied.",
     "synonyms": [
-      "self-satisfied",
-      "smug"
+      "smug",
+      "self-satisfied"
     ],
     "antonyms": [
-      "non complacent"
+      "humble",
+      "concerned"
     ],
     "examTags": [
       "GRE"
@@ -72,13 +68,12 @@
     "definition": "A difficult question or riddle, especially one using a play on words in the answer.",
     "example": "In the paragraph analysis, _______ to frame the main argument clearly in that section. as it is close to brain-teaser.",
     "synonyms": [
-      "brain-teaser",
-      "enigma",
       "puzzle",
       "riddle"
     ],
     "antonyms": [
-      "non conundrum"
+      "solution",
+      "answer"
     ],
     "examTags": [
       "GRE"
@@ -94,14 +89,12 @@
     "definition": "To confirm or support something with additional evidence; to attest or vouch for.",
     "example": "In the final paragraph, the reviewer decided to _______ without weakening the central thesis during the reasoning task. as it is close to sustain.",
     "synonyms": [
-      "sustain",
-      "affirm",
-      "support",
-      "substantiate"
+      "confirm",
+      "support"
     ],
     "antonyms": [
-      "negate",
-      "contradict"
+      "contradict",
+      "disprove"
     ],
     "examTags": [
       "GRE"
@@ -117,12 +110,12 @@
     "definition": "Excessively ready to believe things; gullible.",
     "example": "The GRE passage introduced a _______ to explain the shift in viewpoint for that question. as it is close to naive.",
     "synonyms": [
-      "naive",
-      "unworldly"
+      "gullible",
+      "trusting"
     ],
     "antonyms": [
-      "incredulous",
-      "noncredulous"
+      "skeptical",
+      "doubtful"
     ],
     "examTags": [
       "GRE"
@@ -138,13 +131,12 @@
     "definition": "Harmful often in a subtle or unexpected way.",
     "example": "The GRE passage introduced a _______ according to the evidence provided within the discussion. where a similar notion is destructive.",
     "synonyms": [
-      "destructive",
       "harmful",
-      "hurtful",
-      "injurious"
+      "damaging"
     ],
     "antonyms": [
-      "non deleterious"
+      "beneficial",
+      "helpful"
     ],
     "examTags": [
       "GRE"
@@ -160,12 +152,12 @@
     "definition": "Stop; pause; hesitation as to proceeding; suspense of decision or action; scruple.",
     "example": "To support the argument, the author had to _______ before evaluating the counterpoint for a stronger interpretation. to explain the idea of stop; pause; hesitation as to proceeding; suspense of.",
     "synonyms": [
-      "demurrer",
-      "demurral",
-      "except"
+      "object",
+      "hesitate"
     ],
     "antonyms": [
-      "not demur"
+      "agree",
+      "accept"
     ],
     "examTags": [
       "GRE"
@@ -181,10 +173,12 @@
     "definition": "To harshly mock; ridicule.",
     "example": "Before choosing an option, candidates tried to _______ without weakening the central thesis during the reasoning task. as it is close to related to deride.",
     "synonyms": [
-      "related to deride"
+      "mock",
+      "ridicule"
     ],
     "antonyms": [
-      "not deride"
+      "praise",
+      "respect"
     ],
     "examTags": [
       "GRE"
@@ -200,10 +194,12 @@
     "definition": "An abusive, bitter, attack or criticism: denunciation.",
     "example": "In the paragraph analysis, _______ while connecting key evidence in the explanation. where a similar notion is fulmination.",
     "synonyms": [
-      "fulmination"
+      "tirade",
+      "bitter attack"
     ],
     "antonyms": [
-      "non diatribe"
+      "praise",
+      "tribute"
     ],
     "examTags": [
       "GRE"
@@ -219,12 +215,10 @@
     "definition": "A treatise on teaching or education.",
     "example": "The GRE passage introduced a _______ according to the evidence provided within the discussion. where a similar notion is educative.",
     "synonyms": [
-      "educative",
-      "instructive"
+      "instructive",
+      "educational"
     ],
-    "antonyms": [
-      "non didactic"
-    ],
+    "antonyms": [],
     "examTags": [
       "GRE"
     ],
@@ -239,13 +233,12 @@
     "definition": "(chiefly in the plural) Any of a group of unequal or dissimilar things.",
     "example": "The GRE passage introduced a _______ according to the evidence provided within the discussion. where a similar notion is incongruous.",
     "synonyms": [
-      "incongruous",
-      "mismatched",
-      "uncoordinated",
-      "incommensurable"
+      "different",
+      "distinct"
     ],
     "antonyms": [
-      "non disparate"
+      "similar",
+      "alike"
     ],
     "examTags": [
       "GRE"
@@ -262,12 +255,11 @@
     "example": "To support the argument, the author had to _______ so that the logic stayed consistent in the GRE passage. with focus on inequality in marriage; marriage with an inferior.",
     "synonyms": [
       "belittle",
-      "pick at",
-      "find fault with"
+      "criticize"
     ],
     "antonyms": [
-      "blandish",
-      "flatter"
+      "praise",
+      "compliment"
     ],
     "examTags": [
       "GRE"
@@ -284,11 +276,11 @@
     "example": "The writer's position seemed _______ to explain the shift in viewpoint for that question. as it is close to deceitful.",
     "synonyms": [
       "deceitful",
-      "double-dealing",
       "two-faced"
     ],
     "antonyms": [
-      "non duplicitous"
+      "honest",
+      "sincere"
     ],
     "examTags": [
       "GRE"
@@ -304,13 +296,12 @@
     "definition": "Someone who selects according to the eclectic method.",
     "example": "The GRE passage introduced a _______ to explain the shift in viewpoint for that question. as it is close to heterogeneous.",
     "synonyms": [
-      "heterogeneous"
+      "diverse",
+      "varied"
     ],
     "antonyms": [
-      "exclusive",
-      "homogeneous",
-      "orthodox",
-      "standard"
+      "narrow",
+      "uniform"
     ],
     "examTags": [
       "GRE"
@@ -326,13 +317,12 @@
     "definition": "To erase (as anything impressed or inscribed upon a surface); to render illegible or indiscernible.",
     "example": "While analyzing the claim, students needed to _______ before evaluating the counterpoint for a stronger interpretation. to explain the idea of to erase (as anything impressed or inscribed upon.",
     "synonyms": [
-      "obliterate",
-      "wipe",
       "erase",
-      "rub out"
+      "wipe out"
     ],
     "antonyms": [
-      "not efface"
+      "preserve",
+      "restore"
     ],
     "examTags": [
       "GRE"
@@ -349,12 +339,11 @@
     "example": "The writer's position seemed _______ according to the evidence provided within the discussion. where a similar notion is bubbly.",
     "synonyms": [
       "bubbly",
-      "ebullient",
-      "sparkling"
+      "lively"
     ],
     "antonyms": [
-      "noneffervescent",
-      "still"
+      "flat",
+      "dull"
     ],
     "examTags": [
       "GRE"
@@ -370,13 +359,12 @@
     "definition": "Usually in a negative sense: conspicuous, exceptional, outstanding.",
     "example": "The critic described the perspective as _______ when compared with standard theories in the text. with focus on usually in a negative sense: conspicuous, exceptional, outstanding.",
     "synonyms": [
-      "conspicuous",
-      "flagrant",
-      "obvious",
-      "rank"
+      "shocking",
+      "terrible"
     ],
     "antonyms": [
-      "non egregious"
+      "minor",
+      "admirable"
     ],
     "examTags": [
       "GRE"
@@ -392,14 +380,12 @@
     "definition": "To make clear; to clarify; to shed light upon.",
     "example": "In the final paragraph, the reviewer decided to _______ without weakening the central thesis during the reasoning task. as it is close to explicate.",
     "synonyms": [
-      "explicate",
-      "illuminate"
+      "explain",
+      "clarify"
     ],
     "antonyms": [
-      "obscure",
-      "obfuscate",
-      "blur",
-      "confuse"
+      "confuse",
+      "obscure"
     ],
     "examTags": [
       "GRE"
@@ -415,11 +401,10 @@
     "definition": "To attempt to equal or be the same as.",
     "example": "Before choosing an option, candidates tried to _______ without weakening the central thesis during the reasoning task. as it is close to copy.",
     "synonyms": [
+      "imitate",
       "copy"
     ],
-    "antonyms": [
-      "not emulate"
-    ],
+    "antonyms": [],
     "examTags": [
       "GRE"
     ],

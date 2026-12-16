@@ -8,13 +8,12 @@
     "definition": "Beginner",
     "example": "In the model answer, the tone felt _______ when compared with standard theories in the text. with focus on beginner.",
     "synonyms": [
-      "beginner",
-      "inceptor",
       "beginning",
-      "commencing"
+      "emerging"
     ],
     "antonyms": [
-      "cipient"
+      "mature",
+      "final"
     ],
     "examTags": [
       "GRE"
@@ -30,13 +29,12 @@
     "definition": "A person who is intransigent.",
     "example": "The critic described the perspective as _______ when compared with standard theories in the text. with focus on a person who is intransigent.",
     "synonyms": [
-      "inexorable",
-      "adamant",
-      "adamantine",
+      "stubborn",
       "inflexible"
     ],
     "antonyms": [
-      "transigent"
+      "flexible",
+      "willing"
     ],
     "examTags": [
       "GRE"
@@ -52,12 +50,12 @@
     "definition": "Fearless; bold; brave.",
     "example": "The critic described the perspective as _______ throughout the argument analysis in the reading section. to explain the idea of fearless; bold; brave.",
     "synonyms": [
-      "courageous",
       "fearless",
-      "unafraid"
+      "brave"
     ],
     "antonyms": [
-      "trepid"
+      "fearful",
+      "timid"
     ],
     "examTags": [
       "GRE"
@@ -73,15 +71,12 @@
     "definition": "Using as few words as possible; pithy and concise.",
     "example": "The GRE passage introduced a _______ according to the evidence provided within the discussion. where a similar notion is concise.",
     "synonyms": [
-      "concise",
-      "pithy",
-      "terse"
+      "brief",
+      "concise"
     ],
     "antonyms": [
-      "bombastic",
-      "long-winded",
-      "loquacious",
-      "prolix"
+      "wordy",
+      "talkative"
     ],
     "examTags": [
       "GRE"
@@ -97,11 +92,12 @@
     "definition": "Worthy of being lauded; praiseworthy; commendable",
     "example": "The critic described the perspective as _______ when compared with standard theories in the text. with focus on worthy of being lauded; praiseworthy; commendable.",
     "synonyms": [
-      "commendable",
-      "praiseworthy"
+      "praiseworthy",
+      "admirable"
     ],
     "antonyms": [
-      "noxious"
+      "shameful",
+      "blameworthy"
     ],
     "examTags": [
       "GRE"
@@ -117,15 +113,12 @@
     "definition": "Talkative; chatty.",
     "example": "The writer's position seemed _______ to explain the shift in viewpoint for that question. as it is close to chatty.",
     "synonyms": [
-      "chatty",
-      "garrulous",
-      "talkative"
+      "talkative",
+      "chatty"
     ],
     "antonyms": [
-      "laconic",
       "quiet",
-      "reserved",
-      "taciturn"
+      "silent"
     ],
     "examTags": [
       "GRE"
@@ -141,13 +134,12 @@
     "definition": "Noble and generous in spirit.",
     "example": "The GRE passage introduced a _______ according to the evidence provided within the discussion. where a similar notion is big-hearted.",
     "synonyms": [
-      "big-hearted",
       "generous",
-      "great-hearted",
-      "large-hearted"
+      "noble"
     ],
     "antonyms": [
-      "non magnanimous"
+      "selfish",
+      "petty"
     ],
     "examTags": [
       "GRE"
@@ -163,13 +155,12 @@
     "definition": "A feeling of general bodily discomfort, fatigue or unpleasantness, often at the onset of illness.",
     "example": "For the comprehension question, _______ to frame the main argument clearly in that section. as it is close to angst.",
     "synonyms": [
-      "angst",
-      "melancholy",
-      "weltschmerz",
-      "doldrums"
+      "unease",
+      "discomfort"
     ],
     "antonyms": [
-      "non malaise"
+      "well-being",
+      "comfort"
     ],
     "examTags": [
       "GRE"
@@ -185,12 +176,12 @@
     "definition": "(of a person) Lying, untruthful or dishonest.",
     "example": "In the model answer, the tone felt _______ throughout the argument analysis in the reading section. to explain the idea of (of a person) lying, untruthful or dishonest.",
     "synonyms": [
-      "false",
-      "lying",
+      "dishonest",
       "untruthful"
     ],
     "antonyms": [
-      "non mendacious"
+      "honest",
+      "truthful"
     ],
     "examTags": [
       "GRE"
@@ -206,11 +197,12 @@
     "definition": "Any of the plants known as mercury, especially the annual mercury or French mercury (Mercurialis annua).",
     "example": "The GRE passage introduced a _______ to explain the shift in viewpoint for that question. as it is close to fickle.",
     "synonyms": [
-      "fickle",
-      "unpredictable"
+      "changeable",
+      "fickle"
     ],
     "antonyms": [
-      "non mercurial"
+      "steady",
+      "stable"
     ],
     "examTags": [
       "GRE"
@@ -226,16 +218,12 @@
     "definition": "To reduce, lessen, or decrease; to make less severe or easier to bear.",
     "example": "To support the argument, the author had to _______ so that the logic stayed consistent in the GRE passage. with focus on to reduce, lessen, or decrease; to make less.",
     "synonyms": [
-      "alleviate",
-      "check",
-      "diminish",
+      "lessen",
       "ease"
     ],
     "antonyms": [
-      "aggrandize",
-      "aggravate",
-      "exacerbate",
-      "incite"
+      "worsen",
+      "increase"
     ],
     "examTags": [
       "GRE"
@@ -251,13 +239,12 @@
     "definition": "Sullen, gloomy; showing a brooding ill humour.",
     "example": "The writer's position seemed _______ to explain the shift in viewpoint for that question. as it is close to crabby.",
     "synonyms": [
-      "crabby",
-      "glum",
-      "grouchy",
-      "gruff"
+      "gloomy",
+      "sullen"
     ],
     "antonyms": [
-      "non morose"
+      "cheerful",
+      "happy"
     ],
     "examTags": [
       "GRE"
@@ -273,13 +260,12 @@
     "definition": "In the form of a cloud or haze; hazy.",
     "example": "The critic described the perspective as _______ throughout the argument analysis in the reading section. to explain the idea of in the form of a cloud or haze;.",
     "synonyms": [
-      "indistinct",
-      "cloudy",
-      "nebulose",
-      "unfixed"
+      "vague",
+      "hazy"
     ],
     "antonyms": [
-      "non nebulous"
+      "clear",
+      "distinct"
     ],
     "examTags": [
       "GRE"
@@ -295,13 +281,12 @@
     "definition": "Sinful, villainous, criminal, or wicked, especially when noteworthy or notorious for such characteristics.",
     "example": "In the model answer, the tone felt _______ throughout the argument analysis in the reading section. to explain the idea of sinful, villainous, criminal, or wicked, especially when noteworthy.",
     "synonyms": [
-      "evil",
-      "good-for-nothing",
-      "iniquitous",
-      "sinister"
+      "wicked",
+      "evil"
     ],
     "antonyms": [
-      "non nefarious"
+      "good",
+      "virtuous"
     ],
     "examTags": [
       "GRE"
@@ -317,13 +302,12 @@
     "definition": "Casually calm and relaxed.",
     "example": "The critic described the perspective as _______ when compared with standard theories in the text. with focus on casually calm and relaxed.",
     "synonyms": [
-      "carefree",
-      "cool",
-      "easygoing",
-      "mellow"
+      "casual",
+      "calm"
     ],
     "antonyms": [
-      "chalant"
+      "anxious",
+      "concerned"
     ],
     "examTags": [
       "GRE"
@@ -339,13 +323,12 @@
     "definition": "To harden; to obdure.",
     "example": "In the final paragraph, the reviewer decided to _______ without weakening the central thesis during the reasoning task. as it is close to hard-hearted.",
     "synonyms": [
-      "hard-hearted",
-      "hardened",
-      "impertinent",
-      "intractable"
+      "stubborn",
+      "hard-hearted"
     ],
     "antonyms": [
-      "not obdurate"
+      "gentle",
+      "yielding"
     ],
     "examTags": [
       "GRE"
@@ -362,13 +345,11 @@
     "example": "While analyzing the claim, students needed to _______ before evaluating the counterpoint for a stronger interpretation. to explain the idea of to make dark; overshadow.",
     "synonyms": [
       "confuse",
-      "muddle",
-      "obscure",
-      "darken"
+      "obscure"
     ],
     "antonyms": [
-      "explain",
-      "simplify"
+      "clarify",
+      "explain"
     ],
     "examTags": [
       "GRE"
@@ -384,13 +365,12 @@
     "definition": "Obedient; compliant with someone else's orders or wishes.",
     "example": "The critic described the perspective as _______ throughout the argument analysis in the reading section. to explain the idea of obedient; compliant with someone else's orders or wishes.",
     "synonyms": [
-      "asskissing",
-      "fawning",
-      "ingratiating",
-      "servile"
+      "servile",
+      "fawning"
     ],
     "antonyms": [
-      "non obsequious"
+      "assertive",
+      "independent"
     ],
     "examTags": [
       "GRE"
@@ -406,13 +386,12 @@
     "definition": "Imposing or constituting a physical, mental, or figurative load which can be borne only with effort; burdensome.",
     "example": "The writer's position seemed _______ to explain the shift in viewpoint for that question. as it is close to demanding.",
     "synonyms": [
-      "demanding",
-      "difficult",
-      "taxing",
-      "wearing"
+      "burdensome",
+      "difficult"
     ],
     "antonyms": [
-      "non onerous"
+      "easy",
+      "light"
     ],
     "examTags": [
       "GRE"
@@ -428,14 +407,12 @@
     "definition": "An area of darkness; a place or region with no light.",
     "example": "To support the argument, the author had to _______ before evaluating the counterpoint for a stronger interpretation. to explain the idea of an area of darkness; a place or region.",
     "synonyms": [
-      "blur",
-      "cloud"
+      "cloudy",
+      "unclear"
     ],
     "antonyms": [
-      "bright",
-      "brilliant",
       "clear",
-      "obvious"
+      "transparent"
     ],
     "examTags": [
       "GRE"

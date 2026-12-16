@@ -9,10 +9,11 @@
     "example": "The ministry planned to _______ before implementing the reform under the new policy. to explain the idea of forgetfulness; cessation of remembrance of wrong; oblivion.",
     "synonyms": [
       "pardon",
-      "free pardon"
+      "forgiveness"
     ],
     "antonyms": [
-      "not amnesty"
+      "punishment",
+      "penalty"
     ],
     "examTags": [
       "BCS"
@@ -28,13 +29,10 @@
     "definition": "The act of assessing or an amount (of tax, levy or duty etc) assessed.",
     "example": "In BCS preparation, _______ is used to explain policy decisions in exam answers. with focus on the act of assessing or an amount (of.",
     "synonyms": [
-      "judgment",
-      "appraisal",
-      "judgement"
+      "evaluation",
+      "review"
     ],
-    "antonyms": [
-      "non assessment"
-    ],
+    "antonyms": [],
     "examTags": [
       "BCS"
     ],
@@ -49,13 +47,12 @@
     "definition": "Permission.",
     "example": "In BCS preparation, _______ supports arguments about public administration in public sector contexts. to explain the idea of permission.",
     "synonyms": [
-      "authority",
-      "mandate",
-      "empowerment",
-      "authorisation"
+      "permission",
+      "approval"
     ],
     "antonyms": [
-      "non authorization"
+      "denial",
+      "ban"
     ],
     "examTags": [
       "BCS"
@@ -71,10 +68,12 @@
     "definition": "One who benefits or receives an advantage.",
     "example": "The report recommended a _______ to improve administrative outcomes during reform efforts. to explain the idea of one who benefits or receives an advantage.",
     "synonyms": [
-      "donee"
+      "recipient",
+      "heir"
     ],
     "antonyms": [
-      "non beneficiary"
+      "donor",
+      "giver"
     ],
     "examTags": [
       "BCS"
@@ -90,10 +89,11 @@
     "definition": "The ability to hold, receive or absorb",
     "example": "The report recommended a _______ to ensure transparent implementation across agencies. with focus on the ability to hold, receive or absorb.",
     "synonyms": [
-      "throughput"
+      "ability",
+      "volume"
     ],
     "antonyms": [
-      "incapacity"
+      "inability"
     ],
     "examTags": [
       "BCS"
@@ -109,14 +109,10 @@
     "definition": "The act of deputing, or of appointing or commissioning a deputy or representative; office of a deputy or delegate; vicegerency.",
     "example": "In BCS preparation, _______ supports arguments about public administration in public sector contexts. to explain the idea of the act of deputing, or of appointing or.",
     "synonyms": [
-      "commission",
-      "mission",
-      "delegacy",
-      "delegation"
+      "delegation",
+      "assignment"
     ],
-    "antonyms": [
-      "non deputation"
-    ],
+    "antonyms": [],
     "examTags": [
       "BCS"
     ],
@@ -131,10 +127,12 @@
     "definition": "The process of removing constraints, especially government-imposed economic regulation.",
     "example": "During the viva discussion, _______ helps connect reform with practice for policy evaluation. as it is close to deregulating.",
     "synonyms": [
-      "deregulating"
+      "relaxation",
+      "liberalization"
     ],
     "antonyms": [
-      "non deregulation"
+      "regulation",
+      "control"
     ],
     "examTags": [
       "BCS"
@@ -150,13 +148,12 @@
     "definition": "The act, instance, or process of disbursing.",
     "example": "During the viva discussion, _______ helps connect reform with practice for policy evaluation. as it is close to outlay.",
     "synonyms": [
-      "outlay",
-      "expense",
-      "disbursal",
-      "spending"
+      "payment",
+      "payout"
     ],
     "antonyms": [
-      "non disbursement"
+      "collection",
+      "receipt"
     ],
     "examTags": [
       "BCS"
@@ -172,11 +169,12 @@
     "definition": "Available at one's discretion; able to be used as one chooses; left to or regulated by one's own discretion or judgment.",
     "example": "The district plan required a _______ to improve administrative outcomes during reform efforts. to explain the idea of available at one's discretion; able to be used.",
     "synonyms": [
-      "elective",
-      "optional"
+      "optional",
+      "elective"
     ],
     "antonyms": [
-      "non discretionary"
+      "mandatory",
+      "required"
     ],
     "examTags": [
       "BCS"
@@ -192,12 +190,9 @@
     "definition": "Relating to or composed of electors.",
     "example": "The guideline followed a _______ for stronger institutional control in the public sector. as it is close to elected.",
     "synonyms": [
-      "elected",
-      "elective"
+      "voting"
     ],
-    "antonyms": [
-      "non electoral"
-    ],
+    "antonyms": [],
     "examTags": [
       "BCS"
     ],
@@ -213,12 +208,11 @@
     "example": "For administrative analysis, _______ clarifies institutional responsibilities for conceptual clarity. where a similar notion is inquiry.",
     "synonyms": [
       "inquiry",
-      "question",
-      "research",
-      "query"
+      "investigation"
     ],
     "antonyms": [
-      "answer"
+      "answer",
+      "reply"
     ],
     "examTags": [
       "BCS"
@@ -234,10 +228,12 @@
     "definition": "A law-enforcement official of the FBI; a federal agent.",
     "example": "The guideline followed a _______ for stronger institutional control in the public sector. as it is close to fed.",
     "synonyms": [
-      "fed"
+      "national",
+      "central"
     ],
     "antonyms": [
-      "unitary"
+      "local",
+      "state"
     ],
     "examTags": [
       "BCS"
@@ -253,13 +249,10 @@
     "definition": "To make and administer the public policy and affairs of; to exercise sovereign authority in.",
     "example": "In the policy memo, officers agreed to _______ to improve service delivery in public offices. with focus on to make and administer the public policy and.",
     "synonyms": [
-      "dominant",
-      "governance",
-      "government"
+      "ruling",
+      "leading"
     ],
-    "antonyms": [
-      "not governing"
-    ],
+    "antonyms": [],
     "examTags": [
       "BCS"
     ],
@@ -274,11 +267,12 @@
     "definition": "Something which causes grief.",
     "example": "For administrative analysis, _______ helps connect reform with practice for policy evaluation. as it is close to score.",
     "synonyms": [
-      "score",
-      "grudge"
+      "complaint",
+      "protest"
     ],
     "antonyms": [
-      "non grievance"
+      "praise",
+      "satisfaction"
     ],
     "examTags": [
       "BCS"
@@ -294,12 +288,12 @@
     "definition": "A legal document giving official permission to do something; a permit.",
     "example": "The committee decided to _______ to address field-level challenges for effective governance. where a similar notion is certify.",
     "synonyms": [
-      "certify",
-      "license"
+      "permit",
+      "authorize"
     ],
     "antonyms": [
-      "decertify",
-      "derecognize"
+      "ban",
+      "forbid"
     ],
     "examTags": [
       "BCS"
@@ -315,13 +309,11 @@
     "definition": "An official or authoritative command; an order or injunction; a commission; a judicial precept.",
     "example": "For better administration, the department would _______ to address field-level challenges for effective governance. where a similar notion is territory.",
     "synonyms": [
-      "territory",
-      "authorization",
-      "territorial dominion",
-      "colony"
+      "order",
+      "command"
     ],
     "antonyms": [
-      "not mandate"
+      "request"
     ],
     "examTags": [
       "BCS"
@@ -337,12 +329,11 @@
     "definition": "To watch over; to guard.",
     "example": "For better administration, the department would _______ to address field-level challenges for effective governance. where a similar notion is oversee.",
     "synonyms": [
-      "oversee",
-      "supervise",
-      "track"
+      "watching",
+      "tracking"
     ],
     "antonyms": [
-      "not monitoring"
+      "ignoring"
     ],
     "examTags": [
       "BCS"
@@ -358,14 +349,10 @@
     "definition": "A proportional part or share; the share or proportion assigned to each in a division.",
     "example": "During the viva discussion, _______ clarifies institutional responsibilities for conceptual clarity. where a similar notion is allocation.",
     "synonyms": [
-      "allocation",
-      "allotment",
-      "apportionment",
-      "quotum"
+      "share",
+      "limit"
     ],
-    "antonyms": [
-      "non quota"
-    ],
+    "antonyms": [],
     "examTags": [
       "BCS"
     ],
@@ -380,10 +367,12 @@
     "definition": "The act or process of ratifying, or the state of being ratified.",
     "example": "For administrative analysis, _______ clarifies institutional responsibilities for conceptual clarity. where a similar notion is confirmation.",
     "synonyms": [
+      "approval",
       "confirmation"
     ],
     "antonyms": [
-      "non ratification"
+      "rejection",
+      "veto"
     ],
     "examTags": [
       "BCS"
@@ -399,13 +388,12 @@
     "definition": "Intense study of someone or something.",
     "example": "The ministry planned to _______ before implementing the reform under the new policy. to explain the idea of intense study of someone or something.",
     "synonyms": [
-      "examination",
-      "exploration",
-      "going-over",
-      "inquiry"
+      "inspection",
+      "review"
     ],
     "antonyms": [
-      "not scrutiny"
+      "neglect",
+      "glance"
     ],
     "examTags": [
       "BCS"

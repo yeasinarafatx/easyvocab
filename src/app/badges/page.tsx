@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useEffect, useMemo, useState } from "react";
+import { syncProgressWithCloud } from "@/lib/progressSync";
 import { supabase } from "@/lib/supabase";
 
 type StageKey = "beginner" | "intermediate" | "advanced" | "exam" | "spoken";
@@ -67,6 +68,9 @@ export default function BadgesPage() {
         router.replace("/login");
         return;
       }
+
+      await syncProgressWithCloud();
+      if (!mounted) return;
 
       if (typeof window !== "undefined") {
         const counts: Record<StageKey, number> = {

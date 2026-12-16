@@ -6,6 +6,8 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import PremiumLockedNotice from "@/components/PremiumLockedNotice";
 import { fetchPremiumSnapshot, requiresPremium } from "@/lib/premium";
 import { useWordData } from "@/lib/useWordData";
+import { playBanglaMeaning, stopBanglaAudio } from "@/lib/banglaAudio";
+import { saveLevelProgress } from "@/lib/progressSync";
 import { playSound } from "@/lib/sounds";
 import CustomKeyboard from "@/components/CustomKeyboard";
 
@@ -152,6 +154,7 @@ export default function LearnLevelPage() {
 
   const speakWord = () => {
     if (typeof window === "undefined" || !("speechSynthesis" in window) || isCompleted || !activeWord) return;
+    stopBanglaAudio();
     window.speechSynthesis.cancel();
     const utterance = new SpeechSynthesisUtterance(activeWord.word);
     utterance.lang = "en-US";
@@ -168,6 +171,36 @@ export default function LearnLevelPage() {
     };
     window.speechSynthesis.speak(utterance);
     // Immediately refocus to prevent keyboard dismissal
+    if (inputRef.current) {
+      inputRef.current.focus();
+    }
+  };
+
+  const speakTerm = (term: string) => {
+    if (typeof window === "undefined" || !("speechSynthesis" in window) || !term.trim()) return;
+    stopBanglaAudio();
+    window.speechSynthesis.cancel();
+    const utterance = new SpeechSynthesisUtterance(term);
+    utterance.lang = "en-US";
+    utterance.rate = speechRate;
+    if (selectedVoiceURI) {
+      const matchedVoice = window.speechSynthesis.getVoices().find((v) => v.voiceURI === selectedVoiceURI);
+      if (matchedVoice) utterance.voice = matchedVoice;
+    }
+    window.speechSynthesis.speak(utterance);
+    if (inputRef.current) {
+      inputRef.current.focus();
+    }
+  };
+
+  const speakBangla = () => {
+    if (isCompleted || !activeWord) return;
+    playBanglaMeaning({
+      stage,
+      file,
+      index: currentIndex % Math.max(words.length, 1),
+      text: activeWord.bangla,
+    });
     if (inputRef.current) {
       inputRef.current.focus();
     }
@@ -241,6 +274,7 @@ export default function LearnLevelPage() {
         const now = new Date().getTime();
         window.localStorage.setItem(`study_timestamp_${levelId}`, now.toString());
         window.localStorage.setItem(`completed_${levelId}`, "true");
+        void saveLevelProgress(levelId, { completed: true, studiedAtMs: now });
         
         // Track exam attempt as correct
         const attemptKey = `exam_attempt_${Date.now()}`;
@@ -254,6 +288,7 @@ export default function LearnLevelPage() {
       // Track for regular practice mode
       const now = new Date().getTime();
       window.localStorage.setItem(`study_timestamp_${levelId}`, now.toString());
+      void saveLevelProgress(levelId, { studiedAtMs: now });
       setTypedValue("");
       setCurrentIndex(nextIndex);
     } else {
@@ -495,11 +530,19 @@ export default function LearnLevelPage() {
                       {!examMode && <span className="text-sm text-slate-300">{activeWord.phonetic}</span>}
                     </div>
                   </div>
-                  <div className="flex flex-col items-center gap-1">
-                    <button type="button" onClick={speakWord} className="inline-flex h-12 w-12 items-center justify-center rounded-xl border border-white/25 bg-white/15 transition-all duration-200 hover:bg-white/20 active:scale-95 active:bg-white/25 cursor-pointer sm:hover:scale-105 sm:active:scale-95 touch-feedback" aria-label="Play pronunciation">
-                      <img src="/icons/premium/megaphone-front-premium.svg" alt="Pronunciation" className="h-6 w-6" />
-                    </button>
-                    <p className="text-xs font-semibold text-white">শুনুন</p>
+                  <div className="flex items-start gap-2.5">
+                    <div className="flex flex-col items-center gap-1">
+                      <button type="button" onClick={speakWord} className="inline-flex h-12 w-12 items-center justify-center rounded-xl border border-white/25 bg-white/15 transition-all duration-200 hover:bg-white/20 active:scale-95 active:bg-white/25 cursor-pointer sm:hover:scale-105 sm:active:scale-95 touch-feedback" aria-label="Play English pronunciation">
+                        <img src="/icons/premium/megaphone-front-premium.svg" alt="English" className="h-6 w-6" />
+                      </button>
+                      <p className="text-xs font-semibold text-white">EN শুনুন</p>
+                    </div>
+                    <div className="flex flex-col items-center gap-1">
+                      <button type="button" onClick={speakBangla} className="inline-flex h-12 w-12 items-center justify-center rounded-xl border border-emerald-300/35 bg-emerald-400/15 transition-all duration-200 hover:bg-emerald-400/25 active:scale-95 cursor-pointer sm:hover:scale-105 sm:active:scale-95 touch-feedback" aria-label="Play Bangla meaning">
+                        <img src="/icons/premium/megaphone-front-premium.svg" alt="Bangla" className="h-6 w-6" />
+                      </button>
+                      <p className="text-xs font-semibold text-emerald-300">বাংলা</p>
+                    </div>
                   </div>
                 </div>
                 <p className="mt-4 text-3xl font-extrabold text-emerald-300">{activeWord.bangla}</p>
@@ -514,6 +557,49 @@ export default function LearnLevelPage() {
                     })()
                   }
                 </p>
+                {stage !== "spoken" &&
+                !examMode &&
+                ((activeWord.synonyms && activeWord.synonyms.length > 0) ||
+                  (activeWord.antonyms && activeWord.antonyms.length > 0)) ? (
+                  <div className="mt-4 flex flex-col gap-2 border-t border-white/10 pt-3 sm:flex-row sm:flex-wrap sm:items-center sm:gap-x-5 sm:gap-y-2">
+                    {activeWord.synonyms && activeWord.synonyms.length > 0 ? (
+                      <div className="flex flex-wrap items-center gap-2">
+                        <span className="text-xs font-extrabold uppercase tracking-wider text-amber-300">
+                          Synonym:
+                        </span>
+                        {activeWord.synonyms.map((syn) => (
+                          <button
+                            key={syn}
+                            type="button"
+                            onClick={() => speakTerm(syn)}
+                            className="rounded-full border border-amber-300/60 bg-amber-400/20 px-3 py-1 text-sm font-bold text-amber-100 shadow-sm transition hover:bg-amber-400/30 active:scale-95 cursor-pointer"
+                            title="উচ্চারণ শুনুন"
+                          >
+                            {syn}
+                          </button>
+                        ))}
+                      </div>
+                    ) : null}
+                    {activeWord.antonyms && activeWord.antonyms.length > 0 ? (
+                      <div className="flex flex-wrap items-center gap-2">
+                        <span className="text-xs font-extrabold uppercase tracking-wider text-rose-300">
+                          Antonym:
+                        </span>
+                        {activeWord.antonyms.map((ant) => (
+                          <button
+                            key={ant}
+                            type="button"
+                            onClick={() => speakTerm(ant)}
+                            className="rounded-full border border-rose-400/65 bg-rose-500/25 px-3 py-1 text-sm font-bold text-rose-100 shadow-sm transition hover:bg-rose-500/35 active:scale-95 cursor-pointer"
+                            title="উচ্চারণ শুনুন"
+                          >
+                            {ant}
+                          </button>
+                        ))}
+                      </div>
+                    ) : null}
+                  </div>
+                ) : null}
               </div>
 
               <div className="mt-4 rounded-2xl border border-cyan-200/20 bg-gradient-to-br from-cyan-300/10 to-[#323744]/92 p-4 shadow-lg shadow-black/20 sm:mt-6 sm:p-6">

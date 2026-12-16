@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
 import { useRouter } from "next/navigation";
+import { syncProgressWithCloud } from "@/lib/progressSync";
 import { supabase } from "@/lib/supabase";
 import { trackMetaEvent } from "@/lib/metaPixel";
 
@@ -158,35 +159,60 @@ export default function DashboardPage() {
 
   useEffect(() => {
     if (!authChecked || typeof window === "undefined") return;
+    let active = true;
 
-    // Calculate Last Studied Time
-    let latestTimestamp = 0;
-    for (let i = 0; i < window.localStorage.length; i++) {
-      const key = window.localStorage.key(i);
-      if (key?.startsWith("study_timestamp_")) {
-        const ts = parseInt(window.localStorage.getItem(key) || "0", 10);
-        if (ts > latestTimestamp) latestTimestamp = ts;
+    const refreshFromLocal = () => {
+      // Calculate Last Studied Time
+      let latestTimestamp = 0;
+      for (let i = 0; i < window.localStorage.length; i++) {
+        const key = window.localStorage.key(i);
+        if (key?.startsWith("study_timestamp_")) {
+          const ts = parseInt(window.localStorage.getItem(key) || "0", 10);
+          if (ts > latestTimestamp) latestTimestamp = ts;
+        }
       }
-    }
 
-    if (latestTimestamp > 0) {
-      const lastDate = new Date(latestTimestamp);
-      const now = new Date();
-      const diffMs = now.getTime() - lastDate.getTime();
-      const diffMins = Math.floor(diffMs / 60000);
-      const diffHours = Math.floor(diffMs / 3600000);
-      const diffDays = Math.floor(diffMs / 86400000);
+      if (latestTimestamp > 0) {
+        const lastDate = new Date(latestTimestamp);
+        const now = new Date();
+        const diffMs = now.getTime() - lastDate.getTime();
+        const diffMins = Math.floor(diffMs / 60000);
+        const diffHours = Math.floor(diffMs / 3600000);
+        const diffDays = Math.floor(diffMs / 86400000);
 
-      let timeStr = "";
-      if (diffMins < 1) timeStr = "Just now";
-      else if (diffMins < 60) timeStr = `${diffMins}m ago`;
-      else if (diffHours < 24) timeStr = `${diffHours}h ago`;
-      else if (diffDays === 1) timeStr = "Yesterday";
-      else if (diffDays < 7) timeStr = `${diffDays}d ago`;
-      else timeStr = lastDate.toLocaleDateString("en-US", { month: "short", day: "numeric" });
+        let timeStr = "";
+        if (diffMins < 1) timeStr = "Just now";
+        else if (diffMins < 60) timeStr = `${diffMins}m ago`;
+        else if (diffHours < 24) timeStr = `${diffHours}h ago`;
+        else if (diffDays === 1) timeStr = "Yesterday";
+        else if (diffDays < 7) timeStr = `${diffDays}d ago`;
+        else timeStr = lastDate.toLocaleDateString("en-US", { month: "short", day: "numeric" });
 
-      setLastStudiedTime(timeStr);
-    }
+        setLastStudiedTime(timeStr);
+      }
+
+      const counts: Record<StageName, number> = { Beginner: 0, Intermediate: 0, Advanced: 0, Exam: 0, Spoken: 0 };
+      stages.forEach((stage) => {
+        for (let i = 1; i <= stage.totalLevels; i++) {
+          const levelId = `${stage.name.toLowerCase()}-${i}`;
+          if (window.localStorage.getItem(`completed_${levelId}`) === "true") {
+            counts[stage.name]++;
+          }
+        }
+      });
+      setCompletedCount(counts);
+    };
+
+    refreshFromLocal();
+    void syncProgressWithCloud().then((updated) => {
+      if (active && updated) {
+        refreshFromLocal();
+      }
+    });
+
+    return () => {
+      active = false;
+    };
   }, [authChecked]);
 
   const handleLogout = async () => {
@@ -197,7 +223,7 @@ export default function DashboardPage() {
     router.replace("/");
   };
 
-  const [completedCount] = useState<Record<StageName, number>>(() => {
+  const [completedCount, setCompletedCount] = useState<Record<StageName, number>>(() => {
     if (typeof window === "undefined") {
       return { Beginner: 0, Intermediate: 0, Advanced: 0, Exam: 0, Spoken: 0 };
     }
@@ -324,6 +350,18 @@ export default function DashboardPage() {
                         className="inline-flex rounded-lg border border-emerald-300/35 bg-emerald-300/12 px-4 py-2 text-sm font-semibold text-emerald-100 transition hover:bg-emerald-300/20"
                       >
                         Referral Monitor
+                      </Link>
+                      <Link
+                        href="/admin/landing"
+                        className="inline-flex rounded-lg border border-cyan-300/35 bg-cyan-300/12 px-4 py-2 text-sm font-semibold text-cyan-100 transition hover:bg-cyan-300/20"
+                      >
+                        Landing CMS
+                      </Link>
+                      <Link
+                        href="/admin/resources"
+                        className="inline-flex rounded-lg border border-violet-300/35 bg-violet-300/12 px-4 py-2 text-sm font-semibold text-violet-100 transition hover:bg-violet-300/20"
+                      >
+                        Resources
                       </Link>
                     </>
                   ) : null}

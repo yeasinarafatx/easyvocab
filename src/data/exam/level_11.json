@@ -8,10 +8,12 @@
     "definition": "Addition or incorporation of something, or territories that have been annexed.",
     "example": "For administrative analysis, _______ clarifies institutional responsibilities for conceptual clarity. where a similar notion is annexion.",
     "synonyms": [
-      "annexion"
+      "takeover",
+      "addition"
     ],
     "antonyms": [
-      "separation"
+      "separation",
+      "release"
     ],
     "examTags": [
       "BCS"
@@ -27,13 +29,11 @@
     "definition": "The power to enforce rules or give orders.",
     "example": "During the viva discussion, _______ helps connect reform with practice for policy evaluation. as it is close to sanction.",
     "synonyms": [
-      "sanction",
-      "dominance",
-      "agency",
-      "confidence"
+      "power",
+      "control"
     ],
     "antonyms": [
-      "non authority"
+      "weakness"
     ],
     "examTags": [
       "BCS"
@@ -49,13 +49,10 @@
     "definition": "A storage closet either separate from, or built into, a wall.",
     "example": "For administrative analysis, _______ helps connect reform with practice for policy evaluation. as it is close to console.",
     "synonyms": [
-      "console",
-      "locker",
-      "storage locker"
+      "cupboard",
+      "council"
     ],
-    "antonyms": [
-      "non cabinet"
-    ],
+    "antonyms": [],
     "examTags": [
       "BCS"
     ],
@@ -70,14 +67,10 @@
     "definition": "The condition of becoming a candidate.",
     "example": "During the viva discussion, _______ clarifies institutional responsibilities for conceptual clarity. where a similar notion is campaigning.",
     "synonyms": [
-      "campaigning",
       "candidacy",
-      "electioneering",
-      "political campaign"
+      "nomination"
     ],
-    "antonyms": [
-      "non candidature"
-    ],
+    "antonyms": [],
     "examTags": [
       "BCS"
     ],
@@ -92,13 +85,10 @@
     "definition": "The status of being a citizen, in its various senses.",
     "example": "During the viva discussion, _______ clarifies institutional responsibilities for conceptual clarity. where a similar notion is citizenhood.",
     "synonyms": [
-      "citizenhood",
-      "freedom of the city",
-      "freemanship"
+      "nationality",
+      "membership"
     ],
-    "antonyms": [
-      "non citizenship"
-    ],
+    "antonyms": [],
     "examTags": [
       "BCS"
     ],
@@ -113,16 +103,11 @@
     "definition": "Having to do with people and government office as opposed to the military or religion.",
     "example": "The district plan required a _______ to ensure transparent implementation across agencies. with focus on having to do with people and government office.",
     "synonyms": [
-      "civilized",
-      "civilian",
       "civic",
-      "polite"
+      "public"
     ],
     "antonyms": [
-      "anti-civil",
-      "impolite",
-      "inconsiderate",
-      "noncivil"
+      "military"
     ],
     "examTags": [
       "BCS"
@@ -138,14 +123,12 @@
     "definition": "A temporary group or union of organizations, usually formed for a particular advantage.",
     "example": "In BCS preparation, _______ is used to explain policy decisions in exam answers. with focus on a temporary group or union of organizations, usually.",
     "synonyms": [
-      "alignment",
-      "fusion",
-      "alinement",
-      "alliance"
+      "alliance",
+      "union"
     ],
     "antonyms": [
-      "nonalignment",
-      "nonalinement"
+      "division",
+      "split"
     ],
     "examTags": [
       "BCS"
@@ -161,11 +144,12 @@
     "definition": "A sending or mission (to do or accomplish something).",
     "example": "The ministry planned to _______ before implementing the reform under the new policy. to explain the idea of a sending or mission (to do or accomplish.",
     "synonyms": [
-      "committee",
-      "government body"
+      "authorize",
+      "assign"
     ],
     "antonyms": [
-      "omission"
+      "dismiss",
+      "cancel"
     ],
     "examTags": [
       "BCS"
@@ -181,12 +165,10 @@
     "definition": "A body of one or more persons convened for the accomplishment of some specific purpose, typically with formal protocols.",
     "example": "For administrative analysis, _______ clarifies institutional responsibilities for conceptual clarity. where a similar notion is commission.",
     "synonyms": [
-      "commission",
-      "citizens committee"
+      "panel",
+      "board"
     ],
-    "antonyms": [
-      "non committee"
-    ],
+    "antonyms": [],
     "examTags": [
       "BCS"
     ],
@@ -201,12 +183,10 @@
     "definition": "The act, or process of setting something up, or establishing something; the composition or structure of such a thing; its makeup.",
     "example": "During the viva discussion, _______ helps connect reform with practice for policy evaluation. as it is close to configuration.",
     "synonyms": [
-      "configuration",
-      "form"
+      "charter",
+      "basic law"
     ],
-    "antonyms": [
-      "non constitution"
-    ],
+    "antonyms": [],
     "examTags": [
       "BCS"
     ],
@@ -221,14 +201,12 @@
     "definition": "The act of corrupting or of impairing integrity, virtue, or moral principle; the state of being corrupted or debased; loss of purity or integrity",
     "example": "In BCS preparation, _______ supports arguments about public administration in public sector contexts. to explain the idea of the act of corrupting or of impairing integrity,.",
     "synonyms": [
-      "destroying",
-      "ruining",
-      "spoiling",
-      "deterioration"
+      "dishonesty",
+      "bribery"
     ],
     "antonyms": [
-      "incorruption",
-      "incorruptness"
+      "honesty",
+      "integrity"
     ],
     "examTags": [
       "BCS"
@@ -244,14 +222,10 @@
     "definition": "An act of delegating.",
     "example": "In governance-focused writing, _______ supports arguments about public administration in public sector contexts. to explain the idea of an act of delegating.",
     "synonyms": [
-      "commission",
-      "mission",
-      "delegacy",
-      "deputation"
+      "group",
+      "team"
     ],
-    "antonyms": [
-      "non delegation"
-    ],
+    "antonyms": [],
     "examTags": [
       "BCS"
     ],
@@ -266,11 +240,12 @@
     "definition": "Rule by the people, especially as a form of government; either directly or through elected representatives (representative democracy).",
     "example": "During the viva discussion, _______ helps connect reform with practice for policy evaluation. as it is close to democratism.",
     "synonyms": [
-      "democratism"
+      "self-rule",
+      "republic"
     ],
     "antonyms": [
-      "autarchy",
-      "autocracy"
+      "dictatorship",
+      "tyranny"
     ],
     "examTags": [
       "BCS"
@@ -287,12 +262,11 @@
     "example": "In governance-focused writing, _______ is used to explain policy decisions in exam answers. with focus on the process of developing; growth, directed change.",
     "synonyms": [
       "growth",
-      "exploitation",
-      "evolution",
-      "developing"
+      "progress"
     ],
     "antonyms": [
-      "nondevelopment"
+      "decline",
+      "stagnation"
     ],
     "examTags": [
       "BCS"
@@ -308,11 +282,10 @@
     "definition": "A process of choosing a leader, members of parliament, councillors or other representatives by popular vote.",
     "example": "In governance-focused writing, _______ is used to explain policy decisions in exam answers. with focus on a process of choosing a leader, members of.",
     "synonyms": [
-      "chosenness"
+      "vote",
+      "poll"
     ],
-    "antonyms": [
-      "non election"
-    ],
+    "antonyms": [],
     "examTags": [
       "BCS"
     ],
@@ -327,11 +300,10 @@
     "definition": "The right to have something, whether actual or perceived.",
     "example": "In governance-focused writing, _______ is used to explain policy decisions in exam answers. with focus on the right to have something, whether actual or.",
     "synonyms": [
-      "related to entitlement"
+      "right",
+      "claim"
     ],
-    "antonyms": [
-      "non entitlement"
-    ],
+    "antonyms": [],
     "examTags": [
       "BCS"
     ],
@@ -346,11 +318,11 @@
     "definition": "Act of joining together into a single political entity.",
     "example": "The report recommended a _______ to improve administrative outcomes during reform efforts. to explain the idea of act of joining together into a single political.",
     "synonyms": [
-      "confederacy",
-      "confederation"
+      "union",
+      "alliance"
     ],
     "antonyms": [
-      "non federation"
+      "separation"
     ],
     "examTags": [
       "BCS"
@@ -366,11 +338,10 @@
     "definition": "A custom or practice of a society or community.",
     "example": "For administrative analysis, _______ helps connect reform with practice for policy evaluation. as it is close to establishment.",
     "synonyms": [
+      "organization",
       "establishment"
     ],
-    "antonyms": [
-      "non institution"
-    ],
+    "antonyms": [],
     "examTags": [
       "BCS"
     ],
@@ -385,13 +356,12 @@
     "definition": "A person who lives near a given place.",
     "example": "The district plan required a _______ to ensure transparent implementation across agencies. with focus on a person who lives near a given place.",
     "synonyms": [
-      "stopper",
-      "topical"
+      "regional",
+      "nearby"
     ],
     "antonyms": [
-      "express",
-      "fast",
-      "global"
+      "global",
+      "national"
     ],
     "examTags": [
       "BCS"
@@ -407,11 +377,10 @@
     "definition": "Government department, at the administrative level normally headed by a minister (or equivalent rank, e.g. secretary of state), who holds it as portfolio, especially in a constitutional monarchy, but also as a polity",
     "example": "For administrative analysis, _______ clarifies institutional responsibilities for conceptual clarity. where a similar notion is related to ministry.",
     "synonyms": [
-      "related to ministry"
+      "department",
+      "office"
     ],
-    "antonyms": [
-      "non ministry"
-    ],
+    "antonyms": [],
     "examTags": [
       "BCS"
     ],

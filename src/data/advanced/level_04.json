@@ -4,139 +4,273 @@
     "pos": "noun",
     "phonetic": "/durability/",
     "bangla": "টেকসইতা",
-    "example": "In the academic discussion, _______ played a central role in the final argument."
+    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "synonyms": [
+      "strength",
+      "sturdiness"
+    ],
+    "antonyms": [
+      "fragility",
+      "weakness"
+    ]
   },
   {
     "word": "dynamism",
     "pos": "noun",
     "phonetic": "/dynamism/",
     "bangla": "গতিশীলতা",
-    "example": "In the academic discussion, _______ played a central role in the final argument."
+    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "synonyms": [
+      "energy",
+      "vitality"
+    ],
+    "antonyms": [
+      "stagnation",
+      "passivity"
+    ]
   },
   {
     "word": "econometrics",
     "pos": "noun",
     "phonetic": "/econometrics/",
     "bangla": "অর্থমিতি",
-    "example": "In the academic discussion, _______ played a central role in the final argument."
+    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "synonyms": [
+      "economic statistics",
+      "economic modeling"
+    ],
+    "antonyms": []
   },
   {
     "word": "elasticity",
     "pos": "noun",
     "phonetic": "/elasticity/",
     "bangla": "স্থিতিস্থাপকতা",
-    "example": "In the academic discussion, _______ played a central role in the final argument."
+    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "synonyms": [
+      "flexibility",
+      "stretchiness"
+    ],
+    "antonyms": [
+      "rigidity",
+      "stiffness"
+    ]
   },
   {
     "word": "electrification",
     "pos": "noun",
     "phonetic": "/electrification/",
     "bangla": "বিদ্যুতায়ন",
-    "example": "In the academic discussion, _______ played a central role in the final argument."
+    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "synonyms": [
+      "power supply",
+      "wiring"
+    ],
+    "antonyms": []
   },
   {
     "word": "emancipation",
     "pos": "noun",
     "phonetic": "/emancipation/",
     "bangla": "মুক্তি",
-    "example": "In the academic discussion, _______ played a central role in the final argument."
+    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "synonyms": [
+      "liberation",
+      "freedom"
+    ],
+    "antonyms": [
+      "enslavement",
+      "oppression"
+    ]
   },
   {
     "word": "embodiment",
     "pos": "noun",
     "phonetic": "/embodiment/",
     "bangla": "মূর্তকরণ",
-    "example": "In the academic discussion, _______ played a central role in the final argument."
+    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "synonyms": [
+      "symbol",
+      "representation"
+    ],
+    "antonyms": []
   },
   {
     "word": "emulation",
     "pos": "noun",
     "phonetic": "/emulation/",
     "bangla": "অনুকরণ",
-    "example": "In the academic discussion, _______ played a central role in the final argument."
+    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "synonyms": [
+      "imitation",
+      "copying"
+    ],
+    "antonyms": [
+      "originality"
+    ]
   },
   {
     "word": "encapsulation",
     "pos": "noun",
     "phonetic": "/encapsulation/",
     "bangla": "encapsulation",
-    "example": "In the academic discussion, _______ played a central role in the final argument."
+    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "synonyms": [
+      "enclosure",
+      "summary"
+    ],
+    "antonyms": [
+      "exposure"
+    ]
   },
   {
     "word": "endogeneity",
     "pos": "noun",
     "phonetic": "/endogeneity/",
     "bangla": "অন্তঃসত্ত্বা",
-    "example": "In the academic discussion, _______ played a central role in the final argument."
+    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "synonyms": [
+      "internal origin",
+      "inner cause"
+    ],
+    "antonyms": [
+      "exogeneity"
+    ]
   },
   {
     "word": "engineering",
     "pos": "noun",
     "phonetic": "/engineering/",
     "bangla": "প্রকৌশল",
-    "example": "In the academic discussion, _______ played a central role in the final argument."
+    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "synonyms": [
+      "design",
+      "construction"
+    ],
+    "antonyms": []
   },
   {
     "word": "enlightenment",
     "pos": "noun",
     "phonetic": "/enlightenment/",
     "bangla": "জ্ঞানার্জন",
-    "example": "In the academic discussion, _______ played a central role in the final argument."
+    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "synonyms": [
+      "awareness",
+      "wisdom"
+    ],
+    "antonyms": [
+      "ignorance",
+      "confusion"
+    ]
   },
   {
     "word": "epistemology",
     "pos": "noun",
     "phonetic": "/epistemology/",
     "bangla": "জ্ঞানতত্ত্ব",
-    "example": "In the academic discussion, _______ played a central role in the final argument."
+    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "synonyms": [
+      "knowledge theory"
+    ],
+    "antonyms": []
   },
   {
     "word": "equivalence",
     "pos": "noun",
     "phonetic": "/equivalence/",
     "bangla": "সমতুল্যতা",
-    "example": "In the academic discussion, _______ played a central role in the final argument."
+    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "synonyms": [
+      "equality",
+      "sameness"
+    ],
+    "antonyms": [
+      "difference",
+      "inequality"
+    ]
   },
   {
     "word": "essentialism",
     "pos": "noun",
     "phonetic": "/essentialism/",
     "bangla": "অপরিহার্যতা",
-    "example": "In the academic discussion, _______ played a central role in the final argument."
+    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "synonyms": [
+      "core belief",
+      "purism"
+    ],
+    "antonyms": [
+      "relativism"
+    ]
   },
   {
     "word": "ethics",
     "pos": "noun",
     "phonetic": "/ethics/",
     "bangla": "নীতিশাস্ত্র",
-    "example": "In the academic discussion, _______ played a central role in the final argument."
+    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "synonyms": [
+      "morals",
+      "principles"
+    ],
+    "antonyms": [
+      "immorality",
+      "corruption"
+    ]
   },
   {
     "word": "ethnography",
     "pos": "noun",
     "phonetic": "/ethnography/",
     "bangla": "নৃবিবরণ",
-    "example": "In the academic discussion, _______ played a central role in the final argument."
+    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "synonyms": [
+      "cultural study",
+      "fieldwork"
+    ],
+    "antonyms": []
   },
   {
     "word": "exacerbation",
     "pos": "noun",
     "phonetic": "/exacerbation/",
     "bangla": "exacerbation",
-    "example": "In the academic discussion, _______ played a central role in the final argument."
+    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "synonyms": [
+      "worsening",
+      "aggravation"
+    ],
+    "antonyms": [
+      "improvement",
+      "relief"
+    ]
   },
   {
     "word": "exemplification",
     "pos": "noun",
     "phonetic": "/exemplification/",
     "bangla": "উদাহরণ",
-    "example": "In the academic discussion, _______ played a central role in the final argument."
+    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "synonyms": [
+      "illustration",
+      "example"
+    ],
+    "antonyms": []
   },
   {
     "word": "expansion",
     "pos": "noun",
     "phonetic": "/expansion/",
     "bangla": "সম্প্রসারণ",
-    "example": "In the academic discussion, _______ played a central role in the final argument."
+    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "synonyms": [
+      "growth",
+      "enlargement"
+    ],
+    "antonyms": [
+      "contraction",
+      "reduction"
+    ]
   }
 ]

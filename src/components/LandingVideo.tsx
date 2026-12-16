@@ -1,22 +1,33 @@
 "use client";
 
-import React, { KeyboardEvent, useState } from "react";
+import React, { KeyboardEvent, useEffect, useState } from "react";
+import { extractYouTubeVideoId } from "@/lib/landingContent";
 
 type LandingVideoProps = {
   videoId?: string;
+  videoUrl?: string | null;
   title?: string;
   className?: string;
+  compact?: boolean;
 };
 
 export default function LandingVideo({
   videoId = "bNAsFteCeJE",
+  videoUrl,
   title = "বিস্তারিত জানতে ভিডিওটি দেখুন",
   className = "",
+  compact = false,
 }: LandingVideoProps) {
+  const resolvedId = extractYouTubeVideoId(videoUrl) || extractYouTubeVideoId(videoId) || "bNAsFteCeJE";
   const [playing, setPlaying] = useState(false);
   const [thumbnailSrc, setThumbnailSrc] = useState(
-    `https://img.youtube.com/vi/${videoId}/maxresdefault.jpg`,
+    `https://img.youtube.com/vi/${resolvedId}/maxresdefault.jpg`,
   );
+
+  useEffect(() => {
+    setPlaying(false);
+    setThumbnailSrc(`https://img.youtube.com/vi/${resolvedId}/maxresdefault.jpg`);
+  }, [resolvedId]);
 
   const start = () => setPlaying(true);
 
@@ -29,11 +40,19 @@ export default function LandingVideo({
 
   return (
     <div
-      className={`w-full rounded-3xl border border-cyan-200/18 bg-gradient-to-br from-slate-900/85 via-[#162430]/88 to-[#102c31]/72 p-2 shadow-2xl shadow-black/30 backdrop-blur-xl sm:p-2 ${className}`}
+      className={`w-full border border-cyan-200/18 bg-gradient-to-br from-slate-900/85 via-[#162430]/88 to-[#102c31]/72 shadow-2xl shadow-black/30 backdrop-blur-xl ${
+        compact ? "rounded-2xl p-2" : "rounded-3xl p-2 sm:p-2"
+      } ${className}`}
     >
-      <p className="mb-2 text-center text-sm font-bold text-amber-300 drop-shadow-[0_0_10px_rgba(251,191,36,0.25)] sm:mb-2.5 sm:text-base">
-        {title}
-      </p>
+      {title ? (
+        <p
+          className={`text-center font-bold text-amber-300 drop-shadow-[0_0_10px_rgba(251,191,36,0.25)] ${
+            compact ? "mb-1.5 text-xs sm:text-sm" : "mb-2 text-sm sm:mb-2.5 sm:text-base"
+          }`}
+        >
+          {title}
+        </p>
+      ) : null}
 
       <div className="relative aspect-video w-full overflow-hidden rounded-2xl bg-black">
         {!playing ? (
@@ -44,7 +63,7 @@ export default function LandingVideo({
               className="absolute inset-0 h-full w-full object-cover"
               onError={() => {
                 if (thumbnailSrc.includes("maxresdefault")) {
-                  setThumbnailSrc(`https://img.youtube.com/vi/${videoId}/hqdefault.jpg`);
+                  setThumbnailSrc(`https://img.youtube.com/vi/${resolvedId}/hqdefault.jpg`);
                 }
               }}
             />
@@ -54,7 +73,7 @@ export default function LandingVideo({
               aria-label="Play video"
               onClick={start}
               onKeyDown={onKey}
-              className="absolute left-1/2 top-1/2 flex h-12 w-12 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full bg-red-500/95 text-white shadow-lg transition-transform hover:scale-105 focus:outline-none focus-visible:ring-2 focus-visible:ring-amber-300 sm:h-14 sm:w-14"
+              className="absolute left-1/2 top-1/2 flex h-12 w-12 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full bg-red-500/95 text-white shadow-lg transition-transform hover:scale-105 focus:outline-none focus-visible:ring-2 focus-visible:ring-amber-300 sm:h-14 sm:w-14 cursor-pointer"
             >
               <svg width="34" height="34" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden>
                 <path d="M5 3v18l15-9L5 3z" fill="currentColor" />
@@ -66,7 +85,7 @@ export default function LandingVideo({
         ) : (
           <iframe
             className="absolute left-0 top-0 h-full w-full border-0"
-            src={`https://www.youtube.com/embed/${videoId}?autoplay=1&rel=0&modestbranding=1`}
+            src={`https://www.youtube.com/embed/${resolvedId}?autoplay=1&rel=0&modestbranding=1`}
             title={title}
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
             allowFullScreen

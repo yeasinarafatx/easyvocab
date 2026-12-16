@@ -8,12 +8,10 @@
     "definition": "One who renders account; one accountable.",
     "example": "In branch-level training, _______ helps explain operational procedures for practical understanding. where a similar notion is controller.",
     "synonyms": [
-      "controller",
-      "comptroller"
+      "bookkeeper",
+      "auditor"
     ],
-    "antonyms": [
-      "non accountant"
-    ],
+    "antonyms": [],
     "examTags": [
       "Bank"
     ],
@@ -28,14 +26,10 @@
     "definition": "To provide explanation.",
     "example": "Before final approval, the audit team had to _______ to maintain financial accuracy during routine operations. to explain the idea of to provide explanation.",
     "synonyms": [
-      "account",
-      "accountancy",
-      "account statement",
-      "accounting system"
+      "bookkeeping",
+      "auditing"
     ],
-    "antonyms": [
-      "not accounting"
-    ],
+    "antonyms": [],
     "examTags": [
       "Bank"
     ],
@@ -50,13 +44,12 @@
     "definition": "Something that accrues; advantage accruing",
     "example": "To reduce risk, officers must _______ before posting the final report in the branch office. with focus on something that accrues; advantage accruing.",
     "synonyms": [
-      "add up",
-      "rise"
+      "accumulate",
+      "gather"
     ],
     "antonyms": [
-      "amortize",
-      "defer",
-      "prepay"
+      "decrease",
+      "dwindle"
     ],
     "examTags": [
       "Bank"
@@ -72,10 +65,12 @@
     "definition": "Something or someone of any value; any portion of one's property or effects so considered.",
     "example": "In bank exam practice, _______ is treated as a core concept for candidates. with focus on something or someone of any value; any portion.",
     "synonyms": [
-      "plus"
+      "property",
+      "resource"
     ],
     "antonyms": [
-      "liability"
+      "liability",
+      "debt"
     ],
     "examTags": [
       "Bank"
@@ -91,12 +86,12 @@
     "definition": "A judicial examination.",
     "example": "To reduce risk, officers must _______ before posting the final report in the branch office. with focus on a judicial examination.",
     "synonyms": [
-      "scrutinize",
       "inspect",
-      "audited account"
+      "examine"
     ],
     "antonyms": [
-      "not audit"
+      "ignore",
+      "overlook"
     ],
     "examTags": [
       "Bank"
@@ -112,14 +107,10 @@
     "definition": "An institution where one can place and borrow money and take care of financial affairs.",
     "example": "To reduce risk, officers must _______ to maintain financial accuracy during routine operations. to explain the idea of an institution where one can place and borrow.",
     "synonyms": [
-      "banker"
+      "depository",
+      "lender"
     ],
-    "antonyms": [
-      "draw",
-      "withdraw",
-      "distrust",
-      "mistrust"
-    ],
+    "antonyms": [],
     "examTags": [
       "Bank"
     ],
@@ -135,10 +126,10 @@
     "example": "In bank exam practice, _______ is treated as a core concept for candidates. with focus on a promissory note issued by a bank, payable.",
     "synonyms": [
       "bill",
-      "note"
+      "paper money"
     ],
     "antonyms": [
-      "non banknote"
+      "coin"
     ],
     "examTags": [
       "Bank"
@@ -155,15 +146,11 @@
     "example": "The branch manager instructed staff to _______ while checking transaction history for the bank statement. as it is close to equilibrium.",
     "synonyms": [
       "equilibrium",
-      "account",
-      "scales",
-      "weighbridge"
+      "stability"
     ],
     "antonyms": [
       "imbalance",
-      "nonequilibrium",
-      "unbalance",
-      "bias"
+      "instability"
     ],
     "examTags": [
       "Bank"
@@ -179,14 +166,10 @@
     "definition": "Evidence of a long-term debt, by which the bond issuer (the borrower) is obliged to pay interest when due, and repay the principal at maturity, as specified on the face of the bond certificate. The rights of the holder are specified in the bond indenture, which contains the legal terms and conditions under which the bond was issued. Bonds are available in two forms: registered bonds, and bearer bonds.",
     "example": "The branch manager instructed staff to _______ for stronger compliance control in daily banking practice. where a similar notion is enthralled.",
     "synonyms": [
-      "enthralled",
-      "attachment",
-      "adhere",
-      "bind"
+      "security",
+      "certificate"
     ],
-    "antonyms": [
-      "not bond"
-    ],
+    "antonyms": [],
     "examTags": [
       "Bank"
     ],
@@ -201,13 +184,10 @@
     "definition": "A business, firm, or company whose business is to act as a broker (e.g., stockbroker).",
     "example": "For professional banking knowledge, _______ is frequently tested in objective questions during assessments. to explain the idea of a business, firm, or company whose business is.",
     "synonyms": [
-      "brokerage house",
-      "brokerage firm",
-      "securities firm"
+      "commission",
+      "agency"
     ],
-    "antonyms": [
-      "non brokerage"
-    ],
+    "antonyms": [],
     "examTags": [
       "Bank"
     ],
@@ -222,12 +202,12 @@
     "definition": "Already-produced durable goods available for use as a factor of production, such as steam shovels (equipment) and office buildings (structures).",
     "example": "The compliance unit required a _______ for stable financial operations during loan evaluation. as it is close to caps.",
     "synonyms": [
-      "caps",
-      "majuscule"
+      "funds",
+      "wealth"
     ],
     "antonyms": [
-      "minuscule",
-      "lower-case"
+      "debt",
+      "deficit"
     ],
     "examTags": [
       "Bank"
@@ -243,11 +223,10 @@
     "definition": "Money in the form of notes/bills and coins, as opposed to cheques/checks or electronic transactions.",
     "example": "The branch manager instructed staff to _______ for stronger compliance control in daily banking practice. where a similar notion is cash in.",
     "synonyms": [
-      "cash in",
-      "immediate payment"
+      "currency",
+      "money"
     ],
     "antonyms": [
-      "deferred payment",
       "credit"
     ],
     "examTags": [
@@ -264,12 +243,11 @@
     "definition": "A draft directing a bank to pay money to a named person or entity.",
     "example": "In bank exam practice, _______ is frequently tested in objective questions during assessments. to explain the idea of a draft directing a bank to pay money.",
     "synonyms": [
-      "check",
-      "check out",
-      "bank check"
+      "bank draft",
+      "money order"
     ],
     "antonyms": [
-      "non cheque"
+      "cash"
     ],
     "examTags": [
       "Bank"
@@ -285,11 +263,12 @@
     "definition": "The act of clearing or something (such as a space) cleared",
     "example": "In branch-level training, _______ helps explain operational procedures for practical understanding. where a similar notion is headway.",
     "synonyms": [
-      "headway",
-      "headroom"
+      "approval",
+      "authorization"
     ],
     "antonyms": [
-      "non clearance"
+      "rejection",
+      "denial"
     ],
     "examTags": [
       "Bank"
@@ -305,15 +284,10 @@
     "definition": "A security or guarantee (usually an asset) pledged for the repayment of a loan if one cannot procure enough funds to repay.",
     "example": "The compliance unit required a _______ for better regulatory alignment for portfolio management. where a similar notion is pledge.",
     "synonyms": [
-      "pledge",
-      "ancillary",
-      "subordinate",
-      "tangential"
+      "security",
+      "pledge"
     ],
-    "antonyms": [
-      "direct",
-      "lineal"
-    ],
+    "antonyms": [],
     "examTags": [
       "Bank"
     ],
@@ -328,12 +302,12 @@
     "definition": "Reliance on the truth of something said or done; faith; trust.",
     "example": "To reduce risk, officers must _______ before posting the final report in the branch office. with focus on reliance on the truth of something said or.",
     "synonyms": [
-      "unit",
-      "accept",
-      "believe"
+      "trust",
+      "loan"
     ],
     "antonyms": [
-      "debit"
+      "debit",
+      "distrust"
     ],
     "examTags": [
       "Bank"
@@ -349,13 +323,10 @@
     "definition": "Money or other items used to facilitate transactions.",
     "example": "In bank exam practice, _______ is frequently tested in objective questions during assessments. to explain the idea of money or other items used to facilitate transactions.",
     "synonyms": [
-      "vogue",
-      "currentness",
-      "up-to-dateness"
+      "money",
+      "legal tender"
     ],
-    "antonyms": [
-      "non currency"
-    ],
+    "antonyms": [],
     "examTags": [
       "Bank"
     ],
@@ -370,7 +341,8 @@
     "definition": "In bookkeeping, an entry in the left hand column of an account.",
     "example": "Before final approval, the audit team had to _______ before posting the final report in the branch office. with focus on in bookkeeping, an entry in the left hand.",
     "synonyms": [
-      "debit entry"
+      "charge",
+      "deduction"
     ],
     "antonyms": [
       "credit"
@@ -389,13 +361,12 @@
     "definition": "Sediment or rock that is not native to its present location or is different from the surrounding material. Sometimes refers to ore or gems.",
     "example": "During reconciliation, analysts were asked to _______ for stronger compliance control in daily banking practice. where a similar notion is repository.",
     "synonyms": [
-      "repository",
-      "pose",
-      "posit",
-      "bank"
+      "store",
+      "place"
     ],
     "antonyms": [
-      "withdrawal"
+      "withdraw",
+      "remove"
     ],
     "examTags": [
       "Bank"
@@ -411,10 +382,11 @@
     "definition": "A number or expression that is to be divided by another.",
     "example": "In branch-level training, _______ plays an important role in decision-making in real scenarios. as it is close to related to dividend.",
     "synonyms": [
-      "related to dividend"
+      "payout",
+      "share"
     ],
     "antonyms": [
-      "non dividend"
+      "loss"
     ],
     "examTags": [
       "Bank"

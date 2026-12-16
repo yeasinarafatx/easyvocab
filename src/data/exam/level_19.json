@@ -8,10 +8,12 @@
     "definition": "<span class=\"usage-label-sense\" about=\"#mwt3\" typeof=\"mw:Transclusion\"></span> Opposing the idea of <a rel=\"mw:WikiLink\" href=\"/wiki/enthusiasm\" title=\"enthusiasm\">enthusiasm</a>, or <a rel=\"mw:WikiLink\" href=\"/wiki/divine\" title=\"divine\">divine</a> <a rel=\"mw:WikiLink\" href=\"/wiki/possession\" title=\"possession\">possession</a>.",
     "example": "In governance-focused writing, _______ supports arguments about public administration in public sector contexts. to explain the idea of <span class=\"usage-label-sense\" about=\"#mwt3\" typeof=\"mw:transclusion\"></span> opposing the idea of.",
     "synonyms": [
-      "related to antienthusiastic"
+      "unenthusiastic",
+      "skeptical"
     ],
     "antonyms": [
-      "non antienthusiastic"
+      "enthusiastic",
+      "eager"
     ],
     "examTags": [
       "BCS"
@@ -27,10 +29,11 @@
     "definition": "A person who believes, or argues, that <a rel=\"mw:WikiLink\" href=\"/wiki/evolution\" title=\"evolution\">evolution</a> does not take place.",
     "example": "For administrative analysis, _______ clarifies institutional responsibilities for conceptual clarity. where a similar notion is related to antievolutionist.",
     "synonyms": [
-      "related to antievolutionist"
+      "creationist",
+      "evolution skeptic"
     ],
     "antonyms": [
-      "non antievolutionist"
+      "evolutionist"
     ],
     "examTags": [
       "BCS"
@@ -46,10 +49,12 @@
     "definition": "One who opposes <a rel=\"mw:WikiLink\" href=\"/wiki/expansionism\" title=\"expansionism\">expansionism</a>.",
     "example": "During the viva discussion, _______ helps connect reform with practice for policy evaluation. as it is close to related to antiexpansionist.",
     "synonyms": [
-      "related to antiexpansionist"
+      "isolationist",
+      "anti-imperialist"
     ],
     "antonyms": [
-      "non antiexpansionist"
+      "expansionist",
+      "imperialist"
     ],
     "examTags": [
       "BCS"
@@ -65,10 +70,11 @@
     "definition": "Countering or preventing <a rel=\"mw:WikiLink\" href=\"/wiki/fermentation\" title=\"fermentation\">fermentation</a>.",
     "example": "In governance-focused writing, _______ supports arguments about public administration in public sector contexts. to explain the idea of countering or preventing <a rel=\"mw:wikilink\" href=\"/wiki/fermentation\" title=\"fermentation\">fermentation</a>.",
     "synonyms": [
-      "related to antifermentative"
+      "preservative",
+      "antiseptic"
     ],
     "antonyms": [
-      "non antifermentative"
+      "fermentative"
     ],
     "examTags": [
       "BCS"
@@ -84,10 +90,11 @@
     "definition": "A lexical term used in academic and examination contexts as 'antifibrinolysin'.",
     "example": "During the viva discussion, _______ clarifies institutional responsibilities for conceptual clarity. where a similar notion is related to antifibrinolysin.",
     "synonyms": [
-      "related to antifibrinolysin"
+      "enzyme inhibitor",
+      "clot stabilizer"
     ],
     "antonyms": [
-      "non antifibrinolysin"
+      "fibrinolysin"
     ],
     "examTags": [
       "BCS"
@@ -103,10 +110,11 @@
     "definition": "A lexical term used in academic and examination contexts as 'antifibrinolysis'.",
     "example": "In BCS preparation, _______ supports arguments about public administration in public sector contexts. to explain the idea of a lexical term used in academic and examination.",
     "synonyms": [
-      "related to antifibrinolysis"
+      "clot preservation",
+      "coagulation aid"
     ],
     "antonyms": [
-      "non antifibrinolysis"
+      "fibrinolysis"
     ],
     "examTags": [
       "BCS"
@@ -122,10 +130,11 @@
     "definition": "n Any antigalactic substance",
     "example": "In BCS preparation, _______ is used to explain policy decisions in exam answers. with focus on n any antigalactic substance.",
     "synonyms": [
-      "related to antigalactagogue"
+      "milk suppressant",
+      "antigalactic"
     ],
     "antonyms": [
-      "non antigalactagogue"
+      "galactagogue"
     ],
     "examTags": [
       "BCS"
@@ -141,11 +150,10 @@
     "definition": "adj Alternative form of antihaemorrhoidal. [That counters the effects of haemorrhoids]",
     "example": "In BCS preparation, _______ is used to explain policy decisions in exam answers. with focus on adj alternative form of antihaemorrhoidal. [that counters the.",
     "synonyms": [
-      "related to antihemorrheidal"
+      "soothing",
+      "hemorrhoid-treating"
     ],
-    "antonyms": [
-      "non antihemorrheidal"
-    ],
+    "antonyms": [],
     "examTags": [
       "BCS"
     ],
@@ -160,10 +168,11 @@
     "definition": "Opposing a <a rel=\"mw:WikiLink\" href=\"/wiki/hierarchy\" title=\"hierarchy\">hierarchy</a> or hierarchies in general.",
     "example": "For administrative analysis, _______ clarifies institutional responsibilities for conceptual clarity. where a similar notion is related to antihierarchical.",
     "synonyms": [
-      "related to antihierarchical"
+      "egalitarian",
+      "nonhierarchical"
     ],
     "antonyms": [
-      "non antihierarchical"
+      "hierarchical"
     ],
     "examTags": [
       "BCS"
@@ -179,11 +188,10 @@
     "definition": "A lexical term used in academic and examination contexts as 'antiparastatitis'.",
     "example": "In BCS preparation, _______ supports arguments about public administration in public sector contexts. to explain the idea of a lexical term used in academic and examination.",
     "synonyms": [
-      "related to antiparastatitis"
+      "gland inflammation",
+      "cowperitis"
     ],
-    "antonyms": [
-      "non antiparastatitis"
-    ],
+    "antonyms": [],
     "examTags": [
       "BCS"
     ],
@@ -198,10 +206,11 @@
     "definition": "A lexical term used in academic and examination contexts as 'antiparliamental'.",
     "example": "In governance-focused writing, _______ supports arguments about public administration in public sector contexts. to explain the idea of a lexical term used in academic and examination.",
     "synonyms": [
-      "related to antiparliamental"
+      "antiparliamentary",
+      "autocratic"
     ],
     "antonyms": [
-      "non antiparliamental"
+      "parliamentary"
     ],
     "examTags": [
       "BCS"
@@ -217,10 +226,12 @@
     "definition": "adv In an antipathetic fashion.",
     "example": "In BCS preparation, _______ is used to explain policy decisions in exam answers. with focus on adv in an antipathetic fashion.",
     "synonyms": [
-      "related to antipathetically"
+      "hostilely",
+      "unsympathetically"
     ],
     "antonyms": [
-      "non antipathetically"
+      "sympathetically",
+      "warmly"
     ],
     "examTags": [
       "BCS"
@@ -236,11 +247,10 @@
     "definition": "adj Pertaining to antiperistasis.",
     "example": "In governance-focused writing, _______ is used to explain policy decisions in exam answers. with focus on adj pertaining to antiperistasis.",
     "synonyms": [
-      "related to antiperistatical"
+      "opposing",
+      "counteracting"
     ],
-    "antonyms": [
-      "non antiperistatical"
-    ],
+    "antonyms": [],
     "examTags": [
       "BCS"
     ],
@@ -255,10 +265,12 @@
     "definition": "adj Preventing or acting as a remedy against bubonic plague or other infectious diseases.",
     "example": "During the viva discussion, _______ clarifies institutional responsibilities for conceptual clarity. where a similar notion is related to antipestilential.",
     "synonyms": [
-      "related to antipestilential"
+      "disinfectant",
+      "preventive"
     ],
     "antonyms": [
-      "non antipestilential"
+      "infectious",
+      "pestilential"
     ],
     "examTags": [
       "BCS"
@@ -274,10 +286,11 @@
     "definition": "adv (rhetoric) By means of, or in terms of, antiphrasis.",
     "example": "In governance-focused writing, _______ supports arguments about public administration in public sector contexts. to explain the idea of adv (rhetoric) by means of, or in terms.",
     "synonyms": [
-      "related to antiphrastically"
+      "ironically",
+      "sarcastically"
     ],
     "antonyms": [
-      "non antiphrastically"
+      "literally"
     ],
     "examTags": [
       "BCS"
@@ -293,11 +306,10 @@
     "definition": "adj (immunology) Acting against pneumococcus.",
     "example": "In BCS preparation, _______ is used to explain policy decisions in exam answers. with focus on adj (immunology) acting against pneumococcus.",
     "synonyms": [
-      "related to antipneumococcic"
+      "antibacterial",
+      "antimicrobial"
     ],
-    "antonyms": [
-      "non antipneumococcic"
-    ],
+    "antonyms": [],
     "examTags": [
       "BCS"
     ],
@@ -312,11 +324,10 @@
     "definition": "Countering <a rel=\"mw:WikiLink\" href=\"/wiki/polyneuritis\" title=\"polyneuritis\">polyneuritis</a>.",
     "example": "For administrative analysis, _______ clarifies institutional responsibilities for conceptual clarity. where a similar notion is related to antipolyneuritic.",
     "synonyms": [
-      "related to antipolyneuritic"
+      "nerve-protecting",
+      "curative"
     ],
-    "antonyms": [
-      "non antipolyneuritic"
-    ],
+    "antonyms": [],
     "examTags": [
       "BCS"
     ],
@@ -331,10 +342,12 @@
     "definition": "Opposition to heightened <a rel=\"mw:WikiLink\" href=\"/wiki/preparation\" title=\"preparation\">preparations</a> for <a rel=\"mw:WikiLink\" href=\"/wiki/war\" title=\"war\">war</a>.",
     "example": "For administrative analysis, _______ helps connect reform with practice for policy evaluation. as it is close to related to antipreparedness.",
     "synonyms": [
-      "related to antipreparedness"
+      "pacifism",
+      "disarmament"
     ],
     "antonyms": [
-      "non antipreparedness"
+      "preparedness",
+      "militarism"
     ],
     "examTags": [
       "BCS"
@@ -350,10 +363,11 @@
     "definition": "Opposing or countering <a rel=\"mw:WikiLink\" href=\"/wiki/profiteering\" title=\"profiteering\">profiteering</a>.",
     "example": "In governance-focused writing, _______ supports arguments about public administration in public sector contexts. to explain the idea of opposing or countering <a rel=\"mw:wikilink\" href=\"/wiki/profiteering\" title=\"profiteering\">profiteering</a>.",
     "synonyms": [
-      "related to antiprofiteering"
+      "price-controlling",
+      "fair-trade"
     ],
     "antonyms": [
-      "non antiprofiteering"
+      "profiteering"
     ],
     "examTags": [
       "BCS"
@@ -369,11 +383,10 @@
     "definition": "A lexical term used in academic and examination contexts as 'antiprojectivity'.",
     "example": "For administrative analysis, _______ helps connect reform with practice for policy evaluation. as it is close to related to antiprojectivity.",
     "synonyms": [
-      "related to antiprojectivity"
+      "projective map",
+      "transformation"
     ],
-    "antonyms": [
-      "non antiprojectivity"
-    ],
+    "antonyms": [],
     "examTags": [
       "BCS"
     ],

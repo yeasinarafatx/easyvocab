@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
+import { syncProgressWithCloud } from "@/lib/progressSync";
 
 type CoreLevelKey = "Beginner" | "Intermediate" | "Advanced";
 
@@ -52,24 +53,38 @@ export default function CorePage() {
 
   useEffect(() => {
     if (typeof window === "undefined") return;
+    let active = true;
 
-    const counts: Record<CoreLevelKey, number> = {
-      Beginner: 0,
-      Intermediate: 0,
-      Advanced: 0,
+    const refreshCounts = () => {
+      const counts: Record<CoreLevelKey, number> = {
+        Beginner: 0,
+        Intermediate: 0,
+        Advanced: 0,
+      };
+
+      for (let i = 1; i <= 10; i++) {
+        if (window.localStorage.getItem(`completed_beginner-${i}`) === "true") counts.Beginner++;
+      }
+      for (let i = 1; i <= 15; i++) {
+        if (window.localStorage.getItem(`completed_intermediate-${i}`) === "true") counts.Intermediate++;
+      }
+      for (let i = 1; i <= 15; i++) {
+        if (window.localStorage.getItem(`completed_advanced-${i}`) === "true") counts.Advanced++;
+      }
+
+      setCompletedCount(counts);
     };
 
-    for (let i = 1; i <= 10; i++) {
-      if (window.localStorage.getItem(`completed_beginner-${i}`) === "true") counts.Beginner++;
-    }
-    for (let i = 1; i <= 15; i++) {
-      if (window.localStorage.getItem(`completed_intermediate-${i}`) === "true") counts.Intermediate++;
-    }
-    for (let i = 1; i <= 15; i++) {
-      if (window.localStorage.getItem(`completed_advanced-${i}`) === "true") counts.Advanced++;
-    }
+    refreshCounts();
+    void syncProgressWithCloud().then((updated) => {
+      if (active && updated) {
+        refreshCounts();
+      }
+    });
 
-    setCompletedCount(counts);
+    return () => {
+      active = false;
+    };
   }, []);
 
   const overallProgress = useMemo(() => {

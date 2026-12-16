@@ -4,139 +4,179 @@
     "pos": "adjective",
     "phonetic": "/məˈtɪkjələs/",
     "bangla": "খুব যত্নবান ও খুঁটিনাটি বিষয়ে মনোযোগী",
-    "example": "For the IELTS writing task, _______ planning can significantly improve your band score."
+    "example": "For the IELTS writing task, _______ planning can significantly improve your band score.",
+    "synonyms": ["careful","thorough"],
+    "antonyms": ["careless","sloppy"]
   },
   {
     "word": "ubiquitous",
     "pos": "adjective",
     "phonetic": "/juːˈbɪkwɪtəs/",
     "bangla": "সর্বত্র বিদ্যমান",
-    "example": "Smartphones have become so _______ that even remote villages use mobile payments."
+    "example": "Smartphones have become so _______ that even remote villages use mobile payments.",
+    "synonyms": ["everywhere","widespread"],
+    "antonyms": ["rare","scarce"]
   },
   {
     "word": "pragmatic",
     "pos": "adjective",
     "phonetic": "/præɡˈmætɪk/",
     "bangla": "বাস্তবসম্মত ও কার্যকর সিদ্ধান্তভিত্তিক",
-    "example": "During the interview, employers expect candidates to propose _______ solutions to practical problems."
+    "example": "During the interview, employers expect candidates to propose _______ solutions to practical problems.",
+    "synonyms": ["practical","realistic"],
+    "antonyms": ["impractical","idealistic"]
   },
   {
     "word": "ameliorate",
     "pos": "verb",
     "phonetic": "/əˈmiːliəreɪt/",
     "bangla": "উন্নত করা বা কষ্ট কমানো",
-    "example": "The new policy aims to _______ traffic congestion in the city center."
+    "example": "The new policy aims to _______ traffic congestion in the city center.",
+    "synonyms": ["improve","ease"],
+    "antonyms": ["worsen","harm"]
   },
   {
     "word": "resilient",
     "pos": "adjective",
     "phonetic": "/rɪˈzɪliənt/",
     "bangla": "সহনশীল ও দ্রুত ঘুরে দাঁড়াতে সক্ষম",
-    "example": "A _______ economy is better able to recover from unexpected shocks."
+    "example": "A _______ economy is better able to recover from unexpected shocks.",
+    "synonyms": ["tough","adaptable"],
+    "antonyms": ["fragile","weak"]
   },
   {
     "word": "scrutinize",
     "pos": "verb",
     "phonetic": "/ˈskruːtənaɪz/",
     "bangla": "খুব ভালোভাবে পরীক্ষা করা",
-    "example": "Examiners will closely _______ your essay for coherence and evidence."
+    "example": "Examiners will closely _______ your essay for coherence and evidence.",
+    "synonyms": ["examine","inspect"],
+    "antonyms": ["ignore","overlook"]
   },
   {
     "word": "coherent",
     "pos": "adjective",
     "phonetic": "/koʊˈhɪrənt/",
     "bangla": "সুসংগঠিত ও যৌক্তিক",
-    "example": "To score well, present a _______ argument with clear supporting points."
+    "example": "To score well, present a _______ argument with clear supporting points.",
+    "synonyms": ["logical","clear"],
+    "antonyms": ["confused","unclear"]
   },
   {
     "word": "feasible",
     "pos": "adjective",
     "phonetic": "/ˈfiːzəbəl/",
     "bangla": "বাস্তবায়নযোগ্য",
-    "example": "The board requested a cost-effective and _______ plan that fits the budget."
+    "example": "The board requested a cost-effective and _______ plan that fits the budget.",
+    "synonyms": ["possible","workable"],
+    "antonyms": ["impossible","unworkable"]
   },
   {
     "word": "lucid",
     "pos": "adjective",
     "phonetic": "/ˈluːsɪd/",
     "bangla": "স্বচ্ছ ও সহজবোধ্য",
-    "example": "Provide a _______ explanation so readers can follow your reasoning easily."
+    "example": "Provide a _______ explanation so readers can follow your reasoning easily.",
+    "synonyms": ["clear","plain"],
+    "antonyms": ["unclear","confusing"]
   },
   {
     "word": "intricate",
     "pos": "adjective",
     "phonetic": "/ˈɪntrɪkət/",
     "bangla": "জটিল ও সূক্ষ্ম বিবরণসমৃদ্ধ",
-    "example": "The study describes an _______ system of interrelated factors."
+    "example": "The study describes an _______ system of interrelated factors.",
+    "synonyms": ["complex","detailed"],
+    "antonyms": ["simple","plain"]
   },
   {
     "word": "prolific",
     "pos": "adjective",
     "phonetic": "/prəˈlɪfɪk/",
     "bangla": "প্রচুর উৎপাদনশীল বা ফলপ্রসূ",
-    "example": "A _______ researcher publishes several high-quality papers each year."
+    "example": "A _______ researcher publishes several high-quality papers each year.",
+    "synonyms": ["productive","fruitful"],
+    "antonyms": ["unproductive","barren"]
   },
   {
     "word": "mitigate",
     "pos": "verb",
     "phonetic": "/ˈmɪtɪɡeɪt/",
     "bangla": "ক্ষতি বা তীব্রতা কমানো",
-    "example": "To _______ risk, the bank diversified its loan portfolio."
+    "example": "To _______ risk, the bank diversified its loan portfolio.",
+    "synonyms": ["reduce","lessen"],
+    "antonyms": ["worsen","increase"]
   },
   {
     "word": "diligent",
     "pos": "adjective",
     "phonetic": "/ˈdɪlɪdʒənt/",
     "bangla": "পরিশ্রমী ও অধ্যবসায়ী",
-    "example": "A _______ student practices vocabulary consistently every day."
+    "example": "A _______ student practices vocabulary consistently every day.",
+    "synonyms": ["hardworking","careful"],
+    "antonyms": ["lazy","careless"]
   },
   {
     "word": "salient",
     "pos": "adjective",
     "phonetic": "/ˈseɪliənt/",
     "bangla": "সবচেয়ে গুরুত্বপূর্ণ বা চোখে পড়ার মতো",
-    "example": "In your summary, emphasize the most _______ findings first."
+    "example": "In your summary, emphasize the most _______ findings first.",
+    "synonyms": ["notable","main"],
+    "antonyms": ["minor","hidden"]
   },
   {
     "word": "consolidate",
     "pos": "verb",
     "phonetic": "/kənˈsɑːlɪdeɪt/",
     "bangla": "একত্র করে শক্তিশালী করা",
-    "example": "During revision week, _______ your notes into a single, concise guide."
+    "example": "During revision week, _______ your notes into a single, concise guide.",
+    "synonyms": ["combine","strengthen"],
+    "antonyms": ["divide","weaken"]
   },
   {
     "word": "tenacious",
     "pos": "adjective",
     "phonetic": "/təˈneɪʃəs/",
     "bangla": "দৃঢ়সংকল্প ও হাল না রাখা",
-    "example": "Successful learners are _______ in practice and do not give up."
+    "example": "Successful learners are _______ in practice and do not give up.",
+    "synonyms": ["determined","persistent"],
+    "antonyms": ["weak","yielding"]
   },
   {
     "word": "disparity",
     "pos": "noun",
     "phonetic": "/dɪˈspærəti/",
     "bangla": "অসমতা বা পার্থক্য",
-    "example": "The report highlights the _______ in educational access across regions."
+    "example": "The report highlights the _______ in educational access across regions.",
+    "synonyms": ["gap","inequality"],
+    "antonyms": ["equality","similarity"]
   },
   {
     "word": "astute",
     "pos": "adjective",
     "phonetic": "/əˈstuːt/",
     "bangla": "তীক্ষ্ণবুদ্ধিসম্পন্ন ও বিচক্ষণ",
-    "example": "An _______ analyst quickly identifies emerging market trends."
+    "example": "An _______ analyst quickly identifies emerging market trends.",
+    "synonyms": ["sharp","clever"],
+    "antonyms": ["foolish","naive"]
   },
   {
     "word": "paramount",
     "pos": "adjective",
     "phonetic": "/ˈpærəmaʊnt/",
     "bangla": "সর্বোচ্চ গুরুত্বপূর্ণ",
-    "example": "Ensuring user privacy is _______ when designing digital services."
+    "example": "Ensuring user privacy is _______ when designing digital services.",
+    "synonyms": ["supreme","chief"],
+    "antonyms": ["minor","trivial"]
   },
   {
     "word": "expedite",
     "pos": "verb",
     "phonetic": "/ˈekspədaɪt/",
     "bangla": "দ্রুততর করা",
-    "example": "To meet the deadline, the team used automation to _______ the review process."
+    "example": "To meet the deadline, the team used automation to _______ the review process.",
+    "synonyms": ["speed up","hasten"],
+    "antonyms": ["delay","slow down"]
   }
 ]

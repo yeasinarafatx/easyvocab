@@ -8,13 +8,12 @@
     "definition": "To reduce strength or energy; debilitate.",
     "example": "While analyzing the claim, students needed to _______ before evaluating the counterpoint for a stronger interpretation. to explain the idea of to reduce strength or energy; debilitate.",
     "synonyms": [
-      "debilitate",
-      "weaken"
+      "weaken",
+      "drain"
     ],
     "antonyms": [
-      "bolster",
-      "revive",
-      "strengthen"
+      "strengthen",
+      "energize"
     ],
     "examTags": [
       "GRE"
@@ -30,16 +29,12 @@
     "definition": "Something which lasts for a short period of time.",
     "example": "The GRE passage introduced a _______ according to the evidence provided within the discussion. where a similar notion is ephemeron.",
     "synonyms": [
-      "ephemeron",
-      "evanescent",
-      "fleeting",
-      "momentary"
+      "brief",
+      "short-lived"
     ],
     "antonyms": [
-      "eternal",
-      "everlasting",
       "permanent",
-      "timeless"
+      "lasting"
     ],
     "examTags": [
       "GRE"
@@ -55,15 +50,12 @@
     "definition": "A word or expression capable of different meanings; an ambiguous term.",
     "example": "The critic described the perspective as _______ throughout the argument analysis in the reading section. to explain the idea of a word or expression capable of different meanings;.",
     "synonyms": [
-      "double entendre",
-      "equivoque",
       "ambiguous",
-      "indeterminate"
+      "unclear"
     ],
     "antonyms": [
-      "certain",
-      "unequivocal",
-      "univocal"
+      "clear",
+      "definite"
     ],
     "examTags": [
       "GRE"
@@ -79,13 +71,12 @@
     "definition": "An esoteric doctrine or treatise; esoteric philosophy.",
     "example": "In the model answer, the tone felt _______ throughout the argument analysis in the reading section. to explain the idea of an esoteric doctrine or treatise; esoteric philosophy.",
     "synonyms": [
-      "secretive",
-      "cerebral",
-      "arcane",
-      "recondite"
+      "obscure",
+      "arcane"
     ],
     "antonyms": [
-      "exoteric"
+      "common",
+      "familiar"
     ],
     "examTags": [
       "GRE"
@@ -101,15 +92,12 @@
     "definition": "To make worse (a problem, bad situation, negative feeling, etc.); aggravate; exasperate.",
     "example": "In the final paragraph, the reviewer decided to _______ without weakening the central thesis during the reasoning task. as it is close to aggravate.",
     "synonyms": [
-      "aggravate",
-      "exasperate",
-      "worsen"
+      "worsen",
+      "aggravate"
     ],
     "antonyms": [
-      "ameliorate",
       "improve",
-      "meliorate",
-      "better"
+      "ease"
     ],
     "examTags": [
       "GRE"
@@ -125,15 +113,12 @@
     "definition": "To clear of or to free from guilt; exonerate.",
     "example": "In the final paragraph, the reviewer decided to _______ to make the conclusion more convincing in the critical reading set. where a similar notion is absolve.",
     "synonyms": [
-      "absolve",
-      "acquit",
-      "disculpate",
-      "exonerate"
+      "clear",
+      "acquit"
     ],
     "antonyms": [
-      "condemn",
-      "inculpate",
-      "indict"
+      "blame",
+      "convict"
     ],
     "examTags": [
       "GRE"
@@ -150,10 +135,11 @@
     "example": "While analyzing the claim, students needed to _______ so that the logic stayed consistent in the GRE passage. with focus on to relieve (someone or something) of a load;.",
     "synonyms": [
       "acquit",
-      "exculpate"
+      "clear"
     ],
     "antonyms": [
-      "convict"
+      "convict",
+      "blame"
     ],
     "examTags": [
       "GRE"
@@ -169,13 +155,12 @@
     "definition": "A method or means for achieving a particular result, especially when direct or efficient; a resource.",
     "example": "The critic described the perspective as _______ when compared with standard theories in the text. with focus on a method or means for achieving a particular.",
     "synonyms": [
-      "advisable",
-      "desirable",
-      "judicious",
-      "politic"
+      "practical",
+      "useful"
     ],
     "antonyms": [
-      "inexpedient"
+      "impractical",
+      "unwise"
     ],
     "examTags": [
       "GRE"
@@ -191,13 +176,12 @@
     "definition": "Obnoxiously stupid, vacantly silly, content in one's foolishness.",
     "example": "The GRE passage introduced a _______ according to the evidence provided within the discussion. where a similar notion is childish.",
     "synonyms": [
-      "childish",
-      "imbecilic",
-      "inane",
-      "insipid"
+      "silly",
+      "foolish"
     ],
     "antonyms": [
-      "non fatuous"
+      "wise",
+      "sensible"
     ],
     "examTags": [
       "GRE"
@@ -213,16 +197,12 @@
     "definition": "Lacking purpose.",
     "example": "The critic described the perspective as _______ when compared with standard theories in the text. with focus on lacking purpose.",
     "synonyms": [
-      "feeble",
-      "futile",
-      "hopeless",
+      "weak",
       "ineffective"
     ],
     "antonyms": [
       "effective",
-      "efficient",
-      "meaningful",
-      "useful"
+      "capable"
     ],
     "examTags": [
       "GRE"
@@ -238,13 +218,12 @@
     "definition": "Exhibiting particular enthusiasm, zeal, conviction, persistence, or belief.",
     "example": "The GRE passage introduced a _______ to explain the shift in viewpoint for that question. as it is close to torrid.",
     "synonyms": [
-      "torrid",
-      "fervid",
-      "ardent",
-      "cordial"
+      "passionate",
+      "intense"
     ],
     "antonyms": [
-      "non fervent"
+      "indifferent",
+      "cool"
     ],
     "examTags": [
       "GRE"
@@ -260,13 +239,12 @@
     "definition": "Happening by chance; coincidental, accidental.",
     "example": "The critic described the perspective as _______ when compared with standard theories in the text. with focus on happening by chance; coincidental, accidental.",
     "synonyms": [
-      "by accident",
-      "causeless",
-      "incidental",
-      "happy"
+      "accidental",
+      "lucky"
     ],
     "antonyms": [
-      "non fortuitous"
+      "planned",
+      "intentional"
     ],
     "examTags": [
       "GRE"
@@ -282,13 +260,12 @@
     "definition": "Given to troublemaking.",
     "example": "The writer's position seemed _______ according to the evidence provided within the discussion. where a similar notion is hard.",
     "synonyms": [
-      "hard",
-      "difficult",
-      "petulant",
-      "tetchy"
+      "irritable",
+      "unruly"
     ],
     "antonyms": [
-      "non fractious"
+      "calm",
+      "cooperative"
     ],
     "examTags": [
       "GRE"
@@ -304,13 +281,12 @@
     "definition": "Excessively or tiresomely talkative.",
     "example": "The critic described the perspective as _______ when compared with standard theories in the text. with focus on excessively or tiresomely talkative.",
     "synonyms": [
-      "bombastic",
-      "rambling",
-      "wordy",
+      "talkative",
       "chatty"
     ],
     "antonyms": [
-      "non garrulous"
+      "quiet",
+      "reserved"
     ],
     "examTags": [
       "GRE"
@@ -326,13 +302,12 @@
     "definition": "Large and impressive, in size, scope or extent",
     "example": "In the model answer, the tone felt _______ throughout the argument analysis in the reading section. to explain the idea of large and impressive, in size, scope or extent.",
     "synonyms": [
-      "pretentious",
-      "impressive",
-      "highfalutin",
-      "hoity-toity"
+      "grand",
+      "pretentious"
     ],
     "antonyms": [
-      "non grandiose"
+      "modest",
+      "simple"
     ],
     "examTags": [
       "GRE"
@@ -348,13 +323,12 @@
     "definition": "An impassioned, disputatious public speech.",
     "example": "While analyzing the claim, students needed to _______ so that the logic stayed consistent in the GRE passage. with focus on an impassioned, disputatious public speech.",
     "synonyms": [
-      "admonition",
-      "condemnation",
-      "criticism",
-      "diatribe"
+      "lecture",
+      "scold"
     ],
     "antonyms": [
-      "not harangue"
+      "praise",
+      "flatter"
     ],
     "examTags": [
       "GRE"
@@ -370,12 +344,12 @@
     "definition": "Of or pertaining to creeds, beliefs, or teachings, especially religious ones, that are different from orthodoxy, or the norm, but not sufficiently different to be called heretical.",
     "example": "The critic described the perspective as _______ when compared with standard theories in the text. with focus on of or pertaining to creeds, beliefs, or teachings,.",
     "synonyms": [
-      "dissident",
-      "unorthodox",
-      "heretical"
+      "unconventional",
+      "unorthodox"
     ],
     "antonyms": [
-      "orthodox"
+      "orthodox",
+      "traditional"
     ],
     "examTags": [
       "GRE"
@@ -391,16 +365,12 @@
     "definition": "Not able to be placated or appeased.",
     "example": "The GRE passage introduced a _______ to explain the shift in viewpoint for that question. as it is close to impacable.",
     "synonyms": [
-      "impacable",
-      "irreconcilable",
-      "unassuageable",
-      "unplacable"
+      "unforgiving",
+      "relentless"
     ],
     "antonyms": [
-      "appeasable",
-      "assuageable",
-      "pacable",
-      "pacifiable"
+      "forgiving",
+      "yielding"
     ],
     "examTags": [
       "GRE"
@@ -416,15 +386,12 @@
     "definition": "To assault, attack.",
     "example": "While analyzing the claim, students needed to _______ before evaluating the counterpoint for a stronger interpretation. to explain the idea of to assault, attack.",
     "synonyms": [
-      "call into question",
       "challenge",
-      "contest",
-      "contradict"
+      "question"
     ],
     "antonyms": [
-      "authenticate",
-      "endorse",
-      "support"
+      "support",
+      "defend"
     ],
     "examTags": [
       "GRE"
@@ -440,13 +407,12 @@
     "definition": "A beginning, an immature start.",
     "example": "While analyzing the claim, students needed to _______ so that the logic stayed consistent in the GRE passage. with focus on a beginning, an immature start.",
     "synonyms": [
-      "chaotic",
-      "confused",
-      "elementary",
-      "embryonic"
+      "early",
+      "undeveloped"
     ],
     "antonyms": [
-      "not inchoate"
+      "developed",
+      "mature"
     ],
     "examTags": [
       "GRE"

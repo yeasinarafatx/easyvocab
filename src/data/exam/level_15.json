@@ -8,13 +8,12 @@
     "definition": "The quality or state of being sensitive; sensitiveness.",
     "example": "In governance-focused writing, _______ is used to explain policy decisions in exam answers. with focus on the quality or state of being sensitive; sensitiveness.",
     "synonyms": [
-      "sensibility",
-      "predisposition",
-      "sensitiveness"
+      "awareness",
+      "tenderness"
     ],
     "antonyms": [
       "insensitivity",
-      "insensitiveness"
+      "numbness"
     ],
     "examTags": [
       "BCS"
@@ -30,11 +29,12 @@
     "definition": "A monarch; the ruler of a country.",
     "example": "In the policy memo, officers agreed to _______ before implementing the reform under the new policy. to explain the idea of a monarch; the ruler of a country.",
     "synonyms": [
-      "autonomous",
+      "ruler",
       "supreme"
     ],
     "antonyms": [
-      "not sovereign"
+      "subject",
+      "dependent"
     ],
     "examTags": [
       "BCS"
@@ -50,13 +50,11 @@
     "definition": "The process of complying (or evaluate by comparing) with a standard.",
     "example": "In governance-focused writing, _______ is used to explain policy decisions in exam answers. with focus on the process of complying (or evaluate by comparing).",
     "synonyms": [
-      "normalization",
-      "regularization",
-      "calibration",
-      "regularisation"
+      "unification",
+      "regularization"
     ],
     "antonyms": [
-      "non standardization"
+      "variation"
     ],
     "examTags": [
       "BCS"
@@ -72,10 +70,12 @@
     "definition": "Of, relating to, enacted or regulated by a statute.",
     "example": "The report recommended a _______ to improve administrative outcomes during reform efforts. to explain the idea of of, relating to, enacted or regulated by a.",
     "synonyms": [
-      "legal"
+      "legal",
+      "lawful"
     ],
     "antonyms": [
-      "non statutory"
+      "illegal",
+      "unofficial"
     ],
     "examTags": [
       "BCS"
@@ -91,11 +91,10 @@
     "definition": "A committee formed by an existing committee, comprising a subset of its members.",
     "example": "During the viva discussion, _______ helps connect reform with practice for policy evaluation. as it is close to related to subcommittee.",
     "synonyms": [
-      "related to subcommittee"
+      "panel",
+      "working group"
     ],
-    "antonyms": [
-      "non subcommittee"
-    ],
+    "antonyms": [],
     "examTags": [
       "BCS"
     ],
@@ -110,13 +109,12 @@
     "definition": "A company owned by a parent company or a holding company, also called daughter company or sister company.",
     "example": "The district plan required a _______ to ensure transparent implementation across agencies. with focus on a company owned by a parent company or.",
     "synonyms": [
-      "subordinate",
-      "adjunct",
-      "auxiliary",
-      "ancillary"
+      "secondary",
+      "supporting"
     ],
     "antonyms": [
-      "non subsidiary"
+      "primary",
+      "main"
     ],
     "examTags": [
       "BCS"
@@ -133,13 +131,9 @@
     "example": "For administrative analysis, _______ helps connect reform with practice for policy evaluation. as it is close to tax.",
     "synonyms": [
       "tax",
-      "tax revenue",
-      "revenue enhancement",
-      "tax income"
+      "levy"
     ],
-    "antonyms": [
-      "non taxation"
-    ],
+    "antonyms": [],
     "examTags": [
       "BCS"
     ],
@@ -155,14 +149,9 @@
     "example": "The district plan required a _______ to ensure transparent implementation across agencies. with focus on a non-professional member of a territorial army.",
     "synonyms": [
       "regional",
-      "jurisdictional",
-      "territorial reserve"
+      "local"
     ],
-    "antonyms": [
-      "extraterritorial",
-      "exterritorial",
-      "nonterritorial"
-    ],
+    "antonyms": [],
     "examTags": [
       "BCS"
     ],
@@ -177,14 +166,10 @@
     "definition": "The bottom-most part of a doorway that one crosses to enter; a sill.",
     "example": "During the viva discussion, _______ helps connect reform with practice for policy evaluation. as it is close to verge.",
     "synonyms": [
-      "verge",
-      "limen",
-      "brink",
-      "doorway"
+      "doorway",
+      "limit"
     ],
-    "antonyms": [
-      "lintel"
-    ],
+    "antonyms": [],
     "examTags": [
       "BCS"
     ],
@@ -199,14 +184,10 @@
     "definition": "The act of passing over, across, or through something.",
     "example": "The committee decided to _______ to address field-level challenges for effective governance. where a similar notion is transportation.",
     "synonyms": [
-      "transportation",
-      "pass over",
-      "pass through",
-      "theodolite"
+      "pass",
+      "cross"
     ],
-    "antonyms": [
-      "not transit"
-    ],
+    "antonyms": [],
     "examTags": [
       "BCS"
     ],
@@ -222,11 +203,9 @@
     "example": "In BCS preparation, _______ supports arguments about public administration in public sector contexts. to explain the idea of an assembly including one or more judges to.",
     "synonyms": [
       "court",
-      "judicature"
+      "panel"
     ],
-    "antonyms": [
-      "non tribunal"
-    ],
+    "antonyms": [],
     "examTags": [
       "BCS"
     ],
@@ -241,12 +220,11 @@
     "definition": "The act of verifying.",
     "example": "For administrative analysis, _______ clarifies institutional responsibilities for conceptual clarity. where a similar notion is check.",
     "synonyms": [
-      "check",
       "confirmation",
-      "substantiation"
+      "proof"
     ],
     "antonyms": [
-      "non verification"
+      "disproof"
     ],
     "examTags": [
       "BCS"
@@ -262,11 +240,9 @@
     "definition": "adv In an agrobiological sense.",
     "example": "In BCS preparation, _______ is used to explain policy decisions in exam answers. with focus on adv in an agrobiological sense.",
     "synonyms": [
-      "related to agrogeologically"
+      "soil-wise"
     ],
-    "antonyms": [
-      "non agrogeologically"
-    ],
+    "antonyms": [],
     "examTags": [
       "BCS"
     ],
@@ -281,11 +257,9 @@
     "definition": "A lexical term used in academic and examination contexts as 'agrostographical'.",
     "example": "For administrative analysis, _______ helps connect reform with practice for policy evaluation. as it is close to related to agrostographical.",
     "synonyms": [
-      "related to agrostographical"
+      "grass-related"
     ],
-    "antonyms": [
-      "non agrostographical"
-    ],
+    "antonyms": [],
     "examTags": [
       "BCS"
     ],
@@ -300,11 +274,9 @@
     "definition": "adj Alternative form of alcoholometric. [Of or pertaining to the measurement of the alcohol content of beers, wines and spirits]",
     "example": "During the viva discussion, _______ clarifies institutional responsibilities for conceptual clarity. where a similar notion is related to alcoholometrical.",
     "synonyms": [
-      "related to alcoholometrical"
+      "alcohol-measuring"
     ],
-    "antonyms": [
-      "non alcoholometrical"
-    ],
+    "antonyms": [],
     "examTags": [
       "BCS"
     ],
@@ -319,11 +291,9 @@
     "definition": "A lexical term used in academic and examination contexts as 'alectoromorphous'.",
     "example": "In BCS preparation, _______ is used to explain policy decisions in exam answers. with focus on a lexical term used in academic and examination.",
     "synonyms": [
-      "related to alectoromorphous"
+      "fowl-like"
     ],
-    "antonyms": [
-      "non alectoromorphous"
-    ],
+    "antonyms": [],
     "examTags": [
       "BCS"
     ],
@@ -338,11 +308,10 @@
     "definition": "n The state or quality of being alimentive.",
     "example": "In governance-focused writing, _______ supports arguments about public administration in public sector contexts. to explain the idea of n the state or quality of being alimentive.",
     "synonyms": [
-      "related to alimentativeness"
+      "appetite",
+      "hunger"
     ],
-    "antonyms": [
-      "non alimentativeness"
-    ],
+    "antonyms": [],
     "examTags": [
       "BCS"
     ],
@@ -357,11 +326,9 @@
     "definition": "adv By means of alkalimetry.",
     "example": "During the viva discussion, _______ clarifies institutional responsibilities for conceptual clarity. where a similar notion is related to alkalimetrically.",
     "synonyms": [
-      "related to alkalimetrically"
+      "chemically"
     ],
-    "antonyms": [
-      "non alkalimetrically"
-    ],
+    "antonyms": [],
     "examTags": [
       "BCS"
     ],
@@ -376,11 +343,9 @@
     "definition": "n The state or quality of being alliterative.",
     "example": "For administrative analysis, _______ clarifies institutional responsibilities for conceptual clarity. where a similar notion is related to alliterativeness.",
     "synonyms": [
-      "related to alliterativeness"
+      "alliteration"
     ],
-    "antonyms": [
-      "non alliterativeness"
-    ],
+    "antonyms": [],
     "examTags": [
       "BCS"
     ],
@@ -395,10 +360,11 @@
     "definition": "adv By allopathic methods.",
     "example": "In BCS preparation, _______ is used to explain policy decisions in exam answers. with focus on adv by allopathic methods.",
     "synonyms": [
-      "related to allopathetically"
+      "conventionally",
+      "medically"
     ],
     "antonyms": [
-      "non allopathetically"
+      "homeopathically"
     ],
     "examTags": [
       "BCS"

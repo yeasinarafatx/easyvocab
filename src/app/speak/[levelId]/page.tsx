@@ -5,6 +5,8 @@ import { useParams, useRouter, useSearchParams } from "next/navigation";
 import { useEffect, useMemo, useRef, useState } from "react";
 import PremiumLockedNotice from "@/components/PremiumLockedNotice";
 import { fetchPremiumSnapshot, requiresPremium } from "@/lib/premium";
+import { playBanglaMeaning, stopBanglaAudio } from "@/lib/banglaAudio";
+import { saveLevelProgress } from "@/lib/progressSync";
 import { playSound } from "@/lib/sounds";
 
 interface Word {
@@ -20,19 +22,26 @@ interface SpeechRecognitionResultItem {
 	confidence?: number;
 }
 
+interface SpeechRecognitionResultList extends ArrayLike<SpeechRecognitionResultItem> {
+	isFinal?: boolean;
+}
+
 interface SpeechRecognitionEvent {
-	results: ArrayLike<ArrayLike<SpeechRecognitionResultItem>>;
+	resultIndex?: number;
+	results: ArrayLike<SpeechRecognitionResultList>;
 }
 
 interface SpeechRecognition {
 	lang: string;
 	continuous: boolean;
 	interimResults: boolean;
+	maxAlternatives?: number;
 	onresult: ((event: SpeechRecognitionEvent) => void) | null;
 	onerror: ((event: { error: string }) => void) | null;
 	onend: (() => void) | null;
 	start: () => void;
 	stop: () => void;
+	abort?: () => void;
 }
 
 interface SpeechRecognitionConstructor {
@@ -69,6 +78,7 @@ export default function SpeakLevelPage() {
 	const [hasSession, setHasSession] = useState(false);
 	const [isPremium, setIsPremium] = useState(false);
 	const recognitionRef = useRef<SpeechRecognition | null>(null);
+	const listenTimeoutRef = useRef<number | null>(null);
 
 	const parts = levelId.split("-");
 	const stage = parts[0] ?? "beginner";
@@ -168,7 +178,13 @@ export default function SpeakLevelPage() {
 
 	useEffect(() => {
 		return () => {
-			recognitionRef.current?.stop();
+			if (listenTimeoutRef.current) window.clearTimeout(listenTimeoutRef.current);
+			stopBanglaAudio();
+			try {
+				recognitionRef.current?.abort?.();
+			} catch {
+				// ignore
+			}
 		};
 	}, []);
 
@@ -218,6 +234,11 @@ export default function SpeakLevelPage() {
 		if (examPassed) {
 			window.localStorage.setItem(`completed_${levelId}`, "true");
 			window.localStorage.setItem(`speak_completed_${levelId}`, "true");
+			void saveLevelProgress(levelId, {
+				completed: true,
+				speakCompleted: true,
+				studiedAtMs: Date.now(),
+			});
 		} else {
 			window.localStorage.removeItem(`completed_${levelId}`);
 			window.localStorage.removeItem(`speak_completed_${levelId}`);
@@ -260,6 +281,7 @@ export default function SpeakLevelPage() {
 			return;
 		}
 
+		stopBanglaAudio();
 		window.speechSynthesis.cancel();
 		const utterance = new SpeechSynthesisUtterance(activeWord.word);
 		utterance.lang = "en-US";
@@ -275,6 +297,16 @@ export default function SpeakLevelPage() {
 		}
 
 		window.speechSynthesis.speak(utterance);
+	};
+
+	const speakBangla = () => {
+		if (!activeWord) return;
+		playBanglaMeaning({
+			stage,
+			file,
+			index: currentIndex,
+			text: activeWord.bangla,
+		});
 	};
 
 	const finalizeWrongAttempt = () => {
@@ -362,54 +394,153 @@ export default function SpeakLevelPage() {
 			return;
 		}
 
+		// Stop any previous session before starting a new one.
+		try {
+			recognitionRef.current?.abort?.();
+		} catch {
+			// ignore
+		}
+		if (listenTimeoutRef.current) window.clearTimeout(listenTimeoutRef.current);
+
 		setResultState("none");
 		setListenState("listening");
 
+		const targetWord = activeWord.word;
 		const SpeechRecognitionCtor = window.SpeechRecognition || window.webkitSpeechRecognition;
 		const recognition = new SpeechRecognitionCtor();
 		recognition.lang = "en-US";
 		recognition.continuous = false;
-		recognition.interimResults = false;
+		// Interim results let us accept a correct answer the instant it is heard,
+		// instead of waiting for the browser to detect end-of-speech (~1-2s).
+		recognition.interimResults = true;
+		recognition.maxAlternatives = 5;
+
+		let settled = false;
+		let lastHeard = "";
+
+		const stopRecognition = () => {
+			if (listenTimeoutRef.current) {
+				window.clearTimeout(listenTimeoutRef.current);
+				listenTimeoutRef.current = null;
+			}
+			try {
+				if (recognition.abort) recognition.abort();
+				else recognition.stop();
+			} catch {
+				// ignore
+			}
+		};
+
+		const settle = (transcript: string) => {
+			if (settled) return;
+			settled = true;
+			setListenState("idle");
+			stopRecognition();
+			handleRecognitionResult(transcript);
+		};
 
 		recognition.onresult = (event: SpeechRecognitionEvent) => {
+			if (settled) return;
 			const alternatives: string[] = [];
+			let hasFinal = false;
 			for (let resultIndex = 0; resultIndex < event.results.length; resultIndex++) {
 				const result = event.results[resultIndex];
+				if (result?.isFinal) hasFinal = true;
 				for (let altIndex = 0; altIndex < (result?.length ?? 0); altIndex++) {
 					const transcript = result[altIndex]?.transcript?.trim();
 					if (transcript) alternatives.push(transcript);
 				}
 			}
 
-			const selectedTranscript = alternatives[0] ?? "";
-			const matchedTranscript = alternatives.find((t) => isTranscriptMatch(t, activeWord.word));
+			if (alternatives[0]) {
+				lastHeard = alternatives[0];
+			}
 
-			handleRecognitionResult(matchedTranscript ?? selectedTranscript);
+			const matchedTranscript = alternatives.find((t) => isTranscriptMatch(t, targetWord));
+			if (matchedTranscript) {
+				// Correct — respond immediately, even on an interim result.
+				settle(matchedTranscript);
+				return;
+			}
+
+			if (hasFinal) {
+				settle(lastHeard);
+			}
 		};
 
 		recognition.onerror = (event: { error: string }) => {
 			console.log("Speech recognition error:", event.error);
+			if (settled) return;
+
+			if (event.error === "aborted") {
+				return;
+			}
 
 			if (event.error === "no-speech") {
+				settled = true;
+				stopRecognition();
 				setListenState("idle");
 				return;
 			}
 
-			if (event.error === "not-allowed" || event.error === "permission-denied") {
+			if (event.error === "not-allowed" || event.error === "permission-denied" || event.error === "service-not-allowed") {
+				settled = true;
+				stopRecognition();
 				setListenState("idle");
 				alert("মাইক্রোফোন permission দিন। Browser এর address bar এ click করে Microphone Allow করুন।");
 				return;
 			}
 
-			finalizeWrongAttempt();
+			if (event.error === "network") {
+				settled = true;
+				stopRecognition();
+				setListenState("idle");
+				alert("ইন্টারনেট সংযোগ দুর্বল। আবার চেষ্টা করুন।");
+				return;
+			}
+
+			if (lastHeard) settle(lastHeard);
+			else {
+				settled = true;
+				stopRecognition();
+				setListenState("idle");
+			}
 		};
 
 		recognition.onend = () => {
+			// Some browsers (notably iOS Safari) end without a final result.
+			if (!settled) {
+				if (lastHeard) {
+					settle(lastHeard);
+				} else {
+					settled = true;
+					if (listenTimeoutRef.current) window.clearTimeout(listenTimeoutRef.current);
+				}
+			}
 			setListenState("idle");
 		};
 
 		recognitionRef.current = recognition;
-		recognition.start();
+
+		// Safety net: never leave the mic hanging (iOS can stall silently).
+		listenTimeoutRef.current = window.setTimeout(() => {
+			if (settled) return;
+			if (lastHeard) settle(lastHeard);
+			else {
+				settled = true;
+				stopRecognition();
+				setListenState("idle");
+			}
+		}, 7000);
+
+		try {
+			recognition.start();
+		} catch (error) {
+			console.log("Speech recognition start failed:", error);
+			settled = true;
+			stopRecognition();
+			setListenState("idle");
+		}
 	};
 
 	const handleRetry = () => {
@@ -597,25 +728,51 @@ export default function SpeakLevelPage() {
 												<p className="mt-2 text-xs text-slate-400 sm:text-sm">{activeWord.phonetic}</p>
 												<p className="mt-2 text-sm font-bold text-white sm:mt-3 sm:text-base">{activeWord.example}</p>
 											</div>
-											<div className="flex flex-col items-center gap-1 self-start">
-												<button
-													type="button"
-													onClick={speakWord}
-													className="inline-flex h-12 w-12 items-center justify-center rounded-2xl border border-white/25 bg-white/15 transition hover:bg-white/20 active:scale-95 active:bg-white/25 cursor-pointer sm:h-16 sm:w-16 sm:hover:scale-105 sm:active:scale-95"
-													aria-label="Play pronunciation"
-												>
-													<img src="/icons/premium/megaphone-front-premium.svg" alt="Pronunciation" className="h-6 w-6 sm:h-8 sm:w-8" />
-												</button>
-												<p className="text-xs font-semibold text-white">শুনুন</p>
+											<div className="flex items-start gap-3 self-start">
+												<div className="flex flex-col items-center gap-1">
+													<button
+														type="button"
+														onClick={speakWord}
+														className="inline-flex h-12 w-12 items-center justify-center rounded-2xl border border-white/25 bg-white/15 transition hover:bg-white/20 active:scale-95 active:bg-white/25 cursor-pointer sm:h-16 sm:w-16 sm:hover:scale-105 sm:active:scale-95"
+														aria-label="Play English pronunciation"
+													>
+														<img src="/icons/premium/megaphone-front-premium.svg" alt="English" className="h-6 w-6 sm:h-8 sm:w-8" />
+													</button>
+													<p className="text-xs font-semibold text-white">EN শুনুন</p>
+												</div>
+												<div className="flex flex-col items-center gap-1">
+													<button
+														type="button"
+														onClick={speakBangla}
+														className="inline-flex h-12 w-12 items-center justify-center rounded-2xl border border-emerald-300/35 bg-emerald-400/15 transition hover:bg-emerald-400/25 active:scale-95 cursor-pointer sm:h-16 sm:w-16 sm:hover:scale-105 sm:active:scale-95"
+														aria-label="Play Bangla meaning"
+													>
+														<img src="/icons/premium/megaphone-front-premium.svg" alt="Bangla" className="h-6 w-6 sm:h-8 sm:w-8" />
+													</button>
+													<p className="text-xs font-semibold text-emerald-300">বাংলা</p>
+												</div>
 											</div>
 										</div>
 									</>
 								) : (
-									<>
-										<p className="text-sm uppercase tracking-[0.2em] text-slate-400">বাংলা অর্থ</p>
-										<h1 className="mt-2 text-3xl font-bold text-emerald-300 sm:text-4xl">{activeWord.bangla}</h1>
-										<p className="mt-3 text-sm font-semibold text-slate-300">ইংরেজি phrase নিজে বলুন, hint দেখানো হবে না।</p>
-									</>
+									<div className="flex items-start justify-between gap-4">
+										<div>
+											<p className="text-sm uppercase tracking-[0.2em] text-slate-400">বাংলা অর্থ</p>
+											<h1 className="mt-2 text-3xl font-bold text-emerald-300 sm:text-4xl">{activeWord.bangla}</h1>
+											<p className="mt-3 text-sm font-semibold text-slate-300">ইংরেজি phrase নিজে বলুন, hint দেখানো হবে না।</p>
+										</div>
+										<div className="flex flex-col items-center gap-1 self-start">
+											<button
+												type="button"
+												onClick={speakBangla}
+												className="inline-flex h-12 w-12 items-center justify-center rounded-2xl border border-emerald-300/35 bg-emerald-400/15 transition hover:bg-emerald-400/25 active:scale-95 cursor-pointer sm:h-14 sm:w-14 sm:hover:scale-105 sm:active:scale-95"
+												aria-label="Play Bangla meaning"
+											>
+												<img src="/icons/premium/megaphone-front-premium.svg" alt="Bangla" className="h-6 w-6" />
+											</button>
+											<p className="text-xs font-semibold text-emerald-300">বাংলা</p>
+										</div>
+									</div>
 								)}
 							</div>
 

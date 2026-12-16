@@ -8,11 +8,10 @@
     "definition": "A district with a government that typically encloses no other governed districts; a borough, city, or incorporated town or village.",
     "example": "In BCS preparation, _______ is used to explain policy decisions in exam answers. with focus on a district with a government that typically encloses.",
     "synonyms": [
-      "related to municipality"
+      "town",
+      "city"
     ],
-    "antonyms": [
-      "non municipality"
-    ],
+    "antonyms": [],
     "examTags": [
       "BCS"
     ],
@@ -27,11 +26,10 @@
     "definition": "A local law",
     "example": "For administrative analysis, _______ clarifies institutional responsibilities for conceptual clarity. where a similar notion is regulation.",
     "synonyms": [
-      "regulation"
+      "law",
+      "decree"
     ],
-    "antonyms": [
-      "non ordinance"
-    ],
+    "antonyms": [],
     "examTags": [
       "BCS"
     ],
@@ -46,12 +44,10 @@
     "definition": "A formal council summoned (especially by a monarch) to discuss important issues.",
     "example": "For administrative analysis, _______ clarifies institutional responsibilities for conceptual clarity. where a similar notion is fantan.",
     "synonyms": [
-      "fantan",
-      "sevens"
+      "legislature",
+      "assembly"
     ],
-    "antonyms": [
-      "non parliament"
-    ],
+    "antonyms": [],
     "examTags": [
       "BCS"
     ],
@@ -66,12 +62,10 @@
     "definition": "The people living within a political or geographical boundary.",
     "example": "In governance-focused writing, _______ is used to explain policy decisions in exam answers. with focus on the people living within a political or geographical.",
     "synonyms": [
-      "populating",
-      "universe"
+      "residents",
+      "people"
     ],
-    "antonyms": [
-      "non population"
-    ],
+    "antonyms": [],
     "examTags": [
       "BCS"
     ],
@@ -86,11 +80,11 @@
     "definition": "The purchasing department of a company.",
     "example": "In governance-focused writing, _______ supports arguments about public administration in public sector contexts. to explain the idea of the purchasing department of a company.",
     "synonyms": [
-      "procurance",
-      "procural"
+      "purchasing",
+      "buying"
     ],
     "antonyms": [
-      "non procurement"
+      "selling"
     ],
     "examTags": [
       "BCS"
@@ -106,14 +100,10 @@
     "definition": "A planned endeavor, usually with a specific goal and accomplished in several steps or stages.",
     "example": "For better administration, the department would _______ while maintaining accountability across districts. as it is close to cast.",
     "synonyms": [
-      "cast",
-      "throw",
-      "extend",
-      "jut"
+      "plan",
+      "venture"
     ],
-    "antonyms": [
-      "not project"
-    ],
+    "antonyms": [],
     "examTags": [
       "BCS"
     ],
@@ -128,13 +118,12 @@
     "definition": "The people in general, regardless of membership of any particular group.",
     "example": "The district plan required a _______ to ensure transparent implementation across agencies. with focus on the people in general, regardless of membership of.",
     "synonyms": [
-      "state",
-      "common",
-      "community",
-      "open"
+      "open",
+      "common"
     ],
     "antonyms": [
-      "private"
+      "private",
+      "secret"
     ],
     "examTags": [
       "BCS"
@@ -150,11 +139,12 @@
     "definition": "The income returned by an investment.",
     "example": "For better administration, the department would _______ to address field-level challenges for effective governance. where a similar notion is net sales.",
     "synonyms": [
-      "net sales",
-      "turnover"
+      "income",
+      "earnings"
     ],
     "antonyms": [
-      "not revenue"
+      "expense",
+      "cost"
     ],
     "examTags": [
       "BCS"
@@ -170,15 +160,10 @@
     "definition": "An act of being of assistance to someone.",
     "example": "In the policy memo, officers agreed to _______ to improve service delivery in public offices. with focus on an act of being of assistance to someone.",
     "synonyms": [
-      "be with",
-      "go to bed with",
-      "sleep with",
-      "attend"
+      "help",
+      "assistance"
     ],
-    "antonyms": [
-      "good",
-      "capital"
-    ],
+    "antonyms": [],
     "examTags": [
       "BCS"
     ],
@@ -193,13 +178,12 @@
     "definition": "(of a polity) The state of making laws and controlling resources without the coercion of other nations.",
     "example": "In governance-focused writing, _______ is used to explain policy decisions in exam answers. with focus on (of a polity) the state of making laws.",
     "synonyms": [
-      "autarchy",
       "independence",
-      "nationality",
-      "nationhood"
+      "autonomy"
     ],
     "antonyms": [
-      "non sovereignty"
+      "dependence",
+      "subjection"
     ],
     "examTags": [
       "BCS"
@@ -215,12 +199,10 @@
     "definition": "Written law, as laid down by the legislature.",
     "example": "In BCS preparation, _______ is used to explain policy decisions in exam answers. with focus on written law, as laid down by the legislature.",
     "synonyms": [
-      "codified",
-      "legislative act"
+      "law",
+      "act"
     ],
-    "antonyms": [
-      "non statute"
-    ],
+    "antonyms": [],
     "examTags": [
       "BCS"
     ],
@@ -235,11 +217,10 @@
     "definition": "Financial support or assistance, such as a grant.",
     "example": "In governance-focused writing, _______ is used to explain policy decisions in exam answers. with focus on financial support or assistance, such as a grant.",
     "synonyms": [
-      "related to subsidy"
+      "grant",
+      "aid"
     ],
-    "antonyms": [
-      "tax"
-    ],
+    "antonyms": [],
     "examTags": [
       "BCS"
     ],
@@ -255,11 +236,10 @@
     "example": "In governance-focused writing, _______ is used to explain policy decisions in exam answers. with focus on the act or instance of supervising.",
     "synonyms": [
       "oversight",
-      "superintendence",
-      "supervising"
+      "guidance"
     ],
     "antonyms": [
-      "non supervision"
+      "neglect"
     ],
     "examTags": [
       "BCS"
@@ -275,13 +255,12 @@
     "definition": "The quality of being transparent; transparence.",
     "example": "For administrative analysis, _______ helps connect reform with practice for policy evaluation. as it is close to foil.",
     "synonyms": [
-      "foil",
-      "transparence",
-      "transparentness"
+      "openness",
+      "clarity"
     ],
     "antonyms": [
-      "opacity",
-      "opaqueness"
+      "secrecy",
+      "opacity"
     ],
     "examTags": [
       "BCS"
@@ -297,13 +276,12 @@
     "definition": "The act of uniting or joining two or more things into one.",
     "example": "For better administration, the department would _______ while maintaining accountability across districts. as it is close to coalition.",
     "synonyms": [
-      "coalition",
-      "combination",
-      "junction"
+      "alliance",
+      "merger"
     ],
     "antonyms": [
-      "separation",
-      "nonunion"
+      "division",
+      "separation"
     ],
     "examTags": [
       "BCS"
@@ -319,12 +297,12 @@
     "definition": "Health, safety, happiness and prosperity; well-being in any respect.",
     "example": "For better administration, the department would _______ to address field-level challenges for effective governance. where a similar notion is income support.",
     "synonyms": [
-      "income support",
-      "public assistance",
-      "social security"
+      "well-being",
+      "benefit"
     ],
     "antonyms": [
-      "ill-being"
+      "harm",
+      "hardship"
     ],
     "examTags": [
       "BCS"
@@ -340,13 +318,10 @@
     "definition": "An administrative division of an area.",
     "example": "In the policy memo, officers agreed to _______ before implementing the reform under the new policy. to explain the idea of an administrative division of an area.",
     "synonyms": [
-      "territory",
-      "zone",
-      "local"
+      "area",
+      "region"
     ],
-    "antonyms": [
-      "not district"
-    ],
+    "antonyms": [],
     "examTags": [
       "BCS"
     ],
@@ -361,10 +336,12 @@
     "definition": "An entity or event with scope limited to a single region.",
     "example": "The report recommended a _______ to improve administrative outcomes during reform efforts. to explain the idea of an entity or event with scope limited to.",
     "synonyms": [
-      "territorial"
+      "local",
+      "provincial"
     ],
     "antonyms": [
-      "non regional"
+      "national",
+      "global"
     ],
     "examTags": [
       "BCS"
@@ -380,11 +357,10 @@
     "definition": "The amount of money or resources earmarked for a particular institution, activity or time-frame.",
     "example": "The ministry planned to _______ before implementing the reform under the new policy. to explain the idea of the amount of money or resources earmarked for.",
     "synonyms": [
-      "low-cost"
+      "plan",
+      "allocate"
     ],
-    "antonyms": [
-      "not budget"
-    ],
+    "antonyms": [],
     "examTags": [
       "BCS"
     ],
@@ -399,11 +375,10 @@
     "definition": "An agency headed by a director, usually a subdivision of a major government department.",
     "example": "In governance-focused writing, _______ supports arguments about public administration in public sector contexts. to explain the idea of an agency headed by a director, usually a.",
     "synonyms": [
-      "board of directors"
+      "department",
+      "bureau"
     ],
-    "antonyms": [
-      "non directorate"
-    ],
+    "antonyms": [],
     "examTags": [
       "BCS"
     ],

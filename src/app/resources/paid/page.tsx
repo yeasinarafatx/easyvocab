@@ -13,7 +13,6 @@ interface Resource {
 
 export default function PaidResourcesPage() {
   const [resources, setResources] = useState<Resource[]>([]);
-  const [error, setError] = useState("");
   const [loading, setLoading] = useState(true);
   const [isPremium, setIsPremium] = useState(false);
   const router = useRouter();
@@ -80,7 +79,7 @@ export default function PaidResourcesPage() {
         .order("order", { ascending: true });
 
       if (fetchError) {
-        setError(fetchError.message);
+        console.warn("Paid resources fetch failed:", fetchError.message);
         // Try to use stale cache if available
         if (cachedData) {
           try {
@@ -104,7 +103,7 @@ export default function PaidResourcesPage() {
         }
       }
     } catch (err: any) {
-      setError(err.message || "Failed to fetch resources");
+      console.warn("Paid resource check failed:", err?.message || err);
     } finally {
       setLoading(false);
     }
@@ -205,12 +204,6 @@ export default function PaidResourcesPage() {
             <h1 className="mt-2 text-4xl font-extrabold text-amber-100">Premium Resources</h1>
             <p className="mt-3 text-slate-300">প্রিমিয়াম সদস্যদের জন্য বিশেষ সামগ্রী ডাউনলোড করুন</p>
           </div>
-
-          {error && (
-            <div className="mb-6 rounded-lg border border-red-300/30 bg-red-300/10 p-4 text-red-200">
-              {error}
-            </div>
-          )}
 
           {resources.length === 0 ? (
             <div className="rounded-lg border border-white/10 bg-white/5 p-12 text-center">

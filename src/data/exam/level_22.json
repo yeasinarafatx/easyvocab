@@ -8,11 +8,10 @@
     "definition": "An open-topped box that can be slid in and out of the cabinet that contains it, used for storing clothing or other articles.",
     "example": "In financial operations, _______ helps explain operational procedures for practical understanding. where a similar notion is draftsman.",
     "synonyms": [
-      "draftsman"
+      "compartment",
+      "tray"
     ],
-    "antonyms": [
-      "non drawer"
-    ],
+    "antonyms": [],
     "examTags": [
       "Bank"
     ],
@@ -27,11 +26,12 @@
     "definition": "Fairness, impartiality, or justice as determined in light of \"natural law\" or \"natural right\".",
     "example": "In financial operations, _______ helps explain operational procedures for practical understanding. where a similar notion is fairness.",
     "synonyms": [
-      "fairness"
+      "fairness",
+      "justice"
     ],
     "antonyms": [
       "inequity",
-      "unfairness"
+      "bias"
     ],
     "examTags": [
       "Bank"
@@ -47,11 +47,10 @@
     "definition": "A written instrument, such as a deed, temporarily deposited with a neutral third party (the escrow agent), by the agreement of two parties to a valid contract. The escrow agent will deliver the document to the benefited party when the conditions of the contract have been met. The depositor has no control over the instrument in escrow.",
     "example": "Before final approval, the audit team had to _______ to maintain financial accuracy during routine operations. to explain the idea of a written instrument, such as a deed, temporarily.",
     "synonyms": [
-      "related to escrow"
+      "trust fund",
+      "deposit"
     ],
-    "antonyms": [
-      "not escrow"
-    ],
+    "antonyms": [],
     "examTags": [
       "Bank"
     ],
@@ -66,14 +65,10 @@
     "definition": "An act of exchanging or trading.",
     "example": "In branch-level training, _______ plays an important role in decision-making in real scenarios. as it is close to convert.",
     "synonyms": [
-      "convert",
-      "change",
-      "interchange",
-      "commute"
+      "trade",
+      "swap"
     ],
-    "antonyms": [
-      "non exchange"
-    ],
+    "antonyms": [],
     "examTags": [
       "Bank"
     ],
@@ -88,13 +83,12 @@
     "definition": "A spending or consuming, often a disbursement of funds.",
     "example": "Before final approval, the audit team had to _______ before posting the final report in the branch office. with focus on a spending or consuming, often a disbursement of.",
     "synonyms": [
-      "charge",
       "cost",
-      "disbursement",
-      "expenditure"
+      "spending"
     ],
     "antonyms": [
-      "not expense"
+      "income",
+      "revenue"
     ],
     "examTags": [
       "Bank"
@@ -110,14 +104,10 @@
     "definition": "A sum or source of money.",
     "example": "During reconciliation, analysts were asked to _______ while checking transaction history for the bank statement. as it is close to stock.",
     "synonyms": [
-      "stock",
-      "store",
-      "investment company",
-      "investment trust"
+      "capital",
+      "reserve"
     ],
-    "antonyms": [
-      "not fund"
-    ],
+    "antonyms": [],
     "examTags": [
       "Bank"
     ],
@@ -132,13 +122,11 @@
     "definition": "A thicket of bushes or other shrubbery, especially one planted as a fence between two portions of land, or to separate the parts of a garden.",
     "example": "In bank exam practice, _______ is frequently tested in objective questions during assessments. to explain the idea of a thicket of bushes or other shrubbery, especially.",
     "synonyms": [
-      "elude",
-      "circumvent",
-      "evade",
-      "dodge"
+      "barrier",
+      "safeguard"
     ],
     "antonyms": [
-      "non hedge"
+      "exposure"
     ],
     "examTags": [
       "Bank"
@@ -154,12 +142,11 @@
     "definition": "The price paid for obtaining, or price received for providing, money or goods in a credit transaction, calculated as a fraction of the amount or value of what was borrowed.",
     "example": "Before final approval, the audit team had to _______ before posting the final report in the branch office. with focus on the price paid for obtaining, or price received.",
     "synonyms": [
-      "cost of money",
-      "oker"
+      "return",
+      "yield"
     ],
     "antonyms": [
-      "bore",
-      "disinterest"
+      "principal"
     ],
     "examTags": [
       "Bank"
@@ -175,13 +162,11 @@
     "definition": "(operations) The stock of an item on hand at a particular location or business.",
     "example": "The branch manager instructed staff to _______ while checking transaction history for the bank statement. as it is close to index.",
     "synonyms": [
-      "index",
-      "inventorize",
-      "take inventory",
-      "take stock"
+      "stock",
+      "supply"
     ],
     "antonyms": [
-      "not inventory"
+      "shortage"
     ],
     "examTags": [
       "Bank"
@@ -197,10 +182,11 @@
     "definition": "A bill; a commercial document issued by a seller to a buyer indicating the products, quantities and agreed prices for products or services that the seller has already provided the buyer with. An invoice indicates that, unless paid in advance, payment is due by the buyer to the seller, according to the agreed terms.",
     "example": "To reduce risk, officers must _______ before posting the final report in the branch office. with focus on a bill; a commercial document issued by a.",
     "synonyms": [
-      "shipment"
+      "bill",
+      "statement"
     ],
     "antonyms": [
-      "not invoice"
+      "receipt"
     ],
     "examTags": [
       "Bank"
@@ -216,11 +202,10 @@
     "definition": "A book for keeping notes, especially one for keeping accounting records; a record book, a register.",
     "example": "To reduce risk, officers must _______ before posting the final report in the branch office. with focus on a book for keeping notes, especially one for.",
     "synonyms": [
-      "ligger"
+      "account book",
+      "register"
     ],
-    "antonyms": [
-      "not ledger"
-    ],
+    "antonyms": [],
     "examTags": [
       "Bank"
     ],
@@ -235,10 +220,8 @@
     "definition": "The degree of which something is in high supply and demand, making it easily convertible to cash",
     "example": "In bank exam practice, _______ is treated as a core concept for candidates. with focus on the degree of which something is in high.",
     "synonyms": [
-      "fluidity",
-      "liquid",
-      "liquidness",
-      "fluidness"
+      "solvency",
+      "cash flow"
     ],
     "antonyms": [
       "illiquidity"
@@ -257,12 +240,11 @@
     "definition": "An act or instance of lending, an act or instance of granting something for temporary use.",
     "example": "During reconciliation, analysts were asked to _______ for stronger compliance control in daily banking practice. where a similar notion is lending.",
     "synonyms": [
-      "lending",
-      "loaning",
-      "principal"
+      "credit",
+      "advance"
     ],
     "antonyms": [
-      "borrow"
+      "repayment"
     ],
     "examTags": [
       "Bank"
@@ -278,11 +260,10 @@
     "definition": "A special form of secured loan where the purpose of the loan must be specified to the lender, to purchase assets that must be fixed (not movable) property, such as a house or piece of farm land. The assets are registered as the legal property of the borrower but the lender can seize them and dispose of them if they are not satisfied with the manner in which the repayment of the loan is conducted by the borrower. Once the loan is fully repaid, the lender loses this right of seizure and the assets are then deemed to be unencumbered.",
     "example": "The branch manager instructed staff to _______ while checking transaction history for the bank statement. as it is close to related to mortgage.",
     "synonyms": [
-      "related to mortgage"
+      "home loan",
+      "pledge"
     ],
-    "antonyms": [
-      "not mortgage"
-    ],
+    "antonyms": [],
     "examTags": [
       "Bank"
     ],
@@ -297,10 +278,11 @@
     "definition": "The act of overdrawing a bank account.",
     "example": "To reduce risk, officers must _______ before posting the final report in the branch office. with focus on the act of overdrawing a bank account.",
     "synonyms": [
-      "related to overdraft"
+      "deficit",
+      "shortfall"
     ],
     "antonyms": [
-      "not overdraft"
+      "surplus"
     ],
     "examTags": [
       "Bank"
@@ -316,12 +298,12 @@
     "definition": "The act of paying.",
     "example": "In bank exam practice, _______ is treated as a core concept for candidates. with focus on the act of paying.",
     "synonyms": [
-      "scot"
+      "remittance",
+      "settlement"
     ],
     "antonyms": [
-      "default",
       "nonpayment",
-      "nonremittal"
+      "debt"
     ],
     "examTags": [
       "Bank"
@@ -337,10 +319,12 @@
     "definition": "Total income or cash flow minus expenditures. The money or other benefit a non-governmental organization or individual receives in exchange for products and services sold at an advertised price.",
     "example": "To reduce risk, officers must _______ to maintain financial accuracy during routine operations. to explain the idea of total income or cash flow minus expenditures. the.",
     "synonyms": [
-      "gain"
+      "gain",
+      "earnings"
     ],
     "antonyms": [
-      "loss"
+      "loss",
+      "deficit"
     ],
     "examTags": [
       "Bank"
@@ -356,11 +340,10 @@
     "definition": "The worth of something; value.",
     "example": "Before final approval, the audit team had to _______ before posting the final report in the branch office. with focus on the worth of something; value.",
     "synonyms": [
-      "rank"
+      "price",
+      "value"
     ],
-    "antonyms": [
-      "not rate"
-    ],
+    "antonyms": [],
     "examTags": [
       "Bank"
     ],
@@ -375,12 +358,11 @@
     "definition": "The act of receiving, or the fact of having been received.",
     "example": "To reduce risk, officers must _______ to maintain financial accuracy during routine operations. to explain the idea of the act of receiving, or the fact of.",
     "synonyms": [
-      "acknowledge",
-      "reception",
-      "receiving"
+      "voucher",
+      "proof"
     ],
     "antonyms": [
-      "not receipt"
+      "invoice"
     ],
     "examTags": [
       "Bank"
@@ -396,12 +378,10 @@
     "definition": "The act of transmitting money, bills, etc. to a distant place, in return or payment for goods purchased.",
     "example": "In branch-level training, _______ helps explain operational procedures for practical understanding. where a similar notion is remission.",
     "synonyms": [
-      "remission",
-      "remittal"
+      "payment",
+      "transfer"
     ],
-    "antonyms": [
-      "non remittance"
-    ],
+    "antonyms": [],
     "examTags": [
       "Bank"
     ],

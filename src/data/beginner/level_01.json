@@ -4,139 +4,179 @@
     "pos": "verb",
     "phonetic": "/əˈbændən/",
     "bangla": "ত্যাগ করা",
-    "example": "He had to abandon his car in the snow."
+    "example": "He had to abandon his car in the snow.",
+    "synonyms": ["leave", "quit"],
+    "antonyms": ["keep", "stay"]
   },
   {
     "word": "abstract",
     "pos": "adjective",
     "phonetic": "/ˈæbstrækt/",
     "bangla": "বিমূর্ত",
-    "example": "The painting was very abstract."
+    "example": "The painting was very abstract.",
+    "synonyms": ["conceptual", "ideal"],
+    "antonyms": ["concrete", "real"]
   },
   {
     "word": "accelerate",
     "pos": "verb",
     "phonetic": "/əkˈseləreɪt/",
     "bangla": "ত্বরান্বিত করা",
-    "example": "The car began to accelerate down the highway."
+    "example": "The car began to accelerate down the highway.",
+    "synonyms": ["speed up", "hasten"],
+    "antonyms": ["slow down", "delay"]
   },
   {
     "word": "accommodate",
     "pos": "verb",
     "phonetic": "/əˈkɒmədeɪt/",
     "bangla": "সামঞ্জস্য করা",
-    "example": "The hotel can accommodate up to 200 guests."
+    "example": "The hotel can accommodate up to 200 guests.",
+    "synonyms": ["house", "fit"],
+    "antonyms": ["reject", "refuse"]
   },
   {
     "word": "accumulate",
     "pos": "verb",
     "phonetic": "/əˈkjuːmjuleɪt/",
     "bangla": "সংগ্রহ করা",
-    "example": "Dust will accumulate on the shelf if you don't clean it."
+    "example": "Dust will accumulate on the shelf if you don't clean it.",
+    "synonyms": ["gather", "collect"],
+    "antonyms": ["scatter", "spend"]
   },
   {
     "word": "accurate",
     "pos": "adjective",
     "phonetic": "/ˈækjərət/",
     "bangla": "নির্ভুল",
-    "example": "The scientist made an accurate measurement."
+    "example": "The scientist made an accurate measurement.",
+    "synonyms": ["exact", "correct"],
+    "antonyms": ["wrong", "inaccurate"]
   },
   {
     "word": "acquire",
     "pos": "verb",
     "phonetic": "/əˈkwaɪər/",
     "bangla": "অর্জন করা",
-    "example": "She worked hard to acquire new skills."
+    "example": "She worked hard to acquire new skills.",
+    "synonyms": ["gain", "obtain"],
+    "antonyms": ["lose", "give up"]
   },
   {
     "word": "acute",
     "pos": "adjective",
     "phonetic": "/əˈkjuːt/",
     "bangla": "তীক্ষ্ণ",
-    "example": "He suffered from acute pain in his leg."
+    "example": "He suffered from acute pain in his leg.",
+    "synonyms": ["sharp", "severe"],
+    "antonyms": ["mild", "dull"]
   },
   {
     "word": "adapt",
     "pos": "verb",
     "phonetic": "/əˈdæpt/",
     "bangla": "খাপ খাইয়ে নেওয়া",
-    "example": "Animals adapt to their environment over time."
+    "example": "Animals adapt to their environment over time.",
+    "synonyms": ["adjust", "fit"],
+    "antonyms": ["resist"]
   },
   {
     "word": "adequate",
     "pos": "adjective",
     "phonetic": "/ˈædɪkwət/",
     "bangla": "পর্যাপ্ত",
-    "example": "We have adequate supplies for the project."
+    "example": "We have adequate supplies for the project.",
+    "synonyms": ["enough", "sufficient"],
+    "antonyms": ["lacking", "insufficient"]
   },
   {
     "word": "adjacent",
     "pos": "adjective",
     "phonetic": "/əˈdʒeɪsənt/",
     "bangla": "সংলগ্ন",
-    "example": "The two houses are adjacent to each other."
+    "example": "The two houses are adjacent to each other.",
+    "synonyms": ["nearby", "next to"],
+    "antonyms": ["far", "distant"]
   },
   {
     "word": "admire",
     "pos": "verb",
     "phonetic": "/ədˈmaɪər/",
     "bangla": "প্রশংসা করা",
-    "example": "I admire her courage and determination."
+    "example": "I admire her courage and determination.",
+    "synonyms": ["praise", "respect"],
+    "antonyms": ["dislike", "despise"]
   },
   {
     "word": "adolescent",
     "pos": "noun",
     "phonetic": "/ˌædəˈlesənt/",
     "bangla": "কিশোর",
-    "example": "The adolescent years can be challenging."
+    "example": "The adolescent years can be challenging.",
+    "synonyms": ["teenager", "youth"],
+    "antonyms": ["adult"]
   },
   {
     "word": "adopt",
     "pos": "verb",
     "phonetic": "/əˈdɒpt/",
     "bangla": "গ্রহণ করা",
-    "example": "The family decided to adopt a child."
+    "example": "The family decided to adopt a child.",
+    "synonyms": ["accept", "take"],
+    "antonyms": ["reject", "abandon"]
   },
   {
     "word": "adore",
     "pos": "verb",
     "phonetic": "/əˈdɔːr/",
     "bangla": "পূজা করা",
-    "example": "She adores her grandmother."
+    "example": "She adores her grandmother.",
+    "synonyms": ["love", "cherish"],
+    "antonyms": ["hate", "detest"]
   },
   {
     "word": "adorn",
     "pos": "verb",
     "phonetic": "/əˈdɔːrn/",
     "bangla": "সজ্জিত করা",
-    "example": "Flowers adorned the wedding hall."
+    "example": "Flowers adorned the wedding hall.",
+    "synonyms": ["decorate", "beautify"],
+    "antonyms": ["spoil", "strip"]
   },
   {
     "word": "adverse",
     "pos": "adjective",
     "phonetic": "/ˈædvɜːrs/",
     "bangla": "বিরূপ",
-    "example": "The adverse weather prevented the game."
+    "example": "The adverse weather prevented the game.",
+    "synonyms": ["harmful", "hostile"],
+    "antonyms": ["favorable", "helpful"]
   },
   {
     "word": "advocate",
     "pos": "verb",
     "phonetic": "/ˈædvəkeɪt/",
     "bangla": "সমর্থন করা",
-    "example": "He advocates for environmental protection."
+    "example": "He advocates for environmental protection.",
+    "synonyms": ["support", "promote"],
+    "antonyms": ["oppose", "reject"]
   },
   {
     "word": "affection",
     "pos": "noun",
     "phonetic": "/əˈfekʃən/",
     "bangla": "স্নেহ",
-    "example": "She showed great affection for her pets."
+    "example": "She showed great affection for her pets.",
+    "synonyms": ["love", "fondness"],
+    "antonyms": ["hatred", "dislike"]
   },
   {
     "word": "afford",
     "pos": "verb",
     "phonetic": "/əˈfɔːrd/",
     "bangla": "সামর্থ্য রাখা",
-    "example": "We cannot afford to buy a new house."
+    "example": "We cannot afford to buy a new house.",
+    "synonyms": ["bear", "manage"],
+    "antonyms": []
   }
 ]

@@ -40,12 +40,43 @@ execute function public.update_resources_updated_at();
 
 alter table public.resources enable row level security;
 
-drop policy if exists "Anyone can read visible resources" on public.resources;
-create policy "Anyone can read visible resources"
+revoke all on public.resources from anon, authenticated;
+grant select on public.resources to anon, authenticated;
+grant insert, update, delete on public.resources to authenticated;
+
+-- Everyone can read free visible resources.
+drop policy if exists "Free resources visible to everyone" on public.resources;
+create policy "Free resources visible to everyone"
 on public.resources
 for select
-using (visible = true);
+to anon, authenticated
+using (visible = true and is_free = true);
 
+-- Premium users can read both free and premium visible resources.
+create or replace function public.is_premium_user()
+returns boolean
+language sql
+stable
+security definer
+set search_path = public
+as $$
+	select exists (
+		select 1
+		from public.profiles p
+		where p.id = auth.uid()
+			and coalesce(p.is_premium, false) = true
+	);
+$$;
+
+drop policy if exists "Premium users can read premium resources" on public.resources;
+create policy "Premium users can read premium resources"
+on public.resources
+for select
+to authenticated
+using (visible = true and (is_free = true or public.is_premium_user()));
+
+-- Source of truth for admin access is the admin_users table.
+-- Keep the legacy profile flag as a fallback for older setups.
 create or replace function public.is_admin_user()
 returns boolean
 language sql
@@ -54,6 +85,11 @@ security definer
 set search_path = public
 as $$
 	select exists (
+		select 1
+		from public.admin_users a
+		where a.user_id = auth.uid()
+	)
+	or exists (
 		select 1
 		from public.profiles p
 		where p.id = auth.uid()
@@ -65,6 +101,7 @@ drop policy if exists "Admins can manage resources" on public.resources;
 create policy "Admins can manage resources"
 on public.resources
 for all
-using (auth.role() = 'authenticated' and public.is_admin_user())
-with check (auth.role() = 'authenticated' and public.is_admin_user());
+to authenticated
+using (public.is_admin_user())
+with check (public.is_admin_user());
 

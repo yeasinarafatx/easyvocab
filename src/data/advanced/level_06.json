@@ -4,139 +4,275 @@
     "pos": "noun",
     "phonetic": "/inevitability/",
     "bangla": "অনিবার্যতা",
-    "example": "In the academic discussion, _______ played a central role in the final argument."
+    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "synonyms": [
+      "certainty",
+      "fate"
+    ],
+    "antonyms": [
+      "uncertainty",
+      "doubt"
+    ]
   },
   {
     "word": "institutionalization",
     "pos": "noun",
     "phonetic": "/institutionalization/",
     "bangla": "প্রাতিষ্ঠানিকীকরণ",
-    "example": "In the academic discussion, _______ played a central role in the final argument."
+    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "synonyms": [
+      "establishment",
+      "formalization"
+    ],
+    "antonyms": []
   },
   {
     "word": "instrumentation",
     "pos": "noun",
     "phonetic": "/instrumentation/",
     "bangla": "যন্ত্র",
-    "example": "In the academic discussion, _______ played a central role in the final argument."
+    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "synonyms": [
+      "equipment",
+      "tools"
+    ],
+    "antonyms": []
   },
   {
     "word": "integration",
     "pos": "noun",
     "phonetic": "/integration/",
     "bangla": "ইন্টিগ্রেশন",
-    "example": "In the academic discussion, _______ played a central role in the final argument."
+    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "synonyms": [
+      "unification",
+      "combining"
+    ],
+    "antonyms": [
+      "separation",
+      "segregation"
+    ]
   },
   {
     "word": "interdependence",
     "pos": "noun",
     "phonetic": "/interdependence/",
     "bangla": "পারস্পরিক নির্ভরতা",
-    "example": "In the academic discussion, _______ played a central role in the final argument."
+    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "synonyms": [
+      "mutual reliance",
+      "connectedness"
+    ],
+    "antonyms": [
+      "independence",
+      "self-sufficiency"
+    ]
   },
   {
     "word": "interdisciplinarity",
     "pos": "noun",
     "phonetic": "/interdisciplinarity/",
     "bangla": "আন্তঃশৃঙ্খলা",
-    "example": "In the academic discussion, _______ played a central role in the final argument."
+    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "synonyms": [
+      "cross-study",
+      "field blending"
+    ],
+    "antonyms": [
+      "specialization"
+    ]
   },
   {
     "word": "intermediation",
     "pos": "noun",
     "phonetic": "/intermediation/",
     "bangla": "মধ্যস্থতা",
-    "example": "In the academic discussion, _______ played a central role in the final argument."
+    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "synonyms": [
+      "mediation",
+      "brokering"
+    ],
+    "antonyms": []
   },
   {
     "word": "invariance",
     "pos": "noun",
     "phonetic": "/invariance/",
     "bangla": "invariance",
-    "example": "In the academic discussion, _______ played a central role in the final argument."
+    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "synonyms": [
+      "constancy",
+      "stability"
+    ],
+    "antonyms": [
+      "variability",
+      "change"
+    ]
   },
   {
     "word": "iteration",
     "pos": "noun",
     "phonetic": "/iteration/",
     "bangla": "পুনরাবৃত্তি",
-    "example": "In the academic discussion, _______ played a central role in the final argument."
+    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "synonyms": [
+      "repetition",
+      "cycle"
+    ],
+    "antonyms": []
   },
   {
     "word": "jurisprudence",
     "pos": "noun",
     "phonetic": "/jurisprudence/",
     "bangla": "আইনদর্শন",
-    "example": "In the academic discussion, _______ played a central role in the final argument."
+    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "synonyms": [
+      "legal theory",
+      "law"
+    ],
+    "antonyms": []
   },
   {
     "word": "legitimization",
     "pos": "noun",
     "phonetic": "/legitimization/",
     "bangla": "বৈধতা প্রদান",
-    "example": "In the academic discussion, _______ played a central role in the final argument."
+    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "synonyms": [
+      "validation",
+      "approval"
+    ],
+    "antonyms": [
+      "rejection",
+      "outlawing"
+    ]
   },
   {
     "word": "liberalization",
     "pos": "noun",
     "phonetic": "/liberalization/",
     "bangla": "উদারীকরণ",
-    "example": "In the academic discussion, _______ played a central role in the final argument."
+    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "synonyms": [
+      "deregulation",
+      "opening"
+    ],
+    "antonyms": [
+      "restriction",
+      "tightening"
+    ]
   },
   {
     "word": "localization",
     "pos": "noun",
     "phonetic": "/localization/",
     "bangla": "স্থানীয়করণ",
-    "example": "In the academic discussion, _______ played a central role in the final argument."
+    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "synonyms": [
+      "adaptation",
+      "regional focus"
+    ],
+    "antonyms": [
+      "globalization"
+    ]
   },
   {
     "word": "manufacturability",
     "pos": "noun",
     "phonetic": "/manufacturability/",
     "bangla": "উত্পাদনশীলতা",
-    "example": "In the academic discussion, _______ played a central role in the final argument."
+    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "synonyms": [
+      "producibility",
+      "buildability"
+    ],
+    "antonyms": []
   },
   {
     "word": "marginalization",
     "pos": "noun",
     "phonetic": "/marginalization/",
     "bangla": "প্রান্তিককরণ",
-    "example": "In the academic discussion, _______ played a central role in the final argument."
+    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "synonyms": [
+      "exclusion",
+      "sidelining"
+    ],
+    "antonyms": [
+      "inclusion",
+      "empowerment"
+    ]
   },
   {
     "word": "materiality",
     "pos": "noun",
     "phonetic": "/materiality/",
     "bangla": "বস্তুনিষ্ঠ গুরুত্ব",
-    "example": "In the academic discussion, _______ played a central role in the final argument."
+    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "synonyms": [
+      "relevance",
+      "significance"
+    ],
+    "antonyms": [
+      "irrelevance",
+      "triviality"
+    ]
   },
   {
     "word": "mathematization",
     "pos": "noun",
     "phonetic": "/mathematization/",
     "bangla": "গণিতকরণ",
-    "example": "In the academic discussion, _______ played a central role in the final argument."
+    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "synonyms": [
+      "quantification",
+      "modeling"
+    ],
+    "antonyms": []
   },
   {
     "word": "mediation",
     "pos": "noun",
     "phonetic": "/mediation/",
     "bangla": "মধ্যস্থতা",
-    "example": "In the academic discussion, _______ played a central role in the final argument."
+    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "synonyms": [
+      "arbitration",
+      "negotiation"
+    ],
+    "antonyms": [
+      "conflict",
+      "escalation"
+    ]
   },
   {
     "word": "memorization",
     "pos": "noun",
     "phonetic": "/memorization/",
     "bangla": "মুখস্থ",
-    "example": "In the academic discussion, _______ played a central role in the final argument."
+    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "synonyms": [
+      "rote learning",
+      "recall"
+    ],
+    "antonyms": [
+      "forgetting"
+    ]
   },
   {
     "word": "militarization",
     "pos": "noun",
     "phonetic": "/militarization/",
     "bangla": "সামরিকীকরণ",
-    "example": "In the academic discussion, _______ played a central role in the final argument."
+    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "synonyms": [
+      "armament",
+      "buildup"
+    ],
+    "antonyms": [
+      "demilitarization",
+      "disarmament"
+    ]
   }
 ]

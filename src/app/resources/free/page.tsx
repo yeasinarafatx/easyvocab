@@ -15,7 +15,6 @@ interface Resource {
 export default function FreeResourcesPage() {
   const [resources, setResources] = useState<Resource[]>([]);
   const [loading, setLoading] = useState(true);
-  const [error, setError] = useState("");
 
   useEffect(() => {
     const fetchResources = async () => {
@@ -49,7 +48,7 @@ export default function FreeResourcesPage() {
           .order("order", { ascending: true });
 
         if (fetchError) {
-          setError(fetchError.message);
+          console.warn("Free resources fetch failed:", fetchError.message);
           // Try to use stale cache if available
           if (cachedData) {
             try {
@@ -73,7 +72,7 @@ export default function FreeResourcesPage() {
           }
         }
       } catch (err: any) {
-        setError(err.message || "Failed to fetch resources");
+        console.warn("Free resources fetch error:", err?.message || err);
       } finally {
         setLoading(false);
       }
@@ -156,12 +155,6 @@ export default function FreeResourcesPage() {
               </Link>
             </div>
           </div>
-
-          {error && (
-            <div className="mb-6 rounded-lg border border-red-300/30 bg-red-300/10 p-4 text-red-200">
-              {error}
-            </div>
-          )}
 
           {loading ? (
             <div className="flex justify-center py-12">

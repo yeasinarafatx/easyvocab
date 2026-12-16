@@ -66,3 +66,17 @@ export async function createR2DownloadUrl(objectKey: string): Promise<string> {
     { expiresIn: 60 * 60 }
   );
 }
+
+export async function getR2AudioObject(objectKey: string) {
+  if (!objectKey.startsWith("audio/bn/") || !objectKey.endsWith(".mp3") || objectKey.includes("..")) {
+    throw new Error("Invalid audio key");
+  }
+
+  const client = getR2Client();
+  return client.send(
+    new GetObjectCommand({
+      Bucket: getR2BucketName(),
+      Key: objectKey,
+    })
+  );
+}

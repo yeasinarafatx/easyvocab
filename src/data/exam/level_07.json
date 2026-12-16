@@ -9,12 +9,11 @@
     "example": "In the paragraph analysis, _______ to frame the main argument clearly in that section. as it is close to dilemma.",
     "synonyms": [
       "dilemma",
-      "perplexity",
-      "pickle",
       "predicament"
     ],
     "antonyms": [
-      "non quandary"
+      "certainty",
+      "solution"
     ],
     "examTags": [
       "GRE"
@@ -30,13 +29,12 @@
     "definition": "Inactive, quiet, at rest.",
     "example": "The writer's position seemed _______ to explain the shift in viewpoint for that question. as it is close to dormant.",
     "synonyms": [
-      "dormant",
-      "servile",
-      "calm",
-      "still"
+      "quiet",
+      "inactive"
     ],
     "antonyms": [
-      "non quiescent"
+      "active",
+      "lively"
     ],
     "examTags": [
       "GRE"
@@ -52,12 +50,12 @@
     "definition": "A recondite (hidden or obscure) person or thing.",
     "example": "To support the argument, the author had to _______ before evaluating the counterpoint for a stronger interpretation. to explain the idea of a recondite (hidden or obscure) person or thing.",
     "synonyms": [
-      "esoteric",
-      "deep",
-      "abstruse"
+      "obscure",
+      "hidden"
     ],
     "antonyms": [
-      "not recondite"
+      "obvious",
+      "simple"
     ],
     "examTags": [
       "GRE"
@@ -73,13 +71,11 @@
     "definition": "Fragrant or aromatic; having a sweet scent.",
     "example": "The GRE passage introduced a _______ according to the evidence provided within the discussion. where a similar notion is aromatic.",
     "synonyms": [
-      "aromatic",
       "fragrant",
-      "reeking",
-      "smelling"
+      "scented"
     ],
     "antonyms": [
-      "non redolent"
+      "odorless"
     ],
     "examTags": [
       "GRE"
@@ -95,16 +91,12 @@
     "definition": "Exile, banish, remove, or send away.",
     "example": "While analyzing the claim, students needed to _______ so that the logic stayed consistent in the GRE passage. with focus on exile, banish, remove, or send away.",
     "synonyms": [
-      "break",
-      "bar",
-      "submit",
+      "demote",
       "banish"
     ],
     "antonyms": [
-      "advance",
       "promote",
-      "elevate",
-      "raise"
+      "elevate"
     ],
     "examTags": [
       "GRE"
@@ -120,11 +112,12 @@
     "definition": "To object; to express disapproval (with, against).",
     "example": "Before choosing an option, candidates tried to _______ to make the conclusion more convincing in the critical reading set. where a similar notion is demur.",
     "synonyms": [
-      "demur",
-      "expostulate"
+      "protest",
+      "object"
     ],
     "antonyms": [
-      "not remonstrate"
+      "agree",
+      "approve"
     ],
     "examTags": [
       "GRE"
@@ -140,13 +133,12 @@
     "definition": "To reject the truth or validity of; to deny.",
     "example": "In the final paragraph, the reviewer decided to _______ to make the conclusion more convincing in the critical reading set. where a similar notion is contradict.",
     "synonyms": [
-      "contradict",
-      "deny",
-      "gainsay",
-      "disavow"
+      "reject",
+      "deny"
     ],
     "antonyms": [
-      "not repudiate"
+      "accept",
+      "confirm"
     ],
     "examTags": [
       "GRE"
@@ -162,12 +154,12 @@
     "definition": "An outwardly projecting part of a fortification, trench system, or line of defense.",
     "example": "In the model answer, the tone felt _______ throughout the argument analysis in the reading section. to explain the idea of an outwardly projecting part of a fortification, trench.",
     "synonyms": [
-      "pertinent",
-      "relevant"
+      "notable",
+      "prominent"
     ],
     "antonyms": [
-      "obscure",
-      "trivial"
+      "minor",
+      "obscure"
     ],
     "examTags": [
       "GRE"
@@ -183,11 +175,12 @@
     "definition": "Scornfully mocking or cynical.",
     "example": "The critic described the perspective as _______ throughout the argument analysis in the reading section. to explain the idea of scornfully mocking or cynical.",
     "synonyms": [
-      "wry",
-      "sarcastic"
+      "mocking",
+      "cynical"
     ],
     "antonyms": [
-      "non sardonic"
+      "sincere",
+      "earnest"
     ],
     "examTags": [
       "GRE"
@@ -203,13 +196,12 @@
     "definition": "(of a person) Given to vulgar verbal abuse; foul-mouthed.",
     "example": "In the model answer, the tone felt _______ when compared with standard theories in the text. with focus on (of a person) given to vulgar verbal abuse;.",
     "synonyms": [
-      "scornful",
-      "opprobrious",
-      "offensive",
+      "vulgar",
       "abusive"
     ],
     "antonyms": [
-      "non scurrilous"
+      "polite",
+      "respectful"
     ],
     "examTags": [
       "GRE"
@@ -225,10 +217,12 @@
     "definition": "Sequestration; separation",
     "example": "While analyzing the claim, students needed to _______ so that the logic stayed consistent in the GRE passage. with focus on sequestration; separation.",
     "synonyms": [
-      "segregate"
+      "isolate",
+      "separate"
     ],
     "antonyms": [
-      "not sequester"
+      "integrate",
+      "unite"
     ],
     "examTags": [
       "GRE"
@@ -244,11 +238,12 @@
     "definition": "Disposed to solicit; eager to obtain something desirable, or to avoid anything evil.",
     "example": "The writer's position seemed _______ according to the evidence provided within the discussion. where a similar notion is attentive.",
     "synonyms": [
-      "attentive",
-      "concerned"
+      "caring",
+      "attentive"
     ],
     "antonyms": [
-      "non solicitous"
+      "indifferent",
+      "uncaring"
     ],
     "examTags": [
       "GRE"
@@ -264,10 +259,12 @@
     "definition": "Cunning, sometimes manifested as trickery.",
     "example": "The central idea was clarified by _______ which highlighted the author's intent for the passage. with focus on cunning, sometimes manifested as trickery.",
     "synonyms": [
-      "sophism"
+      "trickery",
+      "fallacy"
     ],
     "antonyms": [
-      "non sophistry"
+      "honesty",
+      "logic"
     ],
     "examTags": [
       "GRE"
@@ -283,14 +280,12 @@
     "definition": "False, not authentic, not genuine.",
     "example": "In the model answer, the tone felt _______ throughout the argument analysis in the reading section. to explain the idea of false, not authentic, not genuine.",
     "synonyms": [
-      "bogus",
-      "counterfeit",
-      "fake",
-      "false"
+      "false",
+      "fake"
     ],
     "antonyms": [
       "genuine",
-      "representative"
+      "authentic"
     ],
     "examTags": [
       "GRE"
@@ -306,12 +301,12 @@
     "definition": "Silent; temperamentally untalkative; disinclined to speak.",
     "example": "The GRE passage introduced a _______ to explain the shift in viewpoint for that question. as it is close to reticent.",
     "synonyms": [
-      "reticent",
-      "untalkative"
+      "quiet",
+      "reserved"
     ],
     "antonyms": [
-      "garrulous",
-      "loquacious"
+      "talkative",
+      "chatty"
     ],
     "examTags": [
       "GRE"
@@ -327,13 +322,12 @@
     "definition": "Clinging to an object or surface; adhesive.",
     "example": "The critic described the perspective as _______ throughout the argument analysis in the reading section. to explain the idea of clinging to an object or surface; adhesive.",
     "synonyms": [
-      "clingsome",
-      "sticky",
-      "elephantlike",
-      "memorious"
+      "persistent",
+      "determined"
     ],
     "antonyms": [
-      "non tenacious"
+      "weak",
+      "yielding"
     ],
     "examTags": [
       "GRE"
@@ -349,12 +343,12 @@
     "definition": "A long, angry or violent speech; a diatribe.",
     "example": "Before choosing an option, candidates tried to _______ without weakening the central thesis during the reasoning task. as it is close to laisse.",
     "synonyms": [
-      "laisse",
-      "diatribe",
-      "rant"
+      "rant",
+      "outburst"
     ],
     "antonyms": [
-      "not tirade"
+      "praise",
+      "compliment"
     ],
     "examTags": [
       "GRE"
@@ -370,14 +364,10 @@
     "definition": "A sycophant who flatters others to gain personal advantage or an obsequious lackey or minion",
     "example": "Before choosing an option, candidates tried to _______ without weakening the central thesis during the reasoning task. as it is close to sycophant.",
     "synonyms": [
-      "sycophant",
-      "fawn",
-      "crawler",
-      "kowtow"
+      "flatter",
+      "fawn"
     ],
-    "antonyms": [
-      "not toady"
-    ],
+    "antonyms": [],
     "examTags": [
       "GRE"
     ],
@@ -392,12 +382,10 @@
     "definition": "An absurd or grotesque misrepresentation.",
     "example": "To support the argument, the author had to _______ so that the logic stayed consistent in the GRE passage. with focus on an absurd or grotesque misrepresentation.",
     "synonyms": [
-      "caricature",
-      "feign"
+      "mockery",
+      "farce"
     ],
-    "antonyms": [
-      "veracity"
-    ],
+    "antonyms": [],
     "examTags": [
       "GRE"
     ],
@@ -412,13 +400,12 @@
     "definition": "Fitted to trench or cut; gutting; sharp.",
     "example": "The critic described the perspective as _______ throughout the argument analysis in the reading section. to explain the idea of fitted to trench or cut; gutting; sharp.",
     "synonyms": [
-      "distinct",
-      "clear",
-      "intelligent",
-      "efficacious"
+      "sharp",
+      "incisive"
     ],
     "antonyms": [
-      "non trenchant"
+      "vague",
+      "mild"
     ],
     "examTags": [
       "GRE"

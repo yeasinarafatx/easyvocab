@@ -8,11 +8,12 @@
     "definition": "adj Not performing satisfactorily; not functioning well.",
     "example": "In branch-level training, _______ helps explain operational procedures for practical understanding. where a similar notion is related term.",
     "synonyms": [
-      "related term",
-      "associated concept"
+      "failing",
+      "unproductive"
     ],
     "antonyms": [
-      "opposite concept"
+      "performing",
+      "productive"
     ],
     "examTags": [
       "Bank"
@@ -28,13 +29,12 @@
     "definition": "A prize or award.",
     "example": "The bank adopted a _______ to strengthen internal monitoring in the risk framework. to explain the idea of a prize or award.",
     "synonyms": [
-      "agio",
-      "bounty",
-      "agiotage",
-      "exchange premium"
+      "bonus",
+      "superior"
     ],
     "antonyms": [
-      "discount"
+      "discount",
+      "inferior"
     ],
     "examTags": [
       "Bank"
@@ -51,11 +51,9 @@
     "example": "For professional banking knowledge, _______ is frequently tested in objective questions during assessments. to explain the idea of a fragment of a human expression that is.",
     "synonyms": [
       "quote",
-      "citation"
+      "excerpt"
     ],
-    "antonyms": [
-      "opposite concept"
-    ],
+    "antonyms": [],
     "examTags": [
       "Bank"
     ],
@@ -70,12 +68,10 @@
     "definition": "To renew the terms of a loan.",
     "example": "Before final approval, the audit team had to _______ to maintain financial accuracy during routine operations. to explain the idea of to renew the terms of a loan.",
     "synonyms": [
-      "related term",
-      "associated concept"
+      "restructure",
+      "renew"
     ],
-    "antonyms": [
-      "opposite concept"
-    ],
+    "antonyms": [],
     "examTags": [
       "Bank"
     ],
@@ -90,13 +86,12 @@
     "definition": "An amount of money returned.",
     "example": "Before final approval, the audit team had to _______ before posting the final report in the branch office. with focus on an amount of money returned.",
     "synonyms": [
-      "return",
-      "repayment",
-      "repay",
-      "give back"
+      "reimbursement",
+      "repayment"
     ],
     "antonyms": [
-      "opposite concept"
+      "charge",
+      "payment"
     ],
     "examTags": [
       "Bank"
@@ -112,10 +107,12 @@
     "definition": "The reestablishment of friendly relations; conciliation or rapprochement.",
     "example": "In financial operations, _______ helps explain operational procedures for practical understanding. where a similar notion is saught.",
     "synonyms": [
-      "saught"
+      "settlement",
+      "harmony"
     ],
     "antonyms": [
-      "opposite concept"
+      "estrangement",
+      "conflict"
     ],
     "examTags": [
       "Bank"
@@ -131,12 +128,10 @@
     "definition": "Repossession",
     "example": "To reduce risk, officers must _______ to maintain financial accuracy during routine operations. to explain the idea of repossession.",
     "synonyms": [
-      "related term",
-      "associated concept"
+      "repossession",
+      "buyback"
     ],
-    "antonyms": [
-      "opposite concept"
-    ],
+    "antonyms": [],
     "examTags": [
       "Bank"
     ],
@@ -152,11 +147,10 @@
     "example": "For professional banking knowledge, _______ is frequently tested in objective questions during assessments. to explain the idea of the condition of not being threatened, especially physically,.",
     "synonyms": [
       "safety",
-      "protection",
-      "guarantee",
-      "surety"
+      "protection"
     ],
     "antonyms": [
+      "danger",
       "insecurity"
     ],
     "examTags": [
@@ -173,13 +167,12 @@
     "definition": "The process of thinking or meditating on a subject.",
     "example": "For professional banking knowledge, _______ is treated as a core concept for candidates. with focus on the process of thinking or meditating on a.",
     "synonyms": [
-      "surmise",
       "conjecture",
-      "venture",
-      "supposition"
+      "guesswork"
     ],
     "antonyms": [
-      "opposite concept"
+      "certainty",
+      "fact"
     ],
     "examTags": [
       "Bank"
@@ -195,16 +188,12 @@
     "definition": "The act of spreading.",
     "example": "The branch manager instructed staff to _______ for stronger compliance control in daily banking practice. where a similar notion is straddle.",
     "synonyms": [
-      "straddle",
-      "swole",
-      "circulate",
-      "diffuse"
+      "expand",
+      "extend"
     ],
     "antonyms": [
-      "fold",
-      "gather",
-      "collect",
-      "turn up"
+      "shrink",
+      "contract"
     ],
     "examTags": [
       "Bank"
@@ -220,11 +209,11 @@
     "definition": "Access to a resource for a period of time, generally for payment.",
     "example": "In financial operations, _______ helps explain operational procedures for practical understanding. where a similar notion is related term.",
     "synonyms": [
-      "related term",
-      "associated concept"
+      "membership",
+      "enrollment"
     ],
     "antonyms": [
-      "opposite concept"
+      "cancellation"
     ],
     "examTags": [
       "Bank"
@@ -240,12 +229,10 @@
     "definition": "The act of conducting or carrying out (business, negotiations, plans).",
     "example": "In bank exam practice, _______ is treated as a core concept for candidates. with focus on the act of conducting or carrying out (business,.",
     "synonyms": [
-      "dealing",
-      "dealings"
+      "deal",
+      "exchange"
     ],
-    "antonyms": [
-      "opposite concept"
-    ],
+    "antonyms": [],
     "examTags": [
       "Bank"
     ],
@@ -260,11 +247,10 @@
     "definition": "The government official in charge of the Treasury.",
     "example": "In financial operations, _______ helps explain operational procedures for practical understanding. where a similar notion is financial officer.",
     "synonyms": [
-      "financial officer"
+      "bursar",
+      "cashier"
     ],
-    "antonyms": [
-      "opposite concept"
-    ],
+    "antonyms": [],
     "examTags": [
       "Bank"
     ],
@@ -279,12 +265,10 @@
     "definition": "To write below or under; subscribe.",
     "example": "To reduce risk, officers must _______ before posting the final report in the branch office. with focus on to write below or under; subscribe.",
     "synonyms": [
-      "cover",
-      "insure"
+      "insure",
+      "guarantee"
     ],
-    "antonyms": [
-      "opposite concept"
-    ],
+    "antonyms": [],
     "examTags": [
       "Bank"
     ],
@@ -299,14 +283,10 @@
     "definition": "Metal formed into a thin, even thread, now usually by being drawn through a hole in a steel die.",
     "example": "To reduce risk, officers must _______ before posting the final report in the branch office. with focus on metal formed into a thin, even thread, now.",
     "synonyms": [
-      "barbed wire",
-      "telegram",
-      "telegraph",
-      "conducting wire"
+      "cable",
+      "transfer"
     ],
-    "antonyms": [
-      "unwire"
-    ],
+    "antonyms": [],
     "examTags": [
       "Bank"
     ],
@@ -321,14 +301,12 @@
     "definition": "To pull (something) back, aside, or away.",
     "example": "To reduce risk, officers must _______ to maintain financial accuracy during routine operations. to explain the idea of to pull (something) back, aside, or away.",
     "synonyms": [
-      "recant",
-      "unsay"
+      "remove",
+      "pull back"
     ],
     "antonyms": [
-      "engage",
-      "operate",
-      "bank",
-      "mesh"
+      "deposit",
+      "advance"
     ],
     "examTags": [
       "Bank"
@@ -344,11 +322,12 @@
     "definition": "The cancellation of an item; the amount cancelled or lost",
     "example": "In financial operations, _______ plays an important role in decision-making in real scenarios. as it is close to related term.",
     "synonyms": [
-      "related term",
-      "associated concept"
+      "cancellation",
+      "loss"
     ],
     "antonyms": [
-      "opposite concept"
+      "recovery",
+      "gain"
     ],
     "examTags": [
       "Bank"
@@ -364,13 +343,12 @@
     "definition": "To pay, give in payment; repay, recompense; reward; requite.",
     "example": "During reconciliation, analysts were asked to _______ while checking transaction history for the bank statement. as it is close to bear.",
     "synonyms": [
-      "bear",
-      "capitulate",
-      "cede",
-      "defer"
+      "producing",
+      "giving"
     ],
     "antonyms": [
-      "opposite concept"
+      "withholding",
+      "resisting"
     ],
     "examTags": [
       "Bank"
@@ -386,11 +364,11 @@
     "definition": "Related to assetbase.",
     "example": "In branch-level training, _______ plays an important role in decision-making in real scenarios. as it is close to related term.",
     "synonyms": [
-      "related term",
-      "associated concept"
+      "total assets",
+      "capital base"
     ],
     "antonyms": [
-      "opposite concept"
+      "liabilities"
     ],
     "examTags": [
       "Bank"
@@ -406,12 +384,10 @@
     "definition": "To do bookkeeping.",
     "example": "The branch manager instructed staff to _______ while checking transaction history for the bank statement. as it is close to keep books.",
     "synonyms": [
-      "keep books",
-      "housekeeping"
+      "accounting",
+      "recordkeeping"
     ],
-    "antonyms": [
-      "opposite concept"
-    ],
+    "antonyms": [],
     "examTags": [
       "Bank"
     ],

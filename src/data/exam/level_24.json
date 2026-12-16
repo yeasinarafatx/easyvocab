@@ -8,13 +8,12 @@
     "definition": "A set of items or amount of material procured or gathered together.",
     "example": "In branch-level training, _______ helps explain operational procedures for practical understanding. where a similar notion is compendium.",
     "synonyms": [
-      "compendium",
-      "assemblage",
-      "aggregation",
-      "appeal"
+      "gathering",
+      "set"
     ],
     "antonyms": [
-      "non collection"
+      "dispersal",
+      "scattering"
     ],
     "examTags": [
       "Bank"
@@ -30,14 +29,11 @@
     "definition": "An enclosure within which workers, prisoners, or soldiers are confined",
     "example": "In bank exam practice, _______ is frequently tested in objective questions during assessments. to explain the idea of an enclosure within which workers, prisoners, or soldiers.",
     "synonyms": [
-      "gaol",
-      "jail",
-      "pen",
-      "pound"
+      "mixture",
+      "enclosure"
     ],
     "antonyms": [
-      "simple",
-      "unsubdivided"
+      "element"
     ],
     "examTags": [
       "Bank"
@@ -53,10 +49,12 @@
     "definition": "One who, or that which, consumes.",
     "example": "In financial operations, _______ plays an important role in decision-making in real scenarios. as it is close to related to consumer.",
     "synonyms": [
-      "related to consumer"
+      "buyer",
+      "customer"
     ],
     "antonyms": [
-      "producer"
+      "producer",
+      "seller"
     ],
     "examTags": [
       "Bank"
@@ -72,11 +70,10 @@
     "definition": "The other party to a financial transaction",
     "example": "In financial operations, _______ plays an important role in decision-making in real scenarios. as it is close to related to counterparty.",
     "synonyms": [
-      "related to counterparty"
+      "opposite party",
+      "partner"
     ],
-    "antonyms": [
-      "non counterparty"
-    ],
+    "antonyms": [],
     "examTags": [
       "Bank"
     ],
@@ -91,10 +88,12 @@
     "definition": "A person to whom a debt is owed.",
     "example": "In bank exam practice, _______ is treated as a core concept for candidates. with focus on a person to whom a debt is owed.",
     "synonyms": [
-      "related to creditor"
+      "lender",
+      "financier"
     ],
     "antonyms": [
-      "debtor"
+      "debtor",
+      "borrower"
     ],
     "examTags": [
       "Bank"
@@ -110,12 +109,10 @@
     "definition": "A certificate that certifies an amount of money owed to someone; a certificate of indebtedness.",
     "example": "In bank exam practice, _______ is treated as a core concept for candidates. with focus on a certificate that certifies an amount of money.",
     "synonyms": [
-      "debenture bond",
-      "unsecured bond"
+      "bond",
+      "debt note"
     ],
-    "antonyms": [
-      "secured bond"
-    ],
+    "antonyms": [],
     "examTags": [
       "Bank"
     ],
@@ -130,10 +127,11 @@
     "definition": "A person or firm that owes money; one in debt; one who owes a debt",
     "example": "In branch-level training, _______ helps explain operational procedures for practical understanding. where a similar notion is related to debtor.",
     "synonyms": [
-      "related to debtor"
+      "borrower"
     ],
     "antonyms": [
-      "creditor"
+      "creditor",
+      "lender"
     ],
     "examTags": [
       "Bank"
@@ -149,16 +147,12 @@
     "definition": "The condition of failing to meet an obligation.",
     "example": "To reduce risk, officers must _______ before posting the final report in the branch office. with focus on the condition of failing to meet an obligation.",
     "synonyms": [
-      "default on",
       "nonpayment",
-      "nonremittal",
-      "default option"
+      "failure"
     ],
     "antonyms": [
-      "ante up",
-      "pay",
-      "pay up",
-      "payment"
+      "repayment",
+      "compliance"
     ],
     "examTags": [
       "Bank"
@@ -174,10 +168,11 @@
     "definition": "A reduction in price.",
     "example": "During reconciliation, analysts were asked to _______ while checking transaction history for the bank statement. as it is close to rebate.",
     "synonyms": [
-      "rebate",
-      "reduction"
+      "reduction",
+      "rebate"
     ],
     "antonyms": [
+      "markup",
       "surcharge"
     ],
     "examTags": [
@@ -194,15 +189,12 @@
     "definition": "adj Able to be exchanged.",
     "example": "In bank exam practice, _______ is frequently tested in objective questions during assessments. to explain the idea of adj able to be exchanged.",
     "synonyms": [
-      "similar",
-      "standardized",
       "interchangeable",
-      "replaceable"
+      "convertible"
     ],
     "antonyms": [
-      "inconvertible",
-      "unexchangeable",
-      "unconvertible"
+      "nonexchangeable",
+      "fixed"
     ],
     "examTags": [
       "Bank"
@@ -218,11 +210,10 @@
     "definition": "Short for foreign exchange.",
     "example": "For professional banking knowledge, _______ is frequently tested in objective questions during assessments. to explain the idea of short for foreign exchange.",
     "synonyms": [
-      "related to forex"
+      "foreign exchange",
+      "currency market"
     ],
-    "antonyms": [
-      "non forex"
-    ],
+    "antonyms": [],
     "examTags": [
       "Bank"
     ],
@@ -237,11 +228,11 @@
     "definition": "Anything that assures a certain outcome.",
     "example": "To reduce risk, officers must _______ to maintain financial accuracy during routine operations. to explain the idea of anything that assures a certain outcome.",
     "synonyms": [
-      "assure",
-      "warrant"
+      "assurance",
+      "warranty"
     ],
     "antonyms": [
-      "not guarantee"
+      "uncertainty"
     ],
     "examTags": [
       "Bank"
@@ -257,11 +248,11 @@
     "definition": "To bring into debt; to place under obligation.",
     "example": "The branch manager instructed staff to _______ for stronger compliance control in daily banking practice. where a similar notion is beholden.",
     "synonyms": [
-      "beholden",
-      "obliged"
+      "owing",
+      "obligated"
     ],
     "antonyms": [
-      "not indebted"
+      "debt-free"
     ],
     "examTags": [
       "Bank"
@@ -277,10 +268,12 @@
     "definition": "The condition of being insolvent; the state or condition of a person who is insolvent; the condition of one who is unable to pay his debts as they fall due, or in the usual course of trade and business.",
     "example": "In bank exam practice, _______ is treated as a core concept for candidates. with focus on the condition of being insolvent; the state or.",
     "synonyms": [
-      "related to insolvency"
+      "bankruptcy",
+      "ruin"
     ],
     "antonyms": [
-      "solvency"
+      "solvency",
+      "wealth"
     ],
     "examTags": [
       "Bank"
@@ -296,14 +289,10 @@
     "definition": "A means of indemnity against a future occurrence of an uncertain event.",
     "example": "In financial operations, _______ plays an important role in decision-making in real scenarios. as it is close to indemnity.",
     "synonyms": [
-      "indemnity",
-      "policy",
       "coverage",
-      "insurance policy"
+      "protection"
     ],
-    "antonyms": [
-      "non insurance"
-    ],
+    "antonyms": [],
     "examTags": [
       "Bank"
     ],
@@ -318,10 +307,12 @@
     "definition": "One who issues, emits, or publishes.",
     "example": "In bank exam practice, _______ is frequently tested in objective questions during assessments. to explain the idea of one who issues, emits, or publishes.",
     "synonyms": [
-      "related to issuer"
+      "provider",
+      "publisher"
     ],
     "antonyms": [
-      "non issuer"
+      "recipient",
+      "holder"
     ],
     "examTags": [
       "Bank"
@@ -337,11 +328,10 @@
     "definition": "The act of writing a check on an account with insufficient funds, expecting that funds will become available by the time the check clears.",
     "example": "In branch-level training, _______ helps explain operational procedures for practical understanding. where a similar notion is related to kiting.",
     "synonyms": [
-      "related to kiting"
+      "check fraud",
+      "fraud"
     ],
-    "antonyms": [
-      "non kiting"
-    ],
+    "antonyms": [],
     "examTags": [
       "Bank"
     ],
@@ -356,13 +346,11 @@
     "definition": "A force compounded by means of a lever rotating around a pivot; see torque.",
     "example": "Before final approval, the audit team had to _______ to maintain financial accuracy during routine operations. to explain the idea of a force compounded by means of a lever.",
     "synonyms": [
-      "operating leverage",
-      "mechanical advantage",
-      "financial leverage",
-      "exploit"
+      "influence",
+      "advantage"
     ],
     "antonyms": [
-      "not leverage"
+      "weakness"
     ],
     "examTags": [
       "Bank"
@@ -378,10 +366,12 @@
     "definition": "The notation that is used to indicate the meaning of the elements in an electronic document, or to dictate how text should be displayed.",
     "example": "For professional banking knowledge, _______ is frequently tested in objective questions during assessments. to explain the idea of the notation that is used to indicate the.",
     "synonyms": [
-      "related to markup"
+      "price hike",
+      "margin"
     ],
     "antonyms": [
-      "non markup"
+      "discount",
+      "markdown"
     ],
     "examTags": [
       "Bank"
@@ -397,10 +387,11 @@
     "definition": "Of, pertaining to, or consisting of money.",
     "example": "The bank adopted a _______ to strengthen internal monitoring in the risk framework. to explain the idea of of, pertaining to, or consisting of money.",
     "synonyms": [
-      "pecuniary"
+      "financial",
+      "fiscal"
     ],
     "antonyms": [
-      "non monetary"
+      "nonmonetary"
     ],
     "examTags": [
       "Bank"
