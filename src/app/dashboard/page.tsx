@@ -393,182 +393,180 @@ export default function DashboardPage() {
 
       <main className="relative z-10 mx-auto w-full max-w-7xl px-3 py-5 sm:px-6 sm:py-10 lg:px-10">
         <section className="relative rounded-2xl border border-cyan-200/20 bg-gradient-to-br from-slate-900/80 via-slate-900/70 to-[#122531]/70 p-4 shadow-2xl shadow-black/35 backdrop-blur-xl sm:rounded-3xl sm:p-8 lg:p-10">
-          <header className="border-b border-white/10 pb-6">
-            <div className="grid gap-5 lg:grid-cols-[1.15fr_0.85fr] lg:items-start">
-              <div>
-                <div className="flex items-start justify-between gap-3">
-                  <div className="flex min-w-0 items-center gap-3.5 sm:gap-4">
-                    <Link
-                      href="/profile"
-                      className="group relative shrink-0"
-                      title="My Profile & Analytics"
-                    >
-                      <div className="h-14 w-14 overflow-hidden rounded-full border-2 border-cyan-300/70 bg-slate-900 shadow-[0_0_20px_rgba(34,211,238,0.28)] transition group-hover:scale-105 sm:h-16 sm:w-16">
-                        <img
-                          src={getAvatarById(profilePrefs.avatarId).src}
-                          alt={userName || "Profile"}
-                          className="h-full w-full object-cover"
-                        />
-                      </div>
-                    </Link>
+          <header className="relative border-b border-white/10 pb-6">
+            {/* Hamburger Menu pinned cleanly to the far top-right corner of the container */}
+            <div className="absolute right-0 top-0 z-30">
+              <button
+                type="button"
+                onClick={() => setMenuOpen((prev) => !prev)}
+                aria-label="Menu"
+                aria-expanded={menuOpen}
+                className="inline-flex h-10 w-10 cursor-pointer items-center justify-center rounded-xl border border-cyan-300/35 bg-white/[0.06] text-cyan-100 shadow-md shadow-black/20 transition hover:border-cyan-200/60 hover:bg-cyan-400/15 active:scale-95 sm:h-11 sm:w-11"
+              >
+                {menuOpen ? (
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2.2} className="h-5 w-5">
+                    <path strokeLinecap="round" strokeLinejoin="round" d="M6 18 18 6M6 6l12 12" />
+                  </svg>
+                ) : (
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2.2} className="h-5 w-5">
+                    <path strokeLinecap="round" strokeLinejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+                  </svg>
+                )}
+              </button>
 
-                    <div className="min-w-0">
-                      <h1 className="mt-0 truncate text-2xl font-extrabold leading-tight sm:text-4xl">
-                        <span className="mt-0 block truncate text-emerald-300">{userName}</span>
-                      </h1>
-                      <div className="mt-1.5 flex flex-wrap items-center gap-1.5 sm:gap-2">
-                        <span className="inline-flex items-center rounded-full border border-emerald-300/35 bg-emerald-400/12 px-2.5 py-0.5 text-xs font-bold text-emerald-100">
-                          🎯 {profilePrefs.learningGoal}
-                        </span>
-                        <Link
-                          href="/profile"
-                          className="inline-flex items-center rounded-full border border-cyan-300/40 bg-cyan-400/15 px-3 py-0.5 text-xs font-bold text-cyan-100 transition hover:bg-cyan-400/25"
+              {menuOpen ? (
+                <>
+                  <div
+                    className="fixed inset-0 z-40 bg-black/40 backdrop-blur-[1px]"
+                    onClick={() => setMenuOpen(false)}
+                  />
+                  <nav
+                    aria-label="Dashboard menu"
+                    className="absolute right-0 top-12 z-50 w-64 origin-top-right rounded-2xl border border-cyan-300/30 bg-gradient-to-br from-[#0f172a]/98 via-[#142234]/98 to-[#0e262c]/98 p-2.5 shadow-2xl shadow-black/60 backdrop-blur-xl sm:top-13"
+                  >
+                    <div className="space-y-1">
+                      <Link
+                        href="/profile"
+                        onClick={() => setMenuOpen(false)}
+                        className="flex items-center gap-2.5 rounded-xl px-3 py-2.5 text-sm font-bold text-cyan-100 transition hover:bg-white/10"
+                      >
+                        <span>👤</span>
+                        <span>My Profile &amp; Analytics</span>
+                      </Link>
+                      <Link
+                        href="/"
+                        onClick={() => setMenuOpen(false)}
+                        className="flex items-center gap-2.5 rounded-xl px-3 py-2.5 text-sm font-semibold text-slate-100 transition hover:bg-white/10"
+                      >
+                        <span>🏠</span>
+                        <span>Product Page</span>
+                      </Link>
+                      <Link
+                        href="/payment"
+                        onClick={() => {
+                          setMenuOpen(false);
+                          trackMetaEvent("Lead", { content_name: "Dashboard Payment CTA" });
+                        }}
+                        className="flex items-center gap-2.5 rounded-xl px-3 py-2.5 text-sm font-semibold text-cyan-100 transition hover:bg-white/10"
+                      >
+                        <span>💳</span>
+                        <span>Payment</span>
+                      </Link>
+                      {!isStandaloneApp() ? (
+                        <button
+                          type="button"
+                          onClick={() => {
+                            setMenuOpen(false);
+                            setInstallBannerOpen(true);
+                          }}
+                          className="flex w-full cursor-pointer items-center gap-2.5 rounded-xl px-3 py-2.5 text-left text-sm font-bold text-emerald-200 transition hover:bg-emerald-400/15"
                         >
-                          My Profile &amp; Analytics →
-                        </Link>
-                      </div>
+                          <span>📲</span>
+                          <span>অ্যাপ ইনস্টল করুন</span>
+                        </button>
+                      ) : null}
                     </div>
-                  </div>
 
-                  {/* Hamburger Menu Button inside container */}
-                  <div className="relative shrink-0">
-                    <button
-                      type="button"
-                      onClick={() => setMenuOpen((prev) => !prev)}
-                      aria-label="Menu"
-                      aria-expanded={menuOpen}
-                      className="inline-flex h-10 w-10 cursor-pointer items-center justify-center rounded-xl border border-cyan-300/35 bg-white/[0.06] text-cyan-100 shadow-md shadow-black/20 transition hover:border-cyan-200/60 hover:bg-cyan-400/15 active:scale-95 sm:h-11 sm:w-11"
-                    >
-                      {menuOpen ? (
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2.2} className="h-5 w-5">
-                          <path strokeLinecap="round" strokeLinejoin="round" d="M6 18 18 6M6 6l12 12" />
-                        </svg>
-                      ) : (
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2.2} className="h-5 w-5">
-                          <path strokeLinecap="round" strokeLinejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
-                        </svg>
-                      )}
-                    </button>
-
-                    {menuOpen ? (
+                    {isAdmin ? (
                       <>
-                        <div
-                          className="fixed inset-0 z-40 bg-black/40 backdrop-blur-[1px]"
-                          onClick={() => setMenuOpen(false)}
-                        />
-                        <nav
-                          aria-label="Dashboard menu"
-                          className="absolute right-0 top-12 z-50 w-64 origin-top-right rounded-2xl border border-cyan-300/30 bg-gradient-to-br from-[#0f172a]/98 via-[#142234]/98 to-[#0e262c]/98 p-2.5 shadow-2xl shadow-black/60 backdrop-blur-xl sm:top-13"
-                        >
-                          <div className="space-y-1">
-                            <Link
-                              href="/profile"
-                              onClick={() => setMenuOpen(false)}
-                              className="flex items-center gap-2.5 rounded-xl px-3 py-2.5 text-sm font-bold text-cyan-100 transition hover:bg-white/10"
-                            >
-                              <span>👤</span>
-                              <span>My Profile &amp; Analytics</span>
-                            </Link>
-                            <Link
-                              href="/"
-                              onClick={() => setMenuOpen(false)}
-                              className="flex items-center gap-2.5 rounded-xl px-3 py-2.5 text-sm font-semibold text-slate-100 transition hover:bg-white/10"
-                            >
-                              <span>🏠</span>
-                              <span>Product Page</span>
-                            </Link>
-                            <Link
-                              href="/payment"
-                              onClick={() => {
-                                setMenuOpen(false);
-                                trackMetaEvent("Lead", { content_name: "Dashboard Payment CTA" });
-                              }}
-                              className="flex items-center gap-2.5 rounded-xl px-3 py-2.5 text-sm font-semibold text-cyan-100 transition hover:bg-white/10"
-                            >
-                              <span>💳</span>
-                              <span>Payment</span>
-                            </Link>
-                            {!isStandaloneApp() ? (
-                              <button
-                                type="button"
-                                onClick={() => {
-                                  setMenuOpen(false);
-                                  setInstallBannerOpen(true);
-                                }}
-                                className="flex w-full cursor-pointer items-center gap-2.5 rounded-xl px-3 py-2.5 text-left text-sm font-bold text-emerald-200 transition hover:bg-emerald-400/15"
-                              >
-                                <span>📲</span>
-                                <span>অ্যাপ ইনস্টল করুন</span>
-                              </button>
-                            ) : null}
-                          </div>
-
-                          {isAdmin ? (
-                            <>
-                              <div className="my-2 border-t border-white/10" />
-                              <p className="px-3 pb-1 text-[10px] font-extrabold uppercase tracking-[0.18em] text-amber-300">
-                                Admin Panel
-                              </p>
-                              <div className="space-y-1">
-                                <Link
-                                  href="/admin/reviews"
-                                  onClick={() => setMenuOpen(false)}
-                                  className="flex items-center gap-2.5 rounded-xl px-3 py-2 text-sm font-semibold text-amber-100 transition hover:bg-amber-400/15"
-                                >
-                                  <span>🧾</span>
-                                  <span>Admin Review</span>
-                                </Link>
-                                <Link
-                                  href="/admin/referrals"
-                                  onClick={() => setMenuOpen(false)}
-                                  className="flex items-center gap-2.5 rounded-xl px-3 py-2 text-sm font-semibold text-emerald-100 transition hover:bg-emerald-400/15"
-                                >
-                                  <span>🤝</span>
-                                  <span>Referral Monitor</span>
-                                </Link>
-                                <Link
-                                  href="/admin/landing"
-                                  onClick={() => setMenuOpen(false)}
-                                  className="flex items-center gap-2.5 rounded-xl px-3 py-2 text-sm font-semibold text-cyan-100 transition hover:bg-cyan-400/15"
-                                >
-                                  <span>🎨</span>
-                                  <span>Landing CMS</span>
-                                </Link>
-                                <Link
-                                  href="/admin/resources"
-                                  onClick={() => setMenuOpen(false)}
-                                  className="flex items-center gap-2.5 rounded-xl px-3 py-2 text-sm font-semibold text-violet-100 transition hover:bg-violet-400/15"
-                                >
-                                  <span>📂</span>
-                                  <span>Resources</span>
-                                </Link>
-                                <Link
-                                  href="/admin/analytics"
-                                  onClick={() => setMenuOpen(false)}
-                                  className="flex items-center gap-2.5 rounded-xl px-3 py-2 text-sm font-semibold text-amber-100 transition hover:bg-amber-400/15"
-                                >
-                                  <span>📊</span>
-                                  <span>Analytics</span>
-                                </Link>
-                              </div>
-                            </>
-                          ) : null}
-
-                          <div className="my-2 border-t border-white/10" />
-                          <button
-                            type="button"
-                            onClick={() => {
-                              setMenuOpen(false);
-                              void handleLogout();
-                            }}
-                            className="flex w-full cursor-pointer items-center gap-2.5 rounded-xl px-3 py-2.5 text-left text-sm font-bold text-rose-200 transition hover:bg-rose-500/20"
+                        <div className="my-2 border-t border-white/10" />
+                        <p className="px-3 pb-1 text-[10px] font-extrabold uppercase tracking-[0.18em] text-amber-300">
+                          Admin Panel
+                        </p>
+                        <div className="space-y-1">
+                          <Link
+                            href="/admin/reviews"
+                            onClick={() => setMenuOpen(false)}
+                            className="flex items-center gap-2.5 rounded-xl px-3 py-2 text-sm font-semibold text-amber-100 transition hover:bg-amber-400/15"
                           >
-                            <span>🚪</span>
-                            <span>Logout</span>
-                          </button>
-                        </nav>
+                            <span>🧾</span>
+                            <span>Admin Review</span>
+                          </Link>
+                          <Link
+                            href="/admin/referrals"
+                            onClick={() => setMenuOpen(false)}
+                            className="flex items-center gap-2.5 rounded-xl px-3 py-2 text-sm font-semibold text-emerald-100 transition hover:bg-emerald-400/15"
+                          >
+                            <span>🤝</span>
+                            <span>Referral Monitor</span>
+                          </Link>
+                          <Link
+                            href="/admin/landing"
+                            onClick={() => setMenuOpen(false)}
+                            className="flex items-center gap-2.5 rounded-xl px-3 py-2 text-sm font-semibold text-cyan-100 transition hover:bg-cyan-400/15"
+                          >
+                            <span>🎨</span>
+                            <span>Landing CMS</span>
+                          </Link>
+                          <Link
+                            href="/admin/resources"
+                            onClick={() => setMenuOpen(false)}
+                            className="flex items-center gap-2.5 rounded-xl px-3 py-2 text-sm font-semibold text-violet-100 transition hover:bg-violet-400/15"
+                          >
+                            <span>📂</span>
+                            <span>Resources</span>
+                          </Link>
+                          <Link
+                            href="/admin/analytics"
+                            onClick={() => setMenuOpen(false)}
+                            className="flex items-center gap-2.5 rounded-xl px-3 py-2 text-sm font-semibold text-amber-100 transition hover:bg-amber-400/15"
+                          >
+                            <span>📊</span>
+                            <span>Analytics</span>
+                          </Link>
+                        </div>
                       </>
                     ) : null}
+
+                    <div className="my-2 border-t border-white/10" />
+                    <button
+                      type="button"
+                      onClick={() => {
+                        setMenuOpen(false);
+                        void handleLogout();
+                      }}
+                      className="flex w-full cursor-pointer items-center gap-2.5 rounded-xl px-3 py-2.5 text-left text-sm font-bold text-rose-200 transition hover:bg-rose-500/20"
+                    >
+                      <span>🚪</span>
+                      <span>Logout</span>
+                    </button>
+                  </nav>
+                </>
+              ) : null}
+            </div>
+
+            <div className="grid gap-5 lg:grid-cols-[1.15fr_0.85fr] lg:items-start">
+              <div className="pr-12 lg:pr-0">
+                <div className="flex min-w-0 items-center gap-3.5 sm:gap-4">
+                  <Link
+                    href="/profile"
+                    className="group relative shrink-0"
+                    title="My Profile & Analytics"
+                  >
+                    <div className="h-14 w-14 overflow-hidden rounded-full border-2 border-cyan-300/70 bg-slate-900 shadow-[0_0_20px_rgba(34,211,238,0.28)] transition group-hover:scale-105 sm:h-16 sm:w-16">
+                      <img
+                        src={getAvatarById(profilePrefs.avatarId).src}
+                        alt={userName || "Profile"}
+                        className="h-full w-full object-cover"
+                      />
+                    </div>
+                  </Link>
+
+                  <div className="min-w-0">
+                    <h1 className="mt-0 truncate text-2xl font-extrabold leading-tight sm:text-4xl">
+                      <span className="mt-0 block truncate text-emerald-300">{userName}</span>
+                    </h1>
+                    <div className="mt-1.5 flex flex-wrap items-center gap-1.5 sm:gap-2">
+                      <span className="inline-flex items-center rounded-full border border-emerald-300/35 bg-emerald-400/12 px-2.5 py-0.5 text-xs font-bold text-emerald-100">
+                        🎯 {profilePrefs.learningGoal}
+                      </span>
+                      <Link
+                        href="/profile"
+                        className="inline-flex items-center rounded-full border border-cyan-300/40 bg-cyan-400/15 px-3 py-0.5 text-xs font-bold text-cyan-100 transition hover:bg-cyan-400/25"
+                      >
+                        My Profile &amp; Analytics →
+                      </Link>
+                    </div>
                   </div>
                 </div>
 
@@ -598,7 +596,7 @@ export default function DashboardPage() {
               <div className="space-y-4">
                 {/* Premium & Interactive Streak Badges - Top Right of Stats Section */}
                 {premiumState !== "loading" && (
-                  <div className="flex flex-wrap items-center justify-end gap-2">
+                  <div className="flex min-h-10 flex-wrap items-center justify-end gap-2 lg:min-h-11 lg:pr-14">
                     <button
                       type="button"
                       onClick={() => {
