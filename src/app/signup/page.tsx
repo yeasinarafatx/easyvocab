@@ -5,6 +5,7 @@ import { useRouter } from "next/navigation";
 import AuthShell from "@/components/auth/AuthShell";
 import { getFriendlyAuthError } from "@/lib/authErrors";
 import { trackMetaEvent } from "@/lib/metaPixel";
+import { markJustSignedUp } from "@/lib/pwaInstall";
 import { supabase } from "@/lib/supabase";
 
 function EyeIcon({ open }: { open: boolean }) {
@@ -93,6 +94,7 @@ export default function SignupPage() {
       if (signUpError) throw signUpError;
 
       if (data?.user) {
+        markJustSignedUp();
         setMessage("✓ Account created successfully! আপনাকে পরের পেজে নেওয়া হচ্ছে...");
         setTimeout(() => {
           trackMetaEvent("CompleteRegistration", { method: "email" });

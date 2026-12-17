@@ -5,6 +5,7 @@ import Script from "next/script";
 import type { User } from "@supabase/supabase-js";
 import { useEffect, useState } from "react";
 import LandingVideo from "@/components/LandingVideo";
+import InstallAppBanner from "@/components/InstallAppBanner";
 import TrustStrip from "@/components/TrustStrip";
 import {
   DEFAULT_HERO_VIDEO,
@@ -541,6 +542,8 @@ export default function Home() {
           </footer>
         </section>
       </main>
+
+      <InstallAppBanner placement="landing" />
     </div>
   );
 }
