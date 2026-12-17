@@ -395,7 +395,7 @@ export default function DashboardPage() {
         <section className="relative rounded-2xl border border-cyan-200/20 bg-gradient-to-br from-slate-900/80 via-slate-900/70 to-[#122531]/70 p-4 shadow-2xl shadow-black/35 backdrop-blur-xl sm:rounded-3xl sm:p-8 lg:p-10">
           <header className="relative border-b border-white/10 pb-6">
             {/* Hamburger Menu pinned cleanly to the far top-right corner of the container */}
-            <div className="absolute right-0 top-0 z-30">
+            <div className="absolute right-3 top-3 z-30 sm:right-4 sm:top-4 lg:right-0 lg:top-0">
               <button
                 type="button"
                 onClick={() => setMenuOpen((prev) => !prev)}
@@ -535,61 +535,79 @@ export default function DashboardPage() {
               ) : null}
             </div>
 
-            <div className="grid gap-5 lg:grid-cols-[1.15fr_0.85fr] lg:items-start">
-              <div className="pr-12 lg:pr-0">
-                <div className="flex min-w-0 items-center gap-3.5 sm:gap-4">
-                  <Link
-                    href="/profile"
-                    className="group relative shrink-0"
-                    title="My Profile & Analytics"
-                  >
-                    <div className="h-14 w-14 overflow-hidden rounded-full border-2 border-cyan-300/70 bg-slate-900 shadow-[0_0_20px_rgba(34,211,238,0.28)] transition group-hover:scale-105 sm:h-16 sm:w-16">
-                      <img
-                        src={getAvatarById(profilePrefs.avatarId).src}
-                        alt={userName || "Profile"}
-                        className="h-full w-full object-cover"
-                      />
-                    </div>
-                  </Link>
+            <div className="grid gap-5 lg:grid-cols-[1.15fr_0.85fr] lg:items-stretch">
+              <div className="flex flex-col justify-between rounded-2xl border border-cyan-300/22 bg-gradient-to-br from-cyan-400/[0.08] via-slate-900/65 to-emerald-400/[0.06] p-4 shadow-lg shadow-black/20 sm:p-5">
+                <div className="pr-11 lg:pr-0">
+                  <div className="flex min-w-0 items-center gap-4 sm:gap-5">
+                    <Link
+                      href="/profile"
+                      className="group relative shrink-0"
+                      title="My Profile & Analytics"
+                    >
+                      <div className="h-16 w-16 overflow-hidden rounded-full border-2 border-cyan-300/75 bg-slate-900 shadow-[0_0_26px_rgba(34,211,238,0.34)] transition group-hover:scale-105 sm:h-20 sm:w-20 lg:h-24 lg:w-24">
+                        <img
+                          src={getAvatarById(profilePrefs.avatarId).src}
+                          alt={userName || "Profile"}
+                          className="h-full w-full object-cover"
+                        />
+                      </div>
+                    </Link>
 
-                  <div className="min-w-0">
-                    <h1 className="mt-0 truncate text-2xl font-extrabold leading-tight sm:text-4xl">
-                      <span className="mt-0 block truncate text-emerald-300">{userName}</span>
-                    </h1>
-                    <div className="mt-1.5 flex flex-wrap items-center gap-1.5 sm:gap-2">
-                      <span className="inline-flex items-center rounded-full border border-emerald-300/35 bg-emerald-400/12 px-2.5 py-0.5 text-xs font-bold text-emerald-100">
-                        🎯 {profilePrefs.learningGoal}
-                      </span>
-                      <Link
-                        href="/profile"
-                        className="inline-flex items-center rounded-full border border-cyan-300/40 bg-cyan-400/15 px-3 py-0.5 text-xs font-bold text-cyan-100 transition hover:bg-cyan-400/25"
-                      >
-                        My Profile &amp; Analytics →
-                      </Link>
+                    <div className="min-w-0">
+                      <h1 className="mt-0 truncate text-2xl font-extrabold leading-tight sm:text-3xl lg:text-4xl">
+                        <span className="mt-0 block truncate text-emerald-300">{userName}</span>
+                      </h1>
+                      <div className="mt-2 flex flex-wrap items-center gap-1.5 sm:gap-2">
+                        <span className="inline-flex items-center rounded-full border border-emerald-300/35 bg-emerald-400/12 px-2.5 py-0.5 text-xs font-bold text-emerald-100">
+                          🎯 {profilePrefs.learningGoal}
+                        </span>
+                        <Link
+                          href="/profile"
+                          className="inline-flex items-center rounded-full border border-cyan-300/40 bg-cyan-400/15 px-3 py-0.5 text-xs font-bold text-cyan-100 transition hover:bg-cyan-400/25"
+                        >
+                          My Profile &amp; Analytics →
+                        </Link>
+                      </div>
+
+                      <div className="mt-2.5 flex flex-wrap items-center gap-1.5 sm:gap-2">
+                        <span className="rounded-full border border-white/20 bg-white/[0.08] px-2.5 py-0.5 text-[11px] font-semibold text-slate-100 sm:text-xs">
+                          Access: {premiumState === "loading" ? "Checking..." : premiumState === "premium" ? "Premium" : "Free"}
+                        </span>
+                        {isAdmin ? (
+                          <span className="rounded-full border border-amber-300/45 bg-amber-300/15 px-2.5 py-0.5 text-[11px] font-semibold text-amber-100 sm:text-xs">
+                            Role: Admin
+                          </span>
+                        ) : null}
+                        {latestPaymentState ? (
+                          <span className={`rounded-full border px-2.5 py-0.5 text-[11px] font-semibold sm:text-xs ${
+                            latestPaymentState === "approved"
+                              ? "border-emerald-300/45 bg-emerald-300/15 text-emerald-100"
+                              : latestPaymentState === "rejected"
+                                ? "border-rose-300/45 bg-rose-300/15 text-rose-100"
+                                : "border-amber-300/45 bg-amber-300/15 text-amber-100"
+                          }`}>
+                            Payment: {latestPaymentState === "pending" ? "Processing" : latestPaymentState}
+                          </span>
+                        ) : null}
+                      </div>
                     </div>
                   </div>
                 </div>
 
-                <div className="mt-4 flex flex-wrap items-center gap-2">
-                  <span className="rounded-full border border-white/25 bg-white/10 px-3 py-1 text-xs font-semibold text-slate-100">
-                    Access: {premiumState === "loading" ? "Checking..." : premiumState === "premium" ? "Premium" : "Free"}
-                  </span>
-                  {isAdmin ? (
-                    <span className="rounded-full border border-amber-300/45 bg-amber-300/15 px-3 py-1 text-xs font-semibold text-amber-100">
-                      Role: Admin
+                {/* Overall Mastery Progress Bar — eliminates empty left-column gap cleanly */}
+                <div className="mt-4 border-t border-white/10 pt-3.5">
+                  <div className="flex items-center justify-between text-xs font-bold">
+                    <span className="text-cyan-100">মোট Vocabulary প্রগ্রেস</span>
+                    <span className="text-emerald-300">
+                      {totalWordsLearned} / {totalWordsTarget} শব্দ ({Math.round((totalWordsLearned / totalWordsTarget) * 100)}%)
                     </span>
-                  ) : null}
-                  {latestPaymentState ? (
-                    <span className={`rounded-full border px-3 py-1 text-xs font-semibold ${
-                      latestPaymentState === "approved"
-                        ? "border-emerald-300/45 bg-emerald-300/15 text-emerald-100"
-                        : latestPaymentState === "rejected"
-                          ? "border-rose-300/45 bg-rose-300/15 text-rose-100"
-                          : "border-amber-300/45 bg-amber-300/15 text-amber-100"
-                    }`}>
-                      Payment: {latestPaymentState === "pending" ? "Processing" : latestPaymentState}
-                    </span>
-                  ) : null}
+                  </div>
+                  <div className="mt-2 h-2.5 overflow-hidden rounded-full bg-white/10">
+                    <div
+                      className="h-full rounded-full bg-gradient-to-r from-cyan-300 via-teal-300 to-emerald-400 transition-all duration-500"
+                      style={{ width: `${Math.min(100, Math.round((totalWordsLearned / totalWordsTarget) * 100))}%` }}
+                    />
+                  </div>
                 </div>
               </div>
 
