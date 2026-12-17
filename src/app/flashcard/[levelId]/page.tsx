@@ -374,7 +374,7 @@ export default function FlashcardLevelPage() {
           <div
             className="mt-6 cursor-pointer"
             onClick={() => {
-              playSound("swipe");
+              playSound("flip");
               if (!isDemoLevel) trackModuleActivity("flashcard");
               setIsFlipped((prev) => !prev);
             }}
@@ -456,7 +456,7 @@ export default function FlashcardLevelPage() {
               type="button"
               disabled={currentIndex === 0}
               onClick={() => {
-                playSound("swipe");
+                playSound("prev");
                 setCurrentIndex((prev) => Math.max(prev - 1, 0));
                 setIsFlipped(false);
               }}
@@ -469,7 +469,7 @@ export default function FlashcardLevelPage() {
               type="button"
               disabled={currentIndex >= totalWords - 1}
               onClick={() => {
-                playSound("swipe");
+                playSound("next");
                 setCurrentIndex((prev) => Math.min(prev + 1, totalWords));
                 setIsFlipped(false);
               }}
