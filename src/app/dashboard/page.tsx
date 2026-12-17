@@ -3,7 +3,13 @@
 import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
 import { useRouter } from "next/navigation";
+import AvatarOnboardingModal from "@/components/AvatarOnboardingModal";
 import StreakModal from "@/components/StreakModal";
+import {
+  extractProfilePrefsFromUser,
+  getAvatarById,
+  type UserProfilePrefs,
+} from "@/lib/avatarProfile";
 import { getLocalStreakSync, getStudyDaysSync, syncStreakFromCloud } from "@/lib/activityTracker";
 import { fetchPremiumSnapshot } from "@/lib/premium";
 import { syncProgressWithCloud } from "@/lib/progressSync";
@@ -46,6 +52,13 @@ export default function DashboardPage() {
   const router = useRouter();
   const [authChecked, setAuthChecked] = useState(() => Boolean(cachedDashboard));
   const [userName, setUserName] = useState(() => cachedDashboard?.userName ?? "");
+  const [userId, setUserId] = useState("");
+  const [profilePrefs, setProfilePrefs] = useState<UserProfilePrefs>({
+    avatarId: "boy-1",
+    learningGoal: "IELTS",
+    onboardingDone: true,
+  });
+  const [onboardingOpen, setOnboardingOpen] = useState(false);
   const [premiumState, setPremiumState] = useState<PremiumState>(() => cachedDashboard?.premiumState ?? "loading");
   const [latestPaymentState, setLatestPaymentState] = useState<PaymentState>(() => cachedDashboard?.latestPaymentState ?? null);
   const [latestPaymentNote, setLatestPaymentNote] = useState<string | null>(() => cachedDashboard?.latestPaymentNote ?? null);
@@ -151,8 +164,15 @@ export default function DashboardPage() {
 
       if (!mounted) return;
 
-      const userId = data.session.user.id;
-      await refreshStatus(userId);
+      const nextUserId = data.session.user.id;
+      setUserId(nextUserId);
+      const prefs = extractProfilePrefsFromUser(data.session.user);
+      setProfilePrefs(prefs);
+      if (!prefs.onboardingDone) {
+        setOnboardingOpen(true);
+      }
+
+      await refreshStatus(nextUserId);
       setAuthChecked(true);
     };
 
@@ -372,13 +392,38 @@ export default function DashboardPage() {
           <header className="border-b border-white/10 pb-6">
             <div className="grid gap-4 lg:grid-cols-[1.15fr_0.85fr] lg:items-start">
               <div>
-                <h1 className="mt-0 text-3xl font-extrabold leading-tight sm:text-4xl">
-                  <span className="mt-0 block text-emerald-300">{userName}</span>
-                </h1>
+                <div className="flex items-center gap-3.5 sm:gap-4">
+                  <Link
+                    href="/profile"
+                    className="group relative shrink-0"
+                    title="My Profile & Analytics"
+                  >
+                    <div className="h-14 w-14 overflow-hidden rounded-full border-2 border-cyan-300/70 bg-slate-900 shadow-[0_0_20px_rgba(34,211,238,0.28)] transition group-hover:scale-105 sm:h-16 sm:w-16">
+                      <img
+                        src={getAvatarById(profilePrefs.avatarId).src}
+                        alt={userName || "Profile"}
+                        className="h-full w-full object-cover"
+                      />
+                    </div>
+                  </Link>
 
-                <p className="mt-4 inline-flex rounded-full border border-cyan-200/25 bg-cyan-300/10 px-4 py-1.5 text-sm font-semibold text-cyan-100 sm:text-base">
-                  শেখা শুরু করুন
-                </p>
+                  <div className="min-w-0">
+                    <h1 className="mt-0 truncate text-2xl font-extrabold leading-tight sm:text-4xl">
+                      <span className="mt-0 block text-emerald-300">{userName}</span>
+                    </h1>
+                    <div className="mt-1.5 flex flex-wrap items-center gap-2">
+                      <span className="inline-flex items-center rounded-full border border-emerald-300/35 bg-emerald-400/12 px-2.5 py-0.5 text-xs font-bold text-emerald-100">
+                        🎯 {profilePrefs.learningGoal}
+                      </span>
+                      <Link
+                        href="/profile"
+                        className="inline-flex items-center rounded-full border border-cyan-300/40 bg-cyan-400/15 px-3 py-0.5 text-xs font-bold text-cyan-100 transition hover:bg-cyan-400/25"
+                      >
+                        My Profile &amp; Analytics →
+                      </Link>
+                    </div>
+                  </div>
+                </div>
 
                 <div className="mt-4 flex flex-wrap gap-2">
                   <Link
@@ -719,6 +764,20 @@ export default function DashboardPage() {
         currentStreak={dailyStreak}
         studyDays={studyDays}
       />
+
+      {userId ? (
+        <AvatarOnboardingModal
+          open={onboardingOpen}
+          userId={userId}
+          userName={userName}
+          initialPrefs={profilePrefs}
+          mode="onboarding"
+          onSaved={(nextPrefs) => {
+            setProfilePrefs(nextPrefs);
+            setOnboardingOpen(false);
+          }}
+        />
+      ) : null}
     </div>
   );
 }

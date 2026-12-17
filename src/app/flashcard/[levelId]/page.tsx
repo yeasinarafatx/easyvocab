@@ -461,7 +461,7 @@ export default function FlashcardLevelPage() {
               type="button"
               disabled={currentIndex >= totalWords - 1}
               onClick={() => {
-                playSound("correct");
+                playSound("swipe");
                 setCurrentIndex((prev) => Math.min(prev + 1, totalWords));
                 setIsFlipped(false);
               }}
