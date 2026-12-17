@@ -434,6 +434,14 @@ export default function DashboardPage() {
                         <span>My Profile &amp; Analytics</span>
                       </Link>
                       <Link
+                        href="/leaderboard"
+                        onClick={() => setMenuOpen(false)}
+                        className="flex items-center gap-2.5 rounded-xl px-3 py-2.5 text-sm font-bold text-amber-200 transition hover:bg-amber-400/15"
+                      >
+                        <span>🏆</span>
+                        <span>Leaderboard (র‍্যাংকিং)</span>
+                      </Link>
+                      <Link
                         href="/"
                         onClick={() => setMenuOpen(false)}
                         className="flex items-center gap-2.5 rounded-xl px-3 py-2.5 text-sm font-semibold text-slate-100 transition hover:bg-white/10"
@@ -535,8 +543,8 @@ export default function DashboardPage() {
               ) : null}
             </div>
 
-            <div className="grid gap-5 lg:grid-cols-[1.15fr_0.85fr] lg:items-stretch">
-              <div className="flex flex-col justify-between rounded-2xl border border-cyan-300/22 bg-gradient-to-br from-cyan-400/[0.08] via-slate-900/65 to-emerald-400/[0.06] p-4 shadow-lg shadow-black/20 sm:p-5">
+            <div className="grid gap-5 lg:grid-cols-[1.08fr_0.92fr] lg:items-stretch">
+              <div className="flex flex-col justify-between rounded-2xl border border-cyan-300/22 bg-gradient-to-br from-cyan-400/[0.08] via-slate-900/70 to-emerald-400/[0.06] p-4 shadow-lg shadow-black/25 sm:p-5">
                 <div className="pr-11 lg:pr-0">
                   <div className="flex min-w-0 items-center gap-4 sm:gap-5">
                     <Link
@@ -544,7 +552,7 @@ export default function DashboardPage() {
                       className="group relative shrink-0"
                       title="My Profile & Analytics"
                     >
-                      <div className="h-16 w-16 overflow-hidden rounded-full border-2 border-cyan-300/75 bg-slate-900 shadow-[0_0_26px_rgba(34,211,238,0.34)] transition group-hover:scale-105 sm:h-20 sm:w-20 lg:h-24 lg:w-24">
+                      <div className="h-16 w-16 overflow-hidden rounded-full border-2 border-cyan-300/80 bg-slate-900 shadow-[0_0_28px_rgba(34,211,238,0.38)] transition group-hover:scale-105 sm:h-20 sm:w-20 lg:h-24 lg:w-24">
                         <img
                           src={getAvatarById(profilePrefs.avatarId).src}
                           alt={userName || "Profile"}
@@ -557,36 +565,17 @@ export default function DashboardPage() {
                       <h1 className="mt-0 truncate text-2xl font-extrabold leading-tight sm:text-3xl lg:text-4xl">
                         <span className="mt-0 block truncate text-emerald-300">{userName}</span>
                       </h1>
+
                       <div className="mt-2 flex flex-wrap items-center gap-1.5 sm:gap-2">
-                        <span className="inline-flex items-center rounded-full border border-emerald-300/35 bg-emerald-400/12 px-2.5 py-0.5 text-xs font-bold text-emerald-100">
+                        <span className="inline-flex items-center rounded-full border border-emerald-300/40 bg-emerald-400/15 px-2.5 py-0.5 text-xs font-bold text-emerald-100">
                           🎯 {profilePrefs.learningGoal}
                         </span>
-                        <Link
-                          href="/profile"
-                          className="inline-flex items-center rounded-full border border-cyan-300/40 bg-cyan-400/15 px-3 py-0.5 text-xs font-bold text-cyan-100 transition hover:bg-cyan-400/25"
-                        >
-                          My Profile &amp; Analytics →
-                        </Link>
-                      </div>
-
-                      <div className="mt-2.5 flex flex-wrap items-center gap-1.5 sm:gap-2">
                         <span className="rounded-full border border-white/20 bg-white/[0.08] px-2.5 py-0.5 text-[11px] font-semibold text-slate-100 sm:text-xs">
-                          Access: {premiumState === "loading" ? "Checking..." : premiumState === "premium" ? "Premium" : "Free"}
+                          {premiumState === "loading" ? "Checking..." : premiumState === "premium" ? "Premium" : "Free"}
                         </span>
                         {isAdmin ? (
                           <span className="rounded-full border border-amber-300/45 bg-amber-300/15 px-2.5 py-0.5 text-[11px] font-semibold text-amber-100 sm:text-xs">
-                            Role: Admin
-                          </span>
-                        ) : null}
-                        {latestPaymentState ? (
-                          <span className={`rounded-full border px-2.5 py-0.5 text-[11px] font-semibold sm:text-xs ${
-                            latestPaymentState === "approved"
-                              ? "border-emerald-300/45 bg-emerald-300/15 text-emerald-100"
-                              : latestPaymentState === "rejected"
-                                ? "border-rose-300/45 bg-rose-300/15 text-rose-100"
-                                : "border-amber-300/45 bg-amber-300/15 text-amber-100"
-                          }`}>
-                            Payment: {latestPaymentState === "pending" ? "Processing" : latestPaymentState}
+                            Admin
                           </span>
                         ) : null}
                       </div>
@@ -594,20 +583,44 @@ export default function DashboardPage() {
                   </div>
                 </div>
 
-                {/* Overall Mastery Progress Bar — eliminates empty left-column gap cleanly */}
-                <div className="mt-4 border-t border-white/10 pt-3.5">
-                  <div className="flex items-center justify-between text-xs font-bold">
-                    <span className="text-cyan-100">মোট Vocabulary প্রগ্রেস</span>
-                    <span className="text-emerald-300">
-                      {totalWordsLearned} / {totalWordsTarget} শব্দ ({Math.round((totalWordsLearned / totalWordsTarget) * 100)}%)
-                    </span>
-                  </div>
-                  <div className="mt-2 h-2.5 overflow-hidden rounded-full bg-white/10">
-                    <div
-                      className="h-full rounded-full bg-gradient-to-r from-cyan-300 via-teal-300 to-emerald-400 transition-all duration-500"
-                      style={{ width: `${Math.min(100, Math.round((totalWordsLearned / totalWordsTarget) * 100))}%` }}
-                    />
-                  </div>
+                {/* Symmetrical 2-Card Bento Row matching the right-side stats cards */}
+                <div className="mt-4 grid grid-cols-2 gap-2.5 sm:gap-3">
+                  <Link
+                    href="/profile"
+                    className="group flex flex-col justify-between rounded-xl border border-cyan-300/30 bg-slate-950/45 p-3 transition hover:border-cyan-200/60 hover:bg-cyan-400/10 sm:p-3.5"
+                  >
+                    <div className="flex items-center justify-between gap-2">
+                      <span className="text-[11px] font-bold text-cyan-200 sm:text-xs">My Profile</span>
+                      <span className="text-xs font-extrabold text-cyan-300 transition-transform group-hover:translate-x-0.5">→</span>
+                    </div>
+                    <p className="mt-1.5 text-sm font-extrabold text-white sm:text-base">
+                      অ্যানালিটিক্স দেখুন
+                    </p>
+                    <p className="mt-0.5 text-[11px] font-semibold text-slate-300">
+                      হিস্ট্রি ও শেয়ার কার্ড
+                    </p>
+                  </Link>
+
+                  <Link
+                    href="/profile"
+                    className="group flex flex-col justify-between rounded-xl border border-emerald-300/28 bg-slate-950/45 p-3 transition hover:border-emerald-200/55 hover:bg-emerald-400/10 sm:p-3.5"
+                  >
+                    <div className="flex items-center justify-between gap-2">
+                      <span className="text-[11px] font-bold text-emerald-200 sm:text-xs">মোট প্রগ্রেস</span>
+                      <span className="text-xs font-extrabold text-emerald-300">
+                        {Math.round((totalWordsLearned / totalWordsTarget) * 100)}%
+                      </span>
+                    </div>
+                    <p className="mt-1.5 text-sm font-extrabold text-white sm:text-base">
+                      {totalWordsLearned} / {totalWordsTarget} শব্দ
+                    </p>
+                    <div className="mt-2 h-1.5 overflow-hidden rounded-full bg-white/10">
+                      <div
+                        className="h-full rounded-full bg-gradient-to-r from-cyan-300 to-emerald-400 transition-all duration-500"
+                        style={{ width: `${Math.min(100, Math.round((totalWordsLearned / totalWordsTarget) * 100))}%` }}
+                      />
+                    </div>
+                  </Link>
                 </div>
               </div>
 
@@ -615,6 +628,14 @@ export default function DashboardPage() {
                 {/* Premium & Interactive Streak Badges - Top Right of Stats Section */}
                 {premiumState !== "loading" && (
                   <div className="flex min-h-10 flex-wrap items-center justify-end gap-2 lg:min-h-11 lg:pr-14">
+                    <Link
+                      href="/leaderboard"
+                      className="inline-flex items-center gap-1 rounded-full border border-cyan-300/45 bg-cyan-400/12 px-3 py-1 text-xs font-bold text-cyan-100 shadow-sm transition hover:bg-cyan-400/22"
+                      title="লিডারবোর্ড দেখুন"
+                    >
+                      <span>🏆</span>
+                      <span>র‍্যাংকিং</span>
+                    </Link>
                     <button
                       type="button"
                       onClick={() => {

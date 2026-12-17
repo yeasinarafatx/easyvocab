@@ -315,6 +315,12 @@ export default function ProfilePage() {
           </Link>
 
           <div className="flex items-center gap-2">
+            <Link
+              href="/leaderboard"
+              className="inline-flex items-center gap-1.5 rounded-xl border border-amber-300/40 bg-amber-400/15 px-3 py-2 text-xs font-bold text-amber-200 transition hover:bg-amber-400/25 sm:text-sm"
+            >
+              🏆 র‍্যাংকিং
+            </Link>
             <button
               type="button"
               onClick={() => setShareModalOpen(true)}
