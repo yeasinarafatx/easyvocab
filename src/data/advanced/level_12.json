@@ -4,7 +4,8 @@
     "pos": "adjective",
     "phonetic": "/theoretical/",
     "bangla": "তাত্ত্বিক",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "His _______ framework explained how memory fades over time.",
+    "example_bn": "তাঁর তাত্ত্বিক কাঠামো ব্যাখ্যা করেছে সময়ের সঙ্গে স্মৃতি কীভাবে ম্লান হয়।",
     "synonyms": [
       "conceptual",
       "abstract"
@@ -19,7 +20,8 @@
     "pos": "adjective",
     "phonetic": "/substantive/",
     "bangla": "উপাদান",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "The new draft made _______ changes to worker safety rules.",
+    "example_bn": "নতুন খসড়ায় শ্রমিক নিরাপত্তা বিধিতে গুরুত্বপূর্ণ ও মৌলিক পরিবর্তন আনা হয়েছে।",
     "synonyms": [
       "meaningful",
       "substantial"
@@ -34,7 +36,8 @@
     "pos": "adjective",
     "phonetic": "/prospective/",
     "bangla": "সম্ভাব্য",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "_______ students toured the campus labs on Saturday.",
+    "example_bn": "সম্ভাব্য শিক্ষার্থীরা শনিবার ক্যাম্পাসের ল্যাবগুলো ঘুরে দেখেছে।",
     "synonyms": [
       "potential",
       "future"
@@ -49,7 +52,8 @@
     "pos": "adjective",
     "phonetic": "/retrospective/",
     "bangla": "পূর্ববর্তী",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "The gallery hosted a _______ exhibition of her early paintings.",
+    "example_bn": "গ্যালারিটি তাঁর শুরুর দিকের চিত্রকর্মের একটি পূর্ববর্তী প্রদর্শনী আয়োজন করেছে।",
     "synonyms": [
       "backward-looking",
       "past"
@@ -64,7 +68,8 @@
     "pos": "adjective",
     "phonetic": "/transformative/",
     "bangla": "রূপান্তরকারী",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "High-speed internet had a _______ impact on village schools.",
+    "example_bn": "উচ্চগতির ইন্টারনেট গ্রামের বিদ্যালয়গুলোতে রূপান্তরকারী প্রভাব ফেলেছে।",
     "synonyms": [
       "life-changing",
       "revolutionary"
@@ -79,7 +84,8 @@
     "pos": "adjective",
     "phonetic": "/distributive/",
     "bangla": "বিতরণকারী",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "_______ justice asks how society shares wealth and opportunity.",
+    "example_bn": "বণ্টনমূলক ন্যায়বিচার প্রশ্ন তোলে সমাজ কীভাবে সম্পদ ও সুযোগ ভাগ করে নেবে।",
     "synonyms": [
       "allocative",
       "sharing"
@@ -91,7 +97,8 @@
     "pos": "adjective",
     "phonetic": "/regulative/",
     "bangla": "নিয়ন্ত্রক",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "The agency enforces _______ standards for food packaging.",
+    "example_bn": "সংস্থাটি খাদ্য মোড়কজাতকরণের নিয়ন্ত্রক মানদণ্ড কার্যকর করে।",
     "synonyms": [
       "controlling",
       "governing"
@@ -103,7 +110,8 @@
     "pos": "adjective",
     "phonetic": "/legislative/",
     "bangla": "আইনী",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "The _______ session opened with a debate on healthcare funding.",
+    "example_bn": "স্বাস্থ্যসেবার অর্থায়ন নিয়ে বিতর্কের মাধ্যমে আইনসভার অধিবেশন শুরু হয়।",
     "synonyms": [
       "lawmaking",
       "statutory"
@@ -115,7 +123,8 @@
     "pos": "adjective",
     "phonetic": "/administrative/",
     "bangla": "প্রশাসনিক",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Automated forms reduced _______ paperwork for nurses.",
+    "example_bn": "স্বয়ংক্রিয় ফর্ম নার্সদের প্রশাসনিক কাগজপত্রের চাপ কমিয়ে দিয়েছে।",
     "synonyms": [
       "managerial",
       "executive"
@@ -127,7 +136,8 @@
     "pos": "adjective",
     "phonetic": "/constitutional/",
     "bangla": "সাংবিধানিক",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Free speech is a protected _______ right in many nations.",
+    "example_bn": "বাকস্বাধীনতা অনেক দেশে একটি সুরক্ষিত সাংবিধানিক অধিকার।",
     "synonyms": [
       "lawful",
       "chartered"
@@ -142,7 +152,8 @@
     "pos": "adjective",
     "phonetic": "/jurisdictional/",
     "bangla": "বিচার বিভাগীয়",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "A _______ question arose over which court should try the case.",
+    "example_bn": "কোন আদালত মামলাটি বিচার করবে তা নিয়ে বিচারিক এখতিয়ারের প্রশ্ন উঠেছে।",
     "synonyms": [
       "judicial",
       "legal"
@@ -154,7 +165,8 @@
     "pos": "adjective",
     "phonetic": "/transnational/",
     "bangla": "আন্তর্জাতিক",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "River pollution requires _______ cooperation across borders.",
+    "example_bn": "নদী দূষণ রোধে সীমান্ত পেরিয়ে আন্তর্জাতিক সহযোগিতা প্রয়োজন।",
     "synonyms": [
       "international",
       "cross-border"
@@ -169,7 +181,8 @@
     "pos": "adjective",
     "phonetic": "/intercultural/",
     "bangla": "আন্তঃসাংস্কৃতিক",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Exchange programs build lasting _______ understanding.",
+    "example_bn": "বিনিময় কর্মসূচি দীর্ঘস্থায়ী আন্তঃসাংস্কৃতিক বোঝাপড়া গড়ে তোলে।",
     "synonyms": [
       "cross-cultural",
       "multicultural"
@@ -183,7 +196,8 @@
     "pos": "adjective",
     "phonetic": "/interdisciplinary/",
     "bangla": "আন্তঃবিভাগীয়",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "An _______ team of doctors and engineers built the prosthetic.",
+    "example_bn": "চিকিৎসক ও প্রকৌশলীদের একটি আন্তঃবিভাগীয় দল কৃত্রিম অঙ্গটি তৈরি করেছে।",
     "synonyms": [
       "cross-field",
       "multidisciplinary"
@@ -197,7 +211,8 @@
     "pos": "adjective",
     "phonetic": "/transdisciplinary/",
     "bangla": "ট্রান্সডিসিপ্লিনারি",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "_______ workshops unite scientists and local farmers directly.",
+    "example_bn": "ট্রান্সডিসিপ্লিনারি কর্মশালা বিজ্ঞানী ও স্থানীয় কৃষকদের সরাসরি একত্রিত করে।",
     "synonyms": [
       "cross-boundary",
       "holistic"
@@ -211,7 +226,8 @@
     "pos": "noun",
     "phonetic": "/adaptability/",
     "bangla": "অভিযোজনযোগ্যতা",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Quick _______ helped the bakery thrive during supply shortages.",
+    "example_bn": "দ্রুত অভিযোজনযোগ্যতা সরবরাহ সংকটের সময়ও বেকারিটিকে টিকে থাকতে সাহায্য করেছে।",
     "synonyms": [
       "flexibility",
       "versatility"
@@ -226,7 +242,8 @@
     "pos": "noun",
     "phonetic": "/inclusiveness/",
     "bangla": "অন্তর্ভুক্তি",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "The festival's _______ welcomed performers of every background.",
+    "example_bn": "উৎসবটির অন্তর্ভুক্তিমূলক মনোভাব সব শ্রেণির শিল্পীদের স্বাগত জানিয়েছে।",
     "synonyms": [
       "openness",
       "inclusion"
@@ -241,7 +258,8 @@
     "pos": "noun",
     "phonetic": "/traceability/",
     "bangla": "ট্রেসেবিলিটি",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "QR codes give coffee beans full farm-to-cup _______.",
+    "example_bn": "কিউআর কোড কফি বিনের খামার থেকে কাপ পর্যন্ত পূর্ণ ট্রেসেবিলিটি নিশ্চিত করে।",
     "synonyms": [
       "trackability",
       "transparency"
@@ -255,7 +273,8 @@
     "pos": "noun",
     "phonetic": "/plausibility/",
     "bangla": "যুক্তিসঙ্গততা",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Detectives checked the _______ of the witness's timeline.",
+    "example_bn": "গোয়েন্দারা সাক্ষীর সময়রেখার যুক্তিসঙ্গততা যাচাই করে দেখেছেন।",
     "synonyms": [
       "believability",
       "credibility"
@@ -270,7 +289,8 @@
     "pos": "noun",
     "phonetic": "/verifiability/",
     "bangla": "যাচাইযোগ্যতা",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Public citations ensure the _______ of every news claim.",
+    "example_bn": "উন্মুক্ত সূত্র উল্লেখ প্রতিটি সংবাদের দাবির যাচাইযোগ্যতা নিশ্চিত করে।",
     "synonyms": [
       "provability",
       "testability"

@@ -4,7 +4,8 @@
     "pos": "noun",
     "phonetic": "/underrepresentation/",
     "bangla": "অপ্রতিনিধিত্ব",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "The report highlighted the _______ of women in engineering.",
+    "example_bn": "প্রতিবেদনে প্রকৌশল খাতে নারীদের অপ্রতিনিধিত্বের বিষয়টি তুলে ধরা হয়েছে।",
     "synonyms": [
       "shortfall",
       "underinclusion"
@@ -18,7 +19,8 @@
     "pos": "noun",
     "phonetic": "/validation/",
     "bangla": "যাচাইকরণ",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Independent lab _______ confirmed the new test kit works.",
+    "example_bn": "স্বাধীন ল্যাবের যাচাইকরণ নিশ্চিত করেছে যে নতুন টেস্ট কিটটি কার্যকর।",
     "synonyms": [
       "confirmation",
       "verification"
@@ -33,7 +35,8 @@
     "pos": "noun",
     "phonetic": "/variability/",
     "bangla": "পরিবর্তনশীলতা",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "High rainfall _______ makes farming harder to plan.",
+    "example_bn": "বৃষ্টিপাতের ব্যাপক পরিবর্তনশীলতা চাষাবাদের পরিকল্পনা করা কঠিন করে তোলে।",
     "synonyms": [
       "changeability",
       "fluctuation"
@@ -48,7 +51,8 @@
     "pos": "noun",
     "phonetic": "/vectorization/",
     "bangla": "ভেক্টরাইজেশন",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Code _______ sped up the image processing script tenfold.",
+    "example_bn": "কোড ভেক্টরাইজেশন ছবি প্রক্রিয়াকরণের স্ক্রিপ্টটিকে দশ গুণ দ্রুত করেছে।",
     "synonyms": [
       "array mapping",
       "data encoding"
@@ -60,7 +64,8 @@
     "pos": "noun",
     "phonetic": "/viability/",
     "bangla": "টিকে থাকার সক্ষমতা",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Investors checked the long-term _______ of the solar plant.",
+    "example_bn": "বিনিয়োগকারীরা সৌরবিদ্যুৎ কেন্দ্রটির দীর্ঘমেয়াদি টিকে থাকার সক্ষমতা যাচাই করেছেন।",
     "synonyms": [
       "feasibility",
       "workability"
@@ -75,7 +80,8 @@
     "pos": "noun",
     "phonetic": "/virtualization/",
     "bangla": "ভার্চুয়ালাইজেশন",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Server _______ let one machine run five isolated systems.",
+    "example_bn": "সার্ভার ভার্চুয়ালাইজেশন একটি যন্ত্রে পাঁচটি আলাদা সিস্টেম চালানোর সুযোগ দিয়েছে।",
     "synonyms": [
       "simulation",
       "emulation"
@@ -87,7 +93,8 @@
     "pos": "noun",
     "phonetic": "/volatility/",
     "bangla": "অস্থিরতা",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Sharp price _______ worried families buying winter heating fuel.",
+    "example_bn": "দামের তীব্র অস্থিরতা শীতের জ্বালানি কেনা পরিবারগুলোকে উদ্বিগ্ন করেছে।",
     "synonyms": [
       "instability",
       "unpredictability"
@@ -102,7 +109,8 @@
     "pos": "noun",
     "phonetic": "/cohesiveness/",
     "bangla": "সমন্বয়",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Daily check-ins strengthened the team's _______ on the project.",
+    "example_bn": "প্রতিদিনের সংক্ষিপ্ত আলোচনা প্রকল্পে দলটির পারস্পরিক সমন্বয় জোরদার করেছে।",
     "synonyms": [
       "unity",
       "togetherness"
@@ -117,7 +125,8 @@
     "pos": "adjective",
     "phonetic": "/deliberative/",
     "bangla": "ইচ্ছাকৃত",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "The town hall used a _______ format so all residents spoke.",
+    "example_bn": "টাউন হলে সুচিন্তিত আলোচনাভিত্তিক পদ্ধতি ব্যবহৃত হয়েছিল যাতে সবাই মত দিতে পারেন।",
     "synonyms": [
       "thoughtful",
       "careful"
@@ -132,7 +141,8 @@
     "pos": "adjective",
     "phonetic": "/determinant/",
     "bangla": "নির্ধারক",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Clean drinking water is a _______ factor in public health.",
+    "example_bn": "নিরাপদ পানীয় জল জনস্বাস্থ্যের একটি নির্ধারক উপাদান।",
     "synonyms": [
       "decisive",
       "defining"
@@ -147,7 +157,8 @@
     "pos": "adjective",
     "phonetic": "/extrapolative/",
     "bangla": "এক্সট্রাপোলেটিভ",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Their _______ model estimates city growth over twenty years.",
+    "example_bn": "তাঁদের প্রসারণমূলক অনুমানের মডেল আগামী বিশ বছরে শহরের বৃদ্ধি নিরূপণ করে।",
     "synonyms": [
       "predictive",
       "projective"
@@ -159,7 +170,8 @@
     "pos": "adjective",
     "phonetic": "/interpretive/",
     "bangla": "ব্যাখ্যামূলক",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "The museum guide offered an _______ tour of modern sculpture.",
+    "example_bn": "জাদুঘরের গাইড আধুনিক ভাস্কর্যের একটি ব্যাখ্যামূলক পরিদর্শন পরিচালনা করেন।",
     "synonyms": [
       "explanatory",
       "clarifying"
@@ -173,7 +185,8 @@
     "pos": "adjective",
     "phonetic": "/integrative/",
     "bangla": "সংহত",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "An _______ clinic combines nutrition advice with medical care.",
+    "example_bn": "একটি সমন্বিত ক্লিনিক চিকিৎসার পাশাপাশি পুষ্টি পরামর্শও একত্রে প্রদান করে।",
     "synonyms": [
       "unifying",
       "combining"
@@ -188,7 +201,8 @@
     "pos": "adjective",
     "phonetic": "/evaluative/",
     "bangla": "মূল্যায়নমূলক",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Teachers use _______ rubrics to grade essays fairly.",
+    "example_bn": "শিক্ষকেরা ন্যায্যভাবে রচনা মূল্যায়নের জন্য মূল্যায়নমূলক নির্দেশিকা ব্যবহার করেন।",
     "synonyms": [
       "assessing",
       "judgmental"
@@ -202,7 +216,8 @@
     "pos": "adjective",
     "phonetic": "/comparative/",
     "bangla": "তুলনামূলক",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Her _______ study examined transit systems in three capitals.",
+    "example_bn": "তাঁর তুলনামূলক গবেষণায় তিনটি রাজধানীর গণপরিবহন ব্যবস্থা বিশ্লেষণ করা হয়েছে।",
     "synonyms": [
       "relative",
       "contrasting"
@@ -216,7 +231,8 @@
     "pos": "adjective",
     "phonetic": "/inferential/",
     "bangla": "অনুমানমূলক",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "_______ statistics help researchers generalize from small polls.",
+    "example_bn": "অনুমানমূলক পরিসংখ্যান গবেষকদের ছোট জরিপ থেকে সাধারণ সিদ্ধান্ত নিতে সাহায্য করে।",
     "synonyms": [
       "deductive",
       "reasoned"
@@ -231,7 +247,8 @@
     "pos": "adjective",
     "phonetic": "/analytical/",
     "bangla": "বিশ্লেষণাত্মক",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Strong _______ skills helped him spot the billing error fast.",
+    "example_bn": "শক্তিশালী বিশ্লেষণাত্মক দক্ষতা তাঁকে দ্রুত বিলের ভুলটি ধরতে সাহায্য করেছে।",
     "synonyms": [
       "logical",
       "investigative"
@@ -246,7 +263,8 @@
     "pos": "adjective",
     "phonetic": "/systematic/",
     "bangla": "পদ্ধতিগত",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "A _______ checklist prevents mechanics from missing any step.",
+    "example_bn": "একটি পদ্ধতিগত তালিকা মেকানিকদের কোনো ধাপ বাদ পড়া থেকে রক্ষা করে।",
     "synonyms": [
       "orderly",
       "methodical"
@@ -261,7 +279,8 @@
     "pos": "adjective",
     "phonetic": "/methodological/",
     "bangla": "পদ্ধতিগত",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Reviewers noted a minor _______ flaw in the survey design.",
+    "example_bn": "পর্যালোচকেরা জরিপের নকশায় একটি সামান্য পদ্ধতিগত ত্রুটি লক্ষ করেছেন।",
     "synonyms": [
       "procedural",
       "systematic"
@@ -276,7 +295,8 @@
     "pos": "adjective",
     "phonetic": "/argumentative/",
     "bangla": "তর্কমূলক",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Students wrote an _______ essay defending renewable energy.",
+    "example_bn": "শিক্ষার্থীরা নবায়নযোগ্য শক্তির পক্ষে একটি যুক্তিতর্কমূলক প্রবন্ধ লিখেছে।",
     "synonyms": [
       "combative",
       "quarrelsome"

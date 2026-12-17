@@ -7,6 +7,7 @@
     "bangla": "ব্যাপক",
     "definition": "Found or distributed over a large area or among many people",
     "example": "There is _______ concern about the long-term effects of screen time on children.",
+    "example_bn": "শিশুদের ওপর দীর্ঘক্ষণ স্ক্রিন দেখার দীর্ঘমেয়াদি প্রভাব নিয়ে ব্যাপক উদ্বেগ রয়েছে।",
     "synonyms": [
       "extensive",
       "broad"
@@ -28,6 +29,7 @@
     "bangla": "উৎপাদন করা, ফলদান করা",
     "definition": "To produce or provide; to give way to something",
     "example": "The new farming technique is expected to _______ significantly better crops.",
+    "example_bn": "নতুন চাষাবাদ পদ্ধতিতে উল্লেখযোগ্যভাবে ভালো ফসল উৎপাদন হবে বলে আশা করা হচ্ছে।",
     "synonyms": [
       "produce",
       "generate"
@@ -49,6 +51,7 @@
     "bangla": "জবাবদিহিমূলক",
     "definition": "Required to account for one's actions; responsible",
     "example": "Government officials must be _______ to the public for how they spend taxpayers' money.",
+    "example_bn": "করদাতাদের অর্থ কীভাবে ব্যয় করা হয় তার জন্য সরকারি কর্মকর্তাদের জনগণের কাছে জবাবদিহি করতে হবে।",
     "synonyms": [
       "responsible",
       "answerable"
@@ -70,6 +73,7 @@
     "bangla": "বিরূপ, ক্ষতিকর",
     "definition": "Preventing success or development; harmful or unfavorable",
     "example": "The drought had _______ effects on agricultural production across the region.",
+    "example_bn": "খরার কারণে অঞ্চলজুড়ে কৃষি উৎপাদনে বিরূপ প্রভাব পড়েছে।",
     "synonyms": [
       "harmful",
       "negative"
@@ -91,6 +95,7 @@
     "bangla": "সামগ্রিক",
     "definition": "A whole formed by combining several elements",
     "example": "The _______ data from all studies shows a clear link between diet and health.",
+    "example_bn": "সব গবেষণার সামগ্রিক তথ্য খাদ্যাভ্যাস ও স্বাস্থ্যের মধ্যে একটি স্পষ্ট সম্পর্ক দেখায়।",
     "synonyms": [
       "total",
       "combined"
@@ -112,6 +117,7 @@
     "bangla": "দ্বিধান্বিত",
     "definition": "Having mixed feelings or contradictory ideas about something",
     "example": "Many people feel _______ about the rapid pace of technological change in society.",
+    "example_bn": "সমাজে প্রযুক্তির দ্রুত পরিবর্তনের গতি নিয়ে অনেক মানুষ দ্বিধান্বিত বোধ করেন।",
     "synonyms": [
       "uncertain",
       "undecided"
@@ -133,6 +139,7 @@
     "bangla": "অসামঞ্জস্য",
     "definition": "Something that deviates from the standard or expected",
     "example": "The scientist noticed a strange _______ in the data that required further investigation.",
+    "example_bn": "বিজ্ঞানী তথ্যের মধ্যে একটি অদ্ভুত অসামঞ্জস্য লক্ষ্য করেছেন যার জন্য আরও তদন্ত প্রয়োজন।",
     "synonyms": [
       "irregularity",
       "exception"
@@ -154,6 +161,7 @@
     "bangla": "স্পষ্টভাবে প্রকাশ করা",
     "definition": "To express thoughts or feelings clearly in words",
     "example": "A good leader must be able to _______ a clear vision for the future.",
+    "example_bn": "একজন ভালো নেতাকে ভবিষ্যতের জন্য একটি স্পষ্ট রূপকল্প প্রকাশ করতে সক্ষম হতে হবে।",
     "synonyms": [
       "express",
       "communicate"
@@ -175,6 +183,7 @@
     "bangla": "দাবি, বক্তব্য",
     "definition": "A confident and forceful statement of fact",
     "example": "His _______ that technology would solve all our problems was widely contested.",
+    "example_bn": "প্রযুক্তি আমাদের সব সমস্যার সমাধান করবে—তাঁর এই দাবিটি ব্যাপকভাবে বিতর্কিত হয়েছে।",
     "synonyms": [
       "claim",
       "statement"
@@ -196,6 +205,7 @@
     "bangla": "অর্জন করা",
     "definition": "To succeed in achieving something with effort",
     "example": "With determination and hard work, anyone can _______ their most ambitious goals.",
+    "example_bn": "দৃঢ় সংকল্প ও কঠোর পরিশ্রমের মাধ্যমে যে কেউ তার সবচেয়ে বড় লক্ষ্য অর্জন করতে পারে।",
     "synonyms": [
       "achieve",
       "reach"
@@ -217,6 +227,7 @@
     "bangla": "বৃদ্ধি করা",
     "definition": "To make something greater by adding to it",
     "example": "Regular practice helps to _______ language skills significantly over time.",
+    "example_bn": "নিয়মিত অনুশীলন সময়ের সাথে সাথে ভাষার দক্ষতা উল্লেখযোগ্যভাবে বৃদ্ধি করতে সাহায্য করে।",
     "synonyms": [
       "increase",
       "add to"
@@ -238,6 +249,7 @@
     "bangla": "স্বায়ত্তশাসন",
     "definition": "The right to self-government; freedom from external control",
     "example": "Greater regional _______ can help address local needs more effectively.",
+    "example_bn": "অধিক আঞ্চলিক স্বায়ত্তশাসন স্থানীয় চাহিদাগুলো আরও কার্যকরভাবে মেটাতে সাহায্য করতে পারে।",
     "synonyms": [
       "independence",
       "self-rule"
@@ -259,6 +271,7 @@
     "bangla": "অনুঘটক",
     "definition": "A person or thing that precipitates an important event",
     "example": "The financial crisis served as a _______ for sweeping economic reforms.",
+    "example_bn": "আর্থিক সংকট ব্যাপক অর্থনৈতিক সংস্কারের জন্য অনুঘটক হিসেবে কাজ করেছে।",
     "synonyms": [
       "trigger",
       "stimulus"
@@ -280,6 +293,7 @@
     "bangla": "দীর্ঘস্থায়ী",
     "definition": "Persisting for a long time; recurring frequently",
     "example": "_______ poverty affects millions of people who are unable to meet their basic needs.",
+    "example_bn": "দীর্ঘস্থায়ী দারিদ্র্য লক্ষ লক্ষ মানুষকে প্রভাবিত করে যারা তাদের মৌলিক চাহিদা মেটাতে অক্ষম।",
     "synonyms": [
       "persistent",
       "long-term"
@@ -301,6 +315,7 @@
     "bangla": "সহযোগিতা করা",
     "definition": "To work jointly on a project or task with others",
     "example": "Scientists from different countries _______ to develop a new treatment for the disease.",
+    "example_bn": "বিভিন্ন দেশের বিজ্ঞানীরা রোগটির নতুন চিকিৎসা উদ্ভাবনে একসাথে সহযোগিতা করেন।",
     "synonyms": [
       "cooperate",
       "work together"
@@ -322,6 +337,7 @@
     "bangla": "পণ্যদ্রব্য",
     "definition": "A raw material or product that can be bought and sold",
     "example": "Oil remains one of the most traded _______ in the global market.",
+    "example_bn": "বিশ্ববাজারে সবচেয়ে বেশি কেনাবেচা হওয়া পণ্যগুলোর মধ্যে তেল অন্যতম।",
     "synonyms": [
       "product",
       "goods"
@@ -343,6 +359,7 @@
     "bangla": "পরিপূরক হওয়া",
     "definition": "To add to so as to make whole; to go well together",
     "example": "Theory and practice _______ each other perfectly in effective professional training.",
+    "example_bn": "কার্যকর পেশাগত প্রশিক্ষণে তত্ত্ব এবং অনুশীলন একে অপরের পরিপূরক হিসেবে কাজ করে।",
     "synonyms": [
       "complete",
       "enhance"
@@ -364,6 +381,7 @@
     "bangla": "সম্মতি, মেনে চলা",
     "definition": "The act of conforming to a rule, wish, or command",
     "example": "All employees must demonstrate full _______ with health and safety regulations.",
+    "example_bn": "সব কর্মীকে স্বাস্থ্য ও নিরাপত্তা বিধিমালা পুরোপুরি মেনে চলতে হবে।",
     "synonyms": [
       "obedience",
       "adherence"
@@ -385,6 +403,7 @@
     "bangla": "সীমাবদ্ধতা",
     "definition": "A limitation or restriction on freedom of action",
     "example": "Budget _______ forced the team to find more creative solutions to the problem.",
+    "example_bn": "বাজেটের সীমাবদ্ধতা দলটিকে সমস্যার আরও সৃজনশীল সমাধান খুঁজতে বাধ্য করেছে।",
     "synonyms": [
       "limitation",
       "restriction"
@@ -406,6 +425,7 @@
     "bangla": "দূষিত করা",
     "definition": "To make something impure by exposure to a polluting substance",
     "example": "Industrial waste can _______ local water supplies and seriously harm communities.",
+    "example_bn": "শিল্পবর্জ্য স্থানীয় পানির উৎসকে দূষিত করতে পারে এবং জনগোষ্ঠীর মারাত্মক ক্ষতি করতে পারে।",
     "synonyms": [
       "pollute",
       "infect"

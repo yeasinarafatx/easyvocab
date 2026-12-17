@@ -4,7 +4,8 @@
     "pos": "noun",
     "phonetic": "/pluralism/",
     "bangla": "বহুত্ববাদ",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Healthy democracies protect religious and cultural _______.",
+    "example_bn": "সুস্থ গণতন্ত্র ধর্মীয় ও সাংস্কৃতিক বহুত্ববাদকে সুরক্ষা দেয়।",
     "synonyms": [
       "diversity",
       "inclusion"
@@ -19,7 +20,8 @@
     "pos": "noun",
     "phonetic": "/polarization/",
     "bangla": "মেরুকরণ",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Online echo chambers can deepen political _______.",
+    "example_bn": "অনলাইনের একমুখী আলোচনা রাজনৈতিক মেরুকরণকে আরও গভীর করতে পারে।",
     "synonyms": [
       "division",
       "splitting"
@@ -34,7 +36,8 @@
     "pos": "noun",
     "phonetic": "/polycentricity/",
     "bangla": "বহুকেন্দ্রিকতা",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Urban _______ reduces downtown congestion by building new hubs.",
+    "example_bn": "নগরীর বহুকেন্দ্রিকতা নতুন কেন্দ্র গড়ে তুলে মূল শহরের যানজট কমায়।",
     "synonyms": [
       "multi-hub setup",
       "decentralization"
@@ -48,7 +51,8 @@
     "pos": "noun",
     "phonetic": "/positivism/",
     "bangla": "ইতিবাচকতা",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Scientific _______ relies on observable, measurable evidence.",
+    "example_bn": "বৈজ্ঞানিক প্রত্যক্ষবাদ পর্যবেক্ষণযোগ্য ও পরিমাপযোগ্য প্রমাণের ওপর নির্ভর করে।",
     "synonyms": [
       "empiricism",
       "realism"
@@ -63,7 +67,8 @@
     "pos": "noun",
     "phonetic": "/pragmatism/",
     "bangla": "বাস্তববাদ",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Her quiet _______ helped the team solve budget limits quickly.",
+    "example_bn": "তাঁর শান্ত বাস্তববাদ দলটিকে বাজেটের সীমাবদ্ধতা দ্রুত কাটিয়ে উঠতে সাহায্য করেছে।",
     "synonyms": [
       "practicality",
       "realism"
@@ -78,7 +83,8 @@
     "pos": "noun",
     "phonetic": "/precariousness/",
     "bangla": "precariousness",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Seasonal work often brings financial _______ for families.",
+    "example_bn": "মৌসুমি কাজ প্রায়ই পরিবারগুলোর জন্য আর্থিক অনিশ্চয়তা বয়ে আনে।",
     "synonyms": [
       "instability",
       "insecurity"
@@ -93,7 +99,8 @@
     "pos": "noun",
     "phonetic": "/precondition/",
     "bangla": "পূর্বশর্ত",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Basic literacy is a _______ for lifelong digital learning.",
+    "example_bn": "প্রাথমিক সাক্ষরতা আজীবন ডিজিটাল শিক্ষার একটি পূর্বশর্ত।",
     "synonyms": [
       "requirement",
       "prerequisite"
@@ -105,7 +112,8 @@
     "pos": "noun",
     "phonetic": "/predictability/",
     "bangla": "পূর্বানুমেয়তা",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Stable tax rules give small businesses welcome _______.",
+    "example_bn": "স্থিতিশীল কর নীতিমালা ক্ষুদ্র ব্যবসাগুলোকে কাঙ্ক্ষিত পূর্বানুমেয়তা দেয়।",
     "synonyms": [
       "consistency",
       "certainty"
@@ -120,7 +128,8 @@
     "pos": "noun",
     "phonetic": "/preemption/",
     "bangla": "preemption",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Early vaccine drives focused on the _______ of winter flu.",
+    "example_bn": "আগাম টিকাদান কর্মসূচি শীতকালীন ফ্লু প্রতিরোধের ওপর গুরুত্ব দিয়েছে।",
     "synonyms": [
       "prevention",
       "anticipation"
@@ -135,7 +144,8 @@
     "pos": "noun",
     "phonetic": "/prioritization/",
     "bangla": "অগ্রাধিকার নির্ধারণ",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Clear _______ helped the clinic treat urgent patients first.",
+    "example_bn": "স্পষ্ট অগ্রাধিকার নির্ধারণ ক্লিনিকটিকে জরুরি রোগীদের আগে চিকিৎসা দিতে সাহায্য করেছে।",
     "synonyms": [
       "ranking",
       "ordering"
@@ -147,7 +157,8 @@
     "pos": "noun",
     "phonetic": "/probability/",
     "bangla": "সম্ভাবনা",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Dark clouds raised the _______ of heavy rain before dusk.",
+    "example_bn": "কালো মেঘ সন্ধ্যার আগে ভারী বৃষ্টির সম্ভাবনা বাড়িয়ে দিয়েছে।",
     "synonyms": [
       "likelihood",
       "chance"
@@ -161,7 +172,8 @@
     "pos": "noun",
     "phonetic": "/proceduralism/",
     "bangla": "পদ্ধতিবাদ",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Strict _______ ensures every applicant follows the same rules.",
+    "example_bn": "কঠোর পদ্ধতিবাদ নিশ্চিত করে যে প্রতিটি আবেদনকারী একই নিয়ম অনুসরণ করেন।",
     "synonyms": [
       "formalism",
       "rule focus"
@@ -175,7 +187,8 @@
     "pos": "noun",
     "phonetic": "/professionalism/",
     "bangla": "পেশাদারিত্ব",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "She handled the angry customer with calm _______.",
+    "example_bn": "তিনি শান্ত পেশাদারিত্বের সঙ্গে ক্ষুব্ধ গ্রাহককে সামলেছেন।",
     "synonyms": [
       "competence",
       "expertise"
@@ -190,7 +203,8 @@
     "pos": "noun",
     "phonetic": "/proliferation/",
     "bangla": "বিস্তার",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "The _______ of electric bikes changed short city commutes.",
+    "example_bn": "ইলেকট্রিক বাইকের ব্যাপক বিস্তার শহরের স্বল্প দূরত্বের যাতায়াত বদলে দিয়েছে।",
     "synonyms": [
       "rapid growth",
       "spread"
@@ -205,7 +219,8 @@
     "pos": "noun",
     "phonetic": "/proportionality/",
     "bangla": "সমানুপাতিকতা",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Fair sentencing requires _______ between crime and penalty.",
+    "example_bn": "ন্যায্য শাস্তির জন্য অপরাধ ও দণ্ডের মধ্যে সমানুপাতিকতা থাকা প্রয়োজন।",
     "synonyms": [
       "balance",
       "fairness"
@@ -220,7 +235,8 @@
     "pos": "noun",
     "phonetic": "/prospectus/",
     "bangla": "প্রসপেক্টাস",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Investors read the company's _______ before buying shares.",
+    "example_bn": "বিনিয়োগকারীরা শেয়ার কেনার আগে কোম্পানিটির প্রসপেক্টাস পড়ে দেখেন।",
     "synonyms": [
       "brochure",
       "overview"
@@ -232,7 +248,8 @@
     "pos": "noun",
     "phonetic": "/protocol/",
     "bangla": "প্রটোকল",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Lab staff must follow safety _______ when handling acids.",
+    "example_bn": "অ্যাসিড নিয়ে কাজ করার সময় ল্যাব কর্মীদের নিরাপত্তা প্রটোকল মানতে হয়।",
     "synonyms": [
       "procedure",
       "etiquette"
@@ -244,7 +261,8 @@
     "pos": "noun",
     "phonetic": "/quantification/",
     "bangla": "পরিমাণায়ন",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Accurate _______ of carbon emissions guides climate targets.",
+    "example_bn": "কার্বন নিঃসরণের সঠিক পরিমাণায়ন জলবায়ু লক্ষ্যমাত্রা নির্ধারণে পথ দেখায়।",
     "synonyms": [
       "measurement",
       "counting"
@@ -256,7 +274,8 @@
     "pos": "noun",
     "phonetic": "/rationality/",
     "bangla": "যুক্তিসংগততা",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Calm _______ helped the board weigh risks without panic.",
+    "example_bn": "শান্ত যুক্তিসংগততা বোর্ডকে আতঙ্কিত না হয়ে ঝুঁকি বিচার করতে সাহায্য করেছে।",
     "synonyms": [
       "logic",
       "reason"
@@ -271,7 +290,8 @@
     "pos": "noun",
     "phonetic": "/readability/",
     "bangla": "পাঠযোগ্যতা",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Short paragraphs and clear fonts improve a page's _______.",
+    "example_bn": "ছোট অনুচ্ছেদ ও স্পষ্ট ফন্ট একটি পৃষ্ঠার পাঠযোগ্যতা বাড়ায়।",
     "synonyms": [
       "clarity",
       "legibility"

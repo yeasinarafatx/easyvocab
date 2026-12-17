@@ -6,7 +6,8 @@
     "phonetic": "/dɹɔː(ɹ)/",
     "bangla": "ড্রয়ার",
     "definition": "An open-topped box that can be slid in and out of the cabinet that contains it, used for storing clothing or other articles.",
-    "example": "In financial operations, _______ helps explain operational procedures for practical understanding. where a similar notion is draftsman.",
+    "example": "The _______ of the cheque forgot to sign the bottom line.",
+    "example_bn": "চেকের প্রদায়ক নিচের লাইনে স্বাক্ষর করতে ভুলে গিয়েছিলেন।",
     "synonyms": [
       "compartment",
       "tray"
@@ -24,7 +25,8 @@
     "phonetic": "/ˈɛk.wɪ.ti/",
     "bangla": "ইক্যুইটি",
     "definition": "Fairness, impartiality, or justice as determined in light of \"natural law\" or \"natural right\".",
-    "example": "In financial operations, _______ helps explain operational procedures for practical understanding. where a similar notion is fairness.",
+    "example": "Private investors bought a twenty percent _______ stake.",
+    "example_bn": "বেসরকারি বিনিয়োগকারীরা বিশ শতাংশ ইক্যুইটি অংশীদারিত্ব কিনেছেন।",
     "synonyms": [
       "fairness",
       "justice"
@@ -45,7 +47,8 @@
     "phonetic": "/ˈɛs.kɹəʊ̯/",
     "bangla": "এসক্রো",
     "definition": "A written instrument, such as a deed, temporarily deposited with a neutral third party (the escrow agent), by the agreement of two parties to a valid contract. The escrow agent will deliver the document to the benefited party when the conditions of the contract have been met. The depositor has no control over the instrument in escrow.",
-    "example": "Before final approval, the audit team had to _______ to maintain financial accuracy during routine operations. to explain the idea of a written instrument, such as a deed, temporarily.",
+    "example": "Both parties agreed to _______ the deposit until closing.",
+    "example_bn": "চুক্তি চূড়ান্ত না হওয়া পর্যন্ত উভয় পক্ষ আমানতটি এসক্রোতে রাখতে রাজি হলো।",
     "synonyms": [
       "trust fund",
       "deposit"
@@ -63,7 +66,8 @@
     "phonetic": "/ɛksˈtʃeɪndʒ/",
     "bangla": "বিনিময়",
     "definition": "An act of exchanging or trading.",
-    "example": "In branch-level training, _______ plays an important role in decision-making in real scenarios. as it is close to convert.",
+    "example": "Daily currency _______ rates fluctuate with global demand.",
+    "example_bn": "বৈশ্বিক চাহিদার সাথে দৈনিক মুদ্রা বিনিময় হার ওঠানামা করে।",
     "synonyms": [
       "trade",
       "swap"
@@ -81,7 +85,8 @@
     "phonetic": "/ɪkˈspɛns/",
     "bangla": "খরচ",
     "definition": "A spending or consuming, often a disbursement of funds.",
-    "example": "Before final approval, the audit team had to _______ before posting the final report in the branch office. with focus on a spending or consuming, often a disbursement of.",
+    "example": "Small firms often _______ minor equipment purchases immediately.",
+    "example_bn": "ছোট প্রতিষ্ঠানগুলো প্রায়ই ছোট যন্ত্রপাতির ক্রয় তাৎক্ষণিকভাবে খরচ হিসেবে দেখায়।",
     "synonyms": [
       "cost",
       "spending"
@@ -102,7 +107,8 @@
     "phonetic": "/ˈfʌnd/",
     "bangla": "তহবিল",
     "definition": "A sum or source of money.",
-    "example": "During reconciliation, analysts were asked to _______ while checking transaction history for the bank statement. as it is close to stock.",
+    "example": "Several commercial banks joined to _______ the highway project.",
+    "example_bn": "মহাসড়ক প্রকল্পে অর্থায়নের জন্য কয়েকটি বাণিজ্যিক ব্যাংক একসাথে যুক্ত হলো।",
     "synonyms": [
       "capital",
       "reserve"
@@ -120,7 +126,8 @@
     "phonetic": "/hɛdʒ/",
     "bangla": "হেজ",
     "definition": "A thicket of bushes or other shrubbery, especially one planted as a fence between two portions of land, or to separate the parts of a garden.",
-    "example": "In bank exam practice, _______ is frequently tested in objective questions during assessments. to explain the idea of a thicket of bushes or other shrubbery, especially.",
+    "example": "Gold often serves as a reliable _______ against inflation.",
+    "example_bn": "মুদ্রাস্ফীতির বিরুদ্ধে সুরক্ষা হিসেবে সোনা প্রায়ই নির্ভরযোগ্য মাধ্যম হয়ে ওঠে।",
     "synonyms": [
       "barrier",
       "safeguard"
@@ -140,7 +147,8 @@
     "phonetic": "/ˈɪntəɹɪst/",
     "bangla": "সুদ",
     "definition": "The price paid for obtaining, or price received for providing, money or goods in a credit transaction, calculated as a fraction of the amount or value of what was borrowed.",
-    "example": "Before final approval, the audit team had to _______ before posting the final report in the branch office. with focus on the price paid for obtaining, or price received.",
+    "example": "Lower mortgage rates tend to _______ first-time homebuyers.",
+    "example_bn": "কম বন্ধকী সুদের হার সাধারণত প্রথমবারের বাড়ি ক্রেতাদের আগ্রহী করে।",
     "synonyms": [
       "return",
       "yield"
@@ -160,7 +168,8 @@
     "phonetic": "/ɪnˈvɛn.tə.ɹi/",
     "bangla": "জায়",
     "definition": "(operations) The stock of an item on hand at a particular location or business.",
-    "example": "The branch manager instructed staff to _______ while checking transaction history for the bank statement. as it is close to index.",
+    "example": "Staff must _______ all warehouse goods before the year ends.",
+    "example_bn": "বছর শেষ হওয়ার আগেই কর্মীদের গুদামের সব পণ্যের তালিকা তৈরি করতে হবে।",
     "synonyms": [
       "stock",
       "supply"
@@ -180,7 +189,8 @@
     "phonetic": "/ˈɪnˌvɔɪs/",
     "bangla": "চালান",
     "definition": "A bill; a commercial document issued by a seller to a buyer indicating the products, quantities and agreed prices for products or services that the seller has already provided the buyer with. An invoice indicates that, unless paid in advance, payment is due by the buyer to the seller, according to the agreed terms.",
-    "example": "To reduce risk, officers must _______ before posting the final report in the branch office. with focus on a bill; a commercial document issued by a.",
+    "example": "The agency will _______ the client upon project completion.",
+    "example_bn": "প্রকল্প সম্পন্ন হলে সংস্থাটি গ্রাহকের কাছে চালান পাঠাবে।",
     "synonyms": [
       "bill",
       "statement"
@@ -200,7 +210,8 @@
     "phonetic": "/ˈlɛdʒə/",
     "bangla": "খাতা",
     "definition": "A book for keeping notes, especially one for keeping accounting records; a record book, a register.",
-    "example": "To reduce risk, officers must _______ before posting the final report in the branch office. with focus on a book for keeping notes, especially one for.",
+    "example": "Clerks _______ every daily transaction into the main register.",
+    "example_bn": "কেরানিরা প্রতিদিনের প্রতিটি লেনদেন মূল হিসাবের খাতায় লিপিবদ্ধ করেন।",
     "synonyms": [
       "account book",
       "register"
@@ -218,7 +229,8 @@
     "phonetic": "/lɪkˈwɪdəti/",
     "bangla": "তারল্য",
     "definition": "The degree of which something is in high supply and demand, making it easily convertible to cash",
-    "example": "In bank exam practice, _______ is treated as a core concept for candidates. with focus on the degree of which something is in high.",
+    "example": "Central banks inject cash to maintain market _______.",
+    "example_bn": "বাজারের তারল্য বজায় রাখতে কেন্দ্রীয় ব্যাংক নগদ অর্থ সরবরাহ করে।",
     "synonyms": [
       "solvency",
       "cash flow"
@@ -238,7 +250,8 @@
     "phonetic": "/ləʊn/",
     "bangla": "ঋণ",
     "definition": "An act or instance of lending, an act or instance of granting something for temporary use.",
-    "example": "During reconciliation, analysts were asked to _______ for stronger compliance control in daily banking practice. where a similar notion is lending.",
+    "example": "Credit unions often _______ money to members at fair rates.",
+    "example_bn": "ক্রেডিট ইউনিয়নগুলো প্রায়ই সদস্যদের ন্যায্য সুদে ঋণ দেয়।",
     "synonyms": [
       "credit",
       "advance"
@@ -258,7 +271,8 @@
     "phonetic": "/ˈmɔː.ɡɪdʒ/",
     "bangla": "বন্ধক",
     "definition": "A special form of secured loan where the purpose of the loan must be specified to the lender, to purchase assets that must be fixed (not movable) property, such as a house or piece of farm land. The assets are registered as the legal property of the borrower but the lender can seize them and dispose of them if they are not satisfied with the manner in which the repayment of the loan is conducted by the borrower. Once the loan is fully repaid, the lender loses this right of seizure and the assets are then deemed to be unencumbered.",
-    "example": "The branch manager instructed staff to _______ while checking transaction history for the bank statement. as it is close to related to mortgage.",
+    "example": "They decided to _______ their family home to expand the shop.",
+    "example_bn": "দোকান বড় করার জন্য তারা তাদের পারিবারিক বাড়ি বন্ধক রাখার সিদ্ধান্ত নিল।",
     "synonyms": [
       "home loan",
       "pledge"
@@ -276,7 +290,8 @@
     "phonetic": "/ˈəʊvədɹɑːft/",
     "bangla": "ওভারড্রাফ্ট",
     "definition": "The act of overdrawing a bank account.",
-    "example": "To reduce risk, officers must _______ before posting the final report in the branch office. with focus on the act of overdrawing a bank account.",
+    "example": "Writing cheques without funds will _______ your bank account.",
+    "example_bn": "পর্যাপ্ত টাকা ছাড়া চেক লিখলে আপনার ব্যাংক হিসাবে ওভারড্রাফ্ট হয়ে যাবে।",
     "synonyms": [
       "deficit",
       "shortfall"
@@ -296,7 +311,8 @@
     "phonetic": "/ˈpeɪmənt/",
     "bangla": "পেমেন্ট",
     "definition": "The act of paying.",
-    "example": "In bank exam practice, _______ is treated as a core concept for candidates. with focus on the act of paying.",
+    "example": "Timely loan _______ helps build a strong credit history.",
+    "example_bn": "সময়মতো ঋণ পরিশোধ একটি শক্তিশালী ক্রেডিট ইতিহাস গড়তে সাহায্য করে।",
     "synonyms": [
       "remittance",
       "settlement"
@@ -317,7 +333,8 @@
     "phonetic": "/ˈpɹɒfɪt/",
     "bangla": "লাভ",
     "definition": "Total income or cash flow minus expenditures. The money or other benefit a non-governmental organization or individual receives in exchange for products and services sold at an advertised price.",
-    "example": "To reduce risk, officers must _______ to maintain financial accuracy during routine operations. to explain the idea of total income or cash flow minus expenditures. the.",
+    "example": "Early investors stand to _______ greatly from the merger.",
+    "example_bn": "প্রাথমিক বিনিয়োগকারীরা এই একীভূতকরণ থেকে ব্যাপকভাবে লাভবান হতে পারেন।",
     "synonyms": [
       "gain",
       "earnings"
@@ -338,7 +355,8 @@
     "phonetic": "/ɹeɪt/",
     "bangla": "হার",
     "definition": "The worth of something; value.",
-    "example": "Before final approval, the audit team had to _______ before posting the final report in the branch office. with focus on the worth of something; value.",
+    "example": "Credit agencies _______ sovereign bonds based on default risk.",
+    "example_bn": "ক্রেডিট সংস্থাগুলো খেলাপির ঝুঁকির ভিত্তিতে সরকারি বন্ডের মান নির্ধারণ করে।",
     "synonyms": [
       "price",
       "value"
@@ -356,7 +374,8 @@
     "phonetic": "/ɹɪˈsiːt/",
     "bangla": "রসিদ",
     "definition": "The act of receiving, or the fact of having been received.",
-    "example": "To reduce risk, officers must _______ to maintain financial accuracy during routine operations. to explain the idea of the act of receiving, or the fact of.",
+    "example": "The cashier will _______ the bill once the cash is counted.",
+    "example_bn": "নগদ টাকা গোনা শেষ হলেই ক্যাশিয়ার বিলের রসিদ দেবেন।",
     "synonyms": [
       "voucher",
       "proof"
@@ -376,7 +395,8 @@
     "phonetic": "/rəˈmɪtəns/",
     "bangla": "রেমিটেন্স",
     "definition": "The act of transmitting money, bills, etc. to a distant place, in return or payment for goods purchased.",
-    "example": "In branch-level training, _______ helps explain operational procedures for practical understanding. where a similar notion is remission.",
+    "example": "Inward _______ from abroad strengthens the national reserves.",
+    "example_bn": "বিদেশ থেকে আসা রেমিট্যান্স জাতীয় রিজার্ভকে শক্তিশালী করে।",
     "synonyms": [
       "payment",
       "transfer"

@@ -6,7 +6,8 @@
     "phonetic": "/ˈkwɔn.də.ɹi/",
     "bangla": "দ্বন্দ্ব",
     "definition": "A state of not knowing what to decide; a state of difficulty or perplexity; a state of uncertainty, hesitation or puzzlement.",
-    "example": "In the paragraph analysis, _______ to frame the main argument clearly in that section. as it is close to dilemma.",
+    "example": "Two rival job offers left her in a difficult _______.",
+    "example_bn": "দুটি ভালো চাকরির প্রস্তাব তাকে এক কঠিন দ্বিধা ও দ্বন্দ্বে ফেলে দিল।",
     "synonyms": [
       "dilemma",
       "predicament"
@@ -27,7 +28,8 @@
     "phonetic": "/ˈkwaɪ̯.ɛsn̩t/",
     "bangla": "শান্ত",
     "definition": "Inactive, quiet, at rest.",
-    "example": "The writer's position seemed _______ to explain the shift in viewpoint for that question. as it is close to dormant.",
+    "example": "The volcano has remained _______ for nearly two centuries.",
+    "example_bn": "আগ্নেয়গিরিটি প্রায় দুই শতাব্দী ধরে শান্ত ও নিষ্ক্রিয় রয়েছে।",
     "synonyms": [
       "quiet",
       "inactive"
@@ -48,7 +50,8 @@
     "phonetic": "/ɹɪˈkɒndaɪt/",
     "bangla": "পুনর্নির্মাণ",
     "definition": "A recondite (hidden or obscure) person or thing.",
-    "example": "To support the argument, the author had to _______ before evaluating the counterpoint for a stronger interpretation. to explain the idea of a recondite (hidden or obscure) person or thing.",
+    "example": "The scholar studied _______ texts from the Middle Ages.",
+    "example_bn": "পণ্ডিতটি মধ্যযুগের দুর্বোধ্য ও গূঢ় গ্রন্থগুলো নিয়ে গবেষণা করতেন।",
     "synonyms": [
       "obscure",
       "hidden"
@@ -69,7 +72,8 @@
     "phonetic": "/ˈɹɛd.əl.ənt/",
     "bangla": "সুগন্ধি বা সুগন্ধি",
     "definition": "Fragrant or aromatic; having a sweet scent.",
-    "example": "The GRE passage introduced a _______ according to the evidence provided within the discussion. where a similar notion is aromatic.",
+    "example": "The warm bakery was _______ of fresh cinnamon and bread.",
+    "example_bn": "উষ্ণ বেকারিটি তাজা দারুচিনি ও রুটির সুগন্ধে ভরে ছিল।",
     "synonyms": [
       "fragrant",
       "scented"
@@ -89,7 +93,8 @@
     "phonetic": "/ˈɹɛlɪɡeɪt/",
     "bangla": "ছেড়ে দেওয়া",
     "definition": "Exile, banish, remove, or send away.",
-    "example": "While analyzing the claim, students needed to _______ so that the logic stayed consistent in the GRE passage. with focus on exile, banish, remove, or send away.",
+    "example": "The coach decided to _______ the injured player to the bench.",
+    "example_bn": "কোচ আহত খেলোয়াড়টিকে মূল দল থেকে সরিয়ে বেঞ্চে পাঠানোর সিদ্ধান্ত নিলেন।",
     "synonyms": [
       "demote",
       "banish"
@@ -110,7 +115,8 @@
     "phonetic": "/ˈɹɛ.mən.stɹeɪt/",
     "bangla": "প্রতিফলন",
     "definition": "To object; to express disapproval (with, against).",
-    "example": "Before choosing an option, candidates tried to _______ to make the conclusion more convincing in the critical reading set. where a similar notion is demur.",
+    "example": "Residents gathered to _______ against the noisy night work.",
+    "example_bn": "রাতের শব্দদূষণকারী কাজের প্রতিবাদ জানাতে বাসিন্দারা জড়ো হলেন।",
     "synonyms": [
       "protest",
       "object"
@@ -131,7 +137,8 @@
     "phonetic": "/ɹəˈpjuː.di.eɪt/",
     "bangla": "প্রত্যাখ্যান",
     "definition": "To reject the truth or validity of; to deny.",
-    "example": "In the final paragraph, the reviewer decided to _______ to make the conclusion more convincing in the critical reading set. where a similar notion is contradict.",
+    "example": "The senator was quick to _______ the false news report.",
+    "example_bn": "সিনেটর দ্রুত সেই মিথ্যা সংবাদ প্রতিবেদনটি প্রত্যাখ্যান করলেন।",
     "synonyms": [
       "reject",
       "deny"
@@ -152,7 +159,8 @@
     "phonetic": "/ˈseɪ.li.ənt/",
     "bangla": "উল্লেখযোগ্য",
     "definition": "An outwardly projecting part of a fortification, trench system, or line of defense.",
-    "example": "In the model answer, the tone felt _______ throughout the argument analysis in the reading section. to explain the idea of an outwardly projecting part of a fortification, trench.",
+    "example": "The essay clearly highlights the _______ points of the case.",
+    "example_bn": "প্রবন্ধটি মামলার সবচেয়ে উল্লেখযোগ্য দিকগুলো স্পষ্টভাবে তুলে ধরেছে।",
     "synonyms": [
       "notable",
       "prominent"
@@ -173,7 +181,8 @@
     "phonetic": "/saːˈdɔnɪk/",
     "bangla": "ব্যঙ্গ",
     "definition": "Scornfully mocking or cynical.",
-    "example": "The critic described the perspective as _______ throughout the argument analysis in the reading section. to explain the idea of scornfully mocking or cynical.",
+    "example": "She answered his boast with a _______ little smile.",
+    "example_bn": "তিনি তার দম্ভের জবাব একটি ব্যঙ্গাত্মক মৃদু হাসি দিয়ে দিলেন।",
     "synonyms": [
       "mocking",
       "cynical"
@@ -194,7 +203,8 @@
     "phonetic": "/ˈskʌ.ɹə.ləs/",
     "bangla": "কুরুচিপূর্ণ",
     "definition": "(of a person) Given to vulgar verbal abuse; foul-mouthed.",
-    "example": "In the model answer, the tone felt _______ when compared with standard theories in the text. with focus on (of a person) given to vulgar verbal abuse;.",
+    "example": "The tabloid printed _______ rumors about the actor.",
+    "example_bn": "ট্যাবলয়েড পত্রিকাটি অভিনেতাকে নিয়ে কুরুচিপূর্ণ গুজব ছাপিয়েছে।",
     "synonyms": [
       "vulgar",
       "abusive"
@@ -215,7 +225,8 @@
     "phonetic": "/səˈkwɛs.tə/",
     "bangla": "বিচ্ছিন্ন করা",
     "definition": "Sequestration; separation",
-    "example": "While analyzing the claim, students needed to _______ so that the logic stayed consistent in the GRE passage. with focus on sequestration; separation.",
+    "example": "The court ordered officials to _______ the jury overnight.",
+    "example_bn": "আদালত কর্মকর্তাদের রাতের জন্য জুরিদের বিচ্ছিন্ন রাখার নির্দেশ দিলেন।",
     "synonyms": [
       "isolate",
       "separate"
@@ -236,7 +247,8 @@
     "phonetic": "/səˈlɪsɪtəs/",
     "bangla": "অনুগত",
     "definition": "Disposed to solicit; eager to obtain something desirable, or to avoid anything evil.",
-    "example": "The writer's position seemed _______ according to the evidence provided within the discussion. where a similar notion is attentive.",
+    "example": "The _______ nurse checked on the patient every hour.",
+    "example_bn": "যত্নশীল ও উদ্বিগ্ন নার্স প্রতি ঘণ্টায় রোগীর খোঁজখবর নিচ্ছিলেন।",
     "synonyms": [
       "caring",
       "attentive"
@@ -257,7 +269,8 @@
     "phonetic": "/ˈsɒ.fɪ.stɹi/",
     "bangla": "কুতর্ক",
     "definition": "Cunning, sometimes manifested as trickery.",
-    "example": "The central idea was clarified by _______ which highlighted the author's intent for the passage. with focus on cunning, sometimes manifested as trickery.",
+    "example": "Voters easily saw through the candidate's clever _______.",
+    "example_bn": "ভোটাররা সহজেই প্রার্থীর চতুর কুতর্ক ও ফাঁকি ধরে ফেললেন।",
     "synonyms": [
       "trickery",
       "fallacy"
@@ -278,7 +291,8 @@
     "phonetic": "/ˈspjʊə.ɹi.əs/",
     "bangla": "জাল",
     "definition": "False, not authentic, not genuine.",
-    "example": "In the model answer, the tone felt _______ throughout the argument analysis in the reading section. to explain the idea of false, not authentic, not genuine.",
+    "example": "Scientists quickly dismissed the _______ claims as a hoax.",
+    "example_bn": "বিজ্ঞানীরা দ্রুত সেই ভুয়া ও ভিত্তিহীন দাবিগুলোকে প্রতারণা বলে উড়িয়ে দিলেন।",
     "synonyms": [
       "false",
       "fake"
@@ -299,7 +313,8 @@
     "phonetic": "/ˈtæsɪtɜːn/",
     "bangla": "স্বচ্ছন্দ",
     "definition": "Silent; temperamentally untalkative; disinclined to speak.",
-    "example": "The GRE passage introduced a _______ to explain the shift in viewpoint for that question. as it is close to reticent.",
+    "example": "My _______ uncle rarely speaks more than a few words.",
+    "example_bn": "আমার স্বল্পভাষী চাচা কদাচিৎ কয়েক শব্দের বেশি কথা বলেন।",
     "synonyms": [
       "quiet",
       "reserved"
@@ -320,7 +335,8 @@
     "phonetic": "/təˈneɪʃəs/",
     "bangla": "দৃঢ়",
     "definition": "Clinging to an object or surface; adhesive.",
-    "example": "The critic described the perspective as _______ throughout the argument analysis in the reading section. to explain the idea of clinging to an object or surface; adhesive.",
+    "example": "Her _______ spirit kept her running until the finish line.",
+    "example_bn": "তার অদম্য ও দৃঢ় মনোবল শেষ সীমা পর্যন্ত তাকে দৌড়াতে সাহায্য করেছিল।",
     "synonyms": [
       "persistent",
       "determined"
@@ -341,7 +357,8 @@
     "phonetic": "/ˈtaɪɹeɪd/",
     "bangla": "একটি দীর্ঘ, রাগান্বিত বা হিংসাত্মক বক্তৃতা",
     "definition": "A long, angry or violent speech; a diatribe.",
-    "example": "Before choosing an option, candidates tried to _______ without weakening the central thesis during the reasoning task. as it is close to laisse.",
+    "example": "The manager launched into a loud _______ over the delay.",
+    "example_bn": "বিলম্বের কারণে ম্যানেজার উচ্চস্বরে দীর্ঘ ও রাগান্বিত তিরস্কার শুরু করলেন।",
     "synonyms": [
       "rant",
       "outburst"
@@ -362,7 +379,8 @@
     "phonetic": "/toady/",
     "bangla": "একজন দালাল যে ব্যক্তিগত সুবিধা পেতে অন্যদের চাটুকার করে বা একজন আপত্তিকর দালাল বা",
     "definition": "A sycophant who flatters others to gain personal advantage or an obsequious lackey or minion",
-    "example": "Before choosing an option, candidates tried to _______ without weakening the central thesis during the reasoning task. as it is close to sycophant.",
+    "example": "Coworkers disliked how he tried to _______ to the director.",
+    "example_bn": "পরিচালকের কাছে তার চাটুকারিতা করার চেষ্টা সহকর্মীরা অপছন্দ করতেন।",
     "synonyms": [
       "flatter",
       "fawn"
@@ -380,7 +398,8 @@
     "phonetic": "/ˈtɹæv.əs.ti/",
     "bangla": "প্রতারণা",
     "definition": "An absurd or grotesque misrepresentation.",
-    "example": "To support the argument, the author had to _______ so that the logic stayed consistent in the GRE passage. with focus on an absurd or grotesque misrepresentation.",
+    "example": "Many observers called the unfair trial a _______ of justice.",
+    "example_bn": "অনেক পর্যবেক্ষক এই অন্যায্য বিচারকে ন্যায়বিচারের প্রহসন বলে অভিহিত করেছেন।",
     "synonyms": [
       "mockery",
       "farce"
@@ -398,7 +417,8 @@
     "phonetic": "/ˈtɹɛnʃənt/",
     "bangla": "ট্রেঞ্চেন্ট",
     "definition": "Fitted to trench or cut; gutting; sharp.",
-    "example": "The critic described the perspective as _______ throughout the argument analysis in the reading section. to explain the idea of fitted to trench or cut; gutting; sharp.",
+    "example": "Her _______ critique exposed every flaw in the proposal.",
+    "example_bn": "তার তীক্ষ্ণ ও জোরালো সমালোচনা প্রস্তাবটির প্রতিটি ত্রুটি প্রকাশ করে দিল।",
     "synonyms": [
       "sharp",
       "incisive"

@@ -1,22 +1,202 @@
 [
-  {"word":"portion","pos":"noun","phonetic":"/ˈpɔːʃən/","bangla":"অংশ","example":"A large portion of students passed.","synonyms":["part","share"],"antonyms":[]},
-  {"word":"potential","pos":"noun/adjective","phonetic":"/pəˈtenʃəl/","bangla":"সম্ভাবনা","example":"Every child has great potential.","synonyms":["ability","possible"],"antonyms":[]},
-  {"word":"predict","pos":"verb","phonetic":"/prɪˈdɪkt/","bangla":"পূর্বাভাস দেওয়া","example":"Experts predict more rainfall this year.","synonyms":["forecast","foresee"],"antonyms":[]},
-  {"word":"primary","pos":"adjective","phonetic":"/ˈpraɪməri/","bangla":"প্রাথমিক","example":"Primary education is very important.","synonyms":["main","basic"],"antonyms":["secondary","minor"]},
-  {"word":"principal","pos":"adjective/noun","phonetic":"/ˈprɪnsəpəl/","bangla":"প্রধান","example":"The principal reason is lack of time.","synonyms":["main","chief"],"antonyms":["minor","secondary"]},
-  {"word":"priority","pos":"noun","phonetic":"/praɪˈɒrəti/","bangla":"অগ্রাধিকার","example":"Health should be a national priority.","synonyms":["top concern","preference"],"antonyms":[]},
-  {"word":"proceed","pos":"verb","phonetic":"/prəˈsiːd/","bangla":"এগিয়ে চলা","example":"The meeting will proceed as planned.","synonyms":["continue","go on"],"antonyms":["stop","halt"]},
-  {"word":"process","pos":"noun","phonetic":"/ˈprəʊses/","bangla":"প্রক্রিয়া","example":"Learning is a gradual process.","synonyms":["method","procedure"],"antonyms":[]},
-  {"word":"professional","pos":"adjective/noun","phonetic":"/prəˈfeʃənəl/","bangla":"পেশাগত","example":"She wants professional training.","synonyms":["skilled","expert"],"antonyms":["amateur"]},
-  {"word":"promote","pos":"verb","phonetic":"/prəˈməʊt/","bangla":"উন্নীত/প্রচার করা","example":"Schools promote healthy habits.","synonyms":["encourage","boost"],"antonyms":["discourage","hinder"]},
-  {"word":"proportion","pos":"noun","phonetic":"/prəˈpɔːʃən/","bangla":"অনুপাত","example":"A high proportion of people use smartphones.","synonyms":["share","ratio"],"antonyms":[]},
-  {"word":"propose","pos":"verb","phonetic":"/prəˈpəʊz/","bangla":"প্রস্তাব করা","example":"The committee proposed a new plan.","synonyms":["suggest","offer"],"antonyms":["reject","withdraw"]},
-  {"word":"prospect","pos":"noun","phonetic":"/ˈprɒspekt/","bangla":"সম্ভাবনা","example":"Graduates have good job prospects.","synonyms":["chance","outlook"],"antonyms":[]},
-  {"word":"protect","pos":"verb","phonetic":"/prəˈtekt/","bangla":"রক্ষা করা","example":"We must protect natural resources.","synonyms":["guard","defend"],"antonyms":["harm","expose"]},
-  {"word":"publish","pos":"verb","phonetic":"/ˈpʌblɪʃ/","bangla":"প্রকাশ করা","example":"Researchers publish their findings annually.","synonyms":["release","print"],"antonyms":["hide","withhold"]},
-  {"word":"range","pos":"noun","phonetic":"/reɪndʒ/","bangla":"পরিসর","example":"The store has a wide range of books.","synonyms":["variety","scope"],"antonyms":[]},
-  {"word":"ratio","pos":"noun","phonetic":"/ˈreɪʃiəʊ/","bangla":"অনুপাত","example":"The teacher-student ratio is improving.","synonyms":["proportion","rate"],"antonyms":[]},
-  {"word":"react","pos":"verb","phonetic":"/riˈækt/","bangla":"প্রতিক্রিয়া দেখানো","example":"People react differently to stress.","synonyms":["respond","reply"],"antonyms":["ignore"]},
-  {"word":"recover","pos":"verb","phonetic":"/rɪˈkʌvə/","bangla":"পুনরুদ্ধার করা","example":"The economy began to recover slowly.","synonyms":["heal","regain"],"antonyms":["worsen","lose"]},
-  {"word":"region","pos":"noun","phonetic":"/ˈriːdʒən/","bangla":"অঞ্চল","example":"This region grows a lot of rice.","synonyms":["area","zone"],"antonyms":[]}
+  {
+    "word": "portion",
+    "pos": "noun",
+    "phonetic": "/ˈpɔːʃən/",
+    "bangla": "অংশ",
+    "example": "A large portion of students passed.",
+    "example_bn": "শিক্ষার্থীদের একটি বড় অংশ পাস করেছে।",
+    "synonyms": ["part", "share"],
+    "antonyms": []
+  },
+  {
+    "word": "potential",
+    "pos": "noun/adjective",
+    "phonetic": "/pəˈtenʃəl/",
+    "bangla": "সম্ভাবনা",
+    "example": "Every child has great potential.",
+    "example_bn": "প্রতিটি শিশুরই অসাধারণ সম্ভাবনা রয়েছে।",
+    "synonyms": ["ability", "possible"],
+    "antonyms": []
+  },
+  {
+    "word": "predict",
+    "pos": "verb",
+    "phonetic": "/prɪˈdɪkt/",
+    "bangla": "পূর্বাভাস দেওয়া",
+    "example": "Experts predict more rainfall this year.",
+    "example_bn": "বিশেষজ্ঞরা এ বছর আরও বেশি বৃষ্টিপাতের পূর্বাভাস দিয়েছেন।",
+    "synonyms": ["forecast", "foresee"],
+    "antonyms": []
+  },
+  {
+    "word": "primary",
+    "pos": "adjective",
+    "phonetic": "/ˈpraɪməri/",
+    "bangla": "প্রাথমিক",
+    "example": "Primary education is very important.",
+    "example_bn": "প্রাথমিক শিক্ষা অত্যন্ত গুরুত্বপূর্ণ।",
+    "synonyms": ["main", "basic"],
+    "antonyms": ["secondary", "minor"]
+  },
+  {
+    "word": "principal",
+    "pos": "adjective/noun",
+    "phonetic": "/ˈprɪnsəpəl/",
+    "bangla": "প্রধান",
+    "example": "The principal reason is lack of time.",
+    "example_bn": "প্রধান কারণ হলো সময়ের অভাব।",
+    "synonyms": ["main", "chief"],
+    "antonyms": ["minor", "secondary"]
+  },
+  {
+    "word": "priority",
+    "pos": "noun",
+    "phonetic": "/praɪˈɒrəti/",
+    "bangla": "অগ্রাধিকার",
+    "example": "Health should be a national priority.",
+    "example_bn": "স্বাস্থ্যকে জাতীয় অগ্রাধিকার দেওয়া উচিত।",
+    "synonyms": ["top concern", "preference"],
+    "antonyms": []
+  },
+  {
+    "word": "proceed",
+    "pos": "verb",
+    "phonetic": "/prəˈsiːd/",
+    "bangla": "এগিয়ে চলা",
+    "example": "The meeting will proceed as planned.",
+    "example_bn": "বৈঠকটি পরিকল্পনা অনুযায়ী এগিয়ে চলবে।",
+    "synonyms": ["continue", "go on"],
+    "antonyms": ["stop", "halt"]
+  },
+  {
+    "word": "process",
+    "pos": "noun",
+    "phonetic": "/ˈprəʊses/",
+    "bangla": "প্রক্রিয়া",
+    "example": "Learning is a gradual process.",
+    "example_bn": "শেখা একটি ধারাবাহিক প্রক্রিয়া।",
+    "synonyms": ["method", "procedure"],
+    "antonyms": []
+  },
+  {
+    "word": "professional",
+    "pos": "adjective/noun",
+    "phonetic": "/prəˈfeʃənəl/",
+    "bangla": "পেশাগত",
+    "example": "She wants professional training.",
+    "example_bn": "সে পেশাগত প্রশিক্ষণ নিতে চায়।",
+    "synonyms": ["skilled", "expert"],
+    "antonyms": ["amateur"]
+  },
+  {
+    "word": "promote",
+    "pos": "verb",
+    "phonetic": "/prəˈməʊt/",
+    "bangla": "উন্নীত/প্রচার করা",
+    "example": "Schools promote healthy habits.",
+    "example_bn": "বিদ্যালয়গুলো স্বাস্থ্যকর অভ্যাসের প্রসার ঘটায়।",
+    "synonyms": ["encourage", "boost"],
+    "antonyms": ["discourage", "hinder"]
+  },
+  {
+    "word": "proportion",
+    "pos": "noun",
+    "phonetic": "/prəˈpɔːʃən/",
+    "bangla": "অনুপাত",
+    "example": "A high proportion of people use smartphones.",
+    "example_bn": "মানুষের একটি বড় অনুপাত স্মার্টফোন ব্যবহার করে।",
+    "synonyms": ["share", "ratio"],
+    "antonyms": []
+  },
+  {
+    "word": "propose",
+    "pos": "verb",
+    "phonetic": "/prəˈpəʊz/",
+    "bangla": "প্রস্তাব করা",
+    "example": "The committee proposed a new plan.",
+    "example_bn": "কমিটি একটি নতুন পরিকল্পনা প্রস্তাব করেছে।",
+    "synonyms": ["suggest", "offer"],
+    "antonyms": ["reject", "withdraw"]
+  },
+  {
+    "word": "prospect",
+    "pos": "noun",
+    "phonetic": "/ˈprɒspekt/",
+    "bangla": "সম্ভাবনা",
+    "example": "Graduates have good job prospects.",
+    "example_bn": "স্নাতকদের ভালো চাকরির সম্ভাবনা রয়েছে।",
+    "synonyms": ["chance", "outlook"],
+    "antonyms": []
+  },
+  {
+    "word": "protect",
+    "pos": "verb",
+    "phonetic": "/prəˈtekt/",
+    "bangla": "রক্ষা করা",
+    "example": "We must protect natural resources.",
+    "example_bn": "আমাদের প্রাকৃতিক সম্পদ রক্ষা করতে হবে।",
+    "synonyms": ["guard", "defend"],
+    "antonyms": ["harm", "expose"]
+  },
+  {
+    "word": "publish",
+    "pos": "verb",
+    "phonetic": "/ˈpʌblɪʃ/",
+    "bangla": "প্রকাশ করা",
+    "example": "Researchers publish their findings annually.",
+    "example_bn": "গবেষকেরা প্রতি বছর তাদের ফলাফল প্রকাশ করেন।",
+    "synonyms": ["release", "print"],
+    "antonyms": ["hide", "withhold"]
+  },
+  {
+    "word": "range",
+    "pos": "noun",
+    "phonetic": "/reɪndʒ/",
+    "bangla": "পরিসর",
+    "example": "The store has a wide range of books.",
+    "example_bn": "দোকানটিতে বইয়ের বিশাল সম্ভার রয়েছে।",
+    "synonyms": ["variety", "scope"],
+    "antonyms": []
+  },
+  {
+    "word": "ratio",
+    "pos": "noun",
+    "phonetic": "/ˈreɪʃiəʊ/",
+    "bangla": "অনুপাত",
+    "example": "The teacher-student ratio is improving.",
+    "example_bn": "শিক্ষক-শিক্ষার্থী অনুপাত উন্নত হচ্ছে।",
+    "synonyms": ["proportion", "rate"],
+    "antonyms": []
+  },
+  {
+    "word": "react",
+    "pos": "verb",
+    "phonetic": "/riˈækt/",
+    "bangla": "প্রতিক্রিয়া দেখানো",
+    "example": "People react differently to stress.",
+    "example_bn": "মানুষ মানসিক চাপের প্রতি ভিন্নভাবে প্রতিক্রিয়া দেখায়।",
+    "synonyms": ["respond", "reply"],
+    "antonyms": ["ignore"]
+  },
+  {
+    "word": "recover",
+    "pos": "verb",
+    "phonetic": "/rɪˈkʌvə/",
+    "bangla": "পুনরুদ্ধার করা",
+    "example": "The economy began to recover slowly.",
+    "example_bn": "অর্থনীতি ধীরে ধীরে পুনরুদ্ধার হতে শুরু করেছে।",
+    "synonyms": ["heal", "regain"],
+    "antonyms": ["worsen", "lose"]
+  },
+  {
+    "word": "region",
+    "pos": "noun",
+    "phonetic": "/ˈriːdʒən/",
+    "bangla": "অঞ্চল",
+    "example": "This region grows a lot of rice.",
+    "example_bn": "এই অঞ্চলে প্রচুর ধান উৎপন্ন হয়।",
+    "synonyms": ["area", "zone"],
+    "antonyms": []
+  }
 ]

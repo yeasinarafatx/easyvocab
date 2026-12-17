@@ -1,22 +1,202 @@
 [
-  {"word":"data","pos":"noun","phonetic":"/ˈdeɪtə/","bangla":"তথ্য","example":"Scientists collect data from experiments.","synonyms":["information","facts"],"antonyms":[]},
-  {"word":"debate","pos":"noun/verb","phonetic":"/dɪˈbeɪt/","bangla":"বিতর্ক","example":"Students debate the topic in class.","synonyms":["discussion","argument"],"antonyms":["agreement"]},
-  {"word":"decline","pos":"verb","phonetic":"/dɪˈklaɪn/","bangla":"কমে যাওয়া","example":"The population may decline in some regions.","synonyms":["decrease","drop"],"antonyms":["increase","rise"]},
-  {"word":"define","pos":"verb","phonetic":"/dɪˈfaɪn/","bangla":"সংজ্ঞায়িত করা","example":"Please define the term clearly.","synonyms":["explain","describe"],"antonyms":[]},
-  {"word":"demonstrate","pos":"verb","phonetic":"/ˈdemənstreɪt/","bangla":"প্রদর্শন করা","example":"The graph demonstrates rapid growth.","synonyms":["show","prove"],"antonyms":["hide","conceal"]},
-  {"word":"derive","pos":"verb","phonetic":"/dɪˈraɪv/","bangla":"উদ্ভূত হওয়া","example":"Many medicines derive from plants.","synonyms":["come from","originate"],"antonyms":[]},
-  {"word":"design","pos":"verb/noun","phonetic":"/dɪˈzaɪn/","bangla":"নকশা করা","example":"Engineers design safer bridges.","synonyms":["plan","create"],"antonyms":[]},
-  {"word":"despite","pos":"preposition","phonetic":"/dɪˈspaɪt/","bangla":"সত্ত্বেও","example":"Despite rain, the event continued.","synonyms":["regardless of","notwithstanding"],"antonyms":["because of"]},
-  {"word":"detect","pos":"verb","phonetic":"/dɪˈtekt/","bangla":"সনাক্ত করা","example":"Doctors can detect disease early.","synonyms":["notice","discover"],"antonyms":["miss","overlook"]},
-  {"word":"determine","pos":"verb","phonetic":"/dɪˈtɜːmɪn/","bangla":"নির্ধারণ করা","example":"Tests determine students' levels.","synonyms":["decide","find out"],"antonyms":[]},
-  {"word":"develop","pos":"verb","phonetic":"/dɪˈveləp/","bangla":"উন্নয়ন করা","example":"Cities develop over many years.","synonyms":["grow","advance"],"antonyms":["decline","shrink"]},
-  {"word":"differ","pos":"verb","phonetic":"/ˈdɪfər/","bangla":"ভিন্ন হওয়া","example":"Opinions differ across age groups.","synonyms":["vary","disagree"],"antonyms":["agree","match"]},
-  {"word":"digital","pos":"adjective","phonetic":"/ˈdɪdʒɪtəl/","bangla":"ডিজিটাল","example":"Digital tools improve communication.","synonyms":["electronic","online"],"antonyms":["analog","physical"]},
-  {"word":"dimension","pos":"noun","phonetic":"/daɪˈmenʃən/","bangla":"মাত্রা","example":"The problem has many dimensions.","synonyms":["aspect","size"],"antonyms":[]},
-  {"word":"distribute","pos":"verb","phonetic":"/dɪˈstrɪbjuːt/","bangla":"বিতরণ করা","example":"Aid groups distribute food and water.","synonyms":["share","hand out"],"antonyms":["collect","keep"]},
-  {"word":"diverse","pos":"adjective","phonetic":"/daɪˈvɜːs/","bangla":"বৈচিত্র্যময়","example":"The city has a diverse population.","synonyms":["varied","mixed"],"antonyms":["similar","uniform"]},
-  {"word":"domestic","pos":"adjective","phonetic":"/dəˈmestɪk/","bangla":"দেশীয়","example":"Domestic demand increased last year.","synonyms":["local","national"],"antonyms":["foreign","global"]},
-  {"word":"duration","pos":"noun","phonetic":"/djʊˈreɪʃən/","bangla":"সময়কাল","example":"The duration of the class is two hours.","synonyms":["length","period"],"antonyms":[]},
-  {"word":"dynamic","pos":"adjective","phonetic":"/daɪˈnæmɪk/","bangla":"গতিশীল","example":"Technology is a dynamic field.","synonyms":["active","lively"],"antonyms":["static","inactive"]},
-  {"word":"economy","pos":"noun","phonetic":"/ɪˈkɒnəmi/","bangla":"অর্থনীতি","example":"A stable economy supports employment.","synonyms":["market","finance"],"antonyms":[]}
+  {
+    "word": "data",
+    "pos": "noun",
+    "phonetic": "/ˈdeɪtə/",
+    "bangla": "তথ্য",
+    "example": "Scientists collect data from experiments.",
+    "example_bn": "বিজ্ঞানীরা পরীক্ষা-নিরীক্ষা থেকে তথ্য সংগ্রহ করেন।",
+    "synonyms": ["information", "facts"],
+    "antonyms": []
+  },
+  {
+    "word": "debate",
+    "pos": "noun/verb",
+    "phonetic": "/dɪˈbeɪt/",
+    "bangla": "বিতর্ক",
+    "example": "Students debate the topic in class.",
+    "example_bn": "শিক্ষার্থীরা ক্লাসে বিষয়টি নিয়ে বিতর্ক করে।",
+    "synonyms": ["discussion", "argument"],
+    "antonyms": ["agreement"]
+  },
+  {
+    "word": "decline",
+    "pos": "verb",
+    "phonetic": "/dɪˈklaɪn/",
+    "bangla": "কমে যাওয়া",
+    "example": "The population may decline in some regions.",
+    "example_bn": "কিছু অঞ্চলে জনসংখ্যা কমে যেতে পারে।",
+    "synonyms": ["decrease", "drop"],
+    "antonyms": ["increase", "rise"]
+  },
+  {
+    "word": "define",
+    "pos": "verb",
+    "phonetic": "/dɪˈfaɪn/",
+    "bangla": "সংজ্ঞায়িত করা",
+    "example": "Please define the term clearly.",
+    "example_bn": "অনুগ্রহ করে শব্দটি স্পষ্টভাবে সংজ্ঞায়িত করুন।",
+    "synonyms": ["explain", "describe"],
+    "antonyms": []
+  },
+  {
+    "word": "demonstrate",
+    "pos": "verb",
+    "phonetic": "/ˈdemənstreɪt/",
+    "bangla": "প্রদর্শন করা",
+    "example": "The graph demonstrates rapid growth.",
+    "example_bn": "গ্রাফটি দ্রুত প্রবৃদ্ধি প্রদর্শন করে।",
+    "synonyms": ["show", "prove"],
+    "antonyms": ["hide", "conceal"]
+  },
+  {
+    "word": "derive",
+    "pos": "verb",
+    "phonetic": "/dɪˈraɪv/",
+    "bangla": "উদ্ভূত হওয়া",
+    "example": "Many medicines derive from plants.",
+    "example_bn": "অনেক ওষুধ উদ্ভিদ থেকে উদ্ভূত হয়।",
+    "synonyms": ["come from", "originate"],
+    "antonyms": []
+  },
+  {
+    "word": "design",
+    "pos": "verb/noun",
+    "phonetic": "/dɪˈzaɪn/",
+    "bangla": "নকশা করা",
+    "example": "Engineers design safer bridges.",
+    "example_bn": "প্রকৌশলীরা আরও নিরাপদ সেতুর নকশা করেন।",
+    "synonyms": ["plan", "create"],
+    "antonyms": []
+  },
+  {
+    "word": "despite",
+    "pos": "preposition",
+    "phonetic": "/dɪˈspaɪt/",
+    "bangla": "সত্ত্বেও",
+    "example": "Despite rain, the event continued.",
+    "example_bn": "বৃষ্টি সত্ত্বেও অনুষ্ঠানটি চলতে থাকল।",
+    "synonyms": ["regardless of", "notwithstanding"],
+    "antonyms": ["because of"]
+  },
+  {
+    "word": "detect",
+    "pos": "verb",
+    "phonetic": "/dɪˈtekt/",
+    "bangla": "সনাক্ত করা",
+    "example": "Doctors can detect disease early.",
+    "example_bn": "চিকিৎসকেরা প্রাথমিক পর্যায়েই রোগ শনাক্ত করতে পারেন।",
+    "synonyms": ["notice", "discover"],
+    "antonyms": ["miss", "overlook"]
+  },
+  {
+    "word": "determine",
+    "pos": "verb",
+    "phonetic": "/dɪˈtɜːmɪn/",
+    "bangla": "নির্ধারণ করা",
+    "example": "Tests determine students' levels.",
+    "example_bn": "পরীক্ষাগুলো শিক্ষার্থীদের মান নির্ধারণ করে।",
+    "synonyms": ["decide", "find out"],
+    "antonyms": []
+  },
+  {
+    "word": "develop",
+    "pos": "verb",
+    "phonetic": "/dɪˈveləp/",
+    "bangla": "উন্নয়ন করা",
+    "example": "Cities develop over many years.",
+    "example_bn": "অনেক বছর ধরে শহরগুলো বিকশিত হয়।",
+    "synonyms": ["grow", "advance"],
+    "antonyms": ["decline", "shrink"]
+  },
+  {
+    "word": "differ",
+    "pos": "verb",
+    "phonetic": "/ˈdɪfər/",
+    "bangla": "ভিন্ন হওয়া",
+    "example": "Opinions differ across age groups.",
+    "example_bn": "বয়সভেদে মানুষের মতামত ভিন্ন হয়।",
+    "synonyms": ["vary", "disagree"],
+    "antonyms": ["agree", "match"]
+  },
+  {
+    "word": "digital",
+    "pos": "adjective",
+    "phonetic": "/ˈdɪdʒɪtəl/",
+    "bangla": "ডিজিটাল",
+    "example": "Digital tools improve communication.",
+    "example_bn": "ডিজিটাল সরঞ্জাম যোগাযোগকে উন্নত করে।",
+    "synonyms": ["electronic", "online"],
+    "antonyms": ["analog", "physical"]
+  },
+  {
+    "word": "dimension",
+    "pos": "noun",
+    "phonetic": "/daɪˈmenʃən/",
+    "bangla": "মাত্রা",
+    "example": "The problem has many dimensions.",
+    "example_bn": "সমস্যাটির অনেকগুলো মাত্রা রয়েছে।",
+    "synonyms": ["aspect", "size"],
+    "antonyms": []
+  },
+  {
+    "word": "distribute",
+    "pos": "verb",
+    "phonetic": "/dɪˈstrɪbjuːt/",
+    "bangla": "বিতরণ করা",
+    "example": "Aid groups distribute food and water.",
+    "example_bn": "ত্রাণ সংস্থাগুলো খাদ্য ও পানি বিতরণ করে।",
+    "synonyms": ["share", "hand out"],
+    "antonyms": ["collect", "keep"]
+  },
+  {
+    "word": "diverse",
+    "pos": "adjective",
+    "phonetic": "/daɪˈvɜːs/",
+    "bangla": "বৈচিত্র্যময়",
+    "example": "The city has a diverse population.",
+    "example_bn": "শহরটিতে বৈচিত্র্যময় জনগোষ্ঠী বাস করে।",
+    "synonyms": ["varied", "mixed"],
+    "antonyms": ["similar", "uniform"]
+  },
+  {
+    "word": "domestic",
+    "pos": "adjective",
+    "phonetic": "/dəˈmestɪk/",
+    "bangla": "দেশীয়",
+    "example": "Domestic demand increased last year.",
+    "example_bn": "গত বছর দেশীয় চাহিদা বেড়েছে।",
+    "synonyms": ["local", "national"],
+    "antonyms": ["foreign", "global"]
+  },
+  {
+    "word": "duration",
+    "pos": "noun",
+    "phonetic": "/djʊˈreɪʃən/",
+    "bangla": "সময়কাল",
+    "example": "The duration of the class is two hours.",
+    "example_bn": "ক্লাসটির সময়কাল দুই ঘণ্টা।",
+    "synonyms": ["length", "period"],
+    "antonyms": []
+  },
+  {
+    "word": "dynamic",
+    "pos": "adjective",
+    "phonetic": "/daɪˈnæmɪk/",
+    "bangla": "গতিশীল",
+    "example": "Technology is a dynamic field.",
+    "example_bn": "প্রযুক্তি একটি গতিশীল ক্ষেত্র।",
+    "synonyms": ["active", "lively"],
+    "antonyms": ["static", "inactive"]
+  },
+  {
+    "word": "economy",
+    "pos": "noun",
+    "phonetic": "/ɪˈkɒnəmi/",
+    "bangla": "অর্থনীতি",
+    "example": "A stable economy supports employment.",
+    "example_bn": "একটি স্থিতিশীল অর্থনীতি কর্মসংস্থানে সহায়তা করে।",
+    "synonyms": ["market", "finance"],
+    "antonyms": []
+  }
 ]

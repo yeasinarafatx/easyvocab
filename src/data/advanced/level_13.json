@@ -4,7 +4,8 @@
     "pos": "noun",
     "phonetic": "/replicability/",
     "bangla": "প্রতিলিপিযোগ্যতা",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Clear lab notes improve the _______ of medical experiments.",
+    "example_bn": "স্পষ্ট ল্যাব নোট চিকিৎসা গবেষণার প্রতিলিপিযোগ্যতা বাড়ায়।",
     "synonyms": [
       "repeatability",
       "reproducibility"
@@ -18,7 +19,8 @@
     "pos": "noun",
     "phonetic": "/legitimacy/",
     "bangla": "বৈধতা",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Transparent voting records strengthen a council's _______.",
+    "example_bn": "স্বচ্ছ ভোটের নথি একটি পরিষদের বৈধতাকে শক্তিশালী করে।",
     "synonyms": [
       "validity",
       "lawfulness"
@@ -33,7 +35,8 @@
     "pos": "noun",
     "phonetic": "/objectification/",
     "bangla": "অবজেক্টিফিকেশন",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Media literacy courses critique the _______ of people in ads.",
+    "example_bn": "মিডিয়া সাক্ষরতা কোর্সে বিজ্ঞাপনে মানুষকে বস্তু হিসেবে উপস্থাপনের সমালোচনা করা হয়।",
     "synonyms": [
       "dehumanization",
       "materialization"
@@ -47,7 +50,8 @@
     "pos": "noun",
     "phonetic": "/subjectification/",
     "bangla": "অধীনতা",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "The essay examines how institutions shape social _______.",
+    "example_bn": "প্রবন্ধটি প্রতিষ্ঠানগুলো কীভাবে সামাজিক আত্মপরিচয় ও অধীনতা গড়ে তোলে তা বিশ্লেষণ করে।",
     "synonyms": [
       "subjugation",
       "personalization"
@@ -62,7 +66,8 @@
     "pos": "noun",
     "phonetic": "/contextualism/",
     "bangla": "প্রাসঙ্গিকতা",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Linguistic _______ argues that meaning depends on situation.",
+    "example_bn": "ভাষাগত প্রাসঙ্গিকতাবাদ বলে যে শব্দের অর্থ পরিস্থিতির ওপর নির্ভর করে।",
     "synonyms": [
       "situationalism",
       "relativism"
@@ -76,7 +81,8 @@
     "pos": "noun",
     "phonetic": "/reductionism/",
     "bangla": "হ্রাসবাদ",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Strict _______ can overlook how whole ecosystems interact.",
+    "example_bn": "কঠোর হ্রাসবাদ পুরো বাস্তুতন্ত্র কীভাবে একত্রে কাজ করে তা উপেক্ষা করতে পারে।",
     "synonyms": [
       "oversimplification",
       "simplism"
@@ -90,7 +96,8 @@
     "pos": "noun",
     "phonetic": "/determinism/",
     "bangla": "নির্ণয়বাদ",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Philosophers still debate free will against strict _______.",
+    "example_bn": "দার্শনিকেরা এখনো কঠোর নির্ণয়বাদের বিপরীতে স্বাধীন ইচ্ছা নিয়ে বিতর্ক করেন।",
     "synonyms": [
       "fatalism",
       "predestination"
@@ -105,7 +112,8 @@
     "pos": "adjective",
     "phonetic": "/probabilistic/",
     "bangla": "সম্ভাব্য",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Meteorologists issue _______ forecasts for hurricane paths.",
+    "example_bn": "আবহাওয়াবিদেরা ঘূর্ণিঝড়ের গতিপথ নিয়ে সম্ভাব্যতাভিত্তিক পূর্বাভাস দেন।",
     "synonyms": [
       "statistical",
       "chance-based"
@@ -120,7 +128,8 @@
     "pos": "adjective",
     "phonetic": "/stochastic/",
     "bangla": "স্টোকাস্টিক",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Stock prices often follow _______ patterns hard to predict.",
+    "example_bn": "শেয়ারের দাম প্রায়ই এমন স্টোকাস্টিক ধরন অনুসরণ করে যা পূর্বাভাস দেওয়া কঠিন।",
     "synonyms": [
       "random",
       "probabilistic"
@@ -135,7 +144,8 @@
     "pos": "noun",
     "phonetic": "/linearity/",
     "bangla": "রৈখিকতা",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "The simple graph showed clear _______ between hours and pay.",
+    "example_bn": "সাধারণ লেখচিত্রটি কর্মঘণ্টা ও বেতনের মধ্যে স্পষ্ট রৈখিকতা দেখিয়েছে।",
     "synonyms": [
       "straightness",
       "directness"
@@ -150,7 +160,8 @@
     "pos": "noun",
     "phonetic": "/nonlinearity/",
     "bangla": "অরৈখিকতা",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Climate feedback loops exhibit strong _______ over decades.",
+    "example_bn": "জলবায়ুর প্রতিক্রিয়া চক্রে কয়েক দশক ধরে তীব্র অরৈখিকতা দেখা যায়।",
     "synonyms": [
       "curvature",
       "irregularity"
@@ -165,7 +176,8 @@
     "pos": "noun",
     "phonetic": "/disequilibrium/",
     "bangla": "ভারসাম্যহীনতা",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Sudden drought threw the local grain market into _______.",
+    "example_bn": "হঠাৎ খরা স্থানীয় শস্যবাজারকে ভারসাম্যহীনতার দিকে ঠেলে দিয়েছে।",
     "synonyms": [
       "imbalance",
       "instability"
@@ -180,7 +192,8 @@
     "pos": "adjective",
     "phonetic": "/asymptotic/",
     "bangla": "অ্যাসিম্পোটিক",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "The curve shows _______ growth as it nears the upper limit.",
+    "example_bn": "রেখাটি সর্বোচ্চ সীমার কাছাকাছি পৌঁছে অ্যাসিম্পটোটিক বৃদ্ধি দেখাচ্ছে।",
     "synonyms": [
       "approaching",
       "near-limit"
@@ -192,7 +205,8 @@
     "pos": "noun",
     "phonetic": "/divergence/",
     "bangla": "বিচ্যুতি",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "A sharp _______ in views split the design committee in two.",
+    "example_bn": "মতামতের তীব্র বিচ্যুতি নকশা কমিটিকে দুই ভাগে বিভক্ত করে দিয়েছে।",
     "synonyms": [
       "separation",
       "deviation"
@@ -207,7 +221,8 @@
     "pos": "noun",
     "phonetic": "/inelasticity/",
     "bangla": "স্থিতিস্থাপকতা",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Price _______ of insulin means patients buy it at any cost.",
+    "example_bn": "ইনসুলিনের দামের অস্থিতিস্থাপকতার কারণে রোগীরা যেকোনো মূল্যেই এটি কিনতে বাধ্য হন।",
     "synonyms": [
       "rigidity",
       "stiffness"
@@ -222,7 +237,8 @@
     "pos": "noun",
     "phonetic": "/inefficiency/",
     "bangla": "অদক্ষতা",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Outdated software caused daily _______ at the warehouse.",
+    "example_bn": "পুরোনো সফটওয়্যার গুদামে প্রতিদিনের কাজে অদক্ষতা সৃষ্টি করছিল।",
     "synonyms": [
       "wastefulness",
       "incompetence"
@@ -237,7 +253,8 @@
     "pos": "noun",
     "phonetic": "/competitiveness/",
     "bangla": "প্রতিযোগিতা",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Better job training boosted the region's global _______.",
+    "example_bn": "উন্নত কর্মমুখী প্রশিক্ষণ অঞ্চলটির বৈশ্বিক প্রতিযোগিতার সক্ষমতা বাড়িয়েছে।",
     "synonyms": [
       "rivalry",
       "drive"
@@ -252,7 +269,8 @@
     "pos": "noun",
     "phonetic": "/interoperability/",
     "bangla": "আন্তঃকার্যক্ষমতা",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Open standards ensure _______ between different phone brands.",
+    "example_bn": "উন্মুক্ত মানদণ্ড বিভিন্ন ব্র্যান্ডের ফোনের মধ্যে আন্তঃকার্যক্ষমতা নিশ্চিত করে।",
     "synonyms": [
       "compatibility",
       "connectability"
@@ -266,7 +284,8 @@
     "pos": "noun",
     "phonetic": "/modularization/",
     "bangla": "মডুলারাইজেশন",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Software _______ made fixing bugs faster for the team.",
+    "example_bn": "সফটওয়্যারের মডুলারাইজেশন দলটির জন্য ত্রুটি সংশোধন করা আরও দ্রুত করেছে।",
     "synonyms": [
       "segmentation",
       "component design"
@@ -280,7 +299,8 @@
     "pos": "noun",
     "phonetic": "/centrality/",
     "bangla": "কেন্দ্রীয়তা",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "The station's _______ made it the hub for every bus route.",
+    "example_bn": "স্টেশনটির কেন্দ্রীয় অবস্থানের কারণে এটি সব বাস রুটের মূল কেন্দ্রে পরিণত হয়েছে।",
     "synonyms": [
       "importance",
       "focus"

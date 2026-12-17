@@ -4,7 +4,8 @@
     "pos": "noun",
     "phonetic": "/realization/",
     "bangla": "উপলব্ধি",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "The _______ of her mistake came halfway through the speech.",
+    "example_bn": "ভাষণের মাঝপথে এসে তাঁর নিজের ভুলের উপলব্ধি হয়।",
     "synonyms": [
       "awareness",
       "understanding"
@@ -19,7 +20,8 @@
     "pos": "noun",
     "phonetic": "/reciprocity/",
     "bangla": "পারস্পরিকতা",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Lasting friendships grow through trust and mutual _______.",
+    "example_bn": "দীর্ঘস্থায়ী বন্ধুত্ব আস্থা ও পারস্পরিকতার মাধ্যমে গড়ে ওঠে।",
     "synonyms": [
       "mutual exchange",
       "give-and-take"
@@ -33,7 +35,8 @@
     "pos": "noun",
     "phonetic": "/reconfiguration/",
     "bangla": "পুনর্বিন্যাস",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "The office _______ created more natural light for everyone.",
+    "example_bn": "অফিসের পুনর্বিন্যাস সবার জন্য আরও বেশি প্রাকৃতিক আলোর ব্যবস্থা করেছে।",
     "synonyms": [
       "rearrangement",
       "reorganization"
@@ -45,7 +48,8 @@
     "pos": "noun",
     "phonetic": "/redistribution/",
     "bangla": "পুনর্বণ্টন",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Progressive taxes support the _______ of public resources.",
+    "example_bn": "প্রগতিশীল কর ব্যবস্থা সরকারি সম্পদের সুষম পুনর্বণ্টনে সহায়তা করে।",
     "synonyms": [
       "reallocation",
       "resharing"
@@ -57,7 +61,8 @@
     "pos": "noun",
     "phonetic": "/redundancy/",
     "bangla": "অতিরিক্ততা",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Backup generators provide vital _______ for hospital power.",
+    "example_bn": "ব্যাকআপ জেনারেটর হাসপাতালের বিদ্যুতের জন্য জরুরি বিকল্প সুরক্ষা দেয়।",
     "synonyms": [
       "excess",
       "repetition"
@@ -72,7 +77,8 @@
     "pos": "noun",
     "phonetic": "/reengineering/",
     "bangla": "রিইঞ্জিনিয়ারিং",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Process _______ cut package delivery delays by forty percent.",
+    "example_bn": "প্রক্রিয়ার রিইঞ্জিনিয়ারিং পার্সেল সরবরাহের বিলম্ব চল্লিশ শতাংশ কমিয়েছে।",
     "synonyms": [
       "redesign",
       "overhaul"
@@ -84,7 +90,8 @@
     "pos": "noun",
     "phonetic": "/refinement/",
     "bangla": "পরিশীলন",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "After months of _______, the software launched without bugs.",
+    "example_bn": "কয়েক মাসের পরিশীলনের পর সফটওয়্যারটি কোনো ত্রুটি ছাড়াই চালু হয়েছে।",
     "synonyms": [
       "polishing",
       "improvement"
@@ -99,7 +106,8 @@
     "pos": "noun",
     "phonetic": "/reformulation/",
     "bangla": "সংস্কার",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "A gentle _______ of the question made it easier to answer.",
+    "example_bn": "প্রশ্নটি সহজভাবে নতুন করে সাজানোয় উত্তর দেওয়া আরও সহজ হয়েছে।",
     "synonyms": [
       "reworking",
       "rephrasing"
@@ -111,7 +119,8 @@
     "pos": "noun",
     "phonetic": "/regularization/",
     "bangla": "নিয়মিতকরণ",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "The new policy allowed the _______ of informal street stalls.",
+    "example_bn": "নতুন নীতিমালাটি অপ্রাতিষ্ঠানিক রাস্তার দোকানগুলোর নিয়মিতকরণের সুযোগ দিয়েছে।",
     "synonyms": [
       "standardization",
       "normalization"
@@ -126,7 +135,8 @@
     "pos": "noun",
     "phonetic": "/reinforcement/",
     "bangla": "শক্তিবৃদ্ধি",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Steel rods provide structural _______ inside concrete beams.",
+    "example_bn": "ইস্পাতের রড কংক্রিটের বিমের ভেতরে কাঠামোগত শক্তিবৃদ্ধি জোগায়।",
     "synonyms": [
       "strengthening",
       "support"
@@ -141,7 +151,8 @@
     "pos": "noun",
     "phonetic": "/reiteration/",
     "bangla": "পুনরাবৃত্তি",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Her calm _______ of the deadline kept the project on track.",
+    "example_bn": "সময়সীমা সম্পর্কে তাঁর শান্ত পুনরাবৃত্তি প্রকল্পটিকে সঠিক পথে রেখেছিল।",
     "synonyms": [
       "repetition",
       "restatement"
@@ -153,7 +164,8 @@
     "pos": "noun",
     "phonetic": "/relevance/",
     "bangla": "প্রাসঙ্গিকতা",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Good teachers show the real-world _______ of math lessons.",
+    "example_bn": "ভালো শিক্ষকেরা গণিত পাঠের বাস্তব জীবনের প্রাসঙ্গিকতা তুলে ধরেন।",
     "synonyms": [
       "importance",
       "applicability"
@@ -167,7 +179,8 @@
     "pos": "noun",
     "phonetic": "/remediation/",
     "bangla": "প্রতিকার",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Soil _______ restored the old factory site into a green park.",
+    "example_bn": "মাটির দূষণ প্রতিকার পুরোনো কারখানার জায়গাটিকে সবুজ পার্কে পরিণত করেছে।",
     "synonyms": [
       "correction",
       "repair"
@@ -182,7 +195,8 @@
     "pos": "noun",
     "phonetic": "/renegotiation/",
     "bangla": "পুনঃআলোচনা",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Rising fuel costs prompted the _______ of the shipping deal.",
+    "example_bn": "জ্বালানির দাম বাড়ায় জাহাজ চলাচল চুক্তিটির পুনঃআলোচনা শুরু হয়েছে।",
     "synonyms": [
       "revision",
       "new talks"
@@ -194,7 +208,8 @@
     "pos": "noun",
     "phonetic": "/reproducibility/",
     "bangla": "পুনরুত্পাদনযোগ্যতা",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Sharing raw data strengthens the _______ of lab findings.",
+    "example_bn": "মূল তথ্য প্রকাশ করা গবেষণার ফলাফলের পুনরুত্পাদনযোগ্যতা জোরদার করে।",
     "synonyms": [
       "repeatability",
       "consistency"
@@ -208,7 +223,8 @@
     "pos": "noun",
     "phonetic": "/responsibility/",
     "bangla": "দায়িত্ব",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Owning a pet brings joy along with daily _______.",
+    "example_bn": "পোষা প্রাণী পালনে আনন্দের পাশাপাশি প্রতিদিনের দায়িত্বও থাকে।",
     "synonyms": [
       "duty",
       "accountability"
@@ -223,7 +239,8 @@
     "pos": "noun",
     "phonetic": "/restitution/",
     "bangla": "ক্ষতিপূরণ",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "The court ordered full financial _______ for the victims.",
+    "example_bn": "আদালত ক্ষতিগ্রস্তদের সম্পূর্ণ আর্থিক ক্ষতিপূরণ দেওয়ার নির্দেশ দিয়েছে।",
     "synonyms": [
       "compensation",
       "repayment"
@@ -235,7 +252,8 @@
     "pos": "noun",
     "phonetic": "/revitalization/",
     "bangla": "পুনরুজ্জীবন",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "New cafes and parks sparked the _______ of the old harbor.",
+    "example_bn": "নতুন ক্যাফে ও পার্ক পুরোনো বন্দর এলাকার পুনরুজ্জীবন ঘটিয়েছে।",
     "synonyms": [
       "renewal",
       "revival"
@@ -250,7 +268,8 @@
     "pos": "noun",
     "phonetic": "/scalability/",
     "bangla": "প্রসারণক্ষমতা",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Cloud servers gave the startup instant _______ during sales.",
+    "example_bn": "ক্লাউড সার্ভার বিক্রয়ের মৌসুমে স্টার্টআপটিকে তাৎক্ষণিক প্রসারণক্ষমতা দিয়েছে।",
     "synonyms": [
       "expandability",
       "growth potential"
@@ -265,7 +284,8 @@
     "pos": "noun",
     "phonetic": "/secularization/",
     "bangla": "ধর্মনিরপেক্ষকরণ",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Historians studied the gradual _______ of European universities.",
+    "example_bn": "ইতিহাসবিদেরা ইউরোপীয় বিশ্ববিদ্যালয়গুলোর ক্রমশ ধর্মনিরপেক্ষকরণ নিয়ে গবেষণা করেছেন।",
     "synonyms": [
       "modernization",
       "laicization"

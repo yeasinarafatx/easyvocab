@@ -6,7 +6,8 @@
     "phonetic": "/mjʊˌnɪsɪˈpælɪti/",
     "bangla": "পৌরসভা",
     "definition": "A district with a government that typically encloses no other governed districts; a borough, city, or incorporated town or village.",
-    "example": "In BCS preparation, _______ is used to explain policy decisions in exam answers. with focus on a district with a government that typically encloses.",
+    "example": "The _______ collects waste from every street each morning.",
+    "example_bn": "পৌরসভা প্রতিদিন সকালে প্রতিটি রাস্তা থেকে বর্জ্য সংগ্রহ করে।",
     "synonyms": [
       "town",
       "city"
@@ -24,7 +25,8 @@
     "phonetic": "/ˈɔːd.nənts/",
     "bangla": "অধ্যাদেশ",
     "definition": "A local law",
-    "example": "For administrative analysis, _______ clarifies institutional responsibilities for conceptual clarity. where a similar notion is regulation.",
+    "example": "A new city _______ bans loud music after midnight.",
+    "example_bn": "নতুন নগর অধ্যাদেশ অনুযায়ী মধ্যরাতের পর উচ্চস্বরে গান বাজানো নিষিদ্ধ।",
     "synonyms": [
       "law",
       "decree"
@@ -42,7 +44,8 @@
     "phonetic": "/ˈpɑːləmənt/",
     "bangla": "সংসদ",
     "definition": "A formal council summoned (especially by a monarch) to discuss important issues.",
-    "example": "For administrative analysis, _______ clarifies institutional responsibilities for conceptual clarity. where a similar notion is fantan.",
+    "example": "Members of _______ debated the education bill for hours.",
+    "example_bn": "সংসদ সদস্যরা শিক্ষা বিলটি নিয়ে ঘণ্টার পর ঘণ্টা বিতর্ক করেছেন।",
     "synonyms": [
       "legislature",
       "assembly"
@@ -60,7 +63,8 @@
     "phonetic": "/ˌpɒpjʊˈleɪʃən/",
     "bangla": "জনসংখ্যা",
     "definition": "The people living within a political or geographical boundary.",
-    "example": "In governance-focused writing, _______ is used to explain policy decisions in exam answers. with focus on the people living within a political or geographical.",
+    "example": "The city's _______ doubled over the past two decades.",
+    "example_bn": "গত দুই দশকে শহরটির জনসংখ্যা দ্বিগুণ হয়েছে।",
     "synonyms": [
       "residents",
       "people"
@@ -78,7 +82,8 @@
     "phonetic": "/pɹəˈkjʊə.mənt/",
     "bangla": "সংগ্রহ",
     "definition": "The purchasing department of a company.",
-    "example": "In governance-focused writing, _______ supports arguments about public administration in public sector contexts. to explain the idea of the purchasing department of a company.",
+    "example": "Transparent _______ rules prevent overpricing in contracts.",
+    "example_bn": "স্বচ্ছ ক্রয় বিধিমালা চুক্তিতে অতিরিক্ত মূল্য ধরা প্রতিরোধ করে।",
     "synonyms": [
       "purchasing",
       "buying"
@@ -98,7 +103,8 @@
     "phonetic": "/ˈprɑʤɛkt/",
     "bangla": "প্রকল্প",
     "definition": "A planned endeavor, usually with a specific goal and accomplished in several steps or stages.",
-    "example": "For better administration, the department would _______ while maintaining accountability across districts. as it is close to cast.",
+    "example": "Economists _______ steady export growth for next year.",
+    "example_bn": "অর্থনীতিবিদরা আগামী বছর রপ্তানিতে স্থিতিশীল প্রবৃদ্ধির পূর্বাভাস দিয়েছেন।",
     "synonyms": [
       "plan",
       "venture"
@@ -116,7 +122,8 @@
     "phonetic": "/ˈpʌblɪk/",
     "bangla": "পাবলিক",
     "definition": "The people in general, regardless of membership of any particular group.",
-    "example": "The district plan required a _______ to ensure transparent implementation across agencies. with focus on the people in general, regardless of membership of.",
+    "example": "The _______ library stays open until nine every evening.",
+    "example_bn": "পাবলিক লাইব্রেরি প্রতিদিন সন্ধ্যা নয়টা পর্যন্ত খোলা থাকে।",
     "synonyms": [
       "open",
       "common"
@@ -137,7 +144,8 @@
     "phonetic": "/ˈɹɛvənjuː/",
     "bangla": "রাজস্ব",
     "definition": "The income returned by an investment.",
-    "example": "For better administration, the department would _______ to address field-level challenges for effective governance. where a similar notion is net sales.",
+    "example": "Higher tourism boosted the country's annual tax _______.",
+    "example_bn": "পর্যটন বৃদ্ধির ফলে দেশের বার্ষিক কর রাজস্ব বেড়েছে।",
     "synonyms": [
       "income",
       "earnings"
@@ -158,7 +166,8 @@
     "phonetic": "/ˈsɜːvɪs/",
     "bangla": "সেবা",
     "definition": "An act of being of assistance to someone.",
-    "example": "In the policy memo, officers agreed to _______ to improve service delivery in public offices. with focus on an act of being of assistance to someone.",
+    "example": "Technicians _______ the office generators twice a year.",
+    "example_bn": "প্রযুক্তিবিদরা বছরে দুবার অফিসের জেনারেটরগুলো রক্ষণাবেক্ষণ করেন।",
     "synonyms": [
       "help",
       "assistance"
@@ -176,7 +185,8 @@
     "phonetic": "/ˈsɒv.ɹən.ti/",
     "bangla": "সার্বভৌমত্ব",
     "definition": "(of a polity) The state of making laws and controlling resources without the coercion of other nations.",
-    "example": "In governance-focused writing, _______ is used to explain policy decisions in exam answers. with focus on (of a polity) the state of making laws.",
+    "example": "Every nation guards its territorial _______ closely.",
+    "example_bn": "প্রতিটি জাতি তার ভৌগোলিক সার্বভৌমত্ব নিবিড়ভাবে রক্ষা করে।",
     "synonyms": [
       "independence",
       "autonomy"
@@ -197,7 +207,8 @@
     "phonetic": "/ˈstætʃuːt/",
     "bangla": "আইন",
     "definition": "Written law, as laid down by the legislature.",
-    "example": "In BCS preparation, _______ is used to explain policy decisions in exam answers. with focus on written law, as laid down by the legislature.",
+    "example": "The court interpreted the _______ according to its text.",
+    "example_bn": "আদালত লিখিত পাঠ্য অনুযায়ী আইনটির ব্যাখ্যা দিয়েছে।",
     "synonyms": [
       "law",
       "act"
@@ -215,7 +226,8 @@
     "phonetic": "/ˈsʌbsɨdi/",
     "bangla": "ভর্তুকি",
     "definition": "Financial support or assistance, such as a grant.",
-    "example": "In governance-focused writing, _______ is used to explain policy decisions in exam answers. with focus on financial support or assistance, such as a grant.",
+    "example": "Farmers received a government _______ to buy fertilizer.",
+    "example_bn": "কৃষকেরা সার কেনার জন্য সরকারি ভর্তুকি পেয়েছেন।",
     "synonyms": [
       "grant",
       "aid"
@@ -233,7 +245,8 @@
     "phonetic": "/ˌs(j)uːpəˈvɪʒən/",
     "bangla": "তত্ত্বাবধান",
     "definition": "The act or instance of supervising.",
-    "example": "In governance-focused writing, _______ is used to explain policy decisions in exam answers. with focus on the act or instance of supervising.",
+    "example": "New interns work under the close _______ of a senior nurse.",
+    "example_bn": "নতুন ইন্টার্নরা একজন জ্যেষ্ঠ নার্সের নিবিড় তত্ত্বাবধানে কাজ করেন।",
     "synonyms": [
       "oversight",
       "guidance"
@@ -253,7 +266,8 @@
     "phonetic": "/tɹænsˈpæɹənsi/",
     "bangla": "স্বচ্ছতা",
     "definition": "The quality of being transparent; transparence.",
-    "example": "For administrative analysis, _______ helps connect reform with practice for policy evaluation. as it is close to foil.",
+    "example": "Publishing the budget online increased public _______.",
+    "example_bn": "অনলাইনে বাজেট প্রকাশ করায় জনগণের কাছে স্বচ্ছতা বেড়েছে।",
     "synonyms": [
       "openness",
       "clarity"
@@ -274,7 +288,8 @@
     "phonetic": "/ˈjuːnjən/",
     "bangla": "ইউনিয়ন",
     "definition": "The act of uniting or joining two or more things into one.",
-    "example": "For better administration, the department would _______ while maintaining accountability across districts. as it is close to coalition.",
+    "example": "The workers formed a trade _______ to demand fair wages.",
+    "example_bn": "ন্যায্য মজুরির দাবিতে শ্রমিকেরা একটি ট্রেড ইউনিয়ন গঠন করেছেন।",
     "synonyms": [
       "alliance",
       "merger"
@@ -295,7 +310,8 @@
     "phonetic": "/ˈwɛlˌfɛə/",
     "bangla": "কল্যাণ",
     "definition": "Health, safety, happiness and prosperity; well-being in any respect.",
-    "example": "For better administration, the department would _______ to address field-level challenges for effective governance. where a similar notion is income support.",
+    "example": "Good policies prioritize the health and _______ of children.",
+    "example_bn": "ভালো নীতিমালা শিশুদের স্বাস্থ্য ও কল্যাণকে অগ্রাধিকার দেয়।",
     "synonyms": [
       "well-being",
       "benefit"
@@ -316,7 +332,8 @@
     "phonetic": "/ˈdɪstɹɪkt/",
     "bangla": "জেলা",
     "definition": "An administrative division of an area.",
-    "example": "In the policy memo, officers agreed to _______ before implementing the reform under the new policy. to explain the idea of an administrative division of an area.",
+    "example": "Officials will _______ the city into ten voting zones.",
+    "example_bn": "কর্মকর্তারা শহরটিকে দশটি নির্বাচনী জেলায় বিভক্ত করবেন।",
     "synonyms": [
       "area",
       "region"
@@ -334,7 +351,8 @@
     "phonetic": "/ˈɹiːdʒnəl/",
     "bangla": "আঞ্চলিক",
     "definition": "An entity or event with scope limited to a single region.",
-    "example": "The report recommended a _______ to improve administrative outcomes during reform efforts. to explain the idea of an entity or event with scope limited to.",
+    "example": "_______ trade agreements lowered tariffs between neighbors.",
+    "example_bn": "আঞ্চলিক বাণিজ্য চুক্তি প্রতিবেশী দেশগুলোর মধ্যে শুল্ক কমিয়েছে।",
     "synonyms": [
       "local",
       "provincial"
@@ -355,7 +373,8 @@
     "phonetic": "/ˈbʌdʒ.ɪt/",
     "bangla": "বাজেট",
     "definition": "The amount of money or resources earmarked for a particular institution, activity or time-frame.",
-    "example": "The ministry planned to _______ before implementing the reform under the new policy. to explain the idea of the amount of money or resources earmarked for.",
+    "example": "Families must _______ carefully when food prices rise.",
+    "example_bn": "খাদ্যের দাম বাড়লে পরিবারগুলোকে সতর্কভাবে বাজেট করতে হয়।",
     "synonyms": [
       "plan",
       "allocate"
@@ -373,7 +392,8 @@
     "phonetic": "/daɪˈɹɛktəɹət/",
     "bangla": "অধিদপ্তর",
     "definition": "An agency headed by a director, usually a subdivision of a major government department.",
-    "example": "In governance-focused writing, _______ supports arguments about public administration in public sector contexts. to explain the idea of an agency headed by a director, usually a.",
+    "example": "The education _______ issued new guidelines for schools.",
+    "example_bn": "শিক্ষা অধিদপ্তর স্কুলগুলোর জন্য নতুন নির্দেশিকা জারি করেছে।",
     "synonyms": [
       "department",
       "bureau"

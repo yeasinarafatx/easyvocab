@@ -7,6 +7,7 @@
     "bangla": "একত্রীভূতকরণ",
     "definition": "The process of coming together from different directions",
     "example": "The _______ of digital and physical retail has transformed consumer behaviour.",
+    "example_bn": "ডিজিটাল ও সরাসরি খুচরা বিক্রয়ের একত্রীকরণ ভোক্তাদের আচরণকে বদলে দিয়েছে।",
     "synonyms": [
       "merging",
       "meeting"
@@ -28,6 +29,7 @@
     "bangla": "প্রকাশ করা",
     "definition": "To communicate or make something known to others",
     "example": "A good teacher can _______ complex ideas in a way that all students can understand.",
+    "example_bn": "একজন ভালো শিক্ষক জটিল ধারণাগুলো এমনভাবে প্রকাশ করতে পারেন যাতে সব শিক্ষার্থী তা বুঝতে পারে।",
     "synonyms": [
       "express",
       "communicate"
@@ -49,6 +51,7 @@
     "bangla": "বিশ্বাসযোগ্য",
     "definition": "Able to be believed; convincing and trustworthy",
     "example": "The witness provided a _______ account of the events she had directly observed.",
+    "example_bn": "সাক্ষী তাঁর সরাসরি দেখা ঘটনাগুলোর একটি বিশ্বাসযোগ্য বিবরণ দিয়েছেন।",
     "synonyms": [
       "believable",
       "trustworthy"
@@ -70,6 +73,7 @@
     "bangla": "সংক্ষিপ্ত করা",
     "definition": "To reduce in extent or quantity; to impose a restriction on",
     "example": "The government announced plans to _______ public spending to reduce the deficit.",
+    "example_bn": "ঘাটতি কমাতে সরকার সরকারি ব্যয় সংকুচিত করার পরিকল্পনা ঘোষণা করেছে।",
     "synonyms": [
       "reduce",
       "limit"
@@ -91,6 +95,7 @@
     "bangla": "সংশয়বাদী",
     "definition": "Believing the worst of human nature; distrustful",
     "example": "Many voters have become _______ about politicians' promises after repeated disappointments.",
+    "example_bn": "বারবার হতাশ হওয়ার পর অনেক ভোটার রাজনীতিবিদদের প্রতিশ্রুতি নিয়ে সংশয়বাদী হয়ে উঠেছেন।",
     "synonyms": [
       "skeptical",
       "distrustful"
@@ -112,6 +117,7 @@
     "bangla": "নির্ণায়ক",
     "definition": "Settling an issue; having the ability to make decisions quickly",
     "example": "A _______ leader must be able to act quickly and firmly in times of crisis.",
+    "example_bn": "সংকটের সময়ে একজন নির্ণায়ক নেতাকে দ্রুত এবং দৃঢ়ভাবে পদক্ষেপ নিতে সক্ষম হতে হবে।",
     "synonyms": [
       "determined",
       "firm"
@@ -133,6 +139,7 @@
     "bangla": "অবনতি করা",
     "definition": "To cause something to become worse in quality",
     "example": "Pollution continues to _______ the natural environment at an alarming rate.",
+    "example_bn": "দূষণ উদ্বেগজনক হারে প্রাকৃতিক পরিবেশের অবনতি ঘটিয়ে চলেছে।",
     "synonyms": [
       "worsen",
       "deteriorate"
@@ -154,6 +161,7 @@
     "bangla": "বঞ্চিত করা",
     "definition": "To prevent from having or using something",
     "example": "Children who are _______ of education are far less likely to escape poverty.",
+    "example_bn": "যে শিশুরা শিক্ষা থেকে বঞ্চিত হয়, তাদের দারিদ্র্য থেকে মুক্তি পাওয়ার সম্ভাবনা অনেক কম থাকে।",
     "synonyms": [
       "deny",
       "take away"
@@ -175,6 +183,7 @@
     "bangla": "অসঙ্গতি",
     "definition": "A lack of compatibility between facts or claims",
     "example": "There was a significant _______ between the official figures and the actual results.",
+    "example_bn": "সরকারি পরিসংখ্যান এবং প্রকৃত ফলাফলের মধ্যে উল্লেখযোগ্য অসঙ্গতি ছিল।",
     "synonyms": [
       "inconsistency",
       "difference"
@@ -196,6 +205,7 @@
     "bangla": "বৈষম্য",
     "definition": "A great difference between things or people",
     "example": "The growing _______ between rich and poor is a major concern in many countries.",
+    "example_bn": "ধনী ও দরিদ্রের মধ্যে ক্রমবর্ধমান বৈষম্য অনেক দেশে একটি বড় উদ্বেগের বিষয়।",
     "synonyms": [
       "inequality",
       "difference"
@@ -217,6 +227,7 @@
     "bangla": "স্থানচ্যুত করা",
     "definition": "To move from its place; to force to leave a home",
     "example": "Automation may _______ millions of workers from their jobs in the coming decades.",
+    "example_bn": "স্বয়ংক্রিয়তা আগামী দশকগুলোতে লক্ষ লক্ষ শ্রমিককে তাদের চাকরি থেকে স্থানচ্যুত করতে পারে।",
     "synonyms": [
       "replace",
       "move"
@@ -238,6 +249,7 @@
     "bangla": "পার্থক্য, বিশেষত্ব",
     "definition": "A difference or contrast between similar things",
     "example": "There is an important _______ between correlation and causation in scientific research.",
+    "example_bn": "বৈজ্ঞানিক গবেষণায় সহসম্পর্ক এবং কার্যকারণ সম্পর্কের মধ্যে একটি গুরুত্বপূর্ণ পার্থক্য রয়েছে।",
     "synonyms": [
       "difference",
       "contrast"
@@ -259,6 +271,7 @@
     "bangla": "ক্ষেত্র, এলাকা",
     "definition": "A field of activity or knowledge; a territory",
     "example": "Artificial intelligence is rapidly changing the _______ of healthcare and medicine.",
+    "example_bn": "কৃত্রিম বুদ্ধিমত্তা দ্রুত স্বাস্থ্যসেবা ও চিকিৎসাক্ষেত্রকে বদলে দিচ্ছে।",
     "synonyms": [
       "field",
       "area"
@@ -280,6 +293,7 @@
     "bangla": "আমূল, চরম",
     "definition": "Likely to have a strong or far-reaching effect",
     "example": "The government took _______ measures to control the rapidly spreading epidemic.",
+    "example_bn": "দ্রুত ছড়িয়ে পড়া মহামারি নিয়ন্ত্রণে সরকার চরম ও কঠোর পদক্ষেপ নিয়েছে।",
     "synonyms": [
       "extreme",
       "severe"
@@ -301,6 +315,7 @@
     "bangla": "টেকসই",
     "definition": "Able to withstand wear; lasting a long time",
     "example": "We need _______ solutions to environmental problems, not temporary quick fixes.",
+    "example_bn": "পরিবেশগত সমস্যার জন্য আমাদের অস্থায়ী সমাধান নয়, বরং টেকসই সমাধান প্রয়োজন।",
     "synonyms": [
       "lasting",
       "strong"
@@ -322,6 +337,7 @@
     "bangla": "বিস্তারিত",
     "definition": "Involving many carefully arranged parts; detailed",
     "example": "The architect presented an _______ design for the new cultural centre.",
+    "example_bn": "স্থপতি নতুন সাংস্কৃতিক কেন্দ্রের জন্য একটি বিস্তারিত নকশা উপস্থাপন করেছেন।",
     "synonyms": [
       "detailed",
       "complex"
@@ -343,6 +359,7 @@
     "bangla": "বের করা",
     "definition": "To draw out a response or reaction from someone",
     "example": "The controversial speech _______ a strong reaction from both sides of parliament.",
+    "example_bn": "বিতর্কিত বক্তৃতাটি সংসদের উভয় পক্ষ থেকেই তীব্র প্রতিক্রিয়া সৃষ্টি করেছে।",
     "synonyms": [
       "draw out",
       "evoke"
@@ -364,6 +381,7 @@
     "bangla": "মূর্তিমান করা",
     "definition": "To represent in concrete form; to be an expression of",
     "example": "The constitution _______ the core values of freedom, equality, and justice.",
+    "example_bn": "সংবিধান স্বাধীনতা, সমতা ও ন্যায়বিচারের মূল মূল্যবোধগুলোকে মূর্ত করে।",
     "synonyms": [
       "represent",
       "express"
@@ -385,6 +403,7 @@
     "bangla": "অন্তর্ভুক্ত করা",
     "definition": "To include a wide range of things",
     "example": "The report _______ a wide range of important issues related to climate change.",
+    "example_bn": "প্রতিবেদনটি জলবায়ু পরিবর্তন সম্পর্কিত বহু গুরুত্বপূর্ণ বিষয়কে অন্তর্ভুক্ত করে।",
     "synonyms": [
       "include",
       "cover"
@@ -406,6 +425,7 @@
     "bangla": "সমর্থন করা",
     "definition": "To declare public approval or support for something",
     "example": "The organization officially _______ the new international climate agreement.",
+    "example_bn": "সংস্থাটি আনুষ্ঠানিকভাবে নতুন আন্তর্জাতিক জলবায়ু চুক্তিকে সমর্থন জানিয়েছে।",
     "synonyms": [
       "support",
       "approve"

@@ -1,22 +1,202 @@
 [
-  {"word":"internal","pos":"adjective","phonetic":"/ɪnˈtɜːnəl/","bangla":"অভ্যন্তরীণ","example":"Internal factors can affect success.","synonyms":["inner","inside"],"antonyms":["external","outer"]},
-  {"word":"interpret","pos":"verb","phonetic":"/ɪnˈtɜːprɪt/","bangla":"ব্যাখ্যা করা","example":"Students interpret graphs in Task 1.","synonyms":["explain","read"],"antonyms":["misread","confuse"]},
-  {"word":"intervention","pos":"noun","phonetic":"/ˌɪntəˈvenʃən/","bangla":"হস্তক্ষেপ","example":"Early intervention improves outcomes.","synonyms":["involvement","action"],"antonyms":[]},
-  {"word":"introduce","pos":"verb","phonetic":"/ˌɪntrəˈdjuːs/","bangla":"পরিচয় করানো","example":"The school introduced a new policy.","synonyms":["present","launch"],"antonyms":["remove","end"]},
-  {"word":"invest","pos":"verb","phonetic":"/ɪnˈvest/","bangla":"বিনিয়োগ করা","example":"Governments invest in public health.","synonyms":["put in","fund"],"antonyms":["withdraw"]},
-  {"word":"investigate","pos":"verb","phonetic":"/ɪnˈvestɪɡeɪt/","bangla":"তদন্ত করা","example":"Scientists investigate water pollution.","synonyms":["examine","explore"],"antonyms":["ignore"]},
-  {"word":"isolate","pos":"verb","phonetic":"/ˈaɪsəleɪt/","bangla":"বিচ্ছিন্ন করা","example":"Researchers isolate variables in experiments.","synonyms":["separate","set apart"],"antonyms":["combine","join"]},
-  {"word":"issue","pos":"noun","phonetic":"/ˈɪʃuː/","bangla":"সমস্যা","example":"Traffic congestion is a major issue.","synonyms":["problem","matter"],"antonyms":["solution"]},
-  {"word":"justify","pos":"verb","phonetic":"/ˈdʒʌstɪfaɪ/","bangla":"যুক্তিসংগত প্রমাণ করা","example":"Use data to justify your argument.","synonyms":["defend","prove"],"antonyms":["condemn"]},
-  {"word":"labour","pos":"noun","phonetic":"/ˈleɪbə/","bangla":"শ্রম","example":"The labour market changed rapidly.","synonyms":["work","effort"],"antonyms":["rest","leisure"]},
-  {"word":"legal","pos":"adjective","phonetic":"/ˈliːɡəl/","bangla":"আইনগত","example":"Smoking in public places is a legal issue.","synonyms":["lawful","valid"],"antonyms":["illegal","unlawful"]},
-  {"word":"legislate","pos":"verb","phonetic":"/ˈledʒɪsleɪt/","bangla":"আইন প্রণয়ন করা","example":"Parliaments legislate new safety standards.","synonyms":["enact","pass laws"],"antonyms":["repeal"]},
-  {"word":"link","pos":"noun/verb","phonetic":"/lɪŋk/","bangla":"সংযোগ","example":"Research shows a link between diet and health.","synonyms":["connection","connect"],"antonyms":["split","separate"]},
-  {"word":"locate","pos":"verb","phonetic":"/ləʊˈkeɪt/","bangla":"অবস্থান নির্ধারণ করা","example":"The factory is located near the port.","synonyms":["find","place"],"antonyms":[]},
-  {"word":"logic","pos":"noun","phonetic":"/ˈlɒdʒɪk/","bangla":"যুক্তি","example":"Your essay needs clear logic and structure.","synonyms":["reason","sense"],"antonyms":["nonsense"]},
-  {"word":"maintain","pos":"verb","phonetic":"/meɪnˈteɪn/","bangla":"বজায় রাখা","example":"It is hard to maintain high motivation.","synonyms":["keep","preserve"],"antonyms":["abandon","drop"]},
-  {"word":"majority","pos":"noun","phonetic":"/məˈdʒɒrəti/","bangla":"অধিকাংশ","example":"The majority preferred online classes.","synonyms":["most","bulk"],"antonyms":["minority"]},
-  {"word":"manual","pos":"adjective/noun","phonetic":"/ˈmænjuəl/","bangla":"হাতে করা/নির্দেশিকা","example":"Manual work decreased with automation.","synonyms":["hand-operated","handbook"],"antonyms":["automatic"]},
-  {"word":"margin","pos":"noun","phonetic":"/ˈmɑːdʒɪn/","bangla":"প্রান্ত/ব্যবধান","example":"Keep a margin in your notebook.","synonyms":["edge","gap"],"antonyms":[]},
-  {"word":"mature","pos":"adjective/verb","phonetic":"/məˈtʃʊə/","bangla":"পরিপক্ব","example":"Children mature at different rates.","synonyms":["grown","develop"],"antonyms":["immature","young"]}
+  {
+    "word": "internal",
+    "pos": "adjective",
+    "phonetic": "/ɪnˈtɜːnəl/",
+    "bangla": "অভ্যন্তরীণ",
+    "example": "Internal factors can affect success.",
+    "example_bn": "অভ্যন্তরীণ কারণগুলো সাফল্যকে প্রভাবিত করতে পারে।",
+    "synonyms": ["inner", "inside"],
+    "antonyms": ["external", "outer"]
+  },
+  {
+    "word": "interpret",
+    "pos": "verb",
+    "phonetic": "/ɪnˈtɜːprɪt/",
+    "bangla": "ব্যাখ্যা করা",
+    "example": "Students interpret graphs in Task 1.",
+    "example_bn": "শিক্ষার্থীরা টাস্ক ১-এ গ্রাফ ব্যাখ্যা করে।",
+    "synonyms": ["explain", "read"],
+    "antonyms": ["misread", "confuse"]
+  },
+  {
+    "word": "intervention",
+    "pos": "noun",
+    "phonetic": "/ˌɪntəˈvenʃən/",
+    "bangla": "হস্তক্ষেপ",
+    "example": "Early intervention improves outcomes.",
+    "example_bn": "প্রাথমিক হস্তক্ষেপ ফলাফল উন্নত করে।",
+    "synonyms": ["involvement", "action"],
+    "antonyms": []
+  },
+  {
+    "word": "introduce",
+    "pos": "verb",
+    "phonetic": "/ˌɪntrəˈdjuːs/",
+    "bangla": "পরিচয় করানো",
+    "example": "The school introduced a new policy.",
+    "example_bn": "বিদ্যালয়টি একটি নতুন নীতি চালু করেছে।",
+    "synonyms": ["present", "launch"],
+    "antonyms": ["remove", "end"]
+  },
+  {
+    "word": "invest",
+    "pos": "verb",
+    "phonetic": "/ɪnˈvest/",
+    "bangla": "বিনিয়োগ করা",
+    "example": "Governments invest in public health.",
+    "example_bn": "সরকার জনস্বাস্থ্যে বিনিয়োগ করে।",
+    "synonyms": ["put in", "fund"],
+    "antonyms": ["withdraw"]
+  },
+  {
+    "word": "investigate",
+    "pos": "verb",
+    "phonetic": "/ɪnˈvestɪɡeɪt/",
+    "bangla": "তদন্ত করা",
+    "example": "Scientists investigate water pollution.",
+    "example_bn": "বিজ্ঞানীরা পানিদূষণ তদন্ত করেন।",
+    "synonyms": ["examine", "explore"],
+    "antonyms": ["ignore"]
+  },
+  {
+    "word": "isolate",
+    "pos": "verb",
+    "phonetic": "/ˈaɪsəleɪt/",
+    "bangla": "বিচ্ছিন্ন করা",
+    "example": "Researchers isolate variables in experiments.",
+    "example_bn": "গবেষকেরা পরীক্ষায় চলকগুলোকে আলাদা করেন।",
+    "synonyms": ["separate", "set apart"],
+    "antonyms": ["combine", "join"]
+  },
+  {
+    "word": "issue",
+    "pos": "noun",
+    "phonetic": "/ˈɪʃuː/",
+    "bangla": "সমস্যা",
+    "example": "Traffic congestion is a major issue.",
+    "example_bn": "যানজট একটি বড় সমস্যা।",
+    "synonyms": ["problem", "matter"],
+    "antonyms": ["solution"]
+  },
+  {
+    "word": "justify",
+    "pos": "verb",
+    "phonetic": "/ˈdʒʌstɪfaɪ/",
+    "bangla": "যুক্তিসংগত প্রমাণ করা",
+    "example": "Use data to justify your argument.",
+    "example_bn": "আপনার যুক্তি প্রমাণ করতে তথ্য ব্যবহার করুন।",
+    "synonyms": ["defend", "prove"],
+    "antonyms": ["condemn"]
+  },
+  {
+    "word": "labour",
+    "pos": "noun",
+    "phonetic": "/ˈleɪbə/",
+    "bangla": "শ্রম",
+    "example": "The labour market changed rapidly.",
+    "example_bn": "শ্রমবাজার দ্রুত পরিবর্তিত হয়েছে।",
+    "synonyms": ["work", "effort"],
+    "antonyms": ["rest", "leisure"]
+  },
+  {
+    "word": "legal",
+    "pos": "adjective",
+    "phonetic": "/ˈliːɡəl/",
+    "bangla": "আইনগত",
+    "example": "Smoking in public places is a legal issue.",
+    "example_bn": "জনসম্মুখে ধূমপান একটি আইনগত বিষয়।",
+    "synonyms": ["lawful", "valid"],
+    "antonyms": ["illegal", "unlawful"]
+  },
+  {
+    "word": "legislate",
+    "pos": "verb",
+    "phonetic": "/ˈledʒɪsleɪt/",
+    "bangla": "আইন প্রণয়ন করা",
+    "example": "Parliaments legislate new safety standards.",
+    "example_bn": "সংসদ নতুন নিরাপত্তা মানদণ্ডের জন্য আইন প্রণয়ন করে।",
+    "synonyms": ["enact", "pass laws"],
+    "antonyms": ["repeal"]
+  },
+  {
+    "word": "link",
+    "pos": "noun/verb",
+    "phonetic": "/lɪŋk/",
+    "bangla": "সংযোগ",
+    "example": "Research shows a link between diet and health.",
+    "example_bn": "গবেষণায় খাদ্যাভ্যাস ও স্বাস্থ্যের মধ্যে সংযোগ দেখা যায়।",
+    "synonyms": ["connection", "connect"],
+    "antonyms": ["split", "separate"]
+  },
+  {
+    "word": "locate",
+    "pos": "verb",
+    "phonetic": "/ləʊˈkeɪt/",
+    "bangla": "অবস্থান নির্ধারণ করা",
+    "example": "The factory is located near the port.",
+    "example_bn": "কারখানাটি বন্দরের কাছে অবস্থিত।",
+    "synonyms": ["find", "place"],
+    "antonyms": []
+  },
+  {
+    "word": "logic",
+    "pos": "noun",
+    "phonetic": "/ˈlɒdʒɪk/",
+    "bangla": "যুক্তি",
+    "example": "Your essay needs clear logic and structure.",
+    "example_bn": "আপনার রচনায় স্পষ্ট যুক্তি ও কাঠামো থাকা প্রয়োজন।",
+    "synonyms": ["reason", "sense"],
+    "antonyms": ["nonsense"]
+  },
+  {
+    "word": "maintain",
+    "pos": "verb",
+    "phonetic": "/meɪnˈteɪn/",
+    "bangla": "বজায় রাখা",
+    "example": "It is hard to maintain high motivation.",
+    "example_bn": "উচ্চ অনুপ্রেরণা বজায় রাখা কঠিন।",
+    "synonyms": ["keep", "preserve"],
+    "antonyms": ["abandon", "drop"]
+  },
+  {
+    "word": "majority",
+    "pos": "noun",
+    "phonetic": "/məˈdʒɒrəti/",
+    "bangla": "অধিকাংশ",
+    "example": "The majority preferred online classes.",
+    "example_bn": "অধিকাংশ মানুষ অনলাইন ক্লাস পছন্দ করেছে।",
+    "synonyms": ["most", "bulk"],
+    "antonyms": ["minority"]
+  },
+  {
+    "word": "manual",
+    "pos": "adjective/noun",
+    "phonetic": "/ˈmænjuəl/",
+    "bangla": "হাতে করা/নির্দেশিকা",
+    "example": "Manual work decreased with automation.",
+    "example_bn": "অটোমেশনের ফলে কায়িক শ্রম কমে গেছে।",
+    "synonyms": ["hand-operated", "handbook"],
+    "antonyms": ["automatic"]
+  },
+  {
+    "word": "margin",
+    "pos": "noun",
+    "phonetic": "/ˈmɑːdʒɪn/",
+    "bangla": "প্রান্ত/ব্যবধান",
+    "example": "Keep a margin in your notebook.",
+    "example_bn": "আপনার খাতায় মার্জিন রাখুন।",
+    "synonyms": ["edge", "gap"],
+    "antonyms": []
+  },
+  {
+    "word": "mature",
+    "pos": "adjective/verb",
+    "phonetic": "/məˈtʃʊə/",
+    "bangla": "পরিপক্ব",
+    "example": "Children mature at different rates.",
+    "example_bn": "শিশুরা ভিন্ন ভিন্ন গতিতে পরিপক্ব হয়।",
+    "synonyms": ["grown", "develop"],
+    "antonyms": ["immature", "young"]
+  }
 ]

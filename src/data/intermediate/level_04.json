@@ -7,6 +7,7 @@
     "bangla": "শোষণ করা",
     "definition": "To make use of a situation in an unfair way",
     "example": "Companies must not be allowed to _______ workers in developing countries.",
+    "example_bn": "উন্নয়নশীল দেশগুলোতে কোম্পানিগুলোকে শ্রমিক শোষণ করার অনুমতি দেওয়া উচিত নয়।",
     "synonyms": [
       "use",
       "abuse"
@@ -28,6 +29,7 @@
     "bangla": "সহজ করা",
     "definition": "To make an action or process easier",
     "example": "The new agreement will _______ trade between the two neighbouring countries.",
+    "example_bn": "নতুন চুক্তিটি প্রতিবেশী দুই দেশের মধ্যে বাণিজ্য সহজতর করবে।",
     "synonyms": [
       "help",
       "assist"
@@ -49,6 +51,7 @@
     "bangla": "ওঠানামা করা",
     "definition": "To rise and fall irregularly in number or amount",
     "example": "Oil prices tend to _______ in response to political events and global demand.",
+    "example_bn": "রাজনৈতিক ঘটনা এবং বৈশ্বিক চাহিদার কারণে তেলের দাম ওঠানামা করে।",
     "synonyms": [
       "vary",
       "change"
@@ -70,6 +73,7 @@
     "bangla": "প্রণয়ন করা",
     "definition": "To create or devise something in a precise and careful way",
     "example": "Governments must _______ policies that balance economic growth with environmental protection.",
+    "example_bn": "সরকারগুলোকে এমন নীতি প্রণয়ন করতে হবে যা অর্থনৈতিক প্রবৃদ্ধি ও পরিবেশ সুরক্ষার মধ্যে ভারসাম্য রাখে।",
     "synonyms": [
       "develop",
       "create"
@@ -91,6 +95,7 @@
     "bangla": "উৎসাহিত করা",
     "definition": "To encourage the development of something",
     "example": "Schools should _______ a culture of curiosity and independent thinking among students.",
+    "example_bn": "বিদ্যালয়গুলোর উচিত শিক্ষার্থীদের মধ্যে কৌতূহল ও স্বাধীন চিন্তার সংস্কৃতি উৎসাহিত করা।",
     "synonyms": [
       "encourage",
       "promote"
@@ -112,6 +117,7 @@
     "bangla": "ভঙ্গুর",
     "definition": "Easily broken or damaged; vulnerable to collapse",
     "example": "The peace agreement remained _______ and required continued diplomatic support.",
+    "example_bn": "শান্তি চুক্তিটি ভঙ্গুর রয়ে গিয়েছিল এবং এর জন্য অব্যাহত কূটনৈতিক সমর্থনের প্রয়োজন ছিল।",
     "synonyms": [
       "delicate",
       "weak"
@@ -133,6 +139,7 @@
     "bangla": "সাধারণীকরণ করা",
     "definition": "To draw general conclusions from specific examples",
     "example": "It is dangerous to _______ about an entire culture based on a few examples.",
+    "example_bn": "কয়েকটি উদাহরণের ভিত্তিতে পুরো একটি সংস্কৃতি সম্পর্কে সাধারণীকরণ করা বিপজ্জনক।",
     "synonyms": [
       "conclude",
       "summarize"
@@ -154,6 +161,7 @@
     "bangla": "শ্রেণিবিন্যাস",
     "definition": "A system of ranking things according to importance or status",
     "example": "Within a large organization, _______ determines who has decision-making power.",
+    "example_bn": "একটি বড় প্রতিষ্ঠানের ভেতরে শ্রেণিবিন্যাস নির্ধারণ করে কার সিদ্ধান্ত নেওয়ার ক্ষমতা আছে।",
     "synonyms": [
       "ranking",
       "order"
@@ -175,6 +183,7 @@
     "bangla": "গুরুত্ব দেওয়া",
     "definition": "To draw special attention to something important",
     "example": "The report aims to _______ the urgent need for investment in renewable energy.",
+    "example_bn": "প্রতিবেদনটির লক্ষ্য নবায়নযোগ্য জ্বালানিতে বিনিয়োগের জরুরি প্রয়োজনীয়তার ওপর গুরুত্ব দেওয়া।",
     "synonyms": [
       "emphasize",
       "stress"
@@ -196,6 +205,7 @@
     "bangla": "অনুকল্প",
     "definition": "A proposed explanation based on limited evidence",
     "example": "The researcher developed a _______ that was then tested through experiments.",
+    "example_bn": "গবেষক একটি অনুকল্প তৈরি করেছিলেন যা পরে পরীক্ষার মাধ্যমে যাচাই করা হয়।",
     "synonyms": [
       "theory",
       "assumption"
@@ -217,6 +227,7 @@
     "bangla": "বাস্তবায়ন করা",
     "definition": "To put a plan or decision into effect",
     "example": "The school began to _______ the new curriculum at the start of the academic year.",
+    "example_bn": "শিক্ষাবর্ষের শুরুতে বিদ্যালয়টি নতুন পাঠ্যক্রম বাস্তবায়ন শুরু করেছে।",
     "synonyms": [
       "carry out",
       "execute"
@@ -238,6 +249,7 @@
     "bangla": "প্রভাব, ইঙ্গিত",
     "definition": "A conclusion drawn from something not explicitly stated",
     "example": "The _______ of the new research for public health policy are enormous.",
+    "example_bn": "জনস্বাস্থ্য নীতির ওপর নতুন গবেষণার প্রভাব অত্যন্ত ব্যাপক।",
     "synonyms": [
       "consequence",
       "effect"
@@ -259,6 +271,7 @@
     "bangla": "অন্তর্নিহিত",
     "definition": "Suggested though not directly expressed",
     "example": "There was an _______ understanding between the colleagues that they would support each other.",
+    "example_bn": "সহকর্মীদের মধ্যে একটি অন্তর্নিহিত বোঝাপড়া ছিল যে তারা একে অপরকে সমর্থন করবে।",
     "synonyms": [
       "implied",
       "unstated"
@@ -280,6 +293,7 @@
     "bangla": "চাপিয়ে দেওয়া",
     "definition": "To force something upon someone without their agreement",
     "example": "It is not appropriate to _______ one's values and beliefs on other cultures.",
+    "example_bn": "নিজের মূল্যবোধ ও বিশ্বাস অন্য সংস্কৃতির ওপর চাপিয়ে দেওয়া সমীচীন নয়।",
     "synonyms": [
       "force",
       "enforce"
@@ -301,6 +315,7 @@
     "bangla": "প্রণোদনা",
     "definition": "A thing that motivates or encourages someone to do something",
     "example": "Financial _______ can motivate employees to be more productive at work.",
+    "example_bn": "আর্থিক প্রণোদনা কর্মীদের কাজে আরও উৎপাদনশীল হতে অনুপ্রাণিত করতে পারে।",
     "synonyms": [
       "motivation",
       "reward"
@@ -322,6 +337,7 @@
     "bangla": "বৈষম্য",
     "definition": "Difference in circumstances; lack of equality",
     "example": "Growing economic _______ is one of the most pressing social challenges of our time.",
+    "example_bn": "ক্রমবর্ধমান অর্থনৈতিক বৈষম্য আমাদের সময়ের অন্যতম জরুরি সামাজিক চ্যালেঞ্জ।",
     "synonyms": [
       "disparity",
       "imbalance"
@@ -343,6 +359,7 @@
     "bangla": "অনিবার্য",
     "definition": "Certain to happen; unable to be avoided",
     "example": "Technological change is _______ and society must adapt to its consequences.",
+    "example_bn": "প্রযুক্তিগত পরিবর্তন অনিবার্য এবং সমাজকে এর ফলাফলের সাথে খাপ খাইয়ে নিতে হবে।",
     "synonyms": [
       "unavoidable",
       "certain"
@@ -364,6 +381,7 @@
     "bangla": "অনুমান করা",
     "definition": "To deduce or conclude from evidence and reasoning",
     "example": "From her tone of voice, we can _______ that she was not satisfied with the outcome.",
+    "example_bn": "তাঁর কণ্ঠস্বর শুনে আমরা অনুমান করতে পারি যে তিনি ফলাফলে সন্তুষ্ট ছিলেন না।",
     "synonyms": [
       "deduce",
       "conclude"
@@ -385,6 +403,7 @@
     "bangla": "সহজাত",
     "definition": "Existing in something as a permanent essential characteristic",
     "example": "There are _______ risks in any form of investment that investors must accept.",
+    "example_bn": "যেকোনো ধরনের বিনিয়োগে সহজাত ঝুঁকি থাকে যা বিনিয়োগকারীদের মেনে নিতে হয়।",
     "synonyms": [
       "intrinsic",
       "built-in"
@@ -406,6 +425,7 @@
     "bangla": "অবিচ্ছেদ্য",
     "definition": "Necessary to make a whole complete; essential",
     "example": "Regular feedback is an _______ part of an effective teaching and learning process.",
+    "example_bn": "নিয়মিত মতামত বা ফিডব্যাক কার্যকর শিক্ষাদান ও শেখার প্রক্রিয়ার একটি অবিচ্ছেদ্য অংশ।",
     "synonyms": [
       "essential",
       "necessary"

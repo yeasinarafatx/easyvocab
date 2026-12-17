@@ -1,22 +1,202 @@
 [
-  {"word":"access","pos":"noun/verb","phonetic":"/ˈækses/","bangla":"প্রবেশাধিকার","example":"Students need internet access for online classes.","synonyms":["entry","admission"],"antonyms":["denial","block"]},
-  {"word":"account","pos":"noun","phonetic":"/əˈkaʊnt/","bangla":"বিবরণ","example":"The report gives an account of recent changes.","synonyms":["report","story"],"antonyms":[]},
-  {"word":"achieve","pos":"verb","phonetic":"/əˈtʃiːv/","bangla":"অর্জন করা","example":"She worked hard to achieve her goals.","synonyms":["reach","accomplish"],"antonyms":["fail","miss"]},
-  {"word":"acknowledge","pos":"verb","phonetic":"/əkˈnɒlɪdʒ/","bangla":"স্বীকার করা","example":"He acknowledged his mistake openly.","synonyms":["admit","accept"],"antonyms":["deny","ignore"]},
-  {"word":"administration","pos":"noun","phonetic":"/ədˌmɪnɪˈstreɪʃən/","bangla":"প্রশাসন","example":"The university administration announced new rules.","synonyms":["management","leadership"],"antonyms":[]},
-  {"word":"affect","pos":"verb","phonetic":"/əˈfekt/","bangla":"প্রভাবিত করা","example":"The weather can affect your mood.","synonyms":["influence","impact"],"antonyms":[]},
-  {"word":"allocate","pos":"verb","phonetic":"/ˈæləkeɪt/","bangla":"বরাদ্দ করা","example":"The government allocated funds for education.","synonyms":["assign","distribute"],"antonyms":["withhold","keep"]},
-  {"word":"alter","pos":"verb","phonetic":"/ˈɔːltər/","bangla":"পরিবর্তন করা","example":"They had to alter their plans due to rain.","synonyms":["change","modify"],"antonyms":["keep","preserve"]},
-  {"word":"alternative","pos":"noun/adjective","phonetic":"/ɔːlˈtɜːnətɪv/","bangla":"বিকল্প","example":"Solar power is an alternative energy source.","synonyms":["option","substitute"],"antonyms":[]},
-  {"word":"ambiguous","pos":"adjective","phonetic":"/æmˈbɪɡjuəs/","bangla":"দ্ব্যর্থবোধক","example":"The instructions were ambiguous and confusing.","synonyms":["unclear","vague"],"antonyms":["clear","exact"]},
-  {"word":"analyze","pos":"verb","phonetic":"/ˈænəlaɪz/","bangla":"বিশ্লেষণ করা","example":"Scientists analyze data to find patterns.","synonyms":["examine","study"],"antonyms":["ignore"]},
-  {"word":"annual","pos":"adjective","phonetic":"/ˈænjuəl/","bangla":"বার্ষিক","example":"The company published its annual report.","synonyms":["yearly"],"antonyms":[]},
-  {"word":"apparent","pos":"adjective","phonetic":"/əˈpærənt/","bangla":"স্পষ্ট","example":"It was apparent that she was tired.","synonyms":["clear","obvious"],"antonyms":["hidden","unclear"]},
-  {"word":"approach","pos":"verb/noun","phonetic":"/əˈprəʊtʃ/","bangla":"পদ্ধতি","example":"We should approach the problem carefully.","synonyms":["method","way"],"antonyms":[]},
-  {"word":"appropriate","pos":"adjective","phonetic":"/əˈprəʊpriət/","bangla":"উপযুক্ত","example":"Wear appropriate clothing for the weather.","synonyms":["suitable","proper"],"antonyms":["unsuitable","improper"]},
-  {"word":"approximately","pos":"adverb","phonetic":"/əˈprɒksɪmətli/","bangla":"প্রায়","example":"It takes approximately two hours to drive there.","synonyms":["roughly","about"],"antonyms":["exactly","precisely"]},
-  {"word":"assess","pos":"verb","phonetic":"/əˈses/","bangla":"মূল্যায়ন করা","example":"Teachers assess students through exams.","synonyms":["evaluate","judge"],"antonyms":[]},
-  {"word":"assign","pos":"verb","phonetic":"/əˈsaɪn/","bangla":"নিযুক্ত করা","example":"The teacher assigned homework to the class.","synonyms":["give","allocate"],"antonyms":["remove","take away"]},
-  {"word":"assume","pos":"verb","phonetic":"/əˈsjuːm/","bangla":"ধরে নেওয়া","example":"Don't assume everyone agrees with you.","synonyms":["suppose","presume"],"antonyms":["prove","doubt"]},
-  {"word":"attitude","pos":"noun","phonetic":"/ˈætɪtjuːd/","bangla":"মনোভাব","example":"A positive attitude helps students learn better.","synonyms":["mindset","outlook"],"antonyms":[]}
+  {
+    "word": "access",
+    "pos": "noun/verb",
+    "phonetic": "/ˈækses/",
+    "bangla": "প্রবেশাধিকার",
+    "example": "Students need internet access for online classes.",
+    "example_bn": "অনলাইন ক্লাসের জন্য শিক্ষার্থীদের ইন্টারনেট সংযোগের সুযোগ প্রয়োজন।",
+    "synonyms": ["entry", "admission"],
+    "antonyms": ["denial", "block"]
+  },
+  {
+    "word": "account",
+    "pos": "noun",
+    "phonetic": "/əˈkaʊnt/",
+    "bangla": "বিবরণ",
+    "example": "The report gives an account of recent changes.",
+    "example_bn": "প্রতিবেদনটিতে সাম্প্রতিক পরিবর্তনগুলোর একটি বিবরণ দেওয়া হয়েছে।",
+    "synonyms": ["report", "story"],
+    "antonyms": []
+  },
+  {
+    "word": "achieve",
+    "pos": "verb",
+    "phonetic": "/əˈtʃiːv/",
+    "bangla": "অর্জন করা",
+    "example": "She worked hard to achieve her goals.",
+    "example_bn": "লক্ষ্য অর্জনের জন্য সে কঠোর পরিশ্রম করেছে।",
+    "synonyms": ["reach", "accomplish"],
+    "antonyms": ["fail", "miss"]
+  },
+  {
+    "word": "acknowledge",
+    "pos": "verb",
+    "phonetic": "/əkˈnɒlɪdʒ/",
+    "bangla": "স্বীকার করা",
+    "example": "He acknowledged his mistake openly.",
+    "example_bn": "সে প্রকাশ্যে তার ভুল স্বীকার করেছে।",
+    "synonyms": ["admit", "accept"],
+    "antonyms": ["deny", "ignore"]
+  },
+  {
+    "word": "administration",
+    "pos": "noun",
+    "phonetic": "/ədˌmɪnɪˈstreɪʃən/",
+    "bangla": "প্রশাসন",
+    "example": "The university administration announced new rules.",
+    "example_bn": "বিশ্ববিদ্যালয় প্রশাসন নতুন নিয়ম ঘোষণা করেছে।",
+    "synonyms": ["management", "leadership"],
+    "antonyms": []
+  },
+  {
+    "word": "affect",
+    "pos": "verb",
+    "phonetic": "/əˈfekt/",
+    "bangla": "প্রভাবিত করা",
+    "example": "The weather can affect your mood.",
+    "example_bn": "আবহাওয়া আপনার মেজাজকে প্রভাবিত করতে পারে।",
+    "synonyms": ["influence", "impact"],
+    "antonyms": []
+  },
+  {
+    "word": "allocate",
+    "pos": "verb",
+    "phonetic": "/ˈæləkeɪt/",
+    "bangla": "বরাদ্দ করা",
+    "example": "The government allocated funds for education.",
+    "example_bn": "সরকার শিক্ষার জন্য তহবিল বরাদ্দ করেছে।",
+    "synonyms": ["assign", "distribute"],
+    "antonyms": ["withhold", "keep"]
+  },
+  {
+    "word": "alter",
+    "pos": "verb",
+    "phonetic": "/ˈɔːltər/",
+    "bangla": "পরিবর্তন করা",
+    "example": "They had to alter their plans due to rain.",
+    "example_bn": "বৃষ্টির কারণে তাদের পরিকল্পনা পরিবর্তন করতে হয়েছিল।",
+    "synonyms": ["change", "modify"],
+    "antonyms": ["keep", "preserve"]
+  },
+  {
+    "word": "alternative",
+    "pos": "noun/adjective",
+    "phonetic": "/ɔːlˈtɜːnətɪv/",
+    "bangla": "বিকল্প",
+    "example": "Solar power is an alternative energy source.",
+    "example_bn": "সৌরশক্তি একটি বিকল্প শক্তির উৎস।",
+    "synonyms": ["option", "substitute"],
+    "antonyms": []
+  },
+  {
+    "word": "ambiguous",
+    "pos": "adjective",
+    "phonetic": "/æmˈbɪɡjuəs/",
+    "bangla": "দ্ব্যর্থবোধক",
+    "example": "The instructions were ambiguous and confusing.",
+    "example_bn": "নির্দেশনাগুলো ছিল দ্ব্যর্থবোধক এবং বিভ্রান্তিকর।",
+    "synonyms": ["unclear", "vague"],
+    "antonyms": ["clear", "exact"]
+  },
+  {
+    "word": "analyze",
+    "pos": "verb",
+    "phonetic": "/ˈænəlaɪz/",
+    "bangla": "বিশ্লেষণ করা",
+    "example": "Scientists analyze data to find patterns.",
+    "example_bn": "বিজ্ঞানীরা ধারা খুঁজে বের করতে তথ্য বিশ্লেষণ করেন।",
+    "synonyms": ["examine", "study"],
+    "antonyms": ["ignore"]
+  },
+  {
+    "word": "annual",
+    "pos": "adjective",
+    "phonetic": "/ˈænjuəl/",
+    "bangla": "বার্ষিক",
+    "example": "The company published its annual report.",
+    "example_bn": "কোম্পানিটি তার বার্ষিক প্রতিবেদন প্রকাশ করেছে।",
+    "synonyms": ["yearly"],
+    "antonyms": []
+  },
+  {
+    "word": "apparent",
+    "pos": "adjective",
+    "phonetic": "/əˈpærənt/",
+    "bangla": "স্পষ্ট",
+    "example": "It was apparent that she was tired.",
+    "example_bn": "এটা স্পষ্ট ছিল যে সে ক্লান্ত ছিল।",
+    "synonyms": ["clear", "obvious"],
+    "antonyms": ["hidden", "unclear"]
+  },
+  {
+    "word": "approach",
+    "pos": "verb/noun",
+    "phonetic": "/əˈprəʊtʃ/",
+    "bangla": "পদ্ধতি",
+    "example": "We should approach the problem carefully.",
+    "example_bn": "আমাদের সমস্যাটি সতর্কতার সাথে মোকাবিলা করা উচিত।",
+    "synonyms": ["method", "way"],
+    "antonyms": []
+  },
+  {
+    "word": "appropriate",
+    "pos": "adjective",
+    "phonetic": "/əˈprəʊpriət/",
+    "bangla": "উপযুক্ত",
+    "example": "Wear appropriate clothing for the weather.",
+    "example_bn": "আবহাওয়া অনুযায়ী উপযুক্ত পোশাক পরুন।",
+    "synonyms": ["suitable", "proper"],
+    "antonyms": ["unsuitable", "improper"]
+  },
+  {
+    "word": "approximately",
+    "pos": "adverb",
+    "phonetic": "/əˈprɒksɪmətli/",
+    "bangla": "প্রায়",
+    "example": "It takes approximately two hours to drive there.",
+    "example_bn": "গাড়িতে সেখানে পৌঁছাতে প্রায় দুই ঘণ্টা সময় লাগে।",
+    "synonyms": ["roughly", "about"],
+    "antonyms": ["exactly", "precisely"]
+  },
+  {
+    "word": "assess",
+    "pos": "verb",
+    "phonetic": "/əˈses/",
+    "bangla": "মূল্যায়ন করা",
+    "example": "Teachers assess students through exams.",
+    "example_bn": "শিক্ষকেরা পরীক্ষার মাধ্যমে শিক্ষার্থীদের মূল্যায়ন করেন।",
+    "synonyms": ["evaluate", "judge"],
+    "antonyms": []
+  },
+  {
+    "word": "assign",
+    "pos": "verb",
+    "phonetic": "/əˈsaɪn/",
+    "bangla": "নিযুক্ত করা",
+    "example": "The teacher assigned homework to the class.",
+    "example_bn": "শিক্ষক ক্লাসে বাড়ির কাজ দিয়েছেন।",
+    "synonyms": ["give", "allocate"],
+    "antonyms": ["remove", "take away"]
+  },
+  {
+    "word": "assume",
+    "pos": "verb",
+    "phonetic": "/əˈsjuːm/",
+    "bangla": "ধরে নেওয়া",
+    "example": "Don't assume everyone agrees with you.",
+    "example_bn": "ধরে নেবেন না যে সবাই আপনার সাথে একমত।",
+    "synonyms": ["suppose", "presume"],
+    "antonyms": ["prove", "doubt"]
+  },
+  {
+    "word": "attitude",
+    "pos": "noun",
+    "phonetic": "/ˈætɪtjuːd/",
+    "bangla": "মনোভাব",
+    "example": "A positive attitude helps students learn better.",
+    "example_bn": "ইতিবাচক মনোভাব শিক্ষার্থীদের ভালোভাবে শিখতে সাহায্য করে।",
+    "synonyms": ["mindset", "outlook"],
+    "antonyms": []
+  }
 ]

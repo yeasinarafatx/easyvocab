@@ -4,7 +4,8 @@
     "pos": "noun",
     "phonetic": "/homogeneity/",
     "bangla": "একজাতীয়তা",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Soil _______ across the test plot ensured a fair crop trial.",
+    "example_bn": "পরীক্ষামূলক জমিতে মাটির একজাতীয়তা ন্যায্য ফসল পরীক্ষা নিশ্চিত করেছে।",
     "synonyms": [
       "uniformity",
       "sameness"
@@ -19,7 +20,8 @@
     "pos": "noun",
     "phonetic": "/specificity/",
     "bangla": "নির্দিষ্টতা",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Her resume stood out because of the _______ of her results.",
+    "example_bn": "তাঁর সাফল্যের সুনির্দিষ্ট বিবরণের কারণে জীবনবৃত্তান্তটি আলাদাভাবে নজর কেড়েছে।",
     "synonyms": [
       "precision",
       "exactness"
@@ -34,7 +36,8 @@
     "pos": "noun",
     "phonetic": "/representativeness/",
     "bangla": "প্রতিনিধিত্ব",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Random sampling improves the _______ of a national poll.",
+    "example_bn": "দৈবচয়ন পদ্ধতি জাতীয় জরিপের প্রতিনিধিত্বশীলতা বাড়ায়।",
     "synonyms": [
       "typicality",
       "fair reflection"
@@ -49,7 +52,8 @@
     "pos": "noun",
     "phonetic": "/generalizability/",
     "bangla": "সাধারণীকরণযোগ্যতা",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "A diverse sample boosts the _______ of clinical trial data.",
+    "example_bn": "বৈচিত্র্যময় নমুনা ক্লিনিক্যাল পরীক্ষার তথ্যের সাধারণীকরণযোগ্যতা বাড়ায়।",
     "synonyms": [
       "broad applicability",
       "transferability"
@@ -63,7 +67,8 @@
     "pos": "noun",
     "phonetic": "/practicability/",
     "bangla": "ব্যবহারযোগ্যতা",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Engineers tested the _______ of solar buses on steep hills.",
+    "example_bn": "প্রকৌশলীরা খাড়া পাহাড়ে সৌরচালিত বাসের ব্যবহারযোগ্যতা পরীক্ষা করেছেন।",
     "synonyms": [
       "feasibility",
       "workability"
@@ -78,7 +83,8 @@
     "pos": "noun",
     "phonetic": "/operability/",
     "bangla": "কার্যক্ষমতা",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Regular drills verify the _______ of every fire alarm.",
+    "example_bn": "নিয়মিত মহড়া প্রতিটি অগ্নিসংকেত যন্ত্রের কার্যক্ষমতা যাচাই করে।",
     "synonyms": [
       "usability",
       "functionality"
@@ -90,7 +96,8 @@
     "pos": "noun",
     "phonetic": "/affordability/",
     "bangla": "ক্রয়ক্ষমতা",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Housing _______ remains the top concern for young families.",
+    "example_bn": "আবাসনের ক্রয়ক্ষমতা তরুণ পরিবারগুলোর কাছে এখনো প্রধান উদ্বেগের বিষয়।",
     "synonyms": [
       "low cost",
       "reasonableness"
@@ -104,7 +111,8 @@
     "pos": "noun",
     "phonetic": "/accuracy/",
     "bangla": "নির্ভুলতা",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Double-checking every invoice improved accounting _______.",
+    "example_bn": "প্রতিটি চালান পুনরায় যাচাই করায় হিসাবরক্ষণের নির্ভুলতা বেড়েছে।",
     "synonyms": [
       "precision",
       "correctness"
@@ -119,7 +127,8 @@
     "pos": "adjective",
     "phonetic": "/explicative/",
     "bangla": "ব্যাখ্যামূলক",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "The handbook includes _______ diagrams for first-time users.",
+    "example_bn": "নির্দেশিকাটিতে নতুন ব্যবহারকারীদের জন্য ব্যাখ্যামূলক চিত্র যুক্ত রয়েছে।",
     "synonyms": [
       "explanatory",
       "clarifying"
@@ -134,7 +143,8 @@
     "pos": "adjective",
     "phonetic": "/interpretative/",
     "bangla": "ব্যাখ্যামূলক",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Actors brought fresh _______ depth to the classic play.",
+    "example_bn": "অভিনেতারা ধ্রুপদি নাটকটিতে নতুন ব্যাখ্যামূলক গভীরতা এনেছেন।",
     "synonyms": [
       "explanatory",
       "analytical"
@@ -148,7 +158,8 @@
     "pos": "adjective",
     "phonetic": "/justificatory/",
     "bangla": "ন্যায়সঙ্গত",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "The memo offered a _______ note for the late budget shift.",
+    "example_bn": "স্মারকলিপিটিতে বিলম্বিত বাজেট পরিবর্তনের পক্ষে একটি যৌক্তিক ব্যাখ্যা দেওয়া হয়েছে।",
     "synonyms": [
       "defensive",
       "supporting"
@@ -163,7 +174,8 @@
     "pos": "adjective",
     "phonetic": "/persuasive/",
     "bangla": "প্ররোচিত",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Her _______ speech convinced donors to fund the library.",
+    "example_bn": "তাঁর প্ররোচিত ও যুক্তিপূর্ণ ভাষণ দাতাদের গ্রন্থাগারে অর্থায়ন করতে রাজি করিয়েছে।",
     "synonyms": [
       "convincing",
       "compelling"
@@ -178,7 +190,8 @@
     "pos": "adjective",
     "phonetic": "/rhetorical/",
     "bangla": "অলঙ্কৃত",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "He opened the talk with a sharp _______ question.",
+    "example_bn": "তিনি একটি তীক্ষ্ণ আলংকারিক প্রশ্ন দিয়ে তাঁর বক্তব্য শুরু করেন।",
     "synonyms": [
       "oratorical",
       "stylistic"
@@ -193,7 +206,8 @@
     "pos": "adjective",
     "phonetic": "/dialectical/",
     "bangla": "দ্বান্দ্বিক",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Their _______ debate refined both sides of the proposal.",
+    "example_bn": "তাঁদের দ্বান্দ্বিক বিতর্ক প্রস্তাবটির উভয় দিককে আরও পরিশীলিত করেছে।",
     "synonyms": [
       "debating",
       "logical"
@@ -205,7 +219,8 @@
     "pos": "noun",
     "phonetic": "/synthesizing/",
     "bangla": "সংশ্লেষণ",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Effective _______ turns scattered notes into a clear report.",
+    "example_bn": "কার্যকর সংশ্লেষণ ছড়ানো-ছিটানো নোটগুলোকে একটি স্পষ্ট প্রতিবেদনে রূপান্তর করে।",
     "synonyms": [
       "combining",
       "blending"
@@ -220,7 +235,8 @@
     "pos": "noun",
     "phonetic": "/judgement/",
     "bangla": "রায়",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Good _______ comes from listening carefully before acting.",
+    "example_bn": "কাজ করার আগে মনোযোগ দিয়ে শোনার মাধ্যমেই সঠিক বিচারবুদ্ধি গড়ে ওঠে।",
     "synonyms": [
       "decision",
       "verdict"
@@ -234,7 +250,8 @@
     "pos": "noun",
     "phonetic": "/harmonization/",
     "bangla": "সমন্বয়",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "The _______ of safety rules eased cross-border shipping.",
+    "example_bn": "নিরাপত্তা বিধিমালার সমন্বয় আন্তঃসীমান্ত পণ্য পরিবহন সহজ করেছে।",
     "synonyms": [
       "alignment",
       "coordination"
@@ -249,7 +266,8 @@
     "pos": "noun",
     "phonetic": "/institutionalism/",
     "bangla": "প্রাতিষ্ঠানিকতা",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Political _______ studies how formal rules shape behavior.",
+    "example_bn": "রাজনৈতিক প্রাতিষ্ঠানিকতা আনুষ্ঠানিক নিয়ম কীভাবে আচরণ গঠন করে তা বিশ্লেষণ করে।",
     "synonyms": [
       "organizational focus",
       "formalism"
@@ -261,7 +279,8 @@
     "pos": "noun",
     "phonetic": "/pluralization/",
     "bangla": "বহুবচন",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "The _______ of local media gave readers more viewpoints.",
+    "example_bn": "স্থানীয় গণমাধ্যমের বহুমুখী বিস্তার পাঠকদের আরও বেশি দৃষ্টিভঙ্গি দিয়েছে।",
     "synonyms": [
       "multiplication",
       "diversification"
@@ -275,7 +294,8 @@
     "pos": "noun",
     "phonetic": "/privatization/",
     "bangla": "বেসরকারীকরণ",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Voters debated the _______ of the city's water utility.",
+    "example_bn": "ভোটাররা শহরের পানি সরবরাহ সংস্থার বেসরকারীকরণ নিয়ে বিতর্ক করেছেন।",
     "synonyms": [
       "private transfer",
       "denationalization"

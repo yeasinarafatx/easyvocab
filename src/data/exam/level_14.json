@@ -6,7 +6,8 @@
     "phonetic": "/ˈæm.nɪ.sti/",
     "bangla": "সাধারণ ক্ষমা",
     "definition": "Forgetfulness; cessation of remembrance of wrong; oblivion.",
-    "example": "The ministry planned to _______ before implementing the reform under the new policy. to explain the idea of forgetfulness; cessation of remembrance of wrong; oblivion.",
+    "example": "The government offered _______ to tax evaders who paid up.",
+    "example_bn": "সরকার বকেয়া পরিশোধকারী কর ফাঁকিবাজদের সাধারণ ক্ষমা ঘোষণা করেছে।",
     "synonyms": [
       "pardon",
       "forgiveness"
@@ -27,7 +28,8 @@
     "phonetic": "/əˈsɛsmənt/",
     "bangla": "মূল্যায়ন",
     "definition": "The act of assessing or an amount (of tax, levy or duty etc) assessed.",
-    "example": "In BCS preparation, _______ is used to explain policy decisions in exam answers. with focus on the act of assessing or an amount (of.",
+    "example": "Engineers completed a safety _______ of the old bridge.",
+    "example_bn": "প্রকৌশলীরা পুরোনো সেতুটির নিরাপত্তা মূল্যায়ন সম্পন্ন করেছেন।",
     "synonyms": [
       "evaluation",
       "review"
@@ -45,7 +47,8 @@
     "phonetic": "/ˌɔθərəˈzeɪʃən/",
     "bangla": "অনুমোদন",
     "definition": "Permission.",
-    "example": "In BCS preparation, _______ supports arguments about public administration in public sector contexts. to explain the idea of permission.",
+    "example": "You need written _______ from the manager to use the van.",
+    "example_bn": "ভ্যানটি ব্যবহার করতে হলে ম্যানেজারের লিখিত অনুমোদন প্রয়োজন।",
     "synonyms": [
       "permission",
       "approval"
@@ -66,7 +69,8 @@
     "phonetic": "/ˌbɛn.əˈfɪʃ.əɹ.i/",
     "bangla": "সুবিধাভোগী",
     "definition": "One who benefits or receives an advantage.",
-    "example": "The report recommended a _______ to improve administrative outcomes during reform efforts. to explain the idea of one who benefits or receives an advantage.",
+    "example": "Every _______ received the relief grant directly by bank.",
+    "example_bn": "প্রতিটি সুবিধাভোগী সরাসরি ব্যাংকের মাধ্যমে ত্রাণ অনুদান পেয়েছেন।",
     "synonyms": [
       "recipient",
       "heir"
@@ -87,7 +91,8 @@
     "phonetic": "/kəˈpæsɪti/",
     "bangla": "ক্ষমতা",
     "definition": "The ability to hold, receive or absorb",
-    "example": "The report recommended a _______ to ensure transparent implementation across agencies. with focus on the ability to hold, receive or absorb.",
+    "example": "The new stadium has a seating _______ of fifty thousand.",
+    "example_bn": "নতুন স্টেডিয়ামটির দর্শক ধারণক্ষমতা পঞ্চাশ হাজার।",
     "synonyms": [
       "ability",
       "volume"
@@ -107,7 +112,8 @@
     "phonetic": "/ˌdɛpjuːˈteɪʃən/",
     "bangla": "ডেপুটেশন",
     "definition": "The act of deputing, or of appointing or commissioning a deputy or representative; office of a deputy or delegate; vicegerency.",
-    "example": "In BCS preparation, _______ supports arguments about public administration in public sector contexts. to explain the idea of the act of deputing, or of appointing or.",
+    "example": "The officer is working at the embassy on a two-year _______.",
+    "example_bn": "কর্মকর্তাটি দুই বছরের প্রেষণে দূতাবাসে কাজ করছেন।",
     "synonyms": [
       "delegation",
       "assignment"
@@ -125,7 +131,8 @@
     "phonetic": "/diˌrɛgjəˈleɪʃən/",
     "bangla": "নিয়ন্ত্রণমুক্ত",
     "definition": "The process of removing constraints, especially government-imposed economic regulation.",
-    "example": "During the viva discussion, _______ helps connect reform with practice for policy evaluation. as it is close to deregulating.",
+    "example": "Airline _______ led to lower ticket prices for travelers.",
+    "example_bn": "বিমান খাতের নিয়ন্ত্রণমুক্তকরণের ফলে যাত্রীদের টিকিটের দাম কমেছে।",
     "synonyms": [
       "relaxation",
       "liberalization"
@@ -146,7 +153,8 @@
     "phonetic": "/dɪsˈbərsmənt/",
     "bangla": "বিতরণ",
     "definition": "The act, instance, or process of disbursing.",
-    "example": "During the viva discussion, _______ helps connect reform with practice for policy evaluation. as it is close to outlay.",
+    "example": "Digital banking sped up the _______ of student stipends.",
+    "example_bn": "ডিজিটাল ব্যাংকিং শিক্ষার্থীদের উপবৃত্তি বিতরণ দ্রুততর করেছে।",
     "synonyms": [
       "payment",
       "payout"
@@ -167,7 +175,8 @@
     "phonetic": "/dɪˈskɹɛʃən(ə)ɹi/",
     "bangla": "বিবেচনামূলক",
     "definition": "Available at one's discretion; able to be used as one chooses; left to or regulated by one's own discretion or judgment.",
-    "example": "The district plan required a _______ to improve administrative outcomes during reform efforts. to explain the idea of available at one's discretion; able to be used.",
+    "example": "The director used _______ funds for emergency repairs.",
+    "example_bn": "পরিচালক জরুরি মেরামতের জন্য বিবেচনামূলক তহবিল ব্যবহার করেছেন।",
     "synonyms": [
       "optional",
       "elective"
@@ -188,7 +197,8 @@
     "phonetic": "/ɪˈlɛktərəl/",
     "bangla": "নির্বাচনী",
     "definition": "Relating to or composed of electors.",
-    "example": "The guideline followed a _______ for stronger institutional control in the public sector. as it is close to elected.",
+    "example": "The commission updated the _______ roll before the vote.",
+    "example_bn": "কমিশন ভোটের আগে নির্বাচনী ভোটার তালিকা হালনাগাদ করেছে।",
     "synonyms": [
       "voting"
     ],
@@ -205,7 +215,8 @@
     "phonetic": "/ɛnˈkwaɪ.ɹi/",
     "bangla": "তদন্ত",
     "definition": "A question.",
-    "example": "For administrative analysis, _______ clarifies institutional responsibilities for conceptual clarity. where a similar notion is inquiry.",
+    "example": "The board opened an official _______ into the train crash.",
+    "example_bn": "বোর্ড ট্রেন দুর্ঘটনার বিষয়ে একটি আনুষ্ঠানিক তদন্ত শুরু করেছে।",
     "synonyms": [
       "inquiry",
       "investigation"
@@ -226,7 +237,8 @@
     "phonetic": "/ˈfɛdəɹəl/",
     "bangla": "ফেডারেল",
     "definition": "A law-enforcement official of the FBI; a federal agent.",
-    "example": "The guideline followed a _______ for stronger institutional control in the public sector. as it is close to fed.",
+    "example": "The _______ court struck down the discriminatory statute.",
+    "example_bn": "ফেডারেল আদালত বৈষম্যমূলক আইনটি বাতিল করেছে।",
     "synonyms": [
       "national",
       "central"
@@ -247,7 +259,8 @@
     "phonetic": "/ˈɡʌvənɪŋ/",
     "bangla": "গভর্নিং",
     "definition": "To make and administer the public policy and affairs of; to exercise sovereign authority in.",
-    "example": "In the policy memo, officers agreed to _______ to improve service delivery in public offices. with focus on to make and administer the public policy and.",
+    "example": "The council is _______ the newly formed coastal district.",
+    "example_bn": "পরিষদটি নবগঠিত উপকূলীয় জেলাটি পরিচালনা করছে।",
     "synonyms": [
       "ruling",
       "leading"
@@ -265,7 +278,8 @@
     "phonetic": "/ˈɡɹi.vəns/",
     "bangla": "অভিযোগ",
     "definition": "Something which causes grief.",
-    "example": "For administrative analysis, _______ helps connect reform with practice for policy evaluation. as it is close to score.",
+    "example": "Workers filed a formal _______ over unpaid overtime hours.",
+    "example_bn": "বকেয়া ওভারটাইম ঘণ্টার বিষয়ে শ্রমিকেরা আনুষ্ঠানিক অভিযোগ দায়ের করেছেন।",
     "synonyms": [
       "complaint",
       "protest"
@@ -286,7 +300,8 @@
     "phonetic": "/ˈlaɪsəns/",
     "bangla": "লাইসেন্স",
     "definition": "A legal document giving official permission to do something; a permit.",
-    "example": "The committee decided to _______ to address field-level challenges for effective governance. where a similar notion is certify.",
+    "example": "The board will _______ twenty new pharmacies this year.",
+    "example_bn": "বোর্ড এ বছর বিশটি নতুন ফার্মেসিকে লাইসেন্স দেবে।",
     "synonyms": [
       "permit",
       "authorize"
@@ -307,7 +322,8 @@
     "phonetic": "/ˈmæn.deɪt/",
     "bangla": "আদেশ",
     "definition": "An official or authoritative command; an order or injunction; a commission; a judicial precept.",
-    "example": "For better administration, the department would _______ to address field-level challenges for effective governance. where a similar notion is territory.",
+    "example": "New safety laws _______ helmets for all motorbike riders.",
+    "example_bn": "নতুন নিরাপত্তা আইন সব মোটরসাইকেল আরোহীর জন্য হেলমেট বাধ্যতামূলক করেছে।",
     "synonyms": [
       "order",
       "command"
@@ -327,7 +343,8 @@
     "phonetic": "/ˈmɑnətərɪŋ/",
     "bangla": "পর্যবেক্ষণ",
     "definition": "To watch over; to guard.",
-    "example": "For better administration, the department would _______ to address field-level challenges for effective governance. where a similar notion is oversee.",
+    "example": "Scientists are _______ water quality in the river daily.",
+    "example_bn": "বিজ্ঞানীরা প্রতিদিন নদীর পানির মান পর্যবেক্ষণ করছেন।",
     "synonyms": [
       "watching",
       "tracking"
@@ -347,7 +364,8 @@
     "phonetic": "/ˈkwoʊtə/",
     "bangla": "কোটা",
     "definition": "A proportional part or share; the share or proportion assigned to each in a division.",
-    "example": "During the viva discussion, _______ clarifies institutional responsibilities for conceptual clarity. where a similar notion is allocation.",
+    "example": "Each region has a fixed _______ for clean energy output.",
+    "example_bn": "পরিচ্ছন্ন জ্বালানি উৎপাদনের জন্য প্রতিটি অঞ্চলের একটি নির্ধারিত কোটা আছে।",
     "synonyms": [
       "share",
       "limit"
@@ -365,7 +383,8 @@
     "phonetic": "/ˌrætəfəˈkeɪʃən/",
     "bangla": "অনুসমর্থন",
     "definition": "The act or process of ratifying, or the state of being ratified.",
-    "example": "For administrative analysis, _______ clarifies institutional responsibilities for conceptual clarity. where a similar notion is confirmation.",
+    "example": "The peace treaty awaits _______ by both national parliaments.",
+    "example_bn": "শান্তি চুক্তিটি উভয় দেশের সংসদের অনুসমর্থনের অপেক্ষায় রয়েছে।",
     "synonyms": [
       "approval",
       "confirmation"
@@ -386,7 +405,8 @@
     "phonetic": "/ˈskɹuː.tɪ.ni/",
     "bangla": "যাচাই",
     "definition": "Intense study of someone or something.",
-    "example": "The ministry planned to _______ before implementing the reform under the new policy. to explain the idea of intense study of someone or something.",
+    "example": "Every public contract undergoes strict financial _______.",
+    "example_bn": "প্রতিটি সরকারি চুক্তি কঠোর আর্থিক যাচাই-বাছাইয়ের মধ্য দিয়ে যায়।",
     "synonyms": [
       "inspection",
       "review"

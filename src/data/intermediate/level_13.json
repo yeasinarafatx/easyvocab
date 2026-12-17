@@ -7,6 +7,7 @@
     "bangla": "আগে আসা",
     "definition": "To come before in time, order, or position",
     "example": "A thorough needs analysis should always _______ any major policy reform.",
+    "example_bn": "যেকোনো বড় নীতি সংস্কারের আগে সবসময় একটি পুঙ্খানুপুঙ্খ চাহিদা বিশ্লেষণ থাকা উচিত।",
     "synonyms": [
       "come before",
       "lead"
@@ -28,6 +29,7 @@
     "bangla": "প্রাধান্য পাওয়া",
     "definition": "To be the strongest or main element; to have control",
     "example": "In many developing countries, agriculture continues to _______ in the economy.",
+    "example_bn": "অনেক উন্নয়নশীল দেশে অর্থনীতিতে কৃষির প্রাধান্য এখনো বজায় রয়েছে।",
     "synonyms": [
       "dominate",
       "prevail"
@@ -49,6 +51,7 @@
     "bangla": "পূর্বধারণা",
     "definition": "A statement from which another is inferred",
     "example": "The entire argument is built on the _______ that economic growth leads to equality.",
+    "example_bn": "পুরো যুক্তিটি এই পূর্বধারণার ওপর ভিত্তি করে তৈরি যে অর্থনৈতিক প্রবৃদ্ধি সমতা নিয়ে আসে।",
     "synonyms": [
       "assumption",
       "basis"
@@ -70,6 +73,7 @@
     "bangla": "প্রচলিত",
     "definition": "Widespread in a particular area or at a particular time",
     "example": "Heart disease is particularly _______ in countries with high-fat dietary habits.",
+    "example_bn": "অতিরিক্ত চর্বিযুক্ত খাদ্যাভ্যাসের দেশগুলোতে হৃদরোগ বিশেষভাবে প্রচলিত।",
     "synonyms": [
       "common",
       "widespread"
@@ -91,6 +95,7 @@
     "bangla": "সক্রিয়, আগাম পদক্ষেপমূলক",
     "definition": "Creating or controlling a situation rather than just responding",
     "example": "Companies need to take a _______ approach to managing all environmental risks.",
+    "example_bn": "সব ধরনের পরিবেশগত ঝুঁকি মোকাবেলায় কোম্পানিগুলোকে আগাম ও সক্রিয় পদক্ষেপ নিতে হবে।",
     "synonyms": [
       "active",
       "forward-thinking"
@@ -112,6 +117,7 @@
     "bangla": "সূক্ষ্মভাবে পরীক্ষা করা",
     "definition": "To examine or inspect closely and thoroughly",
     "example": "Voters must carefully _______ politicians' promises before casting their vote.",
+    "example_bn": "ভোট দেওয়ার আগে ভোটারদের উচিত রাজনীতিবিদদের প্রতিশ্রুতি সতর্কতার সাথে পরীক্ষা করা।",
     "synonyms": [
       "examine",
       "inspect"
@@ -133,6 +139,7 @@
     "bangla": "স্থবির, গতিহীন",
     "definition": "Showing no activity; not growing or developing at all",
     "example": "A _______ economy leads to high unemployment and declining living standards.",
+    "example_bn": "একটি স্থবির অর্থনীতি উচ্চ বেকারত্ব এবং জীবনযাত্রার মানের অবনতি ঘটায়।",
     "synonyms": [
       "static",
       "inactive"
@@ -154,6 +161,7 @@
     "bangla": "দমন করা",
     "definition": "To forcibly put an end to; to prevent from being expressed",
     "example": "Authoritarian governments often _______ free speech and independent journalism.",
+    "example_bn": "স্বৈরাচারী সরকারগুলো প্রায়ই বাকস্বাধীনতা এবং স্বাধীন সাংবাদিকতা দমন করে।",
     "synonyms": [
       "silence",
       "control"
@@ -175,6 +183,7 @@
     "bangla": "মূর্ত, স্পর্শযোগ্য",
     "definition": "Perceptible by touch; clear and definite",
     "example": "The project has produced _______ benefits for the local community over time.",
+    "example_bn": "সময়ের সাথে সাথে প্রকল্পটি স্থানীয় জনগোষ্ঠীর জন্য স্পষ্ট ও বাস্তব সুফল বয়ে এনেছে।",
     "synonyms": [
       "real",
       "concrete"
@@ -196,6 +205,7 @@
     "bangla": "স্বচ্ছ",
     "definition": "Easy to perceive or detect; open and honest",
     "example": "Governments need to be fully _______ about how public money is spent.",
+    "example_bn": "জনগণের অর্থ কীভাবে ব্যয় করা হয় সে বিষয়ে সরকারের পুরোপুরি স্বচ্ছ হওয়া প্রয়োজন।",
     "synonyms": [
       "clear",
       "open"
@@ -217,6 +227,7 @@
     "bangla": "দুর্বল করা",
     "definition": "To lessen the effectiveness or power of something gradually",
     "example": "Corruption can seriously _______ public trust in all government institutions.",
+    "example_bn": "দুর্নীতি সব সরকারি প্রতিষ্ঠানের প্রতি জনগণের আস্থাকে মারাত্মকভাবে দুর্বল করে দিতে পারে।",
     "synonyms": [
       "weaken",
       "damage"
@@ -238,6 +249,7 @@
     "bangla": "অভূতপূর্ব",
     "definition": "Never done or known before in history",
     "example": "The pandemic caused _______ disruption to economies all around the world.",
+    "example_bn": "মহামারিটি বিশ্বজুড়ে অর্থনীতিতে অভূতপূর্ব বিপর্যয় সৃষ্টি করেছে।",
     "synonyms": [
       "unique",
       "unparalleled"
@@ -259,6 +271,7 @@
     "bangla": "বৈধতা প্রমাণ করা",
     "definition": "To check or prove that something is correct or effective",
     "example": "Further research is urgently needed to _______ the findings of the initial study.",
+    "example_bn": "প্রাথমিক গবেষণার ফলাফলগুলোর বৈধতা প্রমাণ করার জন্য জরুরি ভিত্তিতে আরও গবেষণা প্রয়োজন।",
     "synonyms": [
       "confirm",
       "verify"
@@ -280,6 +293,7 @@
     "bangla": "সম্ভবপর, কার্যকর",
     "definition": "Capable of working successfully; feasible and practical",
     "example": "Solar energy is an increasingly _______ alternative to fossil fuels worldwide.",
+    "example_bn": "বিশ্বজুড়ে সৌরশক্তি ক্রমশ জীবাশ্ম জ্বালানির একটি কার্যকর বিকল্প হয়ে উঠছে।",
     "synonyms": [
       "feasible",
       "practical"
@@ -301,6 +315,7 @@
     "bangla": "অস্থির",
     "definition": "Liable to change rapidly and unpredictably",
     "example": "Oil markets are highly _______ and can be affected by sudden political events.",
+    "example_bn": "তেলের বাজার অত্যন্ত অস্থির এবং হঠাৎ রাজনৈতিক ঘটনার দ্বারা প্রভাবিত হতে পারে।",
     "synonyms": [
       "unstable",
       "unpredictable"
@@ -322,6 +337,7 @@
     "bangla": "ব্যাপক",
     "definition": "Found or distributed over a large area",
     "example": "There is _______ concern about the long-term effects of screen time on young children.",
+    "example_bn": "ছোট শিশুদের ওপর দীর্ঘক্ষণ স্ক্রিন দেখার দীর্ঘমেয়াদি প্রভাব নিয়ে ব্যাপক উদ্বেগ রয়েছে।",
     "synonyms": [
       "extensive",
       "broad"
@@ -343,6 +359,7 @@
     "bangla": "উৎসাহী, নিষ্ঠাবান",
     "definition": "Having great energy or enthusiasm in pursuit of a cause",
     "example": "The _______ volunteers worked tirelessly to help those affected by the disaster.",
+    "example_bn": "দুর্যোগে ক্ষতিগ্রস্তদের সাহায্য করতে নিষ্ঠাবান স্বেচ্ছাসেবীরা নিরলসভাবে কাজ করেছেন।",
     "synonyms": [
       "enthusiastic",
       "dedicated"
@@ -364,6 +381,7 @@
     "bangla": "একজাতীয়",
     "definition": "Of the same kind; alike in nature or composition",
     "example": "A _______ society may lack the diversity of ideas that drives innovation.",
+    "example_bn": "একজাতীয় সমাজে চিন্তার বৈচিত্র্যের অভাব থাকতে পারে, যা উদ্ভাবনকে এগিয়ে নিয়ে যায়।",
     "synonyms": [
       "uniform",
       "similar"
@@ -385,6 +403,7 @@
     "bangla": "আদর্শগত",
     "definition": "Relating to a system of ideas and ideals",
     "example": "The two parties have deep _______ differences that make cooperation very difficult.",
+    "example_bn": "দল দুটির মধ্যে গভীর আদর্শগত পার্থক্য রয়েছে যা সহযোগিতাকে অত্যন্ত কঠিন করে তোলে।",
     "synonyms": [
       "political",
       "doctrinal"
@@ -406,6 +425,7 @@
     "bangla": "কাল্পনিক",
     "definition": "Based on or serving as a hypothesis; imagined",
     "example": "The economist presented a _______ scenario to illustrate the risks of the policy.",
+    "example_bn": "নীতিটির ঝুঁকি বোঝাতে অর্থনীতিবিদ একটি কাল্পনিক পরিস্থিতি উপস্থাপন করেছেন।",
     "synonyms": [
       "theoretical",
       "assumed"

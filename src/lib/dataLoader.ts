@@ -11,6 +11,7 @@ interface Word {
   phonetic: string;
   bangla: string;
   example: string;
+  example_bn?: string;
   synonyms?: string[];
   antonyms?: string[];
 }
@@ -44,7 +45,7 @@ class DataLoader {
     }
 
     if (typeof window === "undefined") return null;
-    const storageKey = `word_data_v3_${cacheKey}`;
+    const storageKey = `word_data_v4_${cacheKey}`;
     try {
       const metaRaw = window.localStorage.getItem(`${storageKey}_meta`);
       if (!metaRaw) return null;
@@ -86,7 +87,7 @@ class DataLoader {
 
     // Check localStorage cache unless caller explicitly asked for a refresh
     if (shouldUseCache) {
-      const storageKey = `word_data_v3_${cacheKey}`;
+      const storageKey = `word_data_v4_${cacheKey}`;
       const storageCacheMeta = typeof window !== "undefined"
         ? window.localStorage.getItem(`${storageKey}_meta`)
         : null;
@@ -139,7 +140,7 @@ class DataLoader {
 
       // Cache the data
       this.setCache(cacheKey, words);
-      this.setCacheStorage(`word_data_v3_${cacheKey}`, words);
+      this.setCacheStorage(`word_data_v4_${cacheKey}`, words);
 
       return {
         success: true,

@@ -6,7 +6,8 @@
     "phonetic": "/ɹɪˈzɜːv/",
     "bangla": "রিজার্ভ",
     "definition": "(behaviour) Restriction.",
-    "example": "To reduce risk, officers must _______ to maintain financial accuracy during routine operations. to explain the idea of (behaviour) restriction.",
+    "example": "Banks must _______ a portion of deposits for emergencies.",
+    "example_bn": "জরুরি প্রয়োজনের জন্য ব্যাংকগুলোকে আমানতের একটি অংশ সংরক্ষণ করতে হয়।",
     "synonyms": [
       "stockpile",
       "backup"
@@ -24,7 +25,8 @@
     "phonetic": "/ɹɪsk/",
     "bangla": "ঝুঁকি",
     "definition": "A possible adverse event or outcome",
-    "example": "To reduce risk, officers must _______ before posting the final report in the branch office. with focus on a possible adverse event or outcome.",
+    "example": "Prudent lenders never _______ too much capital on one sector.",
+    "example_bn": "বিচক্ষণ ঋণদাতারা কখনোই একটি খাতে অতিরিক্ত মূলধন ঝুঁকিতে ফেলেন না।",
     "synonyms": [
       "danger",
       "hazard"
@@ -45,7 +47,8 @@
     "phonetic": "/ˈseɪvɪŋz/",
     "bangla": "সঞ্চয়",
     "definition": "A reduction in cost or expenditure.",
-    "example": "In branch-level training, _______ plays an important role in decision-making in real scenarios. as it is close to nest egg.",
+    "example": "Regular monthly _______ can protect a family during crises.",
+    "example_bn": "নিয়মিত মাসিক সঞ্চয় সংকটের সময় একটি পরিবারকে সুরক্ষা দিতে পারে।",
     "synonyms": [
       "reserves",
       "nest egg"
@@ -66,7 +69,8 @@
     "phonetic": "/ˈset.l.mənt/",
     "bangla": "নিষ্পত্তি",
     "definition": "The act of settling.",
-    "example": "In financial operations, _______ helps explain operational procedures for practical understanding. where a similar notion is arrangement.",
+    "example": "Electronic transfers allow same-day _______ between banks.",
+    "example_bn": "ইলেকট্রনিক স্থানান্তরের মাধ্যমে ব্যাংকগুলোর মধ্যে একই দিনে নিষ্পত্তি সম্ভব হয়।",
     "synonyms": [
       "resolution",
       "payment"
@@ -87,7 +91,8 @@
     "phonetic": "/ʃɛə/",
     "bangla": "ভাগ",
     "definition": "A portion of something, especially a portion given or allotted to someone.",
-    "example": "To reduce risk, officers must _______ before posting the final report in the branch office. with focus on a portion of something, especially a portion given.",
+    "example": "Co-founders agreed to _______ annual profits equally.",
+    "example_bn": "সহ-প্রতিষ্ঠাতারা বার্ষিক মুনাফা সমানভাবে ভাগ করে নিতে সম্মত হলেন।",
     "synonyms": [
       "portion",
       "part"
@@ -107,7 +112,8 @@
     "phonetic": "/ˈsɔlvənsi/",
     "bangla": "স্বচ্ছলতা",
     "definition": "The state of having enough funds or liquid assets to pay all of one's debts; the state of being solvent.",
-    "example": "For professional banking knowledge, _______ is treated as a core concept for candidates. with focus on the state of having enough funds or liquid.",
+    "example": "Regulators monitor capital ratios to ensure bank _______.",
+    "example_bn": "ব্যাংকের সচ্ছলতা নিশ্চিত করতে নিয়ন্ত্রক সংস্থা মূলধন অনুপাত পর্যবেক্ষণ করে।",
     "synonyms": [
       "liquidity",
       "stability"
@@ -128,7 +134,8 @@
     "phonetic": "/stɒk/",
     "bangla": "স্টক",
     "definition": "A store or supply.",
-    "example": "During reconciliation, analysts were asked to _______ for stronger compliance control in daily banking practice. where a similar notion is rudder stock.",
+    "example": "Retailers _______ extra goods ahead of the festival season.",
+    "example_bn": "উৎসবের মৌসুমের আগে খুচরা বিক্রেতারা অতিরিক্ত পণ্য মজুত করেন।",
     "synonyms": [
       "supply",
       "inventory"
@@ -148,7 +155,8 @@
     "phonetic": "/ˈtərˌnoʊvər/",
     "bangla": "টার্নওভার",
     "definition": "The amount of money taken as sales transacted in a given period.",
-    "example": "The board approved a _______ for stable financial operations during loan evaluation. as it is close to upset.",
+    "example": "High staff _______ rates increased training costs this year.",
+    "example_bn": "উচ্চ কর্মী পরিবর্তনের হার এ বছর প্রশিক্ষণের খরচ বাড়িয়ে দিয়েছে।",
     "synonyms": [
       "revenue",
       "sales"
@@ -166,7 +174,8 @@
     "phonetic": "/ˈəndərˈraɪtɪŋ/",
     "bangla": "আন্ডাররাইটিং",
     "definition": "To write below or under; subscribe.",
-    "example": "The branch manager instructed staff to _______ while checking transaction history for the bank statement. as it is close to related to underwriting.",
+    "example": "The syndicate is _______ the firm's initial public offering.",
+    "example_bn": "সিন্ডিকেটটি প্রতিষ্ঠানটির প্রাথমিক গণপ্রস্তাবের আন্ডাররাইটিং করছে।",
     "synonyms": [
       "insuring",
       "guaranteeing"
@@ -184,7 +193,8 @@
     "phonetic": "/ˌvæ.ljuːˈeɪ.ʃən/",
     "bangla": "মূল্যায়ন",
     "definition": "An estimation of something's worth.",
-    "example": "In financial operations, _______ helps explain operational procedures for practical understanding. where a similar notion is evaluation.",
+    "example": "An independent appraiser completed the property _______ today.",
+    "example_bn": "একজন নিরপেক্ষ মূল্যায়নকারী আজ সম্পত্তির মূল্যায়ন সম্পন্ন করেছেন।",
     "synonyms": [
       "appraisal",
       "assessment"
@@ -202,7 +212,8 @@
     "phonetic": "/ˈvaʊtʃə(ɹ)/",
     "bangla": "ভাউচার",
     "definition": "A piece of paper that entitles the holder to a discount, or that can be exchanged for goods and services.",
-    "example": "During reconciliation, analysts were asked to _______ for stronger compliance control in daily banking practice. where a similar notion is coupon.",
+    "example": "Accountants must _______ every expense before issuing payment.",
+    "example_bn": "অর্থ পরিশোধের আগে হিসাবরক্ষকদের প্রতিটি খরচের ভাউচার যাচাই করতে হয়।",
     "synonyms": [
       "coupon",
       "receipt"
@@ -220,7 +231,8 @@
     "phonetic": "/wɪðˈdɹɔːəl/",
     "bangla": "প্রত্যাহার",
     "definition": "Receiving from someone's care what one has earlier entrusted to them. Usually refers to money.",
-    "example": "In bank exam practice, _______ is frequently tested in objective questions during assessments. to explain the idea of receiving from someone's care what one has earlier.",
+    "example": "ATM machines limit the daily cash _______ amount per card.",
+    "example_bn": "এটিএম মেশিনে প্রতিটি কার্ডের দৈনিক নগদ টাকা উত্তোলনের সীমা নির্ধারিত থাকে।",
     "synonyms": [
       "removal",
       "pullout"
@@ -241,7 +253,8 @@
     "phonetic": "/jiːld/",
     "bangla": "ফলন",
     "definition": "To pay, give in payment; repay, recompense; reward; requite.",
-    "example": "The branch manager instructed staff to _______ for stronger compliance control in daily banking practice. where a similar notion is bear.",
+    "example": "Long-term treasury bonds _______ steady returns for retirees.",
+    "example_bn": "দীর্ঘমেয়াদি ট্রেজারি বন্ড অবসরপ্রাপ্তদের জন্য স্থিতিশীল মুনাফা এনে দেয়।",
     "synonyms": [
       "produce",
       "return"
@@ -262,7 +275,8 @@
     "phonetic": "/əˌmɔːtaɪˈzeɪʃən/",
     "bangla": "পরিশোধ",
     "definition": "The reduction of loan principal over a series of payments.",
-    "example": "In bank exam practice, _______ is frequently tested in objective questions during assessments. to explain the idea of the reduction of loan principal over a series.",
+    "example": "The loan schedule shows monthly principal _______ clearly.",
+    "example_bn": "ঋণের সময়সূচিতে প্রতি মাসের মূল ঋণ পরিশোধের হিসাব স্পষ্টভাবে দেখানো আছে।",
     "synonyms": [
       "repayment",
       "payoff"
@@ -280,7 +294,8 @@
     "phonetic": "/əˈn(j)uɪti/",
     "bangla": "বার্ষিক",
     "definition": "A right to receive amounts of money regularly over a certain fixed period, in perpetuity, or, especially, over the remaining life or lives of one or more beneficiaries.",
-    "example": "In branch-level training, _______ helps explain operational procedures for practical understanding. where a similar notion is rente.",
+    "example": "She purchased a life _______ for guaranteed retirement income.",
+    "example_bn": "নিশ্চিত অবসরকালীন আয়ের জন্য তিনি একটি আজীবন বার্ষিকী কিনেছেন।",
     "synonyms": [
       "pension",
       "allowance"
@@ -300,7 +315,8 @@
     "phonetic": "/ˈɑːɹ.bɪ.tɹɪdʒ/",
     "bangla": "সালিশ",
     "definition": "A market activity in which a security, commodity, currency or other tradable item is bought in one market and sold simultaneously in another, in order to profit from price differences between the markets.",
-    "example": "Before final approval, the audit team had to _______ to maintain financial accuracy during routine operations. to explain the idea of a market activity in which a security, commodity,.",
+    "example": "Traders quickly _______ price gaps between two stock exchanges.",
+    "example_bn": "ব্যবসায়ীরা দুটি শেয়ার বাজারের দামের পার্থক্য কাজে লাগিয়ে দ্রুত সালিশি লেনদেন করেন।",
     "synonyms": [
       "trading",
       "speculation"
@@ -318,7 +334,8 @@
     "phonetic": "/ˈbɛrɪʃ/",
     "bangla": "বিয়ারিশ",
     "definition": "Resembling or likened to a bear, typically in being rough, surly, or clumsy.",
-    "example": "The bank adopted a _______ to keep credit risk under control across all branches. with focus on resembling or likened to a bear, typically in.",
+    "example": "Investors turned _______ after the weak earnings forecast.",
+    "example_bn": "দুর্বল আয়ের পূর্বাভাসের পর বিনিয়োগকারীরা বাজার নিয়ে হতাশাবাদী হয়ে পড়লেন।",
     "synonyms": [
       "pessimistic",
       "declining"
@@ -339,7 +356,8 @@
     "phonetic": "/ˈbʊlɪʃ/",
     "bangla": "বুলিশ",
     "definition": "Having a muscular physique",
-    "example": "The lending desk followed a _______ to keep credit risk under control across all branches. with focus on having a muscular physique.",
+    "example": "Analysts remain _______ on technology stocks this quarter.",
+    "example_bn": "বিশ্লেষকেরা এই প্রান্তিকে প্রযুক্তি শেয়ার নিয়ে আশাবাদী রয়েছেন।",
     "synonyms": [
       "optimistic",
       "rising"
@@ -360,7 +378,8 @@
     "phonetic": "/ˌkæpɪtəlɪˈzeɪʃən/",
     "bangla": "মূলধন",
     "definition": "The act or process of capitalising.",
-    "example": "For professional banking knowledge, _______ is frequently tested in objective questions during assessments. to explain the idea of the act or process of capitalising.",
+    "example": "The bank's market _______ crossed ten billion dollars today.",
+    "example_bn": "ব্যাংকটির বাজার মূলধন আজ দশ বিলিয়ন ডলার ছাড়িয়ে গেছে।",
     "synonyms": [
       "funding",
       "financing"
@@ -378,7 +397,8 @@
     "phonetic": "/ˈklɪrɪŋˌhaʊs/",
     "bangla": "ক্লিয়ারিংহাউস",
     "definition": "A central point where clearing banks and other financial firms exchange checks, settle accounts, etc.",
-    "example": "In branch-level training, _______ plays an important role in decision-making in real scenarios. as it is close to related to clearinghouse.",
+    "example": "Interbank cheques pass through the central _______ overnight.",
+    "example_bn": "আন্তঃব্যাংক চেকগুলো রাতারাতি কেন্দ্রীয় ক্লিয়ারিংহাউসের মাধ্যমে নিষ্পত্তি হয়।",
     "synonyms": [
       "exchange",
       "settlement hub"

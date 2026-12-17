@@ -7,6 +7,7 @@
     "bangla": "সৃষ্টি করা",
     "definition": "To cause or give rise to a feeling or situation",
     "example": "Poverty can _______ resentment and serious social instability within communities.",
+    "example_bn": "দারিদ্র্য সমাজের ভেতরে ক্ষোভ এবং গুরুতর সামাজিক অস্থিরতা সৃষ্টি করতে পারে।",
     "synonyms": [
       "cause",
       "create"
@@ -28,6 +29,7 @@
     "bangla": "অন্তর্ভুক্ত করা",
     "definition": "To involve something as a necessary or inevitable part",
     "example": "Major infrastructure projects _______ significant costs and long periods of disruption.",
+    "example_bn": "বড় অবকাঠামো প্রকল্পগুলোতে উল্লেখযোগ্য ব্যয় এবং দীর্ঘ সময়ের ভোগান্তি জড়িত থাকে।",
     "synonyms": [
       "involve",
       "require"
@@ -49,6 +51,7 @@
     "bangla": "ভারসাম্য",
     "definition": "A state in which opposing forces or influences are balanced",
     "example": "The ecosystem depends on a delicate _______ between all living organisms.",
+    "example_bn": "বাস্তুতন্ত্র সব জীবের মধ্যকার একটি সূক্ষ্ম ভারসাম্যের ওপর নির্ভর করে।",
     "synonyms": [
       "balance",
       "stability"
@@ -70,6 +73,7 @@
     "bangla": "ক্ষয় করা",
     "definition": "To gradually destroy or remove",
     "example": "Years of poor government policy have begun to _______ public confidence.",
+    "example_bn": "বছরের পর বছর দুর্বল সরকারি নীতি জনগণের আস্থা ক্ষয় করতে শুরু করেছে।",
     "synonyms": [
       "wear away",
       "undermine"
@@ -91,6 +95,7 @@
     "bangla": "জাগিয়ে তোলা",
     "definition": "To bring a feeling or memory into the mind",
     "example": "The documentary managed to _______ a powerful emotional response from its audience.",
+    "example_bn": "প্রামাণ্যচিত্রটি দর্শকদের মধ্যে গভীর আবেগীয় সাড়া জাগিয়ে তুলতে সক্ষম হয়েছে।",
     "synonyms": [
       "arouse",
       "provoke"
@@ -112,6 +117,7 @@
     "bangla": "প্রভাব বিস্তার করা",
     "definition": "To apply or bring to bear a force or influence",
     "example": "Parents _______ a powerful influence on the values and attitudes of their children.",
+    "example_bn": "বাবা-মা তাদের সন্তানদের মূল্যবোধ ও দৃষ্টিভঙ্গির ওপর শক্তিশালী প্রভাব বিস্তার করেন।",
     "synonyms": [
       "apply",
       "exercise"
@@ -133,6 +139,7 @@
     "bangla": "ব্যয়",
     "definition": "The action of spending funds; an amount of money spent",
     "example": "Public _______ on education has declined in real terms over the past decade.",
+    "example_bn": "গত এক দশকে শিক্ষায় সরকারি ব্যয় প্রকৃত অর্থে কমেছে।",
     "synonyms": [
       "spending",
       "cost"
@@ -154,6 +161,7 @@
     "bangla": "বিশেষজ্ঞতা",
     "definition": "Expert skill or knowledge in a particular field",
     "example": "The project requires the _______ of engineers, scientists, and policy makers.",
+    "example_bn": "প্রকল্পটির জন্য প্রকৌশলী, বিজ্ঞানী এবং নীতিনির্ধারকদের বিশেষজ্ঞতা প্রয়োজন।",
     "synonyms": [
       "skill",
       "knowledge"
@@ -175,6 +183,7 @@
     "bangla": "দ্রুতবর্ধনশীল",
     "definition": "Becoming more rapid as the quantity grows",
     "example": "The _______ growth of social media usage has transformed how people communicate.",
+    "example_bn": "সামাজিক মাধ্যম ব্যবহারের দ্রুতবর্ধনশীল বৃদ্ধি মানুষের যোগাযোগের ধরন বদলে দিয়েছে।",
     "synonyms": [
       "rapid",
       "dramatic"
@@ -196,6 +205,7 @@
     "bangla": "ব্যাপক",
     "definition": "Covering a large area; having a wide scope",
     "example": "The journalist conducted _______ research before publishing the investigative report.",
+    "example_bn": "অনুসন্ধানী প্রতিবেদনটি প্রকাশের আগে সাংবাদিক ব্যাপক গবেষণা চালিয়েছেন।",
     "synonyms": [
       "broad",
       "wide"
@@ -217,6 +227,7 @@
     "bangla": "দিক",
     "definition": "One aspect of something that has many sides",
     "example": "Every _______ of the problem must be carefully considered before a solution is proposed.",
+    "example_bn": "কোনো সমাধান প্রস্তাব করার আগে সমস্যার প্রতিটি দিক সতর্কতার সাথে বিবেচনা করতে হবে।",
     "synonyms": [
       "aspect",
       "element"
@@ -238,6 +249,7 @@
     "bangla": "সীমিত",
     "definition": "Having limits or an end; not infinite",
     "example": "The world's fossil fuel reserves are _______ and will eventually run out.",
+    "example_bn": "বিশ্বের জীবাশ্ম জ্বালানির মজুদ সীমিত এবং তা একদিন ফুরিয়ে যাবে।",
     "synonyms": [
       "limited",
       "bounded"
@@ -259,6 +271,7 @@
     "bangla": "ত্রুটি",
     "definition": "A mark, fault, or other imperfection in something",
     "example": "The researchers identified a fundamental _______ in the methodology of the study.",
+    "example_bn": "গবেষকেরা অধ্যয়নের পদ্ধতিতে একটি মৌলিক ত্রুটি শনাক্ত করেছেন।",
     "synonyms": [
       "defect",
       "fault"
@@ -280,6 +293,7 @@
     "bangla": "সমৃদ্ধ হওয়া",
     "definition": "To grow or develop in a healthy or vigorous way",
     "example": "Small businesses tend to _______ when there is a stable economic environment.",
+    "example_bn": "স্থিতিশীল অর্থনৈতিক পরিবেশ থাকলে ছোট ব্যবসাগুলো সাধারণত সমৃদ্ধ হয়।",
     "synonyms": [
       "thrive",
       "prosper"
@@ -301,6 +315,7 @@
     "bangla": "গড়ে তোলা",
     "definition": "To create something strong or successful",
     "example": "The two countries decided to _______ a new and lasting economic partnership.",
+    "example_bn": "দুই দেশ একটি নতুন এবং স্থায়ী অর্থনৈতিক অংশীদারিত্ব গড়ে তোলার সিদ্ধান্ত নিয়েছে।",
     "synonyms": [
       "create",
       "build"
@@ -322,6 +337,7 @@
     "bangla": "কাঠামো",
     "definition": "A basic structure underlying a system or concept",
     "example": "International law provides a _______ for resolving disputes between countries.",
+    "example_bn": "আন্তর্জাতিক আইন দেশগুলোর মধ্যকার বিরোধ নিষ্পত্তির একটি কাঠামো প্রদান করে।",
     "synonyms": [
       "structure",
       "system"
@@ -343,6 +359,7 @@
     "bangla": "মিতব্যয়ী",
     "definition": "Simple and plain and costing little; economical",
     "example": "A _______ lifestyle can help individuals save money and reduce environmental impact.",
+    "example_bn": "মিতব্যয়ী জীবনযাপন মানুষকে অর্থ সঞ্চয় করতে এবং পরিবেশের ক্ষতি কমাতে সাহায্য করতে পারে।",
     "synonyms": [
       "economical",
       "thrifty"
@@ -364,6 +381,7 @@
     "bangla": "শাসন, পরিচালনা",
     "definition": "The action or manner of governing a state or organization",
     "example": "Good _______ is essential for achieving economic development and political stability.",
+    "example_bn": "অর্থনৈতিক উন্নয়ন এবং রাজনৈতিক স্থিতিশীলতা অর্জনের জন্য সুশাসন অপরিহার্য।",
     "synonyms": [
       "management",
       "administration"
@@ -385,6 +403,7 @@
     "bangla": "বাধা দেওয়া",
     "definition": "To hinder or impede the movement or progress of something",
     "example": "Lack of funding continues to _______ scientific research in many poor countries.",
+    "example_bn": "তহবিলের অভাব অনেক দরিদ্র দেশে বৈজ্ঞানিক গবেষণাকে বাধাগ্রস্ত করে চলেছে।",
     "synonyms": [
       "hinder",
       "obstruct"
@@ -406,6 +425,7 @@
     "bangla": "বাধা দেওয়া",
     "definition": "To create difficulties for someone or something",
     "example": "Poor infrastructure can significantly _______ economic growth in developing nations.",
+    "example_bn": "দুর্বল অবকাঠামো উন্নয়নশীল দেশগুলোতে অর্থনৈতিক প্রবৃদ্ধিকে উল্লেখযোগ্যভাবে বাধাগ্রস্ত করতে পারে।",
     "synonyms": [
       "obstruct",
       "impede"

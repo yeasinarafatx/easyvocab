@@ -4,7 +4,8 @@
     "pos": "noun",
     "phonetic": "/aberration/",
     "bangla": "ব্যতিক্রম",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "The sudden snowstorm in May was a rare weather _______.",
+    "example_bn": "মে মাসে হঠাৎ তুষারপাত ছিল একটি বিরল আবহাওয়াগত ব্যতিক্রম।",
     "synonyms": [
       "anomaly",
       "exception"
@@ -19,7 +20,8 @@
     "pos": "noun",
     "phonetic": "/abdication/",
     "bangla": "পদত্যাগ",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "The king's sudden _______ shocked the entire nation.",
+    "example_bn": "রাজার হঠাৎ সিংহাসন ত্যাগ পুরো জাতিকে স্তম্ভিত করেছিল।",
     "synonyms": [
       "resignation",
       "renunciation"
@@ -34,7 +36,8 @@
     "pos": "noun",
     "phonetic": "/abstraction/",
     "bangla": "বিমূর্ততা",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Justice can seem like an _______ until it affects your own life.",
+    "example_bn": "ন্যায়বিচার নিজের জীবনে প্রভাব না ফেলা পর্যন্ত বিমূর্ত ধারণা মনে হতে পারে।",
     "synonyms": [
       "concept",
       "theory"
@@ -49,7 +52,8 @@
     "pos": "noun",
     "phonetic": "/acceleration/",
     "bangla": "ত্বরান্বিতকরণ",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "The rapid _______ of remote work changed city traffic patterns.",
+    "example_bn": "দূর থেকে কাজের দ্রুত ত্বরান্বিতকরণ শহরের যানজটের ধরন বদলে দিয়েছে।",
     "synonyms": [
       "speedup",
       "quickening"
@@ -64,7 +68,8 @@
     "pos": "noun",
     "phonetic": "/accommodation/",
     "bangla": "মানিয়ে নেওয়া",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Both sides reached an _______ after hours of tense talks.",
+    "example_bn": "কয়েক ঘণ্টার উত্তপ্ত আলোচনার পর উভয় পক্ষ একটি সমঝোতায় পৌঁছায়।",
     "synonyms": [
       "adjustment",
       "adaptation"
@@ -79,7 +84,8 @@
     "pos": "noun",
     "phonetic": "/adjudication/",
     "bangla": "বিচারিক নিষ্পত্তি",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "The boundary dispute is now awaiting formal _______ in court.",
+    "example_bn": "সীমানা বিরোধটি এখন আদালতে আনুষ্ঠানিক বিচারিক নিষ্পত্তির অপেক্ষায় আছে।",
     "synonyms": [
       "ruling",
       "judgment"
@@ -91,7 +97,8 @@
     "pos": "adjective",
     "phonetic": "/adversarial/",
     "bangla": "বিরোধমূলক",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "An _______ tone during negotiations often delays a fair deal.",
+    "example_bn": "আলোচনার সময় বিরোধমূলক সুর প্রায়ই ন্যায্য চুক্তি বিলম্বিত করে।",
     "synonyms": [
       "hostile",
       "opposing"
@@ -106,7 +113,8 @@
     "pos": "noun",
     "phonetic": "/advocacy/",
     "bangla": "পক্ষে সমর্থন",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Her tireless _______ for clean water helped pass the new law.",
+    "example_bn": "নিরাপদ পানির পক্ষে তাঁর অক্লান্ত সমর্থন নতুন আইন পাসে সাহায্য করেছে।",
     "synonyms": [
       "support",
       "backing"
@@ -121,7 +129,8 @@
     "pos": "noun",
     "phonetic": "/algorithm/",
     "bangla": "অ্যালগরিদম",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "The search _______ ranks relevant results in milliseconds.",
+    "example_bn": "সার্চ অ্যালগরিদম কয়েক মিলিসেকেন্ডের মধ্যে প্রাসঙ্গিক ফলাফল সাজিয়ে দেয়।",
     "synonyms": [
       "procedure",
       "formula"
@@ -133,7 +142,8 @@
     "pos": "noun",
     "phonetic": "/ambiguity/",
     "bangla": "দ্ব্যর্থতা",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Clear wording helps remove _______ from legal contracts.",
+    "example_bn": "স্পষ্ট শব্দচয়ন আইনি চুক্তি থেকে দ্ব্যর্থতা দূর করতে সাহায্য করে।",
     "synonyms": [
       "vagueness",
       "uncertainty"
@@ -148,7 +158,8 @@
     "pos": "noun",
     "phonetic": "/amelioration/",
     "bangla": "উন্নয়ন",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "The new clinic led to a steady _______ of rural healthcare.",
+    "example_bn": "নতুন ক্লিনিকটি গ্রামীণ স্বাস্থ্যসেবার ধারাবাহিক উন্নয়নে ভূমিকা রেখেছে।",
     "synonyms": [
       "improvement",
       "betterment"
@@ -163,7 +174,8 @@
     "pos": "noun",
     "phonetic": "/amplification/",
     "bangla": "বর্ধিতকরণ",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Without _______, the speaker's voice could not reach the back row.",
+    "example_bn": "শব্দ বর্ধিতকরণ ছাড়া বক্তার কণ্ঠস্বর পেছনের সারিতে পৌঁছাতে পারছিল না।",
     "synonyms": [
       "boost",
       "expansion"
@@ -178,7 +190,8 @@
     "pos": "noun",
     "phonetic": "/anachronism/",
     "bangla": "কালবৈষম্য",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "A wristwatch in a medieval film is an obvious _______.",
+    "example_bn": "মধ্যযুগীয় চলচ্চিত্রে হাতঘড়ি থাকা একটি স্পষ্ট কালবৈষম্য।",
     "synonyms": [
       "relic",
       "throwback"
@@ -190,7 +203,8 @@
     "pos": "noun",
     "phonetic": "/analytics/",
     "bangla": "বিশ্লেষণাত্মক তথ্য",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Website _______ showed which articles readers finished most.",
+    "example_bn": "ওয়েবসাইটের বিশ্লেষণাত্মক তথ্য দেখিয়েছে পাঠকেরা কোন নিবন্ধগুলো সবচেয়ে বেশি শেষ করেছেন।",
     "synonyms": [
       "data analysis",
       "metrics"
@@ -202,7 +216,8 @@
     "pos": "noun",
     "phonetic": "/antagonism/",
     "bangla": "শত্রুতা",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Years of rivalry created deep _______ between the two clubs.",
+    "example_bn": "বছরের পর বছর প্রতিদ্বন্দ্বিতা দুই ক্লাবের মধ্যে গভীর শত্রুতা তৈরি করেছে।",
     "synonyms": [
       "hostility",
       "rivalry"
@@ -217,7 +232,8 @@
     "pos": "noun",
     "phonetic": "/appropriation/",
     "bangla": "বরাদ্দ/গ্রহণ",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Parliament approved the _______ of funds for new public schools.",
+    "example_bn": "সংসদ নতুন সরকারি বিদ্যালয়ের জন্য অর্থ বরাদ্দের অনুমোদন দিয়েছে।",
     "synonyms": [
       "allocation",
       "seizure"
@@ -229,7 +245,8 @@
     "pos": "noun",
     "phonetic": "/arbitration/",
     "bangla": "সালিশ",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "The union and management settled the pay dispute through _______.",
+    "example_bn": "শ্রমিক সংঘ ও ব্যবস্থাপনা কর্তৃপক্ষ সালিশের মাধ্যমে বেতন বিরোধ মিটিয়েছে।",
     "synonyms": [
       "mediation",
       "settlement"
@@ -241,7 +258,8 @@
     "pos": "noun",
     "phonetic": "/asymmetry/",
     "bangla": "অসমতা",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Information _______ often gives sellers an edge over buyers.",
+    "example_bn": "তথ্যের অসমতা প্রায়ই ক্রেতাদের তুলনায় বিক্রেতাদের বাড়তি সুবিধা দেয়।",
     "synonyms": [
       "imbalance",
       "unevenness"
@@ -256,7 +274,8 @@
     "pos": "noun",
     "phonetic": "/attenuation/",
     "bangla": "হ্রাসকরণ",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Thick concrete walls cause noticeable signal _______ indoors.",
+    "example_bn": "পুরু কংক্রিটের দেয়াল ঘরের ভেতরে সিগন্যালের স্পষ্ট হ্রাসকরণ ঘটায়।",
     "synonyms": [
       "weakening",
       "reduction"
@@ -271,7 +290,8 @@
     "pos": "adjective",
     "phonetic": "/axiomatic/",
     "bangla": "স্বতঃসিদ্ধভিত্তিক",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "In geometry, it is _______ that a straight line is the shortest path.",
+    "example_bn": "জ্যামিতিতে সরলরেখাই সবচেয়ে সংক্ষিপ্ত পথ—এটি একটি স্বতঃসিদ্ধ সত্য।",
     "synonyms": [
       "self-evident",
       "obvious"

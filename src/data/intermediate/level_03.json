@@ -7,6 +7,7 @@
     "bangla": "নিঃশেষ করা",
     "definition": "To reduce the quantity or quality of something significantly",
     "example": "Overfishing is rapidly _______ing the world's ocean fish populations.",
+    "example_bn": "অতিরিক্ত মাছ ধরা বিশ্বের সমুদ্রের মাছের মজুদ দ্রুত নিঃশেষ করে দিচ্ছে।",
     "synonyms": [
       "exhaust",
       "drain"
@@ -28,6 +29,7 @@
     "bangla": "উদ্ভূত হওয়া",
     "definition": "To obtain something from a specified source",
     "example": "Many English words _______ from Latin and ancient Greek roots.",
+    "example_bn": "অনেক ইংরেজি শব্দ ল্যাটিন এবং প্রাচীন গ্রিক মূল থেকে উদ্ভূত হয়েছে।",
     "synonyms": [
       "obtain",
       "originate"
@@ -49,6 +51,7 @@
     "bangla": "মনোনীত করা",
     "definition": "To officially give a particular name or status to something",
     "example": "The area was _______ as a protected national park in 1980.",
+    "example_bn": "১৯৮০ সালে এলাকাটিকে একটি সংরক্ষিত জাতীয় উদ্যান হিসেবে মনোনীত করা হয়।",
     "synonyms": [
       "appoint",
       "assign"
@@ -70,6 +73,7 @@
     "bangla": "অবনতি হওয়া",
     "definition": "To become progressively worse in quality or condition",
     "example": "Without proper maintenance, the building began to _______ rapidly.",
+    "example_bn": "সঠিক রক্ষণাবেক্ষণের অভাবে ভবনটির অবস্থা দ্রুত অবনতি হতে শুরু করেছে।",
     "synonyms": [
       "worsen",
       "decline"
@@ -91,6 +95,7 @@
     "bangla": "নিবেদন করা",
     "definition": "To give all or most of one's time or resources to something",
     "example": "She _______ her entire career to helping those affected by poverty.",
+    "example_bn": "তিনি দারিদ্র্যপীড়িত মানুষদের সাহায্য করার জন্য তাঁর পুরো কর্মজীবন নিবেদন করেছেন।",
     "synonyms": [
       "dedicate",
       "commit"
@@ -112,6 +117,7 @@
     "bangla": "অসামঞ্জস্যপূর্ণ",
     "definition": "Too large or too small in comparison with something else",
     "example": "The punishment seemed _______ to the minor offense that was committed.",
+    "example_bn": "সংঘটিত সামান্য অপরাধের তুলনায় শাস্তিটি অসামঞ্জস্যপূর্ণ মনে হয়েছে।",
     "synonyms": [
       "unequal",
       "excessive"
@@ -133,6 +139,7 @@
     "bangla": "বিকৃত করা",
     "definition": "To give a misleading or false account of something",
     "example": "The media sometimes _______ facts to make stories more sensational.",
+    "example_bn": "সংবাদমাধ্যম কখনো কখনো খবরকে আরও চটকদার করতে তথ্য বিকৃত করে।",
     "synonyms": [
       "twist",
       "misrepresent"
@@ -154,6 +161,7 @@
     "bangla": "অসুবিধা, ত্রুটি",
     "definition": "A feature that makes something less useful or desirable",
     "example": "One major _______ of living in the city is the very high cost of housing.",
+    "example_bn": "শহরে বসবাসের একটি বড় অসুবিধা হলো আবাসনের অত্যন্ত উচ্চ ব্যয়।",
     "synonyms": [
       "disadvantage",
       "downside"
@@ -175,6 +183,7 @@
     "bangla": "সময়কাল, মেয়াদ",
     "definition": "The time during which something continues",
     "example": "The _______ of the course is six months, including practical assessments.",
+    "example_bn": "ব্যবহারিক মূল্যায়নসহ এই কোর্সটির মেয়াদ ছয় মাস।",
     "synonyms": [
       "length",
       "period"
@@ -196,6 +205,7 @@
     "bangla": "উৎসুক, আগ্রহী",
     "definition": "Wanting to do or have something very much",
     "example": "Young students are often _______ to learn new skills and explore new ideas.",
+    "example_bn": "তরুণ শিক্ষার্থীরা প্রায়ই নতুন দক্ষতা শিখতে এবং নতুন ধারণা জানতে আগ্রহী থাকে।",
     "synonyms": [
       "keen",
       "enthusiastic"
@@ -217,6 +227,7 @@
     "bangla": "বিস্তারিত বর্ণনা করা",
     "definition": "To add more detail or information to something already said",
     "example": "Could you please _______ on the main points of your research proposal?",
+    "example_bn": "আপনি কি অনুগ্রহ করে আপনার গবেষণা প্রস্তাবের মূল দিকগুলো বিস্তারিত ব্যাখ্যা করবেন?",
     "synonyms": [
       "expand",
       "explain"
@@ -238,6 +249,7 @@
     "bangla": "অভিজ্ঞতালব্ধ",
     "definition": "Based on observation or experience rather than theory",
     "example": "Scientific theories must be supported by _______ evidence from experiments.",
+    "example_bn": "বৈজ্ঞানিক তত্ত্বগুলোকে অবশ্যই পরীক্ষা-নিরীক্ষা থেকে প্রাপ্ত অভিজ্ঞতালব্ধ প্রমাণ দ্বারা সমর্থিত হতে হবে।",
     "synonyms": [
       "experimental",
       "observed"
@@ -259,6 +271,7 @@
     "bangla": "কল্পনা করা",
     "definition": "To contemplate or conceive of something as a future possibility",
     "example": "The architect _______ a building that would blend perfectly with its surroundings.",
+    "example_bn": "স্থপতি এমন একটি ভবন কল্পনা করেছিলেন যা এর চারপাশের পরিবেশের সাথে পুরোপুরি মিশে যাবে।",
     "synonyms": [
       "imagine",
       "foresee"
@@ -280,6 +293,7 @@
     "bangla": "ন্যায্য, সমতাভিত্তিক",
     "definition": "Fair and impartial; treating people equally",
     "example": "An _______ distribution of resources is essential in a just society.",
+    "example_bn": "একটি ন্যায়ভিত্তিক সমাজে সম্পদের ন্যায্য বণ্টন অপরিহার্য।",
     "synonyms": [
       "fair",
       "just"
@@ -301,6 +315,7 @@
     "bangla": "বিবর্তিত হওয়া",
     "definition": "To develop gradually from a simple to a more complex form",
     "example": "Technology continues to _______ at a pace that challenges even large organizations.",
+    "example_bn": "প্রযুক্তি এমন দ্রুত গতিতে বিবর্তিত হচ্ছে যা বড় প্রতিষ্ঠানগুলোর জন্যও চ্যালেঞ্জ তৈরি করছে।",
     "synonyms": [
       "develop",
       "progress"
@@ -322,6 +337,7 @@
     "bangla": "আরো খারাপ করা",
     "definition": "To make a problem or bad situation worse",
     "example": "Drought conditions were _______ by the lack of investment in irrigation.",
+    "example_bn": "সেচব্যবস্থায় বিনিয়োগের অভাবে খরা পরিস্থিতি আরও খারাপ হয়েছে।",
     "synonyms": [
       "worsen",
       "aggravate"
@@ -343,6 +359,7 @@
     "bangla": "একচেটিয়া, সীমাবদ্ধ",
     "definition": "Restricted to a particular group; not shared",
     "example": "Access to quality healthcare should not be _______ to those who can afford it.",
+    "example_bn": "মানসম্মত স্বাস্থ্যসেবার সুযোগ কেবল সামর্থ্যবানদের মধ্যেই সীমাবদ্ধ থাকা উচিত নয়।",
     "synonyms": [
       "limited",
       "restricted"
@@ -364,6 +381,7 @@
     "bangla": "অব্যাহতিপ্রাপ্ত",
     "definition": "Free from an obligation or liability imposed on others",
     "example": "Charities are often _______ from paying certain government taxes.",
+    "example_bn": "দাতব্য সংস্থাগুলো প্রায়ই নির্দিষ্ট কিছু সরকারি কর দেওয়া থেকে অব্যাহতি পায়।",
     "synonyms": [
       "excused",
       "free"
@@ -385,6 +403,7 @@
     "bangla": "নিঃশেষ করা, ক্লান্ত করা",
     "definition": "To use up completely; to make someone very tired",
     "example": "We cannot continue to _______ natural resources at the current rate of consumption.",
+    "example_bn": "বর্তমান ভোগের হারে আমরা প্রাকৃতিক সম্পদ নিঃশেষ করা চালিয়ে যেতে পারি না।",
     "synonyms": [
       "deplete",
       "drain"
@@ -406,6 +425,7 @@
     "bangla": "সুস্পষ্ট, প্রকাশ্য",
     "definition": "Stated clearly and in detail, leaving no room for confusion",
     "example": "The contract includes _______ terms about what happens if either party fails to comply.",
+    "example_bn": "চুক্তিতে স্পষ্ট শর্তাবলি রয়েছে যে কোনো পক্ষ তা মানতে ব্যর্থ হলে কী ঘটবে।",
     "synonyms": [
       "clear",
       "direct"

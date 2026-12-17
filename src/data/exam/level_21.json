@@ -6,7 +6,8 @@
     "phonetic": "/ə.ˈkæʊn.(t)ən̩(t)/",
     "bangla": "হিসাবরক্ষক",
     "definition": "One who renders account; one accountable.",
-    "example": "In branch-level training, _______ helps explain operational procedures for practical understanding. where a similar notion is controller.",
+    "example": "Our _______ reviewed the annual tax records before filing.",
+    "example_bn": "আমাদের হিসাবরক্ষক জমা দেওয়ার আগে বার্ষিক করের নথি পর্যালোচনা করেছেন।",
     "synonyms": [
       "bookkeeper",
       "auditor"
@@ -24,7 +25,8 @@
     "phonetic": "/ə.ˈkaʊn.tɪŋ/",
     "bangla": "অ্যাকাউন্টিং",
     "definition": "To provide explanation.",
-    "example": "Before final approval, the audit team had to _______ to maintain financial accuracy during routine operations. to explain the idea of to provide explanation.",
+    "example": "The auditor is _______ for every expense in the ledger.",
+    "example_bn": "নিরীক্ষক খাতার প্রতিটি খরচের হিসাব মিলিয়ে ব্যাখ্যা দিচ্ছেন।",
     "synonyms": [
       "bookkeeping",
       "auditing"
@@ -42,7 +44,8 @@
     "phonetic": "/əˈkɹuː/",
     "bangla": "জমা",
     "definition": "Something that accrues; advantage accruing",
-    "example": "To reduce risk, officers must _______ before posting the final report in the branch office. with focus on something that accrues; advantage accruing.",
+    "example": "Interest will _______ monthly on this fixed savings account.",
+    "example_bn": "এই স্থায়ী সঞ্চয় হিসাবে প্রতি মাসে সুদ জমতে থাকবে।",
     "synonyms": [
       "accumulate",
       "gather"
@@ -63,7 +66,8 @@
     "phonetic": "/ˈæsɪt/",
     "bangla": "সম্পদ",
     "definition": "Something or someone of any value; any portion of one's property or effects so considered.",
-    "example": "In bank exam practice, _______ is treated as a core concept for candidates. with focus on something or someone of any value; any portion.",
+    "example": "Commercial real estate remains the firm's most valuable _______.",
+    "example_bn": "বাণিজ্যিক জমিজমা এখনো প্রতিষ্ঠানটির সবচেয়ে মূল্যবান সম্পদ।",
     "synonyms": [
       "property",
       "resource"
@@ -84,7 +88,8 @@
     "phonetic": "/ɔː.dɪt/",
     "bangla": "নিরীক্ষা",
     "definition": "A judicial examination.",
-    "example": "To reduce risk, officers must _______ before posting the final report in the branch office. with focus on a judicial examination.",
+    "example": "External examiners will _______ the branch accounts next week.",
+    "example_bn": "বাহ্যিক পরীক্ষকেরা আগামী সপ্তাহে শাখার হিসাব নিরীক্ষা করবেন।",
     "synonyms": [
       "inspect",
       "examine"
@@ -105,7 +110,8 @@
     "phonetic": "/bæŋk/",
     "bangla": "ব্যাংক",
     "definition": "An institution where one can place and borrow money and take care of financial affairs.",
-    "example": "To reduce risk, officers must _______ to maintain financial accuracy during routine operations. to explain the idea of an institution where one can place and borrow.",
+    "example": "Most local merchants _______ with the state commercial branch.",
+    "example_bn": "অধিকাংশ স্থানীয় ব্যবসায়ী রাষ্ট্রীয় বাণিজ্যিক শাখায় ব্যাংকিং করেন।",
     "synonyms": [
       "depository",
       "lender"
@@ -123,7 +129,8 @@
     "phonetic": "/ˈbæŋkˌnoʊt/",
     "bangla": "নোট",
     "definition": "A promissory note issued by a bank, payable at a given time to a specific beneficiary.",
-    "example": "In bank exam practice, _______ is treated as a core concept for candidates. with focus on a promissory note issued by a bank, payable.",
+    "example": "The cashier checked the _______ carefully for security threads.",
+    "example_bn": "ক্যাশিয়ার নিরাপত্তা সুতার জন্য নোটটি সাবধানে পরীক্ষা করলেন।",
     "synonyms": [
       "bill",
       "paper money"
@@ -143,7 +150,8 @@
     "phonetic": "/ˈbæləns/",
     "bangla": "ভারসাম্য",
     "definition": "A state in which opposing forces harmonise; equilibrium.",
-    "example": "The branch manager instructed staff to _______ while checking transaction history for the bank statement. as it is close to equilibrium.",
+    "example": "Tellers must _______ their cash drawers before closing time.",
+    "example_bn": "বন্ধ হওয়ার আগে টেলারদের তাদের নগদ ড্রয়ারের হিসাব মেলাতে হয়।",
     "synonyms": [
       "equilibrium",
       "stability"
@@ -164,7 +172,8 @@
     "phonetic": "/bɒnd/",
     "bangla": "বন্ধন",
     "definition": "Evidence of a long-term debt, by which the bond issuer (the borrower) is obliged to pay interest when due, and repay the principal at maturity, as specified on the face of the bond certificate. The rights of the holder are specified in the bond indenture, which contains the legal terms and conditions under which the bond was issued. Bonds are available in two forms: registered bonds, and bearer bonds.",
-    "example": "The branch manager instructed staff to _______ for stronger compliance control in daily banking practice. where a similar notion is enthralled.",
+    "example": "The company decided to _______ its senior cashiers against loss.",
+    "example_bn": "ক্ষতির ঝুঁকি এড়াতে কোম্পানি তার জ্যেষ্ঠ ক্যাশিয়ারদের জামানতবদ্ধ করল।",
     "synonyms": [
       "security",
       "certificate"
@@ -182,7 +191,8 @@
     "phonetic": "/ˈbroʊkərɪʤ/",
     "bangla": "দালালি",
     "definition": "A business, firm, or company whose business is to act as a broker (e.g., stockbroker).",
-    "example": "For professional banking knowledge, _______ is frequently tested in objective questions during assessments. to explain the idea of a business, firm, or company whose business is.",
+    "example": "She opened an online trading account with a licensed _______.",
+    "example_bn": "তিনি একটি অনুমোদিত ব্রোকারেজ প্রতিষ্ঠানে অনলাইন ট্রেডিং হিসাব খুলেছেন।",
     "synonyms": [
       "commission",
       "agency"
@@ -200,7 +210,8 @@
     "phonetic": "/ˈkæp.ɪ.təl/",
     "bangla": "মূলধন",
     "definition": "Already-produced durable goods available for use as a factor of production, such as steam shovels (equipment) and office buildings (structures).",
-    "example": "The compliance unit required a _______ for stable financial operations during loan evaluation. as it is close to caps.",
+    "example": "The bank approved a loan for major _______ improvements.",
+    "example_bn": "ব্যাংক বড় ধরনের মূলধনী উন্নয়নের জন্য ঋণ অনুমোদন করেছে।",
     "synonyms": [
       "funds",
       "wealth"
@@ -221,7 +232,8 @@
     "phonetic": "/kæʃ/",
     "bangla": "নগদ",
     "definition": "Money in the form of notes/bills and coins, as opposed to cheques/checks or electronic transactions.",
-    "example": "The branch manager instructed staff to _______ for stronger compliance control in daily banking practice. where a similar notion is cash in.",
+    "example": "You can _______ this paycheck at any partner bank branch.",
+    "example_bn": "আপনি যেকোনো অংশীদার ব্যাংক শাখায় এই বেতনের চেক নগদ করতে পারেন।",
     "synonyms": [
       "currency",
       "money"
@@ -241,7 +253,8 @@
     "phonetic": "/tʃɛk/",
     "bangla": "চেক",
     "definition": "A draft directing a bank to pay money to a named person or entity.",
-    "example": "In bank exam practice, _______ is frequently tested in objective questions during assessments. to explain the idea of a draft directing a bank to pay money.",
+    "example": "The supplier requested payment by crossed _______ instead of cash.",
+    "example_bn": "সরবরাহকারী নগদের বদলে ক্রসড চেকের মাধ্যমে অর্থ পরিশোধের অনুরোধ করলেন।",
     "synonyms": [
       "bank draft",
       "money order"
@@ -261,7 +274,8 @@
     "phonetic": "/ˈklɪrəns/",
     "bangla": "ছাড়পত্র",
     "definition": "The act of clearing or something (such as a space) cleared",
-    "example": "In branch-level training, _______ helps explain operational procedures for practical understanding. where a similar notion is headway.",
+    "example": "Outstation cheques usually require two days for bank _______.",
+    "example_bn": "বাইরের শহরের চেক নিষ্পত্তির জন্য সাধারণত দুই দিন সময় লাগে।",
     "synonyms": [
       "approval",
       "authorization"
@@ -282,7 +296,8 @@
     "phonetic": "/kəˈlætəɹəl/",
     "bangla": "জামানত",
     "definition": "A security or guarantee (usually an asset) pledged for the repayment of a loan if one cannot procure enough funds to repay.",
-    "example": "The compliance unit required a _______ for better regulatory alignment for portfolio management. where a similar notion is pledge.",
+    "example": "The borrower pledged gold ornaments as _______ security.",
+    "example_bn": "ঋণগ্রহীতা জামানত হিসেবে স্বর্ণালংকার বন্ধক রাখলেন।",
     "synonyms": [
       "security",
       "pledge"
@@ -300,7 +315,8 @@
     "phonetic": "/ˈkɹɛdɪt/",
     "bangla": "ক্রেডিট",
     "definition": "Reliance on the truth of something said or done; faith; trust.",
-    "example": "To reduce risk, officers must _______ before posting the final report in the branch office. with focus on reliance on the truth of something said or.",
+    "example": "The bank will _______ the refund directly to your account.",
+    "example_bn": "ব্যাংক ফেরত অর্থ সরাসরি আপনার হিসাবে জমা করে দেবে।",
     "synonyms": [
       "trust",
       "loan"
@@ -321,7 +337,8 @@
     "phonetic": "/ˈkʌɹ.ən.si/",
     "bangla": "মুদ্রা",
     "definition": "Money or other items used to facilitate transactions.",
-    "example": "In bank exam practice, _______ is frequently tested in objective questions during assessments. to explain the idea of money or other items used to facilitate transactions.",
+    "example": "Travelers can exchange foreign _______ at the airport counter.",
+    "example_bn": "ভ্রমণকারীরা বিমানবন্দরের কাউন্টারে বিদেশি মুদ্রা বিনিময় করতে পারেন।",
     "synonyms": [
       "money",
       "legal tender"
@@ -339,7 +356,8 @@
     "phonetic": "/ˈdɛb.ɪt/",
     "bangla": "ডেবিট",
     "definition": "In bookkeeping, an entry in the left hand column of an account.",
-    "example": "Before final approval, the audit team had to _______ before posting the final report in the branch office. with focus on in bookkeeping, an entry in the left hand.",
+    "example": "The system will automatically _______ your account for the fee.",
+    "example_bn": "সিস্টেমটি ফি বাবদ স্বয়ংক্রিয়ভাবে আপনার হিসাব থেকে টাকা কেটে নেবে।",
     "synonyms": [
       "charge",
       "deduction"
@@ -359,7 +377,8 @@
     "phonetic": "/dɪˈpɒzɪt/",
     "bangla": "আমানত",
     "definition": "Sediment or rock that is not native to its present location or is different from the surrounding material. Sometimes refers to ore or gems.",
-    "example": "During reconciliation, analysts were asked to _______ for stronger compliance control in daily banking practice. where a similar notion is repository.",
+    "example": "Please _______ the signed cheque at the front counter today.",
+    "example_bn": "অনুগ্রহ করে স্বাক্ষরিত চেকটি আজ সামনের কাউন্টারে জমা দিন।",
     "synonyms": [
       "store",
       "place"
@@ -380,7 +399,8 @@
     "phonetic": "/ˈdɪvɪdɛnd/",
     "bangla": "লভ্যাংশ",
     "definition": "A number or expression that is to be divided by another.",
-    "example": "In branch-level training, _______ plays an important role in decision-making in real scenarios. as it is close to related to dividend.",
+    "example": "Shareholders received a generous cash _______ this quarter.",
+    "example_bn": "শেয়ারহোল্ডাররা এই প্রান্তিকে বেশ ভালো নগদ লভ্যাংশ পেয়েছেন।",
     "synonyms": [
       "payout",
       "share"

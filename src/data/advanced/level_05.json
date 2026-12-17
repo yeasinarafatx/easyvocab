@@ -4,7 +4,8 @@
     "pos": "noun",
     "phonetic": "/expectation/",
     "bangla": "প্রত্যাশা",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "The film exceeded every _______ and won three major awards.",
+    "example_bn": "চলচ্চিত্রটি সবার প্রত্যাশা ছাড়িয়ে তিনটি বড় পুরস্কার জিতেছে।",
     "synonyms": [
       "anticipation",
       "hope"
@@ -19,7 +20,8 @@
     "pos": "noun",
     "phonetic": "/experimentation/",
     "bangla": "পরীক্ষা",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Scientific progress relies on careful _______ and observation.",
+    "example_bn": "বৈজ্ঞানিক অগ্রগতি সতর্ক পরীক্ষা-নিরীক্ষা ও পর্যবেক্ষণের ওপর নির্ভর করে।",
     "synonyms": [
       "testing",
       "trial"
@@ -31,7 +33,8 @@
     "pos": "noun",
     "phonetic": "/explicability/",
     "bangla": "ব্যাখ্যাযোগ্যতা",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Users trust AI tools more when decisions have clear _______.",
+    "example_bn": "সিদ্ধান্তের স্পষ্ট ব্যাখ্যাযোগ্যতা থাকলে ব্যবহারকারীরা এআই প্রযুক্তিতে বেশি আস্থা রাখেন।",
     "synonyms": [
       "clarity",
       "explainability"
@@ -46,7 +49,8 @@
     "pos": "noun",
     "phonetic": "/extrapolation/",
     "bangla": "প্রসারণমূলক অনুমান",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Long-term weather _______ becomes less reliable after ten days.",
+    "example_bn": "দশ দিন পর দীর্ঘমেয়াদি আবহাওয়ার প্রসারণমূলক অনুমান কম নির্ভরযোগ্য হয়ে পড়ে।",
     "synonyms": [
       "projection",
       "estimation"
@@ -58,7 +62,8 @@
     "pos": "noun",
     "phonetic": "/facilitation/",
     "bangla": "সহায়তা প্রদান",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Skilled _______ kept the community meeting focused and polite.",
+    "example_bn": "দক্ষ সহায়তা প্রদান কমিউনিটি সভাটিকে লক্ষ্যকেন্দ্রিক ও শালীন রেখেছিল।",
     "synonyms": [
       "assistance",
       "help"
@@ -73,7 +78,8 @@
     "pos": "noun",
     "phonetic": "/fidelity/",
     "bangla": "বিশ্বস্ততা",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "The recording captured the violin concert with remarkable _______.",
+    "example_bn": "রেকর্ডিংটি অসাধারণ নিখুঁততা ও বিশ্বস্ততার সঙ্গে বেহালা কনসার্টটি ধারণ করেছে।",
     "synonyms": [
       "loyalty",
       "accuracy"
@@ -88,7 +94,8 @@
     "pos": "noun",
     "phonetic": "/formalization/",
     "bangla": "আনুষ্ঠানিকীকরণ",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "The _______ of the agreement gave both partners legal security.",
+    "example_bn": "চুক্তিটির আনুষ্ঠানিকীকরণ উভয় অংশীদারকে আইনি নিরাপত্তা দিয়েছে।",
     "synonyms": [
       "standardization",
       "structuring"
@@ -102,7 +109,8 @@
     "pos": "noun",
     "phonetic": "/generalization/",
     "bangla": "সাধারণীকরণ",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Drawing a broad _______ from one sample can be misleading.",
+    "example_bn": "একটি মাত্র নমুনা থেকে ব্যাপক সাধারণীকরণ করা বিভ্রান্তিকর হতে পারে।",
     "synonyms": [
       "broadening",
       "simplification"
@@ -117,7 +125,8 @@
     "pos": "noun",
     "phonetic": "/globalization/",
     "bangla": "বিশ্বায়ন",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "_______ has connected small local makers to buyers worldwide.",
+    "example_bn": "বিশ্বায়ন ছোট স্থানীয় নির্মাতাদের সারা বিশ্বের ক্রেতাদের সঙ্গে যুক্ত করেছে।",
     "synonyms": [
       "worldwide spread",
       "internationalization"
@@ -132,7 +141,8 @@
     "pos": "noun",
     "phonetic": "/granularity/",
     "bangla": "কণিকা",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Hourly sales reports offer finer _______ than monthly totals.",
+    "example_bn": "মাসিক হিসাবের চেয়ে ঘণ্টাভিত্তিক বিক্রয় প্রতিবেদন আরও সূক্ষ্ম বিবরণ দেয়।",
     "synonyms": [
       "detail",
       "fineness"
@@ -147,7 +157,8 @@
     "pos": "noun",
     "phonetic": "/heterogeneity/",
     "bangla": "বিষমতা",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "The classroom's cultural _______ enriched every group discussion.",
+    "example_bn": "শ্রেণিকক্ষের সাংস্কৃতিক বৈচিত্র্য ও বিষমতা প্রতিটি দলীয় আলোচনাকে সমৃদ্ধ করেছে।",
     "synonyms": [
       "diversity",
       "variety"
@@ -162,7 +173,8 @@
     "pos": "noun",
     "phonetic": "/historicity/",
     "bangla": "ঐতিহাসিকতা",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Scholars debated the _______ of the ancient folk hero.",
+    "example_bn": "পণ্ডিতেরা প্রাচীন লোকনায়কটির ঐতিহাসিকতা নিয়ে বিতর্ক করেছেন।",
     "synonyms": [
       "authenticity",
       "historical fact"
@@ -177,7 +189,8 @@
     "pos": "noun",
     "phonetic": "/homogenization/",
     "bangla": "সমসত্ত্বকরণ",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Global retail chains can cause cultural _______ across cities.",
+    "example_bn": "বৈশ্বিক রিটেইল চেইনগুলো শহরজুড়ে সাংস্কৃতিক সমসত্ত্বকরণ ঘটাতে পারে।",
     "synonyms": [
       "uniformity",
       "blending"
@@ -192,7 +205,8 @@
     "pos": "noun",
     "phonetic": "/idealization/",
     "bangla": "আদর্শায়ন",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Excessive _______ of the past can hide real social progress.",
+    "example_bn": "অতীতের অতিরিক্ত আদর্শায়ন বাস্তব সামাজিক অগ্রগতিকে আড়াল করতে পারে।",
     "synonyms": [
       "romanticizing",
       "perfection"
@@ -207,7 +221,8 @@
     "pos": "noun",
     "phonetic": "/imprecision/",
     "bangla": "অসম্পূর্ণতা",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Slight _______ in measurements spoiled the chemistry experiment.",
+    "example_bn": "পরিমাপের সামান্য অসম্পূর্ণতা রসায়নের পরীক্ষাটিকে নষ্ট করে দিয়েছিল।",
     "synonyms": [
       "inaccuracy",
       "vagueness"
@@ -222,7 +237,8 @@
     "pos": "noun",
     "phonetic": "/incentivization/",
     "bangla": "উদ্দীপনা",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Tax rebates offered strong _______ for rooftop solar panels.",
+    "example_bn": "কর ছাড় ছাদে সৌর প্যানেল বসানোর জন্য জোরালো প্রণোদনা জুগিয়েছে।",
     "synonyms": [
       "motivation",
       "encouragement"
@@ -237,7 +253,8 @@
     "pos": "noun",
     "phonetic": "/inclusivity/",
     "bangla": "অন্তর্ভুক্তিমূলকতা",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Workplace _______ ensures every voice is heard and respected.",
+    "example_bn": "কর্মক্ষেত্রে অন্তর্ভুক্তিমূলকতা নিশ্চিত করে যে সবার মতামত শোনা ও সম্মান করা হয়।",
     "synonyms": [
       "openness",
       "inclusion"
@@ -252,7 +269,8 @@
     "pos": "noun",
     "phonetic": "/incrementalism/",
     "bangla": "বৃদ্ধিবাদ",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Policy _______ favors small, steady reforms over sudden change.",
+    "example_bn": "নীতিগত বৃদ্ধিবাদ হঠাৎ পরিবর্তনের বদলে ছোট ও ধারাবাহিক সংস্কারকে গুরুত্ব দেয়।",
     "synonyms": [
       "gradualism",
       "stepwise change"
@@ -267,7 +285,8 @@
     "pos": "noun",
     "phonetic": "/individualism/",
     "bangla": "ব্যক্তিত্ববাদ",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Strong _______ values personal freedom and self-reliance.",
+    "example_bn": "দৃঢ় ব্যক্তিত্ববাদ ব্যক্তিগত স্বাধীনতা ও আত্মনির্ভরতাকে মূল্য দেয়।",
     "synonyms": [
       "independence",
       "self-reliance"
@@ -282,7 +301,8 @@
     "pos": "noun",
     "phonetic": "/industrialization/",
     "bangla": "শিল্পায়ন",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Rapid _______ created factory jobs across the river valley.",
+    "example_bn": "দ্রুত শিল্পায়ন নদী উপত্যকাজুড়ে কারখানায় কর্মসংস্থান তৈরি করেছে।",
     "synonyms": [
       "modernization",
       "mechanization"

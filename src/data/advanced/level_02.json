@@ -4,7 +4,8 @@
     "pos": "noun",
     "phonetic": "/bifurcation/",
     "bangla": "দ্বিখণ্ডন",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "The river's _______ creates a fertile island in the middle.",
+    "example_bn": "নদীটির দ্বিখণ্ডন মাঝখানে একটি উর্বর দ্বীপ তৈরি করেছে।",
     "synonyms": [
       "splitting",
       "forking"
@@ -19,7 +20,8 @@
     "pos": "noun",
     "phonetic": "/causation/",
     "bangla": "কারণতা",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Researchers warned that correlation alone does not prove _______.",
+    "example_bn": "গবেষকেরা সতর্ক করেছেন যে কেবল পারস্পরিক সম্পর্কই কারণতা প্রমাণ করে না।",
     "synonyms": [
       "cause",
       "origin"
@@ -34,7 +36,8 @@
     "pos": "noun",
     "phonetic": "/centralization/",
     "bangla": "কেন্দ্রীকরণ",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Excessive _______ of power can slow down local decisions.",
+    "example_bn": "ক্ষমতার অতিরিক্ত কেন্দ্রীকরণ স্থানীয় সিদ্ধান্ত গ্রহণকে ধীর করে দিতে পারে।",
     "synonyms": [
       "consolidation",
       "concentration"
@@ -49,7 +52,8 @@
     "pos": "noun",
     "phonetic": "/circumvention/",
     "bangla": "বিভ্রান্তি",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Strict audits prevent the _______ of safety regulations.",
+    "example_bn": "কঠোর নিরীক্ষা নিরাপত্তা বিধিমালা এড়িয়ে যাওয়া প্রতিরোধ করে।",
     "synonyms": [
       "evasion",
       "avoidance"
@@ -64,7 +68,8 @@
     "pos": "noun",
     "phonetic": "/classification/",
     "bangla": "শ্রেণিবিন্যাস",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Accurate _______ of species helps scientists track biodiversity.",
+    "example_bn": "প্রজাতির সঠিক শ্রেণিবিন্যাস বিজ্ঞানীদের জীববৈচিত্র্য পর্যবেক্ষণে সাহায্য করে।",
     "synonyms": [
       "grouping",
       "sorting"
@@ -76,7 +81,8 @@
     "pos": "noun",
     "phonetic": "/codification/",
     "bangla": "সংহতকরণ",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "The _______ of traffic rules made enforcement much clearer.",
+    "example_bn": "ট্রাফিক নিয়মের বিধিবদ্ধ সংহতকরণ আইন প্রয়োগকে আরও স্পষ্ট করেছে।",
     "synonyms": [
       "systematization",
       "organization"
@@ -88,7 +94,8 @@
     "pos": "noun",
     "phonetic": "/commodification/",
     "bangla": "পণ্যকরণ",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Critics worry about the _______ of basic public services.",
+    "example_bn": "সমালোচকেরা মৌলিক জনসেবার পণ্যকরণ নিয়ে উদ্বেগ প্রকাশ করেন।",
     "synonyms": [
       "commercialization",
       "monetization"
@@ -100,7 +107,8 @@
     "pos": "noun",
     "phonetic": "/compartmentalization/",
     "bangla": "বিভাগীয়করণ",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Strict _______ kept sensitive project details within each team.",
+    "example_bn": "কঠোর বিভাগীয়করণ সংবেদনশীল প্রকল্পের তথ্য প্রতিটি দলের ভেতরেই সীমাবদ্ধ রেখেছিল।",
     "synonyms": [
       "separation",
       "division"
@@ -115,7 +123,8 @@
     "pos": "noun",
     "phonetic": "/competency/",
     "bangla": "যোগ্যতা",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "The exam tests practical _______ rather than rote memory.",
+    "example_bn": "পরীক্ষাটি মুখস্থবিদ্যার বদলে ব্যবহারিক যোগ্যতা যাচাই করে।",
     "synonyms": [
       "skill",
       "ability"
@@ -130,7 +139,8 @@
     "pos": "noun",
     "phonetic": "/computation/",
     "bangla": "গণনা",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Modern laptops perform complex _______ in a fraction of a second.",
+    "example_bn": "আধুনিক ল্যাপটপ এক সেকেন্ডের ভগ্নাংশেই জটিল গণনা সম্পন্ন করে।",
     "synonyms": [
       "calculation",
       "counting"
@@ -142,7 +152,8 @@
     "pos": "noun",
     "phonetic": "/conceptualization/",
     "bangla": "ধারণা",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Careful _______ of the problem is the first step in design.",
+    "example_bn": "সমস্যাটির যত্নশীল ধারণা গঠন নকশা তৈরির প্রথম ধাপ।",
     "synonyms": [
       "ideation",
       "formulation"
@@ -154,7 +165,8 @@
     "pos": "noun",
     "phonetic": "/condensation/",
     "bangla": "ঘনীভবন",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Warm indoor air left _______ on the cold windowpane.",
+    "example_bn": "ঘরের উষ্ণ বাতাস ঠান্ডা জানালার কাচে জলীয় বাষ্পের ঘনীভবন তৈরি করেছে।",
     "synonyms": [
       "compression",
       "thickening"
@@ -169,7 +181,8 @@
     "pos": "noun",
     "phonetic": "/conditionality/",
     "bangla": "শর্ত",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "The loan's _______ required strict budget reforms.",
+    "example_bn": "ঋণের শর্তাবলিতে কঠোর বাজেট সংস্কারের প্রয়োজন ছিল।",
     "synonyms": [
       "dependence",
       "qualification"
@@ -181,7 +194,8 @@
     "pos": "noun",
     "phonetic": "/confidentiality/",
     "bangla": "গোপনীয়তা",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Doctors must protect patient _______ at all times.",
+    "example_bn": "চিকিৎসকদের সর্বদা রোগীর গোপনীয়তা রক্ষা করতে হয়।",
     "synonyms": [
       "privacy",
       "secrecy"
@@ -196,7 +210,8 @@
     "pos": "noun",
     "phonetic": "/connotation/",
     "bangla": "অর্থ",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "The word 'frugal' has a more positive _______ than 'cheap'.",
+    "example_bn": "'মিতব্যয়ী' শব্দটির ব্যঞ্জনা 'কৃপণ' শব্দের চেয়ে বেশি ইতিবাচক।",
     "synonyms": [
       "implication",
       "nuance"
@@ -210,7 +225,8 @@
     "pos": "noun",
     "phonetic": "/constitutionality/",
     "bangla": "সাংবিধানিকতা",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "The Supreme Court reviewed the _______ of the new tax law.",
+    "example_bn": "সুপ্রিম কোর্ট নতুন কর আইনের সাংবিধানিকতা পর্যালোচনা করেছে।",
     "synonyms": [
       "legality",
       "lawfulness"
@@ -225,7 +241,8 @@
     "pos": "noun",
     "phonetic": "/constructivism/",
     "bangla": "গঠনবাদ",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Educational _______ encourages students to learn through experience.",
+    "example_bn": "শিক্ষাক্ষেত্রে গঠনবাদ শিক্ষার্থীদের অভিজ্ঞতার মাধ্যমে শিখতে উৎসাহিত করে।",
     "synonyms": [
       "constructionism"
     ],
@@ -236,7 +253,8 @@
     "pos": "noun",
     "phonetic": "/contextualization/",
     "bangla": "প্রাসঙ্গিকীকরণ",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Historical _______ helps readers understand old speeches accurately.",
+    "example_bn": "ঐতিহাসিক প্রাসঙ্গিকীকরণ পাঠকদের পুরোনো ভাষণ সঠিকভাবে বুঝতে সাহায্য করে।",
     "synonyms": [
       "framing",
       "placement"
@@ -250,7 +268,8 @@
     "pos": "noun",
     "phonetic": "/contingency/",
     "bangla": "আকস্মিকতা",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Every event planner keeps a _______ fund for sudden rain.",
+    "example_bn": "প্রতিটি অনুষ্ঠান আয়োজক হঠাৎ বৃষ্টির মতো আকস্মিকতার জন্য জরুরি তহবিল রাখেন।",
     "synonyms": [
       "possibility",
       "backup plan"
@@ -264,7 +283,8 @@
     "pos": "noun",
     "phonetic": "/conventionality/",
     "bangla": "প্রচলিততা",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Her bold painting style broke away from artistic _______.",
+    "example_bn": "তাঁর সাহসী চিত্রশৈলী শিল্পের প্রচলিত ধারা ভেঙে দিয়েছে।",
     "synonyms": [
       "conformity",
       "tradition"

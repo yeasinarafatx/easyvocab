@@ -4,7 +4,8 @@
     "pos": "noun",
     "phonetic": "/urbanization/",
     "bangla": "নগরায়ন",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Rapid _______ increased demand for parks and metro lines.",
+    "example_bn": "দ্রুত নগরায়ন পার্ক ও মেট্রো লাইনের চাহিদা বাড়িয়ে দিয়েছে।",
     "synonyms": [
       "city growth",
       "urban spread"
@@ -16,7 +17,8 @@
     "pos": "noun",
     "phonetic": "/regionalization/",
     "bangla": "আঞ্চলিককরণ",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Healthcare _______ brought specialist clinics closer to towns.",
+    "example_bn": "স্বাস্থ্যসেবার আঞ্চলিককরণ বিশেষজ্ঞ ক্লিনিকগুলোকে শহরের আরও কাছাকাছি এনেছে।",
     "synonyms": [
       "localization",
       "regional grouping"
@@ -30,7 +32,8 @@
     "pos": "noun",
     "phonetic": "/internationalization/",
     "bangla": "আন্তর্জাতিকীকরণ",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "The university's _______ attracted scholars from forty nations.",
+    "example_bn": "বিশ্ববিদ্যালয়টির আন্তর্জাতিকীকরণ চল্লিশটি দেশের গবেষকদের আকৃষ্ট করেছে।",
     "synonyms": [
       "globalization",
       "global expansion"
@@ -45,7 +48,8 @@
     "pos": "noun",
     "phonetic": "/automation/",
     "bangla": "অটোমেশন",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Warehouse _______ sped up sorting while reducing heavy lifting.",
+    "example_bn": "গুদামের অটোমেশন ভারী কাজ কমিয়ে বাছাই প্রক্রিয়াকে দ্রুততর করেছে।",
     "synonyms": [
       "mechanization",
       "self-operation"
@@ -59,7 +63,8 @@
     "pos": "noun",
     "phonetic": "/mechanization/",
     "bangla": "যান্ত্রিকীকরণ",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Farm _______ allowed fewer workers to harvest larger fields.",
+    "example_bn": "কৃষির যান্ত্রিকীকরণ কম শ্রমিক দিয়েই বড় মাঠের ফসল কাটার সুযোগ দিয়েছে।",
     "synonyms": [
       "automation",
       "machine use"
@@ -73,7 +78,8 @@
     "pos": "noun",
     "phonetic": "/mitigation/",
     "bangla": "প্রশমন",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Planting mangroves aids flood _______ along coastal villages.",
+    "example_bn": "ম্যানগ্রোভ রোপণ উপকূলীয় গ্রামগুলোতে বন্যার ক্ষতি প্রশমনে সাহায্য করে।",
     "synonyms": [
       "reduction",
       "relief"
@@ -88,7 +94,8 @@
     "pos": "noun",
     "phonetic": "/intensification/",
     "bangla": "তীব্রতা",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "The storm's sudden _______ forced boats back to harbor.",
+    "example_bn": "ঝড়টির হঠাৎ তীব্রতা বৃদ্ধি নৌকাগুলোকে বন্দরে ফিরে আসতে বাধ্য করেছে।",
     "synonyms": [
       "strengthening",
       "escalation"
@@ -103,7 +110,8 @@
     "pos": "noun",
     "phonetic": "/elucidation/",
     "bangla": "ব্যাখ্যা",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "The professor's _______ made the dense theorem easy to grasp.",
+    "example_bn": "অধ্যাপকের প্রাঞ্জল ব্যাখ্যা জটিল উপপাদ্যটিকে সহজে বোধগম্য করে তুলেছিল।",
     "synonyms": [
       "explanation",
       "clarification"
@@ -118,7 +126,8 @@
     "pos": "noun",
     "phonetic": "/corroboration/",
     "bangla": "অনুমোদন",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Witness accounts offered strong _______ of the camera footage.",
+    "example_bn": "সাক্ষীদের বিবরণ ক্যামেরার ফুটেজের জোরালো সমর্থন ও প্রমাণ জুগিয়েছে।",
     "synonyms": [
       "confirmation",
       "support"
@@ -133,7 +142,8 @@
     "pos": "noun",
     "phonetic": "/substantiation/",
     "bangla": "প্রমাণ",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Every bold claim in the article needs factual _______.",
+    "example_bn": "নিবন্ধের প্রতিটি বড় দাবির জন্য তথ্যভিত্তিক প্রমাণ প্রয়োজন।",
     "synonyms": [
       "proof",
       "verification"
@@ -148,7 +158,8 @@
     "pos": "adjective",
     "phonetic": "/heuristic/",
     "bangla": "হিউরিস্টিক",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Chess players use _______ shortcuts to judge moves quickly.",
+    "example_bn": "দাবাড়ুরা দ্রুত চাল বিচার করতে হিউরিস্টিক বা অভিজ্ঞতাভিত্তিক কৌশল ব্যবহার করেন।",
     "synonyms": [
       "exploratory",
       "trial-based"
@@ -163,7 +174,8 @@
     "pos": "noun",
     "phonetic": "/epigenetics/",
     "bangla": "এপিজেনেটিক্স",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "_______ studies how environment switches genes on or off.",
+    "example_bn": "এপিজেনেটিক্স গবেষণা করে পরিবেশ কীভাবে জিনকে সক্রিয় বা নিষ্ক্রিয় করে।",
     "synonyms": [
       "gene regulation"
     ],
@@ -174,7 +186,8 @@
     "pos": "noun",
     "phonetic": "/metacognition/",
     "bangla": "মেটাকগনিশন",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "_______ helps students notice which study habits work best.",
+    "example_bn": "মেটাকগনিশন শিক্ষার্থীদের বুঝতে সাহায্য করে কোন পড়াশোনার অভ্যাস সবচেয়ে কার্যকর।",
     "synonyms": [
       "self-awareness",
       "self-reflection"
@@ -186,7 +199,8 @@
     "pos": "noun",
     "phonetic": "/abandonment/",
     "bangla": "পরিত্যাগ",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "The project's sudden _______ left the building half-finished.",
+    "example_bn": "প্রকল্পটির হঠাৎ পরিত্যাগে ভবনটি অর্ধসমাপ্ত অবস্থায় পড়ে রইল।",
     "synonyms": [
       "desertion",
       "neglect"
@@ -201,7 +215,8 @@
     "pos": "noun",
     "phonetic": "/computability/",
     "bangla": "গণনাযোগ্যতা",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Computer scientists study the _______ of complex math problems.",
+    "example_bn": "কম্পিউটার বিজ্ঞানীরা জটিল গাণিতিক সমস্যার গণনাযোগ্যতা নিয়ে গবেষণা করেন।",
     "synonyms": [
       "calculability",
       "solvability"
@@ -215,7 +230,8 @@
     "pos": "noun",
     "phonetic": "/heteroscedasticity/",
     "bangla": "heteroscedasticity",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Statisticians check for _______ when error spread varies widely.",
+    "example_bn": "ত্রুটির বিস্তৃতি ব্যাপকভাবে পরিবর্তিত হলে পরিসংখ্যানবিদেরা হেটেরোস্কেডাস্টিসিটি যাচাই করেন।",
     "synonyms": [
       "uneven variance"
     ],
@@ -228,7 +244,8 @@
     "pos": "noun",
     "phonetic": "/multimodality/",
     "bangla": "মাল্টিমোডালিটি",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "_______ lets the AI assistant read text, images, and audio.",
+    "example_bn": "মাল্টিমোডালিটি এআই সহায়ককে লেখা, ছবি ও অডিও একসঙ্গে বোঝার সক্ষমতা দেয়।",
     "synonyms": [
       "multi-format use",
       "mixed media"
@@ -240,7 +257,8 @@
     "pos": "noun",
     "phonetic": "/contextuality/",
     "bangla": "প্রাসঙ্গিকতা",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Translators respect _______ so idioms keep their true sense.",
+    "example_bn": "অনুবাদকেরা প্রাসঙ্গিকতা মেনে চলেন যেন বাগধারাগুলোর আসল অর্থ অক্ষুণ্ণ থাকে।",
     "synonyms": [
       "context dependence",
       "situational nature"
@@ -254,7 +272,8 @@
     "pos": "noun",
     "phonetic": "/computationality/",
     "bangla": "গণনাযোগ্যতা",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "The paper explores the _______ of biological neural networks.",
+    "example_bn": "গবেষণাপত্রটি জৈবিক নিউরাল নেটওয়ার্কের গণনাযোগ্যতা বিশ্লেষণ করে।",
     "synonyms": [
       "calculability",
       "processing nature"
@@ -266,7 +285,8 @@
     "pos": "noun",
     "phonetic": "/methodicality/",
     "bangla": "পদ্ধতিগততা",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Her calm _______ ensured every lab sample was labeled right.",
+    "example_bn": "তাঁর শান্ত পদ্ধতিগততা প্রতিটি ল্যাব নমুনার সঠিক লেবেলিং নিশ্চিত করেছে।",
     "synonyms": [
       "orderliness",
       "precision"

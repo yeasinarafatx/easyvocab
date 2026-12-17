@@ -1,22 +1,202 @@
 [
-  {"word":"impact","pos":"noun/verb","phonetic":"/ˈɪmpækt/","bangla":"প্রভাব","example":"Social media has a strong impact on youth.","synonyms":["effect","influence"],"antonyms":[]},
-  {"word":"implement","pos":"verb","phonetic":"/ˈɪmplɪment/","bangla":"বাস্তবায়ন করা","example":"Schools implement new teaching methods.","synonyms":["apply","carry out"],"antonyms":["cancel","halt"]},
-  {"word":"imply","pos":"verb","phonetic":"/ɪmˈplaɪ/","bangla":"ইঙ্গিত করা","example":"The chart implies a steady increase.","synonyms":["suggest","hint"],"antonyms":["state"]},
-  {"word":"impose","pos":"verb","phonetic":"/ɪmˈpəʊz/","bangla":"আরোপ করা","example":"The government imposed strict rules.","synonyms":["enforce","force"],"antonyms":["remove","lift"]},
-  {"word":"improve","pos":"verb","phonetic":"/ɪmˈpruːv/","bangla":"উন্নত করা","example":"Practice can improve speaking fluency.","synonyms":["enhance","better"],"antonyms":["worsen","harm"]},
-  {"word":"include","pos":"verb","phonetic":"/ɪnˈkluːd/","bangla":"অন্তর্ভুক্ত করা","example":"Your answer should include examples.","synonyms":["contain","add"],"antonyms":["exclude","omit"]},
-  {"word":"income","pos":"noun","phonetic":"/ˈɪnkʌm/","bangla":"আয়","example":"Family income affects education quality.","synonyms":["earnings","pay"],"antonyms":["expense","spending"]},
-  {"word":"increase","pos":"verb/noun","phonetic":"/ɪnˈkriːs/","bangla":"বৃদ্ধি","example":"Prices increase during fuel shortages.","synonyms":["rise","grow"],"antonyms":["decrease","drop"]},
-  {"word":"index","pos":"noun","phonetic":"/ˈɪndeks/","bangla":"সূচক","example":"The index shows market performance.","synonyms":["indicator","list"],"antonyms":[]},
-  {"word":"indicate","pos":"verb","phonetic":"/ˈɪndɪkeɪt/","bangla":"নির্দেশ করা","example":"The results indicate a positive trend.","synonyms":["show","point out"],"antonyms":["hide","conceal"]},
-  {"word":"individual","pos":"noun/adjective","phonetic":"/ˌɪndɪˈvɪdʒuəl/","bangla":"ব্যক্তিগত","example":"Each individual has unique skills.","synonyms":["personal","single"],"antonyms":["group","collective"]},
-  {"word":"inevitable","pos":"adjective","phonetic":"/ɪnˈevɪtəbəl/","bangla":"অপরিহার্য","example":"Some changes are inevitable over time.","synonyms":["unavoidable","certain"],"antonyms":["avoidable","uncertain"]},
-  {"word":"influence","pos":"noun/verb","phonetic":"/ˈɪnfluəns/","bangla":"প্রভাব","example":"Parents influence children's behavior.","synonyms":["effect","affect"],"antonyms":[]},
-  {"word":"inhibit","pos":"verb","phonetic":"/ɪnˈhɪbɪt/","bangla":"বাধা দেওয়া","example":"Stress can inhibit learning ability.","synonyms":["hinder","restrain"],"antonyms":["encourage","help"]},
-  {"word":"initial","pos":"adjective","phonetic":"/ɪˈnɪʃəl/","bangla":"প্রাথমিক","example":"The initial results were surprising.","synonyms":["first","early"],"antonyms":["final","last"]},
-  {"word":"innovation","pos":"noun","phonetic":"/ˌɪnəˈveɪʃən/","bangla":"উদ্ভাবন","example":"Innovation drives economic growth.","synonyms":["invention","new idea"],"antonyms":["tradition"]},
-  {"word":"input","pos":"noun","phonetic":"/ˈɪnpʊt/","bangla":"ইনপুট","example":"Teacher input is valuable in class.","synonyms":["contribution","feedback"],"antonyms":["output"]},
-  {"word":"insight","pos":"noun","phonetic":"/ˈɪnsaɪt/","bangla":"অন্তর্দৃষ্টি","example":"The survey gives insight into student habits.","synonyms":["understanding","vision"],"antonyms":["ignorance"]},
-  {"word":"instance","pos":"noun","phonetic":"/ˈɪnstəns/","bangla":"উদাহরণ","example":"For instance, public transport reduces traffic.","synonyms":["example","case"],"antonyms":[]},
-  {"word":"integrate","pos":"verb","phonetic":"/ˈɪntɪɡreɪt/","bangla":"একীভূত করা","example":"Schools integrate technology into lessons.","synonyms":["combine","merge"],"antonyms":["separate","divide"]}
+  {
+    "word": "impact",
+    "pos": "noun/verb",
+    "phonetic": "/ˈɪmpækt/",
+    "bangla": "প্রভাব",
+    "example": "Social media has a strong impact on youth.",
+    "example_bn": "সামাজিক যোগাযোগমাধ্যম তরুণদের ওপর গভীর প্রভাব ফেলে।",
+    "synonyms": ["effect", "influence"],
+    "antonyms": []
+  },
+  {
+    "word": "implement",
+    "pos": "verb",
+    "phonetic": "/ˈɪmplɪment/",
+    "bangla": "বাস্তবায়ন করা",
+    "example": "Schools implement new teaching methods.",
+    "example_bn": "বিদ্যালয়গুলো নতুন শিক্ষাদান পদ্ধতি বাস্তবায়ন করে।",
+    "synonyms": ["apply", "carry out"],
+    "antonyms": ["cancel", "halt"]
+  },
+  {
+    "word": "imply",
+    "pos": "verb",
+    "phonetic": "/ɪmˈplaɪ/",
+    "bangla": "ইঙ্গিত করা",
+    "example": "The chart implies a steady increase.",
+    "example_bn": "চার্টটি একটি ধারাবাহিক বৃদ্ধির ইঙ্গিত দেয়।",
+    "synonyms": ["suggest", "hint"],
+    "antonyms": ["state"]
+  },
+  {
+    "word": "impose",
+    "pos": "verb",
+    "phonetic": "/ɪmˈpəʊz/",
+    "bangla": "আরোপ করা",
+    "example": "The government imposed strict rules.",
+    "example_bn": "সরকার কঠোর নিয়ম আরোপ করেছে।",
+    "synonyms": ["enforce", "force"],
+    "antonyms": ["remove", "lift"]
+  },
+  {
+    "word": "improve",
+    "pos": "verb",
+    "phonetic": "/ɪmˈpruːv/",
+    "bangla": "উন্নত করা",
+    "example": "Practice can improve speaking fluency.",
+    "example_bn": "অনুশীলন কথা বলার সাবলীলতা উন্নত করতে পারে।",
+    "synonyms": ["enhance", "better"],
+    "antonyms": ["worsen", "harm"]
+  },
+  {
+    "word": "include",
+    "pos": "verb",
+    "phonetic": "/ɪnˈkluːd/",
+    "bangla": "অন্তর্ভুক্ত করা",
+    "example": "Your answer should include examples.",
+    "example_bn": "আপনার উত্তরে উদাহরণ অন্তর্ভুক্ত করা উচিত।",
+    "synonyms": ["contain", "add"],
+    "antonyms": ["exclude", "omit"]
+  },
+  {
+    "word": "income",
+    "pos": "noun",
+    "phonetic": "/ˈɪnkʌm/",
+    "bangla": "আয়",
+    "example": "Family income affects education quality.",
+    "example_bn": "পারিবারিক আয় শিক্ষার মানকে প্রভাবিত করে।",
+    "synonyms": ["earnings", "pay"],
+    "antonyms": ["expense", "spending"]
+  },
+  {
+    "word": "increase",
+    "pos": "verb/noun",
+    "phonetic": "/ɪnˈkriːs/",
+    "bangla": "বৃদ্ধি",
+    "example": "Prices increase during fuel shortages.",
+    "example_bn": "জ্বালানি সংকটের সময় দাম বৃদ্ধি পায়।",
+    "synonyms": ["rise", "grow"],
+    "antonyms": ["decrease", "drop"]
+  },
+  {
+    "word": "index",
+    "pos": "noun",
+    "phonetic": "/ˈɪndeks/",
+    "bangla": "সূচক",
+    "example": "The index shows market performance.",
+    "example_bn": "সূচকটি বাজারের কর্মক্ষমতা প্রদর্শন করে।",
+    "synonyms": ["indicator", "list"],
+    "antonyms": []
+  },
+  {
+    "word": "indicate",
+    "pos": "verb",
+    "phonetic": "/ˈɪndɪkeɪt/",
+    "bangla": "নির্দেশ করা",
+    "example": "The results indicate a positive trend.",
+    "example_bn": "ফলাফলগুলো একটি ইতিবাচক প্রবণতা নির্দেশ করে।",
+    "synonyms": ["show", "point out"],
+    "antonyms": ["hide", "conceal"]
+  },
+  {
+    "word": "individual",
+    "pos": "noun/adjective",
+    "phonetic": "/ˌɪndɪˈvɪdʒuəl/",
+    "bangla": "ব্যক্তিগত",
+    "example": "Each individual has unique skills.",
+    "example_bn": "প্রতিটি ব্যক্তিরই অনন্য দক্ষতা রয়েছে।",
+    "synonyms": ["personal", "single"],
+    "antonyms": ["group", "collective"]
+  },
+  {
+    "word": "inevitable",
+    "pos": "adjective",
+    "phonetic": "/ɪnˈevɪtəbəl/",
+    "bangla": "অপরিহার্য",
+    "example": "Some changes are inevitable over time.",
+    "example_bn": "সময়ের সাথে সাথে কিছু পরিবর্তন অনিবার্য।",
+    "synonyms": ["unavoidable", "certain"],
+    "antonyms": ["avoidable", "uncertain"]
+  },
+  {
+    "word": "influence",
+    "pos": "noun/verb",
+    "phonetic": "/ˈɪnfluəns/",
+    "bangla": "প্রভাব",
+    "example": "Parents influence children's behavior.",
+    "example_bn": "বাবা-মা শিশুদের আচরণকে প্রভাবিত করেন।",
+    "synonyms": ["effect", "affect"],
+    "antonyms": []
+  },
+  {
+    "word": "inhibit",
+    "pos": "verb",
+    "phonetic": "/ɪnˈhɪbɪt/",
+    "bangla": "বাধা দেওয়া",
+    "example": "Stress can inhibit learning ability.",
+    "example_bn": "মানসিক চাপ শেখার ক্ষমতায় বাধা দিতে পারে।",
+    "synonyms": ["hinder", "restrain"],
+    "antonyms": ["encourage", "help"]
+  },
+  {
+    "word": "initial",
+    "pos": "adjective",
+    "phonetic": "/ɪˈnɪʃəl/",
+    "bangla": "প্রাথমিক",
+    "example": "The initial results were surprising.",
+    "example_bn": "প্রাথমিক ফলাফলগুলো ছিল বিস্ময়কর।",
+    "synonyms": ["first", "early"],
+    "antonyms": ["final", "last"]
+  },
+  {
+    "word": "innovation",
+    "pos": "noun",
+    "phonetic": "/ˌɪnəˈveɪʃən/",
+    "bangla": "উদ্ভাবন",
+    "example": "Innovation drives economic growth.",
+    "example_bn": "উদ্ভাবন অর্থনৈতিক প্রবৃদ্ধিকে এগিয়ে নেয়।",
+    "synonyms": ["invention", "new idea"],
+    "antonyms": ["tradition"]
+  },
+  {
+    "word": "input",
+    "pos": "noun",
+    "phonetic": "/ˈɪnpʊt/",
+    "bangla": "ইনপুট",
+    "example": "Teacher input is valuable in class.",
+    "example_bn": "ক্লাসে শিক্ষকের মতামত ও অবদান খুবই মূল্যবান।",
+    "synonyms": ["contribution", "feedback"],
+    "antonyms": ["output"]
+  },
+  {
+    "word": "insight",
+    "pos": "noun",
+    "phonetic": "/ˈɪnsaɪt/",
+    "bangla": "অন্তর্দৃষ্টি",
+    "example": "The survey gives insight into student habits.",
+    "example_bn": "জরিপটি শিক্ষার্থীদের অভ্যাস সম্পর্কে গভীর অন্তর্দৃষ্টি দেয়।",
+    "synonyms": ["understanding", "vision"],
+    "antonyms": ["ignorance"]
+  },
+  {
+    "word": "instance",
+    "pos": "noun",
+    "phonetic": "/ˈɪnstəns/",
+    "bangla": "উদাহরণ",
+    "example": "For instance, public transport reduces traffic.",
+    "example_bn": "উদাহরণস্বরূপ, গণপরিবহন যানজট কমায়।",
+    "synonyms": ["example", "case"],
+    "antonyms": []
+  },
+  {
+    "word": "integrate",
+    "pos": "verb",
+    "phonetic": "/ˈɪntɪɡreɪt/",
+    "bangla": "একীভূত করা",
+    "example": "Schools integrate technology into lessons.",
+    "example_bn": "বিদ্যালয়গুলো পাঠদানে প্রযুক্তি একীভূত করে।",
+    "synonyms": ["combine", "merge"],
+    "antonyms": ["separate", "divide"]
+  }
 ]

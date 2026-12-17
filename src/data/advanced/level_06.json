@@ -4,7 +4,8 @@
     "pos": "noun",
     "phonetic": "/inevitability/",
     "bangla": "অনিবার্যতা",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "The committee accepted the _______ of digital textbooks.",
+    "example_bn": "কমিটি ডিজিটাল পাঠ্যবইয়ের অনিবার্যতা মেনে নিয়েছে।",
     "synonyms": [
       "certainty",
       "fate"
@@ -19,7 +20,8 @@
     "pos": "noun",
     "phonetic": "/institutionalization/",
     "bangla": "প্রাতিষ্ঠানিকীকরণ",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "The _______ of yearly audits improved public trust.",
+    "example_bn": "বার্ষিক নিরীক্ষার প্রাতিষ্ঠানিকীকরণ জনসাধারণের আস্থা বাড়িয়েছে।",
     "synonyms": [
       "establishment",
       "formalization"
@@ -31,7 +33,8 @@
     "pos": "noun",
     "phonetic": "/instrumentation/",
     "bangla": "যন্ত্র",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Modern aircraft rely on precise _______ for night landings.",
+    "example_bn": "আধুনিক বিমানগুলো রাতের অবতরণের জন্য নির্ভুল যন্ত্রপাতির ওপর নির্ভর করে।",
     "synonyms": [
       "equipment",
       "tools"
@@ -43,7 +46,8 @@
     "pos": "noun",
     "phonetic": "/integration/",
     "bangla": "ইন্টিগ্রেশন",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Smooth _______ of the two apps saved staff hours each week.",
+    "example_bn": "দুটি অ্যাপের সহজ ইন্টিগ্রেশন কর্মীদের প্রতি সপ্তাহে অনেক ঘণ্টা বাঁচিয়েছে।",
     "synonyms": [
       "unification",
       "combining"
@@ -58,7 +62,8 @@
     "pos": "noun",
     "phonetic": "/interdependence/",
     "bangla": "পারস্পরিক নির্ভরতা",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Global supply chains reveal the _______ of national economies.",
+    "example_bn": "বৈশ্বিক সরবরাহ শৃঙ্খল বিভিন্ন দেশের অর্থনীতির পারস্পরিক নির্ভরতা প্রকাশ করে।",
     "synonyms": [
       "mutual reliance",
       "connectedness"
@@ -73,7 +78,8 @@
     "pos": "noun",
     "phonetic": "/interdisciplinarity/",
     "bangla": "আন্তঃশৃঙ্খলা",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Climate research thrives on _______ across science and policy.",
+    "example_bn": "জলবায়ু গবেষণা বিজ্ঞান ও নীতির মধ্যকার আন্তঃশৃঙ্খলা সমন্বয়ে সমৃদ্ধ হয়।",
     "synonyms": [
       "cross-study",
       "field blending"
@@ -87,7 +93,8 @@
     "pos": "noun",
     "phonetic": "/intermediation/",
     "bangla": "মধ্যস্থতা",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Financial _______ links savers with businesses needing loans.",
+    "example_bn": "আর্থিক মধ্যস্থতা সঞ্চয়কারীদের ঋণপ্রত্যাশী ব্যবসাগুলোর সঙ্গে যুক্ত করে।",
     "synonyms": [
       "mediation",
       "brokering"
@@ -99,7 +106,8 @@
     "pos": "noun",
     "phonetic": "/invariance/",
     "bangla": "invariance",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Physicists study the _______ of natural laws across space.",
+    "example_bn": "পদার্থবিদেরা মহাকাশজুড়ে প্রাকৃতিক নিয়মের অপরিবর্তনীয়তা নিয়ে গবেষণা করেন।",
     "synonyms": [
       "constancy",
       "stability"
@@ -114,7 +122,8 @@
     "pos": "noun",
     "phonetic": "/iteration/",
     "bangla": "পুনরাবৃত্তি",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Each design _______ made the mobile app faster to navigate.",
+    "example_bn": "প্রতিটি নকশার পুনরাবৃত্তি মোবাইল অ্যাপটিকে ব্যবহারে আরও দ্রুত করেছে।",
     "synonyms": [
       "repetition",
       "cycle"
@@ -126,7 +135,8 @@
     "pos": "noun",
     "phonetic": "/jurisprudence/",
     "bangla": "আইনদর্শন",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Her thesis explores human rights in modern _______.",
+    "example_bn": "তাঁর গবেষণাপত্র আধুনিক আইনদর্শনে মানবাধিকারের অবস্থান বিশ্লেষণ করে।",
     "synonyms": [
       "legal theory",
       "law"
@@ -138,7 +148,8 @@
     "pos": "noun",
     "phonetic": "/legitimization/",
     "bangla": "বৈধতা প্রদান",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Independent observers aided the _______ of the election results.",
+    "example_bn": "স্বাধীন পর্যবেক্ষকেরা নির্বাচনের ফলাফলের বৈধতা প্রদানে সহায়তা করেছেন।",
     "synonyms": [
       "validation",
       "approval"
@@ -153,7 +164,8 @@
     "pos": "noun",
     "phonetic": "/liberalization/",
     "bangla": "উদারীকরণ",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Trade _______ lowered tariffs on imported raw materials.",
+    "example_bn": "বাণিজ্য উদারীকরণ আমদানিকৃত কাঁচামালের ওপর শুল্ক কমিয়েছে।",
     "synonyms": [
       "deregulation",
       "opening"
@@ -168,7 +180,8 @@
     "pos": "noun",
     "phonetic": "/localization/",
     "bangla": "স্থানীয়করণ",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "App _______ includes translating menus and adapting date formats.",
+    "example_bn": "অ্যাপ স্থানীয়করণের মধ্যে মেনু অনুবাদ ও তারিখের ধরন মানিয়ে নেওয়া অন্তর্ভুক্ত।",
     "synonyms": [
       "adaptation",
       "regional focus"
@@ -182,7 +195,8 @@
     "pos": "noun",
     "phonetic": "/manufacturability/",
     "bangla": "উত্পাদনশীলতা",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Engineers simplified the part to improve its _______.",
+    "example_bn": "প্রকৌশলীরা যন্ত্রাংশটির উৎপাদনযোগ্যতা বাড়াতে নকশাটি সহজ করেছেন।",
     "synonyms": [
       "producibility",
       "buildability"
@@ -194,7 +208,8 @@
     "pos": "noun",
     "phonetic": "/marginalization/",
     "bangla": "প্রান্তিককরণ",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Fair school funding helps prevent the _______ of rural youth.",
+    "example_bn": "ন্যায্য বিদ্যালয় অর্থায়ন গ্রামীণ তরুণদের প্রান্তিককরণ রোধে সাহায্য করে।",
     "synonyms": [
       "exclusion",
       "sidelining"
@@ -209,7 +224,8 @@
     "pos": "noun",
     "phonetic": "/materiality/",
     "bangla": "বস্তুনিষ্ঠ গুরুত্ব",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Auditors assess the _______ of any missing financial figure.",
+    "example_bn": "নিরীক্ষকেরা যেকোনো অনুপস্থিত আর্থিক তথ্যের বস্তুনিষ্ঠ গুরুত্ব যাচাই করেন।",
     "synonyms": [
       "relevance",
       "significance"
@@ -224,7 +240,8 @@
     "pos": "noun",
     "phonetic": "/mathematization/",
     "bangla": "গণিতকরণ",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "The _______ of biology helped model how viruses spread.",
+    "example_bn": "জীববিজ্ঞানের গণিতকরণ ভাইরাস কীভাবে ছড়ায় তার মডেল তৈরিতে সাহায্য করেছে।",
     "synonyms": [
       "quantification",
       "modeling"
@@ -236,7 +253,8 @@
     "pos": "noun",
     "phonetic": "/mediation/",
     "bangla": "মধ্যস্থতা",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "The neighbors resolved the fence dispute through calm _______.",
+    "example_bn": "প্রতিবেশীরা শান্তিপূর্ণ মধ্যস্থতার মাধ্যমে বেড়ার বিরোধ মিটিয়ে ফেলেছেন।",
     "synonyms": [
       "arbitration",
       "negotiation"
@@ -251,7 +269,8 @@
     "pos": "noun",
     "phonetic": "/memorization/",
     "bangla": "মুখস্থ",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Understanding concepts works better than pure _______.",
+    "example_bn": "শুধু মুখস্থ করার চেয়ে মূল ধারণা বোঝা অনেক বেশি কার্যকর।",
     "synonyms": [
       "rote learning",
       "recall"
@@ -265,7 +284,8 @@
     "pos": "noun",
     "phonetic": "/militarization/",
     "bangla": "সামরিকীকরণ",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Residents protested the growing _______ of the border zone.",
+    "example_bn": "বাসিন্দারা সীমান্ত অঞ্চলের ক্রমবর্ধমান সামরিকীকরণের প্রতিবাদ জানিয়েছেন।",
     "synonyms": [
       "armament",
       "buildup"

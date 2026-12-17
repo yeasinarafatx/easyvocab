@@ -6,7 +6,8 @@
     "phonetic": "/antiputrefaction/",
     "bangla": "প্রতিবিক্ষিপ্তকরণ",
     "definition": "adj Counteracting, or preserving from, putrefaction; antiseptic.",
-    "example": "In governance-focused writing, _______ supports arguments about public administration in public sector contexts. to explain the idea of adj counteracting, or preserving from, putrefaction; antiseptic.",
+    "example": "Salt has long been used for its _______ properties.",
+    "example_bn": "পচনরোধী গুণের জন্য লবণ বহুদিন ধরে ব্যবহৃত হয়ে আসছে।",
     "synonyms": [
       "antiseptic",
       "preservative"
@@ -27,7 +28,8 @@
     "phonetic": "/antiputrefactive/",
     "bangla": "প্রতিরক্ষামূলক",
     "definition": "adj Counteracting, or preserving from, putrefaction; antiseptic.",
-    "example": "For administrative analysis, _______ helps connect reform with practice for policy evaluation. as it is close to related to antiputrefactive.",
+    "example": "Cold storage slows spoilage with an _______ effect.",
+    "example_bn": "হিমাগার পচনরোধী প্রভাবের মাধ্যমে খাবার নষ্ট হওয়া ধীর করে।",
     "synonyms": [
       "antiseptic",
       "preservative"
@@ -48,7 +50,8 @@
     "phonetic": "/antirachitically/",
     "bangla": "বিরোধী",
     "definition": "So as to prevent <a rel=\"mw:WikiLink\" href=\"/wiki/rickets\" title=\"rickets\">rickets</a>.",
-    "example": "In BCS preparation, _______ supports arguments about public administration in public sector contexts. to explain the idea of so as to prevent <a rel=\"mw:wikilink\" href=\"/wiki/rickets\" title=\"rickets\">rickets</a>.",
+    "example": "Sunlight and vitamin D act _______ in growing children.",
+    "example_bn": "সূর্যের আলো ও ভিটামিন ডি বাড়ন্ত শিশুদের রিকেটস প্রতিরোধে কাজ করে।",
     "synonyms": [
       "preventively",
       "curatively"
@@ -66,7 +69,8 @@
     "phonetic": "/antisensuousness/",
     "bangla": "সংবেদনশীলতা",
     "definition": "The state or quality of being <a rel=\"mw:WikiLink\" href=\"/wiki/antisensuous\" title=\"antisensuous\">antisensuous</a>.",
-    "example": "For administrative analysis, _______ helps connect reform with practice for policy evaluation. as it is close to related to antisensuousness.",
+    "example": "The monk's _______ showed in his plain, unadorned room.",
+    "example_bn": "সন্ন্যাসীর ইন্দ্রিয়বিমুখতা তার সাদামাটা ও নিরলংকার ঘরেই প্রকাশ পেয়েছে।",
     "synonyms": [
       "asceticism",
       "austerity"
@@ -87,7 +91,8 @@
     "phonetic": "/antistrophically/",
     "bangla": "adv এন্টিস্ট্রোফি ব্যবহার করে",
     "definition": "adv With the use of antistrophe.",
-    "example": "In BCS preparation, _______ is used to explain policy decisions in exam answers. with focus on adv with the use of antistrophe.",
+    "example": "The chorus chanted _______ to echo the opening verse.",
+    "example_bn": "সমবেত গায়কদল শুরুর পঙক্তির প্রতিধ্বনি করতে বিপরীত ক্রমে গান গেয়েছে।",
     "synonyms": [
       "reversely",
       "inversely"
@@ -105,7 +110,8 @@
     "phonetic": "/antitheistically/",
     "bangla": "বিরোধীভাবে",
     "definition": "adv Using antithesis.",
-    "example": "In governance-focused writing, _______ is used to explain policy decisions in exam answers. with focus on adv using antithesis.",
+    "example": "The essay argued _______ against established doctrines.",
+    "example_bn": "প্রবন্ধটিতে প্রতিষ্ঠিত ধর্মীয় মতবাদের বিরুদ্ধে যুক্তি উপস্থাপন করা হয়েছে।",
     "synonyms": [
       "atheistically",
       "opposingly"
@@ -125,7 +131,8 @@
     "phonetic": "/antituberculosis/",
     "bangla": "যক্ষ্মা প্রতিরোধক",
     "definition": "adj (pharmacology) Acting to combat or counteract tuberculosis",
-    "example": "In BCS preparation, _______ is used to explain policy decisions in exam answers. with focus on adj (pharmacology) acting to combat or counteract tuberculosis.",
+    "example": "Public clinics distribute _______ medicine free of charge.",
+    "example_bn": "সরকারি ক্লিনিকগুলো বিনামূল্যে যক্ষ্মা-প্রতিরোধী ওষুধ বিতরণ করে।",
     "synonyms": [
       "anti-tb",
       "curative"
@@ -143,7 +150,8 @@
     "phonetic": "/antituberculotic/",
     "bangla": "যক্ষ্মারোধী",
     "definition": "adj (pharmacology) Acting to combat or counteract tuberculosis",
-    "example": "During the viva discussion, _______ helps connect reform with practice for policy evaluation. as it is close to related to antituberculotic.",
+    "example": "Researchers tested a new _______ drug in clinical trials.",
+    "example_bn": "গবেষকেরা ক্লিনিক্যাল ট্রায়ালে একটি নতুন যক্ষ্মারোধী ওষুধ পরীক্ষা করেছেন।",
     "synonyms": [
       "anti-tb",
       "antimicrobial"
@@ -161,7 +169,8 @@
     "phonetic": "/antonomastically/",
     "bangla": "adv (অলঙ্কারশাস্ত্র) পরিপ্রেক্ষিতে, বা মাধ্যমে, antonomasia",
     "definition": "adv (rhetoric) In terms of, or by means of, antonomasia.",
-    "example": "For administrative analysis, _______ helps connect reform with practice for policy evaluation. as it is close to related to antonomastically.",
+    "example": "Critics refer to Shakespeare _______ as \"the Bard\".",
+    "example_bn": "সমালোচকেরা শেক্সপিয়ারকে উপাধিগতভাবে \"দ্য বার্ড\" বলে উল্লেখ করেন।",
     "synonyms": [
       "figuratively",
       "by epithet"
@@ -181,7 +190,8 @@
     "phonetic": "/anythingarianism/",
     "bangla": "যেকোনো কিছু",
     "definition": "n (religion) Beliefs and practices of an anythingarian.",
-    "example": "During the viva discussion, _______ clarifies institutional responsibilities for conceptual clarity. where a similar notion is related to anythingarianism.",
+    "example": "The critic saw _______ as a lack of firm moral principles.",
+    "example_bn": "সমালোচক যেকোনো মতবাদে নির্বিচার সমর্থনকে দৃঢ় নৈতিকতার অভাব হিসেবে দেখেছেন।",
     "synonyms": [
       "indifferentism",
       "latitudinarianism"
@@ -202,7 +212,8 @@
     "phonetic": "/aphthartodocetae/",
     "bangla": "n (ঐতিহাসিক, দর্শন) একটি ষষ্ঠ শতাব্দীর অ-চ্যালসডোনিয়ান সম্প্রদায় যারা বিশ্বাস করেছিল যে",
     "definition": "n (historical, philosophy) A sixth-century non-Chalcedonian sect who believed that Christ's body was always incorruptible and only perished by Christ's conscious willing decision.",
-    "example": "For administrative analysis, _______ helps connect reform with practice for policy evaluation. as it is close to related to aphthartodocetae.",
+    "example": "Church historians studied the sixth-century _______ sect.",
+    "example_bn": "গির্জার ইতিহাসবিদেরা ষষ্ঠ শতাব্দীর অ্যাফথার্টোডোসেটি সম্প্রদায় নিয়ে গবেষণা করেছেন।",
     "synonyms": [
       "ancient sect",
       "religious sect"
@@ -220,7 +231,8 @@
     "phonetic": "/aphthartodocetic/",
     "bangla": "n (খ্রিস্টধর্ম, ধর্মতত্ত্ব, ঐতিহাসিক, দর্শন) Aphthartodocetae এর মতবাদ",
     "definition": "n (Christianity, theology, historical, philosophy) The doctrines of the Aphthartodocetae. A Christological doctrine that taught that Christ's body was naturally incorruptible and not subject to physical suffering, associated with the 6th-century Monophysite theologian Julian of Halicarnassus.",
-    "example": "During the viva discussion, _______ clarifies institutional responsibilities for conceptual clarity. where a similar notion is related to aphthartodocetic.",
+    "example": "The manuscript preserved rare _______ theological debates.",
+    "example_bn": "পাণ্ডুলিপিটিতে অ্যাফথার্টোডোসেটিক ধর্মতাত্ত্বিক বিতর্কের দুর্লভ বিবরণ সংরক্ষিত আছে।",
     "synonyms": [
       "sectarian",
       "doctrinal"
@@ -238,7 +250,8 @@
     "phonetic": "/apogeotropically/",
     "bangla": "adv (উদ্ভিদবিদ্যা) একটি apogeotropic পদ্ধতিতে",
     "definition": "adv (botany) In an apogeotropic manner; of leaves and other botanical structures, in a manner that bends away from the ground.",
-    "example": "In governance-focused writing, _______ supports arguments about public administration in public sector contexts. to explain the idea of adv (botany) in an apogeotropic manner; of leaves.",
+    "example": "Young bean shoots grow _______ toward the sunlight.",
+    "example_bn": "শিমের কচি চারাগুলো মাধ্যাকর্ষণের বিপরীতে সূর্যালোকের দিকে ওপরে বাড়ে।",
     "synonyms": [
       "upwardly",
       "against gravity"
@@ -259,7 +272,8 @@
     "phonetic": "/aponogetonaceous/",
     "bangla": "adj (উদ্ভিদবিদ্যা, সম্পর্কীয়) Aponogetonaceae এর বা সম্পর্কিত",
     "definition": "adj (botany, relational) Of or relating to the Aponogetonaceae.",
-    "example": "In BCS preparation, _______ is used to explain policy decisions in exam answers. with focus on adj (botany, relational) of or relating to the.",
+    "example": "The botanical garden grows _______ plants in clear ponds.",
+    "example_bn": "বোটানিক্যাল গার্ডেনের স্বচ্ছ পুকুরে অ্যাপোনোজেটোনেসিয়াস জলজ উদ্ভিদ জন্মানো হয়।",
     "synonyms": [
       "aquatic plant",
       "water-plant"
@@ -277,7 +291,8 @@
     "phonetic": "/apothegmatically/",
     "bangla": "adv একটি apthegmatic উপায়ে",
     "definition": "adv In an apothegmatic way.",
-    "example": "In governance-focused writing, _______ supports arguments about public administration in public sector contexts. to explain the idea of adv in an apothegmatic way.",
+    "example": "She summed up the complex lesson _______ in five words.",
+    "example_bn": "তিনি জটিল পাঠটিকে সংক্ষিপ্ত ও সারগর্ভভাবে মাত্র পাঁচটি শব্দে তুলে ধরলেন।",
     "synonyms": [
       "concisely",
       "pithily"
@@ -298,7 +313,8 @@
     "phonetic": "/appreciativeness/",
     "bangla": "উপলব্ধি",
     "definition": "n The state or quality of being appreciative.",
-    "example": "In governance-focused writing, _______ supports arguments about public administration in public sector contexts. to explain the idea of n the state or quality of being appreciative.",
+    "example": "Her warm _______ made every volunteer feel truly valued.",
+    "example_bn": "তার আন্তরিক কৃতজ্ঞতাবোধ প্রতিটি স্বেচ্ছাসেবককে সত্যিই সম্মানিত বোধ করিয়েছে।",
     "synonyms": [
       "gratitude",
       "thankfulness"
@@ -319,7 +335,8 @@
     "phonetic": "/apprehensibility/",
     "bangla": "আশঙ্কা",
     "definition": "n The quality of being apprehensible.",
-    "example": "In governance-focused writing, _______ supports arguments about public administration in public sector contexts. to explain the idea of n the quality of being apprehensible.",
+    "example": "Simple diagrams improved the _______ of the physics text.",
+    "example_bn": "সহজ চিত্রগুলো পদার্থবিজ্ঞান পাঠ্যটির বোধগম্যতা বাড়িয়েছে।",
     "synonyms": [
       "intelligibility",
       "clarity"
@@ -340,7 +357,8 @@
     "phonetic": "/apprehensiveness/",
     "bangla": "শঙ্কা",
     "definition": "n the state of being apprehensive",
-    "example": "In BCS preparation, _______ supports arguments about public administration in public sector contexts. to explain the idea of n the state of being apprehensive.",
+    "example": "Despite his _______, he spoke calmly during the interview.",
+    "example_bn": "মনে শঙ্কা থাকা সত্ত্বেও তিনি সাক্ষাৎকারে শান্তভাবে কথা বলেছেন।",
     "synonyms": [
       "anxiety",
       "unease"
@@ -361,7 +379,8 @@
     "phonetic": "/approachableness/",
     "bangla": "যোগাযোগযোগ্যতা",
     "definition": "n The state or quality of being approachable.",
-    "example": "In BCS preparation, _______ supports arguments about public administration in public sector contexts. to explain the idea of n the state or quality of being approachable.",
+    "example": "The dean's _______ encouraged shy students to ask for help.",
+    "example_bn": "ডিনের সহজলভ্য ও বন্ধুত্বপূর্ণ আচরণ লাজুক শিক্ষার্থীদের সাহায্য চাইতে উৎসাহিত করেছে।",
     "synonyms": [
       "accessibility",
       "friendliness"
@@ -382,7 +401,8 @@
     "phonetic": "/archaeocyathidae/",
     "bangla": "n যেকোনও ক্লেড †সামুদ্রিক স্পঞ্জের প্রত্নতত্ত্ব",
     "definition": "n Any of the clade †Archaeocyatha of marine sponges.",
-    "example": "In BCS preparation, _______ supports arguments about public administration in public sector contexts. to explain the idea of n any of the clade †archaeocyatha of marine.",
+    "example": "Paleontologists found _______ fossils in Cambrian reef rock.",
+    "example_bn": "জীবাশ্মবিজ্ঞানীরা ক্যাম্ব্রিয়ান যুগের প্রবাল শিলায় প্রাচীন সামুদ্রিক স্পঞ্জের জীবাশ্ম পেয়েছেন।",
     "synonyms": [
       "fossil sponges",
       "marine sponges"

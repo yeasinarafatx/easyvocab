@@ -4,7 +4,8 @@
     "pos": "noun",
     "phonetic": "/securitization/",
     "bangla": "নিরাপত্তাকরণ",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Banks bundled home mortgages through financial _______.",
+    "example_bn": "ব্যাংকগুলো আর্থিক নিরাপত্তাকরণের মাধ্যমে গৃহঋণগুলো একত্রিত করেছে।",
     "synonyms": [
       "asset bundling",
       "protection"
@@ -16,7 +17,8 @@
     "pos": "noun",
     "phonetic": "/segmentation/",
     "bangla": "খণ্ডায়ন",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Market _______ helps brands tailor offers to each age group.",
+    "example_bn": "বাজার খণ্ডায়ন ব্র্যান্ডগুলোকে প্রতিটি বয়সের জন্য আলাদা অফার তৈরিতে সাহায্য করে।",
     "synonyms": [
       "division",
       "splitting"
@@ -31,7 +33,8 @@
     "pos": "noun",
     "phonetic": "/selectivity/",
     "bangla": "নির্বাচনক্ষমতা",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "High _______ makes admission to the medical school competitive.",
+    "example_bn": "কঠোর নির্বাচনক্ষমতার কারণে মেডিকেল কলেজটিতে ভর্তি অত্যন্ত প্রতিযোগিতামূলক।",
     "synonyms": [
       "choosiness",
       "filtering"
@@ -45,7 +48,8 @@
     "pos": "noun",
     "phonetic": "/sophistication/",
     "bangla": "পরিশীলন",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "The watchmaker's craft showed rare technical _______.",
+    "example_bn": "ঘড়ি নির্মাতার কাজে বিরল কারিগরি পরিশীলনের ছাপ ছিল।",
     "synonyms": [
       "refinement",
       "complexity"
@@ -60,7 +64,8 @@
     "pos": "noun",
     "phonetic": "/stabilization/",
     "bangla": "স্থিতিশীলকরণ",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Emergency loans aided the _______ of the local currency.",
+    "example_bn": "জরুরি ঋণ স্থানীয় মুদ্রার স্থিতিশীলকরণে সহায়তা করেছে।",
     "synonyms": [
       "balancing",
       "steadying"
@@ -75,7 +80,8 @@
     "pos": "noun",
     "phonetic": "/stewardship/",
     "bangla": "তত্ত্বাবধানমূলক দায়িত্ব",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Careful forest _______ protects wildlife for future generations.",
+    "example_bn": "যত্নশীল বন তত্ত্বাবধান ভবিষ্যৎ প্রজন্মের জন্য বন্যপ্রাণী রক্ষা করে।",
     "synonyms": [
       "management",
       "guardianship"
@@ -90,7 +96,8 @@
     "pos": "noun",
     "phonetic": "/stratification/",
     "bangla": "স্তরায়ন",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Income _______ often limits equal access to quality housing.",
+    "example_bn": "আয়ের স্তরায়ন প্রায়ই মানসম্মত আবাসনে সমান সুযোগ সীমিত করে।",
     "synonyms": [
       "layering",
       "ranking"
@@ -105,7 +112,8 @@
     "pos": "noun",
     "phonetic": "/subjectivity/",
     "bangla": "আত্মনিষ্ঠতা",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Art criticism naturally involves a degree of personal _______.",
+    "example_bn": "শিল্প সমালোচনায় স্বাভাবিকভাবেই কিছুটা ব্যক্তিগত আত্মনিষ্ঠতা থাকে।",
     "synonyms": [
       "bias",
       "personal view"
@@ -120,7 +128,8 @@
     "pos": "noun",
     "phonetic": "/subsidiarity/",
     "bangla": "উপ-স্তরীয় ক্ষমতা নীতি",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Under _______, towns handle issues that need no national law.",
+    "example_bn": "উপ-স্তরীয় ক্ষমতা নীতির আওতায় শহরগুলো স্থানীয় বিষয় নিজেরাই সমাধান করে।",
     "synonyms": [
       "local control",
       "devolution"
@@ -134,7 +143,8 @@
     "pos": "noun",
     "phonetic": "/syllogism/",
     "bangla": "syllogism",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Classic logic uses a _______ to draw a valid conclusion.",
+    "example_bn": "প্রথাগত যুক্তিবিদ্যায় বৈধ সিদ্ধান্তে পৌঁছাতে ন্যায়ানুমান ব্যবহার করা হয়।",
     "synonyms": [
       "deduction",
       "logical proof"
@@ -146,7 +156,8 @@
     "pos": "noun",
     "phonetic": "/synchronization/",
     "bangla": "সমলয়করণ",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Traffic light _______ keeps rush-hour cars moving smoothly.",
+    "example_bn": "ট্রাফিক লাইটের সমলয়করণ ব্যস্ত সময়ে গাড়িগুলোকে নির্বিঘ্নে চলতে সাহায্য করে।",
     "synonyms": [
       "coordination",
       "alignment"
@@ -161,7 +172,8 @@
     "pos": "noun",
     "phonetic": "/systematization/",
     "bangla": "পদ্ধতিবদ্ধকরণ",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "The _______ of patient records reduced clinic wait times.",
+    "example_bn": "রোগীর নথিপত্রের পদ্ধতিবদ্ধকরণ ক্লিনিকে অপেক্ষার সময় কমিয়েছে।",
     "synonyms": [
       "organization",
       "ordering"
@@ -176,7 +188,8 @@
     "pos": "noun",
     "phonetic": "/teleology/",
     "bangla": "টেলিলজি",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "In philosophy, _______ asks whether nature has an end goal.",
+    "example_bn": "দর্শনে উদ্দেশ্যবাদ প্রশ্ন তোলে প্রকৃতির কোনো চূড়ান্ত লক্ষ্য আছে কি না।",
     "synonyms": [
       "purpose study",
       "finalism"
@@ -188,7 +201,8 @@
     "pos": "noun",
     "phonetic": "/temporality/",
     "bangla": "কালগততা",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "The novel's _______ shifts smoothly between youth and old age.",
+    "example_bn": "উপন্যাসটির কালগত প্রবাহ শৈশব ও বার্ধক্যের মধ্যে সাবলীলভাবে যাতায়াত করে।",
     "synonyms": [
       "time quality",
       "transience"
@@ -203,7 +217,8 @@
     "pos": "noun",
     "phonetic": "/territoriality/",
     "bangla": "আঞ্চলিকতা",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Many songbirds show strong _______ during nesting season.",
+    "example_bn": "অনেক গায়ক পাখি বাসা বাঁধার মৌসুমে নিজস্ব এলাকার ওপর জোরালো অধিকার দেখায়।",
     "synonyms": [
       "possessiveness",
       "localism"
@@ -215,7 +230,8 @@
     "pos": "noun",
     "phonetic": "/theorization/",
     "bangla": "তাত্ত্বিকীকরণ",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Years of fieldwork preceded his _______ of urban migration.",
+    "example_bn": "নগর অভিবাসন নিয়ে তাঁর তাত্ত্বিকীকরণের আগে বহু বছরের মাঠপর্যায়ের কাজ ছিল।",
     "synonyms": [
       "speculation",
       "hypothesizing"
@@ -229,7 +245,8 @@
     "pos": "noun",
     "phonetic": "/topology/",
     "bangla": "টপোলজি",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Network _______ maps how routers and servers connect.",
+    "example_bn": "নেটওয়ার্ক টপোলজি রাউটার ও সার্ভারগুলো কীভাবে যুক্ত তা মানচিত্র আকারে দেখায়।",
     "synonyms": [
       "layout",
       "spatial structure"
@@ -241,7 +258,8 @@
     "pos": "noun",
     "phonetic": "/transcendence/",
     "bangla": "অতিক্রম",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Quiet mountain mornings gave her a sense of _______.",
+    "example_bn": "পাহাড়ের শান্ত সকালগুলো তাঁকে জাগতিক সীমা অতিক্রমের অনুভূতি দিয়েছিল।",
     "synonyms": [
       "surpassing",
       "supremacy"
@@ -256,7 +274,8 @@
     "pos": "noun",
     "phonetic": "/triangulation/",
     "bangla": "ত্রিভুজায়ন",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Surveyors used _______ to measure the distant peak's height.",
+    "example_bn": "জরিপকারীরা দূরের শৃঙ্গের উচ্চতা মাপতে ত্রিভুজায়ন পদ্ধতি ব্যবহার করেছেন।",
     "synonyms": [
       "cross-checking",
       "positioning"
@@ -268,7 +287,8 @@
     "pos": "noun",
     "phonetic": "/typology/",
     "bangla": "ধরণতত্ত্ব",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "The museum arranged ancient pottery into a clear _______.",
+    "example_bn": "জাদুঘরটি প্রাচীন মৃৎশিল্পগুলোকে একটি স্পষ্ট ধরণতত্ত্বে সাজিয়েছে।",
     "synonyms": [
       "classification",
       "categorization"

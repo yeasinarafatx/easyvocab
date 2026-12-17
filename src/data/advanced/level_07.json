@@ -4,7 +4,8 @@
     "pos": "noun",
     "phonetic": "/mobilization/",
     "bangla": "সংহতকরণ",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Quick volunteer _______ brought food to flooded villages.",
+    "example_bn": "স্বেচ্ছাসেবকদের দ্রুত সংগঠিত হওয়ায় বন্যাকবলিত গ্রামগুলোতে খাবার পৌঁছেছে।",
     "synonyms": [
       "rallying",
       "deployment"
@@ -19,7 +20,8 @@
     "pos": "noun",
     "phonetic": "/modernization/",
     "bangla": "আধুনিকায়ন",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Railway _______ cut travel time between the two cities in half.",
+    "example_bn": "রেলওয়ের আধুনিকায়ন দুটি শহরের মধ্যে যাতায়াতের সময় অর্ধেক কমিয়ে দিয়েছে।",
     "synonyms": [
       "updating",
       "upgrading"
@@ -34,7 +36,8 @@
     "pos": "noun",
     "phonetic": "/modularity/",
     "bangla": "মডুলারিটি",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "The desk's _______ lets you add shelves as your needs grow.",
+    "example_bn": "ডেস্কটির মডুলারিটির কারণে প্রয়োজন বাড়লে সহজেই নতুন তাক যোগ করা যায়।",
     "synonyms": [
       "flexibility",
       "separability"
@@ -48,7 +51,8 @@
     "pos": "noun",
     "phonetic": "/monetization/",
     "bangla": "নগদীকরণ",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Subscription plans offered steady _______ for the news site.",
+    "example_bn": "সাবস্ক্রিপশন পরিকল্পনা সংবাদ সাইটটির জন্য স্থিতিশীল আয়ের পথ তৈরি করেছে।",
     "synonyms": [
       "commercialization",
       "profit making"
@@ -60,7 +64,8 @@
     "pos": "noun",
     "phonetic": "/morphology/",
     "bangla": "রূপবিদ্যা",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "In linguistics, _______ studies how prefixes and roots form words.",
+    "example_bn": "ভাষাবিজ্ঞানে রূপবিদ্যা উপসর্গ ও মূল শব্দ মিলে কীভাবে নতুন শব্দ গড়ে তা বিশ্লেষণ করে।",
     "synonyms": [
       "structure",
       "form study"
@@ -72,7 +77,8 @@
     "pos": "noun",
     "phonetic": "/multilateralism/",
     "bangla": "বহুপাক্ষিকতা",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Ocean conservation requires strong _______ among coastal states.",
+    "example_bn": "মহাসাগর সংরক্ষণে উপকূলীয় দেশগুলোর মধ্যে শক্তিশালী বহুপাক্ষিকতা প্রয়োজন।",
     "synonyms": [
       "cooperation",
       "joint action"
@@ -87,7 +93,8 @@
     "pos": "noun",
     "phonetic": "/negotiability/",
     "bangla": "আলোচনার ক্ষমতা",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Clear terms determine the _______ of a commercial contract.",
+    "example_bn": "স্পষ্ট শর্তাবলি একটি বাণিজ্যিক চুক্তির আলোচনার সুযোগ নির্ধারণ করে।",
     "synonyms": [
       "flexibility",
       "openness"
@@ -102,7 +109,8 @@
     "pos": "noun",
     "phonetic": "/normalization/",
     "bangla": "স্বাভাবিকীকরণ",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Diplomatic _______ reopened direct flights between the nations.",
+    "example_bn": "কূটনৈতিক স্বাভাবিকীকরণ দেশ দুটির মধ্যে সরাসরি ফ্লাইট পুনরায় চালু করেছে।",
     "synonyms": [
       "standardization",
       "regularization"
@@ -117,7 +125,8 @@
     "pos": "noun",
     "phonetic": "/nullification/",
     "bangla": "বাতিলকরণ",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "The court ordered the _______ of the fraudulent land deed.",
+    "example_bn": "আদালত জাল জমির দলিলটি বাতিল করার নির্দেশ দিয়েছে।",
     "synonyms": [
       "cancellation",
       "voiding"
@@ -132,7 +141,8 @@
     "pos": "noun",
     "phonetic": "/objectivity/",
     "bangla": "বস্তুনিষ্ঠতা",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Good journalism depends on verified facts and _______.",
+    "example_bn": "ভালো সাংবাদিকতা যাচাইকৃত তথ্য ও বস্তুনিষ্ঠতার ওপর নির্ভর করে।",
     "synonyms": [
       "neutrality",
       "fairness"
@@ -147,7 +157,8 @@
     "pos": "noun",
     "phonetic": "/orthodoxy/",
     "bangla": "অর্থোডক্সি",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Her bold economic theory challenged decades of _______.",
+    "example_bn": "তাঁর সাহসী অর্থনৈতিক তত্ত্ব কয়েক দশকের প্রচলিত মতবাদকে চ্যালেঞ্জ করেছে।",
     "synonyms": [
       "tradition",
       "convention"
@@ -162,7 +173,8 @@
     "pos": "noun",
     "phonetic": "/oscillation/",
     "bangla": "দোলন",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "The pendulum's steady _______ kept the antique clock accurate.",
+    "example_bn": "পেন্ডুলামের নিয়মিত দোলন প্রাচীন ঘড়িটির সময় নির্ভুল রেখেছিল।",
     "synonyms": [
       "swinging",
       "fluctuation"
@@ -177,7 +189,8 @@
     "pos": "noun",
     "phonetic": "/particularity/",
     "bangla": "বিশেষত্ব",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Each region's _______ shapes its local music and cuisine.",
+    "example_bn": "প্রতিটি অঞ্চলের নিজস্ব বিশেষত্ব তার স্থানীয় সংগীত ও খাবারের ধরন গড়ে তোলে।",
     "synonyms": [
       "specificity",
       "uniqueness"
@@ -192,7 +205,8 @@
     "pos": "noun",
     "phonetic": "/pedagogy/",
     "bangla": "শিক্ষণ-পদ্ধতি",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Interactive _______ keeps young learners engaged in science.",
+    "example_bn": "অংশগ্রহণমূলক শিক্ষণ-পদ্ধতি ছোট শিক্ষার্থীদের বিজ্ঞানে আগ্রহী রাখে।",
     "synonyms": [
       "teaching",
       "instruction"
@@ -204,7 +218,8 @@
     "pos": "noun",
     "phonetic": "/performativity/",
     "bangla": "কর্মক্ষমতা",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "The study examined how language shapes social _______.",
+    "example_bn": "গবেষণাটি ভাষা কীভাবে সামাজিক আচরণের প্রকাশ গঠন করে তা বিশ্লেষণ করেছে।",
     "synonyms": [
       "enactment",
       "expression"
@@ -216,7 +231,8 @@
     "pos": "noun",
     "phonetic": "/permutation/",
     "bangla": "স্থানান্তর",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "The team tested every _______ of the three-digit lock code.",
+    "example_bn": "দলটি তিন অঙ্কের তালার কোডের প্রতিটি সম্ভাব্য বিন্যাস পরীক্ষা করেছে।",
     "synonyms": [
       "arrangement",
       "variation"
@@ -228,7 +244,8 @@
     "pos": "noun",
     "phonetic": "/perpetuation/",
     "bangla": "স্থায়ীকরণ",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Unchecked rumors lead to the _______ of harmful stereotypes.",
+    "example_bn": "অনিয়ন্ত্রিত গুজব ক্ষতিকর গতানুগতিক ধারণাকে স্থায়ী করে তোলে।",
     "synonyms": [
       "continuation",
       "preservation"
@@ -243,7 +260,8 @@
     "pos": "noun",
     "phonetic": "/personalization/",
     "bangla": "ব্যক্তিগতকরণ",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Smart _______ recommends books matched to your reading habits.",
+    "example_bn": "স্মার্ট ব্যক্তিগতকরণ আপনার পড়ার অভ্যাস অনুযায়ী বইয়ের পরামর্শ দেয়।",
     "synonyms": [
       "customization",
       "tailoring"
@@ -257,7 +275,8 @@
     "pos": "noun",
     "phonetic": "/perturbation/",
     "bangla": "বিরক্তি",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "A minor _______ in orbit required a brief thruster burn.",
+    "example_bn": "কক্ষপথে সামান্য বিচ্যুতির কারণে থ্রাস্টার কিছুক্ষণ চালাতে হয়েছিল।",
     "synonyms": [
       "disturbance",
       "upset"
@@ -272,7 +291,8 @@
     "pos": "noun",
     "phonetic": "/phenomenology/",
     "bangla": "প্রপঞ্চতত্ত্ব",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "_______ focuses on how people directly experience the world.",
+    "example_bn": "প্রপঞ্চতত্ত্ব মানুষ কীভাবে সরাসরি পৃথিবীকে অনুভব করে তার ওপর গুরুত্ব দেয়।",
     "synonyms": [
       "experience study"
     ],

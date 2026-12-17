@@ -7,6 +7,7 @@
     "bangla": "আসন্ন",
     "definition": "About to happen very soon",
     "example": "Scientists warned that an ecological catastrophe was _______ without immediate action.",
+    "example_bn": "বিজ্ঞানীরা সতর্ক করেছেন যে অবিলম্বে পদক্ষেপ না নিলে পরিবেশগত বিপর্যয় আসন্ন।",
     "synonyms": [
       "impending",
       "approaching"
@@ -28,6 +29,7 @@
     "bangla": "নিরপেক্ষ",
     "definition": "Treating all rivals or disputants equally; fair and just",
     "example": "A judge must remain _______ and base decisions only on the evidence presented.",
+    "example_bn": "একজন বিচারককে অবশ্যই নিরপেক্ষ থাকতে হবে এবং কেবল উপস্থাপিত প্রমাণের ভিত্তিতে সিদ্ধান্ত নিতে হবে।",
     "synonyms": [
       "neutral",
       "unbiased"
@@ -49,6 +51,7 @@
     "bangla": "বাধা দেওয়া",
     "definition": "To delay or prevent progress; to obstruct",
     "example": "Bureaucratic delays can _______ the delivery of essential services to communities.",
+    "example_bn": "আমলাতান্ত্রিক বিলম্ব জনগোষ্ঠীর কাছে জরুরি সেবা পৌঁছে দিতে বাধা সৃষ্টি করতে পারে।",
     "synonyms": [
       "hinder",
       "obstruct"
@@ -70,6 +73,7 @@
     "bangla": "শুরু, উৎপত্তি",
     "definition": "The establishment or starting point of an institution",
     "example": "Since its _______, the organization has helped over a million people worldwide.",
+    "example_bn": "প্রতিষ্ঠার পর থেকে সংস্থাটি বিশ্বজুড়ে দশ লক্ষেরও বেশি মানুষকে সাহায্য করেছে।",
     "synonyms": [
       "beginning",
       "start"
@@ -91,6 +95,7 @@
     "bangla": "অন্তর্ভুক্তিমূলক",
     "definition": "Not excluding any section of society or group of people",
     "example": "Education systems should be _______ and cater to the needs of all learners.",
+    "example_bn": "শিক্ষাব্যবস্থা অন্তর্ভুক্তিমূলক হওয়া উচিত এবং সব শিক্ষার্থীর চাহিদা পূরণ করা উচিত।",
     "synonyms": [
       "comprehensive",
       "universal"
@@ -112,6 +117,7 @@
     "bangla": "অন্তর্ভুক্ত করা",
     "definition": "To include or integrate something into a larger whole",
     "example": "The new curriculum will _______ digital literacy as a core subject for all students.",
+    "example_bn": "নতুন পাঠ্যক্রমে সব শিক্ষার্থীর জন্য ডিজিটাল সাক্ষরতাকে একটি মূল বিষয় হিসেবে অন্তর্ভুক্ত করা হবে।",
     "synonyms": [
       "include",
       "integrate"
@@ -133,6 +139,7 @@
     "bangla": "অপরিহার্য",
     "definition": "Absolutely necessary; impossible to do without",
     "example": "Access to clean water is _______ for the survival and health of any community.",
+    "example_bn": "যেকোনো জনগোষ্ঠীর টিকে থাকা ও সুস্বাস্থ্যের জন্য বিশুদ্ধ পানির প্রাপ্যতা অপরিহার্য।",
     "synonyms": [
       "essential",
       "necessary"
@@ -154,6 +161,7 @@
     "bangla": "প্রলুব্ধ করা",
     "definition": "To succeed in persuading someone to do something",
     "example": "Financial incentives may _______ more people to adopt energy-efficient practices.",
+    "example_bn": "আর্থিক প্রণোদনা আরও বেশি মানুষকে জ্বালানি-সাশ্রয়ী অভ্যাস গ্রহণে উদ্বুদ্ধ করতে পারে।",
     "synonyms": [
       "persuade",
       "encourage"
@@ -175,6 +183,7 @@
     "bangla": "অনুমান",
     "definition": "A conclusion drawn from evidence and reasoning",
     "example": "The _______ drawn from the data was that air quality had improved significantly.",
+    "example_bn": "তথ্য থেকে এই অনুমান করা হয়েছে যে বায়ুর মান উল্লেখযোগ্যভাবে উন্নত হয়েছে।",
     "synonyms": [
       "conclusion",
       "deduction"
@@ -196,6 +205,7 @@
     "bangla": "বাধা দেওয়া",
     "definition": "To hinder, restrain, or prevent an action or process",
     "example": "Fear of failure can _______ creativity and discourage healthy risk-taking.",
+    "example_bn": "ব্যর্থতার ভয় সৃজনশীলতাকে বাধাগ্রস্ত করতে পারে এবং ইতিবাচক ঝুঁকি নেওয়াকে নিরুৎসাহিত করতে পারে।",
     "synonyms": [
       "prevent",
       "hinder"
@@ -217,6 +227,7 @@
     "bangla": "শুরু করা",
     "definition": "To cause a process or action to begin",
     "example": "The government plans to _______ a major reform of the country's tax system.",
+    "example_bn": "সরকার দেশের কর ব্যবস্থায় একটি বড় সংস্কার শুরু করার পরিকল্পনা করছে।",
     "synonyms": [
       "begin",
       "start"
@@ -238,6 +249,7 @@
     "bangla": "উদ্ভাবন করা",
     "definition": "To introduce new methods, ideas, or products",
     "example": "Companies that fail to _______ risk becoming outdated and losing their market share.",
+    "example_bn": "যেসব কোম্পানি উদ্ভাবন করতে ব্যর্থ হয়, তারা সেকেলে হয়ে যাওয়ার এবং বাজারের অংশীদারিত্ব হারানোর ঝুঁকিতে থাকে।",
     "synonyms": [
       "create",
       "invent"
@@ -259,6 +271,7 @@
     "bangla": "উস্কানি দেওয়া, শুরু করা",
     "definition": "To bring about by inciting; to stir up or provoke",
     "example": "The documentary helped to _______ a wider public debate about environmental policy.",
+    "example_bn": "প্রামাণ্যচিত্রটি পরিবেশ নীতি নিয়ে আরও ব্যাপক জনবিতর্ক শুরু করতে সাহায্য করেছে।",
     "synonyms": [
       "provoke",
       "trigger"
@@ -280,6 +293,7 @@
     "bangla": "সততা",
     "definition": "The quality of being honest and having strong moral principles",
     "example": "A politician who acts with _______ will earn the long-term trust of the public.",
+    "example_bn": "যে রাজনীতিবিদ সততার সাথে কাজ করেন, তিনি জনগণের দীর্ঘমেয়াদি আস্থা অর্জন করেন।",
     "synonyms": [
       "honesty",
       "principle"
@@ -301,6 +315,7 @@
     "bangla": "তীব্র করা",
     "definition": "To become or make more intense or severe",
     "example": "Competition in the technology sector is expected to _______ in the coming years.",
+    "example_bn": "আগামী বছরগুলোতে প্রযুক্তি খাতে প্রতিযোগিতা আরও তীব্র হবে বলে আশা করা হচ্ছে।",
     "synonyms": [
       "increase",
       "strengthen"
@@ -322,6 +337,7 @@
     "bangla": "হস্তক্ষেপ করা",
     "definition": "To come between so as to prevent or alter a result",
     "example": "The international community was slow to _______ in the humanitarian crisis.",
+    "example_bn": "মানবিক সংকটে হস্তক্ষেপ করতে আন্তর্জাতিক সম্প্রদায় ধীরগতি দেখিয়েছে।",
     "synonyms": [
       "interfere",
       "mediate"
@@ -343,6 +359,7 @@
     "bangla": "বিচ্ছিন্ন করা",
     "definition": "To cause to be alone or apart from others",
     "example": "Scientists _______ the bacteria to study its properties more carefully in the lab.",
+    "example_bn": "বিজ্ঞানীরা পরীক্ষাগারে ব্যাকটেরিয়াটির বৈশিষ্ট্য আরও সতর্কতার সাথে অধ্যয়ন করতে সেটিকে বিচ্ছিন্ন করেছেন।",
     "synonyms": [
       "separate",
       "detach"
@@ -364,6 +381,7 @@
     "bangla": "বিপদে ফেলা",
     "definition": "To put someone or something into a situation of danger",
     "example": "Reckless spending could _______ the country's long-term economic stability.",
+    "example_bn": "বেপরোয়া ব্যয় দেশের দীর্ঘমেয়াদি অর্থনৈতিক স্থিতিশীলতাকে বিপদে ফেলতে পারে।",
     "synonyms": [
       "endanger",
       "threaten"
@@ -385,6 +403,7 @@
     "bangla": "বৈধ",
     "definition": "Conforming to the law or to rules; justifiable",
     "example": "The protesters had a _______ grievance that the government needed to address.",
+    "example_bn": "বিক্ষোভকারীদের একটি বৈধ অভিযোগ ছিল যা সরকারের সমাধান করা প্রয়োজন ছিল।",
     "synonyms": [
       "lawful",
       "valid"
@@ -406,6 +425,7 @@
     "bangla": "প্রান্তিক",
     "definition": "Relating to a minimum; of minor importance or effect",
     "example": "There has only been a _______ improvement in living standards for the poorest groups.",
+    "example_bn": "সবচেয়ে দরিদ্র গোষ্ঠীগুলোর জীবনযাত্রার মানে কেবল সামান্য উন্নতি হয়েছে।",
     "synonyms": [
       "minor",
       "slight"

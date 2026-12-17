@@ -7,6 +7,7 @@
     "bangla": "অপ্রচলিত",
     "definition": "No longer produced or used; out of date",
     "example": "Many traditional manufacturing skills have become _______ due to widespread automation.",
+    "example_bn": "ব্যাপক স্বয়ংক্রিয়তার কারণে অনেক ঐতিহ্যবাহী উৎপাদন দক্ষতা অপ্রচলিত হয়ে পড়েছে।",
     "synonyms": [
       "outdated",
       "old-fashioned"
@@ -28,6 +29,7 @@
     "bangla": "অভিমুখ নির্ধারণ করা",
     "definition": "To align or position relative to a point; to familiarize with a situation",
     "example": "New employees need time to _______ themselves to the company's culture and processes.",
+    "example_bn": "নতুন কর্মীদের কোম্পানির সংস্কৃতি ও কর্মপদ্ধতির সাথে নিজেদের মানিয়ে নিতে সময় প্রয়োজন।",
     "synonyms": [
       "align",
       "adjust"
@@ -49,6 +51,7 @@
     "bangla": "সামগ্রিক",
     "definition": "Forming an arch over everything; all-embracing and comprehensive",
     "example": "The _______ goal of the policy is to reduce inequality and promote social justice.",
+    "example_bn": "নীতিটির সামগ্রিক লক্ষ্য হলো বৈষম্য কমানো এবং সামাজিক ন্যায়বিচার প্রতিষ্ঠা করা।",
     "synonyms": [
       "overall",
       "comprehensive"
@@ -70,6 +73,7 @@
     "bangla": "সর্বোচ্চ গুরুত্বপূর্ণ",
     "definition": "More important than anything else; of supreme importance",
     "example": "The safety of all passengers must be of _______ importance in public transport.",
+    "example_bn": "গণপরিবহনে সব যাত্রীর নিরাপত্তা সর্বোচ্চ গুরুত্বপূর্ণ হতে হবে।",
     "synonyms": [
       "supreme",
       "primary"
@@ -90,7 +94,8 @@
     "phonetic": "/pəˈpetʃueɪt/",
     "bangla": "স্থায়ী করা",
     "definition": "To make something continue indefinitely",
-    "example": "Poverty can _______ itself across generations without targeted and sustained social intervention.",
+    "example": "Poverty can _______ itself across generations without sustained social support.",
+    "example_bn": "ধারাবাহিক সামাজিক সহায়তা ছাড়া দারিদ্র্য প্রজন্মের পর প্রজন্ম ধরে স্থায়ী হতে পারে।",
     "synonyms": [
       "continue",
       "maintain"
@@ -112,6 +117,7 @@
     "bangla": "গ্রহণযোগ্য",
     "definition": "Seeming reasonable or probable; credible",
     "example": "The scientist offered a _______ explanation for the completely unexpected results.",
+    "example_bn": "সম্পূর্ণ অপ্রত্যাশিত ফলাফলগুলোর জন্য বিজ্ঞানী একটি গ্রহণযোগ্য ব্যাখ্যা দিয়েছেন।",
     "synonyms": [
       "credible",
       "reasonable"
@@ -133,6 +139,7 @@
     "bangla": "দ্বিধাবিভক্ত করা",
     "definition": "To divide into two sharply contrasting groups",
     "example": "Social media has tended to _______ public opinion on many political issues.",
+    "example_bn": "অনেক রাজনৈতিক বিষয়ে সামাজিক মাধ্যম জনমতকে দ্বিধাবিভক্ত করে তুলেছে।",
     "synonyms": [
       "divide",
       "split"
@@ -154,6 +161,7 @@
     "bangla": "পূর্বধারণা",
     "definition": "A previous statement from which another is inferred",
     "example": "The entire argument is built on the _______ that economic growth leads to greater equality.",
+    "example_bn": "পুরো যুক্তিটি এই পূর্বধারণার ওপর ভিত্তি করে তৈরি যে অর্থনৈতিক প্রবৃদ্ধি অধিক সমতা নিয়ে আসে।",
     "synonyms": [
       "assumption",
       "basis"
@@ -175,6 +183,7 @@
     "bangla": "প্রচলিত",
     "definition": "Widespread in a particular area or at a particular time",
     "example": "Heart disease is particularly _______ in countries with high-fat dietary habits.",
+    "example_bn": "অতিরিক্ত চর্বিযুক্ত খাদ্যাভ্যাসের দেশগুলোতে হৃদরোগ বিশেষভাবে প্রচলিত।",
     "synonyms": [
       "common",
       "widespread"
@@ -196,6 +205,7 @@
     "bangla": "সক্রিয়",
     "definition": "Creating or controlling a situation rather than just responding to it",
     "example": "Companies need to take a _______ approach to managing all environmental risks.",
+    "example_bn": "সব ধরনের পরিবেশগত ঝুঁকি মোকাবেলায় কোম্পানিগুলোকে সক্রিয় পদক্ষেপ নিতে হবে।",
     "synonyms": [
       "active",
       "forward-thinking"
@@ -217,6 +227,7 @@
     "bangla": "কঠোর",
     "definition": "Extremely thorough, exhaustive, and accurate",
     "example": "Scientific research must meet _______ standards before it can be published in journals.",
+    "example_bn": "জার্নালে প্রকাশিত হওয়ার আগে বৈজ্ঞানিক গবেষণাকে অবশ্যই কঠোর মানদণ্ড পূরণ করতে হয়।",
     "synonyms": [
       "thorough",
       "strict"
@@ -238,6 +249,7 @@
     "bangla": "সূক্ষ্মভাবে পরীক্ষা করা",
     "definition": "To examine or inspect closely and thoroughly",
     "example": "Voters must carefully _______ politicians' promises before casting their vote.",
+    "example_bn": "ভোট দেওয়ার আগে ভোটারদের উচিত রাজনীতিবিদদের প্রতিশ্রুতি সতর্কতার সাথে পরীক্ষা করা।",
     "synonyms": [
       "examine",
       "inspect"
@@ -259,6 +271,7 @@
     "bangla": "পরিশীলিত",
     "definition": "Developed to a high degree of complexity",
     "example": "Modern smartphones are highly _______ devices that do far more than simply make calls.",
+    "example_bn": "আধুনিক স্মার্টফোন অত্যন্ত পরিশীলিত যন্ত্র যা কেবল কল করার চেয়েও অনেক বেশি কাজ করে।",
     "synonyms": [
       "advanced",
       "complex"
@@ -280,6 +293,7 @@
     "bangla": "উল্লেখযোগ্য",
     "definition": "Of considerable importance, size, or worth",
     "example": "There has been a _______ increase in the number of electric vehicles on the roads.",
+    "example_bn": "সড়কে বৈদ্যুতিক যানবাহনের সংখ্যা উল্লেখযোগ্যভাবে বৃদ্ধি পেয়েছে।",
     "synonyms": [
       "significant",
       "considerable"
@@ -301,6 +315,7 @@
     "bangla": "সংশ্লেষণ",
     "definition": "The combination of elements to form a connected and coherent whole",
     "example": "A good essay requires a _______ of information from multiple reliable sources.",
+    "example_bn": "একটি ভালো প্রবন্ধের জন্য একাধিক নির্ভরযোগ্য উৎস থেকে প্রাপ্ত তথ্যের সংশ্লেষণ প্রয়োজন।",
     "synonyms": [
       "combination",
       "blend"
@@ -322,6 +337,7 @@
     "bangla": "মূর্ত",
     "definition": "Perceptible by touch; clear and definite; real",
     "example": "The project has produced _______ benefits for the local community over time.",
+    "example_bn": "সময়ের সাথে সাথে প্রকল্পটি স্থানীয় জনগোষ্ঠীর জন্য স্পষ্ট ও বাস্তব সুফল বয়ে এনেছে।",
     "synonyms": [
       "real",
       "concrete"
@@ -343,6 +359,7 @@
     "bangla": "স্বচ্ছ",
     "definition": "Easy to perceive or detect; open and honest",
     "example": "Governments need to be fully _______ about how public money is collected and spent.",
+    "example_bn": "জনগণের অর্থ কীভাবে সংগ্রহ ও ব্যয় করা হয় সে বিষয়ে সরকারের পুরোপুরি স্বচ্ছ হওয়া প্রয়োজন।",
     "synonyms": [
       "clear",
       "open"
@@ -364,6 +381,7 @@
     "bangla": "সর্বজনীন",
     "definition": "Done by or involving all people; applicable everywhere",
     "example": "Access to basic education should be a _______ right for every child everywhere.",
+    "example_bn": "মৌলিক শিক্ষার সুযোগ সর্বত্র প্রতিটি শিশুর জন্য একটি সর্বজনীন অধিকার হওয়া উচিত।",
     "synonyms": [
       "global",
       "general"
@@ -385,6 +403,7 @@
     "bangla": "বৈধতা প্রমাণ করা",
     "definition": "To check or prove that something is correct or effective",
     "example": "Further research is urgently needed to _______ the findings of the initial study.",
+    "example_bn": "প্রাথমিক গবেষণার ফলাফলগুলোর বৈধতা প্রমাণ করার জন্য জরুরি ভিত্তিতে আরও গবেষণা প্রয়োজন।",
     "synonyms": [
       "confirm",
       "verify"
@@ -406,6 +425,7 @@
     "bangla": "সম্ভবপর",
     "definition": "Capable of working successfully; feasible and practical",
     "example": "Solar energy is an increasingly _______ alternative to fossil fuels worldwide.",
+    "example_bn": "বিশ্বজুড়ে সৌরশক্তি ক্রমশ জীবাশ্ম জ্বালানির একটি কার্যকর বিকল্প হয়ে উঠছে।",
     "synonyms": [
       "feasible",
       "practical"

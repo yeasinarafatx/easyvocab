@@ -6,7 +6,8 @@
     "phonetic": "/ˈkə͡ʊd͡ʒn̩t/",
     "bangla": "যুক্তিসঙ্গত এবং বিশ্বাসযোগ্য",
     "definition": "Reasonable and convincing; based on evidence.",
-    "example": "The critic described the perspective as _______ when compared with standard theories in the text. with focus on reasonable and convincing; based on evidence.",
+    "example": "She presented a _______ argument backed by clear data.",
+    "example_bn": "তিনি স্পষ্ট তথ্যের ভিত্তিতে একটি যুক্তিসঙ্গত ও জোরালো যুক্তি উপস্থাপন করলেন।",
     "synonyms": [
       "convincing",
       "logical"
@@ -27,7 +28,8 @@
     "phonetic": "/kəˈlud/",
     "bangla": "সংঘবদ্ধ করা",
     "definition": "To act in concert with; to conspire",
-    "example": "In the final paragraph, the reviewer decided to _______ without weakening the central thesis during the reasoning task. as it is close to cahoots.",
+    "example": "The two rivals were accused of trying to _______ on prices.",
+    "example_bn": "দুই প্রতিদ্বন্দ্বীর বিরুদ্ধে দাম নির্ধারণে গোপন আঁতাত করার অভিযোগ আনা হয়েছিল।",
     "synonyms": [
       "conspire",
       "scheme"
@@ -45,7 +47,8 @@
     "phonetic": "/kəmˈpleɪsənt/",
     "bangla": "আত্মতুষ্টি",
     "definition": "Uncritically satisfied with oneself or one's achievements; smug.",
-    "example": "The writer's position seemed _______ according to the evidence provided within the discussion. where a similar notion is self-satisfied.",
+    "example": "The team grew _______ after winning three games in a row.",
+    "example_bn": "টানা তিনটি ম্যাচ জেতার পর দলটি আত্মতুষ্ট হয়ে পড়েছিল।",
     "synonyms": [
       "smug",
       "self-satisfied"
@@ -66,7 +69,8 @@
     "phonetic": "/kəˈnʌn.dɹəm/",
     "bangla": "ধাঁধা",
     "definition": "A difficult question or riddle, especially one using a play on words in the answer.",
-    "example": "In the paragraph analysis, _______ to frame the main argument clearly in that section. as it is close to brain-teaser.",
+    "example": "Budget cuts created a difficult _______ for the school.",
+    "example_bn": "বাজেট কাটছাঁট স্কুলটির জন্য একটি কঠিন ধাঁধা ও সংকট তৈরি করেছে।",
     "synonyms": [
       "puzzle",
       "riddle"
@@ -87,7 +91,8 @@
     "phonetic": "/kəˈɹɒbəɹeɪ̯t/",
     "bangla": "সমর্থন করা",
     "definition": "To confirm or support something with additional evidence; to attest or vouch for.",
-    "example": "In the final paragraph, the reviewer decided to _______ without weakening the central thesis during the reasoning task. as it is close to sustain.",
+    "example": "Two independent witnesses came forward to _______ his story.",
+    "example_bn": "তার বক্তব্যকে সমর্থন করতে দুজন স্বাধীন সাক্ষী এগিয়ে এলেন।",
     "synonyms": [
       "confirm",
       "support"
@@ -108,7 +113,8 @@
     "phonetic": "/kɹɛdjələs/",
     "bangla": "বিশ্বাসযোগ্য",
     "definition": "Excessively ready to believe things; gullible.",
-    "example": "The GRE passage introduced a _______ to explain the shift in viewpoint for that question. as it is close to naive.",
+    "example": "The _______ buyer easily fell for the online scam.",
+    "example_bn": "সহজ-সরল ক্রেতা সহজেই অনলাইন প্রতারণার ফাঁদে পা দিলেন।",
     "synonyms": [
       "gullible",
       "trusting"
@@ -129,7 +135,8 @@
     "phonetic": "/ˌdɛlɪˈtɪəɹi.əs/",
     "bangla": "ক্ষতিকর",
     "definition": "Harmful often in a subtle or unexpected way.",
-    "example": "The GRE passage introduced a _______ according to the evidence provided within the discussion. where a similar notion is destructive.",
+    "example": "Smoking has a _______ effect on lung health over time.",
+    "example_bn": "ধূমপান সময়ের সাথে সাথে ফুসফুসের স্বাস্থ্যের ওপর ক্ষতিকর প্রভাব ফেলে।",
     "synonyms": [
       "harmful",
       "damaging"
@@ -150,7 +157,8 @@
     "phonetic": "/dɪˈmɜː/",
     "bangla": "ক্ষোভ",
     "definition": "Stop; pause; hesitation as to proceeding; suspense of decision or action; scruple.",
-    "example": "To support the argument, the author had to _______ before evaluating the counterpoint for a stronger interpretation. to explain the idea of stop; pause; hesitation as to proceeding; suspense of.",
+    "example": "She began to _______ when asked to work on Sunday.",
+    "example_bn": "রবিবারে কাজ করতে বলা হলে তিনি আপত্তি জানাতে শুরু করলেন।",
     "synonyms": [
       "object",
       "hesitate"
@@ -171,7 +179,8 @@
     "phonetic": "/dɪˈɹaɪd/",
     "bangla": "উপহাস",
     "definition": "To harshly mock; ridicule.",
-    "example": "Before choosing an option, candidates tried to _______ without weakening the central thesis during the reasoning task. as it is close to related to deride.",
+    "example": "Critics were quick to _______ the mayor's unrealistic plan.",
+    "example_bn": "সমালোচকরা দ্রুত মেয়রের অবাস্তব পরিকল্পনাটিকে উপহাস করলেন।",
     "synonyms": [
       "mock",
       "ridicule"
@@ -192,7 +201,8 @@
     "phonetic": "/ˈdaɪ.əˌtɹaɪb/",
     "bangla": "একটি আপত্তিজনক, তিক্ত, আক্রমণ বা সমালোচনা: নিন্দা",
     "definition": "An abusive, bitter, attack or criticism: denunciation.",
-    "example": "In the paragraph analysis, _______ while connecting key evidence in the explanation. where a similar notion is fulmination.",
+    "example": "He posted an angry _______ against the new parking rules.",
+    "example_bn": "তিনি নতুন পার্কিং নিয়মের বিরুদ্ধে একটি তীব্র নিন্দাসূচক লেখা পোস্ট করেছেন।",
     "synonyms": [
       "tirade",
       "bitter attack"
@@ -213,7 +223,8 @@
     "phonetic": "/daɪˈdæk.tɪk/",
     "bangla": "উপদেশমূলক",
     "definition": "A treatise on teaching or education.",
-    "example": "The GRE passage introduced a _______ according to the evidence provided within the discussion. where a similar notion is educative.",
+    "example": "The fable has a clear _______ purpose for young readers.",
+    "example_bn": "উপকথাটির তরুণ পাঠকদের জন্য একটি স্পষ্ট উপদেশমূলক উদ্দেশ্য রয়েছে।",
     "synonyms": [
       "instructive",
       "educational"
@@ -231,7 +242,8 @@
     "phonetic": "/ˈdɪsp(ə)ɹət/",
     "bangla": "ভিন্ন",
     "definition": "(chiefly in the plural) Any of a group of unequal or dissimilar things.",
-    "example": "The GRE passage introduced a _______ according to the evidence provided within the discussion. where a similar notion is incongruous.",
+    "example": "The survey gathered opinions from _______ age groups.",
+    "example_bn": "জরিপটি বিভিন্ন ভিন্ন ভিন্ন বয়সের মানুষের মতামত সংগ্রহ করেছে।",
     "synonyms": [
       "different",
       "distinct"
@@ -252,7 +264,8 @@
     "phonetic": "/dɪsˈpæɹɪd͡ʒ/",
     "bangla": "অপমান",
     "definition": "Inequality in marriage; marriage with an inferior.",
-    "example": "To support the argument, the author had to _______ so that the logic stayed consistent in the GRE passage. with focus on inequality in marriage; marriage with an inferior.",
+    "example": "Good leaders never _______ the efforts of their teammates.",
+    "example_bn": "ভালো নেতারা কখনোই তাদের সতীর্থদের প্রচেষ্টাকে হেয় করেন না।",
     "synonyms": [
       "belittle",
       "criticize"
@@ -273,7 +286,8 @@
     "phonetic": "/djʊˈplɪsɪtəs/",
     "bangla": "দ্বিগুণ",
     "definition": "Given to or marked by deliberate deceptiveness in behavior or speech.",
-    "example": "The writer's position seemed _______ to explain the shift in viewpoint for that question. as it is close to deceitful.",
+    "example": "Voters rejected the _______ politician after the scandal.",
+    "example_bn": "কেলেঙ্কারির পর ভোটাররা কপট ও দ্বিমুখী রাজনীতিবিদকে প্রত্যাখ্যান করলেন।",
     "synonyms": [
       "deceitful",
       "two-faced"
@@ -294,7 +308,8 @@
     "phonetic": "/ɛkˈlɛk.tɪk/",
     "bangla": "সারগ্রাহী",
     "definition": "Someone who selects according to the eclectic method.",
-    "example": "The GRE passage introduced a _______ to explain the shift in viewpoint for that question. as it is close to heterogeneous.",
+    "example": "Her _______ playlist mixes jazz, folk, and classical music.",
+    "example_bn": "তার বৈচিত্র্যময় প্লেলিস্টে জ্যাজ, লোকসংগীত ও শাস্ত্রীয় সংগীতের মিশ্রণ রয়েছে।",
     "synonyms": [
       "diverse",
       "varied"
@@ -315,7 +330,8 @@
     "phonetic": "/əˈfeɪs/",
     "bangla": "নিষ্কাশন",
     "definition": "To erase (as anything impressed or inscribed upon a surface); to render illegible or indiscernible.",
-    "example": "While analyzing the claim, students needed to _______ before evaluating the counterpoint for a stronger interpretation. to explain the idea of to erase (as anything impressed or inscribed upon.",
+    "example": "Centuries of wind slowly _______ inscriptions on old stone.",
+    "example_bn": "শতাব্দীর পর শতাব্দী ধরে বাতাস ধীরে ধীরে পুরনো পাথরের খোদাই মুছে দেয়।",
     "synonyms": [
       "erase",
       "wipe out"
@@ -336,7 +352,8 @@
     "phonetic": "/ˌɛfəˈvɛsənt/",
     "bangla": "উজ্জ্বল",
     "definition": "(of a liquid) Giving off bubbles; fizzy.",
-    "example": "The writer's position seemed _______ according to the evidence provided within the discussion. where a similar notion is bubbly.",
+    "example": "Her _______ personality brightened the entire office.",
+    "example_bn": "তার প্রাণবন্ত ও উচ্ছ্বসিত ব্যক্তিত্ব পুরো অফিসকে আলোকিত করেছিল।",
     "synonyms": [
       "bubbly",
       "lively"
@@ -357,7 +374,8 @@
     "phonetic": "/əˈɡɹiː.dʒi.əs/",
     "bangla": "জঘন্য",
     "definition": "Usually in a negative sense: conspicuous, exceptional, outstanding.",
-    "example": "The critic described the perspective as _______ when compared with standard theories in the text. with focus on usually in a negative sense: conspicuous, exceptional, outstanding.",
+    "example": "The referee's _______ error cost the team the match.",
+    "example_bn": "রেফারির জঘন্য ভুলের কারণে দলটিকে ম্যাচটি হারতে হলো।",
     "synonyms": [
       "shocking",
       "terrible"
@@ -378,7 +396,8 @@
     "phonetic": "/əˈluː.sɪ.de͡ɪt/",
     "bangla": "ব্যাখ্যা করা",
     "definition": "To make clear; to clarify; to shed light upon.",
-    "example": "In the final paragraph, the reviewer decided to _______ without weakening the central thesis during the reasoning task. as it is close to explicate.",
+    "example": "These simple diagrams help _______ the complex theory.",
+    "example_bn": "এই সহজ চিত্রগুলো জটিল তত্ত্বটিকে স্পষ্টভাবে ব্যাখ্যা করতে সাহায্য করে।",
     "synonyms": [
       "explain",
       "clarify"
@@ -399,7 +418,8 @@
     "phonetic": "/ˈɛm.jə.leɪt/",
     "bangla": "অনুকরণ করা",
     "definition": "To attempt to equal or be the same as.",
-    "example": "Before choosing an option, candidates tried to _______ without weakening the central thesis during the reasoning task. as it is close to copy.",
+    "example": "Young athletes often try to _______ their favorite heroes.",
+    "example_bn": "তরুণ ক্রীড়াবিদরা প্রায়ই তাদের প্রিয় নায়কদের অনুকরণ করার চেষ্টা করে।",
     "synonyms": [
       "imitate",
       "copy"

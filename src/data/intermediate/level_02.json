@@ -7,6 +7,7 @@
     "bangla": "বোঝা, উপলব্ধি করা",
     "definition": "To grasp the meaning of something fully",
     "example": "It is difficult to fully _______ the scale of damage caused by the earthquake.",
+    "example_bn": "ভূমিকম্পে সৃষ্ট ক্ষয়ক্ষতির মাত্রা পুরোপুরি উপলব্ধি করা কঠিন।",
     "synonyms": [
       "understand",
       "grasp"
@@ -28,6 +29,7 @@
     "bangla": "আপোষ করা",
     "definition": "An agreement reached by each side making concessions",
     "example": "Reaching a _______ is often necessary in international trade negotiations.",
+    "example_bn": "আন্তর্জাতিক বাণিজ্য আলোচনায় প্রায়ই একটি আপোষে পৌঁছানো প্রয়োজন হয়।",
     "synonyms": [
       "agreement",
       "settlement"
@@ -49,6 +51,7 @@
     "bangla": "স্বীকার করা, মেনে নেওয়া",
     "definition": "To admit that something is true after denying it",
     "example": "The politician had to _______ that the new tax policy had hurt low-income families.",
+    "example_bn": "রাজনীতিবিদকে মেনে নিতে হলো যে নতুন কর নীতি নিম্নআয়ের পরিবারগুলোকে ক্ষতিগ্রস্ত করেছে।",
     "synonyms": [
       "admit",
       "acknowledge"
@@ -70,6 +73,7 @@
     "bangla": "একসাথে ঘটা",
     "definition": "Existing or happening at the same time",
     "example": "The two projects ran _______ and shared resources from the same department.",
+    "example_bn": "দুটি প্রকল্প একসাথে চলেছে এবং একই বিভাগের সম্পদ ব্যবহার করেছে।",
     "synonyms": [
       "simultaneous",
       "parallel"
@@ -91,6 +95,7 @@
     "bangla": "সহায়ক, অনুকূল",
     "definition": "Making a certain outcome likely or possible",
     "example": "A quiet study environment is _______ to concentration and academic achievement.",
+    "example_bn": "একটি শান্ত পড়ার পরিবেশ মনোযোগ এবং শিক্ষাগত সাফল্যের জন্য সহায়ক।",
     "synonyms": [
       "favorable",
       "helpful"
@@ -112,6 +117,7 @@
     "bangla": "মোকাবেলা করা",
     "definition": "To face up to and deal with a problem directly",
     "example": "Leaders must be willing to _______ difficult issues rather than avoiding them.",
+    "example_bn": "নেতাদের কঠিন সমস্যাগুলো এড়িয়ে না গিয়ে সেগুলো মোকাবেলা করতে ইচ্ছুক হতে হবে।",
     "synonyms": [
       "face",
       "tackle"
@@ -133,6 +139,7 @@
     "bangla": "ঐকমত্য",
     "definition": "General agreement among a group of people",
     "example": "There is a growing _______ among scientists that action on climate change is urgent.",
+    "example_bn": "বিজ্ঞানীদের মধ্যে ক্রমবর্ধমান ঐকমত্য রয়েছে যে জলবায়ু পরিবর্তন মোকাবেলায় জরুরি পদক্ষেপ প্রয়োজন।",
     "synonyms": [
       "agreement",
       "harmony"
@@ -154,6 +161,7 @@
     "bangla": "গঠন করা",
     "definition": "To be a part of a whole; to make up something",
     "example": "Women _______ more than half of the university's student population this year.",
+    "example_bn": "এ বছর বিশ্ববিদ্যালয়ের মোট শিক্ষার্থীর অর্ধেকেরও বেশি নারী।",
     "synonyms": [
       "form",
       "make up"
@@ -175,6 +183,7 @@
     "bangla": "সীমাবদ্ধ করা",
     "definition": "To severely restrict the scope or activity of something",
     "example": "Lack of funding continues to _______ scientific research in developing countries.",
+    "example_bn": "তহবিলের অভাব উন্নয়নশীল দেশগুলোতে বৈজ্ঞানিক গবেষণাকে সীমাবদ্ধ করে চলেছে।",
     "synonyms": [
       "restrict",
       "limit"
@@ -196,6 +205,7 @@
     "bangla": "গভীরভাবে চিন্তা করা",
     "definition": "To think deeply about something; to consider doing something",
     "example": "Before making a major decision, it is wise to _______ all possible consequences.",
+    "example_bn": "কোনো বড় সিদ্ধান্ত নেওয়ার আগে সম্ভাব্য সব পরিণতি নিয়ে গভীরভাবে চিন্তা করা বুদ্ধিমানের কাজ।",
     "synonyms": [
       "consider",
       "reflect"
@@ -217,6 +227,7 @@
     "bangla": "খণ্ডন করা",
     "definition": "To assert the opposite of a statement made by someone",
     "example": "The new data appears to _______ the earlier research on the effects of the drug.",
+    "example_bn": "নতুন তথ্যটি ওষুধের প্রভাব সম্পর্কিত পূর্ববর্তী গবেষণাকে খণ্ডন করছে বলে মনে হচ্ছে।",
     "synonyms": [
       "deny",
       "oppose"
@@ -238,6 +249,7 @@
     "bangla": "দৃঢ় বিশ্বাস",
     "definition": "A firmly held belief or opinion",
     "example": "She spoke with great _______ about the urgent need to reform the healthcare system.",
+    "example_bn": "তিনি স্বাস্থ্যসেবা ব্যবস্থার জরুরি সংস্কারের প্রয়োজনীয়তা নিয়ে দৃঢ় বিশ্বাসের সাথে কথা বলেছেন।",
     "synonyms": [
       "belief",
       "certainty"
@@ -259,6 +271,7 @@
     "bangla": "সম্পর্কযুক্ত করা",
     "definition": "To have a mutual relationship or connection with something",
     "example": "Research shows that poverty levels closely _______ with poor health outcomes.",
+    "example_bn": "গবেষণায় দেখা গেছে যে দারিদ্র্যের মাত্রা খারাপ স্বাস্থ্য পরিস্থিতির সাথে ঘনিষ্ঠভাবে সম্পর্কিত।",
     "synonyms": [
       "connect",
       "relate"
@@ -280,6 +293,7 @@
     "bangla": "সমকক্ষ ব্যক্তি বা বস্তু",
     "definition": "A person or thing that has the same function as another in a different place",
     "example": "The British minister met with his Chinese _______ to discuss trade agreements.",
+    "example_bn": "ব্রিটিশ মন্ত্রী বাণিজ্য চুক্তি নিয়ে আলোচনা করতে তাঁর চীনা সমকক্ষের সাথে সাক্ষাৎ করেছেন।",
     "synonyms": [
       "equivalent",
       "parallel"
@@ -301,6 +315,7 @@
     "bangla": "সমালোচনা করা",
     "definition": "A detailed analysis and assessment of something",
     "example": "The students were asked to write a _______ of the novel's main themes.",
+    "example_bn": "শিক্ষার্থীদের উপন্যাসটির মূল বিষয়বস্তু নিয়ে একটি সমালোচনামূলক বিশ্লেষণ লিখতে বলা হয়েছে।",
     "synonyms": [
       "analysis",
       "evaluation"
@@ -322,6 +337,7 @@
     "bangla": "পরিণতিতে পৌঁছানো",
     "definition": "To reach a climax or point of highest development",
     "example": "Years of hard work finally _______ in her winning the prestigious national award.",
+    "example_bn": "বছরের পর বছর কঠোর পরিশ্রমের পরিণতিতে তিনি মর্যাদাপূর্ণ জাতীয় পুরস্কার জিতেছেন।",
     "synonyms": [
       "result in",
       "peak"
@@ -343,6 +359,7 @@
     "bangla": "ক্রমবর্ধমান, সঞ্চিত",
     "definition": "Increasing or increased by successive additions",
     "example": "The _______ effect of small daily habits can lead to significant long-term results.",
+    "example_bn": "প্রতিদিনের ছোট ছোট অভ্যাসের ক্রমবর্ধমান প্রভাব দীর্ঘমেয়াদে উল্লেখযোগ্য ফলাফল বয়ে আনতে পারে।",
     "synonyms": [
       "increasing",
       "growing"
@@ -364,6 +381,7 @@
     "bangla": "নিয়ন্ত্রণ করা, রোধ করা",
     "definition": "To restrain or keep something in check",
     "example": "The new law aims to _______ the excessive use of plastic packaging in stores.",
+    "example_bn": "নতুন আইনটির লক্ষ্য দোকানগুলোতে প্লাস্টিক মোড়কের অতিরিক্ত ব্যবহার নিয়ন্ত্রণ করা।",
     "synonyms": [
       "restrict",
       "control"
@@ -385,6 +403,7 @@
     "bangla": "বিতর্কযোগ্য",
     "definition": "Open to discussion or argument; not certain",
     "example": "Whether social media has a positive effect on society is highly _______.",
+    "example_bn": "সামাজিক মাধ্যম সমাজে ইতিবাচক প্রভাব ফেলে কি না তা অত্যন্ত বিতর্কযোগ্য।",
     "synonyms": [
       "controversial",
       "questionable"
@@ -406,6 +425,7 @@
     "bangla": "অনুমান করা, নিষ্কর্ষ টানা",
     "definition": "To arrive at a conclusion by reasoning from evidence",
     "example": "From the clues gathered, the detective was able to _______ who had committed the crime.",
+    "example_bn": "সংগৃহীত সূত্রগুলো থেকে গোয়েন্দা অনুমান করতে পেরেছিলেন কে অপরাধটি করেছে।",
     "synonyms": [
       "conclude",
       "infer"

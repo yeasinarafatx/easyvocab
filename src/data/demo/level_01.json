@@ -5,8 +5,9 @@
     "phonetic": "/məˈtɪkjələs/",
     "bangla": "খুব যত্নবান ও খুঁটিনাটি বিষয়ে মনোযোগী",
     "example": "For the IELTS writing task, _______ planning can significantly improve your band score.",
-    "synonyms": ["careful","thorough"],
-    "antonyms": ["careless","sloppy"]
+    "example_bn": "আইইএলটিএস রাইটিং টাস্কের জন্য নিখুঁত ও যত্নশীল পরিকল্পনা আপনার ব্যান্ড স্কোর উল্লেখযোগ্যভাবে বাড়াতে পারে।",
+    "synonyms": ["careful", "thorough"],
+    "antonyms": ["careless", "sloppy"]
   },
   {
     "word": "ubiquitous",
@@ -14,17 +15,19 @@
     "phonetic": "/juːˈbɪkwɪtəs/",
     "bangla": "সর্বত্র বিদ্যমান",
     "example": "Smartphones have become so _______ that even remote villages use mobile payments.",
-    "synonyms": ["everywhere","widespread"],
-    "antonyms": ["rare","scarce"]
+    "example_bn": "স্মার্টফোন এতটাই সর্বত্র বিদ্যমান হয়ে গেছে যে দুর্গম গ্রামেও এখন মোবাইল পেমেন্ট ব্যবহৃত হয়।",
+    "synonyms": ["everywhere", "widespread"],
+    "antonyms": ["rare", "scarce"]
   },
   {
     "word": "pragmatic",
     "pos": "adjective",
     "phonetic": "/præɡˈmætɪk/",
     "bangla": "বাস্তবসম্মত ও কার্যকর সিদ্ধান্তভিত্তিক",
-    "example": "During the interview, employers expect candidates to propose _______ solutions to practical problems.",
-    "synonyms": ["practical","realistic"],
-    "antonyms": ["impractical","idealistic"]
+    "example": "During the interview, employers expect _______ solutions to practical problems.",
+    "example_bn": "সাক্ষাৎকারের সময় নিয়োগদাতারা বাস্তব সমস্যার জন্য বাস্তবসম্মত সমাধান আশা করেন।",
+    "synonyms": ["practical", "realistic"],
+    "antonyms": ["impractical", "idealistic"]
   },
   {
     "word": "ameliorate",
@@ -32,8 +35,9 @@
     "phonetic": "/əˈmiːliəreɪt/",
     "bangla": "উন্নত করা বা কষ্ট কমানো",
     "example": "The new policy aims to _______ traffic congestion in the city center.",
-    "synonyms": ["improve","ease"],
-    "antonyms": ["worsen","harm"]
+    "example_bn": "নতুন নীতিটির লক্ষ্য শহরের কেন্দ্রস্থলের যানজট কমানো ও পরিস্থিতির উন্নতি করা।",
+    "synonyms": ["improve", "ease"],
+    "antonyms": ["worsen", "harm"]
   },
   {
     "word": "resilient",
@@ -41,8 +45,9 @@
     "phonetic": "/rɪˈzɪliənt/",
     "bangla": "সহনশীল ও দ্রুত ঘুরে দাঁড়াতে সক্ষম",
     "example": "A _______ economy is better able to recover from unexpected shocks.",
-    "synonyms": ["tough","adaptable"],
-    "antonyms": ["fragile","weak"]
+    "example_bn": "একটি সহনশীল অর্থনীতি অপ্রত্যাশিত ধাক্কা সামলে দ্রুত ঘুরে দাঁড়াতে পারে।",
+    "synonyms": ["tough", "adaptable"],
+    "antonyms": ["fragile", "weak"]
   },
   {
     "word": "scrutinize",
@@ -50,8 +55,9 @@
     "phonetic": "/ˈskruːtənaɪz/",
     "bangla": "খুব ভালোভাবে পরীক্ষা করা",
     "example": "Examiners will closely _______ your essay for coherence and evidence.",
-    "synonyms": ["examine","inspect"],
-    "antonyms": ["ignore","overlook"]
+    "example_bn": "পরীক্ষকেরা ধারাবাহিকতা ও যুক্তিপ্রমাণের জন্য আপনার রচনাটি খুব সূক্ষ্মভাবে পরীক্ষা করবেন।",
+    "synonyms": ["examine", "inspect"],
+    "antonyms": ["ignore", "overlook"]
   },
   {
     "word": "coherent",
@@ -59,8 +65,9 @@
     "phonetic": "/koʊˈhɪrənt/",
     "bangla": "সুসংগঠিত ও যৌক্তিক",
     "example": "To score well, present a _______ argument with clear supporting points.",
-    "synonyms": ["logical","clear"],
-    "antonyms": ["confused","unclear"]
+    "example_bn": "ভালো নম্বর পেতে স্পষ্ট সহায়ক যুক্তিসহ একটি সুসংগঠিত বক্তব্য উপস্থাপন করুন।",
+    "synonyms": ["logical", "clear"],
+    "antonyms": ["confused", "unclear"]
   },
   {
     "word": "feasible",
@@ -68,8 +75,9 @@
     "phonetic": "/ˈfiːzəbəl/",
     "bangla": "বাস্তবায়নযোগ্য",
     "example": "The board requested a cost-effective and _______ plan that fits the budget.",
-    "synonyms": ["possible","workable"],
-    "antonyms": ["impossible","unworkable"]
+    "example_bn": "বোর্ড বাজেটের মধ্যে সাশ্রয়ী ও বাস্তবায়নযোগ্য একটি পরিকল্পনা চেয়েছে।",
+    "synonyms": ["possible", "workable"],
+    "antonyms": ["impossible", "unworkable"]
   },
   {
     "word": "lucid",
@@ -77,8 +85,9 @@
     "phonetic": "/ˈluːsɪd/",
     "bangla": "স্বচ্ছ ও সহজবোধ্য",
     "example": "Provide a _______ explanation so readers can follow your reasoning easily.",
-    "synonyms": ["clear","plain"],
-    "antonyms": ["unclear","confusing"]
+    "example_bn": "একটি স্বচ্ছ ও সহজবোধ্য ব্যাখ্যা দিন যাতে পাঠকেরা সহজেই আপনার যুক্তি বুঝতে পারেন।",
+    "synonyms": ["clear", "plain"],
+    "antonyms": ["unclear", "confusing"]
   },
   {
     "word": "intricate",
@@ -86,8 +95,9 @@
     "phonetic": "/ˈɪntrɪkət/",
     "bangla": "জটিল ও সূক্ষ্ম বিবরণসমৃদ্ধ",
     "example": "The study describes an _______ system of interrelated factors.",
-    "synonyms": ["complex","detailed"],
-    "antonyms": ["simple","plain"]
+    "example_bn": "গবেষণাটি পরস্পর সম্পর্কযুক্ত উপাদানগুলোর একটি জটিল ও সূক্ষ্ম ব্যবস্থা বর্ণনা করে।",
+    "synonyms": ["complex", "detailed"],
+    "antonyms": ["simple", "plain"]
   },
   {
     "word": "prolific",
@@ -95,8 +105,9 @@
     "phonetic": "/prəˈlɪfɪk/",
     "bangla": "প্রচুর উৎপাদনশীল বা ফলপ্রসূ",
     "example": "A _______ researcher publishes several high-quality papers each year.",
-    "synonyms": ["productive","fruitful"],
-    "antonyms": ["unproductive","barren"]
+    "example_bn": "একজন অত্যন্ত উৎপাদনশীল গবেষক প্রতি বছর বেশ কয়েকটি উচ্চমানের গবেষণাপত্র প্রকাশ করেন।",
+    "synonyms": ["productive", "fruitful"],
+    "antonyms": ["unproductive", "barren"]
   },
   {
     "word": "mitigate",
@@ -104,8 +115,9 @@
     "phonetic": "/ˈmɪtɪɡeɪt/",
     "bangla": "ক্ষতি বা তীব্রতা কমানো",
     "example": "To _______ risk, the bank diversified its loan portfolio.",
-    "synonyms": ["reduce","lessen"],
-    "antonyms": ["worsen","increase"]
+    "example_bn": "ঝুঁকি কমাতে ব্যাংকটি তাদের ঋণ পোর্টফোলিওতে বৈচিত্র্য এনেছে।",
+    "synonyms": ["reduce", "lessen"],
+    "antonyms": ["worsen", "increase"]
   },
   {
     "word": "diligent",
@@ -113,8 +125,9 @@
     "phonetic": "/ˈdɪlɪdʒənt/",
     "bangla": "পরিশ্রমী ও অধ্যবসায়ী",
     "example": "A _______ student practices vocabulary consistently every day.",
-    "synonyms": ["hardworking","careful"],
-    "antonyms": ["lazy","careless"]
+    "example_bn": "একজন পরিশ্রমী শিক্ষার্থী প্রতিদিন নিয়মিত শব্দভান্ডার অনুশীলন করে।",
+    "synonyms": ["hardworking", "careful"],
+    "antonyms": ["lazy", "careless"]
   },
   {
     "word": "salient",
@@ -122,8 +135,9 @@
     "phonetic": "/ˈseɪliənt/",
     "bangla": "সবচেয়ে গুরুত্বপূর্ণ বা চোখে পড়ার মতো",
     "example": "In your summary, emphasize the most _______ findings first.",
-    "synonyms": ["notable","main"],
-    "antonyms": ["minor","hidden"]
+    "example_bn": "আপনার সারসংক্ষেপে সবচেয়ে গুরুত্বপূর্ণ ফলাফলগুলো প্রথমে তুলে ধরুন।",
+    "synonyms": ["notable", "main"],
+    "antonyms": ["minor", "hidden"]
   },
   {
     "word": "consolidate",
@@ -131,8 +145,9 @@
     "phonetic": "/kənˈsɑːlɪdeɪt/",
     "bangla": "একত্র করে শক্তিশালী করা",
     "example": "During revision week, _______ your notes into a single, concise guide.",
-    "synonyms": ["combine","strengthen"],
-    "antonyms": ["divide","weaken"]
+    "example_bn": "রিভিশন সপ্তাহে আপনার নোটগুলো একত্র করে একটি সংক্ষিপ্ত গাইড তৈরি করুন।",
+    "synonyms": ["combine", "strengthen"],
+    "antonyms": ["divide", "weaken"]
   },
   {
     "word": "tenacious",
@@ -140,8 +155,9 @@
     "phonetic": "/təˈneɪʃəs/",
     "bangla": "দৃঢ়সংকল্প ও হাল না রাখা",
     "example": "Successful learners are _______ in practice and do not give up.",
-    "synonyms": ["determined","persistent"],
-    "antonyms": ["weak","yielding"]
+    "example_bn": "সফল শিক্ষার্থীরা অনুশীলনে দৃঢ়সংকল্প থাকে এবং কখনো হাল ছাড়ে না।",
+    "synonyms": ["determined", "persistent"],
+    "antonyms": ["weak", "yielding"]
   },
   {
     "word": "disparity",
@@ -149,8 +165,9 @@
     "phonetic": "/dɪˈspærəti/",
     "bangla": "অসমতা বা পার্থক্য",
     "example": "The report highlights the _______ in educational access across regions.",
-    "synonyms": ["gap","inequality"],
-    "antonyms": ["equality","similarity"]
+    "example_bn": "প্রতিবেদনটি বিভিন্ন অঞ্চলের মধ্যে শিক্ষার সুযোগের অসমতা তুলে ধরে।",
+    "synonyms": ["gap", "inequality"],
+    "antonyms": ["equality", "similarity"]
   },
   {
     "word": "astute",
@@ -158,8 +175,9 @@
     "phonetic": "/əˈstuːt/",
     "bangla": "তীক্ষ্ণবুদ্ধিসম্পন্ন ও বিচক্ষণ",
     "example": "An _______ analyst quickly identifies emerging market trends.",
-    "synonyms": ["sharp","clever"],
-    "antonyms": ["foolish","naive"]
+    "example_bn": "একজন বিচক্ষণ বিশ্লেষক দ্রুত বাজারের নতুন প্রবণতা চিহ্নিত করতে পারেন।",
+    "synonyms": ["sharp", "clever"],
+    "antonyms": ["foolish", "naive"]
   },
   {
     "word": "paramount",
@@ -167,8 +185,9 @@
     "phonetic": "/ˈpærəmaʊnt/",
     "bangla": "সর্বোচ্চ গুরুত্বপূর্ণ",
     "example": "Ensuring user privacy is _______ when designing digital services.",
-    "synonyms": ["supreme","chief"],
-    "antonyms": ["minor","trivial"]
+    "example_bn": "ডিজিটাল সেবা ডিজাইনের ক্ষেত্রে ব্যবহারকারীর গোপনীয়তা নিশ্চিত করা সর্বোচ্চ গুরুত্বপূর্ণ।",
+    "synonyms": ["supreme", "chief"],
+    "antonyms": ["minor", "trivial"]
   },
   {
     "word": "expedite",
@@ -176,7 +195,8 @@
     "phonetic": "/ˈekspədaɪt/",
     "bangla": "দ্রুততর করা",
     "example": "To meet the deadline, the team used automation to _______ the review process.",
-    "synonyms": ["speed up","hasten"],
-    "antonyms": ["delay","slow down"]
+    "example_bn": "সময়সীমা মেনে কাজ শেষ করতে দলটি পর্যালোচনা প্রক্রিয়া দ্রুততর করতে অটোমেশন ব্যবহার করেছে।",
+    "synonyms": ["speed up", "hasten"],
+    "antonyms": ["delay", "slow down"]
   }
 ]

@@ -1,22 +1,202 @@
 [
-  {"word":"edit","pos":"verb","phonetic":"/ˈedɪt/","bangla":"সম্পাদনা করা","example":"Please edit your essay before submission.","synonyms":["revise","correct"],"antonyms":[]},
-  {"word":"element","pos":"noun","phonetic":"/ˈelɪmənt/","bangla":"উপাদান","example":"Water is an essential element for life.","synonyms":["part","component"],"antonyms":["whole"]},
-  {"word":"emerge","pos":"verb","phonetic":"/ɪˈmɜːdʒ/","bangla":"উদ্ভূত হওয়া","example":"New trends emerge every year.","synonyms":["appear","arise"],"antonyms":["disappear","fade"]},
-  {"word":"emphasis","pos":"noun","phonetic":"/ˈemfəsɪs/","bangla":"গুরুত্বারোপ","example":"The course places emphasis on speaking.","synonyms":["focus","stress"],"antonyms":["neglect"]},
-  {"word":"enable","pos":"verb","phonetic":"/ɪˈneɪbəl/","bangla":"সক্ষম করা","example":"Scholarships enable students to study abroad.","synonyms":["allow","help"],"antonyms":["prevent","block"]},
-  {"word":"encounter","pos":"verb/noun","phonetic":"/ɪnˈkaʊntər/","bangla":"মুখোমুখি হওয়া","example":"Tourists may encounter language barriers.","synonyms":["face","meet"],"antonyms":["avoid"]},
-  {"word":"energy","pos":"noun","phonetic":"/ˈenədʒi/","bangla":"শক্তি","example":"Factories need a steady energy supply.","synonyms":["power","strength"],"antonyms":[]},
-  {"word":"enforce","pos":"verb","phonetic":"/ɪnˈfɔːs/","bangla":"প্রয়োগ করা","example":"Police enforce traffic laws strictly.","synonyms":["apply","impose"],"antonyms":["ignore","relax"]},
-  {"word":"enhance","pos":"verb","phonetic":"/ɪnˈhɑːns/","bangla":"উন্নত করা","example":"Reading can enhance vocabulary skills.","synonyms":["improve","boost"],"antonyms":["worsen","reduce"]},
-  {"word":"ensure","pos":"verb","phonetic":"/ɪnˈʃʊə/","bangla":"নিশ্চিত করা","example":"Please ensure all forms are complete.","synonyms":["guarantee","make sure"],"antonyms":[]},
-  {"word":"environment","pos":"noun","phonetic":"/ɪnˈvaɪrənmənt/","bangla":"পরিবেশ","example":"We must protect the natural environment.","synonyms":["surroundings","nature"],"antonyms":[]},
-  {"word":"equal","pos":"adjective","phonetic":"/ˈiːkwəl/","bangla":"সমান","example":"Everyone deserves equal opportunities.","synonyms":["same","even"],"antonyms":["unequal","different"]},
-  {"word":"establish","pos":"verb","phonetic":"/ɪˈstæblɪʃ/","bangla":"প্রতিষ্ঠা করা","example":"They established a new training center.","synonyms":["set up","found"],"antonyms":["end","destroy"]},
-  {"word":"estimate","pos":"verb/noun","phonetic":"/ˈestɪmeɪt/","bangla":"আনুমান করা","example":"Experts estimate costs for the project.","synonyms":["guess","judge"],"antonyms":[]},
-  {"word":"ethical","pos":"adjective","phonetic":"/ˈeθɪkəl/","bangla":"নৈতিক","example":"Researchers must follow ethical rules.","synonyms":["moral","honest"],"antonyms":["unethical","immoral"]},
-  {"word":"evaluate","pos":"verb","phonetic":"/ɪˈvæljueɪt/","bangla":"মূল্যায়ন করা","example":"Teachers evaluate students' performance.","synonyms":["assess","judge"],"antonyms":[]},
-  {"word":"evidence","pos":"noun","phonetic":"/ˈevɪdəns/","bangla":"প্রমাণ","example":"There is clear evidence of climate change.","synonyms":["proof","sign"],"antonyms":[]},
-  {"word":"evolve","pos":"verb","phonetic":"/ɪˈvɒlv/","bangla":"বিবর্তিত হওয়া","example":"Languages evolve over long periods.","synonyms":["develop","grow"],"antonyms":[]},
-  {"word":"exceed","pos":"verb","phonetic":"/ɪkˈsiːd/","bangla":"অতিক্রম করা","example":"Demand may exceed supply this year.","synonyms":["surpass","go beyond"],"antonyms":["fall short"]},
-  {"word":"exclude","pos":"verb","phonetic":"/ɪkˈskluːd/","bangla":"বাদ দেওয়া","example":"The survey excluded children under ten.","synonyms":["leave out","omit"],"antonyms":["include","add"]}
+  {
+    "word": "edit",
+    "pos": "verb",
+    "phonetic": "/ˈedɪt/",
+    "bangla": "সম্পাদনা করা",
+    "example": "Please edit your essay before submission.",
+    "example_bn": "জমা দেওয়ার আগে অনুগ্রহ করে আপনার রচনাটি সম্পাদনা করুন।",
+    "synonyms": ["revise", "correct"],
+    "antonyms": []
+  },
+  {
+    "word": "element",
+    "pos": "noun",
+    "phonetic": "/ˈelɪmənt/",
+    "bangla": "উপাদান",
+    "example": "Water is an essential element for life.",
+    "example_bn": "পানি জীবনের জন্য একটি অপরিহার্য উপাদান।",
+    "synonyms": ["part", "component"],
+    "antonyms": ["whole"]
+  },
+  {
+    "word": "emerge",
+    "pos": "verb",
+    "phonetic": "/ɪˈmɜːdʒ/",
+    "bangla": "উদ্ভূত হওয়া",
+    "example": "New trends emerge every year.",
+    "example_bn": "প্রতি বছর নতুন নতুন প্রবণতা উদ্ভূত হয়।",
+    "synonyms": ["appear", "arise"],
+    "antonyms": ["disappear", "fade"]
+  },
+  {
+    "word": "emphasis",
+    "pos": "noun",
+    "phonetic": "/ˈemfəsɪs/",
+    "bangla": "গুরুত্বারোপ",
+    "example": "The course places emphasis on speaking.",
+    "example_bn": "কোর্সটিতে কথা বলার দক্ষতার ওপর গুরুত্বারোপ করা হয়।",
+    "synonyms": ["focus", "stress"],
+    "antonyms": ["neglect"]
+  },
+  {
+    "word": "enable",
+    "pos": "verb",
+    "phonetic": "/ɪˈneɪbəl/",
+    "bangla": "সক্ষম করা",
+    "example": "Scholarships enable students to study abroad.",
+    "example_bn": "বৃত্তি শিক্ষার্থীদের বিদেশে পড়াশোনা করতে সক্ষম করে।",
+    "synonyms": ["allow", "help"],
+    "antonyms": ["prevent", "block"]
+  },
+  {
+    "word": "encounter",
+    "pos": "verb/noun",
+    "phonetic": "/ɪnˈkaʊntər/",
+    "bangla": "মুখোমুখি হওয়া",
+    "example": "Tourists may encounter language barriers.",
+    "example_bn": "পর্যটকেরা ভাষাগত বাধার মুখোমুখি হতে পারেন।",
+    "synonyms": ["face", "meet"],
+    "antonyms": ["avoid"]
+  },
+  {
+    "word": "energy",
+    "pos": "noun",
+    "phonetic": "/ˈenədʒi/",
+    "bangla": "শক্তি",
+    "example": "Factories need a steady energy supply.",
+    "example_bn": "কারখানাগুলোর নিরবচ্ছিন্ন শক্তি সরবরাহ প্রয়োজন।",
+    "synonyms": ["power", "strength"],
+    "antonyms": []
+  },
+  {
+    "word": "enforce",
+    "pos": "verb",
+    "phonetic": "/ɪnˈfɔːs/",
+    "bangla": "প্রয়োগ করা",
+    "example": "Police enforce traffic laws strictly.",
+    "example_bn": "পুলিশ কঠোরভাবে ট্রাফিক আইন প্রয়োগ করে।",
+    "synonyms": ["apply", "impose"],
+    "antonyms": ["ignore", "relax"]
+  },
+  {
+    "word": "enhance",
+    "pos": "verb",
+    "phonetic": "/ɪnˈhɑːns/",
+    "bangla": "উন্নত করা",
+    "example": "Reading can enhance vocabulary skills.",
+    "example_bn": "পড়াশোনা শব্দভান্ডারের দক্ষতা উন্নত করতে পারে।",
+    "synonyms": ["improve", "boost"],
+    "antonyms": ["worsen", "reduce"]
+  },
+  {
+    "word": "ensure",
+    "pos": "verb",
+    "phonetic": "/ɪnˈʃʊə/",
+    "bangla": "নিশ্চিত করা",
+    "example": "Please ensure all forms are complete.",
+    "example_bn": "অনুগ্রহ করে নিশ্চিত করুন যে সব ফর্ম পূরণ করা হয়েছে।",
+    "synonyms": ["guarantee", "make sure"],
+    "antonyms": []
+  },
+  {
+    "word": "environment",
+    "pos": "noun",
+    "phonetic": "/ɪnˈvaɪrənmənt/",
+    "bangla": "পরিবেশ",
+    "example": "We must protect the natural environment.",
+    "example_bn": "আমাদের প্রাকৃতিক পরিবেশ রক্ষা করতে হবে।",
+    "synonyms": ["surroundings", "nature"],
+    "antonyms": []
+  },
+  {
+    "word": "equal",
+    "pos": "adjective",
+    "phonetic": "/ˈiːkwəl/",
+    "bangla": "সমান",
+    "example": "Everyone deserves equal opportunities.",
+    "example_bn": "সবারই সমান সুযোগ পাওয়ার অধিকার আছে।",
+    "synonyms": ["same", "even"],
+    "antonyms": ["unequal", "different"]
+  },
+  {
+    "word": "establish",
+    "pos": "verb",
+    "phonetic": "/ɪˈstæblɪʃ/",
+    "bangla": "প্রতিষ্ঠা করা",
+    "example": "They established a new training center.",
+    "example_bn": "তারা একটি নতুন প্রশিক্ষণ কেন্দ্র প্রতিষ্ঠা করেছে।",
+    "synonyms": ["set up", "found"],
+    "antonyms": ["end", "destroy"]
+  },
+  {
+    "word": "estimate",
+    "pos": "verb/noun",
+    "phonetic": "/ˈestɪmeɪt/",
+    "bangla": "আনুমান করা",
+    "example": "Experts estimate costs for the project.",
+    "example_bn": "বিশেষজ্ঞরা প্রকল্পটির খরচ অনুমান করেন।",
+    "synonyms": ["guess", "judge"],
+    "antonyms": []
+  },
+  {
+    "word": "ethical",
+    "pos": "adjective",
+    "phonetic": "/ˈeθɪkəl/",
+    "bangla": "নৈতিক",
+    "example": "Researchers must follow ethical rules.",
+    "example_bn": "গবেষকদের অবশ্যই নৈতিক নিয়মকানুন মেনে চলতে হবে।",
+    "synonyms": ["moral", "honest"],
+    "antonyms": ["unethical", "immoral"]
+  },
+  {
+    "word": "evaluate",
+    "pos": "verb",
+    "phonetic": "/ɪˈvæljueɪt/",
+    "bangla": "মূল্যায়ন করা",
+    "example": "Teachers evaluate students' performance.",
+    "example_bn": "শিক্ষকেরা শিক্ষার্থীদের কর্মদক্ষতা মূল্যায়ন করেন।",
+    "synonyms": ["assess", "judge"],
+    "antonyms": []
+  },
+  {
+    "word": "evidence",
+    "pos": "noun",
+    "phonetic": "/ˈevɪdəns/",
+    "bangla": "প্রমাণ",
+    "example": "There is clear evidence of climate change.",
+    "example_bn": "জলবায়ু পরিবর্তনের স্পষ্ট প্রমাণ রয়েছে।",
+    "synonyms": ["proof", "sign"],
+    "antonyms": []
+  },
+  {
+    "word": "evolve",
+    "pos": "verb",
+    "phonetic": "/ɪˈvɒlv/",
+    "bangla": "বিবর্তিত হওয়া",
+    "example": "Languages evolve over long periods.",
+    "example_bn": "দীর্ঘ সময় ধরে ভাষা বিবর্তিত হয়।",
+    "synonyms": ["develop", "grow"],
+    "antonyms": []
+  },
+  {
+    "word": "exceed",
+    "pos": "verb",
+    "phonetic": "/ɪkˈsiːd/",
+    "bangla": "অতিক্রম করা",
+    "example": "Demand may exceed supply this year.",
+    "example_bn": "এ বছর চাহিদা সরবরাহকে অতিক্রম করতে পারে।",
+    "synonyms": ["surpass", "go beyond"],
+    "antonyms": ["fall short"]
+  },
+  {
+    "word": "exclude",
+    "pos": "verb",
+    "phonetic": "/ɪkˈskluːd/",
+    "bangla": "বাদ দেওয়া",
+    "example": "The survey excluded children under ten.",
+    "example_bn": "জরিপটিতে দশ বছরের কম বয়সী শিশুদের বাদ দেওয়া হয়েছে।",
+    "synonyms": ["leave out", "omit"],
+    "antonyms": ["include", "add"]
+  }
 ]

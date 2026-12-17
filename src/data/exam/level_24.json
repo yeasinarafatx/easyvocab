@@ -6,7 +6,8 @@
     "phonetic": "/kəˈlɛkʃən/",
     "bangla": "সংগ্রহ",
     "definition": "A set of items or amount of material procured or gathered together.",
-    "example": "In branch-level training, _______ helps explain operational procedures for practical understanding. where a similar notion is compendium.",
+    "example": "The branch improved overdue loan _______ by twelve percent.",
+    "example_bn": "শাখাটি মেয়াদোত্তীর্ণ ঋণ আদায় বারো শতাংশ বৃদ্ধি করেছে।",
     "synonyms": [
       "gathering",
       "set"
@@ -27,7 +28,8 @@
     "phonetic": "/ˈkɒmpaʊnd/",
     "bangla": "যৌগ",
     "definition": "An enclosure within which workers, prisoners, or soldiers are confined",
-    "example": "In bank exam practice, _______ is frequently tested in objective questions during assessments. to explain the idea of an enclosure within which workers, prisoners, or soldiers.",
+    "example": "The secure bank _______ houses the main regional vault.",
+    "example_bn": "সুরক্ষিত ব্যাংক প্রাঙ্গণটিতে প্রধান আঞ্চলিক ভল্ট অবস্থিত।",
     "synonyms": [
       "mixture",
       "enclosure"
@@ -47,7 +49,8 @@
     "phonetic": "/kənˈsjuːmə/",
     "bangla": "ভোক্তা",
     "definition": "One who, or that which, consumes.",
-    "example": "In financial operations, _______ plays an important role in decision-making in real scenarios. as it is close to related to consumer.",
+    "example": "Rising fuel prices directly affect everyday _______ spending.",
+    "example_bn": "জ্বালানির দাম বাড়লে তা সরাসরি দৈনন্দিন ভোক্তা ব্যয়ের ওপর প্রভাব ফেলে।",
     "synonyms": [
       "buyer",
       "customer"
@@ -68,7 +71,8 @@
     "phonetic": "/ˈkaʊntərˌpɑrti/",
     "bangla": "প্রতিপক্ষ",
     "definition": "The other party to a financial transaction",
-    "example": "In financial operations, _______ plays an important role in decision-making in real scenarios. as it is close to related to counterparty.",
+    "example": "Banks assess _______ credit risk before signing swap deals.",
+    "example_bn": "সোয়াপ চুক্তি সই করার আগে ব্যাংকগুলো প্রতিপক্ষের ঋণঝুঁকি মূল্যায়ন করে।",
     "synonyms": [
       "opposite party",
       "partner"
@@ -86,7 +90,8 @@
     "phonetic": "/ˈkrɛdɪtər/",
     "bangla": "পাওনাদার",
     "definition": "A person to whom a debt is owed.",
-    "example": "In bank exam practice, _______ is treated as a core concept for candidates. with focus on a person to whom a debt is owed.",
+    "example": "Each _______ filed a formal claim during the bankruptcy case.",
+    "example_bn": "দেউলিয়া মামলার সময় প্রতিটি পাওনাদার আনুষ্ঠানিক দাবি দাখিল করেছেন।",
     "synonyms": [
       "lender",
       "financier"
@@ -107,7 +112,8 @@
     "phonetic": "/dɪˈbɛntjʊə/",
     "bangla": "ডিবেঞ্চার",
     "definition": "A certificate that certifies an amount of money owed to someone; a certificate of indebtedness.",
-    "example": "In bank exam practice, _______ is treated as a core concept for candidates. with focus on a certificate that certifies an amount of money.",
+    "example": "The corporation issued a five-year _______ to raise capital.",
+    "example_bn": "মূলধন সংগ্রহের জন্য কর্পোরেশনটি পাঁচ বছর মেয়াদি ডিবেঞ্চার ইস্যু করেছে।",
     "synonyms": [
       "bond",
       "debt note"
@@ -125,7 +131,8 @@
     "phonetic": "/ˈdet.ə/",
     "bangla": "ঋণী",
     "definition": "A person or firm that owes money; one in debt; one who owes a debt",
-    "example": "In branch-level training, _______ helps explain operational procedures for practical understanding. where a similar notion is related to debtor.",
+    "example": "The _______ negotiated a lower monthly installment with the bank.",
+    "example_bn": "ঋণগ্রহীতা ব্যাংকের সাথে কম মাসিক কিস্তির বিষয়ে সমঝোতা করলেন।",
     "synonyms": [
       "borrower"
     ],
@@ -145,7 +152,8 @@
     "phonetic": "/dɪˈfɔːlt/",
     "bangla": "ডিফল্ট",
     "definition": "The condition of failing to meet an obligation.",
-    "example": "To reduce risk, officers must _______ before posting the final report in the branch office. with focus on the condition of failing to meet an obligation.",
+    "example": "Borrowers who _______ on payments risk losing their collateral.",
+    "example_bn": "যারা কিস্তি পরিশোধে খেলাপি হয়, তাদের জামানত হারানোর ঝুঁকি থাকে।",
     "synonyms": [
       "nonpayment",
       "failure"
@@ -166,7 +174,8 @@
     "phonetic": "/dɪsˈkaʊnt/",
     "bangla": "ডিসকাউন্ট",
     "definition": "A reduction in price.",
-    "example": "During reconciliation, analysts were asked to _______ while checking transaction history for the bank statement. as it is close to rebate.",
+    "example": "Banks often _______ trade bills to give exporters quick cash.",
+    "example_bn": "রপ্তানিকারকদের দ্রুত নগদ অর্থ দিতে ব্যাংকগুলো প্রায়ই বাণিজ্য বিল বাট্টা করে।",
     "synonyms": [
       "reduction",
       "rebate"
@@ -187,7 +196,8 @@
     "phonetic": "/ɪksˈʧeɪnʤəbəl/",
     "bangla": "বিনিময়যোগ্য",
     "definition": "adj Able to be exchanged.",
-    "example": "In bank exam practice, _______ is frequently tested in objective questions during assessments. to explain the idea of adj able to be exchanged.",
+    "example": "These government vouchers are _______ for cash at any branch.",
+    "example_bn": "এই সরকারি ভাউচারগুলো যেকোনো শাখায় নগদ অর্থে বিনিময়যোগ্য।",
     "synonyms": [
       "interchangeable",
       "convertible"
@@ -208,7 +218,8 @@
     "phonetic": "/ˈfɔɹˌɛks/",
     "bangla": "ফরেক্স",
     "definition": "Short for foreign exchange.",
-    "example": "For professional banking knowledge, _______ is frequently tested in objective questions during assessments. to explain the idea of short for foreign exchange.",
+    "example": "Global _______ markets operate twenty-four hours on weekdays.",
+    "example_bn": "বৈশ্বিক ফরেক্স বাজার কর্মদিবসে চব্বিশ ঘণ্টা চালু থাকে।",
     "synonyms": [
       "foreign exchange",
       "currency market"
@@ -226,7 +237,8 @@
     "phonetic": "/ˌɡæɹənˈtiː/",
     "bangla": "গ্যারান্টি",
     "definition": "Anything that assures a certain outcome.",
-    "example": "To reduce risk, officers must _______ to maintain financial accuracy during routine operations. to explain the idea of anything that assures a certain outcome.",
+    "example": "The parent company agreed to _______ the subsidiary's loan.",
+    "example_bn": "মূল কোম্পানিটি তার সহযোগী প্রতিষ্ঠানের ঋণের গ্যারান্টি দিতে রাজি হলো।",
     "synonyms": [
       "assurance",
       "warranty"
@@ -246,7 +258,8 @@
     "phonetic": "/ɪnˈdɛtɪd/",
     "bangla": "ঋণী",
     "definition": "To bring into debt; to place under obligation.",
-    "example": "The branch manager instructed staff to _______ for stronger compliance control in daily banking practice. where a similar notion is beholden.",
+    "example": "Heavy medical bills left the family deeply _______ to lenders.",
+    "example_bn": "বড় চিকিৎসার খরচ পরিবারটিকে ঋণদাতাদের কাছে গভীরভাবে ঋণী করে ফেলল।",
     "synonyms": [
       "owing",
       "obligated"
@@ -266,7 +279,8 @@
     "phonetic": "/[ɪnˈsɒlvn̩si]/",
     "bangla": "অসচ্ছলতা",
     "definition": "The condition of being insolvent; the state or condition of a person who is insolvent; the condition of one who is unable to pay his debts as they fall due, or in the usual course of trade and business.",
-    "example": "In bank exam practice, _______ is treated as a core concept for candidates. with focus on the condition of being insolvent; the state or.",
+    "example": "Years of poor management pushed the retailer into _______.",
+    "example_bn": "বছরের পর বছর দুর্বল ব্যবস্থাপনা খুচরা প্রতিষ্ঠানটিকে অসচ্ছলতার দিকে ঠেলে দিল।",
     "synonyms": [
       "bankruptcy",
       "ruin"
@@ -287,7 +301,8 @@
     "phonetic": "/ɪn.ˈʃɔː.ɹəns/",
     "bangla": "বীমা",
     "definition": "A means of indemnity against a future occurrence of an uncertain event.",
-    "example": "In financial operations, _______ plays an important role in decision-making in real scenarios. as it is close to indemnity.",
+    "example": "Deposit _______ protects savers if a commercial bank fails.",
+    "example_bn": "কোনো বাণিজ্যিক ব্যাংক ব্যর্থ হলে আমানত বীমা সঞ্চয়কারীদের সুরক্ষা দেয়।",
     "synonyms": [
       "coverage",
       "protection"
@@ -305,7 +320,8 @@
     "phonetic": "/ˈɪʃuər/",
     "bangla": "ইস্যুকারী",
     "definition": "One who issues, emits, or publishes.",
-    "example": "In bank exam practice, _______ is frequently tested in objective questions during assessments. to explain the idea of one who issues, emits, or publishes.",
+    "example": "Contact your card _______ immediately if your wallet is stolen.",
+    "example_bn": "মানিব্যাগ চুরি হলে সাথে সাথে আপনার কার্ড ইস্যুকারীর সাথে যোগাযোগ করুন।",
     "synonyms": [
       "provider",
       "publisher"
@@ -326,7 +342,8 @@
     "phonetic": "/ˈkaɪtɪŋ/",
     "bangla": "কাটিং",
     "definition": "The act of writing a check on an account with insufficient funds, expecting that funds will become available by the time the check clears.",
-    "example": "In branch-level training, _______ helps explain operational procedures for practical understanding. where a similar notion is related to kiting.",
+    "example": "Fraud teams watch closely for cheque _______ across accounts.",
+    "example_bn": "জালিয়াতি প্রতিরোধ দল হিসাবগুলোর মধ্যে চেক কাইটিংয়ের ওপর কড়া নজর রাখে।",
     "synonyms": [
       "check fraud",
       "fraud"
@@ -344,7 +361,8 @@
     "phonetic": "/ˈliːv(ə)ɹɪdʒ/",
     "bangla": "লিভারেজ",
     "definition": "A force compounded by means of a lever rotating around a pivot; see torque.",
-    "example": "Before final approval, the audit team had to _______ to maintain financial accuracy during routine operations. to explain the idea of a force compounded by means of a lever.",
+    "example": "Firms _______ borrowed funds to accelerate factory expansion.",
+    "example_bn": "কারখানা সম্প্রসারণ ত্বরান্বিত করতে প্রতিষ্ঠানগুলো ধার করা তহবিল কাজে লাগায়।",
     "synonyms": [
       "influence",
       "advantage"
@@ -364,7 +382,8 @@
     "phonetic": "/ˈmɑː(ɹ)k.ʌp/",
     "bangla": "মার্কআপ",
     "definition": "The notation that is used to indicate the meaning of the elements in an electronic document, or to dictate how text should be displayed.",
-    "example": "For professional banking knowledge, _______ is frequently tested in objective questions during assessments. to explain the idea of the notation that is used to indicate the.",
+    "example": "Wholesalers add a modest _______ to cover shipping expenses.",
+    "example_bn": "পরিবহন খরচ মেটাতে পাইকারি বিক্রেতারা সামান্য বাড়তি মূল্য যোগ করেন।",
     "synonyms": [
       "price hike",
       "margin"
@@ -385,7 +404,8 @@
     "phonetic": "/ˈmʌnɪtəɹi/",
     "bangla": "আর্থিক",
     "definition": "Of, pertaining to, or consisting of money.",
-    "example": "The bank adopted a _______ to strengthen internal monitoring in the risk framework. to explain the idea of of, pertaining to, or consisting of money.",
+    "example": "The central bank tightened _______ policy to curb inflation.",
+    "example_bn": "মুদ্রাস্ফীতি নিয়ন্ত্রণে কেন্দ্রীয় ব্যাংক কঠোর আর্থিক নীতি গ্রহণ করেছে।",
     "synonyms": [
       "financial",
       "fiscal"

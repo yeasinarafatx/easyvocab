@@ -21,6 +21,7 @@ interface Word {
   phonetic: string;
   bangla: string;
   example: string;
+  example_bn?: string;
 }
 
 export default function LearnLevelPage() {
@@ -558,18 +559,28 @@ export default function LearnLevelPage() {
                     </div>
                   </div>
                 </div>
-                <p className="mt-4 text-3xl font-extrabold text-emerald-300">{activeWord.bangla}</p>
-                <p className="mt-2 text-sm font-bold italic text-white sm:text-base">
-                  {
-                    (() => {
-                      const example = activeWord.example || "";
-                      if (!examMode) return example;
-                      // If example already contains underscores (blanks), use it as-is.
-                      if (/_{2,}/.test(example)) return example;
-                      return example.replace(new RegExp(`\\b${activeWord.word}\\b`, "gi"), "_".repeat(activeWord.word.length));
-                    })()
-                  }
-                </p>
+                <p className="mt-3 text-2xl font-extrabold text-emerald-300 sm:mt-4 sm:text-3xl">{activeWord.bangla}</p>
+                <div className="mt-2.5 rounded-xl border border-cyan-300/25 bg-slate-950/45 px-3 py-2.5 sm:mt-3 sm:px-4 sm:py-3">
+                  <p className="text-[13.5px] font-bold italic leading-snug text-white sm:text-base">
+                    {
+                      (() => {
+                        const example = activeWord.example || "";
+                        if (!examMode) return example;
+                        // If example already contains underscores (blanks), use it as-is.
+                        if (/_{2,}/.test(example)) return example;
+                        return example.replace(new RegExp(`\\b${activeWord.word}\\b`, "gi"), "_".repeat(activeWord.word.length));
+                      })()
+                    }
+                  </p>
+                  {!examMode && activeWord.example_bn ? (
+                    <p className="mt-1.5 border-t border-white/10 pt-1.5 text-[13px] font-bold leading-snug text-cyan-200 sm:text-sm">
+                      <span className="mr-1.5 inline-block rounded bg-cyan-400/20 px-1.5 py-0.5 text-[10px] font-extrabold text-cyan-100 align-middle">
+                        অর্থ
+                      </span>
+                      <span>{activeWord.example_bn}</span>
+                    </p>
+                  ) : null}
+                </div>
                 {stage !== "spoken" &&
                 !examMode &&
                 ((activeWord.synonyms && activeWord.synonyms.length > 0) ||

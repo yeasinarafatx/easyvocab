@@ -5,6 +5,7 @@
     "phonetic": "/əˈbændən/",
     "bangla": "ত্যাগ করা",
     "example": "He had to abandon his car in the snow.",
+    "example_bn": "তুষারের মধ্যে তাকে তার গাড়িটি ছেড়ে চলে যেতে হয়েছিল।",
     "synonyms": ["leave", "quit"],
     "antonyms": ["keep", "stay"]
   },
@@ -14,6 +15,7 @@
     "phonetic": "/ˈæbstrækt/",
     "bangla": "বিমূর্ত",
     "example": "The painting was very abstract.",
+    "example_bn": "চিত্রকর্মটি ছিল খুবই বিমূর্ত।",
     "synonyms": ["conceptual", "ideal"],
     "antonyms": ["concrete", "real"]
   },
@@ -23,6 +25,7 @@
     "phonetic": "/əkˈseləreɪt/",
     "bangla": "ত্বরান্বিত করা",
     "example": "The car began to accelerate down the highway.",
+    "example_bn": "গাড়িটি মহাসড়কে দ্রুত গতি বাড়াতে শুরু করল।",
     "synonyms": ["speed up", "hasten"],
     "antonyms": ["slow down", "delay"]
   },
@@ -32,6 +35,7 @@
     "phonetic": "/əˈkɒmədeɪt/",
     "bangla": "সামঞ্জস্য করা",
     "example": "The hotel can accommodate up to 200 guests.",
+    "example_bn": "হোটেলটিতে সর্বোচ্চ ২০০ জন অতিথির থাকার ব্যবস্থা করা যায়।",
     "synonyms": ["house", "fit"],
     "antonyms": ["reject", "refuse"]
   },
@@ -41,6 +45,7 @@
     "phonetic": "/əˈkjuːmjuleɪt/",
     "bangla": "সংগ্রহ করা",
     "example": "Dust will accumulate on the shelf if you don't clean it.",
+    "example_bn": "পরিষ্কার না করলে তাকে ধুলা জমে যাবে।",
     "synonyms": ["gather", "collect"],
     "antonyms": ["scatter", "spend"]
   },
@@ -50,6 +55,7 @@
     "phonetic": "/ˈækjərət/",
     "bangla": "নির্ভুল",
     "example": "The scientist made an accurate measurement.",
+    "example_bn": "বিজ্ঞানী একটি নির্ভুল পরিমাপ করেছেন।",
     "synonyms": ["exact", "correct"],
     "antonyms": ["wrong", "inaccurate"]
   },
@@ -59,6 +65,7 @@
     "phonetic": "/əˈkwaɪər/",
     "bangla": "অর্জন করা",
     "example": "She worked hard to acquire new skills.",
+    "example_bn": "নতুন দক্ষতা অর্জনের জন্য সে কঠোর পরিশ্রম করেছে।",
     "synonyms": ["gain", "obtain"],
     "antonyms": ["lose", "give up"]
   },
@@ -68,6 +75,7 @@
     "phonetic": "/əˈkjuːt/",
     "bangla": "তীক্ষ্ণ",
     "example": "He suffered from acute pain in his leg.",
+    "example_bn": "সে তার পায়ে তীব্র ব্যথায় ভুগছিল।",
     "synonyms": ["sharp", "severe"],
     "antonyms": ["mild", "dull"]
   },
@@ -77,6 +85,7 @@
     "phonetic": "/əˈdæpt/",
     "bangla": "খাপ খাইয়ে নেওয়া",
     "example": "Animals adapt to their environment over time.",
+    "example_bn": "প্রাণীরা সময়ের সাথে সাথে তাদের পরিবেশের সাথে খাপ খাইয়ে নেয়।",
     "synonyms": ["adjust", "fit"],
     "antonyms": ["resist"]
   },
@@ -86,6 +95,7 @@
     "phonetic": "/ˈædɪkwət/",
     "bangla": "পর্যাপ্ত",
     "example": "We have adequate supplies for the project.",
+    "example_bn": "প্রকল্পটির জন্য আমাদের পর্যাপ্ত সরঞ্জাম রয়েছে।",
     "synonyms": ["enough", "sufficient"],
     "antonyms": ["lacking", "insufficient"]
   },
@@ -95,6 +105,7 @@
     "phonetic": "/əˈdʒeɪsənt/",
     "bangla": "সংলগ্ন",
     "example": "The two houses are adjacent to each other.",
+    "example_bn": "বাড়ি দুটি একে অপরের সংলগ্ন।",
     "synonyms": ["nearby", "next to"],
     "antonyms": ["far", "distant"]
   },
@@ -104,6 +115,7 @@
     "phonetic": "/ədˈmaɪər/",
     "bangla": "প্রশংসা করা",
     "example": "I admire her courage and determination.",
+    "example_bn": "আমি তার সাহস ও দৃঢ়সংকল্পের প্রশংসা করি।",
     "synonyms": ["praise", "respect"],
     "antonyms": ["dislike", "despise"]
   },
@@ -113,6 +125,7 @@
     "phonetic": "/ˌædəˈlesənt/",
     "bangla": "কিশোর",
     "example": "The adolescent years can be challenging.",
+    "example_bn": "কৈশোরের বছরগুলো চ্যালেঞ্জিং হতে পারে।",
     "synonyms": ["teenager", "youth"],
     "antonyms": ["adult"]
   },
@@ -122,6 +135,7 @@
     "phonetic": "/əˈdɒpt/",
     "bangla": "গ্রহণ করা",
     "example": "The family decided to adopt a child.",
+    "example_bn": "পরিবারটি একটি শিশু দত্তক নেওয়ার সিদ্ধান্ত নিয়েছে।",
     "synonyms": ["accept", "take"],
     "antonyms": ["reject", "abandon"]
   },
@@ -131,6 +145,7 @@
     "phonetic": "/əˈdɔːr/",
     "bangla": "পূজা করা",
     "example": "She adores her grandmother.",
+    "example_bn": "সে তার দাদিকে ভীষণ ভালোবাসে।",
     "synonyms": ["love", "cherish"],
     "antonyms": ["hate", "detest"]
   },
@@ -140,6 +155,7 @@
     "phonetic": "/əˈdɔːrn/",
     "bangla": "সজ্জিত করা",
     "example": "Flowers adorned the wedding hall.",
+    "example_bn": "ফুল দিয়ে বিয়ের হলটি সাজানো হয়েছিল।",
     "synonyms": ["decorate", "beautify"],
     "antonyms": ["spoil", "strip"]
   },
@@ -149,6 +165,7 @@
     "phonetic": "/ˈædvɜːrs/",
     "bangla": "বিরূপ",
     "example": "The adverse weather prevented the game.",
+    "example_bn": "বিরূপ আবহাওয়ার কারণে খেলাটি হতে পারেনি।",
     "synonyms": ["harmful", "hostile"],
     "antonyms": ["favorable", "helpful"]
   },
@@ -158,6 +175,7 @@
     "phonetic": "/ˈædvəkeɪt/",
     "bangla": "সমর্থন করা",
     "example": "He advocates for environmental protection.",
+    "example_bn": "তিনি পরিবেশ সুরক্ষার পক্ষে সমর্থন জানান।",
     "synonyms": ["support", "promote"],
     "antonyms": ["oppose", "reject"]
   },
@@ -167,6 +185,7 @@
     "phonetic": "/əˈfekʃən/",
     "bangla": "স্নেহ",
     "example": "She showed great affection for her pets.",
+    "example_bn": "সে তার পোষা প্রাণীদের প্রতি গভীর স্নেহ দেখিয়েছে।",
     "synonyms": ["love", "fondness"],
     "antonyms": ["hatred", "dislike"]
   },
@@ -176,6 +195,7 @@
     "phonetic": "/əˈfɔːrd/",
     "bangla": "সামর্থ্য রাখা",
     "example": "We cannot afford to buy a new house.",
+    "example_bn": "আমাদের নতুন বাড়ি কেনার সামর্থ্য নেই।",
     "synonyms": ["bear", "manage"],
     "antonyms": []
   }

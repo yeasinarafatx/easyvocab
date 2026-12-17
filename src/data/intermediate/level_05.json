@@ -7,6 +7,7 @@
     "bangla": "মিথস্ক্রিয়া করা",
     "definition": "To communicate or react with each other",
     "example": "Children learn vital social skills when they _______ with peers in group settings.",
+    "example_bn": "শিশুরা দলগত পরিবেশে সমবয়সীদের সাথে মেলামেশা করার মাধ্যমে গুরুত্বপূর্ণ সামাজিক দক্ষতা শেখে।",
     "synonyms": [
       "communicate",
       "connect"
@@ -28,6 +29,7 @@
     "bangla": "পরস্পর নির্ভরশীল",
     "definition": "Dependent on each other; mutually reliant",
     "example": "In a global economy, countries are increasingly _______ in terms of trade.",
+    "example_bn": "বৈশ্বিক অর্থনীতিতে বাণিজ্যের ক্ষেত্রে দেশগুলো ক্রমশ একে অপরের ওপর নির্ভরশীল হয়ে উঠছে।",
     "synonyms": [
       "interconnected",
       "reliant"
@@ -49,6 +51,7 @@
     "bangla": "অন্তর্নিহিত",
     "definition": "Belonging naturally; essential; coming from within",
     "example": "The _______ motivation to learn is more powerful than external rewards.",
+    "example_bn": "শেখার অন্তর্নিহিত অনুপ্রেরণা বাহ্যিক পুরস্কারের চেয়ে অনেক বেশি শক্তিশালী।",
     "synonyms": [
       "inherent",
       "natural"
@@ -70,6 +73,7 @@
     "bangla": "অপরিবর্তনীয়",
     "definition": "Not able to be undone or altered",
     "example": "Climate scientists warn that some effects of global warming may become _______.",
+    "example_bn": "জলবায়ু বিজ্ঞানীরা সতর্ক করেছেন যে বৈশ্বিক উষ্ণায়নের কিছু প্রভাব অপরিবর্তনীয় হয়ে যেতে পারে।",
     "synonyms": [
       "permanent",
       "unchangeable"
@@ -91,6 +95,7 @@
     "bangla": "সুবিধা নেওয়া",
     "definition": "To use something to maximum advantage",
     "example": "Small businesses can _______ social media to compete with larger companies.",
+    "example_bn": "ছোট ব্যবসাগুলো বড় কোম্পানিগুলোর সাথে প্রতিযোগিতা করতে সামাজিক মাধ্যমের সুবিধা নিতে পারে।",
     "synonyms": [
       "use",
       "exploit"
@@ -112,6 +117,7 @@
     "bangla": "প্রশমিত করা",
     "definition": "To make less severe, serious, or painful",
     "example": "Tree planting programmes can help to _______ the effects of carbon dioxide.",
+    "example_bn": "বৃক্ষরোপণ কর্মসূচি কার্বন ডাই-অক্সাইডের প্রভাব প্রশমিত করতে সাহায্য করতে পারে।",
     "synonyms": [
       "reduce",
       "lessen"
@@ -133,6 +139,7 @@
     "bangla": "পর্যবেক্ষণ করা",
     "definition": "To observe and check progress or quality over time",
     "example": "Health authorities must _______ the spread of infectious diseases carefully.",
+    "example_bn": "স্বাস্থ্য কর্তৃপক্ষকে সংক্রামক রোগের বিস্তার সতর্কতার সাথে পর্যবেক্ষণ করতে হবে।",
     "synonyms": [
       "observe",
       "track"
@@ -154,6 +161,7 @@
     "bangla": "অবহেলা করা",
     "definition": "To fail to give proper care or attention to something",
     "example": "It is wrong to _______ the needs of vulnerable members of our society.",
+    "example_bn": "আমাদের সমাজের অসহায় সদস্যদের চাহিদা অবহেলা করা অন্যায়।",
     "synonyms": [
       "ignore",
       "overlook"
@@ -175,6 +183,7 @@
     "bangla": "আদর্শ মান",
     "definition": "Something that is usual, typical, or standard",
     "example": "Working from home has become the _______ for many professionals since the pandemic.",
+    "example_bn": "মহামারির পর থেকে অনেক পেশাজীবীর জন্য বাড়ি থেকে কাজ করা স্বাভাবিক নিয়মে পরিণত হয়েছে।",
     "synonyms": [
       "standard",
       "typical"
@@ -196,6 +205,7 @@
     "bangla": "ধারণা",
     "definition": "A concept or belief; an impulse or desire",
     "example": "The _______ that money always brings happiness has been challenged by psychologists.",
+    "example_bn": "টাকা সবসময় সুখ আনে—এই ধারণাটি মনোবিজ্ঞানীরা চ্যালেঞ্জ করেছেন।",
     "synonyms": [
       "idea",
       "concept"
@@ -217,6 +227,7 @@
     "bangla": "উদ্দেশ্য",
     "definition": "A goal or aim to be achieved",
     "example": "The main _______ of this research is to find a sustainable solution to the energy crisis.",
+    "example_bn": "এই গবেষণার মূল উদ্দেশ্য হলো জ্বালানি সংকটের একটি টেকসই সমাধান খুঁজে বের করা।",
     "synonyms": [
       "goal",
       "aim"
@@ -238,6 +249,7 @@
     "bangla": "অপ্রচলিত",
     "definition": "No longer produced or used; out of date",
     "example": "Many traditional manufacturing skills have become _______ due to automation.",
+    "example_bn": "স্বয়ংক্রিয়তার কারণে অনেক ঐতিহ্যবাহী উৎপাদন দক্ষতা অপ্রচলিত হয়ে পড়েছে।",
     "synonyms": [
       "outdated",
       "old-fashioned"
@@ -259,6 +271,7 @@
     "bangla": "ভারসাম্য রক্ষা করা",
     "definition": "To counteract something by having an equal and opposite force",
     "example": "Airlines offer passengers the option to _______ their carbon emissions by planting trees.",
+    "example_bn": "বিমান সংস্থাগুলো যাত্রীদের গাছ লাগিয়ে তাদের কার্বন নিঃসরণের ভারসাম্য রক্ষা করার সুযোগ দেয়।",
     "synonyms": [
       "counterbalance",
       "compensate"
@@ -280,6 +293,7 @@
     "bangla": "চলমান",
     "definition": "Continuing to exist or progress",
     "example": "There is an _______ debate about the best way to reform the education system.",
+    "example_bn": "শিক্ষাব্যবস্থা সংস্কারের সর্বোত্তম উপায় নিয়ে একটি চলমান বিতর্ক রয়েছে।",
     "synonyms": [
       "continuing",
       "current"
@@ -301,6 +315,7 @@
     "bangla": "আশাবাদী",
     "definition": "Hopeful and confident about the future",
     "example": "Scientists remain _______ that a vaccine for the disease will be found soon.",
+    "example_bn": "বিজ্ঞানীরা আশাবাদী যে শীঘ্রই এই রোগের একটি টিকা আবিষ্কৃত হবে।",
     "synonyms": [
       "hopeful",
       "positive"
@@ -322,6 +337,7 @@
     "bangla": "ফলাফল",
     "definition": "The way a thing turns out; a result or consequence",
     "example": "The _______ of the negotiations will determine the future of the trade agreement.",
+    "example_bn": "আলোচনার ফলাফল বাণিজ্য চুক্তিটির ভবিষ্যৎ নির্ধারণ করবে।",
     "synonyms": [
       "result",
       "consequence"
@@ -343,6 +359,7 @@
     "bangla": "ছাড়িয়ে যাওয়া",
     "definition": "To be greater or more significant than something else",
     "example": "The benefits of the new policy seem to _______ its potential drawbacks.",
+    "example_bn": "নতুন নীতিটির সুবিধাগুলো এর সম্ভাব্য অসুবিধাগুলোকে ছাড়িয়ে যাবে বলে মনে হচ্ছে।",
     "synonyms": [
       "exceed",
       "surpass"
@@ -364,6 +381,7 @@
     "bangla": "দৃষ্টান্ত",
     "definition": "A typical example or pattern; a model or framework",
     "example": "The internet has created a new _______ for how people access and share information.",
+    "example_bn": "ইন্টারনেট মানুষের তথ্য সংগ্রহ ও ভাগাভাগি করার ক্ষেত্রে একটি নতুন দৃষ্টান্ত তৈরি করেছে।",
     "synonyms": [
       "model",
       "framework"
@@ -385,6 +403,7 @@
     "bangla": "উপলব্ধি",
     "definition": "The way in which something is regarded or understood",
     "example": "Public _______ of a government's performance can heavily affect election results.",
+    "example_bn": "সরকারের কর্মক্ষমতা সম্পর্কে জনগণের উপলব্ধি নির্বাচনের ফলাফলকে ব্যাপকভাবে প্রভাবিত করতে পারে।",
     "synonyms": [
       "view",
       "understanding"
@@ -406,6 +425,7 @@
     "bangla": "অবিচল থাকা",
     "definition": "To continue firmly in doing something despite difficulty",
     "example": "Successful people _______ in the face of failure and always learn from their mistakes.",
+    "example_bn": "সফল মানুষেরা ব্যর্থতার মুখেও অবিচল থাকেন এবং সবসময় নিজের ভুল থেকে শিক্ষা নেন।",
     "synonyms": [
       "continue",
       "endure"

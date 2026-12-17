@@ -4,7 +4,8 @@
     "pos": "noun",
     "phonetic": "/durability/",
     "bangla": "টেকসইতা",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Buyers praised the backpack for its waterproof fabric and _______.",
+    "example_bn": "ক্রেতারা জলরোধী কাপড় ও টেকসইতার জন্য ব্যাকপ্যাকটির প্রশংসা করেছেন।",
     "synonyms": [
       "strength",
       "sturdiness"
@@ -19,7 +20,8 @@
     "pos": "noun",
     "phonetic": "/dynamism/",
     "bangla": "গতিশীলতা",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Young entrepreneurs brought fresh _______ to the local economy.",
+    "example_bn": "তরুণ উদ্যোক্তারা স্থানীয় অর্থনীতিতে নতুন গতিশীলতা এনেছেন।",
     "synonyms": [
       "energy",
       "vitality"
@@ -34,7 +36,8 @@
     "pos": "noun",
     "phonetic": "/econometrics/",
     "bangla": "অর্থমিতি",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "She uses _______ to forecast inflation from historical data.",
+    "example_bn": "তিনি ঐতিহাসিক তথ্য থেকে মুদ্রাস্ফীতির পূর্বাভাস দিতে অর্থমিতি ব্যবহার করেন।",
     "synonyms": [
       "economic statistics",
       "economic modeling"
@@ -46,7 +49,8 @@
     "pos": "noun",
     "phonetic": "/elasticity/",
     "bangla": "স্থিতিস্থাপকতা",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Low price _______ means demand barely drops when prices rise.",
+    "example_bn": "দামের স্থিতিস্থাপকতা কম হলে দাম বাড়লেও চাহিদা তেমন কমে না।",
     "synonyms": [
       "flexibility",
       "stretchiness"
@@ -61,7 +65,8 @@
     "pos": "noun",
     "phonetic": "/electrification/",
     "bangla": "বিদ্যুতায়ন",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Rural _______ allowed village workshops to run modern tools.",
+    "example_bn": "গ্রামীণ বিদ্যুতায়ন গ্রামের কারখানাগুলোকে আধুনিক যন্ত্রপাতি চালানোর সুযোগ দিয়েছে।",
     "synonyms": [
       "power supply",
       "wiring"
@@ -73,7 +78,8 @@
     "pos": "noun",
     "phonetic": "/emancipation/",
     "bangla": "মুক্তি",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Education played a key role in the _______ of marginalized groups.",
+    "example_bn": "প্রান্তিক জনগোষ্ঠীর মুক্তিতে শিক্ষা গুরুত্বপূর্ণ ভূমিকা পালন করেছে।",
     "synonyms": [
       "liberation",
       "freedom"
@@ -88,7 +94,8 @@
     "pos": "noun",
     "phonetic": "/embodiment/",
     "bangla": "মূর্তকরণ",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "To her students, the teacher was the _______ of patience.",
+    "example_bn": "শিক্ষার্থীদের কাছে সেই শিক্ষিকা ছিলেন ধৈর্যের মূর্ত প্রতীক।",
     "synonyms": [
       "symbol",
       "representation"
@@ -100,7 +107,8 @@
     "pos": "noun",
     "phonetic": "/emulation/",
     "bangla": "অনুকরণ",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Her calm leadership inspired _______ among younger colleagues.",
+    "example_bn": "তাঁর শান্ত নেতৃত্ব নবীন সহকর্মীদের মধ্যে অনুকরণের অনুপ্রেরণা জুগিয়েছে।",
     "synonyms": [
       "imitation",
       "copying"
@@ -114,7 +122,8 @@
     "pos": "noun",
     "phonetic": "/encapsulation/",
     "bangla": "encapsulation",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "In coding, _______ hides internal data from outside interference.",
+    "example_bn": "প্রোগ্রামিংয়ে এনক্যাপসুলেশন বাইরের হস্তক্ষেপ থেকে অভ্যন্তরীণ তথ্য সুরক্ষিত রাখে।",
     "synonyms": [
       "enclosure",
       "summary"
@@ -128,7 +137,8 @@
     "pos": "noun",
     "phonetic": "/endogeneity/",
     "bangla": "অন্তঃসত্ত্বা",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Economists test for _______ so hidden factors do not skew results.",
+    "example_bn": "অর্থনীতিবিদেরা অন্তঃসত্ত্বা কারণ যাচাই করেন যেন অদৃশ্য উপাদান ফলাফল বিকৃত না করে।",
     "synonyms": [
       "internal origin",
       "inner cause"
@@ -142,7 +152,8 @@
     "pos": "noun",
     "phonetic": "/engineering/",
     "bangla": "প্রকৌশল",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Careful bridge _______ ensures safety during strong earthquakes.",
+    "example_bn": "যত্নশীল সেতু প্রকৌশল তীব্র ভূমিকম্পের সময়ও নিরাপত্তা নিশ্চিত করে।",
     "synonyms": [
       "design",
       "construction"
@@ -154,7 +165,8 @@
     "pos": "noun",
     "phonetic": "/enlightenment/",
     "bangla": "জ্ঞানার্জন",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Travel and reading often bring personal growth and _______.",
+    "example_bn": "ভ্রমণ ও পাঠাভ্যাস প্রায়ই ব্যক্তিগত বিকাশ ও জ্ঞানার্জন এনে দেয়।",
     "synonyms": [
       "awareness",
       "wisdom"
@@ -169,7 +181,8 @@
     "pos": "noun",
     "phonetic": "/epistemology/",
     "bangla": "জ্ঞানতত্ত্ব",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "The philosophy course began with _______ and how we know truth.",
+    "example_bn": "দর্শনের কোর্সটি জ্ঞানতত্ত্ব এবং আমরা কীভাবে সত্য জানি তা দিয়ে শুরু হয়।",
     "synonyms": [
       "knowledge theory"
     ],
@@ -180,7 +193,8 @@
     "pos": "noun",
     "phonetic": "/equivalence/",
     "bangla": "সমতুল্যতা",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "The university confirmed the _______ of her foreign degree.",
+    "example_bn": "বিশ্ববিদ্যালয় তাঁর বিদেশি ডিগ্রির সমতুল্যতা নিশ্চিত করেছে।",
     "synonyms": [
       "equality",
       "sameness"
@@ -195,7 +209,8 @@
     "pos": "noun",
     "phonetic": "/essentialism/",
     "bangla": "অপরিহার্যতা",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Sociologists criticize _______ for ignoring cultural diversity.",
+    "example_bn": "সমাজবিজ্ঞানীরা সাংস্কৃতিক বৈচিত্র্য উপেক্ষা করার জন্য সারসত্তাবাদের সমালোচনা করেন।",
     "synonyms": [
       "core belief",
       "purism"
@@ -209,7 +224,8 @@
     "pos": "noun",
     "phonetic": "/ethics/",
     "bangla": "নীতিশাস্ত্র",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Medical _______ requires honest consent before any procedure.",
+    "example_bn": "চিকিৎসা নীতিশাস্ত্র যেকোনো প্রক্রিয়ার আগে স্পষ্ট সম্মতি দাবি করে।",
     "synonyms": [
       "morals",
       "principles"
@@ -224,7 +240,8 @@
     "pos": "noun",
     "phonetic": "/ethnography/",
     "bangla": "নৃবিবরণ",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Her _______ documented daily traditions in coastal fishing towns.",
+    "example_bn": "তাঁর নৃবিবরণ উপকূলীয় জেলে শহরগুলোর দৈনন্দিন ঐতিহ্য নথিভুক্ত করেছে।",
     "synonyms": [
       "cultural study",
       "fieldwork"
@@ -236,7 +253,8 @@
     "pos": "noun",
     "phonetic": "/exacerbation/",
     "bangla": "exacerbation",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Heavy smoke caused an immediate _______ of his asthma.",
+    "example_bn": "ঘন ধোঁয়া তাঁর হাঁপানি তাৎক্ষণিকভাবে আরও তীব্র করে তুলেছিল।",
     "synonyms": [
       "worsening",
       "aggravation"
@@ -251,7 +269,8 @@
     "pos": "noun",
     "phonetic": "/exemplification/",
     "bangla": "উদাহরণ",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "This case study serves as a clear _______ of teamwork.",
+    "example_bn": "এই কেস স্টাডি দলগত কাজের একটি স্পষ্ট উদাহরণ হিসেবে কাজ করে।",
     "synonyms": [
       "illustration",
       "example"
@@ -263,7 +282,8 @@
     "pos": "noun",
     "phonetic": "/expansion/",
     "bangla": "সম্প্রসারণ",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "The hospital's _______ added fifty new emergency beds.",
+    "example_bn": "হাসপাতালটির সম্প্রসারণে পঞ্চাশটি নতুন জরুরি শয্যা যুক্ত হয়েছে।",
     "synonyms": [
       "growth",
       "enlargement"

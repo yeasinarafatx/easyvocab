@@ -1,22 +1,202 @@
 [
-  {"word":"expand","pos":"verb","phonetic":"/ɪkˈspænd/","bangla":"প্রসারিত করা","example":"The company plans to expand globally.","synonyms":["grow","enlarge"],"antonyms":["shrink","contract"]},
-  {"word":"expert","pos":"noun","phonetic":"/ˈekspɜːt/","bangla":"বিশেষজ্ঞ","example":"An expert explained the new policy.","synonyms":["specialist","master"],"antonyms":["beginner","novice"]},
-  {"word":"expose","pos":"verb","phonetic":"/ɪkˈspəʊz/","bangla":"উন্মুক্ত করা","example":"The course will expose students to new ideas.","synonyms":["reveal","show"],"antonyms":["hide","cover"]},
-  {"word":"external","pos":"adjective","phonetic":"/ɪkˈstɜːnəl/","bangla":"বাহ্যিক","example":"External factors affect exam results.","synonyms":["outer","outside"],"antonyms":["internal","inner"]},
-  {"word":"facilitate","pos":"verb","phonetic":"/fəˈsɪlɪteɪt/","bangla":"সহজ করা","example":"Technology facilitates remote learning.","synonyms":["ease","assist"],"antonyms":["hinder","block"]},
-  {"word":"factor","pos":"noun","phonetic":"/ˈfæktər/","bangla":"কারক","example":"Cost is an important factor in decisions.","synonyms":["element","cause"],"antonyms":[]},
-  {"word":"feature","pos":"noun","phonetic":"/ˈfiːtʃər/","bangla":"বৈশিষ্ট্য","example":"This app has a useful feature.","synonyms":["trait","quality"],"antonyms":[]},
-  {"word":"finance","pos":"noun/verb","phonetic":"/ˈfaɪnæns/","bangla":"অর্থায়ন","example":"The project needs proper finance.","synonyms":["funding","money"],"antonyms":[]},
-  {"word":"focus","pos":"verb/noun","phonetic":"/ˈfəʊkəs/","bangla":"মনোযোগ","example":"Please focus on the key points.","synonyms":["concentrate","attention"],"antonyms":["distract","neglect"]},
-  {"word":"format","pos":"noun","phonetic":"/ˈfɔːmæt/","bangla":"বিন্যাস","example":"Use the correct format in writing.","synonyms":["layout","style"],"antonyms":[]},
-  {"word":"function","pos":"noun/verb","phonetic":"/ˈfʌŋkʃən/","bangla":"কার্য","example":"The main function of this tool is analysis.","synonyms":["role","purpose"],"antonyms":[]},
-  {"word":"fundamental","pos":"adjective","phonetic":"/ˌfʌndəˈmentl/","bangla":"মৌলিক","example":"Reading is a fundamental skill.","synonyms":["basic","essential"],"antonyms":["minor","secondary"]},
-  {"word":"generate","pos":"verb","phonetic":"/ˈdʒenəreɪt/","bangla":"উৎপন্ন করা","example":"Wind turbines generate electricity.","synonyms":["produce","create"],"antonyms":["destroy","stop"]},
-  {"word":"goal","pos":"noun","phonetic":"/ɡəʊl/","bangla":"লক্ষ্য","example":"Set a clear goal for each week.","synonyms":["aim","target"],"antonyms":[]},
-  {"word":"grade","pos":"noun","phonetic":"/ɡreɪd/","bangla":"গ্রেড","example":"She received a high grade in IELTS.","synonyms":["mark","score"],"antonyms":[]},
-  {"word":"grant","pos":"noun/verb","phonetic":"/ɡrɑːnt/","bangla":"অনুদান","example":"The university granted him a scholarship.","synonyms":["award","give"],"antonyms":["refuse","deny"]},
-  {"word":"guideline","pos":"noun","phonetic":"/ˈɡaɪdlaɪn/","bangla":"নির্দেশিকা","example":"Follow the guideline for task writing.","synonyms":["rule","guide"],"antonyms":[]},
-  {"word":"hypothesis","pos":"noun","phonetic":"/haɪˈpɒθəsɪs/","bangla":"অনুমানমূলক ধারণা","example":"The hypothesis was tested in the lab.","synonyms":["theory","assumption"],"antonyms":["fact","proof"]},
-  {"word":"identify","pos":"verb","phonetic":"/aɪˈdentɪfaɪ/","bangla":"সনাক্ত করা","example":"Can you identify the main trend?","synonyms":["recognize","spot"],"antonyms":["miss","overlook"]},
-  {"word":"ignore","pos":"verb","phonetic":"/ɪɡˈnɔː/","bangla":"উপেক্ষা করা","example":"Do not ignore important evidence.","synonyms":["neglect","overlook"],"antonyms":["notice","heed"]}
+  {
+    "word": "expand",
+    "pos": "verb",
+    "phonetic": "/ɪkˈspænd/",
+    "bangla": "প্রসারিত করা",
+    "example": "The company plans to expand globally.",
+    "example_bn": "কোম্পানিটি বিশ্বব্যাপী প্রসারিত হওয়ার পরিকল্পনা করছে।",
+    "synonyms": ["grow", "enlarge"],
+    "antonyms": ["shrink", "contract"]
+  },
+  {
+    "word": "expert",
+    "pos": "noun",
+    "phonetic": "/ˈekspɜːt/",
+    "bangla": "বিশেষজ্ঞ",
+    "example": "An expert explained the new policy.",
+    "example_bn": "একজন বিশেষজ্ঞ নতুন নীতিটি ব্যাখ্যা করেছেন।",
+    "synonyms": ["specialist", "master"],
+    "antonyms": ["beginner", "novice"]
+  },
+  {
+    "word": "expose",
+    "pos": "verb",
+    "phonetic": "/ɪkˈspəʊz/",
+    "bangla": "উন্মুক্ত করা",
+    "example": "The course will expose students to new ideas.",
+    "example_bn": "কোর্সটি শিক্ষার্থীদের নতুন ধারণার সাথে পরিচিত করবে।",
+    "synonyms": ["reveal", "show"],
+    "antonyms": ["hide", "cover"]
+  },
+  {
+    "word": "external",
+    "pos": "adjective",
+    "phonetic": "/ɪkˈstɜːnəl/",
+    "bangla": "বাহ্যিক",
+    "example": "External factors affect exam results.",
+    "example_bn": "বাহ্যিক কারণগুলো পরীক্ষার ফলাফলকে প্রভাবিত করে।",
+    "synonyms": ["outer", "outside"],
+    "antonyms": ["internal", "inner"]
+  },
+  {
+    "word": "facilitate",
+    "pos": "verb",
+    "phonetic": "/fəˈsɪlɪteɪt/",
+    "bangla": "সহজ করা",
+    "example": "Technology facilitates remote learning.",
+    "example_bn": "প্রযুক্তি দূরবর্তী শিক্ষাকে সহজ করে তোলে।",
+    "synonyms": ["ease", "assist"],
+    "antonyms": ["hinder", "block"]
+  },
+  {
+    "word": "factor",
+    "pos": "noun",
+    "phonetic": "/ˈfæktər/",
+    "bangla": "কারক",
+    "example": "Cost is an important factor in decisions.",
+    "example_bn": "সিদ্ধান্ত গ্রহণের ক্ষেত্রে খরচ একটি গুরুত্বপূর্ণ উপাদান।",
+    "synonyms": ["element", "cause"],
+    "antonyms": []
+  },
+  {
+    "word": "feature",
+    "pos": "noun",
+    "phonetic": "/ˈfiːtʃər/",
+    "bangla": "বৈশিষ্ট্য",
+    "example": "This app has a useful feature.",
+    "example_bn": "এই অ্যাপটিতে একটি দরকারি বৈশিষ্ট্য রয়েছে।",
+    "synonyms": ["trait", "quality"],
+    "antonyms": []
+  },
+  {
+    "word": "finance",
+    "pos": "noun/verb",
+    "phonetic": "/ˈfaɪnæns/",
+    "bangla": "অর্থায়ন",
+    "example": "The project needs proper finance.",
+    "example_bn": "প্রকল্পটির জন্য সঠিক অর্থায়ন প্রয়োজন।",
+    "synonyms": ["funding", "money"],
+    "antonyms": []
+  },
+  {
+    "word": "focus",
+    "pos": "verb/noun",
+    "phonetic": "/ˈfəʊkəs/",
+    "bangla": "মনোযোগ",
+    "example": "Please focus on the key points.",
+    "example_bn": "অনুগ্রহ করে মূল বিষয়গুলোতে মনোযোগ দিন।",
+    "synonyms": ["concentrate", "attention"],
+    "antonyms": ["distract", "neglect"]
+  },
+  {
+    "word": "format",
+    "pos": "noun",
+    "phonetic": "/ˈfɔːmæt/",
+    "bangla": "বিন্যাস",
+    "example": "Use the correct format in writing.",
+    "example_bn": "লেখার সময় সঠিক বিন্যাস ব্যবহার করুন।",
+    "synonyms": ["layout", "style"],
+    "antonyms": []
+  },
+  {
+    "word": "function",
+    "pos": "noun/verb",
+    "phonetic": "/ˈfʌŋkʃən/",
+    "bangla": "কার্য",
+    "example": "The main function of this tool is analysis.",
+    "example_bn": "এই টুলটির প্রধান কাজ হলো বিশ্লেষণ করা।",
+    "synonyms": ["role", "purpose"],
+    "antonyms": []
+  },
+  {
+    "word": "fundamental",
+    "pos": "adjective",
+    "phonetic": "/ˌfʌndəˈmentl/",
+    "bangla": "মৌলিক",
+    "example": "Reading is a fundamental skill.",
+    "example_bn": "পড়া একটি মৌলিক দক্ষতা।",
+    "synonyms": ["basic", "essential"],
+    "antonyms": ["minor", "secondary"]
+  },
+  {
+    "word": "generate",
+    "pos": "verb",
+    "phonetic": "/ˈdʒenəreɪt/",
+    "bangla": "উৎপন্ন করা",
+    "example": "Wind turbines generate electricity.",
+    "example_bn": "বায়ু টারবাইন বিদ্যুৎ উৎপন্ন করে।",
+    "synonyms": ["produce", "create"],
+    "antonyms": ["destroy", "stop"]
+  },
+  {
+    "word": "goal",
+    "pos": "noun",
+    "phonetic": "/ɡəʊl/",
+    "bangla": "লক্ষ্য",
+    "example": "Set a clear goal for each week.",
+    "example_bn": "প্রতি সপ্তাহের জন্য একটি স্পষ্ট লক্ষ্য নির্ধারণ করুন।",
+    "synonyms": ["aim", "target"],
+    "antonyms": []
+  },
+  {
+    "word": "grade",
+    "pos": "noun",
+    "phonetic": "/ɡreɪd/",
+    "bangla": "গ্রেড",
+    "example": "She received a high grade in IELTS.",
+    "example_bn": "সে আইইএলটিএস পরীক্ষায় ভালো গ্রেড পেয়েছে।",
+    "synonyms": ["mark", "score"],
+    "antonyms": []
+  },
+  {
+    "word": "grant",
+    "pos": "noun/verb",
+    "phonetic": "/ɡrɑːnt/",
+    "bangla": "অনুদান",
+    "example": "The university granted him a scholarship.",
+    "example_bn": "বিশ্ববিদ্যালয় তাকে একটি বৃত্তি প্রদান করেছে।",
+    "synonyms": ["award", "give"],
+    "antonyms": ["refuse", "deny"]
+  },
+  {
+    "word": "guideline",
+    "pos": "noun",
+    "phonetic": "/ˈɡaɪdlaɪn/",
+    "bangla": "নির্দেশিকা",
+    "example": "Follow the guideline for task writing.",
+    "example_bn": "টাস্ক রাইটিংয়ের জন্য নির্দেশিকা অনুসরণ করুন।",
+    "synonyms": ["rule", "guide"],
+    "antonyms": []
+  },
+  {
+    "word": "hypothesis",
+    "pos": "noun",
+    "phonetic": "/haɪˈpɒθəsɪs/",
+    "bangla": "অনুমানমূলক ধারণা",
+    "example": "The hypothesis was tested in the lab.",
+    "example_bn": "অনুমানমূলক ধারণাটি ল্যাবে পরীক্ষা করা হয়েছিল।",
+    "synonyms": ["theory", "assumption"],
+    "antonyms": ["fact", "proof"]
+  },
+  {
+    "word": "identify",
+    "pos": "verb",
+    "phonetic": "/aɪˈdentɪfaɪ/",
+    "bangla": "সনাক্ত করা",
+    "example": "Can you identify the main trend?",
+    "example_bn": "আপনি কি মূল প্রবণতাটি শনাক্ত করতে পারবেন?",
+    "synonyms": ["recognize", "spot"],
+    "antonyms": ["miss", "overlook"]
+  },
+  {
+    "word": "ignore",
+    "pos": "verb",
+    "phonetic": "/ɪɡˈnɔː/",
+    "bangla": "উপেক্ষা করা",
+    "example": "Do not ignore important evidence.",
+    "example_bn": "গুরুত্বপূর্ণ প্রমাণ উপেক্ষা করবেন না।",
+    "synonyms": ["neglect", "overlook"],
+    "antonyms": ["notice", "heed"]
+  }
 ]

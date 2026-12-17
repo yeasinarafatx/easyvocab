@@ -1,22 +1,202 @@
 [
-  {"word":"benefit","pos":"noun/verb","phonetic":"/ˈbenɪfɪt/","bangla":"সুবিধা","example":"Regular exercise can benefit your health.","synonyms":["advantage","help"],"antonyms":["harm","loss"]},
-  {"word":"calculate","pos":"verb","phonetic":"/ˈkælkjuleɪt/","bangla":"হিসাব করা","example":"Please calculate the total cost carefully.","synonyms":["compute","count"],"antonyms":["guess"]},
-  {"word":"category","pos":"noun","phonetic":"/ˈkætəɡəri/","bangla":"বিভাগ","example":"Place each item in the correct category.","synonyms":["group","class"],"antonyms":[]},
-  {"word":"cause","pos":"noun/verb","phonetic":"/kɔːz/","bangla":"কারণ","example":"Air pollution can cause serious illness.","synonyms":["reason","source"],"antonyms":["effect","result"]},
-  {"word":"challenge","pos":"noun","phonetic":"/ˈtʃælɪndʒ/","bangla":"চ্যালেঞ্জ","example":"Learning a new language is a challenge.","synonyms":["difficulty","test"],"antonyms":["ease"]},
-  {"word":"change","pos":"verb","phonetic":"/tʃeɪndʒ/","bangla":"পরিবর্তন করা","example":"Climate patterns change over time.","synonyms":["alter","shift"],"antonyms":["keep","stay"]},
-  {"word":"compare","pos":"verb","phonetic":"/kəmˈpeər/","bangla":"তুলনা করা","example":"Compare the two charts before writing.","synonyms":["contrast","match"],"antonyms":[]},
-  {"word":"complex","pos":"adjective","phonetic":"/ˈkɒmpleks/","bangla":"জটিল","example":"This is a complex social issue.","synonyms":["complicated","intricate"],"antonyms":["simple","easy"]},
-  {"word":"conclude","pos":"verb","phonetic":"/kənˈkluːd/","bangla":"উপসংহার টানা","example":"Researchers conclude that sleep improves memory.","synonyms":["decide","infer"],"antonyms":[]},
-  {"word":"conduct","pos":"verb","phonetic":"/kənˈdʌkt/","bangla":"পরিচালনা করা","example":"They conduct a survey every year.","synonyms":["carry out","run"],"antonyms":[]},
-  {"word":"consequence","pos":"noun","phonetic":"/ˈkɒnsɪkwəns/","bangla":"পরিণতি","example":"Smoking has a harmful consequence on health.","synonyms":["result","outcome"],"antonyms":["cause"]},
-  {"word":"consider","pos":"verb","phonetic":"/kənˈsɪdər/","bangla":"বিবেচনা করা","example":"Students should consider all options.","synonyms":["think about","weigh"],"antonyms":["ignore","dismiss"]},
-  {"word":"constant","pos":"adjective","phonetic":"/ˈkɒnstənt/","bangla":"নিরবচ্ছিন্ন","example":"There is constant pressure in modern life.","synonyms":["steady","continuous"],"antonyms":["changing","occasional"]},
-  {"word":"construct","pos":"verb","phonetic":"/kənˈstrʌkt/","bangla":"নির্মাণ করা","example":"Workers construct new roads in rural areas.","synonyms":["build","make"],"antonyms":["destroy","demolish"]},
-  {"word":"consume","pos":"verb","phonetic":"/kənˈsjuːm/","bangla":"ব্যবহার করা","example":"Cities consume large amounts of energy.","synonyms":["use","use up"],"antonyms":["save","conserve"]},
-  {"word":"contemporary","pos":"adjective","phonetic":"/kənˈtempərəri/","bangla":"সমসাময়িক","example":"The article discusses contemporary education.","synonyms":["modern","current"],"antonyms":["ancient","old"]},
-  {"word":"contribute","pos":"verb","phonetic":"/kənˈtrɪbjuːt/","bangla":"অবদান রাখা","example":"Volunteers contribute to community projects.","synonyms":["give","add"],"antonyms":["withhold","take"]},
-  {"word":"convert","pos":"verb","phonetic":"/kənˈvɜːt/","bangla":"রূপান্তর করা","example":"Factories convert waste into fuel.","synonyms":["transform","change"],"antonyms":["keep","preserve"]},
-  {"word":"create","pos":"verb","phonetic":"/kriˈeɪt/","bangla":"সৃষ্টি করা","example":"Teachers create a positive environment.","synonyms":["make","produce"],"antonyms":["destroy","ruin"]},
-  {"word":"criteria","pos":"noun","phonetic":"/kraɪˈtɪəriə/","bangla":"মানদণ্ড","example":"Use clear criteria to assess writing.","synonyms":["standards","rules"],"antonyms":[]}
+  {
+    "word": "benefit",
+    "pos": "noun/verb",
+    "phonetic": "/ˈbenɪfɪt/",
+    "bangla": "সুবিধা",
+    "example": "Regular exercise can benefit your health.",
+    "example_bn": "নিয়মিত ব্যায়াম আপনার স্বাস্থ্যের উপকার করতে পারে।",
+    "synonyms": ["advantage", "help"],
+    "antonyms": ["harm", "loss"]
+  },
+  {
+    "word": "calculate",
+    "pos": "verb",
+    "phonetic": "/ˈkælkjuleɪt/",
+    "bangla": "হিসাব করা",
+    "example": "Please calculate the total cost carefully.",
+    "example_bn": "অনুগ্রহ করে মোট খরচটি সাবধানে হিসাব করুন।",
+    "synonyms": ["compute", "count"],
+    "antonyms": ["guess"]
+  },
+  {
+    "word": "category",
+    "pos": "noun",
+    "phonetic": "/ˈkætəɡəri/",
+    "bangla": "বিভাগ",
+    "example": "Place each item in the correct category.",
+    "example_bn": "প্রতিটি জিনিস সঠিক বিভাগে রাখুন।",
+    "synonyms": ["group", "class"],
+    "antonyms": []
+  },
+  {
+    "word": "cause",
+    "pos": "noun/verb",
+    "phonetic": "/kɔːz/",
+    "bangla": "কারণ",
+    "example": "Air pollution can cause serious illness.",
+    "example_bn": "বায়ুদূষণ গুরুতর অসুস্থতার কারণ হতে পারে।",
+    "synonyms": ["reason", "source"],
+    "antonyms": ["effect", "result"]
+  },
+  {
+    "word": "challenge",
+    "pos": "noun",
+    "phonetic": "/ˈtʃælɪndʒ/",
+    "bangla": "চ্যালেঞ্জ",
+    "example": "Learning a new language is a challenge.",
+    "example_bn": "নতুন একটি ভাষা শেখা একটি চ্যালেঞ্জ।",
+    "synonyms": ["difficulty", "test"],
+    "antonyms": ["ease"]
+  },
+  {
+    "word": "change",
+    "pos": "verb",
+    "phonetic": "/tʃeɪndʒ/",
+    "bangla": "পরিবর্তন করা",
+    "example": "Climate patterns change over time.",
+    "example_bn": "সময়ের সাথে সাথে জলবায়ুর ধরন পরিবর্তিত হয়।",
+    "synonyms": ["alter", "shift"],
+    "antonyms": ["keep", "stay"]
+  },
+  {
+    "word": "compare",
+    "pos": "verb",
+    "phonetic": "/kəmˈpeər/",
+    "bangla": "তুলনা করা",
+    "example": "Compare the two charts before writing.",
+    "example_bn": "লেখার আগে দুটি চার্ট তুলনা করুন।",
+    "synonyms": ["contrast", "match"],
+    "antonyms": []
+  },
+  {
+    "word": "complex",
+    "pos": "adjective",
+    "phonetic": "/ˈkɒmpleks/",
+    "bangla": "জটিল",
+    "example": "This is a complex social issue.",
+    "example_bn": "এটি একটি জটিল সামাজিক সমস্যা।",
+    "synonyms": ["complicated", "intricate"],
+    "antonyms": ["simple", "easy"]
+  },
+  {
+    "word": "conclude",
+    "pos": "verb",
+    "phonetic": "/kənˈkluːd/",
+    "bangla": "উপসংহার টানা",
+    "example": "Researchers conclude that sleep improves memory.",
+    "example_bn": "গবেষকেরা উপসংহারে পৌঁছেছেন যে ঘুম স্মৃতিশক্তি বাড়ায়।",
+    "synonyms": ["decide", "infer"],
+    "antonyms": []
+  },
+  {
+    "word": "conduct",
+    "pos": "verb",
+    "phonetic": "/kənˈdʌkt/",
+    "bangla": "পরিচালনা করা",
+    "example": "They conduct a survey every year.",
+    "example_bn": "তারা প্রতি বছর একটি জরিপ পরিচালনা করে।",
+    "synonyms": ["carry out", "run"],
+    "antonyms": []
+  },
+  {
+    "word": "consequence",
+    "pos": "noun",
+    "phonetic": "/ˈkɒnsɪkwəns/",
+    "bangla": "পরিণতি",
+    "example": "Smoking has a harmful consequence on health.",
+    "example_bn": "ধূমপানের ফলে স্বাস্থ্যের ওপর ক্ষতিকর পরিণতি হয়।",
+    "synonyms": ["result", "outcome"],
+    "antonyms": ["cause"]
+  },
+  {
+    "word": "consider",
+    "pos": "verb",
+    "phonetic": "/kənˈsɪdər/",
+    "bangla": "বিবেচনা করা",
+    "example": "Students should consider all options.",
+    "example_bn": "শিক্ষার্থীদের সব বিকল্প বিবেচনা করা উচিত।",
+    "synonyms": ["think about", "weigh"],
+    "antonyms": ["ignore", "dismiss"]
+  },
+  {
+    "word": "constant",
+    "pos": "adjective",
+    "phonetic": "/ˈkɒnstənt/",
+    "bangla": "নিরবচ্ছিন্ন",
+    "example": "There is constant pressure in modern life.",
+    "example_bn": "আধুনিক জীবনে নিরবচ্ছিন্ন চাপ রয়েছে।",
+    "synonyms": ["steady", "continuous"],
+    "antonyms": ["changing", "occasional"]
+  },
+  {
+    "word": "construct",
+    "pos": "verb",
+    "phonetic": "/kənˈstrʌkt/",
+    "bangla": "নির্মাণ করা",
+    "example": "Workers construct new roads in rural areas.",
+    "example_bn": "শ্রমিকেরা গ্রামীণ এলাকায় নতুন রাস্তা নির্মাণ করেন।",
+    "synonyms": ["build", "make"],
+    "antonyms": ["destroy", "demolish"]
+  },
+  {
+    "word": "consume",
+    "pos": "verb",
+    "phonetic": "/kənˈsjuːm/",
+    "bangla": "ব্যবহার করা",
+    "example": "Cities consume large amounts of energy.",
+    "example_bn": "শহরগুলো প্রচুর পরিমাণে শক্তি ব্যবহার করে।",
+    "synonyms": ["use", "use up"],
+    "antonyms": ["save", "conserve"]
+  },
+  {
+    "word": "contemporary",
+    "pos": "adjective",
+    "phonetic": "/kənˈtempərəri/",
+    "bangla": "সমসাময়িক",
+    "example": "The article discusses contemporary education.",
+    "example_bn": "প্রবন্ধটিতে সমসাময়িক শিক্ষা নিয়ে আলোচনা করা হয়েছে।",
+    "synonyms": ["modern", "current"],
+    "antonyms": ["ancient", "old"]
+  },
+  {
+    "word": "contribute",
+    "pos": "verb",
+    "phonetic": "/kənˈtrɪbjuːt/",
+    "bangla": "অবদান রাখা",
+    "example": "Volunteers contribute to community projects.",
+    "example_bn": "স্বেচ্ছাসেবকেরা সামাজিক প্রকল্পগুলোতে অবদান রাখেন।",
+    "synonyms": ["give", "add"],
+    "antonyms": ["withhold", "take"]
+  },
+  {
+    "word": "convert",
+    "pos": "verb",
+    "phonetic": "/kənˈvɜːt/",
+    "bangla": "রূপান্তর করা",
+    "example": "Factories convert waste into fuel.",
+    "example_bn": "কারখানাগুলো বর্জ্যকে জ্বালানিতে রূপান্তর করে।",
+    "synonyms": ["transform", "change"],
+    "antonyms": ["keep", "preserve"]
+  },
+  {
+    "word": "create",
+    "pos": "verb",
+    "phonetic": "/kriˈeɪt/",
+    "bangla": "সৃষ্টি করা",
+    "example": "Teachers create a positive environment.",
+    "example_bn": "শিক্ষকেরা একটি ইতিবাচক পরিবেশ সৃষ্টি করেন।",
+    "synonyms": ["make", "produce"],
+    "antonyms": ["destroy", "ruin"]
+  },
+  {
+    "word": "criteria",
+    "pos": "noun",
+    "phonetic": "/kraɪˈtɪəriə/",
+    "bangla": "মানদণ্ড",
+    "example": "Use clear criteria to assess writing.",
+    "example_bn": "লেখা মূল্যায়নের জন্য স্পষ্ট মানদণ্ড ব্যবহার করুন।",
+    "synonyms": ["standards", "rules"],
+    "antonyms": []
+  }
 ]

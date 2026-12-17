@@ -7,6 +7,7 @@
     "bangla": "প্রক্রিয়া, কৌশল",
     "definition": "A system of parts working together; a natural or established process",
     "example": "The body has natural _______ for fighting infection and recovering from disease.",
+    "example_bn": "সংক্রমণ প্রতিরোধ এবং রোগ থেকে সেরে ওঠার জন্য শরীরের প্রাকৃতিক প্রক্রিয়া রয়েছে।",
     "synonyms": [
       "system",
       "process"
@@ -28,6 +29,7 @@
     "bangla": "সুশৃঙ্খল, পদ্ধতিগত",
     "definition": "Done according to a systematic or established procedure",
     "example": "A _______ approach to problem-solving leads to more consistent and reliable results.",
+    "example_bn": "সমস্যা সমাধানে একটি সুশৃঙ্খল ও পদ্ধতিগত দৃষ্টিভঙ্গি আরও ধারাবাহিক ও নির্ভরযোগ্য ফলাফল দেয়।",
     "synonyms": [
       "systematic",
       "organized"
@@ -49,6 +51,7 @@
     "bangla": "গতিশীলতা",
     "definition": "The ability to move or be moved freely and easily",
     "example": "Social _______ allows people to improve their economic position through hard work.",
+    "example_bn": "সামাজিক গতিশীলতা মানুষকে কঠোর পরিশ্রমের মাধ্যমে তাদের অর্থনৈতিক অবস্থান উন্নত করার সুযোগ দেয়।",
     "synonyms": [
       "movement",
       "flexibility"
@@ -70,6 +73,7 @@
     "bangla": "গতিবেগ",
     "definition": "The impetus and driving force gained by the development of a process",
     "example": "The campaign began to gain _______ after several celebrities publicly supported it.",
+    "example_bn": "বেশ কয়েকজন তারকা প্রকাশ্যে সমর্থন জানানোর পর প্রচারণাটি গতিবেগ পেতে শুরু করে।",
     "synonyms": [
       "force",
       "impetus"
@@ -91,6 +95,7 @@
     "bangla": "একচেটিয়া ব্যবসা",
     "definition": "The exclusive possession or control of something",
     "example": "Governments must prevent companies from gaining a _______ in key industries.",
+    "example_bn": "গুরুত্বপূর্ণ শিল্পগুলোতে কোম্পানিগুলোর একচেটিয়া আধিপত্য বিস্তার করা থেকে সরকারের বিরত রাখা উচিত।",
     "synonyms": [
       "dominance",
       "control"
@@ -112,6 +117,7 @@
     "bangla": "বহুমাত্রিক",
     "definition": "Having many different aspects or features",
     "example": "Poverty is a _______ issue that requires responses across health, education and economics.",
+    "example_bn": "দারিদ্র্য একটি বহুমাত্রিক সমস্যা যার সমাধানে স্বাস্থ্য, শিক্ষা ও অর্থনীতি—সব ক্ষেত্রেই পদক্ষেপ প্রয়োজন।",
     "synonyms": [
       "complex",
       "diverse"
@@ -133,6 +139,7 @@
     "bangla": "পারস্পরিক",
     "definition": "Experienced or done by each of two or more parties equally",
     "example": "International trade agreements are based on _______ benefit and active cooperation.",
+    "example_bn": "আন্তর্জাতিক বাণিজ্য চুক্তিগুলো পারস্পরিক সুবিধা এবং সক্রিয় সহযোগিতার ওপর ভিত্তি করে গড়ে ওঠে।",
     "synonyms": [
       "shared",
       "reciprocal"
@@ -154,6 +161,7 @@
     "bangla": "বিবরণ, আখ্যান",
     "definition": "A spoken or written account of connected events",
     "example": "The government tried to control the public _______ around the new economic policy.",
+    "example_bn": "সরকার নতুন অর্থনৈতিক নীতিকে ঘিরে জনগণের মধ্যকার আখ্যান নিয়ন্ত্রণ করার চেষ্টা করেছে।",
     "synonyms": [
       "story",
       "account"
@@ -175,6 +183,7 @@
     "bangla": "নগণ্য",
     "definition": "So small or unimportant as to be not worth considering",
     "example": "The difference in cost between the two options was _______ and easily overlooked.",
+    "example_bn": "দুটি বিকল্পের খরচের পার্থক্য ছিল নগণ্য এবং তা সহজেই উপেক্ষা করা যেত।",
     "synonyms": [
       "insignificant",
       "minimal"
@@ -196,6 +205,7 @@
     "bangla": "সূক্ষ্ম পার্থক্য",
     "definition": "A subtle difference in meaning, expression, or sound",
     "example": "Good writing captures the _______ of human emotion and lived experience.",
+    "example_bn": "ভালো লেখা মানুষের আবেগ এবং বাস্তব অভিজ্ঞতার সূক্ষ্ম দিকগুলো তুলে ধরে।",
     "synonyms": [
       "subtlety",
       "distinction"
@@ -217,6 +227,7 @@
     "bangla": "অস্পষ্ট",
     "definition": "Not discovered or known about; difficult to understand",
     "example": "The politician's answer was deliberately _______ to avoid taking a clear position.",
+    "example_bn": "স্পষ্ট অবস্থান নেওয়া এড়াতে রাজনীতিবিদের উত্তরটি ইচ্ছাকৃতভাবে অস্পষ্ট ছিল।",
     "synonyms": [
       "unclear",
       "vague"
@@ -238,6 +249,7 @@
     "bangla": "বাধা",
     "definition": "A thing that blocks one's way or prevents progress",
     "example": "Language barriers remain a significant _______ to full social integration.",
+    "example_bn": "ভাষাগত প্রতিবন্ধকতা পূর্ণাঙ্গ সামাজিক অন্তর্ভুক্তির পথে একটি বড় বাধা হিসেবে রয়ে গেছে।",
     "synonyms": [
       "barrier",
       "hindrance"
@@ -259,6 +271,7 @@
     "bangla": "সামগ্রিক",
     "definition": "Forming an arch over everything; comprehensive",
     "example": "The _______ goal of the policy is to reduce inequality and promote social justice.",
+    "example_bn": "নীতিটির সামগ্রিক লক্ষ্য হলো বৈষম্য কমানো এবং সামাজিক ন্যায়বিচার প্রতিষ্ঠা করা।",
     "synonyms": [
       "overall",
       "comprehensive"
@@ -280,6 +293,7 @@
     "bangla": "সংস্কার করা",
     "definition": "To take apart and repair or revise completely",
     "example": "The government announced a complete _______ of the country's healthcare system.",
+    "example_bn": "সরকার দেশের স্বাস্থ্যসেবা ব্যবস্থার সম্পূর্ণ সংস্কারের ঘোষণা দিয়েছে।",
     "synonyms": [
       "reform",
       "revamp"
@@ -301,6 +315,7 @@
     "bangla": "তদারকি করা",
     "definition": "To watch and direct; to supervise",
     "example": "An independent body was appointed to _______ the implementation of the new regulations.",
+    "example_bn": "নতুন বিধিমালাগুলোর বাস্তবায়ন তদারকি করার জন্য একটি স্বাধীন সংস্থা নিয়োগ করা হয়েছে।",
     "synonyms": [
       "supervise",
       "manage"
@@ -322,6 +337,7 @@
     "bangla": "সর্বোচ্চ গুরুত্বপূর্ণ",
     "definition": "More important than anything else; supreme",
     "example": "The safety of passengers must be of _______ importance in all public transport.",
+    "example_bn": "সব গণপরিবহনে যাত্রীদের নিরাপত্তা সর্বোচ্চ গুরুত্বপূর্ণ হতে হবে।",
     "synonyms": [
       "supreme",
       "primary"
@@ -343,6 +359,7 @@
     "bangla": "স্থায়ী করা",
     "definition": "To make something continue indefinitely",
     "example": "Poverty can _______ itself across generations without targeted social intervention.",
+    "example_bn": "লক্ষ্যভিত্তিক সামাজিক হস্তক্ষেপ ছাড়া দারিদ্র্য প্রজন্মের পর প্রজন্ম ধরে স্থায়ী হতে পারে।",
     "synonyms": [
       "continue",
       "maintain"
@@ -364,6 +381,7 @@
     "bangla": "প্রাসঙ্গিক",
     "definition": "Relevant or applicable to a particular matter",
     "example": "Please include only _______ information when completing the application form.",
+    "example_bn": "আবেদনপত্র পূরণ করার সময় অনুগ্রহ করে কেবল প্রাসঙ্গিক তথ্য অন্তর্ভুক্ত করুন।",
     "synonyms": [
       "relevant",
       "applicable"
@@ -385,6 +403,7 @@
     "bangla": "গ্রহণযোগ্য",
     "definition": "Seeming reasonable or probable; credible",
     "example": "The scientist offered a _______ explanation for the completely unexpected results.",
+    "example_bn": "সম্পূর্ণ অপ্রত্যাশিত ফলাফলগুলোর জন্য বিজ্ঞানী একটি গ্রহণযোগ্য ব্যাখ্যা দিয়েছেন।",
     "synonyms": [
       "credible",
       "reasonable"
@@ -406,6 +425,7 @@
     "bangla": "দ্বিধাবিভক্ত করা",
     "definition": "To divide into two sharply contrasting groups",
     "example": "Social media has tended to _______ public opinion on many important political issues.",
+    "example_bn": "অনেক গুরুত্বপূর্ণ রাজনৈতিক বিষয়ে সামাজিক মাধ্যম জনমতকে দ্বিধাবিভক্ত করে তুলেছে।",
     "synonyms": [
       "divide",
       "split"

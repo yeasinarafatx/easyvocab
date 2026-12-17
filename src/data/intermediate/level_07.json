@@ -7,6 +7,7 @@
     "bangla": "সন্দেহপ্রবণ",
     "definition": "Not easily convinced; having doubts or reservations",
     "example": "Many scientists remain _______ about claims that have not been peer-reviewed.",
+    "example_bn": "অনেক বিজ্ঞানী এমন দাবিগুলো নিয়ে সন্দেহপ্রবণ থাকেন যা সহকর্মীদের দ্বারা পর্যালোচিত হয়নি।",
     "synonyms": [
       "doubtful",
       "uncertain"
@@ -28,6 +29,7 @@
     "bangla": "পরিশীলিত",
     "definition": "Developed to a high degree of complexity",
     "example": "Modern smartphones are highly _______ devices that do far more than make calls.",
+    "example_bn": "আধুনিক স্মার্টফোন অত্যন্ত পরিশীলিত যন্ত্র যা কেবল কল করার চেয়েও অনেক বেশি কাজ করে।",
     "synonyms": [
       "advanced",
       "complex"
@@ -49,6 +51,7 @@
     "bangla": "অনুমান করা",
     "definition": "To form a theory without firm evidence",
     "example": "Analysts _______ that interest rates will rise significantly in the coming months.",
+    "example_bn": "বিশ্লেষকেরা অনুমান করছেন যে আগামী মাসগুলোতে সুদের হার উল্লেখযোগ্যভাবে বাড়বে।",
     "synonyms": [
       "guess",
       "theorize"
@@ -70,6 +73,7 @@
     "bangla": "স্থবির",
     "definition": "Showing no activity; not growing or developing",
     "example": "A _______ economy leads to unemployment and declining living standards.",
+    "example_bn": "একটি স্থবির অর্থনীতি বেকারত্ব এবং জীবনযাত্রার মানের অবনতি ঘটায়।",
     "synonyms": [
       "static",
       "inactive"
@@ -91,6 +95,7 @@
     "bangla": "উদ্দীপিত করা",
     "definition": "To encourage activity or development",
     "example": "Lower interest rates are designed to _______ economic growth and investment.",
+    "example_bn": "অর্থনৈতিক প্রবৃদ্ধি এবং বিনিয়োগ উদ্দীপিত করার জন্য কম সুদের হার নির্ধারণ করা হয়।",
     "synonyms": [
       "encourage",
       "boost"
@@ -112,6 +117,7 @@
     "bangla": "ব্যক্তিগত",
     "definition": "Based on personal feelings rather than facts",
     "example": "Beauty is often considered _______ because different people find different things attractive.",
+    "example_bn": "সৌন্দর্যকে প্রায়ই ব্যক্তিগত বিষয় হিসেবে দেখা হয় কারণ ভিন্ন ভিন্ন মানুষের কাছে ভিন্ন জিনিস আকর্ষণীয় লাগে।",
     "synonyms": [
       "personal",
       "biased"
@@ -133,6 +139,7 @@
     "bangla": "উল্লেখযোগ্য",
     "definition": "Of considerable importance, size, or worth",
     "example": "There has been a _______ increase in the number of electric vehicles on the roads.",
+    "example_bn": "সড়কে বৈদ্যুতিক যানবাহনের সংখ্যা উল্লেখযোগ্যভাবে বৃদ্ধি পেয়েছে।",
     "synonyms": [
       "significant",
       "considerable"
@@ -154,6 +161,7 @@
     "bangla": "পরিপূরক যোগ করা",
     "definition": "To add to something to make it more complete",
     "example": "Students are encouraged to _______ their classroom reading with independent research.",
+    "example_bn": "শিক্ষার্থীদের শ্রেণিকক্ষের পাঠের পাশাপাশি স্বাধীন গবেষণার মাধ্যমে জ্ঞান সমৃদ্ধ করতে উৎসাহিত করা হয়।",
     "synonyms": [
       "add to",
       "enhance"
@@ -175,6 +183,7 @@
     "bangla": "দমন করা",
     "definition": "To forcibly put an end to; to prevent from being known",
     "example": "Authoritarian governments often _______ free speech and independent journalism.",
+    "example_bn": "স্বৈরাচারী সরকারগুলো প্রায়ই বাকস্বাধীনতা এবং স্বাধীন সাংবাদিকতা দমন করে।",
     "synonyms": [
       "silence",
       "control"
@@ -196,6 +205,7 @@
     "bangla": "টেকসই",
     "definition": "Able to be maintained without depleting natural resources",
     "example": "Businesses must adopt _______ practices to reduce their environmental impact.",
+    "example_bn": "পরিবেশগত ক্ষতি কমাতে ব্যবসাগুলোকে টেকসই পদ্ধতি গ্রহণ করতে হবে।",
     "synonyms": [
       "renewable",
       "viable"
@@ -217,6 +227,7 @@
     "bangla": "সংশ্লেষণ",
     "definition": "The combination of elements to form a connected whole",
     "example": "A good essay requires a _______ of information from multiple reliable sources.",
+    "example_bn": "একটি ভালো প্রবন্ধের জন্য একাধিক নির্ভরযোগ্য উৎস থেকে প্রাপ্ত তথ্যের সংশ্লেষণ প্রয়োজন।",
     "synonyms": [
       "combination",
       "blend"
@@ -238,6 +249,7 @@
     "bangla": "মূর্ত, স্পর্শযোগ্য",
     "definition": "Perceptible by touch; clear and definite; real",
     "example": "The project has produced _______ benefits for the local community.",
+    "example_bn": "প্রকল্পটি স্থানীয় জনগোষ্ঠীর জন্য স্পষ্ট ও বাস্তব সুফল বয়ে এনেছে।",
     "synonyms": [
       "real",
       "concrete"
@@ -259,6 +271,7 @@
     "bangla": "স্বচ্ছ",
     "definition": "Easy to see through; open and honest",
     "example": "Governments need to be _______ about how public money is collected and spent.",
+    "example_bn": "জনগণের অর্থ কীভাবে সংগ্রহ ও ব্যয় করা হয় সে বিষয়ে সরকারের স্বচ্ছ হওয়া প্রয়োজন।",
     "synonyms": [
       "clear",
       "open"
@@ -280,6 +293,7 @@
     "bangla": "দুর্বল করা",
     "definition": "To lessen the effectiveness or power of something gradually",
     "example": "Corruption can seriously _______ public trust in government institutions.",
+    "example_bn": "দুর্নীতি সরকারি প্রতিষ্ঠানগুলোর প্রতি জনগণের আস্থাকে মারাত্মকভাবে দুর্বল করে দিতে পারে।",
     "synonyms": [
       "weaken",
       "damage"
@@ -301,6 +315,7 @@
     "bangla": "সর্বজনীন",
     "definition": "Done by or involving all people; applicable everywhere",
     "example": "Access to education should be a _______ right for every child on earth.",
+    "example_bn": "শিক্ষার সুযোগ পৃথিবীর প্রতিটি শিশুর জন্য একটি সর্বজনীন অধিকার হওয়া উচিত।",
     "synonyms": [
       "global",
       "general"
@@ -322,6 +337,7 @@
     "bangla": "অভূতপূর্ব",
     "definition": "Never done or known before",
     "example": "The pandemic caused _______ disruption to economies all around the world.",
+    "example_bn": "মহামারিটি বিশ্বজুড়ে অর্থনীতিতে অভূতপূর্ব বিপর্যয় সৃষ্টি করেছে।",
     "synonyms": [
       "unique",
       "unparalleled"
@@ -343,6 +359,7 @@
     "bangla": "বৈধতা প্রমাণ করা",
     "definition": "To check that something is correct or effective",
     "example": "Further research is needed to _______ the findings of the initial study.",
+    "example_bn": "প্রাথমিক গবেষণার ফলাফলগুলোর বৈধতা প্রমাণ করার জন্য আরও গবেষণা প্রয়োজন।",
     "synonyms": [
       "confirm",
       "verify"
@@ -364,6 +381,7 @@
     "bangla": "পরিবর্তনশীল",
     "definition": "Subject to change; not constant",
     "example": "Temperature is an important _______ in determining the rate of chemical reactions.",
+    "example_bn": "রাসায়নিক বিক্রিয়ার হার নির্ধারণে তাপমাত্রা একটি গুরুত্বপূর্ণ পরিবর্তনশীল উপাদান।",
     "synonyms": [
       "changeable",
       "fluctuating"
@@ -385,6 +403,7 @@
     "bangla": "সম্ভবপর",
     "definition": "Capable of working successfully; feasible",
     "example": "Solar energy is an increasingly _______ alternative to fossil fuels.",
+    "example_bn": "সৌরশক্তি ক্রমশ জীবাশ্ম জ্বালানির একটি কার্যকর বিকল্প হয়ে উঠছে।",
     "synonyms": [
       "feasible",
       "practical"
@@ -406,6 +425,7 @@
     "bangla": "অস্থির",
     "definition": "Liable to change rapidly and unpredictably",
     "example": "Oil markets are highly _______ and can be affected by political events.",
+    "example_bn": "তেলের বাজার অত্যন্ত অস্থির এবং রাজনৈতিক ঘটনার দ্বারা প্রভাবিত হতে পারে।",
     "synonyms": [
       "unstable",
       "unpredictable"

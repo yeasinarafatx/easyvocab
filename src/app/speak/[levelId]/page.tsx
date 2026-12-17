@@ -20,6 +20,7 @@ interface Word {
 	phonetic: string;
 	bangla: string;
 	example: string;
+	example_bn?: string;
 }
 
 interface SpeechRecognitionResultItem {
@@ -875,7 +876,17 @@ export default function SpeakLevelPage() {
 												<h1 className="text-3xl font-extrabold tracking-wide text-slate-100 sm:text-5xl">{activeWord.word}</h1>
 												<p className="mt-3 text-xl font-extrabold text-emerald-300 sm:text-3xl">{activeWord.bangla}</p>
 												<p className="mt-2 text-xs text-slate-400 sm:text-sm">{activeWord.phonetic}</p>
-												<p className="mt-2 text-sm font-bold text-white sm:mt-3 sm:text-base">{activeWord.example}</p>
+												<div className="mt-2.5 rounded-xl border border-cyan-300/25 bg-slate-950/45 px-3 py-2 sm:mt-3 sm:px-3.5 sm:py-2.5">
+													<p className="text-[13.5px] font-bold leading-snug text-white sm:text-base">{activeWord.example}</p>
+													{activeWord.example_bn ? (
+														<p className="mt-1.5 border-t border-white/10 pt-1.5 text-[13px] font-bold leading-snug text-cyan-200 sm:text-sm">
+															<span className="mr-1.5 inline-block rounded bg-cyan-400/20 px-1.5 py-0.5 text-[10px] font-extrabold text-cyan-100 align-middle">
+																অর্থ
+															</span>
+															<span>{activeWord.example_bn}</span>
+														</p>
+													) : null}
+												</div>
 											</div>
 											<div className="flex items-start gap-3 self-start">
 												<div className="flex flex-col items-center gap-1">

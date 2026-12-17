@@ -1,22 +1,202 @@
 [
-  {"word":"measure","pos":"verb/noun","phonetic":"/ˈmeʒər/","bangla":"পরিমাপ করা","example":"Scientists measure air quality daily.","synonyms":["gauge","assess"],"antonyms":["guess"]},
-  {"word":"mechanism","pos":"noun","phonetic":"/ˈmekənɪzəm/","bangla":"প্রক্রিয়াগত পদ্ধতি","example":"The body has a mechanism to fight disease.","synonyms":["system","process"],"antonyms":[]},
-  {"word":"media","pos":"noun","phonetic":"/ˈmiːdiə/","bangla":"মাধ্যম","example":"Social media affects public opinion.","synonyms":["press","channels"],"antonyms":[]},
-  {"word":"method","pos":"noun","phonetic":"/ˈmeθəd/","bangla":"পদ্ধতি","example":"This method is effective for revision.","synonyms":["way","technique"],"antonyms":[]},
-  {"word":"migrate","pos":"verb","phonetic":"/maɪˈɡreɪt/","bangla":"স্থানান্তরিত হওয়া","example":"Many birds migrate in winter.","synonyms":["move","relocate"],"antonyms":["stay","settle"]},
-  {"word":"minimum","pos":"noun/adjective","phonetic":"/ˈmɪnɪməm/","bangla":"ন্যূনতম","example":"A minimum score is required.","synonyms":["lowest","least"],"antonyms":["maximum","highest"]},
-  {"word":"modify","pos":"verb","phonetic":"/ˈmɒdɪfaɪ/","bangla":"পরিবর্তন করা","example":"We may modify the plan next week.","synonyms":["change","adjust"],"antonyms":["keep","preserve"]},
-  {"word":"monitor","pos":"verb/noun","phonetic":"/ˈmɒnɪtə/","bangla":"নজরদারি করা","example":"Doctors monitor patients closely.","synonyms":["watch","track"],"antonyms":["ignore","neglect"]},
-  {"word":"motivate","pos":"verb","phonetic":"/ˈməʊtɪveɪt/","bangla":"প্রেরণা দেওয়া","example":"Rewards motivate students to improve.","synonyms":["inspire","encourage"],"antonyms":["discourage"]},
-  {"word":"network","pos":"noun","phonetic":"/ˈnetwɜːk/","bangla":"নেটওয়ার্ক","example":"Transport network expanded this year.","synonyms":["system","web"],"antonyms":[]},
-  {"word":"notion","pos":"noun","phonetic":"/ˈnəʊʃən/","bangla":"ধারণা","example":"Many people reject that notion.","synonyms":["idea","belief"],"antonyms":[]},
-  {"word":"objective","pos":"noun/adjective","phonetic":"/əbˈdʒektɪv/","bangla":"উদ্দেশ্য","example":"Our main objective is better literacy.","synonyms":["goal","aim"],"antonyms":[]},
-  {"word":"obtain","pos":"verb","phonetic":"/əbˈteɪn/","bangla":"অর্জন করা","example":"Students obtain skills through practice.","synonyms":["get","gain"],"antonyms":["lose","give up"]},
-  {"word":"option","pos":"noun","phonetic":"/ˈɒpʃən/","bangla":"বিকল্প","example":"Online learning is one option.","synonyms":["choice","alternative"],"antonyms":[]},
-  {"word":"overall","pos":"adjective/adverb","phonetic":"/ˌəʊvərˈɔːl/","bangla":"সামগ্রিকভাবে","example":"Overall, the trend is upward.","synonyms":["general","total"],"antonyms":["partial","specific"]},
-  {"word":"participate","pos":"verb","phonetic":"/pɑːˈtɪsɪpeɪt/","bangla":"অংশগ্রহণ করা","example":"Students should participate in discussions.","synonyms":["join","take part"],"antonyms":["withdraw","skip"]},
-  {"word":"perceive","pos":"verb","phonetic":"/pəˈsiːv/","bangla":"অনুভব করা","example":"People perceive risk differently.","synonyms":["sense","see"],"antonyms":["miss","ignore"]},
-  {"word":"period","pos":"noun","phonetic":"/ˈpɪəriəd/","bangla":"সময়কাল","example":"The study covers a ten-year period.","synonyms":["time","span"],"antonyms":[]},
-  {"word":"perspective","pos":"noun","phonetic":"/pəˈspektɪv/","bangla":"দৃষ্টিভঙ্গি","example":"Try to see the issue from another perspective.","synonyms":["viewpoint","outlook"],"antonyms":[]},
-  {"word":"policy","pos":"noun","phonetic":"/ˈpɒləsi/","bangla":"নীতি","example":"The school changed its policy on phones.","synonyms":["rule","plan"],"antonyms":[]}
+  {
+    "word": "measure",
+    "pos": "verb/noun",
+    "phonetic": "/ˈmeʒər/",
+    "bangla": "পরিমাপ করা",
+    "example": "Scientists measure air quality daily.",
+    "example_bn": "বিজ্ঞানীরা প্রতিদিন বায়ুর মান পরিমাপ করেন।",
+    "synonyms": ["gauge", "assess"],
+    "antonyms": ["guess"]
+  },
+  {
+    "word": "mechanism",
+    "pos": "noun",
+    "phonetic": "/ˈmekənɪzəm/",
+    "bangla": "প্রক্রিয়াগত পদ্ধতি",
+    "example": "The body has a mechanism to fight disease.",
+    "example_bn": "রোগের বিরুদ্ধে লড়াই করার জন্য শরীরের নিজস্ব প্রক্রিয়া রয়েছে।",
+    "synonyms": ["system", "process"],
+    "antonyms": []
+  },
+  {
+    "word": "media",
+    "pos": "noun",
+    "phonetic": "/ˈmiːdiə/",
+    "bangla": "মাধ্যম",
+    "example": "Social media affects public opinion.",
+    "example_bn": "সামাজিক যোগাযোগমাধ্যম জনমতকে প্রভাবিত করে।",
+    "synonyms": ["press", "channels"],
+    "antonyms": []
+  },
+  {
+    "word": "method",
+    "pos": "noun",
+    "phonetic": "/ˈmeθəd/",
+    "bangla": "পদ্ধতি",
+    "example": "This method is effective for revision.",
+    "example_bn": "রিভিশনের জন্য এই পদ্ধতিটি কার্যকর।",
+    "synonyms": ["way", "technique"],
+    "antonyms": []
+  },
+  {
+    "word": "migrate",
+    "pos": "verb",
+    "phonetic": "/maɪˈɡreɪt/",
+    "bangla": "স্থানান্তরিত হওয়া",
+    "example": "Many birds migrate in winter.",
+    "example_bn": "শীতকালে অনেক পাখি অন্যত্র স্থানান্তরিত হয়।",
+    "synonyms": ["move", "relocate"],
+    "antonyms": ["stay", "settle"]
+  },
+  {
+    "word": "minimum",
+    "pos": "noun/adjective",
+    "phonetic": "/ˈmɪnɪməm/",
+    "bangla": "ন্যূনতম",
+    "example": "A minimum score is required.",
+    "example_bn": "একটি ন্যূনতম স্কোর থাকা আবশ্যক।",
+    "synonyms": ["lowest", "least"],
+    "antonyms": ["maximum", "highest"]
+  },
+  {
+    "word": "modify",
+    "pos": "verb",
+    "phonetic": "/ˈmɒdɪfaɪ/",
+    "bangla": "পরিবর্তন করা",
+    "example": "We may modify the plan next week.",
+    "example_bn": "আমরা আগামী সপ্তাহে পরিকল্পনাটি পরিবর্তন করতে পারি।",
+    "synonyms": ["change", "adjust"],
+    "antonyms": ["keep", "preserve"]
+  },
+  {
+    "word": "monitor",
+    "pos": "verb/noun",
+    "phonetic": "/ˈmɒnɪtə/",
+    "bangla": "নজরদারি করা",
+    "example": "Doctors monitor patients closely.",
+    "example_bn": "চিকিৎসকেরা রোগীদের নিবিড়ভাবে পর্যবেক্ষণ করেন।",
+    "synonyms": ["watch", "track"],
+    "antonyms": ["ignore", "neglect"]
+  },
+  {
+    "word": "motivate",
+    "pos": "verb",
+    "phonetic": "/ˈməʊtɪveɪt/",
+    "bangla": "প্রেরণা দেওয়া",
+    "example": "Rewards motivate students to improve.",
+    "example_bn": "পুরস্কার শিক্ষার্থীদের উন্নতি করতে অনুপ্রাণিত করে।",
+    "synonyms": ["inspire", "encourage"],
+    "antonyms": ["discourage"]
+  },
+  {
+    "word": "network",
+    "pos": "noun",
+    "phonetic": "/ˈnetwɜːk/",
+    "bangla": "নেটওয়ার্ক",
+    "example": "Transport network expanded this year.",
+    "example_bn": "এ বছর পরিবহন নেটওয়ার্ক সম্প্রসারিত হয়েছে।",
+    "synonyms": ["system", "web"],
+    "antonyms": []
+  },
+  {
+    "word": "notion",
+    "pos": "noun",
+    "phonetic": "/ˈnəʊʃən/",
+    "bangla": "ধারণা",
+    "example": "Many people reject that notion.",
+    "example_bn": "অনেক মানুষ সেই ধারণাটি প্রত্যাখ্যান করে।",
+    "synonyms": ["idea", "belief"],
+    "antonyms": []
+  },
+  {
+    "word": "objective",
+    "pos": "noun/adjective",
+    "phonetic": "/əbˈdʒektɪv/",
+    "bangla": "উদ্দেশ্য",
+    "example": "Our main objective is better literacy.",
+    "example_bn": "আমাদের প্রধান উদ্দেশ্য হলো সাক্ষরতার হার বাড়ানো।",
+    "synonyms": ["goal", "aim"],
+    "antonyms": []
+  },
+  {
+    "word": "obtain",
+    "pos": "verb",
+    "phonetic": "/əbˈteɪn/",
+    "bangla": "অর্জন করা",
+    "example": "Students obtain skills through practice.",
+    "example_bn": "শিক্ষার্থীরা অনুশীলনের মাধ্যমে দক্ষতা অর্জন করে।",
+    "synonyms": ["get", "gain"],
+    "antonyms": ["lose", "give up"]
+  },
+  {
+    "word": "option",
+    "pos": "noun",
+    "phonetic": "/ˈɒpʃən/",
+    "bangla": "বিকল্প",
+    "example": "Online learning is one option.",
+    "example_bn": "অনলাইন শিক্ষা একটি বিকল্প।",
+    "synonyms": ["choice", "alternative"],
+    "antonyms": []
+  },
+  {
+    "word": "overall",
+    "pos": "adjective/adverb",
+    "phonetic": "/ˌəʊvərˈɔːl/",
+    "bangla": "সামগ্রিকভাবে",
+    "example": "Overall, the trend is upward.",
+    "example_bn": "সামগ্রিকভাবে, প্রবণতাটি ঊর্ধ্বমুখী।",
+    "synonyms": ["general", "total"],
+    "antonyms": ["partial", "specific"]
+  },
+  {
+    "word": "participate",
+    "pos": "verb",
+    "phonetic": "/pɑːˈtɪsɪpeɪt/",
+    "bangla": "অংশগ্রহণ করা",
+    "example": "Students should participate in discussions.",
+    "example_bn": "শিক্ষার্থীদের আলোচনায় অংশগ্রহণ করা উচিত।",
+    "synonyms": ["join", "take part"],
+    "antonyms": ["withdraw", "skip"]
+  },
+  {
+    "word": "perceive",
+    "pos": "verb",
+    "phonetic": "/pəˈsiːv/",
+    "bangla": "অনুভব করা",
+    "example": "People perceive risk differently.",
+    "example_bn": "মানুষ ঝুঁকিকে ভিন্ন ভিন্নভাবে অনুভব করে।",
+    "synonyms": ["sense", "see"],
+    "antonyms": ["miss", "ignore"]
+  },
+  {
+    "word": "period",
+    "pos": "noun",
+    "phonetic": "/ˈpɪəriəd/",
+    "bangla": "সময়কাল",
+    "example": "The study covers a ten-year period.",
+    "example_bn": "গবেষণাটি দশ বছরের সময়কাল জুড়ে বিস্তৃত।",
+    "synonyms": ["time", "span"],
+    "antonyms": []
+  },
+  {
+    "word": "perspective",
+    "pos": "noun",
+    "phonetic": "/pəˈspektɪv/",
+    "bangla": "দৃষ্টিভঙ্গি",
+    "example": "Try to see the issue from another perspective.",
+    "example_bn": "বিষয়টি অন্য দৃষ্টিভঙ্গি থেকে দেখার চেষ্টা করুন।",
+    "synonyms": ["viewpoint", "outlook"],
+    "antonyms": []
+  },
+  {
+    "word": "policy",
+    "pos": "noun",
+    "phonetic": "/ˈpɒləsi/",
+    "bangla": "নীতি",
+    "example": "The school changed its policy on phones.",
+    "example_bn": "বিদ্যালয়টি ফোন ব্যবহারের বিষয়ে তাদের নীতি পরিবর্তন করেছে।",
+    "synonyms": ["rule", "plan"],
+    "antonyms": []
+  }
 ]

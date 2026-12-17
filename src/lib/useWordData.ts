@@ -10,6 +10,7 @@ interface Word {
   phonetic: string;
   bangla: string;
   example: string;
+  example_bn?: string;
   synonyms?: string[];
   antonyms?: string[];
 }

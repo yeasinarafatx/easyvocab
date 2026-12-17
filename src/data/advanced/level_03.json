@@ -4,7 +4,8 @@
     "pos": "noun",
     "phonetic": "/counterargument/",
     "bangla": "প্রতিযুক্তি",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "A strong essay addresses the main _______ fairly.",
+    "example_bn": "একটি শক্তিশালী রচনায় প্রধান প্রতিযুক্তিটিকে ন্যায্যভাবে তুলে ধরা হয়।",
     "synonyms": [
       "rebuttal",
       "objection"
@@ -19,7 +20,8 @@
     "pos": "noun",
     "phonetic": "/crystallization/",
     "bangla": "স্ফটিককরণ",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Cooling the sugar syrup slowly speeds up _______.",
+    "example_bn": "চিনির শিরা ধীরে ধীরে ঠান্ডা করলে স্ফটিককরণ দ্রুত হয়।",
     "synonyms": [
       "solidification",
       "clarification"
@@ -34,7 +36,8 @@
     "pos": "noun",
     "phonetic": "/culpability/",
     "bangla": "দোষ",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "The investigation determined the company's _______ in the leak.",
+    "example_bn": "তদন্তে তথ্য ফাঁসের ঘটনায় কোম্পানিটির দোষ নির্ধারিত হয়েছে।",
     "synonyms": [
       "blame",
       "guilt"
@@ -49,7 +52,8 @@
     "pos": "noun",
     "phonetic": "/decentralization/",
     "bangla": "বিকেন্দ্রীকরণ",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Administrative _______ gave village councils more control.",
+    "example_bn": "প্রশাসনিক বিকেন্দ্রীকরণ গ্রাম পরিষদগুলোকে আরও বেশি কর্তৃত্ব দিয়েছে।",
     "synonyms": [
       "dispersal",
       "devolution"
@@ -64,7 +68,8 @@
     "pos": "noun",
     "phonetic": "/decomposition/",
     "bangla": "পচন",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Fallen leaves enrich the forest soil through natural _______.",
+    "example_bn": "ঝরে পড়া পাতা প্রাকৃতিক পচনের মাধ্যমে বনের মাটিকে উর্বর করে।",
     "synonyms": [
       "decay",
       "breakdown"
@@ -79,7 +84,8 @@
     "pos": "noun",
     "phonetic": "/deconstruction/",
     "bangla": "বিনির্মাণ",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "The critic offered a sharp _______ of the film's hidden themes.",
+    "example_bn": "সমালোচক চলচ্চিত্রটির লুকানো বিষয়বস্তুর তীক্ষ্ণ বিনির্মাণ উপস্থাপন করেন।",
     "synonyms": [
       "analysis",
       "dismantling"
@@ -94,7 +100,8 @@
     "pos": "noun",
     "phonetic": "/defensibility/",
     "bangla": "প্রতিরক্ষাযোগ্যতা",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Lawyers checked the legal _______ of the proposed policy.",
+    "example_bn": "আইনজীবীরা প্রস্তাবিত নীতিটির আইনি প্রতিরক্ষাযোগ্যতা যাচাই করেছেন।",
     "synonyms": [
       "justifiability",
       "validity"
@@ -109,7 +116,8 @@
     "pos": "noun",
     "phonetic": "/degeneration/",
     "bangla": "অধঃপতন",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Early treatment can slow the _______ of joint cartilage.",
+    "example_bn": "প্রাথমিক চিকিৎসা অস্থিসন্ধির তরুণাস্থির অবক্ষয় ধীর করতে পারে।",
     "synonyms": [
       "decline",
       "decay"
@@ -124,7 +132,8 @@
     "pos": "noun",
     "phonetic": "/deliberation/",
     "bangla": "পর্যালোচনামূলক আলোচনা",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "After hours of _______, the jury reached a unanimous verdict.",
+    "example_bn": "কয়েক ঘণ্টার পর্যালোচনামূলক আলোচনার পর জুরি সর্বসম্মত রায়ে পৌঁছায়।",
     "synonyms": [
       "discussion",
       "reflection"
@@ -139,7 +148,8 @@
     "pos": "noun",
     "phonetic": "/delineation/",
     "bangla": "বর্ণনা",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Clear _______ of job roles prevents confusion within a team.",
+    "example_bn": "কাজের ভূমিকার স্পষ্ট বর্ণনা দলের ভেতরে বিভ্রান্তি দূর করে।",
     "synonyms": [
       "outline",
       "description"
@@ -151,7 +161,8 @@
     "pos": "noun",
     "phonetic": "/democratization/",
     "bangla": "গণতন্ত্রীকরণ",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Free online courses sped up the _______ of higher education.",
+    "example_bn": "বিনামূল্যের অনলাইন কোর্স উচ্চশিক্ষার গণতন্ত্রীকরণকে ত্বরান্বিত করেছে।",
     "synonyms": [
       "liberalization",
       "opening up"
@@ -163,7 +174,8 @@
     "pos": "noun",
     "phonetic": "/dependency/",
     "bangla": "নির্ভরতা",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Solar power helps reduce _______ on imported fossil fuels.",
+    "example_bn": "সৌরবিদ্যুৎ আমদানিকৃত জীবাশ্ম জ্বালানির ওপর নির্ভরতা কমাতে সাহায্য করে।",
     "synonyms": [
       "reliance",
       "addiction"
@@ -178,7 +190,8 @@
     "pos": "noun",
     "phonetic": "/deterrence/",
     "bangla": "প্রতিরোধ",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Visible streetlights act as effective _______ against theft.",
+    "example_bn": "উজ্জ্বল সড়কবাতি চুরির বিরুদ্ধে কার্যকর প্রতিরোধ হিসেবে কাজ করে।",
     "synonyms": [
       "prevention",
       "discouragement"
@@ -193,7 +206,8 @@
     "pos": "noun",
     "phonetic": "/diffusion/",
     "bangla": "বিস্তার",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "The _______ of smartphones transformed banking in rural towns.",
+    "example_bn": "স্মার্টফোনের বিস্তার মফস্বল শহরগুলোর ব্যাংকিং ব্যবস্থাকে বদলে দিয়েছে।",
     "synonyms": [
       "spread",
       "dispersal"
@@ -208,7 +222,8 @@
     "pos": "noun",
     "phonetic": "/digitization/",
     "bangla": "ডিজিটাইজেশন",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "The library's _______ project preserved century-old newspapers.",
+    "example_bn": "গ্রন্থাগারের ডিজিটাইজেশন প্রকল্প শতবর্ষ পুরোনো সংবাদপত্রগুলো সংরক্ষণ করেছে।",
     "synonyms": [
       "digital conversion",
       "scanning"
@@ -220,7 +235,8 @@
     "pos": "noun",
     "phonetic": "/diplomacy/",
     "bangla": "কূটনীতি",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Patient _______ resolved the trade standoff without sanctions.",
+    "example_bn": "ধৈর্যশীল কূটনীতি নিষেধাজ্ঞা ছাড়াই বাণিজ্য অচলাবস্থা নিরসন করেছে।",
     "synonyms": [
       "tact",
       "negotiation"
@@ -235,7 +251,8 @@
     "pos": "noun",
     "phonetic": "/discontinuity/",
     "bangla": "বিরতি",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "A sudden _______ in funding halted the bridge construction.",
+    "example_bn": "অর্থায়নে হঠাৎ বিরতি সেতুর নির্মাণকাজ থামিয়ে দিয়েছিল।",
     "synonyms": [
       "break",
       "interruption"
@@ -250,7 +267,8 @@
     "pos": "noun",
     "phonetic": "/dissemination/",
     "bangla": "প্রচার",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Rapid _______ of storm warnings saved thousands of lives.",
+    "example_bn": "ঘূর্ণিঝড়ের সতর্কবার্তার দ্রুত প্রচার হাজার হাজার প্রাণ বাঁচিয়েছে।",
     "synonyms": [
       "distribution",
       "spreading"
@@ -265,7 +283,8 @@
     "pos": "noun",
     "phonetic": "/dissociation/",
     "bangla": "বিচ্ছিন্নতা",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "The actor announced his complete _______ from the brand.",
+    "example_bn": "অভিনেতা ব্র্যান্ডটি থেকে নিজের সম্পূর্ণ বিচ্ছিন্নতার ঘোষণা দিয়েছেন।",
     "synonyms": [
       "separation",
       "detachment"
@@ -280,7 +299,8 @@
     "pos": "noun",
     "phonetic": "/diversification/",
     "bangla": "বৈচিত্র্যায়ন",
-    "example": "In the academic discussion, _______ played a central role in the final argument.",
+    "example": "Crop _______ protects farmers when one harvest fails.",
+    "example_bn": "ফসলের বৈচিত্র্যায়ন একটি ফসল নষ্ট হলেও কৃষকদের সুরক্ষা দেয়।",
     "synonyms": [
       "variety",
       "expansion"

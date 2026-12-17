@@ -17,6 +17,7 @@ interface Word {
   phonetic: string;
   bangla: string;
   example: string;
+  example_bn?: string;
 }
 
 type CardMode = "english-to-bangla" | "bangla-to-english";
@@ -393,7 +394,14 @@ export default function FlashcardLevelPage() {
                     {cardMode === "english-to-bangla" ? null : (
                       <p className="mt-3 text-sm text-slate-300">{activeWord.phonetic}</p>
                     )}
-                    <p className="mt-4 text-sm font-bold text-white sm:text-base">{activeWord.example}</p>
+                    <div className="mt-4 w-full max-w-lg rounded-xl border border-cyan-300/25 bg-slate-950/40 px-3.5 py-2.5 text-center sm:px-4 sm:py-3">
+                      <p className="text-[13.5px] font-bold leading-snug text-white sm:text-base">{activeWord.example}</p>
+                      {activeWord.example_bn ? (
+                        <p className="mt-1.5 border-t border-white/10 pt-1.5 text-[13px] font-bold leading-snug text-cyan-200 sm:text-sm">
+                          {activeWord.example_bn}
+                        </p>
+                      ) : null}
+                    </div>
                     {stage !== "spoken" &&
                     ((activeWord.synonyms && activeWord.synonyms.length > 0) ||
                       (activeWord.antonyms && activeWord.antonyms.length > 0)) ? (

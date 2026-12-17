@@ -7,6 +7,7 @@
     "bangla": "বিশ্বাসযোগ্য",
     "definition": "Able to be believed; convincing and trustworthy",
     "example": "The witness provided a _______ account of the events she had directly witnessed.",
+    "example_bn": "সাক্ষী তাঁর সরাসরি প্রত্যক্ষ করা ঘটনাগুলোর একটি বিশ্বাসযোগ্য বিবরণ দিয়েছেন।",
     "synonyms": [
       "believable",
       "trustworthy"
@@ -28,6 +29,7 @@
     "bangla": "ক্রমবর্ধমান",
     "definition": "Increasing or increased by successive additions over time",
     "example": "The _______ effect of years of air pollution has severely damaged the ecosystem.",
+    "example_bn": "বছরের পর বছর বায়ুদূষণের ক্রমবর্ধমান প্রভাব বাস্তুতন্ত্রকে মারাত্মকভাবে ক্ষতিগ্রস্ত করেছে।",
     "synonyms": [
       "growing",
       "progressive"
@@ -49,6 +51,7 @@
     "bangla": "নির্ণায়ক",
     "definition": "Settling an issue conclusively; having the ability to decide quickly",
     "example": "A _______ leader must be able to act quickly and firmly in times of crisis.",
+    "example_bn": "সংকটের সময়ে একজন নির্ণায়ক নেতাকে দ্রুত এবং দৃঢ়ভাবে পদক্ষেপ নিতে সক্ষম হতে হবে।",
     "synonyms": [
       "determined",
       "firm"
@@ -70,6 +73,7 @@
     "bangla": "ইচ্ছাকৃত",
     "definition": "Done consciously and intentionally; fully considered",
     "example": "The choice of words in the speech appeared to be _______ and politically calculated.",
+    "example_bn": "বক্তৃতায় শব্দের নির্বাচনটি ইচ্ছাকৃত এবং রাজনৈতিকভাবে পরিকল্পিত বলে মনে হয়েছে।",
     "synonyms": [
       "intentional",
       "planned"
@@ -91,6 +95,7 @@
     "bangla": "অসঙ্গতি",
     "definition": "A lack of compatibility between facts, figures, or claims",
     "example": "There was a significant _______ between the official figures and the actual results.",
+    "example_bn": "সরকারি পরিসংখ্যান এবং প্রকৃত ফলাফলের মধ্যে উল্লেখযোগ্য অসঙ্গতি ছিল।",
     "synonyms": [
       "inconsistency",
       "difference"
@@ -112,6 +117,7 @@
     "bangla": "বৈষম্য",
     "definition": "A great difference between things, especially an unfair one",
     "example": "The growing _______ between rich and poor is a major concern in many countries.",
+    "example_bn": "ধনী ও দরিদ্রের মধ্যে ক্রমবর্ধমান বৈষম্য অনেক দেশে একটি বড় উদ্বেগের বিষয়।",
     "synonyms": [
       "inequality",
       "difference"
@@ -133,6 +139,7 @@
     "bangla": "পার্থক্য",
     "definition": "A difference or contrast between similar things",
     "example": "There is an important _______ between correlation and causation in scientific research.",
+    "example_bn": "বৈজ্ঞানিক গবেষণায় সহসম্পর্ক এবং কার্যকারণ সম্পর্কের মধ্যে একটি গুরুত্বপূর্ণ পার্থক্য রয়েছে।",
     "synonyms": [
       "difference",
       "contrast"
@@ -154,6 +161,7 @@
     "bangla": "গতিশীল",
     "definition": "Constantly changing and progressing; characterized by energy",
     "example": "A _______ economy creates new jobs and opportunities for people at all income levels.",
+    "example_bn": "একটি গতিশীল অর্থনীতি সব আয়ের মানুষের জন্য নতুন কর্মসংস্থান ও সুযোগ সৃষ্টি করে।",
     "synonyms": [
       "energetic",
       "active"
@@ -175,6 +183,7 @@
     "bangla": "বাস্তুতন্ত্র",
     "definition": "A biological community of interacting organisms and their environment",
     "example": "Deforestation threatens the entire _______ that depends on the rainforest.",
+    "example_bn": "বন উজাড়ের ফলে রেইনফরেস্টের ওপর নির্ভরশীল পুরো বাস্তুতন্ত্র হুমকির মুখে পড়েছে।",
     "synonyms": [
       "environment",
       "habitat"
@@ -196,6 +205,7 @@
     "bangla": "পর্যবেক্ষণবাদ",
     "definition": "The theory that knowledge comes from sensory experience",
     "example": "Scientific _______ requires that all claims be tested against observable evidence.",
+    "example_bn": "বৈজ্ঞানিক পর্যবেক্ষণবাদ দাবি করে যে সব বক্তব্যকে পর্যবেক্ষণযোগ্য প্রমাণের মাধ্যমে যাচাই করতে হবে।",
     "synonyms": [
       "observation",
       "experience"
@@ -217,6 +227,7 @@
     "bangla": "দ্রুতবর্ধনশীল",
     "definition": "Becoming more rapid as the quantity grows larger",
     "example": "The _______ growth of social media has transformed how people access information.",
+    "example_bn": "সামাজিক মাধ্যমের দ্রুতবর্ধনশীল বৃদ্ধি মানুষের তথ্য পাওয়ার ধরনকে বদলে দিয়েছে।",
     "synonyms": [
       "rapid",
       "dramatic"
@@ -238,6 +249,7 @@
     "bangla": "বিভক্তি",
     "definition": "The process of breaking or being broken into parts",
     "example": "The _______ of political parties has made it difficult to form a stable government.",
+    "example_bn": "রাজনৈতিক দলগুলোর বিভক্তি একটি স্থিতিশীল সরকার গঠন করা কঠিন করে তুলেছে।",
     "synonyms": [
       "division",
       "breakup"
@@ -259,6 +271,7 @@
     "bangla": "যুগান্তকারী",
     "definition": "Innovative and pioneering; introducing new methods",
     "example": "The scientist's _______ research led to a completely new approach to cancer treatment.",
+    "example_bn": "বিজ্ঞানীর যুগান্তকারী গবেষণা ক্যান্সার চিকিৎসার সম্পূর্ণ নতুন একটি পথ উন্মোচন করেছে।",
     "synonyms": [
       "pioneering",
       "revolutionary"
@@ -280,6 +293,7 @@
     "bangla": "সামঞ্জস্যপূর্ণ করা",
     "definition": "To make consistent or compatible; to bring into harmony",
     "example": "Countries must work together to _______ their environmental standards to combat pollution.",
+    "example_bn": "দূষণ মোকাবেলায় দেশগুলোকে একসাথে কাজ করে তাদের পরিবেশগত মানদণ্ড সামঞ্জস্যপূর্ণ করতে হবে।",
     "synonyms": [
       "align",
       "reconcile"
@@ -301,6 +315,7 @@
     "bangla": "শুরু",
     "definition": "The establishment or starting point of an institution or activity",
     "example": "Since its _______, the organization has helped over a million people worldwide.",
+    "example_bn": "প্রতিষ্ঠার পর থেকে সংস্থাটি বিশ্বজুড়ে দশ লক্ষেরও বেশি মানুষকে সাহায্য করেছে।",
     "synonyms": [
       "beginning",
       "start"
@@ -322,6 +337,7 @@
     "bangla": "অপরিহার্য",
     "definition": "Absolutely necessary; impossible to do without",
     "example": "Access to clean water is _______ for the survival and health of any community.",
+    "example_bn": "যেকোনো জনগোষ্ঠীর টিকে থাকা ও সুস্বাস্থ্যের জন্য বিশুদ্ধ পানির প্রাপ্যতা অপরিহার্য।",
     "synonyms": [
       "essential",
       "necessary"
@@ -343,6 +359,7 @@
     "bangla": "মাইলফলক",
     "definition": "Marking an important stage or turning point",
     "example": "The treaty was a _______ moment in the history of international environmental law.",
+    "example_bn": "চুক্তিটি আন্তর্জাতিক পরিবেশ আইনের ইতিহাসে একটি মাইলফলক মুহূর্ত ছিল।",
     "synonyms": [
       "milestone",
       "significant"
@@ -364,6 +381,7 @@
     "bangla": "সাধারণ মানের",
     "definition": "Of only average quality; not very good",
     "example": "A _______ performance at school does not necessarily predict future success in life.",
+    "example_bn": "স্কুলে সাধারণ মানের ফলাফল মানেই যে জীবনে ভবিষ্যতে সাফল্য আসবে না, তা নয়।",
     "synonyms": [
       "average",
       "ordinary"
@@ -385,6 +403,7 @@
     "bangla": "গতিবেগ",
     "definition": "The impetus and driving force gained by the development of a process",
     "example": "The campaign began to gain significant _______ after several celebrities supported it.",
+    "example_bn": "বেশ কয়েকজন তারকা সমর্থন জানানোর পর প্রচারণাটি উল্লেখযোগ্য গতিবেগ পেতে শুরু করে।",
     "synonyms": [
       "force",
       "impetus"
@@ -406,6 +425,7 @@
     "bangla": "আখ্যান",
     "definition": "A spoken or written account of connected events; a story",
     "example": "The government tried to control the public _______ around the new economic policy.",
+    "example_bn": "সরকার নতুন অর্থনৈতিক নীতিকে ঘিরে জনগণের মধ্যকার আখ্যান নিয়ন্ত্রণ করার চেষ্টা করেছে।",
     "synonyms": [
       "story",
       "account"
