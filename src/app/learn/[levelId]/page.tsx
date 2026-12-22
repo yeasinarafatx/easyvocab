@@ -43,7 +43,10 @@ export default function LearnLevelPage() {
   const [showCustomKeyboard, setShowCustomKeyboard] = useState(false);
   const [examMode, setExamMode] = useState(false);
   const [restartNotice, setRestartNotice] = useState(false);
+  const [examAttempts, setExamAttempts] = useState(0);
+  const [examFeedback, setExamFeedback] = useState<string | null>(null);
   const [showSuccessModal, setShowSuccessModal] = useState(false);
+  const lastAutoSpokenKeyRef = useRef<string | null>(null);
   const [speechRate, setSpeechRate] = useState<0.7 | 1>(1);
   const [selectedVoiceURI, setSelectedVoiceURI] = useState<string | null>(null);
   const needsPremium = requiresPremium(levelNumber, isDemoLevel);
@@ -246,6 +249,38 @@ export default function LearnLevelPage() {
     };
   }, [isDemoLevel, isCompleted, router, backHref]);
 
+  // Auto-play English pronunciation from word #2 onwards in Practice Mode only.
+  // Never auto-plays on word #1 (currentIndex === 0) and never in Exam Mode.
+  useEffect(() => {
+    if (examMode || isCompleted || currentIndex < 1 || !activeWord) return;
+    const key = `${levelId}:${currentIndex}:${activeWord.word}`;
+    if (lastAutoSpokenKeyRef.current === key) return;
+    lastAutoSpokenKeyRef.current = key;
+
+    const timer = window.setTimeout(() => {
+      stopBanglaAudio();
+      stopEnglishAudio();
+      playEnglishWord({
+        stage,
+        file,
+        index: currentIndex % Math.max(words.length, 1),
+        text: activeWord.word,
+        rate: speechRate,
+        voiceURI: selectedVoiceURI,
+      });
+    }, 180);
+
+    return () => {
+      window.clearTimeout(timer);
+    };
+  }, [examMode, isCompleted, currentIndex, activeWord, levelId, stage, file, words.length, speechRate, selectedVoiceURI]);
+
+  // Reset per-word exam attempt counter when moving to a new word or toggling Exam Mode
+  useEffect(() => {
+    setExamAttempts(0);
+    setExamFeedback(null);
+  }, [currentIndex, examMode]);
+
   const handleNext = () => {
     if (!activeWord) return;
     if (!isCorrect) {
@@ -261,9 +296,34 @@ export default function LearnLevelPage() {
           example: activeWord.example,
           synonyms: activeWord.synonyms,
           antonyms: activeWord.antonyms,
+          sourceMode: "typing",
         });
       }
-      if (examMode) { setCurrentIndex(0); setTypedValue(""); setRestartNotice(true); }
+      if (examMode) {
+        const nextAttempts = examAttempts + 1;
+        setTypedValue("");
+        if (nextAttempts < 3) {
+          setExamAttempts(nextAttempts);
+          setExamFeedback(`ভুল হয়েছে (${nextAttempts}/3) — আরও ${3 - nextAttempts} বার চেষ্টা বাকি`);
+          return;
+        }
+        // 3rd wrong attempt: save to Review list (already recorded above) & advance to next word
+        setExamAttempts(0);
+        setExamFeedback(`৩ বার ভুল — "${activeWord.word}" রিভিউ লিস্টে যোগ হয়েছে`);
+        const nextIndex = currentIndex + 1;
+        if (nextIndex >= totalWords) {
+          if (!isDemoLevel && typeof window !== "undefined") {
+            const now = new Date().getTime();
+            window.localStorage.setItem(`study_timestamp_${levelId}`, now.toString());
+            window.localStorage.setItem(`completed_${levelId}`, "true");
+            void saveLevelProgress(levelId, { completed: true, studiedAtMs: now });
+          }
+          setShowSuccessModal(true);
+          setCurrentIndex(nextIndex);
+        } else {
+          setCurrentIndex(nextIndex);
+        }
+      }
       return;
     }
     // Record a study timestamp whenever the user answers correctly (counts as practice).
@@ -526,8 +586,16 @@ export default function LearnLevelPage() {
             </button>
           </div>
 
-          {examMode && <p className="mt-3 text-sm text-amber-200">Exam mode চালু: একটি ভুল হলেই আবার ১ নম্বর শব্দ থেকে শুরু হবে।</p>}
-          {restartNotice && <p className="mt-2 text-sm font-semibold text-rose-300">ভুল হয়েছে। Exam restart: আবার ১ নম্বর শব্দ থেকে শুরু করুন।</p>}
+          {examMode && (
+            <div className="mt-3 flex flex-wrap items-center justify-between gap-2 rounded-xl border border-amber-300/30 bg-amber-400/10 px-3.5 py-2 text-xs font-semibold text-amber-200 sm:text-sm">
+              <span>Exam Mode চালু: প্রতি শব্দে ৩ বার চেষ্টা — ৩ বার ভুল হলে Review লিস্টে যোগ হয়ে পরের শব্দে যাবে।</span>
+              <span className="rounded-full border border-amber-300/40 bg-amber-400/20 px-2.5 py-0.5 text-xs font-extrabold text-amber-100">
+                চেষ্টা: {examAttempts} / 3
+              </span>
+            </div>
+          )}
+          {examFeedback && <p className="mt-2 text-sm font-bold text-rose-300">{examFeedback}</p>}
+          {restartNotice && <p className="mt-2 text-sm font-semibold text-rose-300">ভুল হয়েছে। আবার চেষ্টা করুন।</p>}
 
           {!isCompleted ? (
             <>
@@ -690,7 +758,14 @@ export default function LearnLevelPage() {
                 {!examMode && (
                   <button type="button" onClick={handleRetry} className="rounded-xl border border-white/25 bg-white/15 px-5 py-2.5 text-sm font-semibold text-slate-100 transition-all duration-200 hover:bg-white/20 active:scale-95 active:bg-white/25 cursor-pointer">Retry</button>
                 )}
-                <button type="button" onClick={handleNext} disabled={!isCorrect} className="rounded-xl bg-gradient-to-r from-cyan-300 to-emerald-300 px-5 py-2.5 text-sm font-bold text-[#0f0f1a] transition-all duration-200 enabled:hover:brightness-110 enabled:active:scale-95 enabled:cursor-pointer disabled:cursor-not-allowed disabled:opacity-40">Next</button>
+                <button
+                  type="button"
+                  onClick={handleNext}
+                  disabled={examMode ? typedValue.trim().length === 0 : !isCorrect}
+                  className="rounded-xl bg-gradient-to-r from-cyan-300 to-emerald-300 px-5 py-2.5 text-sm font-bold text-[#0f0f1a] transition-all duration-200 enabled:hover:brightness-110 enabled:active:scale-95 enabled:cursor-pointer disabled:cursor-not-allowed disabled:opacity-40"
+                >
+                  {examMode ? "Submit / Next" : "Next"}
+                </button>
               </div>
             </>
           ) : (

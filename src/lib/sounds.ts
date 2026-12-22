@@ -1,24 +1,20 @@
-// Lightweight, zero-lag Preloaded Audio Pool for crisp studio UI sound effects.
-// Uses real preloaded <audio> elements (no cloneNode lag on click) so sounds play
-// reliably and instantaneously on iOS Safari, Android Chrome, and Desktop browsers.
-//
-// Sound mapping (/public/sounds):
-//   - "flip"    → /sounds/swipe.mp3        (real paper card flip)
-//   - "next"    → /sounds/next.m4a         (crisp short forward tap)
-//   - "prev"    → /sounds/prev.m4a         (soft reverse toggle tap)
-//   - "correct" → /sounds/correct-soft.m4a (smooth modern pop for typing/practice)
-//   - "swipe"   → /sounds/next.m4a         (smooth forward transition)
-//   - "winner"  → /sounds/winner.mp3       (level completed celebration)
+// Lightweight, zero-lag Preloaded Audio Pool using original GitHub sounds + crisp Next/Previous.
+//   - "correct" → /sounds/correct.mp3  (original Typing correct answer sound)
+//   - "winner"  → /sounds/winner.mp3   (original level complete celebration)
+//   - "flip"    → /sounds/swipe.mp3    (original paper card flip)
+//   - "swipe"   → /sounds/swipe.mp3    (original swipe / speak transition)
+//   - "next"    → /sounds/next.m4a     (crisp short forward tap — no harsh "ting")
+//   - "prev"    → /sounds/prev.m4a     (soft backward tap — distinct from Flip & Next)
 
 export type SoundName = "correct" | "swipe" | "flip" | "next" | "prev" | "winner";
 
 const SOUND_CONFIG: Record<SoundName, { src: string; volume: number }> = {
-  flip: { src: "/sounds/swipe.mp3", volume: 0.65 },
+  correct: { src: "/sounds/correct.mp3", volume: 0.6 },
+  swipe: { src: "/sounds/swipe.mp3", volume: 0.6 },
+  flip: { src: "/sounds/swipe.mp3", volume: 0.62 },
   next: { src: "/sounds/next.m4a", volume: 0.78 },
   prev: { src: "/sounds/prev.m4a", volume: 0.75 },
-  correct: { src: "/sounds/correct-soft.m4a", volume: 0.78 },
-  swipe: { src: "/sounds/next.m4a", volume: 0.75 },
-  winner: { src: "/sounds/winner.mp3", volume: 0.65 },
+  winner: { src: "/sounds/winner.mp3", volume: 0.62 },
 };
 
 const MUTE_KEY = "sfx_muted";
@@ -49,7 +45,7 @@ function getPool(name: SoundName): HTMLAudioElement[] | null {
         el.volume = cfg.volume;
         pool.push(el);
       } catch {
-        // ignore audio init error
+        // ignore
       }
     }
     pools[name] = pool;
@@ -58,9 +54,6 @@ function getPool(name: SoundName): HTMLAudioElement[] | null {
   return pool;
 }
 
-/**
- * Play a crisp, low-latency studio UI sound effect from a preloaded pool.
- */
 export function playSound(name: SoundName): void {
   if (isMuted()) return;
   const pool = getPool(name);
@@ -76,7 +69,7 @@ export function playSound(name: SoundName): void {
     const maybePromise = el.play();
     if (maybePromise && typeof maybePromise.catch === "function") {
       maybePromise.catch(() => {
-        /* ignore autoplay/policy errors */
+        /* ignore */
       });
     }
   } catch {
@@ -84,7 +77,6 @@ export function playSound(name: SoundName): void {
   }
 }
 
-/** Preload all UI sound pools so the very first tap has zero latency. */
 export function preloadSounds(): void {
   (Object.keys(SOUND_CONFIG) as SoundName[]).forEach((name) => {
     const pool = getPool(name);
@@ -98,7 +90,6 @@ export function preloadSounds(): void {
   });
 }
 
-/** Optional mute controls (default: unmuted). */
 export function setSfxMuted(muted: boolean): void {
   if (typeof window === "undefined") return;
   try {

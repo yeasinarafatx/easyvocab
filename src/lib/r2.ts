@@ -82,3 +82,40 @@ export async function getR2AudioObject(objectKey: string) {
     })
   );
 }
+
+const SAFE_TESTIMONIAL_KEY_RE = /^testimonials\/[a-zA-Z0-9._-]+\.(webp|png|jpg|jpeg)$/;
+
+export async function putR2TestimonialPhoto(
+  objectKey: string,
+  body: Buffer,
+  contentType: string
+): Promise<void> {
+  if (!SAFE_TESTIMONIAL_KEY_RE.test(objectKey) || objectKey.includes("..")) {
+    throw new Error("Invalid testimonial photo key");
+  }
+
+  const client = getR2Client();
+  await client.send(
+    new PutObjectCommand({
+      Bucket: getR2BucketName(),
+      Key: objectKey,
+      Body: body,
+      ContentType: contentType,
+      CacheControl: "public, max-age=31536000, immutable",
+    })
+  );
+}
+
+export async function getR2TestimonialPhoto(objectKey: string) {
+  if (!SAFE_TESTIMONIAL_KEY_RE.test(objectKey) || objectKey.includes("..")) {
+    throw new Error("Invalid testimonial photo key");
+  }
+
+  const client = getR2Client();
+  return client.send(
+    new GetObjectCommand({
+      Bucket: getR2BucketName(),
+      Key: objectKey,
+    })
+  );
+}

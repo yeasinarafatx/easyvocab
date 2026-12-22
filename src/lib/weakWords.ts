@@ -1,5 +1,7 @@
 import { supabase } from "@/lib/supabase";
 
+export type WeakWordMode = "typing" | "speak" | "flashcard";
+
 export interface WeakWordItem {
   word_key: string;
   word: string;
@@ -15,6 +17,16 @@ export interface WeakWordItem {
   mistake_count: number;
   mastered: boolean;
   last_missed_at: string;
+  source_mode?: WeakWordMode;
+}
+
+export function resolveWeakWordMode(item?: WeakWordItem | null): WeakWordMode {
+  if (!item) return "typing";
+  if (item.source_mode === "typing" || item.source_mode === "speak" || item.source_mode === "flashcard") {
+    return item.source_mode;
+  }
+  if (item.stage === "spoken") return "speak";
+  return "typing";
 }
 
 const STORAGE_KEY = "vocabspeak_weak_words_v1";
@@ -68,6 +80,7 @@ export function recordWeakWord(input: {
   example?: string;
   synonyms?: string[];
   antonyms?: string[];
+  sourceMode?: WeakWordMode;
 }) {
   if (typeof window === "undefined" || input.stage === "demo") return;
 
@@ -75,6 +88,10 @@ export function recordWeakWord(input: {
   const map = readMap();
   const existing = map[wordKey];
   const nowIso = new Date().toISOString();
+  const resolvedMode: WeakWordMode =
+    input.sourceMode ??
+    existing?.source_mode ??
+    (input.stage === "spoken" ? "speak" : "typing");
 
   const next: WeakWordItem = {
     word_key: wordKey,
@@ -91,6 +108,7 @@ export function recordWeakWord(input: {
     mistake_count: (existing?.mistake_count ?? 0) + 1,
     mastered: false,
     last_missed_at: nowIso,
+    source_mode: resolvedMode,
   };
 
   map[wordKey] = next;

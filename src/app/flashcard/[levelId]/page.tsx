@@ -10,6 +10,7 @@ import { trackModuleActivity } from "@/lib/activityTracker";
 import { playBanglaMeaning, preloadBanglaAudio, stopBanglaAudio } from "@/lib/banglaAudio";
 import { playEnglishWord, preloadEnglishAudio, stopEnglishAudio } from "@/lib/englishAudio";
 import { playSound } from "@/lib/sounds";
+import { recordWeakWord } from "@/lib/weakWords";
 
 interface Word {
   word: string;
@@ -38,6 +39,7 @@ export default function FlashcardLevelPage() {
 
   const [currentIndex, setCurrentIndex] = useState(0);
   const [isFlipped, setIsFlipped] = useState(false);
+  const [markedWeakIdx, setMarkedWeakIdx] = useState<number | null>(null);
   const [cardMode, setCardMode] = useState<CardMode>("english-to-bangla");
   const [selectedVoiceURI, setSelectedVoiceURI] = useState<string | null>(null);
   const needsPremium = requiresPremium(levelNumber, isDemoLevel);
@@ -372,86 +374,139 @@ export default function FlashcardLevelPage() {
           </div>
 
           <div
-            className="mt-6 cursor-pointer"
+            className="mt-6 cursor-pointer select-none [perspective:1200px]"
             onClick={() => {
               playSound("flip");
               if (!isDemoLevel) trackModuleActivity("flashcard");
               setIsFlipped((prev) => !prev);
             }}
           >
-            <div className="relative flex min-h-72 w-full flex-col items-center justify-center rounded-3xl border border-emerald-300/35 bg-gradient-to-br from-emerald-300/24 via-[#244a4f]/92 to-cyan-300/22 p-6 shadow-xl shadow-black/20 transition-transform duration-300">
-              <div className="flex w-full flex-col items-center justify-center text-center">
-                {!isFlipped ? (
-                  <>
-                    <p className="text-sm uppercase tracking-[0.25em] text-cyan-200">{frontLabel}</p>
-                    <h1 className={frontValueClass}>{frontValue}</h1>
-                    <p className="mt-4 text-sm text-slate-300">Click করে answer দেখুন</p>
-                  </>
-                ) : (
-                  <>
-                    <p className="text-sm uppercase tracking-[0.25em] text-emerald-200">{backLabel}</p>
-                    <h1 className={backValueClass}>{backValue}</h1>
-                    {cardMode === "english-to-bangla" ? null : (
-                      <p className="mt-3 text-sm text-slate-300">{activeWord.phonetic}</p>
-                    )}
-                    <div className="mt-4 w-full max-w-lg rounded-xl border border-cyan-300/25 bg-slate-950/40 px-3.5 py-2.5 text-center sm:px-4 sm:py-3">
-                      <p className="text-[13.5px] font-bold leading-snug text-white sm:text-base">{activeWord.example}</p>
-                      {activeWord.example_bn ? (
-                        <p className="mt-1.5 border-t border-white/10 pt-1.5 text-[13px] font-bold leading-snug text-cyan-200 sm:text-sm">
-                          {activeWord.example_bn}
-                        </p>
-                      ) : null}
-                    </div>
-                    {stage !== "spoken" &&
-                    ((activeWord.synonyms && activeWord.synonyms.length > 0) ||
-                      (activeWord.antonyms && activeWord.antonyms.length > 0)) ? (
-                      <div
-                        className="mt-4 flex flex-wrap items-center justify-center gap-x-4 gap-y-2 border-t border-white/15 pt-3"
-                        onClick={(e) => e.stopPropagation()}
-                      >
-                        {activeWord.synonyms && activeWord.synonyms.length > 0 ? (
-                          <div className="flex flex-wrap items-center justify-center gap-2">
-                            <span className="text-xs font-extrabold uppercase tracking-wider text-amber-300">
-                              Synonym:
-                            </span>
-                            {activeWord.synonyms.map((syn) => (
-                              <button
-                                key={syn}
-                                type="button"
-                                onClick={() => speakTerm(syn)}
-                                className="rounded-full border border-amber-300/60 bg-amber-400/20 px-3 py-1 text-sm font-bold text-amber-100 shadow-sm transition hover:bg-amber-400/30 active:scale-95 cursor-pointer"
-                              >
-                                {syn}
-                              </button>
-                            ))}
-                          </div>
-                        ) : null}
-                        {activeWord.antonyms && activeWord.antonyms.length > 0 ? (
-                          <div className="flex flex-wrap items-center justify-center gap-2">
-                            <span className="text-xs font-extrabold uppercase tracking-wider text-rose-300">
-                              Antonym:
-                            </span>
-                            {activeWord.antonyms.map((ant) => (
-                              <button
-                                key={ant}
-                                type="button"
-                                onClick={() => speakTerm(ant)}
-                                className="rounded-full border border-rose-400/65 bg-rose-500/25 px-3 py-1 text-sm font-bold text-rose-100 shadow-sm transition hover:bg-rose-500/35 active:scale-95 cursor-pointer"
-                              >
-                                {ant}
-                              </button>
-                            ))}
-                          </div>
-                        ) : null}
+            <div
+              className="relative grid w-full transition-transform duration-300 ease-out"
+              style={{
+                transformStyle: "preserve-3d",
+                transform: isFlipped ? "rotateY(180deg)" : "rotateY(0deg)",
+              }}
+            >
+              {/* FRONT FACE */}
+              <div
+                className="col-start-1 row-start-1 flex min-h-72 w-full flex-col items-center justify-center rounded-3xl border border-cyan-300/30 bg-gradient-to-br from-cyan-400/18 via-[#1d3444]/95 to-emerald-400/15 p-6 text-center shadow-xl shadow-black/25 sm:min-h-80 sm:p-8"
+                style={{ backfaceVisibility: "hidden", WebkitBackfaceVisibility: "hidden" }}
+              >
+                <p className="text-xs font-extrabold uppercase tracking-[0.25em] text-cyan-200 sm:text-sm">
+                  {frontLabel}
+                </p>
+                <h1 className={frontValueClass}>{frontValue}</h1>
+                <p className="mt-5 inline-flex items-center gap-1.5 rounded-full border border-white/15 bg-white/[0.06] px-3.5 py-1 text-xs font-semibold text-slate-200">
+                  <span>🔄</span>
+                  <span>ট্যাপ করে ফ্লিপ করুন</span>
+                </p>
+              </div>
+
+              {/* BACK FACE */}
+              <div
+                className="col-start-1 row-start-1 flex min-h-72 w-full flex-col items-center justify-center rounded-3xl border border-emerald-300/40 bg-gradient-to-br from-emerald-400/20 via-[#1f4247]/95 to-cyan-400/18 p-6 text-center shadow-xl shadow-black/25 sm:min-h-80 sm:p-8"
+                style={{
+                  backfaceVisibility: "hidden",
+                  WebkitBackfaceVisibility: "hidden",
+                  transform: "rotateY(180deg)",
+                }}
+              >
+                <p className="text-xs font-extrabold uppercase tracking-[0.25em] text-emerald-200 sm:text-sm">
+                  {backLabel}
+                </p>
+                <h1 className={backValueClass}>{backValue}</h1>
+                {cardMode === "english-to-bangla" ? null : (
+                  <p className="mt-2.5 text-sm text-slate-300">{activeWord.phonetic}</p>
+                )}
+                <div className="mt-4 w-full max-w-lg rounded-xl border border-cyan-300/25 bg-slate-950/40 px-3.5 py-2.5 text-center sm:px-4 sm:py-3">
+                  <p className="text-[13.5px] font-bold leading-snug text-white sm:text-base">{activeWord.example}</p>
+                  {activeWord.example_bn ? (
+                    <p className="mt-1.5 border-t border-white/10 pt-1.5 text-[13px] font-bold leading-snug text-cyan-200 sm:text-sm">
+                      {activeWord.example_bn}
+                    </p>
+                  ) : null}
+                </div>
+                {stage !== "spoken" &&
+                ((activeWord.synonyms && activeWord.synonyms.length > 0) ||
+                  (activeWord.antonyms && activeWord.antonyms.length > 0)) ? (
+                  <div
+                    className="mt-4 flex flex-wrap items-center justify-center gap-x-4 gap-y-2 border-t border-white/15 pt-3"
+                    onClick={(e) => e.stopPropagation()}
+                  >
+                    {activeWord.synonyms && activeWord.synonyms.length > 0 ? (
+                      <div className="flex flex-wrap items-center justify-center gap-2">
+                        <span className="text-xs font-extrabold uppercase tracking-wider text-amber-300">
+                          Synonym:
+                        </span>
+                        {activeWord.synonyms.map((syn) => (
+                          <button
+                            key={syn}
+                            type="button"
+                            onClick={() => speakTerm(syn)}
+                            className="cursor-pointer rounded-full border border-amber-300/60 bg-amber-400/20 px-3 py-1 text-sm font-bold text-amber-100 shadow-sm transition hover:bg-amber-400/30 active:scale-95"
+                          >
+                            {syn}
+                          </button>
+                        ))}
                       </div>
                     ) : null}
-                  </>
-                )}
+                    {activeWord.antonyms && activeWord.antonyms.length > 0 ? (
+                      <div className="flex flex-wrap items-center justify-center gap-2">
+                        <span className="text-xs font-extrabold uppercase tracking-wider text-rose-300">
+                          Antonym:
+                        </span>
+                        {activeWord.antonyms.map((ant) => (
+                          <button
+                            key={ant}
+                            type="button"
+                            onClick={() => speakTerm(ant)}
+                            className="cursor-pointer rounded-full border border-rose-400/65 bg-rose-500/25 px-3 py-1 text-sm font-bold text-rose-100 shadow-sm transition hover:bg-rose-500/35 active:scale-95"
+                          >
+                            {ant}
+                          </button>
+                        ))}
+                      </div>
+                    ) : null}
+                  </div>
+                ) : null}
+                {!isDemoLevel ? (
+                  <div className="mt-4" onClick={(e) => e.stopPropagation()}>
+                    <button
+                      type="button"
+                      onClick={() => {
+                        recordWeakWord({
+                          stage,
+                          file,
+                          wordIndex: currentIndex,
+                          word: activeWord.word,
+                          bangla: activeWord.bangla,
+                          phonetic: activeWord.phonetic,
+                          pos: activeWord.pos,
+                          example: activeWord.example,
+                          synonyms: activeWord.synonyms,
+                          antonyms: activeWord.antonyms,
+                          sourceMode: "flashcard",
+                        });
+                        setMarkedWeakIdx(currentIndex);
+                      }}
+                      className={`cursor-pointer rounded-full border px-3.5 py-1.5 text-xs font-bold transition ${
+                        markedWeakIdx === currentIndex
+                          ? "border-amber-300/60 bg-amber-400/20 text-amber-100"
+                          : "border-white/20 bg-white/10 text-slate-200 hover:border-amber-300/45 hover:bg-amber-400/15 hover:text-amber-100"
+                      }`}
+                    >
+                      {markedWeakIdx === currentIndex
+                        ? "✓ রিভিউ লিস্টে যোগ হয়েছে"
+                        : "🔁 মনে নেই — রিভিউ লিস্টে রাখুন"}
+                    </button>
+                  </div>
+                ) : null}
               </div>
             </div>
           </div>
 
-          <div className="mt-6 flex items-center justify-between gap-3">
+          <div className="mt-6 grid grid-cols-2 gap-3 sm:gap-4">
             <button
               type="button"
               disabled={currentIndex === 0}
@@ -459,10 +514,12 @@ export default function FlashcardLevelPage() {
                 playSound("prev");
                 setCurrentIndex((prev) => Math.max(prev - 1, 0));
                 setIsFlipped(false);
+                setMarkedWeakIdx(null);
               }}
-              className="rounded-xl border border-white/25 bg-white/15 px-4 py-2 text-sm font-semibold text-slate-100 transition hover:bg-white/20 disabled:cursor-not-allowed disabled:opacity-50"
+              className="flex cursor-pointer items-center justify-center gap-2 rounded-2xl border border-white/20 bg-white/[0.08] px-4 py-3.5 text-sm font-extrabold text-slate-100 shadow-md shadow-black/20 transition hover:border-cyan-200/40 hover:bg-white/[0.14] active:scale-[0.98] disabled:cursor-not-allowed disabled:opacity-35 sm:text-base"
             >
-              ← Previous
+              <span>←</span>
+              <span>Previous</span>
             </button>
 
             <button
@@ -472,10 +529,12 @@ export default function FlashcardLevelPage() {
                 playSound("next");
                 setCurrentIndex((prev) => Math.min(prev + 1, totalWords));
                 setIsFlipped(false);
+                setMarkedWeakIdx(null);
               }}
-              className="rounded-xl border border-emerald-300/40 bg-emerald-300/16 px-4 py-2 text-sm font-semibold text-emerald-100 transition hover:bg-emerald-300/22 disabled:cursor-not-allowed disabled:opacity-50"
+              className="flex cursor-pointer items-center justify-center gap-2 rounded-2xl bg-gradient-to-r from-cyan-300 to-emerald-300 px-4 py-3.5 text-sm font-extrabold text-[#0f0f1a] shadow-lg shadow-cyan-500/20 transition hover:brightness-110 active:scale-[0.98] disabled:cursor-not-allowed disabled:opacity-35 sm:text-base"
             >
-              Next →
+              <span>Next</span>
+              <span>→</span>
             </button>
           </div>
         </section>

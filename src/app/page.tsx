@@ -6,6 +6,7 @@ import type { User } from "@supabase/supabase-js";
 import { useEffect, useState } from "react";
 import LandingVideo from "@/components/LandingVideo";
 import InstallAppBanner from "@/components/InstallAppBanner";
+import TestimonialsMarquee from "@/components/TestimonialsMarquee";
 import TrustStrip from "@/components/TrustStrip";
 import {
   DEFAULT_HERO_VIDEO,
@@ -399,6 +400,8 @@ export default function Home() {
             </div>
           </section>
 
+          <TestimonialsMarquee />
+
           <section className="mt-8 border-t border-cyan-200/15 pt-8 sm:mt-14 sm:pt-12">
             <div className="mx-auto w-full max-w-4xl">
               <div className="text-center">
@@ -509,7 +512,7 @@ export default function Home() {
             </div>
 
             <p className="mt-5 font-semibold text-slate-100">
-              Vocab Speak <span className="ml-1.5 rounded-full border border-cyan-300/35 bg-cyan-400/15 px-2 py-0.5 text-[11px] font-bold text-cyan-200">Version 2.3</span>
+              Vocab Speak <span className="ml-1.5 rounded-full border border-cyan-300/35 bg-cyan-400/15 px-2 py-0.5 text-[11px] font-bold text-cyan-200">Version 2.6</span>
             </p>
             <p className="mt-1">© 2026 Vocab Speak. All rights reserved.</p>
 

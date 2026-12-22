@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useCallback, useEffect, useState } from "react";
 import LandingVideo from "@/components/LandingVideo";
+import AdminTestimonialsManager from "@/components/AdminTestimonialsManager";
 import {
   DEFAULT_HERO_VIDEO,
   extractYouTubeVideoId,
@@ -528,6 +529,8 @@ export default function AdminLandingPage() {
             )}
           </div>
         </section>
+
+        <AdminTestimonialsManager />
       </div>
     </div>
   );

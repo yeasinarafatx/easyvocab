@@ -62,6 +62,26 @@ textarea,
   animation: pageEnter 140ms ease-out both;
 }
 
+/* Smooth infinite auto-scrolling testimonials marquee (pauses on hover/touch) */
+@keyframes testimonialMarquee {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.testimonial-marquee-track {
+  animation: testimonialMarquee 32s linear infinite;
+  will-change: transform;
+}
+
+.group:hover .testimonial-marquee-track,
+.group:active .testimonial-marquee-track {
+  animation-play-state: paused;
+}
+
 /* Keep old / low-end phones silky smooth by reducing expensive multi-layer GPU blurs */
 @media (max-width: 640px) {
   .blur-3xl {

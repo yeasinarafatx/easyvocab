@@ -316,6 +316,7 @@ export default function SpeakLevelPage() {
 				example: activeWord.example,
 				synonyms: activeWord.synonyms,
 				antonyms: activeWord.antonyms,
+				sourceMode: "speak",
 			});
 		}
 		setResultState("wrong");
