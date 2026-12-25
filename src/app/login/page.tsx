@@ -44,10 +44,21 @@ export default function LoginPage() {
     setRedirectPath(resolvedRedirect);
 
     // If user already has an active saved session, take them straight in
-    void supabase.auth.getSession().then(({ data }) => {
-      if (data.session?.user) {
-        router.replace(resolvedRedirect);
+    void supabase.auth.getSession().then(async ({ data }) => {
+      const existingUser = data.session?.user;
+      if (!existingUser) return;
+      if (resolvedRedirect === "/payment") {
+        const { data: profile } = await supabase
+          .from("profiles")
+          .select("is_premium")
+          .eq("id", existingUser.id)
+          .maybeSingle();
+        if (profile?.is_premium) {
+          router.replace("/dashboard");
+          return;
+        }
       }
+      router.replace(resolvedRedirect);
     });
   }, [router]);
 
@@ -72,9 +83,20 @@ export default function LoginPage() {
       if (signInError) throw signInError;
 
       if (data?.user) {
+        let targetPath = redirectPath;
+        if (targetPath === "/payment") {
+          const { data: profile } = await supabase
+            .from("profiles")
+            .select("is_premium")
+            .eq("id", data.user.id)
+            .maybeSingle();
+          if (profile?.is_premium) {
+            targetPath = "/dashboard";
+          }
+        }
         setMessage("✓ Login successful! Redirecting...");
         setTimeout(() => {
-          router.push(redirectPath);
+          router.push(targetPath);
         }, 600);
       }
     } catch (err: unknown) {

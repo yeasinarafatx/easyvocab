@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { useRouter } from "next/navigation";
 import { useEffect, useMemo, useState } from "react";
 import { supabase } from "@/lib/supabase";
 import { trackMetaEvent } from "@/lib/metaPixel";
@@ -52,6 +53,7 @@ const BASE_AMOUNT = 499;
 const REFERRAL_DISCOUNT = 50;
 
 export default function PaymentPage() {
+  const router = useRouter();
   const [sessionReady, setSessionReady] = useState(false);
   const [hasSession, setHasSession] = useState(false);
   const [userId, setUserId] = useState<string | null>(null);
@@ -157,9 +159,11 @@ export default function PaymentPage() {
       const user = data.session?.user;
       setHasSession(Boolean(user));
       setUserId(user?.id ?? null);
-      setSessionReady(true);
 
-      if (!user) return;
+      if (!user) {
+        setSessionReady(true);
+        return;
+      }
 
       const { data: profile } = await supabase
         .from("profiles")
@@ -167,16 +171,22 @@ export default function PaymentPage() {
         .eq("id", user.id)
         .maybeSingle();
 
-      if (mounted) {
-        await loadLatestRequest(user.id);
+      if (!mounted) return;
+
+      if (profile?.is_premium) {
+        router.replace("/dashboard");
+        return;
       }
+
+      setSessionReady(true);
+      await loadLatestRequest(user.id);
     };
 
     boot();
     return () => {
       mounted = false;
     };
-  }, []);
+  }, [router]);
 
   useEffect(() => {
     trackMetaEvent("InitiateCheckout", { content_name: "Manual Payment Page", value: amount, currency: "BDT" });

@@ -18,11 +18,35 @@ import {
 } from "@/lib/landingContent";
 import { supabase } from "@/lib/supabase";
 import { trackMetaEvent } from "@/lib/metaPixel";
+import {
+  isAndroidDevice,
+  isInAppBrowser,
+  isIOSDevice,
+  isStandaloneApp,
+  openInAndroidChrome,
+  triggerNativeInstall,
+} from "@/lib/pwaInstall";
 
 // iOS Safari only applies :active styles when the element has a touch handler.
 const handleTapActivate = () => {
   /* no-op: attaching this enables tap/press feedback on touch devices */
 };
+
+const APP_INSTALL_FAQ: LandingFaqItem = {
+  id: "faq-app-install",
+  question: "আপনাদের কি কোনো Android বা iOS অ্যাপ আছে?",
+  answer:
+    "হ্যাঁ! Vocab Speak একটি ফাস্ট ওয়েব অ্যাপ (PWA) — Play Store বা App Store ছাড়াই মাত্র ১ ক্লিকে আপনার Android বা iPhone-এর হোম স্ক্রিনে ইনস্টল করে সাধারণ অ্যাপের মতোই ব্যবহার করতে পারবেন।",
+  video_url: null,
+  video_title: null,
+  sort_order: 999,
+};
+
+function isAppInstallFaq(item: LandingFaqItem): boolean {
+  if (item.id === APP_INSTALL_FAQ.id) return true;
+  const q = item.question.toLowerCase();
+  return q.includes("android") || q.includes("ios") || q.includes("এন্ড্রয়েড") || q.includes("অ্যান্ড্রয়েড");
+}
 
 export default function Home() {
   const [sessionReady, setSessionReady] = useState(false);
@@ -30,6 +54,8 @@ export default function Home() {
   const [userTier, setUserTier] = useState<"guest" | "free" | "premium">("guest");
   const [heroVideo, setHeroVideo] = useState<HeroVideoConfig>(DEFAULT_HERO_VIDEO);
   const [faqItems, setFaqItems] = useState<LandingFaqItem[]>(DEFAULT_LANDING_FAQS);
+  const [faqInstalling, setFaqInstalling] = useState(false);
+  const [faqInstallStatus, setFaqInstallStatus] = useState<"idle" | "installed" | "android-guide" | "ios-guide">("idle");
 
   useEffect(() => {
     let active = true;
@@ -103,10 +129,38 @@ export default function Home() {
     { name: "Bank", tag: "Job Exam" },
   ];
   const [openFaqIndex, setOpenFaqIndex] = useState<number | null>(0);
+  const displayFaqItems = faqItems.some(isAppInstallFaq)
+    ? faqItems
+    : [...faqItems, APP_INSTALL_FAQ];
+
+  const handleFaqInstallApp = async () => {
+    if (isStandaloneApp()) {
+      setFaqInstallStatus("installed");
+      return;
+    }
+    // If Android user opened the link inside Facebook/Messenger/Instagram in-app browser,
+    // jump straight into Google Chrome with ?install=1 so Chrome can install the web app.
+    if (isAndroidDevice() && isInAppBrowser()) {
+      openInAndroidChrome();
+      setFaqInstallStatus("android-guide");
+      return;
+    }
+    setFaqInstalling(true);
+    const result = await triggerNativeInstall();
+    setFaqInstalling(false);
+    if (result === "accepted") {
+      setFaqInstallStatus("installed");
+    } else if (result === "ios" || isIOSDevice()) {
+      setFaqInstallStatus("ios-guide");
+    } else if (result === "unavailable") {
+      setFaqInstallStatus("android-guide");
+    }
+  };
+
   const faqStructuredData = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    mainEntity: faqItems.map((item) => ({
+    mainEntity: displayFaqItems.map((item) => ({
       "@type": "Question",
       name: item.question,
       acceptedAnswer: {
@@ -412,9 +466,10 @@ export default function Home() {
                 {JSON.stringify(faqStructuredData)}
               </Script>
               <div className="mt-5 space-y-3 sm:mt-6 sm:space-y-3.5">
-                {faqItems.map((item, index) => {
+                {displayFaqItems.map((item, index) => {
                   const isOpen = openFaqIndex === index;
                   const faqVideoId = extractYouTubeVideoId(item.video_url);
+                  const isAppFaq = isAppInstallFaq(item);
 
                   return (
                     <article
@@ -429,6 +484,11 @@ export default function Home() {
                       >
                         <span className="flex flex-wrap items-center gap-2 text-sm font-bold leading-snug text-white sm:text-base sm:leading-relaxed">
                           <span>{item.question}</span>
+                          {isAppFaq ? (
+                            <span className="inline-flex items-center rounded-full border border-emerald-300/45 bg-emerald-400/15 px-2 py-0.5 text-[10px] font-bold text-emerald-200 sm:px-2.5 sm:text-[11px]">
+                              📲 ডাউনলোড
+                            </span>
+                          ) : null}
                           {faqVideoId ? (
                             <span className="inline-flex items-center rounded-full border border-amber-300/45 bg-amber-400/15 px-2 py-0.5 text-[10px] font-bold text-amber-200 sm:px-2.5 sm:text-[11px]">
                               ▶ ভিডিও
@@ -454,6 +514,90 @@ export default function Home() {
                             <p className="whitespace-pre-line text-[13.5px] font-medium leading-6 text-slate-100 sm:text-[15px] sm:leading-7">
                               {item.answer}
                             </p>
+                            {isAppFaq ? (
+                              <div className="mt-4 rounded-2xl border border-cyan-300/30 bg-slate-950/60 p-3.5 sm:p-4">
+                                <div className="flex flex-wrap items-center gap-2.5">
+                                  <button
+                                    type="button"
+                                    onClick={() => void handleFaqInstallApp()}
+                                    disabled={faqInstalling}
+                                    className="inline-flex cursor-pointer items-center gap-2 rounded-xl bg-gradient-to-r from-cyan-300 to-emerald-300 px-4 py-2.5 text-xs font-extrabold text-[#0f0f1a] shadow-md shadow-cyan-500/20 transition hover:brightness-110 active:scale-95 disabled:opacity-60 sm:text-sm"
+                                  >
+                                    <span>📲</span>
+                                    <span>
+                                      {faqInstalling
+                                        ? "ইনস্টল হচ্ছে..."
+                                        : faqInstallStatus === "installed"
+                                          ? "✓ অ্যাপ ইনস্টল করা আছে"
+                                          : "এখনই অ্যাপ ডাউনলোড করুন"}
+                                    </span>
+                                  </button>
+
+                                  <button
+                                    type="button"
+                                    onClick={() =>
+                                      setFaqInstallStatus((prev) =>
+                                        prev === "android-guide" ? "idle" : "android-guide"
+                                      )
+                                    }
+                                    className={`cursor-pointer rounded-xl border px-3 py-2 text-xs font-bold transition ${
+                                      faqInstallStatus === "android-guide"
+                                        ? "border-emerald-300/60 bg-emerald-400/20 text-emerald-100"
+                                        : "border-white/15 bg-white/[0.06] text-slate-200 hover:bg-white/12"
+                                    }`}
+                                  >
+                                    🤖 Android (Chrome)
+                                  </button>
+
+                                  <button
+                                    type="button"
+                                    onClick={() =>
+                                      setFaqInstallStatus((prev) =>
+                                        prev === "ios-guide" ? "idle" : "ios-guide"
+                                      )
+                                    }
+                                    className={`cursor-pointer rounded-xl border px-3 py-2 text-xs font-bold transition ${
+                                      faqInstallStatus === "ios-guide"
+                                        ? "border-cyan-300/60 bg-cyan-400/20 text-cyan-100"
+                                        : "border-white/15 bg-white/[0.06] text-slate-200 hover:bg-white/12"
+                                    }`}
+                                  >
+                                    🍎 iPhone (iOS)
+                                  </button>
+                                </div>
+
+                                {faqInstallStatus === "android-guide" ? (
+                                  <div className="mt-3 rounded-xl border border-emerald-300/30 bg-emerald-400/10 p-3 text-xs font-semibold leading-5 text-emerald-50 sm:text-sm">
+                                    <p className="font-extrabold text-emerald-200">
+                                      Android (Chrome)-এ Add to Home Screen:
+                                    </p>
+                                    <p className="mt-1">
+                                      ১. উপরের ডান কোনায় <strong>⋮ (Menu)</strong> আইকনে ট্যাপ করুন
+                                    </p>
+                                    <p>
+                                      ২. <strong>&ldquo;Install app&rdquo;</strong> অথবা{" "}
+                                      <strong>&ldquo;Add to Home screen&rdquo;</strong> সিলেক্ট করে{" "}
+                                      <strong>Install</strong> দিন।
+                                    </p>
+                                  </div>
+                                ) : null}
+
+                                {faqInstallStatus === "ios-guide" ? (
+                                  <div className="mt-3 rounded-xl border border-cyan-300/30 bg-cyan-400/10 p-3 text-xs font-semibold leading-5 text-cyan-50 sm:text-sm">
+                                    <p className="font-extrabold text-cyan-200">
+                                      iPhone / iPad (Safari)-এ Add to Home Screen:
+                                    </p>
+                                    <p className="mt-1">
+                                      ১. Safari ব্রাউজারের নিচে <strong>Share (⬆️)</strong> আইকনে ট্যাপ করুন
+                                    </p>
+                                    <p>
+                                      ২. নিচে স্ক্রল করে <strong>&ldquo;Add to Home Screen&rdquo;</strong> সিলেক্ট করে{" "}
+                                      <strong>Add</strong> দিন।
+                                    </p>
+                                  </div>
+                                ) : null}
+                              </div>
+                            ) : null}
                             {isOpen && faqVideoId ? (
                               <div className="mt-3.5 max-w-2xl sm:mt-4">
                                 <LandingVideo
@@ -512,7 +656,7 @@ export default function Home() {
             </div>
 
             <p className="mt-5 font-semibold text-slate-100">
-              Vocab Speak <span className="ml-1.5 rounded-full border border-cyan-300/35 bg-cyan-400/15 px-2 py-0.5 text-[11px] font-bold text-cyan-200">Version 2.6</span>
+              Vocab Speak <span className="ml-1.5 rounded-full border border-cyan-300/35 bg-cyan-400/15 px-2 py-0.5 text-[11px] font-bold text-cyan-200">Version 2.7</span>
             </p>
             <p className="mt-1">© 2026 Vocab Speak. All rights reserved.</p>
 

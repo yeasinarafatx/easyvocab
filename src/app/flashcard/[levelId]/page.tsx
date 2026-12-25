@@ -11,6 +11,7 @@ import { playBanglaMeaning, preloadBanglaAudio, stopBanglaAudio } from "@/lib/ba
 import { playEnglishWord, preloadEnglishAudio, stopEnglishAudio } from "@/lib/englishAudio";
 import { playSound } from "@/lib/sounds";
 import { recordWeakWord } from "@/lib/weakWords";
+import SaveWordButton from "@/components/SaveWordButton";
 
 interface Word {
   word: string;
@@ -370,6 +371,24 @@ export default function FlashcardLevelPage() {
                 </button>
                 <p className="text-xs font-semibold text-emerald-300">বাংলা</p>
               </div>
+              {activeWord ? (
+                <SaveWordButton
+                  compact
+                  wordData={{
+                    stage,
+                    file,
+                    wordIndex: currentIndex,
+                    word: activeWord.word,
+                    bangla: activeWord.bangla,
+                    phonetic: activeWord.phonetic,
+                    pos: activeWord.pos,
+                    example: activeWord.example,
+                    example_bn: activeWord.example_bn,
+                    synonyms: activeWord.synonyms,
+                    antonyms: activeWord.antonyms,
+                  }}
+                />
+              ) : null}
             </div>
           </div>
 

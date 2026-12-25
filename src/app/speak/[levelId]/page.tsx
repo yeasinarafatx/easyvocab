@@ -13,6 +13,7 @@ import { playSound } from "@/lib/sounds";
 import { isBanglaTranscriptMatch, isEnglishTranscriptMatch } from "@/lib/speechMatch";
 import { useWordData } from "@/lib/useWordData";
 import { recordWeakWord } from "@/lib/weakWords";
+import SaveWordButton from "@/components/SaveWordButton";
 
 interface Word {
 	word: string;
@@ -912,6 +913,22 @@ export default function SpeakLevelPage() {
 													</button>
 													<p className="text-xs font-semibold text-emerald-300">বাংলা</p>
 												</div>
+												<SaveWordButton
+													compact
+													wordData={{
+														stage,
+														file,
+														wordIndex: currentIndex,
+														word: activeWord.word,
+														bangla: activeWord.bangla,
+														phonetic: activeWord.phonetic,
+														pos: activeWord.pos,
+														example: activeWord.example,
+														example_bn: activeWord.example_bn,
+														synonyms: activeWord.synonyms,
+														antonyms: activeWord.antonyms,
+													}}
+												/>
 											</div>
 										</div>
 									</>

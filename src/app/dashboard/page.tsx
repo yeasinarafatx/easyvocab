@@ -15,6 +15,7 @@ import {
 import { getLocalStreakSync, getStudyDaysSync, syncStreakFromCloud } from "@/lib/activityTracker";
 import { fetchPremiumSnapshot } from "@/lib/premium";
 import { syncProgressWithCloud } from "@/lib/progressSync";
+import { getSavedWordsCountSync, syncSavedWordsWithCloud } from "@/lib/savedWords";
 import { getActiveWeakWordsSync, syncWeakWordsWithCloud } from "@/lib/weakWords";
 import { supabase } from "@/lib/supabase";
 import { trackMetaEvent } from "@/lib/metaPixel";
@@ -67,6 +68,7 @@ export default function DashboardPage() {
   const [isAdmin, setIsAdmin] = useState(() => cachedDashboard?.isAdmin ?? false);
   const [lastStudiedTime, setLastStudiedTime] = useState<string | null>(null);
   const [weakWordsCount, setWeakWordsCount] = useState<number>(() => getActiveWeakWordsSync().length);
+  const [savedWordsCount, setSavedWordsCount] = useState<number>(() => getSavedWordsCountSync());
   const [dailyStreak, setDailyStreak] = useState<number>(() => getLocalStreakSync());
   const [studyDays, setStudyDays] = useState<string[]>(() => getStudyDaysSync());
   const [streakModalOpen, setStreakModalOpen] = useState(false);
@@ -256,6 +258,7 @@ export default function DashboardPage() {
 
     refreshFromLocal();
     setWeakWordsCount(getActiveWeakWordsSync().length);
+    setSavedWordsCount(getSavedWordsCountSync());
     void syncProgressWithCloud().then((updated) => {
       if (active && updated) {
         refreshFromLocal();
@@ -264,6 +267,11 @@ export default function DashboardPage() {
     void syncWeakWordsWithCloud().then((updated) => {
       if (active && updated) {
         setWeakWordsCount(getActiveWeakWordsSync().length);
+      }
+    });
+    void syncSavedWordsWithCloud().then((updated) => {
+      if (active && updated) {
+        setSavedWordsCount(getSavedWordsCountSync());
       }
     });
     void syncStreakFromCloud().then((streak) => {
@@ -286,6 +294,7 @@ export default function DashboardPage() {
       "/resources/free",
       "/resources/paid",
       "/review",
+      "/saved",
     ];
     for (const route of routesToPrefetch) {
       router.prefetch(route);
@@ -434,6 +443,19 @@ export default function DashboardPage() {
                         <span>My Profile &amp; Analytics</span>
                       </Link>
                       <Link
+                        href="/saved"
+                        onClick={() => setMenuOpen(false)}
+                        className="flex items-center justify-between gap-2 rounded-xl px-3 py-2.5 text-sm font-bold text-amber-200 transition hover:bg-amber-400/15"
+                      >
+                        <span className="flex items-center gap-2.5">
+                          <span>★</span>
+                          <span>পছন্দের শব্দ</span>
+                        </span>
+                        <span className="rounded-full border border-amber-300/40 bg-amber-400/15 px-2 py-0.5 text-[11px] font-extrabold text-amber-200">
+                          {savedWordsCount}
+                        </span>
+                      </Link>
+                      <Link
                         href="/"
                         onClick={() => setMenuOpen(false)}
                         className="flex items-center gap-2.5 rounded-xl px-3 py-2.5 text-sm font-semibold text-slate-100 transition hover:bg-white/10"
@@ -441,17 +463,19 @@ export default function DashboardPage() {
                         <span>🏠</span>
                         <span>Product Page</span>
                       </Link>
-                      <Link
-                        href="/payment"
-                        onClick={() => {
-                          setMenuOpen(false);
-                          trackMetaEvent("Lead", { content_name: "Dashboard Payment CTA" });
-                        }}
-                        className="flex items-center gap-2.5 rounded-xl px-3 py-2.5 text-sm font-semibold text-cyan-100 transition hover:bg-white/10"
-                      >
-                        <span>💳</span>
-                        <span>Payment</span>
-                      </Link>
+                      {premiumState !== "premium" ? (
+                        <Link
+                          href="/payment"
+                          onClick={() => {
+                            setMenuOpen(false);
+                            trackMetaEvent("Lead", { content_name: "Dashboard Payment CTA" });
+                          }}
+                          className="flex items-center gap-2.5 rounded-xl px-3 py-2.5 text-sm font-semibold text-cyan-100 transition hover:bg-white/10"
+                        >
+                          <span>💳</span>
+                          <span>Upgrade to Premium</span>
+                        </Link>
+                      ) : null}
                       {!isStandaloneApp() ? (
                         <button
                           type="button"
@@ -675,32 +699,28 @@ export default function DashboardPage() {
                   </div>
                 </div>
                 {premiumState === "free" ? (
-                  <div className="rounded-xl border border-cyan-200/30 bg-cyan-300/10 px-4 py-3 text-center">
-                    <p className="text-xs text-slate-100">Level 2+ unlock করতে Premium লাগবে</p>
+                  <div className="rounded-xl border border-amber-300/40 bg-gradient-to-r from-amber-400/14 via-cyan-400/12 to-emerald-400/12 px-4 py-3 text-center shadow-md shadow-black/20">
+                    <p className="text-xs font-bold text-amber-100">
+                      🔓 সব ১০০+ লেভেল ও ২০০০+ শব্দ আনলক করতে প্রিমিয়াম নিন
+                    </p>
                     <Link
                       href="/payment"
                       onClick={() => trackMetaEvent("Lead", { content_name: "Dashboard Go To Payment" })}
-                      className="mt-2 inline-flex rounded-lg border border-cyan-200/35 bg-cyan-200/15 px-3 py-1.5 text-xs font-semibold text-cyan-100 transition hover:bg-cyan-200/24"
+                      className="mt-2 inline-flex rounded-lg bg-gradient-to-r from-amber-300 to-emerald-300 px-4 py-1.5 text-xs font-extrabold text-[#0f0f1a] transition hover:brightness-105"
                     >
-                      Go to Payment
+                      প্রিমিয়াম আনলক করুন →
                     </Link>
                   </div>
                 ) : null}
-                {latestPaymentState === "pending" && (
+                {premiumState !== "premium" && latestPaymentState === "pending" && (
                   <div className="rounded-xl border border-amber-300/45 bg-amber-300/15 px-4 py-3 text-center text-xs text-amber-200">
                     <p className="font-semibold">⏳ Payment Processing</p>
                     {latestPaymentNote && <p className="mt-1 text-[11px]">{latestPaymentNote}</p>}
                   </div>
                 )}
-                {latestPaymentState === "rejected" && (
+                {premiumState !== "premium" && latestPaymentState === "rejected" && (
                   <div className="rounded-xl border border-rose-300/45 bg-rose-300/15 px-4 py-3 text-center text-xs text-rose-200">
                     <p className="font-semibold">❌ Payment Rejected</p>
-                    {latestPaymentNote && <p className="mt-1 text-[11px]">{latestPaymentNote}</p>}
-                  </div>
-                )}
-                {latestPaymentState === "approved" && (
-                  <div className="rounded-xl border border-emerald-300/45 bg-emerald-300/15 px-4 py-3 text-center text-xs text-emerald-200">
-                    <p className="font-semibold">✓ Payment Approved</p>
                     {latestPaymentNote && <p className="mt-1 text-[11px]">{latestPaymentNote}</p>}
                   </div>
                 )}
@@ -708,27 +728,54 @@ export default function DashboardPage() {
             </div>
           </header>
 
-          {weakWordsCount > 0 ? (
+          <div className={`mt-5 grid gap-3 ${weakWordsCount > 0 ? "lg:grid-cols-2" : "grid-cols-1"}`}>
+            {weakWordsCount > 0 ? (
+              <Link
+                href="/review"
+                className="flex flex-col gap-3 rounded-2xl border border-rose-300/35 bg-gradient-to-r from-rose-500/14 via-amber-400/10 to-slate-900/80 p-4 shadow-lg shadow-black/20 transition hover:border-rose-200/60 sm:flex-row sm:items-center sm:justify-between sm:px-5"
+              >
+                <div className="min-w-0">
+                  <p className="text-[11px] font-bold uppercase tracking-wider text-rose-300">
+                    Smart Mistake Review
+                  </p>
+                  <p className="mt-0.5 text-base font-extrabold text-white">
+                    🎯 {weakWordsCount}টি কঠিন শব্দ রিভিশনের অপেক্ষায়
+                  </p>
+                  <p className="mt-0.5 text-xs text-slate-300">
+                    ভুল হওয়া শব্দগুলো আগে ক্লিয়ার করুন।
+                  </p>
+                </div>
+                <span className="inline-flex shrink-0 items-center justify-center rounded-xl bg-gradient-to-r from-amber-300 to-emerald-300 px-4 py-2 text-xs font-extrabold text-[#0f0f1a]">
+                  প্র্যাকটিস করুন →
+                </span>
+              </Link>
+            ) : null}
+
             <Link
-              href="/review"
-              className="mt-5 flex flex-col gap-3 rounded-2xl border border-amber-300/40 bg-gradient-to-r from-amber-400/15 via-rose-500/12 to-slate-900/80 p-4 shadow-lg shadow-black/20 transition hover:border-amber-200/65 sm:flex-row sm:items-center sm:justify-between sm:px-6"
+              href="/saved"
+              className="flex flex-col gap-3 rounded-2xl border border-amber-300/35 bg-gradient-to-r from-amber-400/14 via-cyan-400/8 to-slate-900/80 p-4 shadow-lg shadow-black/20 transition hover:border-amber-200/65 sm:flex-row sm:items-center sm:justify-between sm:px-5"
             >
-              <div>
-                <p className="text-xs font-bold uppercase tracking-wider text-amber-300">
-                  Smart Mistake Review
+              <div className="min-w-0">
+                <p className="text-[11px] font-bold uppercase tracking-wider text-amber-300">
+                  Saved Words • ফেভারিট লিস্ট
                 </p>
-                <p className="mt-0.5 text-base font-extrabold text-white sm:text-lg">
-                  🎯 {weakWordsCount}টি কঠিন শব্দ রিভিশনের জন্য অপেক্ষা করছে
+                <p className="mt-0.5 text-base font-extrabold text-white">
+                  ★ পছন্দের শব্দ{" "}
+                  <span className="ml-1 inline-flex rounded-full border border-amber-300/45 bg-amber-400/20 px-2 py-0.5 text-xs font-extrabold text-amber-200 align-middle">
+                    {savedWordsCount}টি
+                  </span>
                 </p>
                 <p className="mt-0.5 text-xs text-slate-300">
-                  যে শব্দগুলোতে বেশি ভুল হয়েছে সেগুলো আগে ক্লিয়ার করে পরের লেভেলে এগোন।
+                  {savedWordsCount > 0
+                    ? "সেভ করা শব্দের উচ্চারণ, Synonym ও Antonym এক ক্লিকে দেখুন।"
+                    : "যেকোনো লেভেলে ☆ সেভ ট্যাপ করে পছন্দের শব্দের লিস্ট বানান।"}
                 </p>
               </div>
-              <span className="inline-flex shrink-0 items-center justify-center rounded-xl bg-gradient-to-r from-amber-300 to-emerald-300 px-4 py-2 text-xs font-extrabold text-[#0f0f1a] sm:text-sm">
-                এখনই প্র্যাকটিস করুন →
+              <span className="inline-flex shrink-0 items-center justify-center rounded-xl border border-amber-300/45 bg-amber-400/20 px-4 py-2 text-xs font-extrabold text-amber-100 transition hover:bg-amber-400/30">
+                লিস্ট দেখুন →
               </span>
             </Link>
-          ) : null}
+          </div>
 
           <div className="mt-6 grid grid-cols-1 gap-4 lg:grid-cols-3">
             <Link

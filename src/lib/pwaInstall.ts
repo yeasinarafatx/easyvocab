@@ -31,6 +31,37 @@ export function isIOSDevice(): boolean {
   return /iPad|iPhone|iPod/.test(ua) || (ua.includes("Mac") && "ontouchend" in document);
 }
 
+export function isAndroidDevice(): boolean {
+  if (typeof window === "undefined") return false;
+  return /Android/i.test(window.navigator.userAgent || "");
+}
+
+export function isInAppBrowser(): boolean {
+  if (typeof window === "undefined") return false;
+  const ua = window.navigator.userAgent || "";
+  return /FBAN|FBAV|FB_IAB|Instagram|Messenger|Line\/|Twitter|TikTok|Snapchat|; wv\)/i.test(ua);
+}
+
+/**
+ * On Android (especially inside Facebook/Messenger/Instagram in-app browsers),
+ * launches Google Chrome directly to the current page with `?install=1` so
+ * Chrome's native "Install App / Add to Home Screen" prompt can fire.
+ */
+export function openInAndroidChrome(): boolean {
+  if (typeof window === "undefined" || !isAndroidDevice()) return false;
+  try {
+    const url = new URL(window.location.href);
+    url.searchParams.set("install", "1");
+    const scheme = url.protocol.replace(":", "") || "https";
+    const hostAndPath = `${url.host}${url.pathname}${url.search}${url.hash}`;
+    const intentUrl = `intent://${hostAndPath}#Intent;scheme=${scheme};package=com.android.chrome;end`;
+    window.location.href = intentUrl;
+    return true;
+  } catch {
+    return false;
+  }
+}
+
 export function initPwaInstallListener(): void {
   if (typeof window === "undefined" || initialized) return;
   initialized = true;

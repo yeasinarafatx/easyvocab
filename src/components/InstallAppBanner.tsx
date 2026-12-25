@@ -47,10 +47,18 @@ export default function InstallAppBanner({
 
     let timer: number | undefined;
     if (placement === "landing") {
+      const wantsInstall =
+        typeof window !== "undefined" &&
+        new URLSearchParams(window.location.search).get("install") === "1";
       const dismissed =
+        !wantsInstall &&
         typeof window !== "undefined" &&
         window.sessionStorage.getItem(LANDING_DISMISS_KEY) === "1";
-      if (!dismissed) {
+      if (wantsInstall && !isStandaloneApp()) {
+        timer = window.setTimeout(() => {
+          if (!isStandaloneApp()) setVisible(true);
+        }, 400);
+      } else if (!dismissed) {
         timer = window.setTimeout(() => {
           if (!isStandaloneApp() && (Boolean(getDeferredInstallPrompt()) || isIOSDevice())) {
             setVisible(true);

@@ -14,6 +14,7 @@ import { saveLevelProgress } from "@/lib/progressSync";
 import { playSound } from "@/lib/sounds";
 import { recordWeakWord } from "@/lib/weakWords";
 import CustomKeyboard from "@/components/CustomKeyboard";
+import SaveWordButton from "@/components/SaveWordButton";
 
 interface Word {
   word: string;
@@ -625,6 +626,22 @@ export default function LearnLevelPage() {
                       </button>
                       <p className="text-xs font-semibold text-emerald-300">বাংলা</p>
                     </div>
+                    <SaveWordButton
+                      compact
+                      wordData={{
+                        stage,
+                        file,
+                        wordIndex: currentIndex,
+                        word: activeWord.word,
+                        bangla: activeWord.bangla,
+                        phonetic: activeWord.phonetic,
+                        pos: activeWord.pos,
+                        example: activeWord.example,
+                        example_bn: activeWord.example_bn,
+                        synonyms: activeWord.synonyms,
+                        antonyms: activeWord.antonyms,
+                      }}
+                    />
                   </div>
                 </div>
                 <p className="mt-3 text-2xl font-extrabold text-emerald-300 sm:mt-4 sm:text-3xl">{activeWord.bangla}</p>
