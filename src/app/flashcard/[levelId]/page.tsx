@@ -279,53 +279,53 @@ export default function FlashcardLevelPage() {
   const backValue = cardMode === "english-to-bangla" ? activeWord.bangla : activeWord.word;
   const frontValueClass =
     cardMode === "bangla-to-english"
-      ? "mt-4 break-words text-3xl font-extrabold leading-tight text-emerald-300 sm:text-5xl"
-      : "mt-4 break-words text-2xl font-extrabold leading-tight text-slate-50 sm:text-4xl";
+      ? "mt-2 break-words text-2xl font-extrabold leading-tight text-emerald-300 sm:mt-4 sm:text-4xl"
+      : "mt-2 break-words text-2xl font-extrabold leading-tight text-slate-50 sm:mt-4 sm:text-4xl";
   const backValueClass =
     cardMode === "english-to-bangla"
-      ? "mt-4 break-words text-3xl font-extrabold leading-tight text-emerald-300 sm:text-5xl"
-      : "mt-4 break-words text-3xl font-extrabold leading-tight text-emerald-200 sm:text-5xl";
+      ? "mt-2 break-words text-2xl font-extrabold leading-tight text-emerald-300 sm:mt-4 sm:text-4xl"
+      : "mt-2 break-words text-2xl font-extrabold leading-tight text-emerald-200 sm:mt-4 sm:text-4xl";
 
   return (
     <div className="relative min-h-screen overflow-hidden bg-[#0f0f1a] text-slate-100">
       <div className="pointer-events-none absolute -left-20 top-8 h-72 w-72 rounded-full bg-cyan-400/20 blur-3xl" />
       <div className="pointer-events-none absolute -right-24 bottom-0 h-80 w-80 rounded-full bg-emerald-300/15 blur-3xl" />
 
-      <main className="relative z-10 mx-auto w-full max-w-4xl px-4 py-8 sm:px-6 lg:px-8">
-        <section className="rounded-3xl border border-cyan-200/20 bg-gradient-to-br from-slate-900/80 via-slate-900/72 to-[#122531]/70 p-6 shadow-2xl shadow-black/35 backdrop-blur-xl sm:p-8">
-          <div className="flex flex-wrap items-center justify-between gap-4">
-            <div className="min-w-[220px] flex-1">
-              <div className="mb-2 flex items-center justify-between text-xs text-slate-300 sm:text-sm">
-                <p>Progress</p>
-                <p>
-                  {Math.min(currentIndex + 1, totalWords)} / {totalWords}
-                </p>
+      <main className="relative z-10 mx-auto w-full max-w-4xl px-2.5 py-2.5 sm:px-6 sm:py-6 lg:px-8">
+        <section className="rounded-2xl border border-cyan-200/20 bg-gradient-to-br from-slate-900/85 via-slate-900/75 to-[#122531]/75 p-3 shadow-2xl shadow-black/35 backdrop-blur-xl sm:rounded-3xl sm:p-6">
+          {/* Compact Single-Row Top Bar */}
+          <div className="flex items-center gap-2.5 sm:gap-4">
+            <Link
+              href={backHref}
+              className="shrink-0 rounded-lg border border-white/20 bg-white/10 px-2.5 py-1.5 text-xs font-bold text-slate-100 transition hover:bg-white/20 active:scale-95 sm:px-3.5 sm:py-2 sm:text-sm"
+            >
+              ← <span className="hidden sm:inline">{stage === "demo" ? "Demo" : "Stage"}</span>
+            </Link>
+
+            <div className="min-w-0 flex-1">
+              <div className="mb-1 flex items-center justify-between text-[11px] font-semibold text-slate-300 sm:text-xs">
+                <span>{Math.min(currentIndex + 1, totalWords)} / {totalWords}</span>
+                <span>{Math.round(progressPercent)}%</span>
               </div>
-              <div className="h-3 overflow-hidden rounded-full bg-slate-200/15">
+              <div className="h-2 overflow-hidden rounded-full bg-slate-200/15 sm:h-2.5">
                 <div
                   className="h-full rounded-full bg-gradient-to-r from-cyan-300 to-emerald-300 transition-all"
                   style={{ width: `${progressPercent}%` }}
                 />
               </div>
             </div>
-
-            <Link
-              href={backHref}
-              className="rounded-lg border border-white/25 bg-white/15 px-4 py-2 text-sm font-semibold text-slate-100 transition hover:bg-white/20"
-            >
-              {stage === "demo" ? "Back to Demo" : "Back to Stage"}
-            </Link>
           </div>
 
-          <div className="mt-6 flex flex-wrap items-center justify-between gap-3">
-            <div className="flex items-center gap-2 rounded-xl border border-white/20 bg-white/10 p-1">
+          {/* Compact Mode + Audio + Save Row */}
+          <div className="mt-3 flex flex-wrap items-center justify-between gap-2 sm:mt-4">
+            <div className="flex items-center gap-1 rounded-xl border border-white/15 bg-white/10 p-1">
               <button
                 type="button"
                 onClick={() => {
                   setCardMode("english-to-bangla");
                   setIsFlipped(false);
                 }}
-                className={`rounded-lg px-3 py-1.5 text-xs font-semibold transition ${
+                className={`cursor-pointer rounded-lg px-2.5 py-1 text-[11px] font-bold transition sm:px-3 sm:py-1.5 sm:text-xs ${
                   cardMode === "english-to-bangla"
                     ? "bg-cyan-300/25 text-cyan-100"
                     : "text-slate-200 hover:bg-white/12"
@@ -339,7 +339,7 @@ export default function FlashcardLevelPage() {
                   setCardMode("bangla-to-english");
                   setIsFlipped(false);
                 }}
-                className={`rounded-lg px-3 py-1.5 text-xs font-semibold transition ${
+                className={`cursor-pointer rounded-lg px-2.5 py-1 text-[11px] font-bold transition sm:px-3 sm:py-1.5 sm:text-xs ${
                   cardMode === "bangla-to-english"
                     ? "bg-emerald-300/25 text-emerald-100"
                     : "text-slate-200 hover:bg-white/12"
@@ -348,29 +348,26 @@ export default function FlashcardLevelPage() {
                 BN → EN
               </button>
             </div>
-            <div className="flex items-start gap-2.5">
-              <div className="flex flex-col items-center gap-1">
-                <button
-                  type="button"
-                  onClick={speakWord}
-                  className="rounded-xl border border-white/25 bg-white/15 px-3 py-2 text-lg transition-all duration-200 hover:bg-white/20 active:scale-95 active:bg-white/25 cursor-pointer sm:hover:scale-105 sm:active:scale-95 touch-feedback"
-                  aria-label="Play English pronunciation"
-                >
-                  <img src="/icons/premium/megaphone-front-premium.svg" alt="English" className="h-5 w-5" />
-                </button>
-                <p className="text-xs font-semibold text-white">EN শুনুন</p>
-              </div>
-              <div className="flex flex-col items-center gap-1">
-                <button
-                  type="button"
-                  onClick={speakBangla}
-                  className="rounded-xl border border-emerald-300/35 bg-emerald-400/15 px-3 py-2 text-lg transition-all duration-200 hover:bg-emerald-400/25 active:scale-95 cursor-pointer sm:hover:scale-105 sm:active:scale-95 touch-feedback"
-                  aria-label="Play Bangla meaning"
-                >
-                  <img src="/icons/premium/megaphone-front-premium.svg" alt="Bangla" className="h-5 w-5" />
-                </button>
-                <p className="text-xs font-semibold text-emerald-300">বাংলা</p>
-              </div>
+
+            <div className="flex items-center gap-1.5">
+              <button
+                type="button"
+                onClick={speakWord}
+                className="inline-flex h-9 items-center gap-1 rounded-xl border border-white/20 bg-white/12 px-2.5 text-xs font-bold text-white transition hover:bg-white/20 active:scale-95 cursor-pointer sm:h-10 sm:px-3 sm:text-sm touch-feedback"
+                aria-label="Play English pronunciation"
+              >
+                <img src="/icons/premium/megaphone-front-premium.svg" alt="English" className="h-4 w-4" />
+                <span>EN</span>
+              </button>
+              <button
+                type="button"
+                onClick={speakBangla}
+                className="inline-flex h-9 items-center gap-1 rounded-xl border border-emerald-300/35 bg-emerald-400/15 px-2.5 text-xs font-bold text-emerald-200 transition hover:bg-emerald-400/25 active:scale-95 cursor-pointer sm:h-10 sm:px-3 sm:text-sm touch-feedback"
+                aria-label="Play Bangla meaning"
+              >
+                <img src="/icons/premium/megaphone-front-premium.svg" alt="Bangla" className="h-4 w-4" />
+                <span>বাংলা</span>
+              </button>
               {activeWord ? (
                 <SaveWordButton
                   compact
@@ -392,8 +389,9 @@ export default function FlashcardLevelPage() {
             </div>
           </div>
 
+          {/* Crisp, Compact 3D Flip Card */}
           <div
-            className="mt-6 cursor-pointer select-none [perspective:1200px]"
+            className="mt-3.5 cursor-pointer select-none [perspective:1200px] sm:mt-5"
             onClick={() => {
               playSound("flip");
               if (!isDemoLevel) trackModuleActivity("flashcard");
@@ -409,14 +407,14 @@ export default function FlashcardLevelPage() {
             >
               {/* FRONT FACE */}
               <div
-                className="col-start-1 row-start-1 flex min-h-72 w-full flex-col items-center justify-center rounded-3xl border border-cyan-300/30 bg-gradient-to-br from-cyan-400/18 via-[#1d3444]/95 to-emerald-400/15 p-6 text-center shadow-xl shadow-black/25 sm:min-h-80 sm:p-8"
+                className="col-start-1 row-start-1 flex min-h-[210px] w-full flex-col items-center justify-center rounded-2xl border border-cyan-300/30 bg-gradient-to-br from-cyan-400/18 via-[#1d3444]/95 to-emerald-400/15 p-4 text-center shadow-xl shadow-black/25 sm:min-h-[270px] sm:rounded-3xl sm:p-7"
                 style={{ backfaceVisibility: "hidden", WebkitBackfaceVisibility: "hidden" }}
               >
-                <p className="text-xs font-extrabold uppercase tracking-[0.25em] text-cyan-200 sm:text-sm">
+                <p className="text-[10px] font-extrabold uppercase tracking-[0.22em] text-cyan-200 sm:text-xs">
                   {frontLabel}
                 </p>
                 <h1 className={frontValueClass}>{frontValue}</h1>
-                <p className="mt-5 inline-flex items-center gap-1.5 rounded-full border border-white/15 bg-white/[0.06] px-3.5 py-1 text-xs font-semibold text-slate-200">
+                <p className="mt-4 inline-flex items-center gap-1.5 rounded-full border border-white/15 bg-white/[0.06] px-3 py-1 text-[11px] font-semibold text-slate-200 sm:text-xs">
                   <span>🔄</span>
                   <span>ট্যাপ করে ফ্লিপ করুন</span>
                 </p>
@@ -424,24 +422,24 @@ export default function FlashcardLevelPage() {
 
               {/* BACK FACE */}
               <div
-                className="col-start-1 row-start-1 flex min-h-72 w-full flex-col items-center justify-center rounded-3xl border border-emerald-300/40 bg-gradient-to-br from-emerald-400/20 via-[#1f4247]/95 to-cyan-400/18 p-6 text-center shadow-xl shadow-black/25 sm:min-h-80 sm:p-8"
+                className="col-start-1 row-start-1 flex min-h-[210px] w-full flex-col items-center justify-center rounded-2xl border border-emerald-300/40 bg-gradient-to-br from-emerald-400/20 via-[#1f4247]/95 to-cyan-400/18 p-4 text-center shadow-xl shadow-black/25 sm:min-h-[270px] sm:rounded-3xl sm:p-7"
                 style={{
                   backfaceVisibility: "hidden",
                   WebkitBackfaceVisibility: "hidden",
                   transform: "rotateY(180deg)",
                 }}
               >
-                <p className="text-xs font-extrabold uppercase tracking-[0.25em] text-emerald-200 sm:text-sm">
+                <p className="text-[10px] font-extrabold uppercase tracking-[0.22em] text-emerald-200 sm:text-xs">
                   {backLabel}
                 </p>
                 <h1 className={backValueClass}>{backValue}</h1>
                 {cardMode === "english-to-bangla" ? null : (
-                  <p className="mt-2.5 text-sm text-slate-300">{activeWord.phonetic}</p>
+                  <p className="mt-1 text-xs text-slate-300 sm:text-sm">{activeWord.phonetic}</p>
                 )}
-                <div className="mt-4 w-full max-w-lg rounded-xl border border-cyan-300/25 bg-slate-950/40 px-3.5 py-2.5 text-center sm:px-4 sm:py-3">
-                  <p className="text-[13.5px] font-bold leading-snug text-white sm:text-base">{activeWord.example}</p>
+                <div className="mt-2.5 w-full max-w-lg rounded-xl border border-cyan-300/20 bg-slate-950/45 px-3 py-2 text-center sm:mt-3.5 sm:px-4 sm:py-2.5">
+                  <p className="text-xs font-bold leading-snug text-white sm:text-sm">{activeWord.example}</p>
                   {activeWord.example_bn ? (
-                    <p className="mt-1.5 border-t border-white/10 pt-1.5 text-[13px] font-bold leading-snug text-cyan-200 sm:text-sm">
+                    <p className="mt-1 border-t border-white/10 pt-1 text-[11.5px] font-bold leading-snug text-cyan-200 sm:text-xs">
                       {activeWord.example_bn}
                     </p>
                   ) : null}
@@ -450,20 +448,20 @@ export default function FlashcardLevelPage() {
                 ((activeWord.synonyms && activeWord.synonyms.length > 0) ||
                   (activeWord.antonyms && activeWord.antonyms.length > 0)) ? (
                   <div
-                    className="mt-4 flex flex-wrap items-center justify-center gap-x-4 gap-y-2 border-t border-white/15 pt-3"
+                    className="mt-2.5 flex flex-wrap items-center justify-center gap-x-3 gap-y-1.5 border-t border-white/15 pt-2"
                     onClick={(e) => e.stopPropagation()}
                   >
                     {activeWord.synonyms && activeWord.synonyms.length > 0 ? (
-                      <div className="flex flex-wrap items-center justify-center gap-2">
-                        <span className="text-xs font-extrabold uppercase tracking-wider text-amber-300">
-                          Synonym:
+                      <div className="flex flex-wrap items-center justify-center gap-1">
+                        <span className="text-[10px] font-extrabold uppercase tracking-wider text-amber-300">
+                          Syn:
                         </span>
                         {activeWord.synonyms.map((syn) => (
                           <button
                             key={syn}
                             type="button"
                             onClick={() => speakTerm(syn)}
-                            className="cursor-pointer rounded-full border border-amber-300/60 bg-amber-400/20 px-3 py-1 text-sm font-bold text-amber-100 shadow-sm transition hover:bg-amber-400/30 active:scale-95"
+                            className="cursor-pointer rounded-full border border-amber-300/50 bg-amber-400/18 px-2 py-0.5 text-[11px] font-bold text-amber-100 transition hover:bg-amber-400/30 active:scale-95 sm:px-2.5 sm:text-xs"
                           >
                             {syn}
                           </button>
@@ -471,16 +469,16 @@ export default function FlashcardLevelPage() {
                       </div>
                     ) : null}
                     {activeWord.antonyms && activeWord.antonyms.length > 0 ? (
-                      <div className="flex flex-wrap items-center justify-center gap-2">
-                        <span className="text-xs font-extrabold uppercase tracking-wider text-rose-300">
-                          Antonym:
+                      <div className="flex flex-wrap items-center justify-center gap-1">
+                        <span className="text-[10px] font-extrabold uppercase tracking-wider text-rose-300">
+                          Ant:
                         </span>
                         {activeWord.antonyms.map((ant) => (
                           <button
                             key={ant}
                             type="button"
                             onClick={() => speakTerm(ant)}
-                            className="cursor-pointer rounded-full border border-rose-400/65 bg-rose-500/25 px-3 py-1 text-sm font-bold text-rose-100 shadow-sm transition hover:bg-rose-500/35 active:scale-95"
+                            className="cursor-pointer rounded-full border border-rose-400/55 bg-rose-500/20 px-2 py-0.5 text-[11px] font-bold text-rose-100 transition hover:bg-rose-500/35 active:scale-95 sm:px-2.5 sm:text-xs"
                           >
                             {ant}
                           </button>
@@ -490,7 +488,7 @@ export default function FlashcardLevelPage() {
                   </div>
                 ) : null}
                 {!isDemoLevel ? (
-                  <div className="mt-4" onClick={(e) => e.stopPropagation()}>
+                  <div className="mt-2.5" onClick={(e) => e.stopPropagation()}>
                     <button
                       type="button"
                       onClick={() => {
@@ -509,7 +507,7 @@ export default function FlashcardLevelPage() {
                         });
                         setMarkedWeakIdx(currentIndex);
                       }}
-                      className={`cursor-pointer rounded-full border px-3.5 py-1.5 text-xs font-bold transition ${
+                      className={`cursor-pointer rounded-full border px-3 py-1 text-[11px] font-bold transition sm:text-xs ${
                         markedWeakIdx === currentIndex
                           ? "border-amber-300/60 bg-amber-400/20 text-amber-100"
                           : "border-white/20 bg-white/10 text-slate-200 hover:border-amber-300/45 hover:bg-amber-400/15 hover:text-amber-100"

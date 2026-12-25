@@ -558,74 +558,96 @@ export default function LearnLevelPage() {
       <div className="pointer-events-none absolute -left-20 top-8 h-72 w-72 rounded-full bg-cyan-400/20 blur-3xl" />
       <div className="pointer-events-none absolute -right-24 bottom-0 h-80 w-80 rounded-full bg-emerald-300/15 blur-3xl" />
 
-      <main ref={mainRef} className="relative z-10 mx-auto w-full max-w-4xl px-3 py-4 pb-[calc(env(safe-area-inset-bottom)+14rem)] sm:px-6 sm:py-8 lg:px-8">
-        <section className="rounded-3xl border border-cyan-200/20 bg-gradient-to-br from-slate-900/80 via-slate-900/72 to-[#122531]/70 p-4 shadow-2xl shadow-black/35 backdrop-blur-xl sm:p-8">
-          <div className="flex flex-wrap items-center justify-between gap-4">
-            <div className="min-w-[220px] flex-1">
-              <div className="mb-2 flex items-center justify-between text-xs text-slate-300 sm:text-sm">
-                <p>Progress</p>
-                <p>{Math.min(currentIndex + 1, totalWords)} / {totalWords}</p>
+      <main ref={mainRef} className="relative z-10 mx-auto w-full max-w-4xl px-2.5 py-2.5 pb-[calc(env(safe-area-inset-bottom)+14rem)] sm:px-6 sm:py-6 lg:px-8">
+        <section className="rounded-2xl border border-cyan-200/20 bg-gradient-to-br from-slate-900/85 via-slate-900/75 to-[#122531]/75 p-3 shadow-2xl shadow-black/35 backdrop-blur-xl sm:rounded-3xl sm:p-6">
+          {/* Compact Single-Row Top Bar */}
+          <div className="flex items-center gap-2.5 sm:gap-4">
+            <Link
+              href={backHref}
+              className="shrink-0 rounded-lg border border-white/20 bg-white/10 px-2.5 py-1.5 text-xs font-bold text-slate-100 transition hover:bg-white/20 active:scale-95 sm:px-3.5 sm:py-2 sm:text-sm"
+            >
+              ← <span className="hidden sm:inline">{stage === "demo" ? "Demo" : "Stage"}</span>
+            </Link>
+
+            <div className="min-w-0 flex-1">
+              <div className="mb-1 flex items-center justify-between text-[11px] font-semibold text-slate-300 sm:text-xs">
+                <span>{Math.min(currentIndex + 1, totalWords)} / {totalWords}</span>
+                <span>{Math.round(progressPercent)}%</span>
               </div>
-              <div className="h-3 overflow-hidden rounded-full bg-slate-200/15">
+              <div className="h-2 overflow-hidden rounded-full bg-slate-200/15 sm:h-2.5">
                 <div className="h-full rounded-full bg-gradient-to-r from-cyan-300 to-emerald-300 transition-all" style={{ width: `${progressPercent}%` }} />
               </div>
             </div>
-            <Link href={backHref} className="rounded-lg border border-white/25 bg-white/15 px-4 py-2 text-sm font-semibold text-slate-100 transition-all duration-200 hover:bg-white/20 active:scale-95 active:bg-white/25 cursor-pointer">
-              {stage === "demo" ? "Back to Demo" : "Back to Stage"}
-            </Link>
-          </div>
 
-          <div className="mt-4 flex flex-wrap justify-end gap-2">
-            <button type="button" onClick={() => setSpeechRate((prev) => (prev === 1 ? 0.7 : 1))} className="rounded-lg border border-white/25 bg-white/15 px-4 py-2 text-sm font-semibold text-slate-100 transition hover:bg-white/20" title="আওয়াজের গতি পরিবর্তন করুন (Slow/Normal)">
-              <span className="inline-flex items-center gap-2">
-                <img src="/icons/premium/clock-front-premium.svg" alt="Speed" className="h-4 w-4" />
-                {speechRate === 0.7 ? "Slow" : "Normal"}
-              </span>
-            </button>
-            <button type="button" onClick={toggleExamMode} className={`rounded-lg px-4 py-2 text-sm font-semibold transition-all duration-200 cursor-pointer active:scale-95 ${examMode ? "border border-rose-300/45 bg-rose-300/25 text-rose-100 hover:bg-rose-300/30 active:bg-rose-300/35" : "border border-cyan-200/35 bg-cyan-200/18 text-cyan-100 hover:bg-cyan-200/24 active:bg-cyan-200/28"}`}>
-              {examMode ? "Exam Mode: ON" : "Exam Mode"}
+            <button
+              type="button"
+              onClick={toggleExamMode}
+              className={`shrink-0 rounded-lg px-2.5 py-1.5 text-xs font-bold transition active:scale-95 cursor-pointer sm:px-3.5 sm:py-2 sm:text-sm ${
+                examMode
+                  ? "border border-rose-300/50 bg-rose-400/25 text-rose-100"
+                  : "border border-cyan-200/35 bg-cyan-200/15 text-cyan-100 hover:bg-cyan-200/24"
+              }`}
+            >
+              {examMode ? "Exam: ON" : "Exam"}
             </button>
           </div>
 
           {examMode && (
-            <div className="mt-3 flex flex-wrap items-center justify-between gap-2 rounded-xl border border-amber-300/30 bg-amber-400/10 px-3.5 py-2 text-xs font-semibold text-amber-200 sm:text-sm">
-              <span>Exam Mode চালু: প্রতি শব্দে ৩ বার চেষ্টা — ৩ বার ভুল হলে Review লিস্টে যোগ হয়ে পরের শব্দে যাবে।</span>
-              <span className="rounded-full border border-amber-300/40 bg-amber-400/20 px-2.5 py-0.5 text-xs font-extrabold text-amber-100">
+            <div className="mt-2 flex flex-wrap items-center justify-between gap-1.5 rounded-xl border border-amber-300/30 bg-amber-400/10 px-3 py-1.5 text-[11px] font-semibold text-amber-200 sm:text-xs">
+              <span>Exam Mode: প্রতি শব্দে ৩ বার চেষ্টা</span>
+              <span className="rounded-full border border-amber-300/40 bg-amber-400/20 px-2 py-0.5 text-[11px] font-extrabold text-amber-100">
                 চেষ্টা: {examAttempts} / 3
               </span>
             </div>
           )}
-          {examFeedback && <p className="mt-2 text-sm font-bold text-rose-300">{examFeedback}</p>}
-          {restartNotice && <p className="mt-2 text-sm font-semibold text-rose-300">ভুল হয়েছে। আবার চেষ্টা করুন।</p>}
+          {examFeedback && <p className="mt-1.5 text-xs font-bold text-rose-300 sm:text-sm">{examFeedback}</p>}
+          {restartNotice && <p className="mt-1.5 text-xs font-semibold text-rose-300 sm:text-sm">ভুল হয়েছে। আবার চেষ্টা করুন।</p>}
 
           {!isCompleted ? (
             <>
-              <div className="mt-5 rounded-2xl border border-cyan-200/20 bg-gradient-to-br from-cyan-300/14 to-[#3a3d49]/92 p-4 shadow-lg shadow-black/20 sm:mt-7 sm:p-6">
-                <div className="flex flex-col gap-3 sm:flex-row sm:items-start sm:justify-between sm:gap-4">
-                  <div className="min-w-0">
+              <div className="mt-3 rounded-2xl border border-cyan-200/20 bg-gradient-to-br from-cyan-300/14 to-[#2d3240]/92 p-3 shadow-lg shadow-black/20 sm:mt-5 sm:p-5">
+                {/* Word + Compact Action Bar */}
+                <div className="flex flex-wrap items-start justify-between gap-2">
+                  <div className="min-w-0 flex-1">
                     {!examMode ? (
-                      <h1 className="max-w-full break-words text-3xl font-extrabold tracking-wide sm:text-5xl">{activeWord.word}</h1>
+                      <h1 className="max-w-full break-words text-2xl font-extrabold leading-tight tracking-wide text-white sm:text-4xl">
+                        {activeWord.word}
+                      </h1>
                     ) : (
-                      <div className="h-10 sm:h-14" />
+                      <p className="text-xs font-bold uppercase tracking-wider text-amber-200">
+                        ইংরেজি বানানটি লিখুন
+                      </p>
                     )}
-                    <div className="mt-3 flex flex-wrap items-center gap-2">
-                      <span className="rounded-full border border-cyan-200/35 bg-cyan-200/18 px-3 py-1 text-xs font-semibold uppercase tracking-wider text-cyan-100">{activeWord.pos}</span>
-                      {!examMode && <span className="text-sm text-slate-300">{activeWord.phonetic}</span>}
+                    <div className="mt-1 flex flex-wrap items-center gap-1.5">
+                      <span className="rounded-full border border-cyan-200/35 bg-cyan-200/15 px-2 py-0.5 text-[10px] font-bold uppercase tracking-wider text-cyan-100 sm:text-xs">
+                        {activeWord.pos}
+                      </span>
+                      {!examMode && activeWord.phonetic ? (
+                        <span className="text-xs text-slate-300 sm:text-sm">{activeWord.phonetic}</span>
+                      ) : null}
                     </div>
                   </div>
-                  <div className="flex items-start gap-2.5">
-                    <div className="flex flex-col items-center gap-1">
-                      <button type="button" onClick={speakWord} className="inline-flex h-12 w-12 items-center justify-center rounded-xl border border-white/25 bg-white/15 transition-all duration-200 hover:bg-white/20 active:scale-95 active:bg-white/25 cursor-pointer sm:hover:scale-105 sm:active:scale-95 touch-feedback" aria-label="Play English pronunciation">
-                        <img src="/icons/premium/megaphone-front-premium.svg" alt="English" className="h-6 w-6" />
-                      </button>
-                      <p className="text-xs font-semibold text-white">EN শুনুন</p>
-                    </div>
-                    <div className="flex flex-col items-center gap-1">
-                      <button type="button" onClick={speakBangla} className="inline-flex h-12 w-12 items-center justify-center rounded-xl border border-emerald-300/35 bg-emerald-400/15 transition-all duration-200 hover:bg-emerald-400/25 active:scale-95 cursor-pointer sm:hover:scale-105 sm:active:scale-95 touch-feedback" aria-label="Play Bangla meaning">
-                        <img src="/icons/premium/megaphone-front-premium.svg" alt="Bangla" className="h-6 w-6" />
-                      </button>
-                      <p className="text-xs font-semibold text-emerald-300">বাংলা</p>
-                    </div>
+
+                  {/* Compact Inline Audio + Save Buttons */}
+                  <div className="flex shrink-0 items-center gap-1.5">
+                    <button
+                      type="button"
+                      onClick={speakWord}
+                      className="inline-flex h-9 items-center gap-1 rounded-xl border border-white/20 bg-white/12 px-2.5 text-xs font-bold text-white transition hover:bg-white/20 active:scale-95 cursor-pointer sm:h-10 sm:px-3 sm:text-sm touch-feedback"
+                      aria-label="Play English pronunciation"
+                    >
+                      <img src="/icons/premium/megaphone-front-premium.svg" alt="English" className="h-4 w-4" />
+                      <span>EN</span>
+                    </button>
+                    <button
+                      type="button"
+                      onClick={speakBangla}
+                      className="inline-flex h-9 items-center gap-1 rounded-xl border border-emerald-300/35 bg-emerald-400/15 px-2.5 text-xs font-bold text-emerald-200 transition hover:bg-emerald-400/25 active:scale-95 cursor-pointer sm:h-10 sm:px-3 sm:text-sm touch-feedback"
+                      aria-label="Play Bangla meaning"
+                    >
+                      <img src="/icons/premium/megaphone-front-premium.svg" alt="Bangla" className="h-4 w-4" />
+                      <span>বাংলা</span>
+                    </button>
                     <SaveWordButton
                       compact
                       wordData={{
@@ -644,44 +666,51 @@ export default function LearnLevelPage() {
                     />
                   </div>
                 </div>
-                <p className="mt-3 text-2xl font-extrabold text-emerald-300 sm:mt-4 sm:text-3xl">{activeWord.bangla}</p>
-                <div className="mt-2.5 rounded-xl border border-cyan-300/25 bg-slate-950/45 px-3 py-2.5 sm:mt-3 sm:px-4 sm:py-3">
-                  <p className="text-[13.5px] font-bold italic leading-snug text-white sm:text-base">
+
+                {/* Bangla Meaning */}
+                <p className="mt-2 text-lg font-extrabold leading-snug text-emerald-300 sm:mt-3 sm:text-2xl">
+                  {activeWord.bangla}
+                </p>
+
+                {/* Example Sentence (compact on mobile so main word + keyboard stay visible) */}
+                <div className="mt-2 rounded-xl border border-cyan-300/20 bg-slate-950/45 px-2.5 py-2 sm:mt-3 sm:px-3.5 sm:py-2.5">
+                  <p className="text-xs font-bold italic leading-snug text-white sm:text-sm">
                     {
                       (() => {
                         const example = activeWord.example || "";
                         if (!examMode) return example;
-                        // If example already contains underscores (blanks), use it as-is.
                         if (/_{2,}/.test(example)) return example;
                         return example.replace(new RegExp(`\\b${activeWord.word}\\b`, "gi"), "_".repeat(activeWord.word.length));
                       })()
                     }
                   </p>
                   {!examMode && activeWord.example_bn ? (
-                    <p className="mt-1.5 border-t border-white/10 pt-1.5 text-[13px] font-bold leading-snug text-cyan-200 sm:text-sm">
-                      <span className="mr-1.5 inline-block rounded bg-cyan-400/20 px-1.5 py-0.5 text-[10px] font-extrabold text-cyan-100 align-middle">
+                    <p className="mt-1 border-t border-white/10 pt-1 text-[11.5px] font-bold leading-snug text-cyan-200 sm:text-xs">
+                      <span className="mr-1 inline-block rounded bg-cyan-400/20 px-1 py-0.5 text-[9px] font-extrabold text-cyan-100 align-middle">
                         অর্থ
                       </span>
                       <span>{activeWord.example_bn}</span>
                     </p>
                   ) : null}
                 </div>
+
+                {/* Compact Synonyms & Antonyms */}
                 {stage !== "spoken" &&
                 !examMode &&
                 ((activeWord.synonyms && activeWord.synonyms.length > 0) ||
                   (activeWord.antonyms && activeWord.antonyms.length > 0)) ? (
-                  <div className="mt-4 flex flex-col gap-2 border-t border-white/10 pt-3 sm:flex-row sm:flex-wrap sm:items-center sm:gap-x-5 sm:gap-y-2">
+                  <div className="mt-2 flex flex-wrap items-center gap-x-3 gap-y-1.5 border-t border-white/10 pt-2">
                     {activeWord.synonyms && activeWord.synonyms.length > 0 ? (
-                      <div className="flex flex-wrap items-center gap-2">
-                        <span className="text-xs font-extrabold uppercase tracking-wider text-amber-300">
-                          Synonym:
+                      <div className="flex flex-wrap items-center gap-1">
+                        <span className="text-[10px] font-extrabold uppercase tracking-wider text-amber-300">
+                          Syn:
                         </span>
                         {activeWord.synonyms.map((syn) => (
                           <button
                             key={syn}
                             type="button"
                             onClick={() => speakTerm(syn)}
-                            className="rounded-full border border-amber-300/60 bg-amber-400/20 px-3 py-1 text-sm font-bold text-amber-100 shadow-sm transition hover:bg-amber-400/30 active:scale-95 cursor-pointer"
+                            className="rounded-full border border-amber-300/50 bg-amber-400/18 px-2 py-0.5 text-[11px] font-bold text-amber-100 transition hover:bg-amber-400/30 active:scale-95 cursor-pointer sm:px-2.5 sm:text-xs"
                             title="উচ্চারণ শুনুন"
                           >
                             {syn}
@@ -690,16 +719,16 @@ export default function LearnLevelPage() {
                       </div>
                     ) : null}
                     {activeWord.antonyms && activeWord.antonyms.length > 0 ? (
-                      <div className="flex flex-wrap items-center gap-2">
-                        <span className="text-xs font-extrabold uppercase tracking-wider text-rose-300">
-                          Antonym:
+                      <div className="flex flex-wrap items-center gap-1">
+                        <span className="text-[10px] font-extrabold uppercase tracking-wider text-rose-300">
+                          Ant:
                         </span>
                         {activeWord.antonyms.map((ant) => (
                           <button
                             key={ant}
                             type="button"
                             onClick={() => speakTerm(ant)}
-                            className="rounded-full border border-rose-400/65 bg-rose-500/25 px-3 py-1 text-sm font-bold text-rose-100 shadow-sm transition hover:bg-rose-500/35 active:scale-95 cursor-pointer"
+                            className="rounded-full border border-rose-400/55 bg-rose-500/20 px-2 py-0.5 text-[11px] font-bold text-rose-100 transition hover:bg-rose-500/35 active:scale-95 cursor-pointer sm:px-2.5 sm:text-xs"
                             title="উচ্চারণ শুনুন"
                           >
                             {ant}
@@ -711,19 +740,29 @@ export default function LearnLevelPage() {
                 ) : null}
               </div>
 
-              <div className="mt-4 rounded-2xl border border-cyan-200/20 bg-gradient-to-br from-cyan-300/10 to-[#323744]/92 p-4 shadow-lg shadow-black/20 sm:mt-6 sm:p-6">
-                <p className="mb-2 text-sm font-semibold text-slate-100 sm:mb-3">শব্দটি লিখুন:</p>
-                <div className="grid grid-cols-5 gap-1.5 sm:flex sm:flex-wrap sm:gap-2">
+              {/* Compact Typing Card */}
+              <div className="mt-3 rounded-2xl border border-cyan-200/20 bg-gradient-to-br from-cyan-300/10 to-[#2b303d]/92 p-3 shadow-lg shadow-black/20 sm:mt-5 sm:p-5">
+                <div className="mb-2 flex items-center justify-between">
+                  <p className="text-xs font-bold text-slate-200 sm:text-sm">শব্দটি লিখুন:</p>
+                  <button
+                    type="button"
+                    onClick={() => setSpeechRate((prev) => (prev === 1 ? 0.7 : 1))}
+                    className="rounded-md border border-white/15 bg-white/10 px-2 py-0.5 text-[11px] font-semibold text-slate-200 hover:bg-white/20 cursor-pointer"
+                  >
+                    {speechRate === 0.7 ? "🐢 Slow" : "⚡ Normal"}
+                  </button>
+                </div>
+                <div className="flex flex-wrap gap-1 sm:gap-1.5">
                   {activeWord.word.split("").map((char: string, index: number) => {
                     const typedChar = normalizedTyped[index];
                     let boxClass = "border-white/20 bg-white/10 text-slate-300";
                     if (typedChar !== undefined) {
                       boxClass = typedChar === char.toLowerCase()
-                        ? "border-emerald-300/40 bg-emerald-300/20 text-emerald-100"
-                        : "border-rose-300/40 bg-rose-300/20 text-rose-100";
+                        ? "border-emerald-300/45 bg-emerald-300/20 text-emerald-100"
+                        : "border-rose-300/45 bg-rose-300/20 text-rose-100";
                     }
                     return (
-                      <div key={`${char}-${index}`} className={`flex h-10 w-10 items-center justify-center rounded-lg border text-base font-bold uppercase sm:h-12 sm:w-12 sm:rounded-xl sm:text-xl ${boxClass}`}>
+                      <div key={`${char}-${index}`} className={`flex h-8 w-8 items-center justify-center rounded-lg border text-sm font-bold uppercase sm:h-11 sm:w-11 sm:rounded-xl sm:text-lg ${boxClass}`}>
                         {typedChar ?? ""}
                       </div>
                     );
@@ -731,7 +770,7 @@ export default function LearnLevelPage() {
                 </div>
 
                 {isTouchDevice ? (
-                  <div className="relative mt-4">
+                  <div className="relative mt-2.5 sm:mt-3.5">
                     <input
                       ref={inputRef}
                       type="text"
@@ -747,9 +786,9 @@ export default function LearnLevelPage() {
                       onPointerDown={() => setShowCustomKeyboard(true)}
                       onClick={() => setShowCustomKeyboard(true)}
                       onTouchStart={() => setShowCustomKeyboard(true)}
-                      className="w-full rounded-xl border border-white/25 bg-[#0f1730] px-3 py-3 text-center text-base tracking-[0.12em] text-slate-100 outline-none focus:border-cyan-200/60 sm:px-4 sm:text-xl sm:tracking-[0.2em]"
+                      className="w-full rounded-xl border border-white/25 bg-[#0f1730] px-3 py-2.5 text-center text-sm font-bold tracking-[0.14em] text-slate-100 outline-none focus:border-cyan-200/60 sm:px-4 sm:py-3 sm:text-lg sm:tracking-[0.2em]"
                     >
-                      {typedValue ? typedValue.toUpperCase() : "Type here"}
+                      {typedValue ? typedValue.toUpperCase() : "এখানে ট্যাপ করে টাইপ করুন"}
                     </button>
                   </div>
                 ) : (
@@ -771,9 +810,9 @@ export default function LearnLevelPage() {
                 )}
               </div>
 
-              <div className="mt-4 flex items-center justify-end gap-3 sm:mt-6">
+              <div className="mt-2.5 flex items-center justify-end gap-2.5 sm:mt-5 sm:gap-3">
                 {!examMode && (
-                  <button type="button" onClick={handleRetry} className="rounded-xl border border-white/25 bg-white/15 px-5 py-2.5 text-sm font-semibold text-slate-100 transition-all duration-200 hover:bg-white/20 active:scale-95 active:bg-white/25 cursor-pointer">Retry</button>
+                  <button type="button" onClick={handleRetry} className="rounded-xl border border-white/25 bg-white/15 px-4 py-2 text-xs font-bold text-slate-100 transition-all duration-200 hover:bg-white/20 active:scale-95 active:bg-white/25 cursor-pointer sm:px-5 sm:py-2.5 sm:text-sm">Retry</button>
                 )}
                 <button
                   type="button"

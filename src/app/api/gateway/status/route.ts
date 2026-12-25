@@ -31,18 +31,20 @@ export async function GET(request: Request) {
       recentSmsRes,
       approvedSalesRes,
       pendingCountRes,
+      rejectedCountRes,
       referralCreatorsRes,
       referralSalesRes,
-      totalUsersRes,
+      profilesRes,
+      authUsersRes,
     ] = await Promise.all([
       admin
         .from("incoming_mfs_sms")
         .select("id, provider, sender_mobile, trx_id, amount, matched_request_id, is_test, received_at")
         .order("received_at", { ascending: false })
-        .limit(20),
+        .limit(25),
       admin
         .from("payment_requests")
-        .select("id, method, amount, sender_mobile, trx_id, referral_code, reviewed_at, created_at")
+        .select("id, user_id, method, amount, sender_mobile, trx_id, referral_code, reviewed_at, created_at")
         .eq("status", "approved")
         .order("reviewed_at", { ascending: false })
         .limit(2000),
@@ -50,6 +52,10 @@ export async function GET(request: Request) {
         .from("payment_requests")
         .select("id", { count: "exact", head: true })
         .eq("status", "pending"),
+      admin
+        .from("payment_requests")
+        .select("id", { count: "exact", head: true })
+        .eq("status", "rejected"),
       admin
         .from("referral_creators")
         .select("id, creator_name, phone_number, total_sales_count, total_sales_amount, total_commission_amount")
@@ -61,11 +67,13 @@ export async function GET(request: Request) {
         .limit(2000),
       admin
         .from("profiles")
-        .select("id", { count: "exact", head: true }),
+        .select("id, full_name, is_premium, premium_unlocked_at"),
+      admin.auth.admin.listUsers({ page: 1, perPage: 1000 }),
     ]);
 
     const approvedRows = (approvedSalesRes.data ?? []) as Array<{
       id: number;
+      user_id: string;
       method: string;
       amount: number;
       sender_mobile: string;
@@ -87,10 +95,15 @@ export async function GET(request: Request) {
 
     const todayMs = todayStart.getTime();
     const monthMs = monthStart.getTime();
+    const mobileByUserId = new Map<string, string>();
 
     for (const row of approvedRows) {
       const amt = Number(row.amount || 0);
       totalRevenue += amt;
+
+      if (row.user_id && row.sender_mobile && !mobileByUserId.has(row.user_id)) {
+        mobileByUserId.set(row.user_id, row.sender_mobile);
+      }
 
       if (row.method === "bkash") {
         bkashRevenue += amt;
@@ -166,6 +179,38 @@ export async function GET(request: Request) {
       };
     });
 
+    const profileMap = new Map<string, { full_name: string | null; is_premium: boolean }>();
+    let premiumUsersCount = 0;
+    for (const p of (profilesRes.data ?? []) as Array<{
+      id: string;
+      full_name: string | null;
+      is_premium: boolean;
+    }>) {
+      profileMap.set(p.id, p);
+      if (p.is_premium) premiumUsersCount++;
+    }
+
+    const usersList = (authUsersRes.data?.users ?? []).map((u) => {
+      const prof = profileMap.get(u.id);
+      const metaName =
+        (typeof u.user_metadata?.full_name === "string" && u.user_metadata.full_name.trim()) ||
+        (typeof u.user_metadata?.name === "string" && u.user_metadata.name.trim()) ||
+        "";
+      return {
+        id: u.id,
+        name: prof?.full_name?.trim() || metaName || u.email?.split("@")[0] || "Learner",
+        email: u.email ?? "",
+        mobile: mobileByUserId.get(u.id) || u.phone || "",
+        isPremium: Boolean(prof?.is_premium),
+        createdAt: u.created_at,
+      };
+    });
+
+    usersList.sort((a, b) => {
+      if (a.isPremium !== b.isPremium) return a.isPremium ? -1 : 1;
+      return Date.parse(b.createdAt || "0") - Date.parse(a.createdAt || "0");
+    });
+
     return NextResponse.json({
       ok: true,
       serverTime: now.toISOString(),
@@ -178,7 +223,9 @@ export async function GET(request: Request) {
         totalRevenue: Math.round(totalRevenue),
         netRevenue: Math.round(netRevenue),
         pendingRequestsCount: pendingCountRes.count ?? 0,
-        totalUsersCount: totalUsersRes.count ?? 0,
+        rejectedRequestsCount: rejectedCountRes.count ?? 0,
+        totalUsersCount: usersList.length,
+        premiumUsersCount,
         bkashCount,
         bkashRevenue: Math.round(bkashRevenue),
         nagadCount,
@@ -188,7 +235,8 @@ export async function GET(request: Request) {
         unpaidReferralCommission: Math.round(unpaidReferralCommission),
       },
       creators: creatorsList,
-      recentSales: approvedRows.slice(0, 10),
+      users: usersList.slice(0, 250),
+      recentSales: approvedRows.slice(0, 20),
       recentSms: recentSmsRes.data ?? [],
     });
   } catch (err: unknown) {
