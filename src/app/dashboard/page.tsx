@@ -6,6 +6,7 @@ import { useRouter } from "next/navigation";
 import AvatarOnboardingModal from "@/components/AvatarOnboardingModal";
 import InstallAppBanner from "@/components/InstallAppBanner";
 import PremiumUpgradeModal from "@/components/PremiumUpgradeModal";
+import PushNotificationPrompt from "@/components/PushNotificationPrompt";
 import StreakModal from "@/components/StreakModal";
 import { isStandaloneApp } from "@/lib/pwaInstall";
 import {
@@ -606,6 +607,14 @@ export default function DashboardPage() {
                             <span>Resources</span>
                           </Link>
                           <Link
+                            href="/admin/notifications"
+                            onClick={() => setMenuOpen(false)}
+                            className="flex items-center gap-2.5 rounded-xl px-3 py-2 text-sm font-semibold text-cyan-100 transition hover:bg-cyan-400/15"
+                          >
+                            <span>🔔</span>
+                            <span>Push Notifications</span>
+                          </Link>
+                          <Link
                             href="/admin/analytics"
                             onClick={() => setMenuOpen(false)}
                             className="flex items-center gap-2.5 rounded-xl px-3 py-2 text-sm font-semibold text-amber-100 transition hover:bg-amber-400/15"
@@ -771,6 +780,8 @@ export default function DashboardPage() {
               </div>
             </div>
           </header>
+
+          <PushNotificationPrompt variant="banner" />
 
           <div className={`mt-5 grid min-w-0 gap-3 ${weakWordsCount > 0 ? "lg:grid-cols-2" : "grid-cols-1"}`}>
             {weakWordsCount > 0 ? (

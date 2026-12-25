@@ -5,6 +5,7 @@ import { useRouter } from "next/navigation";
 import { useEffect, useMemo, useState } from "react";
 import AvatarOnboardingModal from "@/components/AvatarOnboardingModal";
 import ProfileShareModal from "@/components/ProfileShareModal";
+import PushNotificationPrompt from "@/components/PushNotificationPrompt";
 import {
   extractProfilePrefsFromUser,
   getAvatarById,
@@ -554,6 +555,8 @@ export default function ProfilePage() {
             </Link>
           </div>
         </section>
+
+        <PushNotificationPrompt variant="settings" />
 
         {/* Module-by-Module Progress Breakdown */}
         <section className="mt-5 rounded-2xl border border-cyan-200/20 bg-slate-900/75 p-4 shadow-xl backdrop-blur-xl sm:rounded-3xl sm:p-6">
