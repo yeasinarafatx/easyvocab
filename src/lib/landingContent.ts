@@ -53,7 +53,7 @@ export const DEFAULT_LANDING_FAQS: LandingFaqItem[] = [
   },
   {
     question: "পেমেন্ট করার পদ্ধতি কী?",
-    answer: "বিকাশ বা নগদের 'Send Money' অপশন ব্যবহার করে নিরাপদে পেমেন্ট করতে পারবেন।",
+    answer: "বিকাশ বা নগদের 'Send Money' অপশন ব্যবহার করে পেমেন্ট করে TrxID সাবমিট করলেই সাথে সাথে অটো-ভেরিফাই হয়ে Instant Access চালু হয়ে যাবে।",
     sort_order: 2,
     visible: true,
   },
@@ -65,7 +65,7 @@ export const DEFAULT_LANDING_FAQS: LandingFaqItem[] = [
   },
   {
     question: "কতক্ষণ পর প্রিমিয়াম অ্যাক্সেস পাবো?",
-    answer: "TrxID সাবমিট করার ১৫-৩০ মিনিটের মধ্যেই আপনার অ্যাকাউন্ট অ্যাক্টিভেট হয়ে যাবে।",
+    answer: "পেমেন্ট করে TrxID সাবমিট করার সাথে সাথেই (১ সেকেন্ডের মধ্যে) আপনার অ্যাকাউন্ট অটোমেটিক অ্যাক্টিভেট হয়ে Instant Premium Access পেয়ে যাবেন!",
     sort_order: 4,
     visible: true,
   },

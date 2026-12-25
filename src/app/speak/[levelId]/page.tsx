@@ -758,23 +758,23 @@ export default function SpeakLevelPage() {
 			<div className="pointer-events-none absolute -left-20 top-8 h-72 w-72 rounded-full bg-cyan-400/20 blur-3xl" />
 			<div className="pointer-events-none absolute -right-24 bottom-0 h-80 w-80 rounded-full bg-emerald-300/15 blur-3xl" />
 
-			<main className="relative z-10 mx-auto w-full max-w-4xl px-2.5 py-2.5 sm:px-6 sm:py-6 lg:px-8">
-				<section className="rounded-2xl border border-cyan-200/20 bg-gradient-to-br from-slate-900/85 via-slate-900/75 to-[#122531]/75 p-3 shadow-2xl shadow-black/35 backdrop-blur-xl sm:rounded-3xl sm:p-6">
+			<main className="relative z-10 mx-auto flex min-h-[100dvh] w-full max-w-3xl flex-col justify-center px-3 py-4 sm:px-6 sm:py-8">
+				<section className="w-full min-w-0 rounded-2xl border border-cyan-200/20 bg-gradient-to-br from-slate-900/90 via-slate-900/80 to-[#122531]/80 p-3 shadow-2xl shadow-black/40 backdrop-blur-xl sm:rounded-3xl sm:p-6">
 					{/* Compact Single-Row Top Bar */}
-					<div className="flex items-center gap-2.5 sm:gap-4">
+					<div className="flex items-center gap-2 sm:gap-3.5">
 						<Link
 							href={backHref}
-							className="shrink-0 rounded-lg border border-white/20 bg-white/10 px-2.5 py-1.5 text-xs font-bold text-slate-100 transition hover:bg-white/20 active:scale-95 cursor-pointer sm:px-3.5 sm:py-2 sm:text-sm"
+							className="shrink-0 rounded-lg border border-white/20 bg-white/10 px-2.5 py-1 text-xs font-bold text-slate-100 transition hover:bg-white/20 active:scale-95 cursor-pointer sm:px-3.5 sm:py-2 sm:text-sm"
 						>
 							← <span className="hidden sm:inline">{stage === "demo" ? "Demo" : "Stage"}</span>
 						</Link>
 
 						<div className="min-w-0 flex-1">
-							<div className="mb-1 flex items-center justify-between text-[11px] font-semibold text-slate-300 sm:text-xs">
+							<div className="mb-1 flex items-center justify-between text-[11px] font-bold text-slate-300 sm:text-xs">
 								<span>{Math.min(currentIndex + 1, totalWords)} / {totalWords}</span>
 								<span>{Math.round(progressPercent)}%</span>
 							</div>
-							<div className="h-2 overflow-hidden rounded-full bg-slate-200/15 sm:h-2.5">
+							<div className="h-1.5 overflow-hidden rounded-full bg-slate-200/15 sm:h-2.5">
 								<div
 									className="h-full rounded-full bg-gradient-to-r from-cyan-300 to-emerald-300 transition-all"
 									style={{ width: `${progressPercent}%` }}
@@ -783,12 +783,12 @@ export default function SpeakLevelPage() {
 						</div>
 					</div>
 
-					{/* Side-by-Side Practice/Exam + Direction Toggles (never stacked vertically!) */}
-					<div className="mt-2.5 grid grid-cols-2 gap-1.5 sm:mt-3.5 sm:gap-2">
+					{/* Slim Side-by-Side Mode & Direction Toggles */}
+					<div className="mt-2 grid grid-cols-2 gap-1.5 sm:mt-3.5 sm:gap-2">
 						<button
 							type="button"
 							onClick={() => handleModeChange("practice")}
-							className={`rounded-xl px-2.5 py-2 text-xs font-bold transition cursor-pointer sm:px-4 sm:py-2.5 sm:text-sm ${
+							className={`rounded-xl px-2.5 py-1.5 text-xs font-bold transition cursor-pointer sm:px-4 sm:py-2.5 sm:text-sm ${
 								mode === "practice"
 									? "border border-cyan-200/45 bg-cyan-200/25 text-cyan-100"
 									: "border border-white/15 bg-white/10 text-slate-200 hover:bg-white/20"
@@ -799,7 +799,7 @@ export default function SpeakLevelPage() {
 						<button
 							type="button"
 							onClick={() => handleModeChange("exam")}
-							className={`rounded-xl px-2.5 py-2 text-xs font-bold transition cursor-pointer sm:px-4 sm:py-2.5 sm:text-sm ${
+							className={`rounded-xl px-2.5 py-1.5 text-xs font-bold transition cursor-pointer sm:px-4 sm:py-2.5 sm:text-sm ${
 								mode === "exam"
 									? "border border-amber-300/45 bg-amber-300/25 text-amber-100"
 									: "border border-white/15 bg-white/10 text-slate-200 hover:bg-white/20"
@@ -809,28 +809,28 @@ export default function SpeakLevelPage() {
 						</button>
 					</div>
 
-					<div className="mt-2 grid grid-cols-2 gap-1.5 rounded-xl border border-white/10 bg-slate-950/60 p-1">
+					<div className="mt-1.5 grid grid-cols-2 gap-1 rounded-xl border border-white/10 bg-slate-950/60 p-1">
 						<button
 							type="button"
 							onClick={() => handleDirectionChange("bn-to-en")}
-							className={`rounded-lg px-2 py-1.5 text-[11px] font-bold transition cursor-pointer sm:px-3 sm:py-2 sm:text-xs ${
+							className={`rounded-lg px-2 py-1 text-[10.5px] font-bold transition cursor-pointer sm:px-3 sm:py-2 sm:text-xs ${
 								direction === "bn-to-en"
 									? "bg-cyan-400/25 text-cyan-100 shadow-sm"
 									: "text-slate-300 hover:bg-white/10"
 							}`}
 						>
-							BN → EN (ইংরেজি বলুন)
+							BN → EN (ইংরেজি)
 						</button>
 						<button
 							type="button"
 							onClick={() => handleDirectionChange("en-to-bn")}
-							className={`rounded-lg px-2 py-1.5 text-[11px] font-bold transition cursor-pointer sm:px-3 sm:py-2 sm:text-xs ${
+							className={`rounded-lg px-2 py-1 text-[10.5px] font-bold transition cursor-pointer sm:px-3 sm:py-2 sm:text-xs ${
 								direction === "en-to-bn"
 									? "bg-emerald-400/25 text-emerald-100 shadow-sm"
 									: "text-slate-300 hover:bg-white/10"
 							}`}
 						>
-							EN → BN (বাংলা বলুন)
+							EN → BN (বাংলা)
 						</button>
 					</div>
 
@@ -869,37 +869,47 @@ export default function SpeakLevelPage() {
 						</div>
 					) : activeWord ? (
 						<>
-							<div className="mt-3 rounded-2xl border border-cyan-200/20 bg-gradient-to-br from-cyan-300/12 to-[#2e3342]/92 p-3 shadow-lg shadow-black/20 sm:mt-5 sm:p-5">
+							<div className="mt-3 rounded-2xl border border-cyan-200/20 bg-gradient-to-br from-cyan-300/12 to-[#272c3a]/95 px-3.5 py-3 shadow-lg shadow-black/25 sm:mt-4 sm:p-5">
 								{mode === "practice" ? (
 									<>
-										<div className="flex flex-wrap items-start justify-between gap-2">
-											<div className="min-w-0 flex-1">
-												<h1 className="break-words text-2xl font-extrabold leading-tight tracking-wide text-slate-100 sm:text-4xl">{activeWord.word}</h1>
-												{activeWord.phonetic ? (
-													<p className="mt-0.5 text-xs text-slate-400 sm:text-sm">{activeWord.phonetic}</p>
-												) : null}
-											</div>
-											<div className="flex shrink-0 items-center gap-1.5">
+										{/* Row 1: Symmetrical Centered Word + Phonetic on mobile, clean left on desktop */}
+										<div className="flex flex-wrap items-baseline justify-center gap-x-2 gap-y-0.5 text-center sm:justify-start sm:text-left">
+											<h1 className="text-2xl font-black tracking-wide text-white sm:text-4xl">
+												{activeWord.word}
+											</h1>
+											{activeWord.phonetic ? (
+												<span className="text-xs font-medium text-slate-300 sm:text-sm">
+													{activeWord.phonetic}
+												</span>
+											) : null}
+										</div>
+
+										{/* Row 2: Bangla Meaning + Compact Mini Pills */}
+										<div className="mt-2 flex flex-col items-center gap-2 sm:mt-3 sm:flex-row sm:items-center sm:justify-between">
+											<p className="text-center text-lg font-extrabold leading-tight text-emerald-300 sm:text-left sm:text-2xl">
+												{activeWord.bangla}
+											</p>
+											<div className="flex shrink-0 items-center justify-center gap-1.5">
 												<button
 													type="button"
 													onClick={speakWord}
-													className="inline-flex h-9 items-center gap-1 rounded-xl border border-white/20 bg-white/12 px-2.5 text-xs font-bold text-white transition hover:bg-white/20 active:scale-95 cursor-pointer sm:h-10 sm:px-3 sm:text-sm"
+													className="inline-flex h-7 items-center gap-1 rounded-lg border border-white/20 bg-white/12 px-2 text-[11px] font-bold text-white transition hover:bg-white/20 active:scale-95 cursor-pointer sm:h-9 sm:px-3 sm:text-xs"
 													aria-label="Play English pronunciation"
 												>
-													<img src="/icons/premium/megaphone-front-premium.svg" alt="English" className="h-4 w-4" />
+													<img src="/icons/premium/megaphone-front-premium.svg" alt="English" className="h-3.5 w-3.5 sm:h-4 sm:w-4" />
 													<span>EN</span>
 												</button>
 												<button
 													type="button"
 													onClick={speakBangla}
-													className="inline-flex h-9 items-center gap-1 rounded-xl border border-emerald-300/35 bg-emerald-400/15 px-2.5 text-xs font-bold text-emerald-200 transition hover:bg-emerald-400/25 active:scale-95 cursor-pointer sm:h-10 sm:px-3 sm:text-sm"
+													className="inline-flex h-7 items-center gap-1 rounded-lg border border-emerald-300/35 bg-emerald-400/15 px-2 text-[11px] font-bold text-emerald-200 transition hover:bg-emerald-400/25 active:scale-95 cursor-pointer sm:h-9 sm:px-3 sm:text-xs"
 													aria-label="Play Bangla meaning"
 												>
-													<img src="/icons/premium/megaphone-front-premium.svg" alt="Bangla" className="h-4 w-4" />
+													<img src="/icons/premium/megaphone-front-premium.svg" alt="Bangla" className="h-3.5 w-3.5 sm:h-4 sm:w-4" />
 													<span>বাংলা</span>
 												</button>
 												<SaveWordButton
-													compact
+													mini
 													wordData={{
 														stage,
 														file,
@@ -916,8 +926,9 @@ export default function SpeakLevelPage() {
 												/>
 											</div>
 										</div>
-										<p className="mt-2 text-lg font-extrabold text-emerald-300 sm:mt-2.5 sm:text-2xl">{activeWord.bangla}</p>
-										<div className="mt-2 rounded-xl border border-cyan-300/20 bg-slate-950/45 px-2.5 py-2 sm:px-3.5 sm:py-2.5">
+
+										{/* Row 3: Centered Compact Example Sentence */}
+										<div className="mt-2.5 rounded-xl border border-cyan-300/20 bg-slate-950/45 px-3 py-2 text-center sm:mt-3 sm:px-3.5 sm:py-2.5 sm:text-left">
 											<p className="text-xs font-bold leading-snug text-white sm:text-sm">{activeWord.example}</p>
 											{activeWord.example_bn ? (
 												<p className="mt-1 border-t border-white/10 pt-1 text-[11.5px] font-bold leading-snug text-cyan-200 sm:text-xs">

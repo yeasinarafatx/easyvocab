@@ -418,22 +418,67 @@ export default function DashboardPage() {
   }
 
   return (
-    <div className="relative min-h-screen overflow-hidden bg-[#0f0f1a] text-slate-100">
+    <div className="relative min-h-screen overflow-x-hidden bg-[#0f0f1a] text-slate-100">
       <div className="pointer-events-none absolute -left-20 top-12 h-72 w-72 rounded-full bg-cyan-400/20 blur-3xl" />
       <div className="pointer-events-none absolute -right-24 bottom-0 h-80 w-80 rounded-full bg-emerald-300/15 blur-3xl" />
 
-      <main className="relative z-10 mx-auto w-full max-w-7xl px-3 py-5 sm:px-6 sm:py-10 lg:px-10">
-        <section className="relative rounded-2xl border border-cyan-200/20 bg-gradient-to-br from-slate-900/80 via-slate-900/70 to-[#122531]/70 p-4 shadow-2xl shadow-black/35 backdrop-blur-xl sm:rounded-3xl sm:p-8 lg:p-10">
-          <header className="relative border-b border-white/10 pb-6">
-            {/* Hamburger Menu pinned cleanly to the far top-right corner of the container */}
-            <div className="absolute right-3 top-3 z-30 sm:right-4 sm:top-4 lg:right-0 lg:top-0">
-              <button
-                type="button"
-                onClick={() => setMenuOpen((prev) => !prev)}
-                aria-label="Menu"
-                aria-expanded={menuOpen}
-                className="inline-flex h-10 w-10 cursor-pointer items-center justify-center rounded-xl border border-cyan-300/35 bg-white/[0.06] text-cyan-100 shadow-md shadow-black/20 transition hover:border-cyan-200/60 hover:bg-cyan-400/15 active:scale-95 sm:h-11 sm:w-11"
-              >
+      <main className="relative z-10 mx-auto w-full max-w-7xl px-2.5 py-4 sm:px-6 sm:py-10 lg:px-10">
+        <section className="relative min-w-0 rounded-2xl border border-cyan-200/20 bg-gradient-to-br from-slate-900/80 via-slate-900/70 to-[#122531]/70 p-3 shadow-2xl shadow-black/35 backdrop-blur-xl sm:rounded-3xl sm:p-8 lg:p-10">
+          <header className="relative min-w-0 border-b border-white/10 pb-5 sm:pb-6">
+            {/* Symmetrical Top Utility Bar: aligns Streak, Tier & Menu cleanly across mobile & desktop */}
+            <div className="mb-3.5 flex min-w-0 items-center justify-between gap-2 sm:mb-4">
+              <div className="flex min-w-0 items-center gap-2">
+                <img
+                  src="/logos/vocabspeak-mark.png"
+                  alt="Vocab Speak"
+                  className="h-6 w-auto shrink-0 object-contain sm:h-7"
+                />
+                <span className="hidden truncate text-xs font-extrabold uppercase tracking-[0.18em] text-cyan-200/80 sm:inline">
+                  Dashboard
+                </span>
+              </div>
+
+              <div className="flex shrink-0 items-center gap-1.5 sm:gap-2">
+                {premiumState !== "loading" ? (
+                  <>
+                    <button
+                      type="button"
+                      onClick={() => {
+                        setStudyDays(getStudyDaysSync());
+                        setStreakModalOpen(true);
+                      }}
+                      className="inline-flex h-9 items-center gap-1 rounded-xl border border-amber-300/45 bg-amber-400/15 px-2.5 text-[11px] font-bold text-amber-200 shadow-sm transition hover:bg-amber-400/25 cursor-pointer touch-feedback sm:h-10 sm:px-3 sm:text-xs"
+                      title="মাসিক স্ট্রিক ক্যালেন্ডার দেখুন"
+                    >
+                      <span>🔥 {dailyStreak} দিন</span>
+                      <span className="hidden sm:inline">স্ট্রিক</span>
+                      <span className="text-[10px] opacity-75">▾</span>
+                    </button>
+                    <div
+                      className="inline-flex h-9 items-center rounded-xl border px-2.5 text-[11px] font-bold sm:h-10 sm:px-3 sm:text-xs"
+                      style={{
+                        borderColor: premiumState === "premium" ? "rgb(16 185 129 / 0.45)" : "rgb(217 119 6 / 0.45)",
+                        backgroundColor: premiumState === "premium" ? "rgb(16 185 129 / 0.15)" : "rgb(217 119 6 / 0.15)",
+                        color: premiumState === "premium" ? "rgb(167 243 208)" : "rgb(254 215 170)",
+                      }}
+                    >
+                      <span className="inline-flex items-center gap-1">
+                        <img src="/icons/premium/medal-front-color.svg" alt="Premium" className="h-3.5 w-3.5 sm:h-4 sm:w-4" />
+                        {premiumState === "premium" ? "Premium" : "Free"}
+                      </span>
+                    </div>
+                  </>
+                ) : null}
+
+                {/* Hamburger Menu in normal flex flow — NEVER overlaps name on any screen */}
+                <div className="relative z-30">
+                  <button
+                    type="button"
+                    onClick={() => setMenuOpen((prev) => !prev)}
+                    aria-label="Menu"
+                    aria-expanded={menuOpen}
+                    className="inline-flex h-9 w-9 cursor-pointer items-center justify-center rounded-xl border border-cyan-300/35 bg-slate-900/80 text-cyan-100 shadow-md shadow-black/30 transition hover:border-cyan-200/60 hover:bg-cyan-400/15 active:scale-95 sm:h-10 sm:w-10"
+                  >
                 {menuOpen ? (
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2.2} className="h-5 w-5">
                     <path strokeLinecap="round" strokeLinejoin="round" d="M6 18 18 6M6 6l12 12" />
@@ -587,18 +632,21 @@ export default function DashboardPage() {
                   </nav>
                 </>
               ) : null}
+                </div>
+              </div>
             </div>
 
-            <div className="grid gap-5 lg:grid-cols-[1.08fr_0.92fr] lg:items-stretch">
-              <div className="flex flex-col justify-between rounded-2xl border border-cyan-300/22 bg-gradient-to-br from-cyan-400/[0.08] via-slate-900/70 to-emerald-400/[0.06] p-4 shadow-lg shadow-black/25 sm:p-5">
-                <div className="pr-11 lg:pr-0">
-                  <div className="flex min-w-0 items-center gap-4 sm:gap-5">
+            {/* Symmetrical 2-Column Bento Header: Top & Bottom edges aligned flush on Desktop */}
+            <div className="grid min-w-0 gap-4 lg:grid-cols-[1.06fr_0.94fr] lg:items-stretch lg:gap-5">
+              <div className="flex min-w-0 flex-col justify-between gap-4 rounded-2xl border border-cyan-300/22 bg-gradient-to-br from-cyan-400/[0.08] via-slate-900/75 to-emerald-400/[0.06] p-3.5 shadow-lg shadow-black/25 sm:p-5">
+                <div className="min-w-0">
+                  <div className="flex min-w-0 items-center gap-3.5 sm:gap-5">
                     <Link
                       href="/profile"
                       className="group relative shrink-0"
                       title="My Profile & Analytics"
                     >
-                      <div className="h-16 w-16 overflow-hidden rounded-full border-2 border-cyan-300/80 bg-slate-900 shadow-[0_0_28px_rgba(34,211,238,0.38)] transition group-hover:scale-105 sm:h-20 sm:w-20 lg:h-24 lg:w-24">
+                      <div className="h-14 w-14 overflow-hidden rounded-full border-2 border-cyan-300/80 bg-slate-900 shadow-[0_0_24px_rgba(34,211,238,0.35)] transition group-hover:scale-105 sm:h-20 sm:w-20 lg:h-[88px] lg:w-[88px]">
                         <img
                           src={getAvatarById(profilePrefs.avatarId).src}
                           alt={userName || "Profile"}
@@ -607,20 +655,20 @@ export default function DashboardPage() {
                       </div>
                     </Link>
 
-                    <div className="min-w-0">
-                      <h1 className="mt-0 truncate text-2xl font-extrabold leading-tight sm:text-3xl lg:text-4xl">
+                    <div className="min-w-0 flex-1">
+                      <h1 className="mt-0 truncate text-lg font-extrabold leading-tight sm:text-3xl">
                         <span className="mt-0 block truncate text-emerald-300">{userName}</span>
                       </h1>
 
-                      <div className="mt-2 flex flex-wrap items-center gap-1.5 sm:gap-2">
-                        <span className="inline-flex items-center rounded-full border border-emerald-300/40 bg-emerald-400/15 px-2.5 py-0.5 text-xs font-bold text-emerald-100">
+                      <div className="mt-1.5 flex flex-wrap items-center gap-1.5 sm:mt-2">
+                        <span className="inline-flex items-center rounded-full border border-emerald-300/40 bg-emerald-400/15 px-2.5 py-0.5 text-[11px] font-bold text-emerald-100 sm:text-xs">
                           🎯 {profilePrefs.learningGoal}
                         </span>
-                        <span className="rounded-full border border-white/20 bg-white/[0.08] px-2.5 py-0.5 text-[11px] font-semibold text-slate-100 sm:text-xs">
+                        <span className="rounded-full border border-white/20 bg-white/[0.08] px-2.5 py-0.5 text-[10px] font-semibold text-slate-100 sm:text-xs">
                           {premiumState === "loading" ? "Checking..." : premiumState === "premium" ? "Premium" : "Free"}
                         </span>
                         {isAdmin ? (
-                          <span className="rounded-full border border-amber-300/45 bg-amber-300/15 px-2.5 py-0.5 text-[11px] font-semibold text-amber-100 sm:text-xs">
+                          <span className="rounded-full border border-amber-300/45 bg-amber-300/15 px-2.5 py-0.5 text-[10px] font-semibold text-amber-100 sm:text-xs">
                             Admin
                           </span>
                         ) : null}
@@ -630,37 +678,37 @@ export default function DashboardPage() {
                 </div>
 
                 {/* Symmetrical 2-Card Bento Row matching the right-side stats cards */}
-                <div className="mt-4 grid grid-cols-2 gap-2.5 sm:gap-3">
+                <div className="grid min-w-0 grid-cols-2 gap-2 border-t border-white/10 pt-3.5 sm:gap-3">
                   <Link
                     href="/profile"
-                    className="group flex flex-col justify-between rounded-xl border border-cyan-300/30 bg-slate-950/45 p-3 transition hover:border-cyan-200/60 hover:bg-cyan-400/10 sm:p-3.5"
+                    className="group flex min-w-0 flex-col justify-between rounded-xl border border-cyan-300/30 bg-slate-950/45 p-2.5 transition hover:border-cyan-200/60 hover:bg-cyan-400/10 sm:p-3.5"
                   >
-                    <div className="flex items-center justify-between gap-2">
-                      <span className="text-[11px] font-bold text-cyan-200 sm:text-xs">My Profile</span>
-                      <span className="text-xs font-extrabold text-cyan-300 transition-transform group-hover:translate-x-0.5">→</span>
+                    <div className="flex items-center justify-between gap-1">
+                      <span className="truncate text-[10px] font-bold text-cyan-200 sm:text-xs">My Profile</span>
+                      <span className="shrink-0 text-xs font-extrabold text-cyan-300 transition-transform group-hover:translate-x-0.5">→</span>
                     </div>
-                    <p className="mt-1.5 text-sm font-extrabold text-white sm:text-base">
+                    <p className="mt-1 truncate text-xs font-extrabold text-white sm:mt-1.5 sm:text-base">
                       অ্যানালিটিক্স দেখুন
                     </p>
-                    <p className="mt-0.5 text-[11px] font-semibold text-slate-300">
+                    <p className="mt-0.5 truncate text-[10px] font-semibold text-slate-300 sm:text-[11px]">
                       হিস্ট্রি ও শেয়ার কার্ড
                     </p>
                   </Link>
 
                   <Link
                     href="/profile"
-                    className="group flex flex-col justify-between rounded-xl border border-emerald-300/28 bg-slate-950/45 p-3 transition hover:border-emerald-200/55 hover:bg-emerald-400/10 sm:p-3.5"
+                    className="group flex min-w-0 flex-col justify-between rounded-xl border border-emerald-300/28 bg-slate-950/45 p-2.5 transition hover:border-emerald-200/55 hover:bg-emerald-400/10 sm:p-3.5"
                   >
-                    <div className="flex items-center justify-between gap-2">
-                      <span className="text-[11px] font-bold text-emerald-200 sm:text-xs">মোট প্রগ্রেস</span>
-                      <span className="text-xs font-extrabold text-emerald-300">
+                    <div className="flex items-center justify-between gap-1">
+                      <span className="truncate text-[10px] font-bold text-emerald-200 sm:text-xs">মোট প্রগ্রেস</span>
+                      <span className="shrink-0 text-[11px] font-extrabold text-emerald-300 sm:text-xs">
                         {Math.round((totalWordsLearned / totalWordsTarget) * 100)}%
                       </span>
                     </div>
-                    <p className="mt-1.5 text-sm font-extrabold text-white sm:text-base">
+                    <p className="mt-1 truncate text-xs font-extrabold text-white sm:mt-1.5 sm:text-base">
                       {totalWordsLearned} / {totalWordsTarget} শব্দ
                     </p>
-                    <div className="mt-2 h-1.5 overflow-hidden rounded-full bg-white/10">
+                    <div className="mt-1.5 h-1.5 overflow-hidden rounded-full bg-white/10 sm:mt-2">
                       <div
                         className="h-full rounded-full bg-gradient-to-r from-cyan-300 to-emerald-400 transition-all duration-500"
                         style={{ width: `${Math.min(100, Math.round((totalWordsLearned / totalWordsTarget) * 100))}%` }}
@@ -670,68 +718,34 @@ export default function DashboardPage() {
                 </div>
               </div>
 
-              <div className="space-y-4">
-                {/* Premium & Interactive Streak Badges - Top Right of Stats Section */}
-                {premiumState !== "loading" && (
-                  <div className="flex min-h-10 flex-wrap items-center justify-end gap-2 lg:min-h-11 lg:pr-14">
-                    <button
-                      type="button"
-                      onClick={() => {
-                        setStudyDays(getStudyDaysSync());
-                        setStreakModalOpen(true);
-                      }}
-                      className="inline-flex items-center gap-1.5 rounded-full border border-amber-300/50 bg-amber-400/15 px-3 py-1 text-xs font-bold text-amber-200 shadow-sm transition hover:bg-amber-400/25 cursor-pointer touch-feedback"
-                      title="মাসিক স্ট্রিক ক্যালেন্ডার দেখুন"
-                    >
-                      <span>🔥 {dailyStreak} দিন স্ট্রিক</span>
-                      <span className="text-[10px] opacity-75">▾</span>
-                    </button>
-                    <div className="rounded-full border px-3 py-1 text-xs font-semibold" style={{
-                      borderColor: premiumState === "premium" ? "rgb(16 185 129 / 0.45)" : "rgb(217 119 6 / 0.45)",
-                      backgroundColor: premiumState === "premium" ? "rgb(16 185 129 / 0.15)" : "rgb(217 119 6 / 0.15)",
-                      color: premiumState === "premium" ? "rgb(167 243 208)" : "rgb(254 215 170)"
-                    }}>
-                      <span className="inline-flex items-center gap-1">
-                        <img src="/icons/premium/medal-front-color.svg" alt="Premium" className="h-4 w-4" />
-                        {premiumState === "premium" ? "Premium" : "Free"}
-                      </span>
-                    </div>
-                  </div>
-                )}
-                
-                  <div className="relative overflow-hidden rounded-2xl border border-white/15 bg-gradient-to-br from-cyan-300/10 via-white/5 to-emerald-300/10 p-3 shadow-lg shadow-black/20 sm:p-4">
+              <div className="flex min-w-0 flex-col justify-between gap-3.5">
+                <div className="relative flex flex-1 flex-col justify-center overflow-hidden rounded-2xl border border-white/15 bg-gradient-to-br from-cyan-300/10 via-white/5 to-emerald-300/10 p-3 shadow-lg shadow-black/20 sm:p-4">
                   <div className="absolute -right-6 -top-6 h-20 w-20 rounded-full bg-cyan-300/20 blur-2xl" />
                   <div className="absolute -bottom-8 -left-8 h-20 w-20 rounded-full bg-emerald-300/20 blur-2xl" />
 
-                  <div className="relative grid grid-cols-3 gap-3 text-center text-[10px] leading-tight sm:gap-4 sm:text-xs">
-                    <div className="rounded-xl border border-cyan-200/20 bg-gradient-to-br from-cyan-300/12 to-slate-900/65 px-2 py-2 shadow-lg shadow-black/20 sm:px-3 sm:py-3">
-                      <div className="mx-auto flex items-center justify-center">
-                        <img src="/icons/premium/star-front-premium.svg" alt="Words learned" className="h-5 w-5" />
-                      </div>
-                      <p className="mt-1 text-slate-100">Words Learned</p>
-                      <p className="mt-1 text-sm font-bold text-emerald-200 sm:text-lg">{totalWordsLearned}</p>
+                  <div className="relative grid min-w-0 grid-cols-3 gap-2 text-center text-[10px] leading-tight sm:gap-3.5 sm:text-xs">
+                    <div className="flex min-w-0 flex-col items-center justify-center rounded-xl border border-cyan-200/20 bg-gradient-to-br from-cyan-300/12 to-slate-900/65 px-2 py-2.5 shadow-lg shadow-black/20 sm:px-3 sm:py-3.5">
+                      <img src="/icons/premium/star-front-premium.svg" alt="Words learned" className="h-5 w-5 sm:h-6 sm:w-6" />
+                      <p className="mt-1.5 truncate text-slate-100">Words</p>
+                      <p className="mt-1 text-base font-extrabold text-emerald-200 sm:text-xl">{totalWordsLearned}</p>
                     </div>
-                    <div className="rounded-xl border border-emerald-200/20 bg-gradient-to-br from-emerald-300/10 to-slate-900/65 px-2 py-2 shadow-lg shadow-black/20 sm:px-3 sm:py-3">
-                      <div className="mx-auto flex items-center justify-center">
-                        <img src="/icons/premium/clock-front-premium.svg" alt="Last studied" className="h-5 w-5" />
-                      </div>
-                      <p className="mt-1 text-slate-100">Last Studied</p>
-                      <p className="mt-1 text-sm font-bold text-violet-100 sm:text-lg">{lastStudiedTime ?? "Never"}</p>
+                    <div className="flex min-w-0 flex-col items-center justify-center rounded-xl border border-emerald-200/20 bg-gradient-to-br from-emerald-300/10 to-slate-900/65 px-2 py-2.5 shadow-lg shadow-black/20 sm:px-3 sm:py-3.5">
+                      <img src="/icons/premium/clock-front-premium.svg" alt="Last studied" className="h-5 w-5 sm:h-6 sm:w-6" />
+                      <p className="mt-1.5 truncate text-slate-100">Last Studied</p>
+                      <p className="mt-1 truncate text-xs font-extrabold text-violet-100 sm:text-lg">{lastStudiedTime ?? "Never"}</p>
                     </div>
-                    <Link href="/badges" className="rounded-xl border border-cyan-200/20 bg-gradient-to-br from-cyan-300/12 to-slate-900/65 px-2 py-2 shadow-lg shadow-black/20 transition hover:border-cyan-100 hover:from-cyan-300/20 sm:px-3 sm:py-3">
-                      <div className="mx-auto flex items-center justify-center">
-                        <img src="/icons/premium/trophy-front-premium.svg" alt="Badges" className="h-5 w-5" />
-                      </div>
-                      <p className="mt-1 text-slate-100">Badges</p>
-                      <p className="mt-1 text-sm font-bold text-amber-100 sm:text-lg">{unlockedBadgeCount}/10</p>
-                      <p className="mt-1 text-[10px] text-slate-300">{nextBadgeWordsNeeded > 0 ? `${nextBadgeWordsNeeded} words left` : "All unlocked"}</p>
+                    <Link href="/badges" className="flex min-w-0 flex-col items-center justify-center rounded-xl border border-cyan-200/20 bg-gradient-to-br from-cyan-300/12 to-slate-900/65 px-2 py-2.5 shadow-lg shadow-black/20 transition hover:border-cyan-100 hover:from-cyan-300/20 sm:px-3 sm:py-3.5">
+                      <img src="/icons/premium/trophy-front-premium.svg" alt="Badges" className="h-5 w-5 sm:h-6 sm:w-6" />
+                      <p className="mt-1.5 truncate text-slate-100">Badges</p>
+                      <p className="mt-1 text-base font-extrabold text-amber-100 sm:text-xl">{unlockedBadgeCount}/10</p>
+                      <p className="mt-0.5 truncate text-[9px] text-slate-300 sm:text-[10px]">{nextBadgeWordsNeeded > 0 ? `${nextBadgeWordsNeeded} left` : "All unlocked"}</p>
                     </Link>
                   </div>
                 </div>
-                {premiumState === "free" ? (
+                {premiumState === "free" && latestPaymentState !== "pending" ? (
                   <div className="rounded-xl border border-amber-300/40 bg-gradient-to-r from-amber-400/14 via-cyan-400/12 to-emerald-400/12 px-4 py-3 text-center shadow-md shadow-black/20">
                     <p className="text-xs font-bold text-amber-100">
-                      🔓 সব ১০০+ লেভেল ও ২০০০+ শব্দ আনলক করতে প্রিমিয়াম নিন
+                      ⚡ সব ১০০+ লেভেল ও ২০০০+ শব্দ — পেমেন্টেই ইনস্ট্যান্ট আনলক
                     </p>
                     <Link
                       href="/payment"
@@ -758,11 +772,11 @@ export default function DashboardPage() {
             </div>
           </header>
 
-          <div className={`mt-5 grid gap-3 ${weakWordsCount > 0 ? "lg:grid-cols-2" : "grid-cols-1"}`}>
+          <div className={`mt-5 grid min-w-0 gap-3 ${weakWordsCount > 0 ? "lg:grid-cols-2" : "grid-cols-1"}`}>
             {weakWordsCount > 0 ? (
               <Link
                 href="/review"
-                className="flex flex-col gap-3 rounded-2xl border border-rose-300/35 bg-gradient-to-r from-rose-500/14 via-amber-400/10 to-slate-900/80 p-4 shadow-lg shadow-black/20 transition hover:border-rose-200/60 sm:flex-row sm:items-center sm:justify-between sm:px-5"
+                className="flex min-w-0 flex-col gap-3 rounded-2xl border border-rose-300/35 bg-gradient-to-r from-rose-500/14 via-amber-400/10 to-slate-900/80 p-3.5 shadow-lg shadow-black/20 transition hover:border-rose-200/60 sm:flex-row sm:items-center sm:justify-between sm:p-5"
               >
                 <div className="min-w-0">
                   <p className="text-[11px] font-bold uppercase tracking-wider text-rose-300">
@@ -783,7 +797,7 @@ export default function DashboardPage() {
 
             <Link
               href="/saved"
-              className="flex flex-col gap-3 rounded-2xl border border-amber-300/35 bg-gradient-to-r from-amber-400/14 via-cyan-400/8 to-slate-900/80 p-4 shadow-lg shadow-black/20 transition hover:border-amber-200/65 sm:flex-row sm:items-center sm:justify-between sm:px-5"
+              className="flex min-w-0 flex-col gap-3 rounded-2xl border border-amber-300/35 bg-gradient-to-r from-amber-400/14 via-cyan-400/8 to-slate-900/80 p-3.5 shadow-lg shadow-black/20 transition hover:border-amber-200/65 sm:flex-row sm:items-center sm:justify-between sm:p-5"
             >
               <div className="min-w-0">
                 <p className="text-[11px] font-bold uppercase tracking-wider text-amber-300">
@@ -807,17 +821,17 @@ export default function DashboardPage() {
             </Link>
           </div>
 
-          <div className="mt-6 grid grid-cols-1 gap-4 lg:grid-cols-3">
+          <div className="mt-5 grid min-w-0 grid-cols-1 gap-3.5 sm:mt-6 sm:gap-4 lg:grid-cols-3">
             <Link
               href="/core"
-              className="rounded-2xl border border-cyan-200/35 bg-gradient-to-br from-cyan-300/18 via-[#2a3546]/90 to-[#1f2a38]/95 p-5 shadow-xl shadow-black/20 transition hover:border-cyan-100 hover:from-cyan-300/24 hover:to-[#24354a] sm:p-6"
+              className="min-w-0 rounded-2xl border border-cyan-200/35 bg-gradient-to-br from-cyan-300/18 via-[#2a3546]/90 to-[#1f2a38]/95 p-4 shadow-xl shadow-black/20 transition hover:border-cyan-100 hover:from-cyan-300/24 hover:to-[#24354a] sm:p-6"
             >
-              <div className="flex items-start justify-between gap-4">
-                <div>
-                  <h2 className="text-2xl font-extrabold">IELTS, SAT, ADMISSION</h2>
-                  <p className="mt-1 text-sm text-slate-100">Beginner, Intermediate, Advanced • 800 words</p>
+              <div className="flex items-start justify-between gap-2.5 sm:gap-4">
+                <div className="min-w-0">
+                  <h2 className="break-words text-lg font-extrabold sm:text-2xl">IELTS, SAT, ADMISSION</h2>
+                  <p className="mt-1 text-xs text-slate-100 sm:text-sm">Beginner, Intermediate, Advanced • 800 words</p>
                 </div>
-                <span className="rounded-full border border-white/25 bg-white/15 px-3 py-1 text-xs font-semibold text-slate-100">
+                <span className="shrink-0 rounded-full border border-white/25 bg-white/15 px-2.5 py-1 text-[11px] font-semibold text-slate-100 sm:px-3 sm:text-xs">
                   Open
                 </span>
               </div>

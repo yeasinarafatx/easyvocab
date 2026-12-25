@@ -105,7 +105,7 @@ const CustomKeyboard: React.FC<CustomKeyboardProps> = ({
         key={key}
         type="button"
         onPointerDown={(e) => handleLetterDown(key, e)}
-        className={`relative flex h-[46px] w-full select-none items-center justify-center rounded-[7px] text-[19px] font-medium leading-none text-white shadow-[0_1px_0_rgba(0,0,0,0.55)] transition-colors duration-75 ${
+        className={`relative flex h-[40px] w-full select-none items-center justify-center rounded-[7px] text-[17px] font-semibold leading-none text-white shadow-[0_1px_0_rgba(0,0,0,0.55)] transition-colors duration-75 ${
           isPressed ? "bg-slate-400/55" : "bg-[#2a3142]"
         }`}
         aria-label={key}
@@ -126,10 +126,10 @@ const CustomKeyboard: React.FC<CustomKeyboardProps> = ({
   return (
     <div
       data-testid="custom-keyboard"
-      className="fixed bottom-0 left-0 right-0 z-50 select-none touch-none border-t border-white/10 bg-[#111625]/98 px-[4px] pt-2 pb-[calc(env(safe-area-inset-bottom)+8px)] shadow-[0_-8px_28px_rgba(0,0,0,0.45)]"
+      className="fixed bottom-0 left-0 right-0 z-50 select-none touch-none border-t border-white/10 bg-[#111625]/98 px-[4px] pt-1.5 pb-[calc(env(safe-area-inset-bottom)+6px)] shadow-[0_-8px_28px_rgba(0,0,0,0.45)]"
       onContextMenu={(e) => e.preventDefault()}
     >
-      <div className="mx-auto flex w-full max-w-[520px] flex-col gap-[8px]">
+      <div className="mx-auto flex w-full max-w-[520px] flex-col gap-[6px]">
         {/* Row 1: 10 equal-width keys (Q-P) */}
         <div className="grid grid-cols-10 gap-[5px]">
           {ROW_1.map(renderLetterKey)}
@@ -153,7 +153,7 @@ const CustomKeyboard: React.FC<CustomKeyboardProps> = ({
             onPointerLeave={handleBackspaceUp}
             onPointerCancel={handleBackspaceUp}
             aria-label="Backspace"
-            className={`flex h-[46px] w-[14%] min-w-[44px] shrink-0 select-none items-center justify-center rounded-[7px] text-lg font-bold text-slate-100 shadow-[0_1px_0_rgba(0,0,0,0.55)] transition-colors duration-75 ${
+            className={`flex h-[40px] w-[14%] min-w-[42px] shrink-0 select-none items-center justify-center rounded-[7px] text-base font-bold text-slate-100 shadow-[0_1px_0_rgba(0,0,0,0.55)] transition-colors duration-75 ${
               activeKey === "BACKSPACE" ? "bg-slate-400/50" : "bg-[#1e2433]"
             }`}
           >
@@ -166,7 +166,7 @@ const CustomKeyboard: React.FC<CustomKeyboardProps> = ({
           <button
             type="button"
             onPointerDown={handleSpaceDown}
-            className={`flex h-[43px] flex-1 select-none items-center justify-center rounded-[7px] text-xs font-semibold tracking-wider text-slate-300 shadow-[0_1px_0_rgba(0,0,0,0.55)] transition-colors duration-75 ${
+            className={`flex h-[38px] flex-1 select-none items-center justify-center rounded-[7px] text-xs font-semibold tracking-wider text-slate-300 shadow-[0_1px_0_rgba(0,0,0,0.55)] transition-colors duration-75 ${
               activeKey === "SPACE" ? "bg-slate-400/50" : "bg-[#2a3142]"
             }`}
           >
@@ -175,7 +175,7 @@ const CustomKeyboard: React.FC<CustomKeyboardProps> = ({
           <button
             type="button"
             onPointerDown={handleEnterDown}
-            className="flex h-[43px] w-[32%] min-w-[104px] select-none items-center justify-center rounded-[7px] bg-gradient-to-r from-cyan-400 to-emerald-400 text-sm font-extrabold text-[#0b1220] shadow-[0_1px_0_rgba(0,0,0,0.45)] active:brightness-95"
+            className="flex h-[38px] w-[32%] min-w-[100px] select-none items-center justify-center rounded-[7px] bg-gradient-to-r from-cyan-400 to-emerald-400 text-xs font-extrabold text-[#0b1220] shadow-[0_1px_0_rgba(0,0,0,0.45)] active:brightness-95 sm:text-sm"
           >
             Next ↵
           </button>

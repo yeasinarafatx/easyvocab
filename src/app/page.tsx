@@ -263,7 +263,7 @@ export default function Home() {
                   🔥 Early Bird Offer
                 </span>
                 <span className="rounded-full border border-emerald-300/35 bg-emerald-400/12 px-2.5 py-1 text-[11px] font-bold text-emerald-100 sm:text-xs">
-                  Lifetime Access
+                  ⚡ Instant · Lifetime Access
                 </span>
               </div>
 
@@ -293,6 +293,12 @@ export default function Home() {
                 <li className="flex items-start gap-2">
                   <span className="font-extrabold text-emerald-300">✓</span>
                   <span>এককালীন পেমেন্ট · আজীবন অ্যাক্সেস</span>
+                </li>
+                <li className="flex items-start gap-2">
+                  <span className="font-extrabold text-cyan-300">⚡</span>
+                  <span>
+                    bKash / Nagad পেমেন্টেই <strong className="font-extrabold text-cyan-200">সাথে সাথে Instant Access</strong>
+                  </span>
                 </li>
               </ul>
 

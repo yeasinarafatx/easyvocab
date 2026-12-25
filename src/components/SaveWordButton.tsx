@@ -12,12 +12,14 @@ import { playSound } from "@/lib/sounds";
 interface SaveWordButtonProps {
   wordData: SaveWordInput;
   compact?: boolean;
+  mini?: boolean;
   className?: string;
 }
 
 export default function SaveWordButton({
   wordData,
   compact = false,
+  mini = false,
   className = "",
 }: SaveWordButtonProps) {
   const [saved, setSaved] = useState(false);
@@ -40,6 +42,25 @@ export default function SaveWordButton({
     setSaved(nextSaved);
     playSound(nextSaved ? "next" : "prev");
   };
+
+  if (mini) {
+    return (
+      <button
+        type="button"
+        onClick={handleToggle}
+        aria-label={saved ? "পছন্দের লিস্ট থেকে সরান" : "পছন্দের লিস্টে সেভ করুন"}
+        title={saved ? "সেভ করা আছে" : "পছন্দের শব্দে সেভ করুন"}
+        className={`inline-flex h-7 items-center justify-center gap-1 rounded-lg border px-2 text-[11px] font-bold transition-all duration-150 active:scale-95 cursor-pointer touch-feedback sm:h-9 sm:px-3 sm:text-xs ${
+          saved
+            ? "border-amber-300/60 bg-amber-400/20 text-amber-200"
+            : "border-white/20 bg-white/10 text-slate-200 hover:border-amber-300/45 hover:bg-amber-400/12"
+        } ${className}`}
+      >
+        <span className="text-xs leading-none sm:text-sm">{saved ? "★" : "☆"}</span>
+        <span>{saved ? "সেভড" : "সেভ"}</span>
+      </button>
+    );
+  }
 
   if (compact) {
     return (
