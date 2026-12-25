@@ -83,6 +83,11 @@ export default function LoginPage() {
       if (signInError) throw signInError;
 
       if (data?.user) {
+        try {
+          window.sessionStorage.removeItem("vocabspeak_upgrade_popup_seen_v1");
+        } catch {
+          // ignore
+        }
         let targetPath = redirectPath;
         if (targetPath === "/payment") {
           const { data: profile } = await supabase

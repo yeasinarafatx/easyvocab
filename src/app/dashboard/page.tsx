@@ -5,6 +5,7 @@ import { useEffect, useMemo, useState } from "react";
 import { useRouter } from "next/navigation";
 import AvatarOnboardingModal from "@/components/AvatarOnboardingModal";
 import InstallAppBanner from "@/components/InstallAppBanner";
+import PremiumUpgradeModal from "@/components/PremiumUpgradeModal";
 import StreakModal from "@/components/StreakModal";
 import { isStandaloneApp } from "@/lib/pwaInstall";
 import {
@@ -74,6 +75,7 @@ export default function DashboardPage() {
   const [streakModalOpen, setStreakModalOpen] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
   const [installBannerOpen, setInstallBannerOpen] = useState(false);
+  const [upgradeModalOpen, setUpgradeModalOpen] = useState(false);
 
   const refreshStatus = async (userId: string) => {
     try {
@@ -196,6 +198,26 @@ export default function DashboardPage() {
       authListener.subscription.unsubscribe();
     };
   }, [router]);
+
+  useEffect(() => {
+    if (!authChecked) return;
+    if (premiumState !== "free" || latestPaymentState === "pending" || onboardingOpen) {
+      setUpgradeModalOpen(false);
+      return;
+    }
+
+    const storageKey = "vocabspeak_upgrade_popup_seen_v1";
+    const alreadySeen =
+      typeof window !== "undefined" && window.sessionStorage.getItem(storageKey) === "1";
+
+    if (alreadySeen) return;
+
+    const timer = window.setTimeout(() => {
+      setUpgradeModalOpen(true);
+    }, 650);
+
+    return () => window.clearTimeout(timer);
+  }, [authChecked, premiumState, latestPaymentState, onboardingOpen]);
 
   useEffect(() => {
     if (!authChecked) return;
@@ -505,6 +527,14 @@ export default function DashboardPage() {
                           >
                             <span>🧾</span>
                             <span>Admin Review</span>
+                          </Link>
+                          <Link
+                            href="/admin/users"
+                            onClick={() => setMenuOpen(false)}
+                            className="flex items-center gap-2.5 rounded-xl px-3 py-2 text-sm font-semibold text-rose-100 transition hover:bg-rose-400/15"
+                          >
+                            <span>👥</span>
+                            <span>Users &amp; Access</span>
                           </Link>
                           <Link
                             href="/admin/referrals"
@@ -940,6 +970,18 @@ export default function DashboardPage() {
         placement="dashboard"
         forceOpen={installBannerOpen}
         onForceClose={() => setInstallBannerOpen(false)}
+      />
+
+      <PremiumUpgradeModal
+        open={upgradeModalOpen}
+        onClose={() => {
+          setUpgradeModalOpen(false);
+          try {
+            window.sessionStorage.setItem("vocabspeak_upgrade_popup_seen_v1", "1");
+          } catch {
+            // ignore
+          }
+        }}
       />
     </div>
   );
