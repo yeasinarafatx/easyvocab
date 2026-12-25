@@ -23,24 +23,27 @@ export default function ResetPasswordPage() {
     let mounted = true;
 
     const initializeRecovery = async () => {
+      const code = searchParams.get("code");
       let token_hash = searchParams.get("token_hash");
       const type = searchParams.get("type");
 
-      // Fallback: some email clients strip query params — check both `token` and URL hash
-      if (!token_hash) token_hash = searchParams.get("token");
-      if (!token_hash) {
+      // 1. PKCE flow (?code=...)
+      if (code) {
         try {
-          const hash = window.location.hash?.replace(/^#/, "");
-          if (hash) {
-            // allow formats like token_hash=... or just the token
-            const params = new URLSearchParams(hash);
-            token_hash = params.get("token_hash") || params.get("token") || decodeURIComponent(hash || "");
+          const { error: exchangeError } = await supabase.auth.exchangeCodeForSession(code);
+          if (!mounted) return;
+          if (!exchangeError) {
+            setIsRecoveryReady(true);
+            setError("");
+            return;
           }
-        } catch (e) {
-          // ignore — we'll handle verify failure below
+        } catch {
+          // fall through to other verification methods
         }
       }
 
+      // 2. Token-hash flow (?token_hash=...&type=recovery)
+      if (!token_hash) token_hash = searchParams.get("token");
       if (token_hash && type === "recovery") {
         try {
           const decoded = decodeURIComponent(token_hash);
@@ -56,9 +59,33 @@ export default function ResetPasswordPage() {
             setError("");
             return;
           }
-        } catch (err) {
+        } catch {
           // verification attempt failed — fall through to session check
         }
+      }
+
+      // 3. Implicit hash flow (#access_token=...&refresh_token=...&type=recovery)
+      try {
+        const hash = window.location.hash?.replace(/^#/, "");
+        if (hash && hash.includes("access_token=")) {
+          const params = new URLSearchParams(hash);
+          const access_token = params.get("access_token");
+          const refresh_token = params.get("refresh_token");
+          if (access_token && refresh_token) {
+            const { error: sessionErr } = await supabase.auth.setSession({
+              access_token,
+              refresh_token,
+            });
+            if (!mounted) return;
+            if (!sessionErr) {
+              setIsRecoveryReady(true);
+              setError("");
+              return;
+            }
+          }
+        }
+      } catch {
+        // ignore hash parse errors
       }
 
       const { data } = await supabase.auth.getSession();

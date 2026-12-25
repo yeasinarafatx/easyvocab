@@ -20,12 +20,12 @@ export default function ForgotPasswordPage() {
 
     try {
       const { error: resetError } = await supabase.auth.resetPasswordForEmail(email, {
-        redirectTo: absoluteUrl("/auth/callback"),
+        redirectTo: absoluteUrl("/reset-password"),
       });
 
       if (resetError) throw resetError;
 
-      setMessage("✓ Reset link পাঠানো হয়েছে। আপনার ইমেইল চেক করুন (spam folder ও দেখুন)।");
+      setMessage("✓ Reset link পাঠানো হয়েছে। আপনার ইমেইলের Inbox চেক করুন।");
       setEmail("");
     } catch (err: unknown) {
       setError(getFriendlyAuthError(err));
