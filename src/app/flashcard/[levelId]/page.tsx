@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useParams, useRouter, useSearchParams } from "next/navigation";
-import { useEffect, useMemo, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import PremiumLockedNotice from "@/components/PremiumLockedNotice";
 import { fetchPremiumSnapshot, getCachedPremiumSnapshotSync, requiresPremium } from "@/lib/premium";
 import { useWordData } from "@/lib/useWordData";
@@ -40,9 +40,12 @@ export default function FlashcardLevelPage() {
 
   const [currentIndex, setCurrentIndex] = useState(0);
   const [isFlipped, setIsFlipped] = useState(false);
+  const [slideDirection, setSlideDirection] = useState<"none" | "next" | "prev">("none");
   const [markedWeakIdx, setMarkedWeakIdx] = useState<number | null>(null);
   const [cardMode, setCardMode] = useState<CardMode>("english-to-bangla");
   const [selectedVoiceURI, setSelectedVoiceURI] = useState<string | null>(null);
+  const touchStartRef = useRef<{ x: number; y: number } | null>(null);
+  const didSwipeRef = useRef(false);
   const needsPremium = requiresPremium(levelNumber, isDemoLevel);
   const initialPremium = needsPremium ? getCachedPremiumSnapshotSync() : null;
   const [accessReady, setAccessReady] = useState(() => !needsPremium || Boolean(initialPremium));
@@ -193,6 +196,54 @@ export default function FlashcardLevelPage() {
     });
   };
 
+  const handleFlip = useCallback(() => {
+    playSound("flip");
+    if (!isDemoLevel) trackModuleActivity("flashcard");
+    setIsFlipped((prev) => !prev);
+  }, [isDemoLevel]);
+
+  const handleGoPrev = useCallback(() => {
+    if (currentIndex <= 0) return;
+    playSound("prev");
+    setSlideDirection("prev");
+    setIsFlipped(false);
+    setMarkedWeakIdx(null);
+    setCurrentIndex((prev) => Math.max(prev - 1, 0));
+  }, [currentIndex]);
+
+  const handleGoNext = useCallback(() => {
+    if (currentIndex >= totalWords - 1) return;
+    playSound("next");
+    setSlideDirection("next");
+    setIsFlipped(false);
+    setMarkedWeakIdx(null);
+    setCurrentIndex((prev) => Math.min(prev + 1, totalWords));
+  }, [currentIndex, totalWords]);
+
+  // Laptop keyboard shortcuts (Quizlet / Anki style): Space flips, Left/Right navigates
+  useEffect(() => {
+    if (typeof window === "undefined" || isCompleted || !activeWord) return;
+
+    const onKeyDown = (event: KeyboardEvent) => {
+      const target = event.target as HTMLElement | null;
+      if (target && (target.tagName === "INPUT" || target.tagName === "TEXTAREA")) return;
+
+      if (event.code === "Space") {
+        event.preventDefault();
+        handleFlip();
+      } else if (event.key === "ArrowRight") {
+        event.preventDefault();
+        handleGoNext();
+      } else if (event.key === "ArrowLeft") {
+        event.preventDefault();
+        handleGoPrev();
+      }
+    };
+
+    window.addEventListener("keydown", onKeyDown);
+    return () => window.removeEventListener("keydown", onKeyDown);
+  }, [isCompleted, activeWord, handleFlip, handleGoNext, handleGoPrev]);
+
   if (isLoading) {
     return (
       <div className="relative min-h-screen overflow-hidden bg-[#0f0f1a] text-slate-100">
@@ -287,12 +338,12 @@ export default function FlashcardLevelPage() {
       : "mt-2 break-words text-2xl font-extrabold leading-tight text-emerald-200 sm:mt-4 sm:text-4xl";
 
   return (
-    <div className="relative min-h-screen overflow-hidden bg-[#0f0f1a] text-slate-100">
+    <div className="relative min-h-[100dvh] overflow-hidden bg-[#0f0f1a] text-slate-100">
       <div className="pointer-events-none absolute -left-20 top-8 h-72 w-72 rounded-full bg-cyan-400/20 blur-3xl" />
       <div className="pointer-events-none absolute -right-24 bottom-0 h-80 w-80 rounded-full bg-emerald-300/15 blur-3xl" />
 
-      <main className="relative z-10 mx-auto w-full max-w-4xl px-2.5 py-2.5 sm:px-6 sm:py-6 lg:px-8">
-        <section className="rounded-2xl border border-cyan-200/20 bg-gradient-to-br from-slate-900/85 via-slate-900/75 to-[#122531]/75 p-3 shadow-2xl shadow-black/35 backdrop-blur-xl sm:rounded-3xl sm:p-6">
+      <main className="relative z-10 mx-auto flex min-h-[100dvh] w-full max-w-3xl flex-col justify-center px-3 py-4 sm:px-6 sm:py-8">
+        <section className="w-full rounded-2xl border border-cyan-200/20 bg-gradient-to-br from-slate-900/85 via-slate-900/75 to-[#122531]/75 p-3.5 shadow-2xl shadow-black/35 backdrop-blur-xl sm:rounded-3xl sm:p-6">
           {/* Compact Single-Row Top Bar */}
           <div className="flex items-center gap-2.5 sm:gap-4">
             <Link
@@ -322,6 +373,7 @@ export default function FlashcardLevelPage() {
               <button
                 type="button"
                 onClick={() => {
+                  setSlideDirection("none");
                   setCardMode("english-to-bangla");
                   setIsFlipped(false);
                 }}
@@ -336,6 +388,7 @@ export default function FlashcardLevelPage() {
               <button
                 type="button"
                 onClick={() => {
+                  setSlideDirection("none");
                   setCardMode("bangla-to-english");
                   setIsFlipped(false);
                 }}
@@ -353,7 +406,7 @@ export default function FlashcardLevelPage() {
               <button
                 type="button"
                 onClick={speakWord}
-                className="inline-flex h-9 items-center gap-1 rounded-xl border border-white/20 bg-white/12 px-2.5 text-xs font-bold text-white transition hover:bg-white/20 active:scale-95 cursor-pointer sm:h-10 sm:px-3 sm:text-sm touch-feedback"
+                className="inline-flex h-9 items-center gap-1 rounded-xl border border-white/20 bg-white/12 px-2.5 text-xs font-bold text-white transition-colors hover:bg-white/20 cursor-pointer sm:h-10 sm:px-3 sm:text-sm"
                 aria-label="Play English pronunciation"
               >
                 <img src="/icons/premium/megaphone-front-premium.svg" alt="English" className="h-4 w-4" />
@@ -362,7 +415,7 @@ export default function FlashcardLevelPage() {
               <button
                 type="button"
                 onClick={speakBangla}
-                className="inline-flex h-9 items-center gap-1 rounded-xl border border-emerald-300/35 bg-emerald-400/15 px-2.5 text-xs font-bold text-emerald-200 transition hover:bg-emerald-400/25 active:scale-95 cursor-pointer sm:h-10 sm:px-3 sm:text-sm touch-feedback"
+                className="inline-flex h-9 items-center gap-1 rounded-xl border border-emerald-300/35 bg-emerald-400/15 px-2.5 text-xs font-bold text-emerald-200 transition-colors hover:bg-emerald-400/25 cursor-pointer sm:h-10 sm:px-3 sm:text-sm"
                 aria-label="Play Bangla meaning"
               >
                 <img src="/icons/premium/megaphone-front-premium.svg" alt="Bangla" className="h-4 w-4" />
@@ -389,46 +442,84 @@ export default function FlashcardLevelPage() {
             </div>
           </div>
 
-          {/* Crisp, Compact 3D Flip Card */}
-          <div
-            className="mt-3.5 cursor-pointer select-none [perspective:1200px] sm:mt-5"
-            onClick={() => {
-              playSound("flip");
-              if (!isDemoLevel) trackModuleActivity("flashcard");
-              setIsFlipped((prev) => !prev);
-            }}
-          >
+          {/* World-Class Silky 3D Flip Deck (Quizlet/Anki Feel — Visible Stacked Deck Rising Forward) */}
+          <div className="relative mt-4 pb-6 sm:mt-5 sm:pb-7">
+            {/* 3rd card in deck (visible when 2+ cards remain) */}
+            {currentIndex < totalWords - 2 ? (
+              <div
+                aria-hidden="true"
+                className="pointer-events-none absolute inset-x-7 bottom-0 h-14 rounded-b-2xl border border-cyan-300/22 bg-gradient-to-b from-[#132536]/80 to-[#0e1c2b]/90 shadow-lg shadow-black/30 transition-all duration-300 sm:inset-x-12 sm:rounded-b-3xl"
+              />
+            ) : null}
+
+            {/* 2nd card in deck (next card peeking underneath — rises to front on Next!) */}
+            {currentIndex < totalWords - 1 ? (
+              <div
+                aria-hidden="true"
+                className="pointer-events-none absolute inset-x-3.5 bottom-3 h-16 rounded-b-2xl border border-cyan-300/32 bg-gradient-to-b from-[#183044]/95 to-[#122536]/95 shadow-xl shadow-black/35 transition-all duration-300 sm:inset-x-6 sm:bottom-3.5 sm:rounded-b-3xl"
+              />
+            ) : null}
+
             <div
-              className="relative grid w-full transition-transform duration-300 ease-out"
-              style={{
-                transformStyle: "preserve-3d",
-                transform: isFlipped ? "rotateY(180deg)" : "rotateY(0deg)",
+              key={`${levelId}-${currentIndex}-${cardMode}`}
+              className={`fc-scene relative z-10 cursor-pointer select-none ${
+                slideDirection === "next"
+                  ? "fc-slide-next"
+                  : slideDirection === "prev"
+                    ? "fc-slide-prev"
+                    : ""
+              }`}
+              onTouchStart={(e) => {
+                const t = e.touches[0];
+                if (!t) return;
+                touchStartRef.current = { x: t.clientX, y: t.clientY };
+                didSwipeRef.current = false;
+              }}
+              onTouchEnd={(e) => {
+                const start = touchStartRef.current;
+                const t = e.changedTouches[0];
+                touchStartRef.current = null;
+                if (!start || !t) return;
+                const dx = t.clientX - start.x;
+                const dy = t.clientY - start.y;
+                if (Math.abs(dx) > 56 && Math.abs(dx) > Math.abs(dy) * 1.5) {
+                  didSwipeRef.current = true;
+                  if (dx < 0) handleGoNext();
+                  else handleGoPrev();
+                }
+              }}
+              onClick={() => {
+                if (didSwipeRef.current) {
+                  didSwipeRef.current = false;
+                  return;
+                }
+                handleFlip();
               }}
             >
-              {/* FRONT FACE */}
-              <div
-                className="col-start-1 row-start-1 flex min-h-[210px] w-full flex-col items-center justify-center rounded-2xl border border-cyan-300/30 bg-gradient-to-br from-cyan-400/18 via-[#1d3444]/95 to-emerald-400/15 p-4 text-center shadow-xl shadow-black/25 sm:min-h-[270px] sm:rounded-3xl sm:p-7"
-                style={{ backfaceVisibility: "hidden", WebkitBackfaceVisibility: "hidden" }}
-              >
-                <p className="text-[10px] font-extrabold uppercase tracking-[0.22em] text-cyan-200 sm:text-xs">
-                  {frontLabel}
-                </p>
-                <h1 className={frontValueClass}>{frontValue}</h1>
-                <p className="mt-4 inline-flex items-center gap-1.5 rounded-full border border-white/15 bg-white/[0.06] px-3 py-1 text-[11px] font-semibold text-slate-200 sm:text-xs">
-                  <span>🔄</span>
-                  <span>ট্যাপ করে ফ্লিপ করুন</span>
-                </p>
-              </div>
+              <div className={`fc-card relative grid w-full ${isFlipped ? "fc-card-flipped" : ""}`}>
+                {/* FRONT FACE */}
+                <div
+                  className={`fc-face col-start-1 row-start-1 flex min-h-[225px] w-full flex-col items-center justify-center rounded-2xl border border-cyan-300/30 bg-gradient-to-br from-[#193042] via-[#142333] to-[#132b34] p-4 text-center shadow-2xl shadow-black/40 sm:min-h-[285px] sm:rounded-3xl sm:p-8 ${
+                    isFlipped ? "pointer-events-none" : ""
+                  }`}
+                >
+                  <p className="text-[10px] font-extrabold uppercase tracking-[0.22em] text-cyan-200/90 sm:text-xs">
+                    {frontLabel}
+                  </p>
+                  <h1 className={frontValueClass}>{frontValue}</h1>
+                  <p className="mt-5 inline-flex items-center gap-1.5 rounded-full border border-white/15 bg-white/[0.06] px-3 py-1 text-[11px] font-semibold text-slate-200 sm:text-xs">
+                    <span>🔄</span>
+                    <span>ট্যাপ করে ফ্লিপ করুন</span>
+                    <span className="hidden text-slate-400 sm:inline">· Space</span>
+                  </p>
+                </div>
 
-              {/* BACK FACE */}
-              <div
-                className="col-start-1 row-start-1 flex min-h-[210px] w-full flex-col items-center justify-center rounded-2xl border border-emerald-300/40 bg-gradient-to-br from-emerald-400/20 via-[#1f4247]/95 to-cyan-400/18 p-4 text-center shadow-xl shadow-black/25 sm:min-h-[270px] sm:rounded-3xl sm:p-7"
-                style={{
-                  backfaceVisibility: "hidden",
-                  WebkitBackfaceVisibility: "hidden",
-                  transform: "rotateY(180deg)",
-                }}
-              >
+                {/* BACK FACE */}
+                <div
+                  className={`fc-face-back col-start-1 row-start-1 flex min-h-[225px] w-full flex-col items-center justify-center rounded-2xl border border-emerald-300/40 bg-gradient-to-br from-[#16383d] via-[#152d38] to-[#13323a] p-4 text-center shadow-2xl shadow-black/40 sm:min-h-[285px] sm:rounded-3xl sm:p-8 ${
+                    !isFlipped ? "pointer-events-none" : ""
+                  }`}
+                >
                 <p className="text-[10px] font-extrabold uppercase tracking-[0.22em] text-emerald-200 sm:text-xs">
                   {backLabel}
                 </p>
@@ -520,20 +611,16 @@ export default function FlashcardLevelPage() {
                   </div>
                 ) : null}
               </div>
+              </div>
             </div>
           </div>
 
-          <div className="mt-6 grid grid-cols-2 gap-3 sm:gap-4">
+          <div className="mt-5 grid grid-cols-2 gap-3 sm:mt-6 sm:gap-4">
             <button
               type="button"
               disabled={currentIndex === 0}
-              onClick={() => {
-                playSound("prev");
-                setCurrentIndex((prev) => Math.max(prev - 1, 0));
-                setIsFlipped(false);
-                setMarkedWeakIdx(null);
-              }}
-              className="flex cursor-pointer items-center justify-center gap-2 rounded-2xl border border-white/20 bg-white/[0.08] px-4 py-3.5 text-sm font-extrabold text-slate-100 shadow-md shadow-black/20 transition hover:border-cyan-200/40 hover:bg-white/[0.14] active:scale-[0.98] disabled:cursor-not-allowed disabled:opacity-35 sm:text-base"
+              onClick={handleGoPrev}
+              className="flex cursor-pointer items-center justify-center gap-2 rounded-2xl border border-white/20 bg-white/[0.08] px-4 py-3.5 text-sm font-extrabold text-slate-100 shadow-md shadow-black/20 transition-colors hover:border-cyan-200/40 hover:bg-white/[0.14] disabled:cursor-not-allowed disabled:opacity-35 sm:text-base"
             >
               <span>←</span>
               <span>Previous</span>
@@ -542,13 +629,8 @@ export default function FlashcardLevelPage() {
             <button
               type="button"
               disabled={currentIndex >= totalWords - 1}
-              onClick={() => {
-                playSound("next");
-                setCurrentIndex((prev) => Math.min(prev + 1, totalWords));
-                setIsFlipped(false);
-                setMarkedWeakIdx(null);
-              }}
-              className="flex cursor-pointer items-center justify-center gap-2 rounded-2xl bg-gradient-to-r from-cyan-300 to-emerald-300 px-4 py-3.5 text-sm font-extrabold text-[#0f0f1a] shadow-lg shadow-cyan-500/20 transition hover:brightness-110 active:scale-[0.98] disabled:cursor-not-allowed disabled:opacity-35 sm:text-base"
+              onClick={handleGoNext}
+              className="flex cursor-pointer items-center justify-center gap-2 rounded-2xl bg-gradient-to-r from-cyan-300 to-emerald-300 px-4 py-3.5 text-sm font-extrabold text-[#0f0f1a] shadow-lg shadow-cyan-500/20 transition hover:brightness-110 disabled:cursor-not-allowed disabled:opacity-35 sm:text-base"
             >
               <span>Next</span>
               <span>→</span>

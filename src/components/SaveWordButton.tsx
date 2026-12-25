@@ -47,10 +47,11 @@ export default function SaveWordButton({
     return (
       <button
         type="button"
+        onMouseDown={(e) => e.preventDefault()}
         onClick={handleToggle}
         aria-label={saved ? "পছন্দের লিস্ট থেকে সরান" : "পছন্দের লিস্টে সেভ করুন"}
         title={saved ? "সেভ করা আছে" : "পছন্দের শব্দে সেভ করুন"}
-        className={`inline-flex h-7 items-center justify-center gap-1 rounded-lg border px-2 text-[11px] font-bold transition-all duration-150 active:scale-95 cursor-pointer touch-feedback sm:h-9 sm:px-3 sm:text-xs ${
+        className={`inline-flex h-7 min-w-[68px] items-center justify-center gap-1 rounded-lg border px-2 text-[11px] font-bold transition-colors duration-150 cursor-pointer sm:h-9 sm:min-w-[82px] sm:px-3 sm:text-xs ${
           saved
             ? "border-amber-300/60 bg-amber-400/20 text-amber-200"
             : "border-white/20 bg-white/10 text-slate-200 hover:border-amber-300/45 hover:bg-amber-400/12"
@@ -66,10 +67,11 @@ export default function SaveWordButton({
     return (
       <button
         type="button"
+        onMouseDown={(e) => e.preventDefault()}
         onClick={handleToggle}
         aria-label={saved ? "পছন্দের লিস্ট থেকে সরান" : "পছন্দের লিস্টে সেভ করুন"}
         title={saved ? "সেভ করা আছে (সরাতে ট্যাপ করুন)" : "পছন্দের শব্দে সেভ করুন"}
-        className={`inline-flex h-9 items-center justify-center gap-1 rounded-xl border px-2.5 text-xs font-bold transition-all duration-200 active:scale-95 cursor-pointer touch-feedback sm:h-10 sm:px-3 sm:text-sm ${
+        className={`inline-flex h-9 min-w-[78px] items-center justify-center gap-1 rounded-xl border px-2.5 text-xs font-bold transition-colors duration-150 cursor-pointer sm:h-10 sm:min-w-[92px] sm:px-3 sm:text-sm ${
           saved
             ? "border-amber-300/60 bg-amber-400/20 text-amber-200 shadow-[0_0_12px_rgba(251,191,36,0.2)]"
             : "border-white/20 bg-white/10 text-slate-200 hover:border-amber-300/45 hover:bg-amber-400/12 hover:text-amber-100"

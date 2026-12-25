@@ -172,9 +172,9 @@ export default function LearnLevelPage() {
       rate: speechRate,
       voiceURI: selectedVoiceURI,
     });
-    // Immediately refocus to prevent keyboard dismissal
-    if (inputRef.current) {
-      inputRef.current.focus();
+    // Keep input focused without scrolling or causing layout jump
+    if (inputRef.current && !isTouchDevice) {
+      inputRef.current.focus({ preventScroll: true });
     }
   };
 
@@ -203,8 +203,8 @@ export default function LearnLevelPage() {
       if (matchedVoice) utterance.voice = matchedVoice;
     }
     window.speechSynthesis.speak(utterance);
-    if (inputRef.current) {
-      inputRef.current.focus();
+    if (inputRef.current && !isTouchDevice) {
+      inputRef.current.focus({ preventScroll: true });
     }
   };
 
@@ -217,8 +217,8 @@ export default function LearnLevelPage() {
       index: currentIndex % Math.max(words.length, 1),
       text: activeWord.bangla,
     });
-    if (inputRef.current) {
-      inputRef.current.focus();
+    if (inputRef.current && !isTouchDevice) {
+      inputRef.current.focus({ preventScroll: true });
     }
   };
 
@@ -439,29 +439,32 @@ export default function LearnLevelPage() {
     if (!iv) return;
 
     const onFocus = () => {
-      // If visualViewport exists, adjust bottom padding so keyboard doesn't cover input
-      const vv: any = (typeof window !== "undefined" && (window as any).visualViewport) || null;
+      // Only adjust padding if an actual mobile OS virtual keyboard shrinks the visualViewport
+      const vv: VisualViewport | null =
+        (typeof window !== "undefined" && window.visualViewport) || null;
       let resizeHandler: (() => void) | null = null;
 
       if (vv && mainRef.current) {
         resizeHandler = () => {
-          const bottomPad = Math.max(0, window.innerHeight - vv.height);
-          // apply padding to the main container so content is pushed above keyboard
-          mainRef.current!.style.paddingBottom = `${bottomPad + 20}px`;
+          const keyboardHeight = Math.max(0, window.innerHeight - vv.height);
+          if (keyboardHeight > 80) {
+            mainRef.current!.style.paddingBottom = `${keyboardHeight + 20}px`;
+            try {
+              iv.scrollIntoView({ behavior: "smooth", block: "center" });
+            } catch {
+              /* ignore */
+            }
+          } else {
+            mainRef.current!.style.paddingBottom = "";
+          }
         };
         vv.addEventListener("resize", resizeHandler);
-        // initial adjust
         resizeHandler();
       }
 
-      // scroll input into view
-      setTimeout(() => {
-        try { iv.scrollIntoView({ behavior: "smooth", block: "center" }); } catch { /* ignore */ }
-      }, 50);
-
       const onBlur = () => {
         if (vv && resizeHandler && mainRef.current) {
-          vv.removeEventListener("resize", resizeHandler!);
+          vv.removeEventListener("resize", resizeHandler);
           mainRef.current.style.paddingBottom = "";
         }
       };
@@ -643,8 +646,9 @@ export default function LearnLevelPage() {
                   <div className="flex shrink-0 items-center justify-center gap-1.5">
                     <button
                       type="button"
+                      onMouseDown={(e) => e.preventDefault()}
                       onClick={speakWord}
-                      className="inline-flex h-7 items-center gap-1 rounded-lg border border-white/20 bg-white/12 px-2 text-[11px] font-bold text-white transition hover:bg-white/20 active:scale-95 cursor-pointer sm:h-9 sm:px-3 sm:text-xs touch-feedback"
+                      className="inline-flex h-7 items-center gap-1 rounded-lg border border-white/20 bg-white/12 px-2 text-[11px] font-bold text-white transition-colors hover:bg-white/20 cursor-pointer sm:h-9 sm:px-3 sm:text-xs"
                       aria-label="Play English pronunciation"
                     >
                       <img src="/icons/premium/megaphone-front-premium.svg" alt="English" className="h-3.5 w-3.5 sm:h-4 sm:w-4" />
@@ -652,8 +656,9 @@ export default function LearnLevelPage() {
                     </button>
                     <button
                       type="button"
+                      onMouseDown={(e) => e.preventDefault()}
                       onClick={speakBangla}
-                      className="inline-flex h-7 items-center gap-1 rounded-lg border border-emerald-300/35 bg-emerald-400/15 px-2 text-[11px] font-bold text-emerald-200 transition hover:bg-emerald-400/25 active:scale-95 cursor-pointer sm:h-9 sm:px-3 sm:text-xs touch-feedback"
+                      className="inline-flex h-7 items-center gap-1 rounded-lg border border-emerald-300/35 bg-emerald-400/15 px-2 text-[11px] font-bold text-emerald-200 transition-colors hover:bg-emerald-400/25 cursor-pointer sm:h-9 sm:px-3 sm:text-xs"
                       aria-label="Play Bangla meaning"
                     >
                       <img src="/icons/premium/megaphone-front-premium.svg" alt="Bangla" className="h-3.5 w-3.5 sm:h-4 sm:w-4" />
@@ -819,8 +824,9 @@ export default function LearnLevelPage() {
                           <button
                             key={syn}
                             type="button"
+                            onMouseDown={(e) => e.preventDefault()}
                             onClick={() => speakTerm(syn)}
-                            className="rounded-full border border-amber-300/45 bg-amber-400/15 px-2 py-0.5 text-[10.5px] font-bold text-amber-100 transition hover:bg-amber-400/30 active:scale-95 cursor-pointer sm:text-xs"
+                            className="rounded-full border border-amber-300/45 bg-amber-400/15 px-2 py-0.5 text-[10.5px] font-bold text-amber-100 transition-colors hover:bg-amber-400/30 cursor-pointer sm:text-xs"
                             title="উচ্চারণ শুনুন"
                           >
                             {syn}
@@ -837,8 +843,9 @@ export default function LearnLevelPage() {
                           <button
                             key={ant}
                             type="button"
+                            onMouseDown={(e) => e.preventDefault()}
                             onClick={() => speakTerm(ant)}
-                            className="rounded-full border border-rose-400/50 bg-rose-500/18 px-2 py-0.5 text-[10.5px] font-bold text-rose-100 transition hover:bg-rose-500/35 active:scale-95 cursor-pointer sm:text-xs"
+                            className="rounded-full border border-rose-400/50 bg-rose-500/18 px-2 py-0.5 text-[10.5px] font-bold text-rose-100 transition-colors hover:bg-rose-500/35 cursor-pointer sm:text-xs"
                             title="উচ্চারণ শুনুন"
                           >
                             {ant}

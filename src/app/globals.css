@@ -62,6 +62,67 @@ textarea,
   animation: pageEnter 140ms ease-out both;
 }
 
+/* World-class smooth 3D flashcard flip & zero-spoiler deck slide */
+.fc-scene {
+  perspective: 1800px;
+  -webkit-perspective: 1800px;
+}
+
+.fc-card {
+  transform-style: preserve-3d;
+  -webkit-transform-style: preserve-3d;
+  will-change: transform;
+  transition: transform 480ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.fc-card-flipped {
+  transform: rotateY(180deg);
+}
+
+.fc-face {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  transform: translateZ(1px);
+  -webkit-transform: translateZ(1px);
+}
+
+.fc-face-back {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  transform: rotateY(180deg) translateZ(1px);
+  -webkit-transform: rotateY(180deg) translateZ(1px);
+}
+
+@keyframes fcSlideNext {
+  from {
+    opacity: 0.75;
+    transform: translate3d(0, 14px, 0) scale(0.955);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+@keyframes fcSlidePrev {
+  from {
+    opacity: 0.75;
+    transform: translate3d(0, -14px, 0) scale(1.025);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+.fc-slide-next {
+  animation: fcSlideNext 280ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.fc-slide-prev {
+  animation: fcSlidePrev 260ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
 /* Smooth infinite auto-scrolling testimonials marquee (pauses on hover/touch) */
 @keyframes testimonialMarquee {
   0% {
