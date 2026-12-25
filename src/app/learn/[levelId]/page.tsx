@@ -250,11 +250,13 @@ export default function LearnLevelPage() {
     };
   }, [isDemoLevel, isCompleted, router, backHref]);
 
-  // Auto-play English pronunciation from word #2 onwards in Practice Mode only.
-  // Never auto-plays on word #1 (currentIndex === 0) and never in Exam Mode.
+  // Auto-play English pronunciation:
+  // - Practice Mode: from word #2 onwards (never auto-plays on word #1)
+  // - Exam Mode: on EVERY word (including word #1) so users hear the hidden word clearly
   useEffect(() => {
-    if (examMode || isCompleted || currentIndex < 1 || !activeWord) return;
-    const key = `${levelId}:${currentIndex}:${activeWord.word}`;
+    if (isCompleted || !activeWord) return;
+    if (!examMode && currentIndex < 1) return;
+    const key = `${levelId}:${examMode ? "exam" : "practice"}:${currentIndex}:${activeWord.word}`;
     if (lastAutoSpokenKeyRef.current === key) return;
     lastAutoSpokenKeyRef.current = key;
 
@@ -389,6 +391,7 @@ export default function LearnLevelPage() {
   };
 
   const toggleExamMode = () => {
+    lastAutoSpokenKeyRef.current = "";
     setExamMode((prev) => !prev);
     setCurrentIndex(0);
     setTypedValue("");
