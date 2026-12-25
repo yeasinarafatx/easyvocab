@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useCallback, useEffect, useState } from "react";
 import LandingVideo from "@/components/LandingVideo";
+import AdminCountdownManager from "@/components/AdminCountdownManager";
 import AdminTestimonialsManager from "@/components/AdminTestimonialsManager";
 import {
   DEFAULT_HERO_VIDEO,
@@ -529,6 +530,8 @@ export default function AdminLandingPage() {
             )}
           </div>
         </section>
+
+        <AdminCountdownManager />
 
         <AdminTestimonialsManager />
       </div>

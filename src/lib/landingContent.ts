@@ -5,6 +5,30 @@ export interface HeroVideoConfig {
   title: string;
 }
 
+export type OfferCountdownTheme = "amber" | "rose" | "emerald";
+
+export interface OfferCountdownConfig {
+  enabled: boolean;
+  badge: string;
+  title: string;
+  subtitle: string;
+  endsAt: string;
+  ctaText: string;
+  ctaHref: string;
+  theme: OfferCountdownTheme;
+}
+
+export const DEFAULT_OFFER_COUNTDOWN: OfferCountdownConfig = {
+  enabled: false,
+  badge: "🔥 স্পেশাল অফার",
+  title: "লাইফটাইম প্রিমিয়াম মাত্র ৪৯৯ টাকায়!",
+  subtitle: "অফার শেষ হওয়ার আগেই সব ১০০+ লেভেল ও ২০০০+ শব্দ আনলক করুন।",
+  endsAt: "",
+  ctaText: "এখনই অফার নিন →",
+  ctaHref: "/payment",
+  theme: "amber",
+};
+
 export interface LandingFaqItem {
   id?: string;
   question: string;
@@ -102,18 +126,19 @@ export function extractYouTubeVideoId(input?: string | null): string | null {
 
 export async function fetchLandingContent(): Promise<{
   heroVideo: HeroVideoConfig;
+  offerCountdown: OfferCountdownConfig;
   faqs: LandingFaqItem[];
 }> {
   let heroVideo = DEFAULT_HERO_VIDEO;
+  let offerCountdown = DEFAULT_OFFER_COUNTDOWN;
   let faqs = DEFAULT_LANDING_FAQS;
 
   try {
     const [settingsRes, faqsRes] = await Promise.all([
       supabase
         .from("site_settings")
-        .select("value")
-        .eq("key", "hero_video")
-        .maybeSingle(),
+        .select("key, value")
+        .in("key", ["hero_video", "offer_countdown"]),
       supabase
         .from("landing_faqs")
         .select("id, question, answer, video_url, video_title, sort_order, visible")
@@ -121,12 +146,44 @@ export async function fetchLandingContent(): Promise<{
         .order("sort_order", { ascending: true }),
     ]);
 
-    if (!settingsRes.error && settingsRes.data?.value) {
-      const val = settingsRes.data.value as Partial<HeroVideoConfig>;
-      const videoUrl = typeof val.videoUrl === "string" && val.videoUrl.trim() ? val.videoUrl.trim() : DEFAULT_HERO_VIDEO.videoUrl;
-      const title = typeof val.title === "string" && val.title.trim() ? val.title.trim() : DEFAULT_HERO_VIDEO.title;
-      if (extractYouTubeVideoId(videoUrl)) {
-        heroVideo = { videoUrl, title };
+    if (!settingsRes.error && Array.isArray(settingsRes.data)) {
+      for (const row of settingsRes.data as Array<{ key: string; value: unknown }>) {
+        if (row.key === "hero_video" && row.value && typeof row.value === "object") {
+          const val = row.value as Partial<HeroVideoConfig>;
+          const videoUrl =
+            typeof val.videoUrl === "string" && val.videoUrl.trim()
+              ? val.videoUrl.trim()
+              : DEFAULT_HERO_VIDEO.videoUrl;
+          const title =
+            typeof val.title === "string" && val.title.trim()
+              ? val.title.trim()
+              : DEFAULT_HERO_VIDEO.title;
+          if (extractYouTubeVideoId(videoUrl)) {
+            heroVideo = { videoUrl, title };
+          }
+        } else if (row.key === "offer_countdown" && row.value && typeof row.value === "object") {
+          const val = row.value as Partial<OfferCountdownConfig>;
+          const theme: OfferCountdownTheme =
+            val.theme === "rose" || val.theme === "emerald" || val.theme === "amber"
+              ? val.theme
+              : "amber";
+          offerCountdown = {
+            enabled: Boolean(val.enabled),
+            badge: typeof val.badge === "string" ? val.badge.trim() : DEFAULT_OFFER_COUNTDOWN.badge,
+            title: typeof val.title === "string" ? val.title.trim() : DEFAULT_OFFER_COUNTDOWN.title,
+            subtitle: typeof val.subtitle === "string" ? val.subtitle.trim() : "",
+            endsAt: typeof val.endsAt === "string" ? val.endsAt.trim() : "",
+            ctaText:
+              typeof val.ctaText === "string" && val.ctaText.trim()
+                ? val.ctaText.trim()
+                : DEFAULT_OFFER_COUNTDOWN.ctaText,
+            ctaHref:
+              typeof val.ctaHref === "string" && val.ctaHref.trim()
+                ? val.ctaHref.trim()
+                : DEFAULT_OFFER_COUNTDOWN.ctaHref,
+            theme,
+          };
+        }
       }
     }
 
@@ -137,5 +194,5 @@ export async function fetchLandingContent(): Promise<{
     // Tables may not be created yet or offline — fall back cleanly to defaults.
   }
 
-  return { heroVideo, faqs };
+  return { heroVideo, offerCountdown, faqs };
 }

@@ -6,15 +6,18 @@ import type { User } from "@supabase/supabase-js";
 import { useEffect, useState } from "react";
 import LandingVideo from "@/components/LandingVideo";
 import InstallAppBanner from "@/components/InstallAppBanner";
+import OfferCountdownBanner from "@/components/OfferCountdownBanner";
 import TestimonialsMarquee from "@/components/TestimonialsMarquee";
 import TrustStrip from "@/components/TrustStrip";
 import {
   DEFAULT_HERO_VIDEO,
   DEFAULT_LANDING_FAQS,
+  DEFAULT_OFFER_COUNTDOWN,
   extractYouTubeVideoId,
   fetchLandingContent,
   type HeroVideoConfig,
   type LandingFaqItem,
+  type OfferCountdownConfig,
 } from "@/lib/landingContent";
 import { supabase } from "@/lib/supabase";
 import { trackMetaEvent } from "@/lib/metaPixel";
@@ -53,15 +56,17 @@ export default function Home() {
   const [displayName, setDisplayName] = useState("");
   const [userTier, setUserTier] = useState<"guest" | "free" | "premium">("guest");
   const [heroVideo, setHeroVideo] = useState<HeroVideoConfig>(DEFAULT_HERO_VIDEO);
+  const [offerCountdown, setOfferCountdown] = useState<OfferCountdownConfig>(DEFAULT_OFFER_COUNTDOWN);
   const [faqItems, setFaqItems] = useState<LandingFaqItem[]>(DEFAULT_LANDING_FAQS);
   const [faqInstalling, setFaqInstalling] = useState(false);
   const [faqInstallStatus, setFaqInstallStatus] = useState<"idle" | "installed" | "android-guide" | "ios-guide">("idle");
 
   useEffect(() => {
     let active = true;
-    void fetchLandingContent().then(({ heroVideo: hv, faqs }) => {
+    void fetchLandingContent().then(({ heroVideo: hv, offerCountdown: oc, faqs }) => {
       if (!active) return;
       setHeroVideo(hv);
+      setOfferCountdown(oc);
       setFaqItems(faqs);
     });
     return () => {
@@ -195,6 +200,13 @@ export default function Home() {
               style={{ maxWidth: '175px', width: 'auto', filter: 'drop-shadow(0 0 18px rgba(99, 179, 237, 0.28))' }}
             />
           </div>
+
+          {/* Admin-managed Offer / Sale Countdown Banner (only visible when enabled & active) */}
+          {offerCountdown.enabled && offerCountdown.endsAt ? (
+            <div className="mb-5 sm:mb-7">
+              <OfferCountdownBanner config={offerCountdown} userTier={userTier} />
+            </div>
+          ) : null}
 
           <div className="grid grid-cols-1 items-start gap-6 sm:gap-8 lg:grid-cols-2 lg:gap-10">
             <div className="min-w-0 lg:pr-4">
@@ -516,12 +528,12 @@ export default function Home() {
                             </p>
                             {isAppFaq ? (
                               <div className="mt-4 rounded-2xl border border-cyan-300/30 bg-slate-950/60 p-3.5 sm:p-4">
-                                <div className="flex flex-wrap items-center gap-2.5">
+                                <div className="flex flex-wrap items-center gap-2">
                                   <button
                                     type="button"
                                     onClick={() => void handleFaqInstallApp()}
                                     disabled={faqInstalling}
-                                    className="inline-flex cursor-pointer items-center gap-2 rounded-xl bg-gradient-to-r from-cyan-300 to-emerald-300 px-4 py-2.5 text-xs font-extrabold text-[#0f0f1a] shadow-md shadow-cyan-500/20 transition hover:brightness-110 active:scale-95 disabled:opacity-60 sm:text-sm"
+                                    className="inline-flex w-full cursor-pointer items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-cyan-300 to-emerald-300 px-4 py-2.5 text-xs font-extrabold text-[#0f0f1a] shadow-md shadow-cyan-500/20 transition hover:brightness-110 active:scale-95 disabled:opacity-60 sm:w-auto sm:text-sm"
                                   >
                                     <span>📲</span>
                                     <span>
@@ -540,7 +552,7 @@ export default function Home() {
                                         prev === "android-guide" ? "idle" : "android-guide"
                                       )
                                     }
-                                    className={`cursor-pointer rounded-xl border px-3 py-2 text-xs font-bold transition ${
+                                    className={`flex-1 cursor-pointer rounded-xl border px-3 py-2 text-center text-xs font-bold transition sm:flex-none ${
                                       faqInstallStatus === "android-guide"
                                         ? "border-emerald-300/60 bg-emerald-400/20 text-emerald-100"
                                         : "border-white/15 bg-white/[0.06] text-slate-200 hover:bg-white/12"
@@ -556,7 +568,7 @@ export default function Home() {
                                         prev === "ios-guide" ? "idle" : "ios-guide"
                                       )
                                     }
-                                    className={`cursor-pointer rounded-xl border px-3 py-2 text-xs font-bold transition ${
+                                    className={`flex-1 cursor-pointer rounded-xl border px-3 py-2 text-center text-xs font-bold transition sm:flex-none ${
                                       faqInstallStatus === "ios-guide"
                                         ? "border-cyan-300/60 bg-cyan-400/20 text-cyan-100"
                                         : "border-white/15 bg-white/[0.06] text-slate-200 hover:bg-white/12"
@@ -656,7 +668,7 @@ export default function Home() {
             </div>
 
             <p className="mt-5 font-semibold text-slate-100">
-              Vocab Speak <span className="ml-1.5 rounded-full border border-cyan-300/35 bg-cyan-400/15 px-2 py-0.5 text-[11px] font-bold text-cyan-200">Version 2.7</span>
+              Vocab Speak <span className="ml-1.5 rounded-full border border-cyan-300/35 bg-cyan-400/15 px-2 py-0.5 text-[11px] font-bold text-cyan-200">Version 2.8</span>
             </p>
             <p className="mt-1">© 2026 Vocab Speak. All rights reserved.</p>
 

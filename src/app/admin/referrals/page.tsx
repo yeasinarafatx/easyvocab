@@ -23,6 +23,7 @@ type ReferralCode = {
   creator_id: string;
   code: string;
   commission_rate: number;
+  discount_percent?: number;
   is_active: boolean;
   created_at: string;
   updated_at: string;
@@ -57,6 +58,8 @@ type CreatorFormState = {
   creator_name: string;
   phone_number: string;
   referral_code: string;
+  discount_percent: number;
+  commission_rate: number;
   is_active: boolean;
 };
 
@@ -64,6 +67,8 @@ const emptyForm: CreatorFormState = {
   creator_name: "",
   phone_number: "",
   referral_code: "",
+  discount_percent: 10,
+  commission_rate: 10,
   is_active: true,
 };
 
@@ -243,7 +248,7 @@ export default function AdminReferralsPage() {
           .order("created_at", { ascending: false }),
         supabase
           .from("referral_codes")
-          .select("id, creator_id, code, commission_rate, is_active, created_at, updated_at")
+          .select("id, creator_id, code, commission_rate, discount_percent, is_active, created_at, updated_at")
           .order("created_at", { ascending: false }),
         supabase
           .from("referral_sales")
@@ -301,6 +306,9 @@ export default function AdminReferralsPage() {
       return;
     }
 
+    const discountPercent = Math.min(50, Math.max(0, Number(form.discount_percent) || 0));
+    const commissionRate = Math.min(50, Math.max(0, Number(form.commission_rate) || 0));
+
     setBusyKey("creator-save");
 
     try {
@@ -316,7 +324,12 @@ export default function AdminReferralsPage() {
         if (existingCode) {
           const { error: codeError } = await supabase
             .from("referral_codes")
-            .update({ code: referralCode, is_active: form.is_active })
+            .update({
+              code: referralCode,
+              discount_percent: discountPercent,
+              commission_rate: commissionRate,
+              is_active: form.is_active,
+            })
             .eq("creator_id", editingCreatorId);
 
           if (codeError) throw codeError;
@@ -324,7 +337,8 @@ export default function AdminReferralsPage() {
           const { error: codeError } = await supabase.from("referral_codes").insert({
             creator_id: editingCreatorId,
             code: referralCode,
-            commission_rate: 10,
+            discount_percent: discountPercent,
+            commission_rate: commissionRate,
             is_active: form.is_active,
           });
 
@@ -342,7 +356,8 @@ export default function AdminReferralsPage() {
         const { error: codeError } = await supabase.from("referral_codes").insert({
           creator_id: creatorRow.id,
           code: referralCode,
-          commission_rate: 10,
+          discount_percent: discountPercent,
+          commission_rate: commissionRate,
           is_active: form.is_active,
         });
 
@@ -373,6 +388,8 @@ export default function AdminReferralsPage() {
       creator_name: creator.creator_name,
       phone_number: creator.phone_number,
       referral_code: code.code,
+      discount_percent: Number(code.discount_percent ?? 10),
+      commission_rate: Number(code.commission_rate ?? 10),
       is_active: code.is_active,
     });
   };
@@ -509,7 +526,7 @@ export default function AdminReferralsPage() {
               <div className="flex items-center justify-between gap-3 border-b border-white/10 pb-4">
                 <div>
                   <h2 className="text-xl font-extrabold">Creator Setup</h2>
-                  <p className="mt-1 text-sm text-slate-300">Creator name, phone, and referral code manage করুন। কমিশন fixed 10% থাকবে।</p>
+                  <p className="mt-1 text-sm text-slate-300">Creator-এর জন্য আলাদা Discount % এবং Commission % সেট করুন।</p>
                 </div>
                 {editingCreatorId ? (
                   <button
@@ -551,6 +568,63 @@ export default function AdminReferralsPage() {
                     className="mt-1 w-full rounded-xl border border-white/10 bg-[#111a2e] px-4 py-3 text-sm text-slate-100 outline-none placeholder:text-slate-500 focus:border-emerald-300/60"
                     placeholder="VOCAB10"
                   />
+                </div>
+
+                <div className="grid grid-cols-2 gap-3">
+                  <div>
+                    <label className="block text-xs font-bold text-amber-200 sm:text-sm">
+                      Buyer Discount (%)
+                    </label>
+                    <input
+                      type="number"
+                      min={0}
+                      max={50}
+                      step={1}
+                      value={form.discount_percent}
+                      onChange={(event) =>
+                        setForm((previous) => ({
+                          ...previous,
+                          discount_percent: Number(event.target.value),
+                        }))
+                      }
+                      className="mt-1 w-full rounded-xl border border-white/10 bg-[#111a2e] px-3.5 py-2.5 text-sm font-bold text-slate-100 outline-none focus:border-amber-300/60"
+                    />
+                    <p className="mt-1 text-[11px] text-slate-400">
+                      ইউজার দিবে:{" "}
+                      <strong className="text-emerald-300">
+                        ৳{Math.max(1, Math.round(499 * (1 - (Math.min(50, Math.max(0, Number(form.discount_percent) || 0)) / 100))))}
+                      </strong>
+                    </p>
+                  </div>
+
+                  <div>
+                    <label className="block text-xs font-bold text-cyan-200 sm:text-sm">
+                      Creator Commission (%)
+                    </label>
+                    <input
+                      type="number"
+                      min={0}
+                      max={50}
+                      step={1}
+                      value={form.commission_rate}
+                      onChange={(event) =>
+                        setForm((previous) => ({
+                          ...previous,
+                          commission_rate: Number(event.target.value),
+                        }))
+                      }
+                      className="mt-1 w-full rounded-xl border border-white/10 bg-[#111a2e] px-3.5 py-2.5 text-sm font-bold text-slate-100 outline-none focus:border-cyan-300/60"
+                    />
+                    <p className="mt-1 text-[11px] text-slate-400">
+                      প্রতি সেলে পাবে:{" "}
+                      <strong className="text-cyan-200">
+                        ৳{Math.round(
+                          Math.max(1, Math.round(499 * (1 - (Math.min(50, Math.max(0, Number(form.discount_percent) || 0)) / 100)))) *
+                            (Math.min(50, Math.max(0, Number(form.commission_rate) || 0)) / 100)
+                        )}
+                      </strong>
+                    </p>
+                  </div>
                 </div>
 
                 <label className="flex items-center gap-3 rounded-xl border border-white/10 bg-white/5 px-4 py-3 text-sm text-slate-200">
@@ -602,7 +676,17 @@ export default function AdminReferralsPage() {
                           <div>
                             <p className="text-base font-bold text-slate-100">{creator.creator_name}</p>
                             <p className="mt-1 text-sm text-slate-300">{creator.phone_number}</p>
-                            <p className="mt-1 text-xs text-slate-400">Code: <span className="font-semibold text-emerald-200">{code?.code ?? "-"}</span></p>
+                            <p className="mt-1 text-xs text-slate-400">
+                              Code: <span className="font-semibold text-emerald-200">{code?.code ?? "-"}</span>
+                              {" • "}Discount:{" "}
+                              <span className="font-semibold text-amber-200">
+                                {Number(code?.discount_percent ?? 10)}%
+                              </span>
+                              {" • "}Commission:{" "}
+                              <span className="font-semibold text-cyan-200">
+                                {Number(code?.commission_rate ?? 10)}%
+                              </span>
+                            </p>
                           </div>
                           <span className={`rounded-full border px-3 py-1 text-xs font-semibold ${code?.is_active ? "border-emerald-300/40 bg-emerald-300/15 text-emerald-100" : "border-slate-400/30 bg-slate-400/10 text-slate-300"}`}>
                             {code?.is_active ? "Active" : "Inactive"}

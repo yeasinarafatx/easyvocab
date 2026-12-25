@@ -430,7 +430,7 @@ export default function SavedWordsPage() {
             aria-modal="true"
             aria-label={activeWord.word}
             onClick={(e) => e.stopPropagation()}
-            className="max-h-[90dvh] w-full max-w-lg overflow-y-auto rounded-t-3xl border border-amber-300/30 bg-gradient-to-br from-[#121829] via-[#152235] to-[#11282d] p-5 shadow-2xl shadow-black/70 sm:rounded-3xl sm:p-6"
+            className="max-h-[90dvh] w-full max-w-lg overflow-y-auto rounded-t-3xl border border-amber-300/30 bg-gradient-to-br from-[#121829] via-[#152235] to-[#11282d] p-5 pb-[calc(env(safe-area-inset-bottom)+1.25rem)] shadow-2xl shadow-black/70 sm:rounded-3xl sm:p-6"
           >
             {/* Top Bar */}
             <div className="flex items-center justify-between gap-2">
@@ -589,7 +589,7 @@ export default function SavedWordsPage() {
             ) : null}
 
             {/* Navigation & Remove Footer */}
-            <div className="mt-5 flex items-center justify-between gap-2 border-t border-white/10 pt-4">
+            <div className="mt-5 flex flex-wrap items-center justify-between gap-2 border-t border-white/10 pt-4">
               <div className="flex items-center gap-2">
                 <button
                   type="button"
@@ -600,7 +600,7 @@ export default function SavedWordsPage() {
                       setActiveWordKey(filteredWords[activeIndex - 1].word_key);
                     }
                   }}
-                  className="rounded-xl border border-white/20 bg-white/10 px-3.5 py-2 text-xs font-bold text-slate-100 transition hover:bg-white/20 disabled:cursor-not-allowed disabled:opacity-40 cursor-pointer"
+                  className="rounded-xl border border-white/20 bg-white/10 px-3 py-2 text-xs font-bold text-slate-100 transition hover:bg-white/20 disabled:cursor-not-allowed disabled:opacity-40 cursor-pointer sm:px-3.5"
                 >
                   ← আগের
                 </button>
@@ -613,7 +613,7 @@ export default function SavedWordsPage() {
                       setActiveWordKey(filteredWords[activeIndex + 1].word_key);
                     }
                   }}
-                  className="rounded-xl border border-white/20 bg-white/10 px-3.5 py-2 text-xs font-bold text-slate-100 transition hover:bg-white/20 disabled:cursor-not-allowed disabled:opacity-40 cursor-pointer"
+                  className="rounded-xl border border-white/20 bg-white/10 px-3 py-2 text-xs font-bold text-slate-100 transition hover:bg-white/20 disabled:cursor-not-allowed disabled:opacity-40 cursor-pointer sm:px-3.5"
                 >
                   পরের →
                 </button>

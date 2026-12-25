@@ -601,8 +601,8 @@ export default function LearnLevelPage() {
           {!isCompleted ? (
             <>
               <div className="mt-5 rounded-2xl border border-cyan-200/20 bg-gradient-to-br from-cyan-300/14 to-[#3a3d49]/92 p-4 shadow-lg shadow-black/20 sm:mt-7 sm:p-6">
-                <div className="flex items-start justify-between gap-4">
-                  <div>
+                <div className="flex flex-col gap-3 sm:flex-row sm:items-start sm:justify-between sm:gap-4">
+                  <div className="min-w-0">
                     {!examMode ? (
                       <h1 className="max-w-full break-words text-3xl font-extrabold tracking-wide sm:text-5xl">{activeWord.word}</h1>
                     ) : (
