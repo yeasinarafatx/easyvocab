@@ -1,0 +1,286 @@
+[
+  {
+    "id": 1,
+    "word": "I wake up early",
+    "pos": "phrase",
+    "phonetic": "/aɪ weɪk ʌp ˈɜːrli/",
+    "bangla": "আমি ভোরে ঘুম থেকে উঠি",
+    "patternTip": "I + [মূল verb] — প্রতিদিনের নিয়মিত অভ্যাস বোঝাতে সরাসরি verb-এর সাধারণ রূপ বসান।",
+    "example": "Q: What time do you usually get up? — A: I wake up early every day.",
+    "example_bn": "প্রশ্ন: তুমি সাধারণত কয়টায় ঘুম থেকে ওঠো? — উত্তর: আমি প্রতিদিন ভোরে ঘুম থেকে উঠি।",
+    "qaPrompt": "Are you a morning person? When do you get up?",
+    "qaPromptBn": "তুমি কি ভোরে ওঠা মানুষ? কয়টায় ঘুম থেকে ওঠো?",
+    "qaSampleReplies": [
+      "I wake up early.",
+      "I wake up early every day.",
+      "Yes, I wake up early at six."
+    ],
+    "qaSampleRepliesBn": [
+      "আমি ভোরে ঘুম থেকে উঠি।",
+      "আমি প্রতিদিন ভোরে ঘুম থেকে উঠি।",
+      "হ্যাঁ, আমি সকাল ছয়টায় ঘুম থেকে উঠি।"
+    ],
+    "qaAcceptPrefixes": [
+      "i wake up early",
+      "i get up early",
+      "yes, i wake up early",
+      "yes i wake up early",
+      "wake up early"
+    ]
+  },
+  {
+    "id": 2,
+    "word": "I drink tea every morning",
+    "pos": "phrase",
+    "phonetic": "/aɪ drɪŋk tiː ˈɛvri ˈmɔːrnɪŋ/",
+    "bangla": "আমি প্রতিদিন সকালে চা খাই",
+    "patternTip": "I + [কাজ] + every morning — প্রতিদিনের রুটিন জানাতে শেষে 'every morning/day' দিন।",
+    "example": "Q: How do you start your day? — A: I drink tea every morning.",
+    "example_bn": "প্রশ্ন: তুমি দিনটা কীভাবে শুরু করো? — উত্তর: আমি প্রতিদিন সকালে চা খাই।",
+    "qaPrompt": "What is the first thing you have in the morning?",
+    "qaPromptBn": "সকালে উঠে প্রথমেই তুমি কী খাও?",
+    "qaSampleReplies": [
+      "I drink tea every morning.",
+      "I drink milk tea every morning.",
+      "I drink a cup of tea every morning."
+    ],
+    "qaSampleRepliesBn": [
+      "আমি প্রতিদিন সকালে চা খাই।",
+      "আমি প্রতিদিন সকালে দুধ চা খাই।",
+      "আমি প্রতিদিন সকালে এক কাপ চা খাই।"
+    ],
+    "qaAcceptPrefixes": [
+      "i drink tea",
+      "i drink milk tea",
+      "i drink a cup of tea",
+      "i have tea",
+      "i take tea",
+      "drink tea every morning"
+    ]
+  },
+  {
+    "id": 3,
+    "word": "I go to university",
+    "pos": "phrase",
+    "phonetic": "/aɪ ɡoʊ tə ˌjuːnɪˈvɜːrsəti/",
+    "bangla": "আমি বিশ্ববিদ্যালয়ে যাই",
+    "patternTip": "I go to + [জায়গা] — নিয়মিত স্কুল, অফিস বা বিশ্ববিদ্যালয়ে যাওয়া বোঝাতে এটি বলুন।",
+    "example": "Q: What do you do during the day? — A: I go to university.",
+    "example_bn": "প্রশ্ন: দিনের বেলায় তুমি কী করো? — উত্তর: আমি বিশ্ববিদ্যালয়ে যাই।",
+    "qaPrompt": "What is your daily routine on weekdays?",
+    "qaPromptBn": "সপ্তাহের কাজের দিনগুলোতে তোমার রুটিন কী?",
+    "qaSampleReplies": [
+      "I go to university.",
+      "I go to university every morning.",
+      "I go to university five days a week."
+    ],
+    "qaSampleRepliesBn": [
+      "আমি বিশ্ববিদ্যালয়ে যাই।",
+      "আমি প্রতিদিন সকালে বিশ্ববিদ্যালয়ে যাই।",
+      "আমি সপ্তাহে পাঁচ দিন বিশ্ববিদ্যালয়ে যাই।"
+    ],
+    "qaAcceptPrefixes": [
+      "i go to university",
+      "i go to the university",
+      "i go to college",
+      "go to university"
+    ]
+  },
+  {
+    "id": 4,
+    "word": "I study every night",
+    "pos": "phrase",
+    "phonetic": "/aɪ ˈstʌdi ˈɛvri naɪt/",
+    "bangla": "আমি প্রতি রাতে পড়াশোনা করি",
+    "patternTip": "I study + [সময়] — নিয়মিত পড়ার সময় বোঝাতে 'every night' বা 'every evening' বলুন।",
+    "example": "Q: When do you prepare your lessons? — A: I study every night.",
+    "example_bn": "প্রশ্ন: তুমি কখন পড়া তৈরি করো? — উত্তর: আমি প্রতি রাতে পড়াশোনা করি।",
+    "qaPrompt": "When do you usually study?",
+    "qaPromptBn": "তুমি সাধারণত কখন পড়াশোনা করো?",
+    "qaSampleReplies": [
+      "I study every night.",
+      "I study every night after dinner.",
+      "I study for two hours every night."
+    ],
+    "qaSampleRepliesBn": [
+      "আমি প্রতি রাতে পড়াশোনা করি।",
+      "আমি রাতের খাবারের পর প্রতি রাতে পড়াশোনা করি।",
+      "আমি প্রতি রাতে দুই ঘণ্টা পড়াশোনা করি।"
+    ],
+    "qaAcceptPrefixes": [
+      "i study every night",
+      "i study at night",
+      "i study for",
+      "study every night"
+    ]
+  },
+  {
+    "id": 5,
+    "word": "I usually take the bus",
+    "pos": "phrase",
+    "phonetic": "/aɪ ˈjuːʒuəli teɪk ðə bʌs/",
+    "bangla": "আমি সাধারণত বাসে যাই",
+    "patternTip": "I usually + [কাজ] — বেশিরভাগ সময় যা করেন তা বোঝাতে 'usually' বসান।",
+    "example": "Q: How do you go to the office? — A: I usually take the bus.",
+    "example_bn": "প্রশ্ন: তুমি অফিসে কীভাবে যাও? — উত্তর: আমি সাধারণত বাসে যাই।",
+    "qaPrompt": "How do you usually get to work or class?",
+    "qaPromptBn": "তুমি সাধারণত অফিসে বা ক্লাসে কীভাবে যাও?",
+    "qaSampleReplies": [
+      "I usually take the bus.",
+      "I usually take the bus to work.",
+      "I usually take the bus or rickshaw."
+    ],
+    "qaSampleRepliesBn": [
+      "আমি সাধারণত বাসে যাই।",
+      "আমি সাধারণত বাসে করে অফিসে যাই।",
+      "আমি সাধারণত বাসে বা রিকশায় যাই।"
+    ],
+    "qaAcceptPrefixes": [
+      "i usually take the bus",
+      "i take the bus",
+      "usually i take the bus",
+      "usually, i take the bus",
+      "take the bus"
+    ]
+  },
+  {
+    "id": 6,
+    "word": "I always check my phone",
+    "pos": "phrase",
+    "phonetic": "/aɪ ˈɔːlweɪz tʃɛk maɪ foʊn/",
+    "bangla": "আমি সবসময় আমার ফোন চেক করি",
+    "patternTip": "I always + [কাজ] — যে অভ্যাস সবসময়ই করেন তার আগে 'always' বসান।",
+    "example": "Q: What do you do right after waking up? — A: I always check my phone.",
+    "example_bn": "প্রশ্ন: ঘুম থেকে উঠেই তুমি কী করো? — উত্তর: আমি সবসময় আমার ফোন চেক করি।",
+    "qaPrompt": "What is one habit you do every single morning?",
+    "qaPromptBn": "কোন অভ্যাসটা তুমি প্রতিদিন সকালে করো?",
+    "qaSampleReplies": [
+      "I always check my phone.",
+      "I always check my phone first.",
+      "I always check my phone for messages."
+    ],
+    "qaSampleRepliesBn": [
+      "আমি সবসময় আমার ফোন চেক করি।",
+      "আমি প্রথমেই সবসময় আমার ফোন চেক করি।",
+      "মেসেজ দেখার জন্য আমি সবসময় আমার ফোন চেক করি।"
+    ],
+    "qaAcceptPrefixes": [
+      "i always check my phone",
+      "always check my phone",
+      "i check my phone"
+    ]
+  },
+  {
+    "id": 7,
+    "word": "I sometimes cook dinner",
+    "pos": "phrase",
+    "phonetic": "/aɪ ˈsʌmtaɪmz kʊk ˈdɪnər/",
+    "bangla": "আমি মাঝে মাঝে রাতের খাবার রান্না করি",
+    "patternTip": "I sometimes + [কাজ] — প্রতিদিন নয়, মাঝে মাঝে করেন বোঝাতে 'sometimes' ব্যবহার করুন।",
+    "example": "Q: Do you know how to cook? — A: Yes, I sometimes cook dinner.",
+    "example_bn": "প্রশ্ন: তুমি কি রান্না করতে জানো? — উত্তর: হ্যাঁ, আমি মাঝে মাঝে রাতের খাবার রান্না করি।",
+    "qaPrompt": "Do you cook at home?",
+    "qaPromptBn": "তুমি কি বাসায় রান্না করো?",
+    "qaSampleReplies": [
+      "I sometimes cook dinner.",
+      "Yes, I sometimes cook dinner on Fridays.",
+      "I sometimes cook dinner for my family."
+    ],
+    "qaSampleRepliesBn": [
+      "আমি মাঝে মাঝে রাতের খাবার রান্না করি।",
+      "হ্যাঁ, আমি মাঝে মাঝে শুক্রবারে রাতের খাবার রান্না করি।",
+      "আমি মাঝে মাঝে পরিবারের জন্য রাতের খাবার রান্না করি।"
+    ],
+    "qaAcceptPrefixes": [
+      "i sometimes cook",
+      "yes, i sometimes cook",
+      "yes i sometimes cook",
+      "sometimes i cook",
+      "sometimes, i cook"
+    ]
+  },
+  {
+    "id": 8,
+    "word": "I never give up",
+    "pos": "phrase",
+    "phonetic": "/aɪ ˈnɛvər ɡɪv ʌp/",
+    "bangla": "আমি কখনো হাল ছাড়ি না",
+    "patternTip": "I never + [কাজ] — কোনো কিছু কখনোই করেন না বোঝাতে 'never' বসান ('don't' লাগবে না)।",
+    "example": "Q: How did you succeed? — A: Because I never give up.",
+    "example_bn": "প্রশ্ন: তুমি কীভাবে সফল হলে? — উত্তর: কারণ আমি কখনো হাল ছাড়ি না।",
+    "qaPrompt": "What keeps you going when things get tough?",
+    "qaPromptBn": "পরিস্থিতি কঠিন হলে কোন জিনিসটা তোমাকে এগিয়ে নিয়ে যায়?",
+    "qaSampleReplies": [
+      "I never give up.",
+      "I keep trying, I never give up.",
+      "No matter what, I never give up."
+    ],
+    "qaSampleRepliesBn": [
+      "আমি কখনো হাল ছাড়ি না।",
+      "আমি চেষ্টা চালিয়ে যাই, কখনো হাল ছাড়ি না।",
+      "যা-ই হোক না কেন, আমি কখনো হাল ছাড়ি না।"
+    ],
+    "qaAcceptPrefixes": [
+      "i never give up",
+      "never give up",
+      "i keep trying, i never give up",
+      "no matter what, i never give up"
+    ]
+  },
+  {
+    "id": 9,
+    "word": "I practice English daily",
+    "pos": "phrase",
+    "phonetic": "/aɪ ˈpræktɪs ˈɪŋɡlɪʃ ˈdeɪli/",
+    "bangla": "আমি প্রতিদিন ইংরেজি চর্চা করি",
+    "patternTip": "I practice + [দক্ষতা] + daily — রোজ চর্চা করেন বোঝাতে শেষে 'daily' বা 'every day' দিন।",
+    "example": "Q: Your English is getting so good! — A: Thanks, I practice English daily.",
+    "example_bn": "প্রশ্ন: তোমার ইংরেজি অনেক ভালো হচ্ছে! — উত্তর: ধন্যবাদ, আমি প্রতিদিন ইংরেজি চর্চা করি।",
+    "qaPrompt": "How are you improving your speaking skills so fast?",
+    "qaPromptBn": "তুমি এত দ্রুত ইংরেজি বলায় উন্নতি করছো কীভাবে?",
+    "qaSampleReplies": [
+      "I practice English daily.",
+      "I practice English daily for ten minutes.",
+      "I practice English every day."
+    ],
+    "qaSampleRepliesBn": [
+      "আমি প্রতিদিন ইংরেজি চর্চা করি।",
+      "আমি প্রতিদিন দশ মিনিট ইংরেজি চর্চা করি।",
+      "আমি রোজ ইংরেজি চর্চা করি।"
+    ],
+    "qaAcceptPrefixes": [
+      "i practice english",
+      "practice english",
+      "i practise english"
+    ]
+  },
+  {
+    "id": 10,
+    "word": "I sleep at midnight",
+    "pos": "phrase",
+    "phonetic": "/aɪ sliːp æt ˈmɪdnaɪt/",
+    "bangla": "আমি মধ্যরাতে ঘুমাই",
+    "patternTip": "I sleep at + [নির্দিষ্ট সময়] — ঘড়ির নির্দিষ্ট সময় বা 'midnight'-এর আগে 'at' বসে।",
+    "example": "Q: When do you go to bed? — A: I sleep at midnight.",
+    "example_bn": "প্রশ্ন: তুমি কখন ঘুমাতে যাও? — উত্তর: আমি মধ্যরাতে ঘুমাই।",
+    "qaPrompt": "What time do you usually go to sleep?",
+    "qaPromptBn": "তুমি সাধারণত কয়টায় ঘুমাতে যাও?",
+    "qaSampleReplies": [
+      "I sleep at midnight.",
+      "I usually sleep at midnight.",
+      "I sleep around midnight every day."
+    ],
+    "qaSampleRepliesBn": [
+      "আমি মধ্যরাতে ঘুমাই।",
+      "আমি সাধারণত মধ্যরাতে ঘুমাই।",
+      "আমি প্রতিদিন রাত বারোটার দিকে ঘুমাই।"
+    ],
+    "qaAcceptPrefixes": [
+      "i sleep at midnight",
+      "i usually sleep at midnight",
+      "i sleep around midnight",
+      "i go to sleep at midnight",
+      "sleep at midnight"
+    ]
+  }
+]

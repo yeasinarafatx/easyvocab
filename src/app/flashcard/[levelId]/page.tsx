@@ -36,7 +36,13 @@ export default function FlashcardLevelPage() {
   const file = `level_${String(Number.isFinite(levelNumber) ? levelNumber : 1).padStart(2, "0")}`;
   const isDemoLevel = stage === "demo";
   const returnToDashboard = searchParams.get("from") === "dashboard";
-  const backHref = returnToDashboard ? "/dashboard" : stage === "demo" ? "/demo" : `/stage/${stage}`;
+  const backHref = returnToDashboard
+    ? "/dashboard"
+    : stage === "demo"
+      ? "/demo"
+      : stage === "patterns"
+        ? "/stage/spoken"
+        : `/stage/${stage}`;
 
   const [currentIndex, setCurrentIndex] = useState(0);
   const [isFlipped, setIsFlipped] = useState(false);
@@ -46,11 +52,23 @@ export default function FlashcardLevelPage() {
   const [selectedVoiceURI, setSelectedVoiceURI] = useState<string | null>(null);
   const touchStartRef = useRef<{ x: number; y: number } | null>(null);
   const didSwipeRef = useRef(false);
-  const needsPremium = requiresPremium(levelNumber, isDemoLevel);
+  const needsPremium = stage === "patterns" ? false : requiresPremium(levelNumber, isDemoLevel);
   const initialPremium = needsPremium ? getCachedPremiumSnapshotSync() : null;
   const [accessReady, setAccessReady] = useState(() => !needsPremium || Boolean(initialPremium));
   const [hasSession, setHasSession] = useState(() => Boolean(initialPremium?.hasSession));
   const [isPremium, setIsPremium] = useState(() => Boolean(initialPremium?.isPremium));
+  const [isPatternLocked, setIsPatternLocked] = useState(false);
+
+  useEffect(() => {
+    if (typeof window === "undefined") return;
+    if (stage === "patterns" && levelNumber > 1) {
+      const prevDone =
+        window.localStorage.getItem(`completed_patterns-${levelNumber - 1}`) === "true";
+      setIsPatternLocked(!prevDone);
+    } else {
+      setIsPatternLocked(false);
+    }
+  }, [stage, levelNumber]);
 
   const { words, isLoading, error, retry } = useWordData(stage, file);
 
@@ -306,6 +324,37 @@ export default function FlashcardLevelPage() {
     );
   }
 
+  if (isPatternLocked) {
+    return (
+      <div className="flex min-h-[100dvh] items-center justify-center bg-[#0f0f1a] px-4 text-slate-100">
+        <div className="w-full max-w-md rounded-3xl border border-amber-300/35 bg-slate-900/90 p-6 text-center shadow-2xl">
+          <p className="text-3xl">🔒</p>
+          <h1 className="mt-2 text-xl font-extrabold text-white">
+            Pack {levelNumber} এখনো লক করা আছে
+          </h1>
+          <p className="mt-2 text-sm font-medium text-slate-300">
+            এই প্যাকটি আনলক করতে আগে <strong className="text-amber-200">Pack {levelNumber - 1}</strong>-এর গেমে কমপক্ষে{" "}
+            <strong className="text-emerald-300">৭০% স্কোর</strong> অর্জন করুন।
+          </p>
+          <div className="mt-5 flex flex-col gap-2 sm:flex-row sm:justify-center">
+            <Link
+              href={`/play/patterns-${levelNumber - 1}`}
+              className="inline-flex items-center justify-center rounded-xl bg-gradient-to-r from-cyan-300 to-emerald-300 px-5 py-2.5 text-sm font-extrabold text-[#0f0f1a]"
+            >
+              Pack {levelNumber - 1} খেলুন →
+            </Link>
+            <Link
+              href={backHref}
+              className="inline-flex items-center justify-center rounded-xl border border-white/20 bg-white/10 px-4 py-2.5 text-sm font-bold text-slate-100"
+            >
+              ← সব প্যাক
+            </Link>
+          </div>
+        </div>
+      </div>
+    );
+  }
+
   if (needsPremium && !isPremium) {
     return (
       <PremiumLockedNotice
@@ -527,6 +576,11 @@ export default function FlashcardLevelPage() {
                 {cardMode === "english-to-bangla" ? null : (
                   <p className="mt-1 text-xs text-slate-300 sm:text-sm">{activeWord.phonetic}</p>
                 )}
+                {activeWord.patternTip ? (
+                  <div className="mt-2.5 w-full max-w-lg rounded-xl border border-amber-300/30 bg-amber-400/12 px-3 py-1.5 text-center text-[11.5px] font-bold leading-snug text-amber-100 sm:text-xs">
+                    💡 {activeWord.patternTip}
+                  </div>
+                ) : null}
                 <div className="mt-2.5 w-full max-w-lg rounded-xl border border-cyan-300/20 bg-slate-950/45 px-3 py-2 text-center sm:mt-3.5 sm:px-4 sm:py-2.5">
                   <p className="text-xs font-bold leading-snug text-white sm:text-sm">{activeWord.example}</p>
                   {activeWord.example_bn ? (
@@ -536,6 +590,7 @@ export default function FlashcardLevelPage() {
                   ) : null}
                 </div>
                 {stage !== "spoken" &&
+                stage !== "patterns" &&
                 ((activeWord.synonyms && activeWord.synonyms.length > 0) ||
                   (activeWord.antonyms && activeWord.antonyms.length > 0)) ? (
                   <div
@@ -626,15 +681,33 @@ export default function FlashcardLevelPage() {
               <span>Previous</span>
             </button>
 
-            <button
-              type="button"
-              disabled={currentIndex >= totalWords - 1}
-              onClick={handleGoNext}
-              className="flex cursor-pointer items-center justify-center gap-2 rounded-2xl bg-gradient-to-r from-cyan-300 to-emerald-300 px-4 py-3.5 text-sm font-extrabold text-[#0f0f1a] shadow-lg shadow-cyan-500/20 transition hover:brightness-110 disabled:cursor-not-allowed disabled:opacity-35 sm:text-base"
-            >
-              <span>Next</span>
-              <span>→</span>
-            </button>
+            {stage === "patterns" && currentIndex >= totalWords - 1 ? (
+              <Link
+                href={`/play/${levelId}`}
+                className="flex cursor-pointer items-center justify-center gap-2 rounded-2xl bg-gradient-to-r from-cyan-300 via-emerald-300 to-teal-300 px-3 py-3.5 text-center text-xs font-extrabold text-[#0f0f1a] shadow-lg shadow-cyan-500/25 transition hover:brightness-110 sm:px-4 sm:text-sm"
+              >
+                <span>🎮</span>
+                <span>এবার প্র্যাকটিস গেম খেলুন →</span>
+              </Link>
+            ) : stage === "spoken" && currentIndex >= totalWords - 1 ? (
+              <Link
+                href={`/speak/${levelId}`}
+                className="flex cursor-pointer items-center justify-center gap-2 rounded-2xl bg-gradient-to-r from-violet-300 via-cyan-300 to-emerald-300 px-3 py-3.5 text-center text-xs font-extrabold text-[#0f0f1a] shadow-lg shadow-cyan-500/25 transition hover:brightness-110 sm:px-4 sm:text-sm"
+              >
+                <span>🎤</span>
+                <span>এবার মুখে বলে প্র্যাকটিস →</span>
+              </Link>
+            ) : (
+              <button
+                type="button"
+                disabled={currentIndex >= totalWords - 1}
+                onClick={handleGoNext}
+                className="flex cursor-pointer items-center justify-center gap-2 rounded-2xl bg-gradient-to-r from-cyan-300 to-emerald-300 px-4 py-3.5 text-sm font-extrabold text-[#0f0f1a] shadow-lg shadow-cyan-500/20 transition hover:brightness-110 disabled:cursor-not-allowed disabled:opacity-35 sm:text-base"
+              >
+                <span>Next</span>
+                <span>→</span>
+              </button>
+            )}
           </div>
         </section>
       </main>

@@ -5,7 +5,7 @@
 
 import { errorLogger } from "./errorLogger";
 
-interface Word {
+export interface Word {
   word: string;
   pos: string;
   phonetic: string;
@@ -14,6 +14,12 @@ interface Word {
   example_bn?: string;
   synonyms?: string[];
   antonyms?: string[];
+  patternTip?: string;
+  qaPrompt?: string;
+  qaPromptBn?: string;
+  qaSampleReplies?: string[];
+  qaSampleRepliesBn?: string[];
+  qaAcceptPrefixes?: string[];
 }
 
 interface DataLoadResult {

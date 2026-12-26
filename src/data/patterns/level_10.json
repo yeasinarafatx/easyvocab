@@ -1,0 +1,297 @@
+[
+  {
+    "id": 1,
+    "word": "I am a student",
+    "pos": "phrase",
+    "phonetic": "/aɪ æm ə ˈstuːdənt/",
+    "bangla": "আমি একজন ছাত্র / ছাত্রী",
+    "patternTip": "নিজের পরিচয় বা পেশা বলতে ব্যবহার করুন I am a + পেশা (student / teacher / designer)।",
+    "example": "Q: What do you do? — A: I am a student at Dhaka University.",
+    "example_bn": "প্রশ্ন: আপনি কী করেন? — উত্তর: আমি ঢাকা বিশ্ববিদ্যালয়ের একজন ছাত্র।",
+    "qaPrompt": "What do you do?",
+    "qaPromptBn": "আপনি কী করেন?",
+    "qaSampleReplies": [
+      "I am a student",
+      "I am a college student",
+      "I am a university student"
+    ],
+    "qaSampleRepliesBn": [
+      "আমি একজন ছাত্র/ছাত্রী",
+      "আমি কলেজের ছাত্র/ছাত্রী",
+      "আমি বিশ্ববিদ্যালয়ের ছাত্র/ছাত্রী"
+    ],
+    "qaAcceptPrefixes": [
+      "i am ",
+      "i'm ",
+      "im ",
+      "student",
+      "i study",
+      "i work"
+    ]
+  },
+  {
+    "id": 2,
+    "word": "I am from Bangladesh",
+    "pos": "phrase",
+    "phonetic": "/aɪ æm frʌm ˌbæŋɡləˈdɛʃ/",
+    "bangla": "আমি বাংলাদেশ থেকে এসেছি",
+    "patternTip": "নিজের দেশ বা শহরের পরিচয় দিতে বলুন I am from + জায়গার নাম।",
+    "example": "Q: Where are you from? — A: I am from Bangladesh.",
+    "example_bn": "প্রশ্ন: আপনি কোথা থেকে এসেছেন? — উত্তর: আমি বাংলাদেশ থেকে এসেছি।",
+    "qaPrompt": "Where are you from?",
+    "qaPromptBn": "আপনি কোথা থেকে এসেছেন?",
+    "qaSampleReplies": [
+      "I am from Bangladesh",
+      "I am from Dhaka, Bangladesh",
+      "I am from Rajshahi"
+    ],
+    "qaSampleRepliesBn": [
+      "আমি বাংলাদেশ থেকে এসেছি",
+      "আমি বাংলাদেশের ঢাকা থেকে এসেছি",
+      "আমার বাড়ি রাজশাহী"
+    ],
+    "qaAcceptPrefixes": [
+      "i am from",
+      "i'm from",
+      "im from",
+      "from ",
+      "bangladesh"
+    ]
+  },
+  {
+    "id": 3,
+    "word": "I live in Dhaka",
+    "pos": "phrase",
+    "phonetic": "/aɪ lɪv ɪn ˈdɑːkə/",
+    "bangla": "আমি ঢাকায় থাকি",
+    "patternTip": "বর্তমানে যে শহরে বা এলাকায় থাকেন তা বলতে বলুন I live in + শহরের/এলাকার নাম।",
+    "example": "Q: Where do you live? — A: I live in Dhaka.",
+    "example_bn": "প্রশ্ন: আপনি কোথায় থাকেন? — উত্তর: আমি ঢাকায় থাকি।",
+    "qaPrompt": "Where do you live?",
+    "qaPromptBn": "আপনি কোথায় থাকেন?",
+    "qaSampleReplies": [
+      "I live in Dhaka",
+      "I live in Uttara, Dhaka",
+      "I live in Chattogram"
+    ],
+    "qaSampleRepliesBn": [
+      "আমি ঢাকায় থাকি",
+      "আমি ঢাকার উত্তরায় থাকি",
+      "আমি চট্টগ্রামে থাকি"
+    ],
+    "qaAcceptPrefixes": [
+      "i live in",
+      "i live near",
+      "i live at",
+      "in dhaka",
+      "dhaka"
+    ]
+  },
+  {
+    "id": 4,
+    "word": "I am learning English",
+    "pos": "phrase",
+    "phonetic": "/aɪ æm ˈlɜːrnɪŋ ˈɪŋɡlɪʃ/",
+    "bangla": "আমি ইংরেজি শিখছি",
+    "patternTip": "বর্তমানে নতুন কিছু শিখছেন বোঝাতে বলুন I am learning + বিষয় (English / coding / driving)।",
+    "example": "Q: What are you studying these days? — A: I am learning English.",
+    "example_bn": "প্রশ্ন: আজকাল কী শিখছেন? — উত্তর: আমি ইংরেজি শিখছি।",
+    "qaPrompt": "What are you learning these days?",
+    "qaPromptBn": "আজকাল আপনি কী শিখছেন?",
+    "qaSampleReplies": [
+      "I am learning English",
+      "I am learning spoken English",
+      "I am practicing English every day"
+    ],
+    "qaSampleRepliesBn": [
+      "আমি ইংরেজি শিখছি",
+      "আমি স্পোকেন ইংলিশ শিখছি",
+      "আমি প্রতিদিন ইংরেজি প্র্যাকটিস করছি"
+    ],
+    "qaAcceptPrefixes": [
+      "i am learning",
+      "i'm learning",
+      "im learning",
+      "i am practicing",
+      "i'm practicing",
+      "i am studying",
+      "english"
+    ]
+  },
+  {
+    "id": 5,
+    "word": "I am busy right now",
+    "pos": "phrase",
+    "phonetic": "/aɪ æm ˈbɪzi raɪt naʊ/",
+    "bangla": "আমি এখন ব্যস্ত আছি",
+    "patternTip": "এখন সময় নেই বোঝাতে বলুন I am busy right now — ভদ্রভাবে শেষে বলতে পারেন I will call you later।",
+    "example": "Q: Can we chat for a minute? — A: Sorry, I am busy right now.",
+    "example_bn": "প্রশ্ন: আমরা কি এক মিনিট কথা বলতে পারি? — উত্তর: দুঃখিত, আমি এখন ব্যস্ত আছি।",
+    "qaPrompt": "Are you free to talk right now?",
+    "qaPromptBn": "আপনার কি এখন কথা বলার সময় আছে?",
+    "qaSampleReplies": [
+      "Sorry, I am busy right now",
+      "I am busy right now, let's talk later",
+      "No, I am a little busy right now"
+    ],
+    "qaSampleRepliesBn": [
+      "দুঃখিত, আমি এখন ব্যস্ত আছি",
+      "আমি এখন ব্যস্ত, পরে কথা বলি",
+      "না, আমি এখন একটু ব্যস্ত আছি"
+    ],
+    "qaAcceptPrefixes": [
+      "i am busy",
+      "i'm busy",
+      "im busy",
+      "sorry",
+      "no",
+      "yes",
+      "busy"
+    ]
+  },
+  {
+    "id": 6,
+    "word": "I am free today",
+    "pos": "phrase",
+    "phonetic": "/aɪ æm friː təˈdeɪ/",
+    "bangla": "আমি আজ ফ্রি আছি",
+    "patternTip": "অবসর সময় জানাতে বলুন I am free + সময় (today / tonight / this evening)।",
+    "example": "Q: When can we meet? — A: I am free today in the afternoon.",
+    "example_bn": "প্রশ্ন: আমরা কখন দেখা করতে পারি? — উত্তর: আমি আজ বিকেলে ফ্রি আছি।",
+    "qaPrompt": "When are you free to meet?",
+    "qaPromptBn": "দেখা করার জন্য আপনি কখন ফ্রি আছেন?",
+    "qaSampleReplies": [
+      "I am free today",
+      "I am free today evening",
+      "I am free all day today"
+    ],
+    "qaSampleRepliesBn": [
+      "আমি আজ ফ্রি আছি",
+      "আমি আজ সন্ধ্যায় ফ্রি আছি",
+      "আমি আজ সারাদিন ফ্রি আছি"
+    ],
+    "qaAcceptPrefixes": [
+      "i am free",
+      "i'm free",
+      "im free",
+      "free today",
+      "today",
+      "tomorrow"
+    ]
+  },
+  {
+    "id": 7,
+    "word": "I am on my way",
+    "pos": "phrase",
+    "phonetic": "/aɪ æm ɑːn maɪ weɪ/",
+    "bangla": "আমি রাস্তায় আছি / আসছি",
+    "patternTip": "কোথাও যাওয়ার পথে থাকলে ফোনে বলুন I am on my way — এর মানে আমি রওনা হয়ে গেছি।",
+    "example": "Q: Where are you? — A: I am on my way, I will be there in ten minutes.",
+    "example_bn": "প্রশ্ন: তুমি কোথায়? — উত্তর: আমি রাস্তায় আছি, দশ মিনিটের মধ্যে পৌঁছে যাব।",
+    "qaPrompt": "Where are you right now?",
+    "qaPromptBn": "আপনি এখন কোথায় আছেন?",
+    "qaSampleReplies": [
+      "I am on my way",
+      "I am on my way right now",
+      "I am on my way, almost there"
+    ],
+    "qaSampleRepliesBn": [
+      "আমি রাস্তায় আছি",
+      "আমি এখন আসছি",
+      "আমি রাস্তায় আছি, প্রায় পৌঁছে গেছি"
+    ],
+    "qaAcceptPrefixes": [
+      "i am on my way",
+      "i'm on my way",
+      "im on my way",
+      "on my way",
+      "almost there",
+      "coming"
+    ]
+  },
+  {
+    "id": 8,
+    "word": "I am looking for a job",
+    "pos": "phrase",
+    "phonetic": "/aɪ æm ˈlʊkɪŋ fɔːr ə dʒɑːb/",
+    "bangla": "আমি একটি চাকরি খুঁজছি",
+    "patternTip": "কোনো কিছু খুঁজছেন বোঝাতে বলুন I am looking for + জিনিস (a job / a flat / a book)।",
+    "example": "Q: What are you doing after graduation? — A: I am looking for a job.",
+    "example_bn": "প্রশ্ন: পড়াশোনা শেষ করে এখন কী করছো? — উত্তর: আমি একটি চাকরি খুঁজছি।",
+    "qaPrompt": "What are you looking for right now?",
+    "qaPromptBn": "আপনি এখন কী খুঁজছেন?",
+    "qaSampleReplies": [
+      "I am looking for a job",
+      "I am looking for a good job",
+      "I am looking for a part-time job"
+    ],
+    "qaSampleRepliesBn": [
+      "আমি একটি চাকরি খুঁজছি",
+      "আমি একটি ভালো চাকরি খুঁজছি",
+      "আমি একটি পার্ট-টাইম চাকরি খুঁজছি"
+    ],
+    "qaAcceptPrefixes": [
+      "i am looking for",
+      "i'm looking for",
+      "im looking for",
+      "looking for"
+    ]
+  },
+  {
+    "id": 9,
+    "word": "I live with my family",
+    "pos": "phrase",
+    "phonetic": "/aɪ lɪv wɪð maɪ ˈfæməli/",
+    "bangla": "আমি আমার পরিবারের সাথে থাকি",
+    "patternTip": "কার সাথে থাকেন জানাতে বলুন I live with + ব্যক্তি (my family / my parents / my friends)।",
+    "example": "Q: Who do you live with? — A: I live with my family.",
+    "example_bn": "প্রশ্ন: আপনি কার সাথে থাকেন? — উত্তর: আমি আমার পরিবারের সাথে থাকি।",
+    "qaPrompt": "Who do you live with?",
+    "qaPromptBn": "আপনি কার সাথে থাকেন?",
+    "qaSampleReplies": [
+      "I live with my family",
+      "I live with my parents",
+      "I live with my roommates"
+    ],
+    "qaSampleRepliesBn": [
+      "আমি আমার পরিবারের সাথে থাকি",
+      "আমি আমার বাবা-মায়ের সাথে থাকি",
+      "আমি আমার রুমমেটদের সাথে থাকি"
+    ],
+    "qaAcceptPrefixes": [
+      "i live with",
+      "with my ",
+      "i live alone",
+      "my family"
+    ]
+  },
+  {
+    "id": 10,
+    "word": "I am ready now",
+    "pos": "phrase",
+    "phonetic": "/aɪ æm ˈrɛdi naʊ/",
+    "bangla": "আমি এখন প্রস্তুত",
+    "patternTip": "তৈরি হয়ে গেছেন জানাতে বলুন I am ready now — কোনো কাজের আগে যোগ করতে পারেন to go / to start।",
+    "example": "Q: Are you ready to leave? — A: Yes, I am ready now.",
+    "example_bn": "প্রশ্ন: আপনি কি বের হওয়ার জন্য প্রস্তুত? — উত্তর: হ্যাঁ, আমি এখন প্রস্তুত।",
+    "qaPrompt": "Are you ready to start?",
+    "qaPromptBn": "আপনি কি শুরু করার জন্য প্রস্তুত?",
+    "qaSampleReplies": [
+      "Yes, I am ready now",
+      "I am ready now, let's go",
+      "I am ready to start now"
+    ],
+    "qaSampleRepliesBn": [
+      "হ্যাঁ, আমি এখন প্রস্তুত",
+      "আমি এখন প্রস্তুত, চলো যাই",
+      "আমি এখন শুরু করার জন্য প্রস্তুত"
+    ],
+    "qaAcceptPrefixes": [
+      "i am ready",
+      "i'm ready",
+      "im ready",
+      "yes",
+      "ready"
+    ]
+  }
+]

@@ -6,10 +6,12 @@ import { useEffect, useMemo, useState } from "react";
 import { dataLoader } from "@/lib/dataLoader";
 import { fetchPremiumSnapshot, getCachedPremiumSnapshotSync, requiresPremium } from "@/lib/premium";
 import { syncProgressWithCloud } from "@/lib/progressSync";
+import { ZERO_TO_SPOKEN_PACKS } from "@/lib/spokenPatterns";
 import { trackMetaEvent } from "@/lib/metaPixel";
 
 type StageName = "beginner" | "intermediate" | "advanced" | "exam" | "spoken";
-type PracticeMode = "typing" | "speaking" | "flashcard";
+type PracticeMode = "typing" | "speaking" | "flashcard" | "game";
+type SpokenSection = "patterns" | "situations";
 
 // Spoken English-e typing mode user-er kach theke hidden. Code/logic thakche —
 // শুধু button ta render hocche na. Wapas on korte hole `true` kore dao.
@@ -73,6 +75,7 @@ export default function StagePage() {
   const router = useRouter();
   const stageName = (params?.stageName?.toLowerCase() ?? "beginner") as StageName;
   const [selectedMode, setSelectedMode] = useState<PracticeMode>("typing");
+  const [spokenSection, setSpokenSection] = useState<SpokenSection>("patterns");
   const initialPremium = getCachedPremiumSnapshotSync();
   const [premiumReady, setPremiumReady] = useState(() => Boolean(initialPremium?.hasSession));
   const [hasSession, setHasSession] = useState(() => Boolean(initialPremium?.hasSession));
@@ -112,10 +115,10 @@ export default function StagePage() {
     setIsMounted(true);
   }, []);
 
-  // Set default mode based on stage
+  // Set default mode based on stage: Spoken starts with Step 1 (Flashcard) -> Step 2 (Speaking)
   useEffect(() => {
     if (stageName === "spoken") {
-      setSelectedMode("speaking");
+      setSelectedMode("flashcard");
     } else {
       setSelectedMode("typing");
     }
@@ -135,10 +138,21 @@ export default function StagePage() {
         const isCompletedForMode =
           selectedMode === "speaking"
             ? speakingCompleted || typingCompleted
-            : typingCompleted;
+            : typingCompleted || speakingCompleted;
 
         if (isCompletedForMode) {
           completed.add(levelId);
+        }
+      }
+      if (stageName === "spoken") {
+        for (const pack of ZERO_TO_SPOKEN_PACKS) {
+          const pId = `patterns-${pack.level}`;
+          if (
+            window.localStorage.getItem(`speak_completed_${pId}`) === "true" ||
+            window.localStorage.getItem(`completed_${pId}`) === "true"
+          ) {
+            completed.add(pId);
+          }
         }
       }
       setCompletedLevelIds(completed);
@@ -192,6 +206,9 @@ export default function StagePage() {
   }, [isMounted, stageName, config.totalLevels, completedLevelIds, router]);
 
   const getModeHref = (levelId: string) => {
+    if (selectedMode === "game") {
+      return levelId.startsWith("patterns-") ? `/play/${levelId}` : `/speak/${levelId}`;
+    }
     if (selectedMode === "speaking") return `/speak/${levelId}`;
     if (selectedMode === "flashcard") return `/flashcard/${levelId}`;
     return `/learn/${levelId}`;
@@ -200,9 +217,11 @@ export default function StagePage() {
   const modeLabel =
     selectedMode === "typing"
       ? "Typing"
-      : selectedMode === "speaking"
-        ? "Speaking"
-        : "Flashcard";
+      : selectedMode === "game"
+        ? "Practice Game"
+        : selectedMode === "speaking"
+          ? "Speaking"
+          : "Flashcard";
 
   const backHref =
     stageName === "beginner" || stageName === "intermediate" || stageName === "advanced"
@@ -225,16 +244,28 @@ export default function StagePage() {
 
       <main className="relative z-10 mx-auto w-full max-w-6xl px-4 py-10 sm:px-6 lg:px-10">
         <section className="rounded-3xl border border-cyan-200/20 bg-gradient-to-br from-slate-900/80 via-slate-900/70 to-[#122531]/70 p-6 shadow-2xl shadow-black/35 backdrop-blur-xl sm:p-8 lg:p-10">
-          <div className="flex flex-col gap-4 border-b border-white/10 pb-8">
-            <div>
-              <p className="text-xs font-semibold uppercase tracking-[0.2em] text-cyan-200">
-                Vocab Speak
-              </p>
-              <h1 className="mt-2 text-3xl font-extrabold leading-tight sm:text-4xl">{config.bengali}</h1>
+          <div className="flex flex-col gap-4 border-b border-white/10 pb-6 sm:pb-8">
+            <div className="flex flex-wrap items-center justify-between gap-3">
+              <div>
+                <p className="text-xs font-semibold uppercase tracking-[0.2em] text-cyan-200">
+                  Vocab Speak
+                </p>
+                <h1 className="mt-1.5 text-2xl font-extrabold leading-tight sm:text-4xl">{config.bengali}</h1>
+              </div>
+
+              {isSpokenStage && spokenSection === "patterns" ? (
+                <Link
+                  href={backHref}
+                  className="rounded-lg border border-white/25 bg-white/15 px-4 py-2 text-sm font-semibold text-slate-100 transition hover:bg-white/20 whitespace-nowrap"
+                >
+                  {backLabel}
+                </Link>
+              ) : null}
             </div>
 
-            {/* Practice Mode Selection Container */}
-            <div className="mt-6">
+            {/* Practice Mode Selection Container (hidden on Zero-to-Spoken since every pack card has direct Flashcard + Game buttons) */}
+            {!(isSpokenStage && spokenSection === "patterns") ? (
+            <div className="mt-4 sm:mt-6">
               <p className="mb-3 text-xs font-bold tracking-[0.08em] text-white/90 sm:text-sm">
                 মোড সিলেক্ট করুন
               </p>
@@ -244,30 +275,30 @@ export default function StagePage() {
                   <>
                     <button
                       type="button"
-                      onClick={() => setSelectedMode("speaking")}
-                      className={`rounded-lg px-4 py-2 text-sm font-semibold transition ${
-                        selectedMode === "speaking"
-                          ? "border border-violet-300/50 bg-violet-300/30 text-violet-50"
-                          : "border border-violet-300/30 bg-violet-300/12 text-violet-200 hover:bg-violet-300/22"
+                      onClick={() => setSelectedMode("flashcard")}
+                      className={`cursor-pointer rounded-lg px-3.5 py-2 text-xs font-semibold transition sm:px-4 sm:text-sm ${
+                        selectedMode === "flashcard"
+                          ? "border border-emerald-300/60 bg-emerald-300/30 text-emerald-50"
+                          : "border border-emerald-300/30 bg-emerald-300/12 text-emerald-100 hover:bg-emerald-300/22"
                       }`}
                     >
-                      <span className="inline-flex items-center gap-1 font-bold tracking-normal text-white">
-                        <img src="/icons/premium/megaphone-front-premium.svg" alt="Speaking" className="h-5 w-5" />
-                        স্পিকিং
+                      <span className="inline-flex items-center gap-1.5 font-bold tracking-normal text-white">
+                        <img src="/icons/premium/fav-folder-front-premium.svg" alt="Flashcard" className="h-4 w-4 sm:h-5 sm:w-5" />
+                        ১. ফ্ল্যাশকার্ড
                       </span>
                     </button>
                     <button
                       type="button"
-                      onClick={() => setSelectedMode("flashcard")}
-                      className={`rounded-lg px-4 py-2 text-sm font-semibold transition ${
-                        selectedMode === "flashcard"
-                          ? "border border-emerald-300/50 bg-emerald-300/30 text-emerald-50"
-                          : "border border-emerald-300/30 bg-emerald-300/12 text-emerald-100 hover:bg-emerald-300/22"
+                      onClick={() => setSelectedMode("speaking")}
+                      className={`cursor-pointer rounded-lg px-3.5 py-2 text-xs font-semibold transition sm:px-4 sm:text-sm ${
+                        selectedMode === "speaking"
+                          ? "border border-violet-300/60 bg-violet-300/30 text-violet-50"
+                          : "border border-violet-300/30 bg-violet-300/12 text-violet-200 hover:bg-violet-300/22"
                       }`}
                     >
-                      <span className="inline-flex items-center gap-1 font-bold tracking-normal text-white">
-                        <img src="/icons/premium/fav-folder-front-premium.svg" alt="Flashcard" className="h-5 w-5" />
-                        ফ্ল্যাশকার্ড
+                      <span className="inline-flex items-center gap-1.5 font-bold tracking-normal text-white">
+                        <img src="/icons/premium/megaphone-front-premium.svg" alt="Speaking" className="h-4 w-4 sm:h-5 sm:w-5" />
+                        ২. স্পিকিং
                       </span>
                     </button>
                     {SHOW_TYPING_IN_SPOKEN ? (
@@ -342,14 +373,170 @@ export default function StagePage() {
                 </Link>
               </div>
             </div>
+            ) : null}
           </div>
 
-          <div className="mt-10">
-            {showFreeNotice ? (
-              <p className="mb-4 text-xs text-cyan-100/90">
+          <div className="mt-8 sm:mt-10">
+            {/* Clean 2-Track Switcher inside Spoken English: Zero-to-Spoken Patterns vs Real-Life Situations */}
+            {isSpokenStage ? (
+              <div className="mb-6">
+                <div className="grid grid-cols-1 gap-2.5 sm:grid-cols-2">
+                  <button
+                    type="button"
+                    onClick={() => setSpokenSection("patterns")}
+                    className={`cursor-pointer rounded-2xl border p-3.5 text-left transition sm:p-4 ${
+                      spokenSection === "patterns"
+                        ? "border-cyan-300/65 bg-gradient-to-br from-cyan-400/20 via-emerald-400/12 to-slate-900/80 shadow-lg shadow-cyan-500/10"
+                        : "border-white/15 bg-white/[0.04] hover:bg-white/[0.08]"
+                    }`}
+                  >
+                    <div className="flex items-center justify-between gap-2">
+                      <span className="text-sm font-extrabold text-white sm:text-base">
+                        🔥 Zero to Spoken (২০টি মূল প্যাটার্ন)
+                      </span>
+                      <span className="rounded-full border border-emerald-300/45 bg-emerald-400/20 px-2 py-0.5 text-[10px] font-extrabold text-emerald-200">
+                        নতুনদের জন্য
+                      </span>
+                    </div>
+                    <p className="mt-1 text-xs font-medium text-slate-300">
+                      প্রতি প্যাকে ১০টি সহজ প্যাটার্ন · ফ্ল্যাশকার্ড ও ইন্টারঅ্যাক্টিভ গেম (বাক্য সাজানো, চ্যাট ও শূন্যস্থান)
+                    </p>
+                  </button>
+
+                  <button
+                    type="button"
+                    onClick={() => {
+                      setSpokenSection("situations");
+                      if (selectedMode === "game") setSelectedMode("flashcard");
+                    }}
+                    className={`cursor-pointer rounded-2xl border p-3.5 text-left transition sm:p-4 ${
+                      spokenSection === "situations"
+                        ? "border-violet-300/65 bg-gradient-to-br from-violet-400/20 via-cyan-400/10 to-slate-900/80 shadow-lg shadow-violet-500/10"
+                        : "border-white/15 bg-white/[0.04] hover:bg-white/[0.08]"
+                    }`}
+                  >
+                    <div className="flex items-center justify-between gap-2">
+                      <span className="text-sm font-extrabold text-white sm:text-base">
+                        🌍 Real-Life Situations (৩০টি প্যাক)
+                      </span>
+                      <span className="rounded-full border border-white/20 bg-white/10 px-2 py-0.5 text-[10px] font-bold text-slate-200">
+                        ৬০০ ফ্রেজ
+                      </span>
+                    </div>
+                    <p className="mt-1 text-xs font-medium text-slate-300">
+                      Doctor, Supermarket, Airport, Office, Interview-এ বাস্তব কথোপকথন
+                    </p>
+                  </button>
+                </div>
+              </div>
+            ) : null}
+
+            {showFreeNotice && !(isSpokenStage && spokenSection === "patterns") ? (
+              <p className="mb-3 text-xs text-cyan-100/90">
                 Level 1 সবার জন্য free। Level 2+ unlock করতে Premium payment লাগবে।
               </p>
             ) : null}
+
+            {!isSpokenStage ? (
+              <div className="mb-4 rounded-xl border border-emerald-300/25 bg-emerald-400/[0.08] px-3.5 py-2 text-xs font-bold text-emerald-100">
+                🎯 নিয়ম: প্রতিটি লেভেলের Exam-এ কমপক্ষে <span className="text-emerald-300">৭০% স্কোর</span> (অথবা Typing Exam পাস) করলে পরের লেভেল আনলক হবে।
+              </div>
+            ) : null}
+
+            {isSpokenStage && spokenSection === "patterns" ? (
+              <>
+                <div className="mb-4 rounded-xl border border-emerald-300/30 bg-emerald-400/[0.09] px-3.5 py-2.5 text-xs font-bold text-emerald-100 sm:text-sm">
+                  🎯 নিয়ম: প্রতিটি প্যাকের গেমে কমপক্ষে <span className="text-emerald-300">৭০% স্কোর</span> করলে পরের প্যাকটি অটো আনলক হবে।
+                </div>
+                <div className="mt-2 grid grid-cols-1 gap-3.5 sm:grid-cols-2 sm:gap-4 lg:grid-cols-4">
+                  {ZERO_TO_SPOKEN_PACKS.map((pack) => {
+                    const levelId = `patterns-${pack.level}`;
+                    const prevLevelId = `patterns-${pack.level - 1}`;
+                    const isCompleted = completedLevelIds.has(levelId);
+                    const isUnlocked = pack.level === 1 || completedLevelIds.has(prevLevelId);
+
+                    if (!isUnlocked) {
+                      return (
+                        <div
+                          key={levelId}
+                          aria-disabled="true"
+                          className="flex flex-col justify-between rounded-2xl border border-white/15 bg-gradient-to-br from-slate-500/10 to-slate-900/80 p-4 opacity-75 shadow-lg shadow-black/20"
+                        >
+                          <div>
+                            <div className="flex items-center justify-between gap-1.5">
+                              <span className="rounded-md border border-white/15 bg-white/10 px-2 py-0.5 text-[10px] font-extrabold uppercase tracking-wider text-slate-300">
+                                Pack {pack.level} · {pack.tag}
+                              </span>
+                              <LockIcon />
+                            </div>
+                            <p className="mt-2 text-sm font-extrabold leading-snug text-slate-200 sm:text-[15px]">
+                              {pack.title}
+                            </p>
+                            <p className="mt-1 text-xs font-semibold text-slate-400">
+                              {pack.banglaSubtitle}
+                            </p>
+                          </div>
+
+                          <div className="mt-3.5 border-t border-white/10 pt-3">
+                            <p className="text-[11px] font-bold text-amber-200/90">
+                              🔒 Pack {pack.level - 1}-এ ৭০%+ স্কোর করে আনলক করুন
+                            </p>
+                          </div>
+                        </div>
+                      );
+                    }
+
+                    return (
+                      <div
+                        key={levelId}
+                        className="group flex flex-col justify-between rounded-2xl border border-cyan-200/35 bg-gradient-to-br from-cyan-300/14 to-[#20303f]/95 p-4 shadow-lg shadow-black/20 transition hover:border-cyan-100/70"
+                      >
+                        <div>
+                          <div className="flex items-center justify-between gap-1.5">
+                            <span className="rounded-md border border-cyan-300/35 bg-cyan-400/15 px-2 py-0.5 text-[10px] font-extrabold uppercase tracking-wider text-cyan-100">
+                              Pack {pack.level} · {pack.tag}
+                            </span>
+                            {shouldShowCompleted && isCompleted ? (
+                              <span className="text-[11px] font-extrabold text-emerald-300">✓ ৭০%+ পাস</span>
+                            ) : (
+                              <span className="text-[10.5px] font-bold text-cyan-200">চালু আছে</span>
+                            )}
+                          </div>
+                          <p className="mt-2 text-sm font-extrabold leading-snug text-white sm:text-[15px]">
+                            {pack.title}
+                          </p>
+                          <p className="mt-1 text-xs font-semibold text-emerald-300/95">
+                            {pack.banglaSubtitle}
+                          </p>
+                        </div>
+
+                        <div className="mt-3.5 border-t border-white/10 pt-3">
+                          <p className="mb-2 text-[11px] font-semibold text-slate-300">
+                            ১০টি প্যাটার্ন · ৭০%+ হলে পরের প্যাক আনলক
+                          </p>
+                          <div className="grid grid-cols-2 gap-1.5">
+                            <Link
+                              href={`/flashcard/${levelId}`}
+                              className="inline-flex items-center justify-center gap-1 rounded-xl border border-emerald-300/40 bg-emerald-400/15 px-2.5 py-2 text-[11px] font-extrabold text-emerald-100 transition hover:bg-emerald-400/25"
+                            >
+                              <span>🃏</span>
+                              <span>ফ্ল্যাশকার্ড</span>
+                            </Link>
+                            <Link
+                              href={`/play/${levelId}`}
+                              className="inline-flex items-center justify-center gap-1 rounded-xl bg-gradient-to-r from-cyan-300 to-emerald-300 px-2.5 py-2 text-[11px] font-extrabold text-[#0f0f1a] shadow-sm transition hover:brightness-110"
+                            >
+                              <span>🎮</span>
+                              <span>গেম খেলুন</span>
+                            </Link>
+                          </div>
+                        </div>
+                      </div>
+                    );
+                  })}
+                </div>
+              </>
+            ) : (
             <div className="mt-2 grid grid-cols-2 gap-4 sm:gap-5 sm:grid-cols-3 lg:gap-6 lg:grid-cols-5">
               {Array.from({ length: config.totalLevels }).map((_, index) => {
                 const levelNumber = index + 1;
@@ -429,6 +616,7 @@ export default function StagePage() {
                 );
               })}
             </div>
+            )}
           </div>
         </section>
       </main>

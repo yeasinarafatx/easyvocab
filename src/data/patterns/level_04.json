@@ -1,0 +1,319 @@
+[
+  {
+    "id": 1,
+    "word": "Where are you going?",
+    "pos": "question",
+    "phonetic": "/wer ɑːr juː ˈɡoʊɪŋ/",
+    "bangla": "আপনি কোথায় যাচ্ছেন?",
+    "patternTip": "কোথায় যাচ্ছেন জানতে বলুন Where are you going? — উত্তর: I am going to ...।",
+    "example": "Q: Where are you going? — A: I am going to the market.",
+    "example_bn": "প্রশ্ন: আপনি কোথায় যাচ্ছেন? — উত্তর: আমি বাজারে যাচ্ছি।",
+    "qaPrompt": "Where are you going?",
+    "qaPromptBn": "আপনি কোথায় যাচ্ছেন?",
+    "qaSampleReplies": [
+      "I am going to the market",
+      "I am going home",
+      "I am going to the office"
+    ],
+    "qaSampleRepliesBn": [
+      "আমি বাজারে যাচ্ছি",
+      "আমি বাসায় যাচ্ছি",
+      "আমি অফিসে যাচ্ছি"
+    ],
+    "qaAcceptPrefixes": [
+      "i am going",
+      "i'm going",
+      "im going",
+      "going to",
+      "going home",
+      "to the ",
+      "home"
+    ]
+  },
+  {
+    "id": 2,
+    "word": "Where are you from?",
+    "pos": "question",
+    "phonetic": "/wer ɑːr juː frʌm/",
+    "bangla": "আপনি কোথা থেকে এসেছেন? / আপনার বাড়ি কোথায়?",
+    "patternTip": "কারও দেশ বা শহরের নাম জানতে বলুন Where are you from? — উত্তর: I am from ...।",
+    "example": "Q: Where are you from? — A: I am from Bangladesh.",
+    "example_bn": "প্রশ্ন: আপনি কোথা থেকে এসেছেন? — উত্তর: আমি বাংলাদেশ থেকে এসেছি।",
+    "qaPrompt": "Where are you from?",
+    "qaPromptBn": "আপনি কোথা থেকে এসেছেন?",
+    "qaSampleReplies": [
+      "I am from Bangladesh",
+      "I am from Dhaka",
+      "I am from Chattogram"
+    ],
+    "qaSampleRepliesBn": [
+      "আমি বাংলাদেশ থেকে এসেছি",
+      "আমার বাড়ি ঢাকায়",
+      "আমার বাড়ি চট্টগ্রামে"
+    ],
+    "qaAcceptPrefixes": [
+      "i am from",
+      "i'm from",
+      "im from",
+      "from ",
+      "bangladesh",
+      "dhaka"
+    ]
+  },
+  {
+    "id": 3,
+    "word": "Where do you live?",
+    "pos": "question",
+    "phonetic": "/wer duː juː lɪv/",
+    "bangla": "আপনি কোথায় থাকেন?",
+    "patternTip": "বর্তমানে কোথায় বসবাস করেন জানতে বলুন Where do you live? — উত্তর: I live in ...।",
+    "example": "Q: Where do you live? — A: I live in Dhanmondi, Dhaka.",
+    "example_bn": "প্রশ্ন: আপনি কোথায় থাকেন? — উত্তর: আমি ঢাকার ধানমন্ডিতে থাকি।",
+    "qaPrompt": "Where do you live?",
+    "qaPromptBn": "আপনি কোথায় থাকেন?",
+    "qaSampleReplies": [
+      "I live in Dhaka",
+      "I live in Mirpur",
+      "I live in Sylhet with my family"
+    ],
+    "qaSampleRepliesBn": [
+      "আমি ঢাকায় থাকি",
+      "আমি মিরপুরে থাকি",
+      "আমি আমার পরিবারের সাথে সিলেটে থাকি"
+    ],
+    "qaAcceptPrefixes": [
+      "i live in",
+      "i live near",
+      "i live at",
+      "i stay in",
+      "in "
+    ]
+  },
+  {
+    "id": 4,
+    "word": "Where is the washroom?",
+    "pos": "question",
+    "phonetic": "/wer ɪz ðə ˈwɑːʃruːm/",
+    "bangla": "ওয়াশরুমটা কোথায়?",
+    "patternTip": "কোনো জায়গার অবস্থান জানতে বলুন Where is the ...? — উত্তর: It is on the left / right / straight ahead।",
+    "example": "Q: Excuse me, where is the washroom? — A: Go straight and turn left.",
+    "example_bn": "প্রশ্ন: মাফ করবেন, ওয়াশরুমটা কোথায়? — উত্তর: সোজা গিয়ে বামে ঘুরুন।",
+    "qaPrompt": "Excuse me, where is the washroom?",
+    "qaPromptBn": "মাফ করবেন, ওয়াশরুমটা কোথায়?",
+    "qaSampleReplies": [
+      "It is on the left",
+      "Go straight and turn right",
+      "It is right over there"
+    ],
+    "qaSampleRepliesBn": [
+      "ওটা বাম পাশে",
+      "সোজা গিয়ে ডানে ঘুরুন",
+      "ওটা ঠিক ওখানেই"
+    ],
+    "qaAcceptPrefixes": [
+      "it is ",
+      "it's ",
+      "its ",
+      "go straight",
+      "turn ",
+      "over there",
+      "on the ",
+      "next to",
+      "downstairs",
+      "upstairs"
+    ]
+  },
+  {
+    "id": 5,
+    "word": "Where did you go?",
+    "pos": "question",
+    "phonetic": "/wer dɪd juː ɡoʊ/",
+    "bangla": "আপনি কোথায় গিয়েছিলেন?",
+    "patternTip": "অতীতে কোথায় গিয়েছিল জানতে বলুন Where did you go? — উত্তর: I went to ... (go-এর পাস্ট went)।",
+    "example": "Q: Where did you go yesterday? — A: I went to my friend's house.",
+    "example_bn": "প্রশ্ন: গতকাল আপনি কোথায় গিয়েছিলেন? — উত্তর: আমি আমার বন্ধুর বাসায় গিয়েছিলাম।",
+    "qaPrompt": "Where did you go?",
+    "qaPromptBn": "আপনি কোথায় গিয়েছিলেন?",
+    "qaSampleReplies": [
+      "I went to the market",
+      "I went to my friend's house",
+      "I went to Cox's Bazar"
+    ],
+    "qaSampleRepliesBn": [
+      "আমি বাজারে গিয়েছিলাম",
+      "আমি আমার বন্ধুর বাসায় গিয়েছিলাম",
+      "আমি কক্সবাজার গিয়েছিলাম"
+    ],
+    "qaAcceptPrefixes": [
+      "i went",
+      "we went",
+      "went to",
+      "nowhere",
+      "i stayed"
+    ]
+  },
+  {
+    "id": 6,
+    "word": "When will you come?",
+    "pos": "question",
+    "phonetic": "/wɛn wɪl juː kʌm/",
+    "bangla": "আপনি কখন আসবেন?",
+    "patternTip": "ভবিষ্যতে কখন আসবেন জানতে বলুন When will you come? — উত্তর: I will come at ... / tomorrow।",
+    "example": "Q: When will you come? — A: I will come at six in the evening.",
+    "example_bn": "প্রশ্ন: আপনি কখন আসবেন? — উত্তর: আমি সন্ধ্যা ছয়টায় আসব।",
+    "qaPrompt": "When will you come?",
+    "qaPromptBn": "আপনি কখন আসবেন?",
+    "qaSampleReplies": [
+      "I will come tomorrow",
+      "I will come at five o'clock",
+      "I will come in ten minutes"
+    ],
+    "qaSampleRepliesBn": [
+      "আমি আগামীকাল আসব",
+      "আমি পাঁচটায় আসব",
+      "আমি দশ মিনিটের মধ্যে আসব"
+    ],
+    "qaAcceptPrefixes": [
+      "i will come",
+      "i'll come",
+      "ill come",
+      "i am coming",
+      "i'm coming",
+      "tomorrow",
+      "tonight",
+      "soon",
+      "at ",
+      "in "
+    ]
+  },
+  {
+    "id": 7,
+    "word": "When does it start?",
+    "pos": "question",
+    "phonetic": "/wɛn dʌz ɪt stɑːrt/",
+    "bangla": "এটা কখন শুরু হয় / শুরু হবে?",
+    "patternTip": "ক্লাস, খেলা বা অনুষ্ঠান শুরুর সময় জানতে বলুন When does it start? — উত্তর: It starts at ...।",
+    "example": "Q: When does it start? — A: It starts at ten in the morning.",
+    "example_bn": "প্রশ্ন: এটা কখন শুরু হবে? — উত্তর: এটা সকাল দশটায় শুরু হবে।",
+    "qaPrompt": "When does it start?",
+    "qaPromptBn": "এটা কখন শুরু হবে?",
+    "qaSampleReplies": [
+      "It starts at nine o'clock",
+      "It starts in five minutes",
+      "It starts tomorrow morning"
+    ],
+    "qaSampleRepliesBn": [
+      "এটা নয়টায় শুরু হবে",
+      "এটা পাঁচ মিনিট পর শুরু হবে",
+      "এটা আগামীকাল সকালে শুরু হবে"
+    ],
+    "qaAcceptPrefixes": [
+      "it starts",
+      "it will start",
+      "starts at",
+      "at ",
+      "in ",
+      "tomorrow",
+      "soon",
+      "right now"
+    ]
+  },
+  {
+    "id": 8,
+    "word": "When are you free?",
+    "pos": "question",
+    "phonetic": "/wɛn ɑːr juː friː/",
+    "bangla": "আপনি কখন ফ্রি আছেন?",
+    "patternTip": "কারও অবসর সময় জানতে বলুন When are you free? — উত্তর: I am free + সময়/দিন।",
+    "example": "Q: When are you free? — A: I am free this Friday afternoon.",
+    "example_bn": "প্রশ্ন: আপনি কখন ফ্রি আছেন? — উত্তর: আমি এই শুক্রবার বিকেলে ফ্রি আছি।",
+    "qaPrompt": "When are you free?",
+    "qaPromptBn": "আপনি কখন ফ্রি আছেন?",
+    "qaSampleReplies": [
+      "I am free this evening",
+      "I am free tomorrow afternoon",
+      "I am free on Friday"
+    ],
+    "qaSampleRepliesBn": [
+      "আমি আজ সন্ধ্যায় ফ্রি আছি",
+      "আমি আগামীকাল বিকেলে ফ্রি আছি",
+      "আমি শুক্রবার ফ্রি আছি"
+    ],
+    "qaAcceptPrefixes": [
+      "i am free",
+      "i'm free",
+      "im free",
+      "tomorrow",
+      "today",
+      "this evening",
+      "tonight",
+      "on ",
+      "after ",
+      "anytime"
+    ]
+  },
+  {
+    "id": 9,
+    "word": "When did you arrive?",
+    "pos": "question",
+    "phonetic": "/wɛn dɪd juː əˈraɪv/",
+    "bangla": "আপনি কখন পৌঁছালেন?",
+    "patternTip": "কেউ কখন এসেছে জানতে বলুন When did you arrive? — উত্তর: I arrived ... (arrive-এর পাস্ট arrived)।",
+    "example": "Q: When did you arrive? — A: I arrived ten minutes ago.",
+    "example_bn": "প্রশ্ন: আপনি কখন পৌঁছালেন? — উত্তর: আমি দশ মিনিট আগে পৌঁছেছি।",
+    "qaPrompt": "When did you arrive?",
+    "qaPromptBn": "আপনি কখন পৌঁছালেন?",
+    "qaSampleReplies": [
+      "I arrived just now",
+      "I arrived ten minutes ago",
+      "I arrived this morning"
+    ],
+    "qaSampleRepliesBn": [
+      "আমি এইমাত্র পৌঁছালাম",
+      "আমি দশ মিনিট আগে পৌঁছেছি",
+      "আমি আজ সকালে পৌঁছেছি"
+    ],
+    "qaAcceptPrefixes": [
+      "i arrived",
+      "just now",
+      "i came",
+      "this morning",
+      "yesterday",
+      "an hour ago",
+      "minutes ago"
+    ]
+  },
+  {
+    "id": 10,
+    "word": "When is the deadline?",
+    "pos": "question",
+    "phonetic": "/wɛn ɪz ðə ˈdɛdlaɪn/",
+    "bangla": "শেষ সময় (ডেডলাইন) কবে?",
+    "patternTip": "কোনো কাজ জমা দেওয়ার শেষ সময় জানতে বলুন When is the deadline? — উত্তর: The deadline is ... বা It is on ...।",
+    "example": "Q: When is the deadline? — A: The deadline is next Sunday.",
+    "example_bn": "প্রশ্ন: শেষ সময় কবে? — উত্তর: শেষ সময় আগামী রবিবার।",
+    "qaPrompt": "When is the deadline?",
+    "qaPromptBn": "শেষ সময় (ডেডলাইন) কবে?",
+    "qaSampleReplies": [
+      "The deadline is tomorrow",
+      "It is next Monday",
+      "It is at five PM today"
+    ],
+    "qaSampleRepliesBn": [
+      "শেষ সময় আগামীকাল",
+      "এটা আগামী সোমবার",
+      "আজ বিকেল পাঁচটা পর্যন্ত সময় আছে"
+    ],
+    "qaAcceptPrefixes": [
+      "the deadline is",
+      "deadline is",
+      "it is ",
+      "it's ",
+      "its ",
+      "tomorrow",
+      "today",
+      "next ",
+      "on "
+    ]
+  }
+]

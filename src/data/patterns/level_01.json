@@ -1,0 +1,306 @@
+[
+  {
+    "id": 1,
+    "word": "Excuse me",
+    "pos": "phrase",
+    "phonetic": "/ɪkˈskjuːz miː/",
+    "bangla": "মাফ করবেন / শুনুন",
+    "patternTip": "কারও দৃষ্টি আকর্ষণ করতে বা পাশ দিয়ে যেতে বলুন Excuse me — এরপর আপনার প্রশ্ন যোগ করুন।",
+    "example": "Q: Excuse me, is this seat free? — A: Yes, please sit down.",
+    "example_bn": "প্রশ্ন: মাফ করবেন, এই সিটটা কি খালি? — উত্তর: জি, দয়া করে বসুন।",
+    "qaPrompt": "You want to politely get someone's attention on the street. What do you say?",
+    "qaPromptBn": "রাস্তায় কারও দৃষ্টি ভদ্রভাবে আকর্ষণ করতে চাইলে কী বলবেন?",
+    "qaSampleReplies": [
+      "Excuse me, can you help me?",
+      "Excuse me, where is the bus stop?",
+      "Excuse me, please"
+    ],
+    "qaSampleRepliesBn": [
+      "মাফ করবেন, আমাকে একটু সাহায্য করতে পারবেন?",
+      "মাফ করবেন, বাস স্টপটা কোথায়?",
+      "মাফ করবেন, শুনুন তো"
+    ],
+    "qaAcceptPrefixes": [
+      "excuse me",
+      "sorry",
+      "pardon me",
+      "hello"
+    ]
+  },
+  {
+    "id": 2,
+    "word": "Sorry I didn't understand",
+    "pos": "phrase",
+    "phonetic": "/ˈsɑːri aɪ ˈdɪdənt ˌʌndərˈstænd/",
+    "bangla": "দুঃখিত, আমি বুঝতে পারিনি",
+    "patternTip": "কারও কথা বুঝতে না পারলে ভদ্রভাবে বলুন Sorry, I didn't understand — সংক্ষেপে I don't understand-ও বলা যায়।",
+    "example": "Q: Did you get my point? — A: Sorry, I didn't understand. Can you explain again?",
+    "example_bn": "প্রশ্ন: আপনি কি আমার কথাটা বুঝেছেন? — উত্তর: দুঃখিত, আমি বুঝতে পারিনি। আরেকবার বোঝাবেন?",
+    "qaPrompt": "Did you understand what I just said?",
+    "qaPromptBn": "আমি এইমাত্র যা বললাম, আপনি কি তা বুঝতে পেরেছেন?",
+    "qaSampleReplies": [
+      "Sorry, I didn't understand",
+      "Sorry, I didn't understand that",
+      "No, I didn't understand clearly"
+    ],
+    "qaSampleRepliesBn": [
+      "দুঃখিত, আমি বুঝতে পারিনি",
+      "দুঃখিত, আমি ওটা বুঝতে পারিনি",
+      "না, আমি পরিষ্কার বুঝতে পারিনি"
+    ],
+    "qaAcceptPrefixes": [
+      "sorry",
+      "i didn't understand",
+      "i did not understand",
+      "i don't understand",
+      "didn't understand",
+      "no",
+      "yes"
+    ]
+  },
+  {
+    "id": 3,
+    "word": "Please speak slowly",
+    "pos": "phrase",
+    "phonetic": "/pliːz spiːk ˈsloʊli/",
+    "bangla": "দয়া করে একটু ধীরে বলুন",
+    "patternTip": "কেউ খুব দ্রুত ইংরেজি বললে অনুরোধ করুন Please speak slowly — আরও ভদ্রভাবে: Could you speak slowly, please?",
+    "example": "Q: Am I speaking too fast? — A: Yes, please speak slowly.",
+    "example_bn": "প্রশ্ন: আমি কি খুব দ্রুত বলছি? — উত্তর: জি, দয়া করে একটু ধীরে বলুন।",
+    "qaPrompt": "Am I speaking too fast for you?",
+    "qaPromptBn": "আমি কি আপনার জন্য খুব দ্রুত কথা বলছি?",
+    "qaSampleReplies": [
+      "Yes, please speak slowly",
+      "Please speak slowly, I am learning",
+      "Could you speak a bit slowly, please?"
+    ],
+    "qaSampleRepliesBn": [
+      "জি, দয়া করে একটু ধীরে বলুন",
+      "দয়া করে ধীরে বলুন, আমি শিখছি",
+      "আপনি কি একটু ধীরে বলতে পারবেন, প্লিজ?"
+    ],
+    "qaAcceptPrefixes": [
+      "please speak slowly",
+      "speak slowly",
+      "yes",
+      "could you speak",
+      "can you speak",
+      "a little slowly",
+      "slowly"
+    ]
+  },
+  {
+    "id": 4,
+    "word": "Could you repeat that?",
+    "pos": "question",
+    "phonetic": "/kʊd juː rɪˈpiːt ðæt/",
+    "bangla": "আপনি কি ওটা আরেকবার বলবেন?",
+    "patternTip": "কোনো কথা ঠিকমতো শুনতে না পেলে বলুন Could you repeat that? — উত্তর: Sure, I said ...",
+    "example": "Q: Could you repeat that? — A: Sure, the class starts at nine.",
+    "example_bn": "প্রশ্ন: আপনি কি ওটা আরেকবার বলবেন? — উত্তর: অবশ্যই, ক্লাস নয়টায় শুরু হবে।",
+    "qaPrompt": "Could you repeat that?",
+    "qaPromptBn": "আপনি কি ওটা আরেকবার বলবেন?",
+    "qaSampleReplies": [
+      "Sure, I will say it again",
+      "Of course, let me repeat that",
+      "Yes, the meeting is at five"
+    ],
+    "qaSampleRepliesBn": [
+      "অবশ্যই, আমি আবার বলছি",
+      "নিশ্চয়ই, আমি আবার বলে দিচ্ছি",
+      "হ্যাঁ, মিটিংটা পাঁচটায়"
+    ],
+    "qaAcceptPrefixes": [
+      "sure",
+      "of course",
+      "yes",
+      "okay",
+      "no problem",
+      "i said",
+      "let me"
+    ]
+  },
+  {
+    "id": 5,
+    "word": "Wait a minute",
+    "pos": "phrase",
+    "phonetic": "/weɪt ə ˈmɪnɪt/",
+    "bangla": "একটু অপেক্ষা করুন / এক মিনিট",
+    "patternTip": "কাউকে অল্প সময় থামতে বলতে ব্যবহার করুন Wait a minute — ভদ্রভাবে বলতে আগে Please যোগ করুন।",
+    "example": "Q: Are you ready to leave? — A: Wait a minute, let me grab my keys.",
+    "example_bn": "প্রশ্ন: আপনি কি বের হওয়ার জন্য প্রস্তুত? — উত্তর: এক মিনিট অপেক্ষা করুন, চাবিটা নিয়ে নিই।",
+    "qaPrompt": "Are you ready to go right now?",
+    "qaPromptBn": "আপনি কি এখনই যাওয়ার জন্য প্রস্তুত?",
+    "qaSampleReplies": [
+      "Wait a minute, please",
+      "Wait a minute, I am coming",
+      "Please wait a minute, I need my bag"
+    ],
+    "qaSampleRepliesBn": [
+      "দয়া করে এক মিনিট অপেক্ষা করুন",
+      "এক মিনিট দাঁড়ান, আমি আসছি",
+      "দয়া করে একটু অপেক্ষা করুন, আমার ব্যাগটা লাগবে"
+    ],
+    "qaAcceptPrefixes": [
+      "wait a minute",
+      "wait a second",
+      "please wait",
+      "just a minute",
+      "hold on",
+      "one minute",
+      "yes",
+      "not yet"
+    ]
+  },
+  {
+    "id": 6,
+    "word": "No problem",
+    "pos": "phrase",
+    "phonetic": "/noʊ ˈprɑːbləm/",
+    "bangla": "কোনো সমস্যা নেই",
+    "patternTip": "কেউ ধন্যবাদ দিলে বা সরি বললে সহজ উত্তরে বলুন No problem — এর মানে কোনো ব্যাপার না।",
+    "example": "Q: Sorry I am a bit late! — A: No problem, take a seat.",
+    "example_bn": "প্রশ্ন: দুঃখিত, আমার একটু দেরি হয়ে গেল! — উত্তর: কোনো সমস্যা নেই, বসুন।",
+    "qaPrompt": "Sorry for keeping you waiting!",
+    "qaPromptBn": "আপনাকে অপেক্ষা করানোর জন্য দুঃখিত!",
+    "qaSampleReplies": [
+      "No problem at all",
+      "No problem, it's okay",
+      "That's fine, no problem"
+    ],
+    "qaSampleRepliesBn": [
+      "একদমই কোনো সমস্যা নেই",
+      "কোনো সমস্যা নেই, ঠিক আছে",
+      "একদম ঠিক আছে, কোনো সমস্যা নেই"
+    ],
+    "qaAcceptPrefixes": [
+      "no problem",
+      "it's okay",
+      "its okay",
+      "that's fine",
+      "thats fine",
+      "no worries",
+      "don't worry"
+    ]
+  },
+  {
+    "id": 7,
+    "word": "Thank you so much",
+    "pos": "phrase",
+    "phonetic": "/θæŋk juː soʊ mʌtʃ/",
+    "bangla": "আপনাকে অনেক ধন্যবাদ",
+    "patternTip": "আন্তরিকভাবে ধন্যবাদ দিতে বলুন Thank you so much — নির্দিষ্ট কারণের জন্য শেষে for ... যোগ করুন।",
+    "example": "Q: Here is your water bottle. — A: Thank you so much!",
+    "example_bn": "প্রশ্ন: এই নিন আপনার পানির বোতল। — উত্তর: আপনাকে অনেক ধন্যবাদ!",
+    "qaPrompt": "I brought you a cup of tea. Here you go!",
+    "qaPromptBn": "আমি আপনার জন্য এক কাপ চা এনেছি। এই নিন!",
+    "qaSampleReplies": [
+      "Thank you so much!",
+      "Thank you so much for the tea",
+      "Thanks a lot, that is very kind"
+    ],
+    "qaSampleRepliesBn": [
+      "আপনাকে অনেক ধন্যবাদ!",
+      "চায়ের জন্য অনেক ধন্যবাদ",
+      "অনেক ধন্যবাদ, আপনি খুব ভালো"
+    ],
+    "qaAcceptPrefixes": [
+      "thank you",
+      "thanks",
+      "thank you so much",
+      "appreciate"
+    ]
+  },
+  {
+    "id": 8,
+    "word": "You're welcome",
+    "pos": "phrase",
+    "phonetic": "/jʊr ˈwɛlkəm/",
+    "bangla": "স্বাগতম / কোনো ব্যাপার না",
+    "patternTip": "কেউ Thank you বললে ভদ্র উত্তরে বলুন You're welcome — এর পূর্ণ রূপ You are welcome।",
+    "example": "Q: Thank you for helping me! — A: You're welcome, anytime.",
+    "example_bn": "প্রশ্ন: আমাকে সাহায্য করার জন্য ধন্যবাদ! — উত্তর: স্বাগতম, যেকোনো সময়।",
+    "qaPrompt": "Thank you so much for your help!",
+    "qaPromptBn": "আপনার সাহায্যের জন্য অনেক ধন্যবাদ!",
+    "qaSampleReplies": [
+      "You're welcome!",
+      "You are welcome, anytime",
+      "You're welcome, happy to help"
+    ],
+    "qaSampleRepliesBn": [
+      "স্বাগতম!",
+      "স্বাগতম, যেকোনো সময়",
+      "স্বাগতম, সাহায্য করতে পেরে ভালো লাগল"
+    ],
+    "qaAcceptPrefixes": [
+      "you're welcome",
+      "youre welcome",
+      "you are welcome",
+      "welcome",
+      "no problem",
+      "my pleasure",
+      "anytime"
+    ]
+  },
+  {
+    "id": 9,
+    "word": "Let me check",
+    "pos": "phrase",
+    "phonetic": "/lɛt miː tʃɛk/",
+    "bangla": "আমাকে একটু দেখতে দিন / চেক করে দেখি",
+    "patternTip": "কোনো তথ্য নিশ্চিত হওয়ার আগে বলুন Let me check — এরপর বলতে পারেন my phone / the schedule।",
+    "example": "Q: Do we have a class tomorrow? — A: Let me check my calendar.",
+    "example_bn": "প্রশ্ন: আগামীকাল কি আমাদের ক্লাস আছে? — উত্তর: আমাকে একটু ক্যালেন্ডারটা দেখে নিতে দিন।",
+    "qaPrompt": "What time does the train leave?",
+    "qaPromptBn": "ট্রেনটা কয়টায় ছাড়বে?",
+    "qaSampleReplies": [
+      "Let me check my phone",
+      "Let me check the schedule",
+      "Just a second, let me check"
+    ],
+    "qaSampleRepliesBn": [
+      "আমাকে একটু ফোনটা দেখে নিতে দিন",
+      "আমাকে একটু সময়সূচিটা চেক করতে দিন",
+      "এক সেকেন্ড, আমাকে একটু দেখতে দিন"
+    ],
+    "qaAcceptPrefixes": [
+      "let me check",
+      "i will check",
+      "i'll check",
+      "just a second",
+      "wait",
+      "checking"
+    ]
+  },
+  {
+    "id": 10,
+    "word": "Never mind",
+    "pos": "phrase",
+    "phonetic": "/ˈnɛvər maɪnd/",
+    "bangla": "বাদ দিন / কিছু মনে করবেন না",
+    "patternTip": "কোনো বিষয় আর গুরুত্ব না দিতে বা আগের কথা বাতিল করতে বলুন Never mind।",
+    "example": "Q: Did you want to tell me something? — A: Never mind, I already solved it.",
+    "example_bn": "প্রশ্ন: আপনি কি আমাকে কিছু বলতে চেয়েছিলেন? — উত্তর: বাদ দিন, আমি সমাধান করে ফেলেছি।",
+    "qaPrompt": "Sorry, I couldn't find the file you asked for.",
+    "qaPromptBn": "দুঃখিত, আপনি যে ফাইলটা চেয়েছিলেন আমি সেটা খুঁজে পাইনি।",
+    "qaSampleReplies": [
+      "Never mind, it's okay",
+      "Never mind, I found it myself",
+      "Never mind, don't worry"
+    ],
+    "qaSampleRepliesBn": [
+      "বাদ দিন, সমস্যা নেই",
+      "বাদ দিন, আমি নিজেই পেয়ে গেছি",
+      "ওহ, কিছু মনে করবেন না, চিন্তা করবেন না"
+    ],
+    "qaAcceptPrefixes": [
+      "never mind",
+      "nevermind",
+      "it's okay",
+      "its okay",
+      "no problem",
+      "don't worry",
+      "forget it"
+    ]
+  }
+]

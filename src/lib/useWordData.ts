@@ -1,19 +1,8 @@
 "use client";
 
 import { useCallback, useEffect, useState } from "react";
-import { dataLoader } from "./dataLoader";
+import { dataLoader, type Word } from "./dataLoader";
 import { errorLogger } from "./errorLogger";
-
-interface Word {
-  word: string;
-  pos: string;
-  phonetic: string;
-  bangla: string;
-  example: string;
-  example_bn?: string;
-  synonyms?: string[];
-  antonyms?: string[];
-}
 
 interface UseWordDataResult {
   words: Word[];

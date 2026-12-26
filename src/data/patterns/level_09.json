@@ -1,0 +1,309 @@
+[
+  {
+    "id": 1,
+    "word": "Can you help me?",
+    "pos": "question",
+    "phonetic": "/kæn juː hɛlp miː/",
+    "bangla": "আপনি কি আমাকে সাহায্য করতে পারবেন?",
+    "patternTip": "সাহায্য চাইতে সবচেয়ে সহজ প্রশ্ন Can you help me? — উত্তর: Sure / Of course, how can I help?",
+    "example": "Q: Can you help me carry this bag? — A: Sure, no problem!",
+    "example_bn": "প্রশ্ন: এই ব্যাগটা নিতে আমাকে একটু সাহায্য করতে পারবেন? — উত্তর: অবশ্যই, কোনো সমস্যা নেই!",
+    "qaPrompt": "Can you help me?",
+    "qaPromptBn": "আপনি কি আমাকে সাহায্য করতে পারবেন?",
+    "qaSampleReplies": [
+      "Sure, what do you need?",
+      "Of course, how can I help?",
+      "Yes, no problem at all"
+    ],
+    "qaSampleRepliesBn": [
+      "অবশ্যই, কী দরকার বলুন?",
+      "নিশ্চয়ই, কীভাবে সাহায্য করতে পারি?",
+      "হ্যাঁ, কোনো সমস্যা নেই"
+    ],
+    "qaAcceptPrefixes": [
+      "sure",
+      "of course",
+      "yes",
+      "no problem",
+      "okay",
+      "happy to",
+      "sorry"
+    ]
+  },
+  {
+    "id": 2,
+    "word": "Can I sit here?",
+    "pos": "question",
+    "phonetic": "/kæn aɪ sɪt hɪr/",
+    "bangla": "আমি কি এখানে বসতে পারি?",
+    "patternTip": "কোথাও বসার আগে অনুমতি নিতে বলুন Can I sit here? — উত্তর: Yes, please go ahead।",
+    "example": "Q: Can I sit here? — A: Yes, please feel free to sit.",
+    "example_bn": "প্রশ্ন: আমি কি এখানে বসতে পারি? — উত্তর: জি, নিশ্চিন্তে বসুন।",
+    "qaPrompt": "Can I sit here?",
+    "qaPromptBn": "আমি কি এখানে বসতে পারি?",
+    "qaSampleReplies": [
+      "Yes, please sit down",
+      "Sure, go ahead",
+      "Sorry, someone is sitting here"
+    ],
+    "qaSampleRepliesBn": [
+      "জি, দয়া করে বসুন",
+      "অবশ্যই, বসুন",
+      "দুঃখিত, এখানে একজন বসেছে"
+    ],
+    "qaAcceptPrefixes": [
+      "yes",
+      "sure",
+      "of course",
+      "please",
+      "go ahead",
+      "no",
+      "sorry"
+    ]
+  },
+  {
+    "id": 3,
+    "word": "Can I ask a question?",
+    "pos": "question",
+    "phonetic": "/kæn aɪ æsk ə ˈkwɛstʃən/",
+    "bangla": "আমি কি একটা প্রশ্ন করতে পারি?",
+    "patternTip": "ক্লাসে বা অফিসে প্রশ্ন করার আগে ভদ্রভাবে বলুন Can I ask a question? — উত্তর: Sure, go ahead।",
+    "example": "Q: Excuse me, can I ask a question? — A: Sure, what would you like to know?",
+    "example_bn": "প্রশ্ন: মাফ করবেন, আমি কি একটা প্রশ্ন করতে পারি? — উত্তর: অবশ্যই, আপনি কী জানতে চান?",
+    "qaPrompt": "Can I ask a question?",
+    "qaPromptBn": "আমি কি একটা প্রশ্ন করতে পারি?",
+    "qaSampleReplies": [
+      "Sure, go ahead",
+      "Yes, please ask",
+      "Of course, what is your question?"
+    ],
+    "qaSampleRepliesBn": [
+      "অবশ্যই, করুন",
+      "হ্যাঁ, দয়া করে জিজ্ঞেস করুন",
+      "নিশ্চয়ই, আপনার প্রশ্ন কী?"
+    ],
+    "qaAcceptPrefixes": [
+      "sure",
+      "yes",
+      "of course",
+      "go ahead",
+      "please",
+      "okay"
+    ]
+  },
+  {
+    "id": 4,
+    "word": "Can you wait a second?",
+    "pos": "question",
+    "phonetic": "/kæn juː weɪt ə ˈsɛkənd/",
+    "bangla": "আপনি কি এক সেকেন্ড অপেক্ষা করতে পারবেন?",
+    "patternTip": "কাউকে একটু দাঁড়াতে অনুরোধ করতে বলুন Can you wait a second? — উত্তর: Sure, take your time।",
+    "example": "Q: Can you wait a second? — A: Sure, take your time.",
+    "example_bn": "প্রশ্ন: আপনি কি এক সেকেন্ড অপেক্ষা করতে পারবেন? — উত্তর: অবশ্যই, সময় নিয়ে করুন।",
+    "qaPrompt": "Can you wait a second?",
+    "qaPromptBn": "আপনি কি এক সেকেন্ড অপেক্ষা করতে পারবেন?",
+    "qaSampleReplies": [
+      "Sure, take your time",
+      "Yes, no problem",
+      "Okay, I will wait here"
+    ],
+    "qaSampleRepliesBn": [
+      "অবশ্যই, সময় নিয়ে করুন",
+      "হ্যাঁ, কোনো সমস্যা নেই",
+      "ঠিক আছে, আমি এখানে অপেক্ষা করছি"
+    ],
+    "qaAcceptPrefixes": [
+      "sure",
+      "yes",
+      "okay",
+      "ok",
+      "no problem",
+      "take your time",
+      "of course"
+    ]
+  },
+  {
+    "id": 5,
+    "word": "Can you hear me?",
+    "pos": "question",
+    "phonetic": "/kæn juː hɪr miː/",
+    "bangla": "আপনি কি আমার কথা শুনতে পাচ্ছেন?",
+    "patternTip": "ফোন বা অনলাইন মিটিংয়ে কথা শোনা যাচ্ছে কিনা জানতে বলুন Can you hear me? — উত্তর: Yes, I can hear you clearly।",
+    "example": "Q: Hello, can you hear me? — A: Yes, I can hear you loud and clear.",
+    "example_bn": "প্রশ্ন: হ্যালো, আপনি কি আমাকে শুনতে পাচ্ছেন? — উত্তর: হ্যাঁ, আমি পরিষ্কার শুনতে পাচ্ছি।",
+    "qaPrompt": "Hello, can you hear me?",
+    "qaPromptBn": "হ্যালো, আপনি কি আমার কথা শুনতে পাচ্ছেন?",
+    "qaSampleReplies": [
+      "Yes, I can hear you clearly",
+      "No, your voice is breaking up",
+      "Yes, loud and clear"
+    ],
+    "qaSampleRepliesBn": [
+      "হ্যাঁ, আমি পরিষ্কার শুনতে পাচ্ছি",
+      "না, আপনার কথা ভেঙে ভেঙে আসছে",
+      "হ্যাঁ, একদম পরিষ্কার শোনা যাচ্ছে"
+    ],
+    "qaAcceptPrefixes": [
+      "yes",
+      "no",
+      "i can hear",
+      "loud and clear",
+      "clearly",
+      "sorry",
+      "barely"
+    ]
+  },
+  {
+    "id": 6,
+    "word": "Could you open the door?",
+    "pos": "question",
+    "phonetic": "/kʊd juː ˈoʊpən ðə dɔːr/",
+    "bangla": "আপনি কি দরজাটা একটু খুলতে পারবেন?",
+    "patternTip": "ভদ্রভাবে কোনো অনুরোধ করতে Can-এর বদলে Could ব্যবহার করুন: Could you + কাজ? — উত্তর: Sure, right away।",
+    "example": "Q: Could you open the door, please? — A: Sure, let me get it for you.",
+    "example_bn": "প্রশ্ন: দয়া করে দরজাটা একটু খুলবেন? — উত্তর: অবশ্যই, আমি খুলে দিচ্ছি।",
+    "qaPrompt": "Could you open the door, please?",
+    "qaPromptBn": "দয়া করে দরজাটা একটু খুলতে পারবেন?",
+    "qaSampleReplies": [
+      "Sure, right away",
+      "Of course, no problem",
+      "Yes, let me open it"
+    ],
+    "qaSampleRepliesBn": [
+      "অবশ্যই, এখনই খুলছি",
+      "নিশ্চয়ই, কোনো সমস্যা নেই",
+      "হ্যাঁ, আমি খুলে দিচ্ছি"
+    ],
+    "qaAcceptPrefixes": [
+      "sure",
+      "of course",
+      "yes",
+      "okay",
+      "no problem",
+      "right away"
+    ]
+  },
+  {
+    "id": 7,
+    "word": "Can I borrow your pen?",
+    "pos": "question",
+    "phonetic": "/kæn aɪ ˈbɑːroʊ jʊr pɛn/",
+    "bangla": "আমি কি তোমার কলমটা একটু ধার নিতে পারি?",
+    "patternTip": "কিছু সময়ের জন্য কোনো জিনিস নিতে বলুন Can I borrow your ...? — উত্তর: Sure, here you go।",
+    "example": "Q: Can I borrow your pen for a minute? — A: Sure, here you go.",
+    "example_bn": "প্রশ্ন: আমি কি এক মিনিটের জন্য তোমার কলমটা নিতে পারি? — উত্তর: অবশ্যই, এই নাও।",
+    "qaPrompt": "Can I borrow your pen?",
+    "qaPromptBn": "আমি কি তোমার কলমটা একটু ধার নিতে পারি?",
+    "qaSampleReplies": [
+      "Sure, here you go",
+      "Yes, of course! Take it",
+      "Sorry, I don't have an extra pen"
+    ],
+    "qaSampleRepliesBn": [
+      "অবশ্যই, এই নাও",
+      "হ্যাঁ, নিশ্চয়ই! নাও",
+      "দুঃখিত, আমার কাছে বাড়তি কলম নেই"
+    ],
+    "qaAcceptPrefixes": [
+      "sure",
+      "yes",
+      "of course",
+      "here you go",
+      "take it",
+      "no problem",
+      "sorry"
+    ]
+  },
+  {
+    "id": 8,
+    "word": "Can we talk later?",
+    "pos": "question",
+    "phonetic": "/kæn wiː tɔːk ˈleɪtər/",
+    "bangla": "আমরা কি পরে কথা বলতে পারি?",
+    "patternTip": "ব্যস্ত থাকলে পরে কথা বলার অনুরোধ করতে বলুন Can we talk later? — উত্তর: Sure, call me when you are free।",
+    "example": "Q: I am in a meeting. Can we talk later? — A: Sure, no problem! Call me later.",
+    "example_bn": "প্রশ্ন: আমি একটা মিটিংয়ে আছি। আমরা কি পরে কথা বলতে পারি? — উত্তর: অবশ্যই, সমস্যা নেই! পরে কল দিও।",
+    "qaPrompt": "Can we talk later?",
+    "qaPromptBn": "আমরা কি পরে কথা বলতে পারি?",
+    "qaSampleReplies": [
+      "Sure, call me when you are free",
+      "Okay, talk to you later",
+      "Yes, no problem at all"
+    ],
+    "qaSampleRepliesBn": [
+      "অবশ্যই, ফ্রি হলে কল দিও",
+      "ঠিক আছে, পরে কথা হবে",
+      "হ্যাঁ, কোনো সমস্যা নেই"
+    ],
+    "qaAcceptPrefixes": [
+      "sure",
+      "okay",
+      "ok",
+      "yes",
+      "no problem",
+      "of course",
+      "talk to you"
+    ]
+  },
+  {
+    "id": 9,
+    "word": "Could you show me?",
+    "pos": "question",
+    "phonetic": "/kʊd juː ʃoʊ miː/",
+    "bangla": "আপনি কি আমাকে একটু দেখাবেন?",
+    "patternTip": "কোনো জিনিস বা কাজ কীভাবে করে তা দেখতে চাইলে বলুন Could you show me? — উত্তর: Sure, let me show you।",
+    "example": "Q: Could you show me how this app works? — A: Sure, look at the screen.",
+    "example_bn": "প্রশ্ন: এই অ্যাপটা কীভাবে কাজ করে আমাকে একটু দেখাবেন? — উত্তর: অবশ্যই, স্ক্রিনের দিকে দেখুন।",
+    "qaPrompt": "Could you show me?",
+    "qaPromptBn": "আপনি কি আমাকে একটু দেখাবেন?",
+    "qaSampleReplies": [
+      "Sure, let me show you",
+      "Of course, watch this",
+      "Yes, it is very easy to do"
+    ],
+    "qaSampleRepliesBn": [
+      "অবশ্যই, আমি আপনাকে দেখাচ্ছি",
+      "নিশ্চয়ই, এটা দেখুন",
+      "হ্যাঁ, এটা করা খুব সহজ"
+    ],
+    "qaAcceptPrefixes": [
+      "sure",
+      "of course",
+      "yes",
+      "okay",
+      "let me",
+      "no problem"
+    ]
+  },
+  {
+    "id": 10,
+    "word": "Can I pay by bKash?",
+    "pos": "question",
+    "phonetic": "/kæn aɪ peɪ baɪ biːˈkæʃ/",
+    "bangla": "আমি কি বিকাশে পেমেন্ট করতে পারি?",
+    "patternTip": "পেমেন্টের মাধ্যম জানতে বলুন Can I pay by + মাধ্যম (bKash / card / cash)? — উত্তর: Yes, we accept bKash।",
+    "example": "Q: Can I pay by bKash? — A: Yes, here is our merchant number.",
+    "example_bn": "প্রশ্ন: আমি কি বিকাশে পেমেন্ট করতে পারি? — উত্তর: জি, এই নিন আমাদের মার্চেন্ট নাম্বার।",
+    "qaPrompt": "Can I pay by bKash?",
+    "qaPromptBn": "আমি কি বিকাশে পেমেন্ট করতে পারি?",
+    "qaSampleReplies": [
+      "Yes, we accept bKash",
+      "Sure, please scan the QR code",
+      "Sorry, we only accept cash"
+    ],
+    "qaSampleRepliesBn": [
+      "জি, আমরা বিকাশ নিই",
+      "অবশ্যই, দয়া করে কিউআর কোড স্ক্যান করুন",
+      "দুঃখিত, আমরা শুধু ক্যাশ নিই"
+    ],
+    "qaAcceptPrefixes": [
+      "yes",
+      "sure",
+      "of course",
+      "no",
+      "sorry",
+      "we accept",
+      "cash only"
+    ]
+  }
+]

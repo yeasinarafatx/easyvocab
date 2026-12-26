@@ -1,0 +1,320 @@
+[
+  {
+    "id": 1,
+    "word": "Are you ready?",
+    "pos": "question",
+    "phonetic": "/ɑːr juː ˈrɛdi/",
+    "bangla": "আপনি কি প্রস্তুত?",
+    "patternTip": "কেউ তৈরি কিনা জানতে বলুন Are you ready? — উত্তর: Yes, I am ready বা Not yet।",
+    "example": "Q: Are you ready to start? — A: Yes, I am ready!",
+    "example_bn": "প্রশ্ন: আপনি কি শুরু করার জন্য প্রস্তুত? — উত্তর: হ্যাঁ, আমি প্রস্তুত!",
+    "qaPrompt": "Are you ready?",
+    "qaPromptBn": "আপনি কি প্রস্তুত?",
+    "qaSampleReplies": [
+      "Yes, I am ready",
+      "Almost ready, give me a minute",
+      "Not yet, please wait"
+    ],
+    "qaSampleRepliesBn": [
+      "হ্যাঁ, আমি প্রস্তুত",
+      "প্রায় প্রস্তুত, আমাকে এক মিনিট দিন",
+      "এখনো না, একটু অপেক্ষা করুন"
+    ],
+    "qaAcceptPrefixes": [
+      "yes",
+      "no",
+      "not yet",
+      "almost",
+      "i am ready",
+      "i'm ready",
+      "im ready",
+      "ready"
+    ]
+  },
+  {
+    "id": 2,
+    "word": "Are you busy right now?",
+    "pos": "question",
+    "phonetic": "/ɑːr juː ˈbɪzi raɪt naʊ/",
+    "bangla": "আপনি কি এখন ব্যস্ত?",
+    "patternTip": "কথা বলার আগে কেউ ফ্রি আছে কিনা জানতে বলুন Are you busy right now? — উত্তর: No, I am free বা Yes, a little bit।",
+    "example": "Q: Are you busy right now? — A: No, I am free. Tell me.",
+    "example_bn": "প্রশ্ন: আপনি কি এখন ব্যস্ত? — উত্তর: না, আমি ফ্রি আছি। বলুন।",
+    "qaPrompt": "Are you busy right now?",
+    "qaPromptBn": "আপনি কি এখন ব্যস্ত?",
+    "qaSampleReplies": [
+      "No, I am free right now",
+      "Yes, I am a little busy",
+      "Not really, what's up?"
+    ],
+    "qaSampleRepliesBn": [
+      "না, আমি এখন ফ্রি আছি",
+      "হ্যাঁ, আমি একটু ব্যস্ত আছি",
+      "তেমন না, কী হয়েছে বলো?"
+    ],
+    "qaAcceptPrefixes": [
+      "yes",
+      "no",
+      "not really",
+      "i am free",
+      "i'm free",
+      "i am busy",
+      "i'm busy",
+      "a little"
+    ]
+  },
+  {
+    "id": 3,
+    "word": "Are you okay?",
+    "pos": "question",
+    "phonetic": "/ɑːr juː oʊˈkeɪ/",
+    "bangla": "আপনি কি ঠিক আছেন?",
+    "patternTip": "কেউ চিন্তিত বা ক্লান্ত লাগলে খোঁজ নিতে বলুন Are you okay? — উত্তর: Yes, I am okay বা I am just tired।",
+    "example": "Q: You look tired. Are you okay? — A: Yes, I am okay, just need some rest.",
+    "example_bn": "প্রশ্ন: আপনাকে ক্লান্ত দেখাচ্ছে। আপনি কি ঠিক আছেন? — উত্তর: হ্যাঁ, আমি ঠিক আছি, শুধু একটু বিশ্রাম দরকার।",
+    "qaPrompt": "Are you okay?",
+    "qaPromptBn": "আপনি কি ঠিক আছেন?",
+    "qaSampleReplies": [
+      "Yes, I am okay, thanks",
+      "I am fine, don't worry",
+      "I am just a little tired"
+    ],
+    "qaSampleRepliesBn": [
+      "হ্যাঁ, আমি ঠিক আছি, ধন্যবাদ",
+      "আমি ভালো আছি, চিন্তা করবেন না",
+      "আমি শুধু একটু ক্লান্ত"
+    ],
+    "qaAcceptPrefixes": [
+      "yes",
+      "no",
+      "i am okay",
+      "i'm okay",
+      "i am fine",
+      "i'm fine",
+      "i am good",
+      "i'm good",
+      "i am just",
+      "i'm just"
+    ]
+  },
+  {
+    "id": 4,
+    "word": "Are you coming?",
+    "pos": "question",
+    "phonetic": "/ɑːr juː ˈkʌmɪŋ/",
+    "bangla": "তুমি কি আসছো?",
+    "patternTip": "কেউ সাথে যাচ্ছে বা আসছে কিনা জানতে বলুন Are you coming? — উত্তর: Yes, I am coming বা No, I can't।",
+    "example": "Q: We are going for lunch. Are you coming? — A: Yes, I am coming in five minutes.",
+    "example_bn": "প্রশ্ন: আমরা লাঞ্চে যাচ্ছি। তুমি কি আসছো? — উত্তর: হ্যাঁ, আমি পাঁচ মিনিটের মধ্যে আসছি।",
+    "qaPrompt": "Are you coming?",
+    "qaPromptBn": "তুমি কি আসছো?",
+    "qaSampleReplies": [
+      "Yes, I am coming right now",
+      "Yes, wait for me",
+      "Sorry, I can't make it today"
+    ],
+    "qaSampleRepliesBn": [
+      "হ্যাঁ, আমি এখনই আসছি",
+      "হ্যাঁ, আমার জন্য অপেক্ষা করো",
+      "দুঃখিত, আজ আমার যাওয়া হবে না"
+    ],
+    "qaAcceptPrefixes": [
+      "yes",
+      "no",
+      "sorry",
+      "i am coming",
+      "i'm coming",
+      "on my way",
+      "maybe",
+      "wait"
+    ]
+  },
+  {
+    "id": 5,
+    "word": "Are you sure?",
+    "pos": "question",
+    "phonetic": "/ɑːr juː ʃʊr/",
+    "bangla": "আপনি কি নিশ্চিত?",
+    "patternTip": "কোনো কথা বা সিদ্ধান্ত নিশ্চিত করতে বলুন Are you sure? — উত্তর: Yes, I am sure বা I think so।",
+    "example": "Q: Are you sure about the time? — A: Yes, I am 100% sure.",
+    "example_bn": "প্রশ্ন: সময়টার ব্যাপারে আপনি কি নিশ্চিত? — উত্তর: হ্যাঁ, আমি শতভাগ নিশ্চিত।",
+    "qaPrompt": "Are you sure?",
+    "qaPromptBn": "আপনি কি নিশ্চিত?",
+    "qaSampleReplies": [
+      "Yes, I am completely sure",
+      "Yes, of course",
+      "I am not sure, let me check"
+    ],
+    "qaSampleRepliesBn": [
+      "হ্যাঁ, আমি পুরোপুরি নিশ্চিত",
+      "হ্যাঁ, অবশ্যই",
+      "আমি নিশ্চিত না, আমাকে একটু দেখতে দিন"
+    ],
+    "qaAcceptPrefixes": [
+      "yes",
+      "no",
+      "i am sure",
+      "i'm sure",
+      "not sure",
+      "i am not sure",
+      "i think so",
+      "of course",
+      "definitely"
+    ]
+  },
+  {
+    "id": 6,
+    "word": "Is it true?",
+    "pos": "question",
+    "phonetic": "/ɪz ɪt truː/",
+    "bangla": "এটা কি সত্যি?",
+    "patternTip": "কোনো খবর সত্যি কিনা জানতে বলুন Is it true? — উত্তর: Yes, it is true বা No, it is not true।",
+    "example": "Q: Is it true that tomorrow is a holiday? — A: Yes, it is true!",
+    "example_bn": "প্রশ্ন: আগামীকাল ছুটি, এটা কি সত্যি? — উত্তর: হ্যাঁ, এটা সত্যি!",
+    "qaPrompt": "Is it true?",
+    "qaPromptBn": "এটা কি সত্যি?",
+    "qaSampleReplies": [
+      "Yes, it is true",
+      "No, it is just a rumor",
+      "I am not sure if it is true"
+    ],
+    "qaSampleRepliesBn": [
+      "হ্যাঁ, এটা সত্যি",
+      "না, এটা শুধু গুজব",
+      "এটা সত্যি কিনা আমি নিশ্চিত না"
+    ],
+    "qaAcceptPrefixes": [
+      "yes",
+      "no",
+      "it is true",
+      "it's true",
+      "not true",
+      "i am not sure",
+      "i'm not sure",
+      "maybe"
+    ]
+  },
+  {
+    "id": 7,
+    "word": "Is this seat free?",
+    "pos": "question",
+    "phonetic": "/ɪz ðɪs siːt friː/",
+    "bangla": "এই সিটটা কি খালি আছে?",
+    "patternTip": "বাসে, ক্যাফেতে বা ক্লাসে বসার আগে ভদ্রভাবে বলুন Is this seat free? — উত্তর: Yes, go ahead বা Sorry, it is taken।",
+    "example": "Q: Excuse me, is this seat free? — A: Yes, please have a seat.",
+    "example_bn": "প্রশ্ন: মাফ করবেন, এই সিটটা কি খালি আছে? — উত্তর: জি, দয়া করে বসুন।",
+    "qaPrompt": "Excuse me, is this seat free?",
+    "qaPromptBn": "মাফ করবেন, এই সিটটা কি খালি আছে?",
+    "qaSampleReplies": [
+      "Yes, please sit down",
+      "Yes, it is free",
+      "Sorry, someone is sitting here"
+    ],
+    "qaSampleRepliesBn": [
+      "জি, দয়া করে বসুন",
+      "হ্যাঁ, এটা খালি আছে",
+      "দুঃখিত, এখানে একজন বসেছে"
+    ],
+    "qaAcceptPrefixes": [
+      "yes",
+      "no",
+      "sorry",
+      "sure",
+      "please sit",
+      "go ahead",
+      "it is free",
+      "it is taken"
+    ]
+  },
+  {
+    "id": 8,
+    "word": "Is everything okay?",
+    "pos": "question",
+    "phonetic": "/ɪz ˈɛvriθɪŋ oʊˈkeɪ/",
+    "bangla": "সব কিছু কি ঠিক আছে?",
+    "patternTip": "সব ঠিকঠাক আছে কিনা খোঁজ নিতে বলুন Is everything okay? — উত্তর: Yes, everything is fine।",
+    "example": "Q: Is everything okay? — A: Yes, everything is fine, thank you.",
+    "example_bn": "প্রশ্ন: সব কিছু কি ঠিক আছে? — উত্তর: হ্যাঁ, সব কিছু ঠিক আছে, ধন্যবাদ।",
+    "qaPrompt": "Is everything okay?",
+    "qaPromptBn": "সব কিছু কি ঠিক আছে?",
+    "qaSampleReplies": [
+      "Yes, everything is fine",
+      "Yes, all good here",
+      "Actually, I need a little help"
+    ],
+    "qaSampleRepliesBn": [
+      "হ্যাঁ, সব কিছু ঠিক আছে",
+      "হ্যাঁ, এখানে সব ভালো",
+      "আসলে, আমার একটু সাহায্য দরকার"
+    ],
+    "qaAcceptPrefixes": [
+      "yes",
+      "no",
+      "everything is",
+      "all good",
+      "actually",
+      "i am fine",
+      "it is fine"
+    ]
+  },
+  {
+    "id": 9,
+    "word": "Is he your brother?",
+    "pos": "question",
+    "phonetic": "/ɪz hiː jʊr ˈbrʌðər/",
+    "bangla": "উনি কি আপনার ভাই?",
+    "patternTip": "কারও সম্পর্ক জানতে বলুন Is he your ...? — উত্তর: Yes, he is বা No, he is my friend।",
+    "example": "Q: Is he your brother? — A: No, he is my cousin.",
+    "example_bn": "প্রশ্ন: উনি কি আপনার ভাই? — উত্তর: না, সে আমার কাজিন।",
+    "qaPrompt": "Is he your brother?",
+    "qaPromptBn": "উনি কি আপনার ভাই?",
+    "qaSampleReplies": [
+      "Yes, he is my younger brother",
+      "No, he is my friend",
+      "No, he is my cousin"
+    ],
+    "qaSampleRepliesBn": [
+      "হ্যাঁ, সে আমার ছোট ভাই",
+      "না, সে আমার বন্ধু",
+      "না, সে আমার কাজিন"
+    ],
+    "qaAcceptPrefixes": [
+      "yes",
+      "no",
+      "he is ",
+      "he's ",
+      "hes "
+    ]
+  },
+  {
+    "id": 10,
+    "word": "Is it far from here?",
+    "pos": "question",
+    "phonetic": "/ɪz ɪt fɑːr frʌm hɪr/",
+    "bangla": "এটা কি এখান থেকে অনেক দূরে?",
+    "patternTip": "কোনো জায়গা কাছাকাছি নাকি দূরে জানতে বলুন Is it far from here? — উত্তর: No, it is very close বা Yes, a bit far।",
+    "example": "Q: Is the hospital far from here? — A: No, it is just a five-minute walk.",
+    "example_bn": "প্রশ্ন: হাসপাতালটা কি এখান থেকে দূরে? — উত্তর: না, মাত্র পাঁচ মিনিটের হাঁটা পথ।",
+    "qaPrompt": "Is it far from here?",
+    "qaPromptBn": "এটা কি এখান থেকে দূরে?",
+    "qaSampleReplies": [
+      "No, it is very close",
+      "No, just a five-minute walk",
+      "Yes, it is a bit far"
+    ],
+    "qaSampleRepliesBn": [
+      "না, এটা খুব কাছে",
+      "না, মাত্র পাঁচ মিনিটের হাঁটা পথ",
+      "হ্যাঁ, এটা একটু দূরে"
+    ],
+    "qaAcceptPrefixes": [
+      "yes",
+      "no",
+      "not far",
+      "very close",
+      "it is ",
+      "it's ",
+      "just "
+    ]
+  }
+]

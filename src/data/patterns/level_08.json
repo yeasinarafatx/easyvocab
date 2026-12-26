@@ -1,0 +1,302 @@
+[
+  {
+    "id": 1,
+    "word": "Do you understand?",
+    "pos": "question",
+    "phonetic": "/duː juː ˌʌndərˈstænd/",
+    "bangla": "আপনি কি বুঝতে পারছেন?",
+    "patternTip": "কেউ আপনার কথা বুঝেছে কিনা জানতে বলুন Do you understand? — উত্তর: Yes, I understand বা No, please explain again।",
+    "example": "Q: Do you understand the rules? — A: Yes, I understand clearly.",
+    "example_bn": "প্রশ্ন: আপনি কি নিয়মগুলো বুঝতে পেরেছেন? — উত্তর: হ্যাঁ, আমি পরিষ্কার বুঝতে পেরেছি।",
+    "qaPrompt": "Do you understand?",
+    "qaPromptBn": "আপনি কি বুঝতে পারছেন?",
+    "qaSampleReplies": [
+      "Yes, I understand",
+      "Yes, I understand clearly",
+      "Not fully, could you explain again?"
+    ],
+    "qaSampleRepliesBn": [
+      "হ্যাঁ, আমি বুঝতে পারছি",
+      "হ্যাঁ, আমি পরিষ্কার বুঝেছি",
+      "পুরোপুরি না, আরেকবার বুঝিয়ে বলবেন?"
+    ],
+    "qaAcceptPrefixes": [
+      "yes",
+      "no",
+      "i understand",
+      "not fully",
+      "not really",
+      "sorry",
+      "got it"
+    ]
+  },
+  {
+    "id": 2,
+    "word": "Do you speak English?",
+    "pos": "question",
+    "phonetic": "/duː juː spiːk ˈɪŋɡlɪʃ/",
+    "bangla": "আপনি কি ইংরেজি বলেন?",
+    "patternTip": "কেউ কোনো ভাষা জানে কিনা জানতে বলুন Do you speak ...? — উত্তর: Yes, a little বা Yes, I do।",
+    "example": "Q: Do you speak English? — A: Yes, I speak a little English.",
+    "example_bn": "প্রশ্ন: আপনি কি ইংরেজি বলেন? — উত্তর: জি, আমি একটু একটু ইংরেজি বলি।",
+    "qaPrompt": "Do you speak English?",
+    "qaPromptBn": "আপনি কি ইংরেজি বলেন?",
+    "qaSampleReplies": [
+      "Yes, I speak a little English",
+      "Yes, I am learning English",
+      "Yes, I do"
+    ],
+    "qaSampleRepliesBn": [
+      "হ্যাঁ, আমি একটু ইংরেজি বলি",
+      "হ্যাঁ, আমি ইংরেজি শিখছি",
+      "হ্যাঁ, আমি বলি"
+    ],
+    "qaAcceptPrefixes": [
+      "yes",
+      "no",
+      "a little",
+      "i speak",
+      "i am learning",
+      "i'm learning"
+    ]
+  },
+  {
+    "id": 3,
+    "word": "Do you have time?",
+    "pos": "question",
+    "phonetic": "/duː juː hæv taɪm/",
+    "bangla": "আপনার কি সময় আছে?",
+    "patternTip": "কথা বলার বা দেখা করার সময় আছে কিনা জানতে বলুন Do you have time? — উত্তর: Yes, I have time বা Sorry, I am busy।",
+    "example": "Q: Do you have time to talk? — A: Yes, I have ten minutes right now.",
+    "example_bn": "প্রশ্ন: আপনার কি কথা বলার সময় আছে? — উত্তর: হ্যাঁ, এখন আমার দশ মিনিট সময় আছে।",
+    "qaPrompt": "Do you have time?",
+    "qaPromptBn": "আপনার কি সময় আছে?",
+    "qaSampleReplies": [
+      "Yes, I have time right now",
+      "Sure, how can I help?",
+      "Sorry, I am a bit busy right now"
+    ],
+    "qaSampleRepliesBn": [
+      "হ্যাঁ, এখন আমার সময় আছে",
+      "অবশ্যই, কীভাবে সাহায্য করতে পারি?",
+      "দুঃখিত, আমি এখন একটু ব্যস্ত আছি"
+    ],
+    "qaAcceptPrefixes": [
+      "yes",
+      "no",
+      "sure",
+      "sorry",
+      "i have time",
+      "i am free",
+      "i am busy"
+    ]
+  },
+  {
+    "id": 4,
+    "word": "Do you like coffee?",
+    "pos": "question",
+    "phonetic": "/duː juː laɪk ˈkɔːfi/",
+    "bangla": "আপনি কি কফি পছন্দ করেন?",
+    "patternTip": "কারও পছন্দ জানতে বলুন Do you like + জিনিস? — উত্তর: Yes, I like it বা No, I prefer tea।",
+    "example": "Q: Do you like coffee? — A: Yes, I love coffee, especially in the morning.",
+    "example_bn": "প্রশ্ন: আপনি কি কফি পছন্দ করেন? — উত্তর: হ্যাঁ, আমি কফি খুব ভালোবাসি, বিশেষ করে সকালে।",
+    "qaPrompt": "Do you like coffee?",
+    "qaPromptBn": "আপনি কি কফি পছন্দ করেন?",
+    "qaSampleReplies": [
+      "Yes, I love coffee",
+      "No, I prefer tea",
+      "Yes, I like coffee a lot"
+    ],
+    "qaSampleRepliesBn": [
+      "হ্যাঁ, আমি কফি খুব ভালোবাসি",
+      "না, আমি চা বেশি পছন্দ করি",
+      "হ্যাঁ, আমি কফি খুব পছন্দ করি"
+    ],
+    "qaAcceptPrefixes": [
+      "yes",
+      "no",
+      "i like",
+      "i love",
+      "i prefer",
+      "not really"
+    ]
+  },
+  {
+    "id": 5,
+    "word": "Do you know him?",
+    "pos": "question",
+    "phonetic": "/duː juː noʊ hɪm/",
+    "bangla": "তুমি কি ওকে চেনো?",
+    "patternTip": "কাউকে চেনে কিনা জানতে বলুন Do you know him/her? — উত্তর: Yes, I know him বা No, I don't।",
+    "example": "Q: Do you know him? — A: Yes, he is my classmate.",
+    "example_bn": "প্রশ্ন: তুমি কি ওকে চেনো? — উত্তর: হ্যাঁ, সে আমার সহপাঠী।",
+    "qaPrompt": "Do you know him?",
+    "qaPromptBn": "তুমি কি ওকে চেনো?",
+    "qaSampleReplies": [
+      "Yes, I know him well",
+      "No, I don't know him",
+      "Yes, we went to school together"
+    ],
+    "qaSampleRepliesBn": [
+      "হ্যাঁ, আমি ওকে ভালো করে চিনি",
+      "না, আমি ওকে চিনি না",
+      "হ্যাঁ, আমরা একই স্কুলে পড়তাম"
+    ],
+    "qaAcceptPrefixes": [
+      "yes",
+      "no",
+      "i know",
+      "i don't know",
+      "i do not know",
+      "not really"
+    ]
+  },
+  {
+    "id": 6,
+    "word": "Did you eat?",
+    "pos": "question",
+    "phonetic": "/dɪd juː iːt/",
+    "bangla": "তুমি কি খেয়েছো?",
+    "patternTip": "কেউ খেয়েছে কিনা জানতে বলুন Did you eat? — উত্তর: Yes, I ate বা Not yet।",
+    "example": "Q: Did you eat lunch yet? — A: Yes, I ate an hour ago.",
+    "example_bn": "প্রশ্ন: তুমি কি দুপুরের খাবার খেয়েছো? — উত্তর: হ্যাঁ, এক ঘণ্টা আগে খেয়েছি।",
+    "qaPrompt": "Did you eat?",
+    "qaPromptBn": "তুমি কি খেয়েছো?",
+    "qaSampleReplies": [
+      "Yes, I already ate",
+      "Not yet, I will eat soon",
+      "No, I am hungry"
+    ],
+    "qaSampleRepliesBn": [
+      "হ্যাঁ, আমি আগেই খেয়ে নিয়েছি",
+      "এখনো না, একটু পরেই খাব",
+      "না, আমার খিদে পেয়েছে"
+    ],
+    "qaAcceptPrefixes": [
+      "yes",
+      "no",
+      "not yet",
+      "i ate",
+      "i already",
+      "i had"
+    ]
+  },
+  {
+    "id": 7,
+    "word": "Did you sleep well?",
+    "pos": "question",
+    "phonetic": "/dɪd juː sliːp wɛl/",
+    "bangla": "তোমার ঘুম কি ভালো হয়েছে?",
+    "patternTip": "সকালে কারও ঘুম কেমন হলো জানতে বলুন Did you sleep well? — উত্তর: Yes, I slept well বা Not really।",
+    "example": "Q: Good morning! Did you sleep well? — A: Yes, I slept really well.",
+    "example_bn": "প্রশ্ন: শুভ সকাল! তোমার ঘুম কি ভালো হয়েছে? — উত্তর: হ্যাঁ, আমার খুব ভালো ঘুম হয়েছে।",
+    "qaPrompt": "Did you sleep well?",
+    "qaPromptBn": "তোমার ঘুম কি ভালো হয়েছে?",
+    "qaSampleReplies": [
+      "Yes, I slept very well",
+      "Not really, I stayed up late",
+      "Yes, thank you! How about you?"
+    ],
+    "qaSampleRepliesBn": [
+      "হ্যাঁ, আমার খুব ভালো ঘুম হয়েছে",
+      "তেমন না, আমি অনেক রাত জেগেছিলাম",
+      "হ্যাঁ, ধন্যবাদ! তোমার কেমন হলো?"
+    ],
+    "qaAcceptPrefixes": [
+      "yes",
+      "no",
+      "not really",
+      "i slept",
+      "pretty well"
+    ]
+  },
+  {
+    "id": 8,
+    "word": "Did you call me?",
+    "pos": "question",
+    "phonetic": "/dɪd juː kɔːl miː/",
+    "bangla": "তুমি কি আমাকে কল করেছিলে?",
+    "patternTip": "মিসড কল দেখলে জিজ্ঞেস করুন Did you call me? — উত্তর: Yes, I called you বা No, I didn't।",
+    "example": "Q: Hey, did you call me earlier? — A: Yes, I wanted to ask about tomorrow.",
+    "example_bn": "প্রশ্ন: এই, তুমি কি আগে আমাকে কল করেছিলে? — উত্তর: হ্যাঁ, আগামীকালের ব্যাপারে জানতে চেয়েছিলাম।",
+    "qaPrompt": "Did you call me?",
+    "qaPromptBn": "তুমি কি আমাকে কল করেছিলে?",
+    "qaSampleReplies": [
+      "Yes, I called you ten minutes ago",
+      "No, I didn't call you",
+      "Yes, I wanted to talk to you"
+    ],
+    "qaSampleRepliesBn": [
+      "হ্যাঁ, দশ মিনিট আগে কল করেছিলাম",
+      "না, আমি তোমাকে কল করিনি",
+      "হ্যাঁ, তোমার সাথে কথা বলতে চেয়েছিলাম"
+    ],
+    "qaAcceptPrefixes": [
+      "yes",
+      "no",
+      "i called",
+      "i didn't",
+      "sorry"
+    ]
+  },
+  {
+    "id": 9,
+    "word": "Did you finish it?",
+    "pos": "question",
+    "phonetic": "/dɪd juː ˈfɪnɪʃ ɪt/",
+    "bangla": "তুমি কি ওটা শেষ করেছো?",
+    "patternTip": "কোনো কাজ শেষ হয়েছে কিনা জানতে বলুন Did you finish it? — উত্তর: Yes, I finished it বা Almost done।",
+    "example": "Q: Did you finish your homework? — A: Yes, I finished it last night.",
+    "example_bn": "প্রশ্ন: তুমি কি তোমার হোমওয়ার্ক শেষ করেছো? — উত্তর: হ্যাঁ, গত রাতেই শেষ করেছি।",
+    "qaPrompt": "Did you finish it?",
+    "qaPromptBn": "তুমি কি ওটা শেষ করেছো?",
+    "qaSampleReplies": [
+      "Yes, I finished it",
+      "Almost done, just five more minutes",
+      "Not yet, I am still working on it"
+    ],
+    "qaSampleRepliesBn": [
+      "হ্যাঁ, আমি শেষ করে ফেলেছি",
+      "প্রায় শেষ, আর মাত্র পাঁচ মিনিট",
+      "এখনো না, আমি এখনো কাজ করছি"
+    ],
+    "qaAcceptPrefixes": [
+      "yes",
+      "no",
+      "not yet",
+      "almost",
+      "i finished",
+      "done"
+    ]
+  },
+  {
+    "id": 10,
+    "word": "Did you see that?",
+    "pos": "question",
+    "phonetic": "/dɪd juː siː ðæt/",
+    "bangla": "তুমি কি ওটা দেখলে?",
+    "patternTip": "হঠাৎ কোনো ঘটনা ঘটলে অন্যজন দেখেছে কিনা জানতে বলুন Did you see that? — উত্তর: Yes, I saw it বা No, what happened?",
+    "example": "Q: Whoa, did you see that goal? — A: Yes, it was amazing!",
+    "example_bn": "প্রশ্ন: বাহ, তুমি কি ওই গোলটা দেখলে? — উত্তর: হ্যাঁ, অসাধারণ ছিল!",
+    "qaPrompt": "Did you see that?",
+    "qaPromptBn": "তুমি কি ওটা দেখলে?",
+    "qaSampleReplies": [
+      "Yes, I saw it! That was crazy",
+      "No, I missed it",
+      "Yes, it was amazing!"
+    ],
+    "qaSampleRepliesBn": [
+      "হ্যাঁ, দেখলাম! দারুণ ছিল",
+      "না, আমি দেখতে পারিনি",
+      "হ্যাঁ, অসাধারণ ছিল!"
+    ],
+    "qaAcceptPrefixes": [
+      "yes",
+      "no",
+      "i saw",
+      "i missed",
+      "what happened",
+      "yeah"
+    ]
+  }
+]

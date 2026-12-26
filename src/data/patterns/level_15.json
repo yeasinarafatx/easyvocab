@@ -1,0 +1,285 @@
+[
+  {
+    "id": 1,
+    "word": "I went to the market",
+    "pos": "phrase",
+    "phonetic": "/aɪ wɛnt tə ðə ˈmɑːrkɪt/",
+    "bangla": "আমি বাজারে গিয়েছিলাম",
+    "patternTip": "I went to + [জায়গা] — 'go'-এর অতীত রূপ 'went'; কোথাও গিয়েছিলেন বোঝাতে বলুন।",
+    "example": "Q: Where were you this morning? — A: I went to the market.",
+    "example_bn": "প্রশ্ন: আজ সকালে তুমি কোথায় ছিলে? — উত্তর: আমি বাজারে গিয়েছিলাম।",
+    "qaPrompt": "Where did you go earlier today?",
+    "qaPromptBn": "আজ একটু আগে তুমি কোথায় গিয়েছিলে?",
+    "qaSampleReplies": [
+      "I went to the market.",
+      "I went to the market to buy vegetables.",
+      "I went to the market with my mom."
+    ],
+    "qaSampleRepliesBn": [
+      "আমি বাজারে গিয়েছিলাম।",
+      "আমি সবজি কিনতে বাজারে গিয়েছিলাম।",
+      "আমি মায়ের সাথে বাজারে গিয়েছিলাম।"
+    ],
+    "qaAcceptPrefixes": [
+      "i went to the market",
+      "i went to market",
+      "went to the market"
+    ]
+  },
+  {
+    "id": 2,
+    "word": "I saw him yesterday",
+    "pos": "phrase",
+    "phonetic": "/aɪ sɔː hɪm ˈjɛstərdeɪ/",
+    "bangla": "আমি তাকে গতকাল দেখেছিলাম",
+    "patternTip": "I saw + [কাকে] + yesterday — 'see'-এর অতীত রূপ 'saw'; কাউকে দেখেছিলেন বোঝাতে বলুন।",
+    "example": "Q: Have you seen Rafi lately? — A: Yes, I saw him yesterday.",
+    "example_bn": "প্রশ্ন: ইদানীং রাফিকে দেখেছো নাকি? — উত্তর: হ্যাঁ, আমি তাকে গতকাল দেখেছিলাম।",
+    "qaPrompt": "When was the last time you saw Hasan?",
+    "qaPromptBn": "তুমি শেষ কবে হাসানকে দেখেছিলে?",
+    "qaSampleReplies": [
+      "I saw him yesterday.",
+      "I saw him yesterday evening.",
+      "I saw him yesterday at the shop."
+    ],
+    "qaSampleRepliesBn": [
+      "আমি তাকে গতকাল দেখেছিলাম।",
+      "আমি তাকে গতকাল সন্ধ্যায় দেখেছিলাম।",
+      "আমি তাকে গতকাল দোকানে দেখেছিলাম।"
+    ],
+    "qaAcceptPrefixes": [
+      "i saw him yesterday",
+      "i saw him",
+      "yes, i saw him yesterday",
+      "saw him yesterday"
+    ]
+  },
+  {
+    "id": 3,
+    "word": "I already ate",
+    "pos": "phrase",
+    "phonetic": "/aɪ ɔːlˈrɛdi eɪt/",
+    "bangla": "আমি ইতিমধ্যেই খেয়ে নিয়েছি",
+    "patternTip": "I already + [past verb] — কোনো কাজ আগেই শেষ করে ফেললে 'already' বসান।",
+    "example": "Q: Do you want some lunch? — A: No thanks, I already ate.",
+    "example_bn": "প্রশ্ন: তুমি কি দুপুরের খাবার খাবে? — উত্তর: না ধন্যবাদ, আমি ইতিমধ্যেই খেয়ে নিয়েছি।",
+    "qaPrompt": "Are you hungry? Let's order some food!",
+    "qaPromptBn": "তোমার কি খিদে পেয়েছে? চলো কিছু খাবার অর্ডার করি!",
+    "qaSampleReplies": [
+      "I already ate.",
+      "No thanks, I already ate.",
+      "I already ate at home."
+    ],
+    "qaSampleRepliesBn": [
+      "আমি ইতিমধ্যেই খেয়ে নিয়েছি।",
+      "না ধন্যবাদ, আমি ইতিমধ্যেই খেয়ে নিয়েছি।",
+      "আমি বাসা থেকেই খেয়ে এসেছি।"
+    ],
+    "qaAcceptPrefixes": [
+      "i already ate",
+      "no, i already ate",
+      "no i already ate",
+      "no thanks, i already ate",
+      "no thanks i already ate",
+      "already ate"
+    ]
+  },
+  {
+    "id": 4,
+    "word": "I just arrived",
+    "pos": "phrase",
+    "phonetic": "/aɪ dʒʌst əˈraɪvd/",
+    "bangla": "আমি এইমাত্র পৌঁছালাম",
+    "patternTip": "I just + [past verb] — কাজটা একদম এইমাত্র হয়েছে বোঝাতে 'just' ব্যবহার করুন।",
+    "example": "Q: Have you been waiting long? — A: No, I just arrived.",
+    "example_bn": "প্রশ্ন: তুমি কি অনেকক্ষণ ধরে অপেক্ষা করছো? — উত্তর: না, আমি এইমাত্র পৌঁছালাম।",
+    "qaPrompt": "Sorry I'm late! Have you been here for a long time?",
+    "qaPromptBn": "দেরি করার জন্য দুঃখিত! তুমি কি অনেকক্ষণ ধরে এখানে আছো?",
+    "qaSampleReplies": [
+      "I just arrived.",
+      "No worries, I just arrived.",
+      "I just arrived five minutes ago."
+    ],
+    "qaSampleRepliesBn": [
+      "আমি এইমাত্র পৌঁছালাম।",
+      "সমস্যা নেই, আমি এইমাত্র পৌঁছালাম।",
+      "আমি মাত্র পাঁচ মিনিট আগে পৌঁছালাম।"
+    ],
+    "qaAcceptPrefixes": [
+      "i just arrived",
+      "no, i just arrived",
+      "no i just arrived",
+      "no worries, i just arrived",
+      "just arrived"
+    ]
+  },
+  {
+    "id": 5,
+    "word": "I finished my work",
+    "pos": "phrase",
+    "phonetic": "/aɪ ˈfɪnɪʃt maɪ wɜːrk/",
+    "bangla": "আমি আমার কাজ শেষ করেছি",
+    "patternTip": "I finished + [কাজ] — কোনো কাজ সম্পূর্ণ শেষ করে ফেললে 'I finished...' বলুন।",
+    "example": "Q: Are you still busy? — A: No, I finished my work.",
+    "example_bn": "প্রশ্ন: তুমি কি এখনো ব্যস্ত? — উত্তর: না, আমি আমার কাজ শেষ করেছি।",
+    "qaPrompt": "Are you free to go out for tea now?",
+    "qaPromptBn": "তুমি কি এখন চা খেতে বাইরে যাওয়ার জন্য ফ্রি?",
+    "qaSampleReplies": [
+      "I finished my work.",
+      "Yes, I finished my work just now.",
+      "I finished my work early today."
+    ],
+    "qaSampleRepliesBn": [
+      "আমি আমার কাজ শেষ করেছি।",
+      "হ্যাঁ, আমি এইমাত্র আমার কাজ শেষ করেছি।",
+      "আমি আজ তাড়াতাড়ি আমার কাজ শেষ করেছি।"
+    ],
+    "qaAcceptPrefixes": [
+      "i finished my work",
+      "yes, i finished my work",
+      "yes i finished my work",
+      "i just finished my work",
+      "finished my work"
+    ]
+  },
+  {
+    "id": 6,
+    "word": "I forgot my keys",
+    "pos": "phrase",
+    "phonetic": "/aɪ fərˈɡɑːt maɪ kiːz/",
+    "bangla": "আমি আমার চাবি ভুলে গেছি",
+    "patternTip": "I forgot + [জিনিস] — 'forget'-এর অতীত রূপ 'forgot'; কিছু ফেলে এলে এটি বলুন।",
+    "example": "Q: Why are you going back inside? — A: I forgot my keys.",
+    "example_bn": "প্রশ্ন: তুমি আবার ভেতরে যাচ্ছ কেন? — উত্তর: আমি আমার চাবি ভুলে গেছি।",
+    "qaPrompt": "Wait, why did you stop? Did you leave something behind?",
+    "qaPromptBn": "দাঁড়াও, থামলে কেন? কিছু কি ফেলে এসেছো?",
+    "qaSampleReplies": [
+      "I forgot my keys.",
+      "Oh no, I forgot my keys at home.",
+      "I forgot my keys on the table."
+    ],
+    "qaSampleRepliesBn": [
+      "আমি আমার চাবি ভুলে গেছি।",
+      "ওহ না, আমি বাসায় আমার চাবি ভুলে এসেছি।",
+      "আমি টেবিলের ওপর আমার চাবি ভুলে এসেছি।"
+    ],
+    "qaAcceptPrefixes": [
+      "i forgot my keys",
+      "oh no, i forgot my keys",
+      "yes, i forgot my keys",
+      "forgot my keys"
+    ]
+  },
+  {
+    "id": 7,
+    "word": "I bought a new phone",
+    "pos": "phrase",
+    "phonetic": "/aɪ bɔːt ə nuː foʊn/",
+    "bangla": "আমি একটা নতুন ফোন কিনেছি",
+    "patternTip": "I bought + [জিনিস] — 'buy'-এর অতীত রূপ 'bought' (উচ্চারণ: বট); কিছু কিনলে বলুন।",
+    "example": "Q: That looks nice! Is it new? — A: Yes, I bought a new phone.",
+    "example_bn": "প্রশ্ন: এটা তো দারুণ লাগছে! নতুন নাকি? — উত্তর: হ্যাঁ, আমি একটা নতুন ফোন কিনেছি।",
+    "qaPrompt": "Hey, what's in your hand? Is that new?",
+    "qaPromptBn": "এই যে, তোমার হাতে কী? ওটা কি নতুন?",
+    "qaSampleReplies": [
+      "I bought a new phone.",
+      "Yes, I bought a new phone yesterday.",
+      "I bought a new phone from Bashundhara."
+    ],
+    "qaSampleRepliesBn": [
+      "আমি একটা নতুন ফোন কিনেছি।",
+      "হ্যাঁ, আমি গতকাল একটা নতুন ফোন কিনেছি।",
+      "আমি বসুন্ধরা থেকে একটা নতুন ফোন কিনেছি।"
+    ],
+    "qaAcceptPrefixes": [
+      "i bought a new phone",
+      "yes, i bought a new phone",
+      "yes i bought a new phone",
+      "bought a new phone"
+    ]
+  },
+  {
+    "id": 8,
+    "word": "I met my friend",
+    "pos": "phrase",
+    "phonetic": "/aɪ mɛt maɪ frɛnd/",
+    "bangla": "আমি আমার বন্ধুর সাথে দেখা করেছিলাম",
+    "patternTip": "I met + [ব্যক্তি] — 'meet'-এর অতীত রূপ 'met'; কারও সাথে দেখা হলে 'with' ছাড়াই 'met' বলুন।",
+    "example": "Q: What did you do this afternoon? — A: I met my friend.",
+    "example_bn": "প্রশ্ন: আজ বিকেলে কী করলে? — উত্তর: আমি আমার বন্ধুর সাথে দেখা করেছিলাম।",
+    "qaPrompt": "Who did you hang out with yesterday?",
+    "qaPromptBn": "গতকাল কার সাথে আড্ডা দিলে?",
+    "qaSampleReplies": [
+      "I met my friend.",
+      "I met my old friend at the cafe.",
+      "I met my friend after work."
+    ],
+    "qaSampleRepliesBn": [
+      "আমি আমার বন্ধুর সাথে দেখা করেছিলাম।",
+      "আমি ক্যাফেতে আমার পুরোনো বন্ধুর সাথে দেখা করেছিলাম।",
+      "আমি অফিসের পর আমার বন্ধুর সাথে দেখা করেছিলাম।"
+    ],
+    "qaAcceptPrefixes": [
+      "i met my friend",
+      "i met my old friend",
+      "i met a friend",
+      "met my friend"
+    ]
+  },
+  {
+    "id": 9,
+    "word": "It was really good",
+    "pos": "phrase",
+    "phonetic": "/ɪt wʌz ˈrɪəli ɡʊd/",
+    "bangla": "এটা সত্যিই খুব ভালো ছিল",
+    "patternTip": "It was + [কেমন ছিল] — অতীতের কোনো খাবার, সিনেমা বা অভিজ্ঞতার প্রশংসা করতে বলুন।",
+    "example": "Q: How was the biryani? — A: It was really good.",
+    "example_bn": "প্রশ্ন: বিরিয়ানিটা কেমন ছিল? — উত্তর: এটা সত্যিই খুব ভালো ছিল।",
+    "qaPrompt": "How was the restaurant you tried last night?",
+    "qaPromptBn": "গত রাতে যে রেস্টুরেন্টে গেলে সেটা কেমন ছিল?",
+    "qaSampleReplies": [
+      "It was really good.",
+      "The food was amazing, it was really good.",
+      "It was really good, you should try it."
+    ],
+    "qaSampleRepliesBn": [
+      "এটা সত্যিই খুব ভালো ছিল।",
+      "খাবারটা অসাধারণ ছিল, সত্যিই খুব ভালো ছিল।",
+      "এটা সত্যিই খুব ভালো ছিল, তোমারও যাওয়া উচিত।"
+    ],
+    "qaAcceptPrefixes": [
+      "it was really good",
+      "it was very good",
+      "it was good",
+      "really good"
+    ]
+  },
+  {
+    "id": 10,
+    "word": "I had a busy day",
+    "pos": "phrase",
+    "phonetic": "/aɪ hæd ə ˈbɪzi deɪ/",
+    "bangla": "আমার খুব ব্যস্ত একটা দিন গেল",
+    "patternTip": "I had a + [কেমন] + day — 'have'-এর অতীত রূপ 'had'; দিনটা কেমন কাটল তা জানাতে বলুন।",
+    "example": "Q: You look tired. How was work? — A: I had a busy day.",
+    "example_bn": "প্রশ্ন: তোমাকে ক্লান্ত লাগছে। অফিস কেমন গেল? — উত্তর: আমার খুব ব্যস্ত একটা দিন গেল।",
+    "qaPrompt": "Welcome home! How was your day today?",
+    "qaPromptBn": "বাসায় স্বাগতম! আজকের দিনটা কেমন কাটল?",
+    "qaSampleReplies": [
+      "I had a busy day.",
+      "I had a really busy day at work.",
+      "I had a very busy day today."
+    ],
+    "qaSampleRepliesBn": [
+      "আমার খুব ব্যস্ত একটা দিন গেল।",
+      "অফিসে আমার সত্যিই খুব ব্যস্ত দিন গেল।",
+      "আজ আমার ভীষণ ব্যস্ত একটা দিন কাটল।"
+    ],
+    "qaAcceptPrefixes": [
+      "i had a busy day",
+      "i had a really busy day",
+      "i had a very busy day",
+      "had a busy day"
+    ]
+  }
+]

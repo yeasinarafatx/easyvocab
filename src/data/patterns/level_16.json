@@ -1,0 +1,290 @@
+[
+  {
+    "id": 1,
+    "word": "I didn't know that",
+    "pos": "phrase",
+    "phonetic": "/aɪ ˈdɪdənt noʊ ðæt/",
+    "bangla": "আমি ওটা জানতাম না",
+    "patternTip": "I didn't + [মূল verb] — অতীতে কোনো কাজ করেননি বোঝাতে 'didn't'-এর পর verb-এর মূল রূপ বসে।",
+    "example": "Q: The office is closed tomorrow. — A: Oh really? I didn't know that.",
+    "example_bn": "প্রশ্ন: আগামীকাল অফিস বন্ধ। — উত্তর: ওহ তাই নাকি? আমি ওটা জানতাম না।",
+    "qaPrompt": "Did you know that the class was cancelled today?",
+    "qaPromptBn": "তুমি কি জানতে যে আজ ক্লাস বাতিল হয়েছে?",
+    "qaSampleReplies": [
+      "I didn't know that.",
+      "Really? I didn't know that.",
+      "No, I didn't know that at all."
+    ],
+    "qaSampleRepliesBn": [
+      "আমি ওটা জানতাম না।",
+      "সত্যি? আমি ওটা জানতাম না।",
+      "না, আমি ওটা একদমই জানতাম না।"
+    ],
+    "qaAcceptPrefixes": [
+      "i didn't know that",
+      "i did not know that",
+      "i didn't know",
+      "i did not know",
+      "really? i didn't know",
+      "no, i didn't know",
+      "didn't know that"
+    ]
+  },
+  {
+    "id": 2,
+    "word": "I didn't see your message",
+    "pos": "phrase",
+    "phonetic": "/aɪ ˈdɪdənt siː jʊr ˈmɛsɪdʒ/",
+    "bangla": "আমি তোমার মেসেজ দেখিনি",
+    "patternTip": "I didn't see + [জিনিস] — 'didn't'-এর পর 'saw' নয়, মূল রূপ 'see' ব্যবহার করুন।",
+    "example": "Q: Why didn't you reply earlier? — A: Sorry, I didn't see your message.",
+    "example_bn": "প্রশ্ন: আগে রিপ্লাই দাওনি কেন? — উত্তর: দুঃখিত, আমি তোমার মেসেজ দেখিনি।",
+    "qaPrompt": "I texted you two hours ago! Why didn't you reply?",
+    "qaPromptBn": "আমি তোমাকে দুই ঘণ্টা আগে মেসেজ দিয়েছিলাম! উত্তর দাওনি কেন?",
+    "qaSampleReplies": [
+      "I didn't see your message.",
+      "Sorry, I didn't see your message.",
+      "My phone was silent, I didn't see your message."
+    ],
+    "qaSampleRepliesBn": [
+      "আমি তোমার মেসেজ দেখিনি।",
+      "দুঃখিত, আমি তোমার মেসেজ দেখিনি।",
+      "আমার ফোন সাইলেন্ট ছিল, আমি তোমার মেসেজ দেখিনি।"
+    ],
+    "qaAcceptPrefixes": [
+      "i didn't see your message",
+      "i did not see your message",
+      "sorry, i didn't see your message",
+      "sorry i didn't see your message",
+      "didn't see your message"
+    ]
+  },
+  {
+    "id": 3,
+    "word": "I didn't hear you",
+    "pos": "phrase",
+    "phonetic": "/aɪ ˈdɪdənt hɪr juː/",
+    "bangla": "আমি তোমার কথা শুনতে পাইনি",
+    "patternTip": "I didn't hear + [ব্যক্তি/জিনিস] — শব্দের কারণে কিছু শুনতে না পেলে ভদ্রভাবে এটি বলুন।",
+    "example": "Q: I called your name twice! — A: Sorry, I didn't hear you.",
+    "example_bn": "প্রশ্ন: আমি দুবার তোমার নাম ধরে ডাকলাম! — উত্তর: দুঃখিত, আমি তোমার কথা শুনতে পাইনি।",
+    "qaPrompt": "Hey, I asked you a question just now! Did you hear me?",
+    "qaPromptBn": "এই যে, আমি একটু আগে তোমাকে একটা প্রশ্ন করলাম! শুনতে পাওনি?",
+    "qaSampleReplies": [
+      "I didn't hear you.",
+      "Sorry, I didn't hear you clearly.",
+      "It's noisy here, I didn't hear you."
+    ],
+    "qaSampleRepliesBn": [
+      "আমি তোমার কথা শুনতে পাইনি।",
+      "দুঃখিত, আমি তোমার কথা স্পষ্ট শুনতে পাইনি।",
+      "এখানে অনেক শব্দ, আমি তোমার কথা শুনতে পাইনি।"
+    ],
+    "qaAcceptPrefixes": [
+      "i didn't hear you",
+      "i did not hear you",
+      "sorry, i didn't hear you",
+      "sorry i didn't hear you",
+      "didn't hear you"
+    ]
+  },
+  {
+    "id": 4,
+    "word": "I couldn't come yesterday",
+    "pos": "phrase",
+    "phonetic": "/aɪ ˈkʊdənt kʌm ˈjɛstərdeɪ/",
+    "bangla": "আমি গতকাল আসতে পারিনি",
+    "patternTip": "I couldn't + [কাজ] — অতীতে কোনো কাজ করতে পারেননি বোঝাতে 'couldn't' ব্যবহার করুন।",
+    "example": "Q: Where were you at the party? — A: Sorry, I couldn't come yesterday.",
+    "example_bn": "প্রশ্ন: পার্টিতে তুমি কোথায় ছিলে? — উত্তর: দুঃখিত, আমি গতকাল আসতে পারিনি।",
+    "qaPrompt": "We missed you at class! What happened?",
+    "qaPromptBn": "ক্লাসে তোমাকে খুব মিস করেছি! কী হয়েছিল?",
+    "qaSampleReplies": [
+      "I couldn't come yesterday.",
+      "Sorry, I couldn't come yesterday.",
+      "I was busy, so I couldn't come yesterday."
+    ],
+    "qaSampleRepliesBn": [
+      "আমি গতকাল আসতে পারিনি।",
+      "দুঃখিত, আমি গতকাল আসতে পারিনি।",
+      "আমি ব্যস্ত ছিলাম, তাই গতকাল আসতে পারিনি।"
+    ],
+    "qaAcceptPrefixes": [
+      "i couldn't come yesterday",
+      "i could not come yesterday",
+      "i couldn't come",
+      "i could not come",
+      "sorry, i couldn't come",
+      "couldn't come"
+    ]
+  },
+  {
+    "id": 5,
+    "word": "I wasn't feeling well",
+    "pos": "phrase",
+    "phonetic": "/aɪ ˈwʌzənt ˈfiːlɪŋ wɛl/",
+    "bangla": "আমার শরীরটা ভালো লাগছিল না",
+    "patternTip": "I wasn't feeling well — অসুস্থতার কারণে অনুপস্থিত থাকার সবচেয়ে স্বাভাবিক ব্যাখ্যা।",
+    "example": "Q: Why did you leave work early? — A: I wasn't feeling well.",
+    "example_bn": "প্রশ্ন: অফিস থেকে এত তাড়াতাড়ি চলে গেলে কেন? — উত্তর: আমার শরীরটা ভালো লাগছিল না।",
+    "qaPrompt": "Why didn't you come to the office yesterday?",
+    "qaPromptBn": "গতকাল অফিসে আসোনি কেন?",
+    "qaSampleReplies": [
+      "I wasn't feeling well.",
+      "I wasn't feeling well yesterday.",
+      "Sorry, I wasn't feeling well at all."
+    ],
+    "qaSampleRepliesBn": [
+      "আমার শরীরটা ভালো লাগছিল না।",
+      "গতকাল আমার শরীরটা ভালো লাগছিল না।",
+      "দুঃখিত, আমার শরীরটা একদমই ভালো লাগছিল না।"
+    ],
+    "qaAcceptPrefixes": [
+      "i wasn't feeling well",
+      "i was not feeling well",
+      "sorry, i wasn't feeling well",
+      "wasn't feeling well"
+    ]
+  },
+  {
+    "id": 6,
+    "word": "It wasn't my fault",
+    "pos": "phrase",
+    "phonetic": "/ɪt ˈwʌzənt maɪ fɔːlt/",
+    "bangla": "এটা আমার দোষ ছিল না",
+    "patternTip": "It wasn't + [কার] + fault — কোনো ভুল আপনার কারণে হয়নি তা জানাতে এটি বলুন।",
+    "example": "Q: Who broke this glass? — A: Honestly, it wasn't my fault.",
+    "example_bn": "প্রশ্ন: এই গ্লাসটা কে ভেঙেছে? — উত্তর: সত্যি বলতে, এটা আমার দোষ ছিল না।",
+    "qaPrompt": "The project got delayed! Are you responsible for it?",
+    "qaPromptBn": "প্রজেক্টটা দেরি হয়ে গেল! এর জন্য কি তুমি দায়ী?",
+    "qaSampleReplies": [
+      "It wasn't my fault.",
+      "No, it wasn't my fault.",
+      "Trust me, it wasn't my fault at all."
+    ],
+    "qaSampleRepliesBn": [
+      "এটা আমার দোষ ছিল না।",
+      "না, এটা আমার দোষ ছিল না।",
+      "বিশ্বাস করো, এটা মোটেও আমার দোষ ছিল না।"
+    ],
+    "qaAcceptPrefixes": [
+      "it wasn't my fault",
+      "it was not my fault",
+      "no, it wasn't my fault",
+      "no it wasn't my fault",
+      "wasn't my fault"
+    ]
+  },
+  {
+    "id": 7,
+    "word": "I missed the bus",
+    "pos": "phrase",
+    "phonetic": "/aɪ mɪst ðə bʌs/",
+    "bangla": "আমি বাসটা মিস করেছি",
+    "patternTip": "I missed + [যানবাহন/ক্লাস] — বাস, ট্রেন বা ক্লাস ধরতে না পারলে 'missed' বলুন।",
+    "example": "Q: Why are you so late today? — A: I missed the bus.",
+    "example_bn": "প্রশ্ন: আজ তোমার এত দেরি হলো কেন? — উত্তর: আমি বাসটা মিস করেছি।",
+    "qaPrompt": "You are twenty minutes late! What happened?",
+    "qaPromptBn": "তোমার বিশ মিনিট দেরি হয়ে গেছে! কী হলো?",
+    "qaSampleReplies": [
+      "I missed the bus.",
+      "Sorry, I missed the bus this morning.",
+      "I missed the bus, so I took a rickshaw."
+    ],
+    "qaSampleRepliesBn": [
+      "আমি বাসটা মিস করেছি।",
+      "দুঃখিত, আজ সকালে আমি বাসটা মিস করেছি।",
+      "আমি বাসটা মিস করেছি, তাই রিকশা নিয়েছি।"
+    ],
+    "qaAcceptPrefixes": [
+      "i missed the bus",
+      "sorry, i missed the bus",
+      "sorry i missed the bus",
+      "missed the bus"
+    ]
+  },
+  {
+    "id": 8,
+    "word": "I tried to call you",
+    "pos": "phrase",
+    "phonetic": "/aɪ traɪd tə kɔːl juː/",
+    "bangla": "আমি তোমাকে ফোন করার চেষ্টা করেছিলাম",
+    "patternTip": "I tried to + [কাজ] — কোনো কিছু করার চেষ্টা করেছিলেন বোঝাতে 'tried to' বলুন।",
+    "example": "Q: Why didn't you inform me? — A: I tried to call you, but your phone was off.",
+    "example_bn": "প্রশ্ন: আমাকে জানাওনি কেন? — উত্তর: আমি তোমাকে ফোন করার চেষ্টা করেছিলাম, কিন্তু তোমার ফোন বন্ধ ছিল।",
+    "qaPrompt": "Why didn't you tell me you were coming?",
+    "qaPromptBn": "তুমি যে আসছো তা আমাকে জানাওনি কেন?",
+    "qaSampleReplies": [
+      "I tried to call you.",
+      "I tried to call you twice.",
+      "I tried to call you, but you didn't answer."
+    ],
+    "qaSampleRepliesBn": [
+      "আমি তোমাকে ফোন করার চেষ্টা করেছিলাম।",
+      "আমি তোমাকে দুবার ফোন করার চেষ্টা করেছিলাম।",
+      "আমি তোমাকে ফোন করার চেষ্টা করেছিলাম, কিন্তু তুমি ধরোনি।"
+    ],
+    "qaAcceptPrefixes": [
+      "i tried to call you",
+      "i tried calling you",
+      "tried to call you"
+    ]
+  },
+  {
+    "id": 9,
+    "word": "I forgot to reply",
+    "pos": "phrase",
+    "phonetic": "/aɪ fərˈɡɑːt tə rɪˈplaɪ/",
+    "bangla": "আমি রিপ্লাই দিতে ভুলে গেছি",
+    "patternTip": "I forgot to + [কাজ] — কোনো কাজ করতে ভুলে গেলে 'forgot to' ব্যবহার করুন।",
+    "example": "Q: Did you get my email? — A: Yes, sorry, I forgot to reply.",
+    "example_bn": "প্রশ্ন: আমার ইমেইলটা কি পেয়েছো? — উত্তর: হ্যাঁ, দুঃখিত, আমি রিপ্লাই দিতে ভুলে গেছি।",
+    "qaPrompt": "You saw my message last night, right? Why no answer?",
+    "qaPromptBn": "গত রাতে আমার মেসেজটা দেখেছিলে, তাই না? উত্তর দিলে না কেন?",
+    "qaSampleReplies": [
+      "I forgot to reply.",
+      "Sorry, I totally forgot to reply.",
+      "I was busy and I forgot to reply."
+    ],
+    "qaSampleRepliesBn": [
+      "আমি রিপ্লাই দিতে ভুলে গেছি।",
+      "দুঃখিত, আমি একদমই রিপ্লাই দিতে ভুলে গেছি।",
+      "আমি ব্যস্ত ছিলাম আর রিপ্লাই দিতে ভুলে গেছি।"
+    ],
+    "qaAcceptPrefixes": [
+      "i forgot to reply",
+      "sorry, i forgot to reply",
+      "sorry i forgot to reply",
+      "i totally forgot to reply",
+      "forgot to reply"
+    ]
+  },
+  {
+    "id": 10,
+    "word": "Nothing happened",
+    "pos": "phrase",
+    "phonetic": "/ˈnʌθɪŋ ˈhæpənd/",
+    "bangla": "কিছু হয়নি",
+    "patternTip": "Nothing happened — তেমন কিছু ঘটেনি বা সব ঠিক আছে বোঝাতে ছোট্ট এই উত্তর দিন।",
+    "example": "Q: Hey, why are you so quiet? — A: Nothing happened, I'm just tired.",
+    "example_bn": "প্রশ্ন: এই, তুমি এত চুপচাপ কেন? — উত্তর: কিছু হয়নি, আমি শুধু একটু ক্লান্ত।",
+    "qaPrompt": "You look upset. Did something happen today?",
+    "qaPromptBn": "তোমাকে মনমরা লাগছে। আজ কি কিছু হয়েছে?",
+    "qaSampleReplies": [
+      "Nothing happened.",
+      "No, nothing happened, I'm fine.",
+      "Nothing happened, don't worry."
+    ],
+    "qaSampleRepliesBn": [
+      "কিছু হয়নি।",
+      "না, কিছু হয়নি, আমি ঠিক আছি।",
+      "কিছু হয়নি, চিন্তা করো না।"
+    ],
+    "qaAcceptPrefixes": [
+      "nothing happened",
+      "no, nothing happened",
+      "no nothing happened",
+      "nothing really happened"
+    ]
+  }
+]

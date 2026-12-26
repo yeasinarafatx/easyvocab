@@ -1,0 +1,305 @@
+[
+  {
+    "id": 1,
+    "word": "I am very happy",
+    "pos": "phrase",
+    "phonetic": "/aɪ æm ˈvɛri ˈhæpi/",
+    "bangla": "আমি খুব খুশি",
+    "patternTip": "I am + [অনুভূতি] — নিজের মনের অবস্থা প্রকাশ করতে 'I am'-এর পর অনুভূতির শব্দ বসান।",
+    "example": "Q: Congratulations on your new job! — A: Thank you! I am very happy.",
+    "example_bn": "প্রশ্ন: নতুন চাকরির জন্য অভিনন্দন! — উত্তর: ধন্যবাদ! আমি খুব খুশি।",
+    "qaPrompt": "You passed your exam with top marks! How do you feel?",
+    "qaPromptBn": "তুমি দারুণ নম্বর পেয়ে পরীক্ষায় পাস করেছো! কেমন লাগছে?",
+    "qaSampleReplies": [
+      "I am very happy.",
+      "I am very happy today!",
+      "I am very happy to hear that."
+    ],
+    "qaSampleRepliesBn": [
+      "আমি খুব খুশি।",
+      "আমি আজ খুব খুশি!",
+      "এটা শুনে আমি খুব খুশি হয়েছি।"
+    ],
+    "qaAcceptPrefixes": [
+      "i am very happy",
+      "i'm very happy",
+      "i am so happy",
+      "i'm so happy",
+      "i am happy",
+      "i'm happy"
+    ]
+  },
+  {
+    "id": 2,
+    "word": "I am a bit tired",
+    "pos": "phrase",
+    "phonetic": "/aɪ æm ə bɪt ˈtaɪərd/",
+    "bangla": "আমি একটু ক্লান্ত",
+    "patternTip": "I am a bit + [অনুভূতি] — 'একটু' বোঝাতে 'a bit' বা 'a little' বসানো খুব স্বাভাবিক।",
+    "example": "Q: Want to go out tonight? — A: Maybe later, I am a bit tired.",
+    "example_bn": "প্রশ্ন: আজ রাতে বাইরে ঘুরতে যাবে? — উত্তর: হয়তো পরে, আমি একটু ক্লান্ত।",
+    "qaPrompt": "You worked all day long! How are you feeling now?",
+    "qaPromptBn": "তুমি সারাদিন কাজ করলে! এখন কেমন লাগছে?",
+    "qaSampleReplies": [
+      "I am a bit tired.",
+      "Honestly, I am a bit tired today.",
+      "I am a bit tired, so I want to rest."
+    ],
+    "qaSampleRepliesBn": [
+      "আমি একটু ক্লান্ত।",
+      "সত্যি বলতে, আমি আজ একটু ক্লান্ত।",
+      "আমি একটু ক্লান্ত, তাই বিশ্রাম নিতে চাই।"
+    ],
+    "qaAcceptPrefixes": [
+      "i am a bit tired",
+      "i'm a bit tired",
+      "i am a little tired",
+      "i'm a little tired",
+      "i am tired",
+      "i'm tired",
+      "a bit tired"
+    ]
+  },
+  {
+    "id": 3,
+    "word": "I am feeling stressed",
+    "pos": "phrase",
+    "phonetic": "/aɪ æm ˈfiːlɪŋ strɛst/",
+    "bangla": "আমি খুব চাপে আছি",
+    "patternTip": "I am feeling + [অনুভূতি] — এই মুহূর্তের মানসিক চাপ বা অনুভূতি জানাতে 'feeling' বলুন।",
+    "example": "Q: Are you okay? You look tense. — A: I am feeling stressed about work.",
+    "example_bn": "প্রশ্ন: তুমি কি ঠিক আছো? তোমাকে চিন্তিত লাগছে। — উত্তর: কাজ নিয়ে আমি খুব চাপে আছি।",
+    "qaPrompt": "You have so many deadlines this week! How are you holding up?",
+    "qaPromptBn": "এই সপ্তাহে তোমার অনেক কাজের ডেডলাইন! কেমন সামলাচ্ছো?",
+    "qaSampleReplies": [
+      "I am feeling stressed.",
+      "I am feeling stressed lately.",
+      "I am feeling stressed because of work."
+    ],
+    "qaSampleRepliesBn": [
+      "আমি খুব চাপে আছি।",
+      "ইদানীং আমি খুব চাপে আছি।",
+      "কাজের কারণে আমি খুব চাপে আছি।"
+    ],
+    "qaAcceptPrefixes": [
+      "i am feeling stressed",
+      "i'm feeling stressed",
+      "i feel stressed",
+      "i am stressed",
+      "i'm stressed",
+      "feeling stressed"
+    ]
+  },
+  {
+    "id": 4,
+    "word": "I am excited about it",
+    "pos": "phrase",
+    "phonetic": "/aɪ æm ɪkˈsaɪtɪd əˈbaʊt ɪt/",
+    "bangla": "আমি এটা নিয়ে খুব রোমাঞ্চিত",
+    "patternTip": "I am excited about + [বিষয়] — কোনো অনুষ্ঠান বা ভ্রমণ নিয়ে আগ্রহ বোঝাতে 'excited about' বলুন।",
+    "example": "Q: Tomorrow is our tour to Sajek! — A: Yes! I am excited about it.",
+    "example_bn": "প্রশ্ন: আগামীকাল আমাদের সাজেক ট্যুর! — উত্তর: হ্যাঁ! আমি এটা নিয়ে খুব রোমাঞ্চিত।",
+    "qaPrompt": "Our weekend trip starts tomorrow! How do you feel?",
+    "qaPromptBn": "আমাদের ছুটির দিনের ট্যুর আগামীকাল শুরু! তোমার কেমন লাগছে?",
+    "qaSampleReplies": [
+      "I am excited about it.",
+      "I am really excited about it!",
+      "I am so excited about our trip."
+    ],
+    "qaSampleRepliesBn": [
+      "আমি এটা নিয়ে খুব রোমাঞ্চিত।",
+      "আমি এটা নিয়ে সত্যিই খুব রোমাঞ্চিত!",
+      "আমাদের ট্যুর নিয়ে আমি ভীষণ রোমাঞ্চিত।"
+    ],
+    "qaAcceptPrefixes": [
+      "i am excited",
+      "i'm excited",
+      "i am really excited",
+      "i'm really excited",
+      "i am so excited",
+      "i'm so excited",
+      "excited about it"
+    ]
+  },
+  {
+    "id": 5,
+    "word": "I am worried about the exam",
+    "pos": "phrase",
+    "phonetic": "/aɪ æm ˈwɜːrid əˈbaʊt ði ɪɡˈzæm/",
+    "bangla": "আমি পরীক্ষা নিয়ে চিন্তিত",
+    "patternTip": "I am worried about + [বিষয়] — কোনো কিছু নিয়ে দুশ্চিন্তা থাকলে 'worried about' ব্যবহার করুন।",
+    "example": "Q: Why can't you sleep? — A: I am worried about the exam.",
+    "example_bn": "প্রশ্ন: তোমার ঘুম আসছে না কেন? — উত্তর: আমি পরীক্ষা নিয়ে চিন্তিত।",
+    "qaPrompt": "You look a bit nervous today. Is something on your mind?",
+    "qaPromptBn": "আজ তোমাকে একটু নার্ভাস লাগছে। কোনো কিছু নিয়ে ভাবছো?",
+    "qaSampleReplies": [
+      "I am worried about the exam.",
+      "Yes, I am worried about the exam tomorrow.",
+      "I am a little worried about the exam."
+    ],
+    "qaSampleRepliesBn": [
+      "আমি পরীক্ষা নিয়ে চিন্তিত।",
+      "হ্যাঁ, আগামীকালের পরীক্ষা নিয়ে আমি চিন্তিত।",
+      "আমি পরীক্ষা নিয়ে একটু চিন্তিত।"
+    ],
+    "qaAcceptPrefixes": [
+      "i am worried about",
+      "i'm worried about",
+      "yes, i am worried",
+      "yes, i'm worried",
+      "i am a little worried",
+      "worried about the exam"
+    ]
+  },
+  {
+    "id": 6,
+    "word": "I have a headache",
+    "pos": "phrase",
+    "phonetic": "/aɪ hæv ə ˈhɛdeɪk/",
+    "bangla": "আমার মাথাব্যথা করছে",
+    "patternTip": "I have a + [অসুখ] — মাথাব্যথা, জ্বর বা সর্দি হলে সবসময় 'I have a...' বলবেন।",
+    "example": "Q: Why are you turning off the lights? — A: I have a headache.",
+    "example_bn": "প্রশ্ন: তুমি লাইট বন্ধ করছো কেন? — উত্তর: আমার মাথাব্যথা করছে।",
+    "qaPrompt": "Are you okay? You've been rubbing your forehead.",
+    "qaPromptBn": "তুমি কি ঠিক আছো? অনেকক্ষণ ধরে কপালে হাত বুলাচ্ছো।",
+    "qaSampleReplies": [
+      "I have a headache.",
+      "I have a bad headache right now.",
+      "I have a slight headache, I need some tea."
+    ],
+    "qaSampleRepliesBn": [
+      "আমার মাথাব্যথা করছে।",
+      "এখন আমার প্রচণ্ড মাথাব্যথা করছে।",
+      "আমার হালকা মাথাব্যথা করছে, একটু চা দরকার।"
+    ],
+    "qaAcceptPrefixes": [
+      "i have a headache",
+      "i have a bad headache",
+      "i have a slight headache",
+      "have a headache"
+    ]
+  },
+  {
+    "id": 7,
+    "word": "I have a fever",
+    "pos": "phrase",
+    "phonetic": "/aɪ hæv ə ˈfiːvər/",
+    "bangla": "আমার জ্বর হয়েছে",
+    "patternTip": "I have a fever — জ্বর হলে 'I am fever' নয়, সবসময় 'I have a fever' বলুন।",
+    "example": "Q: Why didn't you go to class? — A: I have a fever.",
+    "example_bn": "প্রশ্ন: আজ ক্লাসে যাওনি কেন? — উত্তর: আমার জ্বর হয়েছে।",
+    "qaPrompt": "Your voice sounds weak! What's wrong?",
+    "qaPromptBn": "তোমার গলা দুর্বল শোনাচ্ছে! কী হয়েছে?",
+    "qaSampleReplies": [
+      "I have a fever.",
+      "I have a fever since last night.",
+      "I think I have a mild fever."
+    ],
+    "qaSampleRepliesBn": [
+      "আমার জ্বর হয়েছে।",
+      "গত রাত থেকে আমার জ্বর হয়েছে।",
+      "আমার মনে হয় আমার হালকা জ্বর হয়েছে।"
+    ],
+    "qaAcceptPrefixes": [
+      "i have a fever",
+      "i think i have a fever",
+      "i have a mild fever",
+      "i have a high fever",
+      "have a fever"
+    ]
+  },
+  {
+    "id": 8,
+    "word": "I feel much better now",
+    "pos": "phrase",
+    "phonetic": "/aɪ fiːl mʌtʃ ˈbɛtər naʊ/",
+    "bangla": "আমার এখন অনেক ভালো লাগছে",
+    "patternTip": "I feel much better now — অসুস্থতা বা ক্লান্তির পর সুস্থ বোধ করলে এটি বলুন।",
+    "example": "Q: How is your cold today? — A: Thanks for asking, I feel much better now.",
+    "example_bn": "প্রশ্ন: আজ তোমার সর্দি কেমন? — উত্তর: খোঁজ নেওয়ার জন্য ধন্যবাদ, আমার এখন অনেক ভালো লাগছে।",
+    "qaPrompt": "Hey, how are you feeling after taking the medicine?",
+    "qaPromptBn": "এই, ওষুধ খাওয়ার পর এখন কেমন লাগছে?",
+    "qaSampleReplies": [
+      "I feel much better now.",
+      "Alhamdulillah, I feel much better now.",
+      "I feel much better now, thank you."
+    ],
+    "qaSampleRepliesBn": [
+      "আমার এখন অনেক ভালো লাগছে।",
+      "আলহামদুলিল্লাহ, আমার এখন অনেক ভালো লাগছে।",
+      "আমার এখন অনেক ভালো লাগছে, ধন্যবাদ।"
+    ],
+    "qaAcceptPrefixes": [
+      "i feel much better",
+      "i am feeling much better",
+      "i'm feeling much better",
+      "i feel better",
+      "much better now"
+    ]
+  },
+  {
+    "id": 9,
+    "word": "I am hungry",
+    "pos": "phrase",
+    "phonetic": "/aɪ æm ˈhʌŋɡri/",
+    "bangla": "আমার খিদে পেয়েছে",
+    "patternTip": "I am hungry — ক্ষুধা লাগলে 'I have hungry' নয়, সবসময় 'I am hungry' বলুন।",
+    "example": "Q: Should we eat something now? — A: Yes, I am hungry.",
+    "example_bn": "প্রশ্ন: আমরা কি এখন কিছু খাব? — উত্তর: হ্যাঁ, আমার খিদে পেয়েছে।",
+    "qaPrompt": "It's already 3 PM and we skipped lunch! How do you feel?",
+    "qaPromptBn": "ইতিমধ্যেই বিকেল ৩টা বাজে আর আমরা দুপুরের খাবার খাইনি! কেমন লাগছে?",
+    "qaSampleReplies": [
+      "I am hungry.",
+      "I am really hungry right now.",
+      "Yes, I am very hungry, let's eat!"
+    ],
+    "qaSampleRepliesBn": [
+      "আমার খিদে পেয়েছে।",
+      "এখন আমার খুব খিদে পেয়েছে।",
+      "হ্যাঁ, আমার প্রচণ্ড খিদে পেয়েছে, চলো খাই!"
+    ],
+    "qaAcceptPrefixes": [
+      "i am hungry",
+      "i'm hungry",
+      "i am really hungry",
+      "i'm really hungry",
+      "i am very hungry",
+      "i'm very hungry",
+      "yes, i am hungry"
+    ]
+  },
+  {
+    "id": 10,
+    "word": "I am feeling sleepy",
+    "pos": "phrase",
+    "phonetic": "/aɪ æm ˈfiːlɪŋ ˈsliːpi/",
+    "bangla": "আমার ঘুম পাচ্ছে",
+    "patternTip": "I am feeling sleepy — ঘুম পেলে 'sleep' নয়, 'sleepy' শব্দটি ব্যবহার করতে হয়।",
+    "example": "Q: Are you still awake? — A: Barely, I am feeling sleepy.",
+    "example_bn": "প্রশ্ন: তুমি কি এখনো জেগে আছো? — উত্তর: কোনোমতে, আমার ঘুম পাচ্ছে।",
+    "qaPrompt": "Want to watch one more episode of this show?",
+    "qaPromptBn": "এই সিরিজের আরেকটা পর্ব দেখবে?",
+    "qaSampleReplies": [
+      "I am feeling sleepy.",
+      "No, I am feeling sleepy now.",
+      "I am feeling really sleepy, good night."
+    ],
+    "qaSampleRepliesBn": [
+      "আমার ঘুম পাচ্ছে।",
+      "না, এখন আমার ঘুম পাচ্ছে।",
+      "আমার খুব ঘুম পাচ্ছে, শুভ রাত্রি।"
+    ],
+    "qaAcceptPrefixes": [
+      "i am feeling sleepy",
+      "i'm feeling sleepy",
+      "i am feeling really sleepy",
+      "i'm feeling really sleepy",
+      "i feel sleepy",
+      "i am sleepy",
+      "i'm sleepy",
+      "no, i am feeling sleepy",
+      "no, i'm feeling sleepy",
+      "sleepy"
+    ]
+  }
+]

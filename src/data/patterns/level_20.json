@@ -1,0 +1,286 @@
+[
+  {
+    "id": 1,
+    "word": "Actually, I am busy",
+    "pos": "phrase",
+    "phonetic": "/ˈæktʃuəli aɪ æm ˈbɪzi/",
+    "bangla": "আসলে, আমি ব্যস্ত আছি",
+    "patternTip": "Actually, + [বাক্য] — ভদ্রভাবে না বলতে বা আসল কথাটা জানাতে শুরুতে 'Actually' বসান।",
+    "example": "Q: Want to watch a movie now? — A: Actually, I am busy right now.",
+    "example_bn": "প্রশ্ন: এখন কি সিনেমা দেখবে? — উত্তর: আসলে, আমি এখন ব্যস্ত আছি।",
+    "qaPrompt": "Hey, can you come over to my place right now?",
+    "qaPromptBn": "এই যে, তুমি কি এখন আমার বাসায় আসতে পারবে?",
+    "qaSampleReplies": [
+      "Actually, I am busy.",
+      "Actually, I am busy right now.",
+      "Actually, I am busy today, maybe tomorrow."
+    ],
+    "qaSampleRepliesBn": [
+      "আসলে, আমি ব্যস্ত আছি।",
+      "আসলে, আমি এখন ব্যস্ত আছি।",
+      "আসলে, আমি আজ ব্যস্ত আছি, হয়তো আগামীকাল।"
+    ],
+    "qaAcceptPrefixes": [
+      "actually, i am busy",
+      "actually i am busy",
+      "actually, i'm busy",
+      "actually i'm busy",
+      "i am busy",
+      "i'm busy"
+    ]
+  },
+  {
+    "id": 2,
+    "word": "Because it was raining",
+    "pos": "phrase",
+    "phonetic": "/bɪˈkɔːz ɪt wʌz ˈreɪnɪŋ/",
+    "bangla": "কারণ বৃষ্টি হচ্ছিল",
+    "patternTip": "Because + [কারণ] — 'Why?' প্রশ্নের সরাসরি উত্তর দিতে 'Because' দিয়ে শুরু করুন।",
+    "example": "Q: Why are you late? — A: Because it was raining.",
+    "example_bn": "প্রশ্ন: তোমার দেরি হলো কেন? — উত্তর: কারণ বৃষ্টি হচ্ছিল।",
+    "qaPrompt": "Why did you cancel the cricket match?",
+    "qaPromptBn": "তোমরা ক্রিকেট ম্যাচটা বাতিল করলে কেন?",
+    "qaSampleReplies": [
+      "Because it was raining.",
+      "Because it was raining heavily.",
+      "We cancelled it because it was raining."
+    ],
+    "qaSampleRepliesBn": [
+      "কারণ বৃষ্টি হচ্ছিল।",
+      "কারণ মুষলধারে বৃষ্টি হচ্ছিল।",
+      "বৃষ্টি হচ্ছিল বলে আমরা এটা বাতিল করেছি।"
+    ],
+    "qaAcceptPrefixes": [
+      "because it was raining",
+      "it was raining",
+      "we cancelled it because it was raining"
+    ]
+  },
+  {
+    "id": 3,
+    "word": "Maybe next time",
+    "pos": "phrase",
+    "phonetic": "/ˈmeɪbi nɛkst taɪm/",
+    "bangla": "হয়তো পরের বার",
+    "patternTip": "Maybe next time — কোনো দাওয়াত বা প্রস্তাব ভদ্রভাবে ফিরিয়ে দেওয়ার সবচেয়ে সুন্দর উত্তর।",
+    "example": "Q: Are you joining us for dinner? — A: Sorry, maybe next time.",
+    "example_bn": "প্রশ্ন: তুমি কি আমাদের সাথে ডিনারে যোগ দিচ্ছো? — উত্তর: দুঃখিত, হয়তো পরের বার।",
+    "qaPrompt": "We are going to the cinema tonight! Want to come?",
+    "qaPromptBn": "আমরা আজ রাতে সিনেমা দেখতে যাচ্ছি! যাবে নাকি?",
+    "qaSampleReplies": [
+      "Maybe next time.",
+      "Sorry, maybe next time.",
+      "Thanks for asking, maybe next time!"
+    ],
+    "qaSampleRepliesBn": [
+      "হয়তো পরের বার।",
+      "দুঃখিত, হয়তো পরের বার।",
+      "জিজ্ঞেস করার জন্য ধন্যবাদ, হয়তো পরের বার!"
+    ],
+    "qaAcceptPrefixes": [
+      "maybe next time",
+      "sorry, maybe next time",
+      "sorry maybe next time",
+      "thanks, maybe next time",
+      "next time"
+    ]
+  },
+  {
+    "id": 4,
+    "word": "Of course, why not?",
+    "pos": "phrase",
+    "phonetic": "/əv kɔːrs waɪ nɑːt/",
+    "bangla": "অবশ্যই, কেন নয়?",
+    "patternTip": "Of course, why not? — আনন্দের সাথে রাজি হতে বা হ্যাঁ বলতে দারুণ স্মার্ট উত্তর।",
+    "example": "Q: Can I borrow your pen? — A: Of course, why not?",
+    "example_bn": "প্রশ্ন: আমি কি তোমার কলমটা একটু নিতে পারি? — উত্তর: অবশ্যই, কেন নয়?",
+    "qaPrompt": "Would you like to join us for a cup of tea?",
+    "qaPromptBn": "তুমি কি আমাদের সাথে এক কাপ চা খেতে চাও?",
+    "qaSampleReplies": [
+      "Of course, why not?",
+      "Of course, why not! Let's go.",
+      "Yes, of course, why not?"
+    ],
+    "qaSampleRepliesBn": [
+      "অবশ্যই, কেন নয়?",
+      "অবশ্যই, কেন নয়! চলো যাই।",
+      "হ্যাঁ, অবশ্যই, কেন নয়?"
+    ],
+    "qaAcceptPrefixes": [
+      "of course, why not",
+      "of course why not",
+      "of course",
+      "why not",
+      "yes, of course"
+    ]
+  },
+  {
+    "id": 5,
+    "word": "Honestly, I don't know",
+    "pos": "phrase",
+    "phonetic": "/ˈɑːnɪstli aɪ doʊnt noʊ/",
+    "bangla": "সত্যি বলতে, আমি জানি না",
+    "patternTip": "Honestly, + [বাক্য] — মন খুলে সত্যি কথা বলার আগে 'Honestly' বসালে ইংরেজি অনেক স্বাভাবিক শোনায়।",
+    "example": "Q: Who is going to win the award? — A: Honestly, I don't know.",
+    "example_bn": "প্রশ্ন: পুরস্কারটা কে জিততে যাচ্ছে? — উত্তর: সত্যি বলতে, আমি জানি না।",
+    "qaPrompt": "When will the new semester start?",
+    "qaPromptBn": "নতুন সেমিস্টার কবে শুরু হবে?",
+    "qaSampleReplies": [
+      "Honestly, I don't know.",
+      "Honestly, I don't know yet.",
+      "Honestly, I don't know the exact date."
+    ],
+    "qaSampleRepliesBn": [
+      "সত্যি বলতে, আমি জানি না।",
+      "সত্যি বলতে, আমি এখনো জানি না।",
+      "সত্যি বলতে, আমি সঠিক তারিখটা জানি না।"
+    ],
+    "qaAcceptPrefixes": [
+      "honestly, i don't know",
+      "honestly i don't know",
+      "honestly, i do not know",
+      "honestly i do not know",
+      "i don't know"
+    ]
+  },
+  {
+    "id": 6,
+    "word": "By the way",
+    "pos": "phrase",
+    "phonetic": "/baɪ ðə weɪ/",
+    "bangla": "তাছাড়া / ভালো কথা",
+    "patternTip": "By the way, + [নতুন কথা] — কথার মাঝে হঠাৎ নতুন কোনো প্রসঙ্গ আনতে 'By the way' বলুন।",
+    "example": "Q: See you at the office! — A: By the way, did you bring the file?",
+    "example_bn": "প্রশ্ন: অফিসে দেখা হবে! — উত্তর: ভালো কথা, তুমি কি ফাইলটা এনেছো?",
+    "qaPrompt": "We finished talking about work. Do you want to mention something else?",
+    "qaPromptBn": "কাজের কথা শেষ। অন্য কোনো প্রসঙ্গ তুলতে চাও?",
+    "qaSampleReplies": [
+      "By the way, how is your family?",
+      "By the way, where are we eating lunch?",
+      "By the way, I have some good news."
+    ],
+    "qaSampleRepliesBn": [
+      "ভালো কথা, তোমার পরিবারের সবাই কেমন আছে?",
+      "তাছাড়া, আমরা কোথায় দুপুরের খাবার খাচ্ছি?",
+      "ভালো কথা, আমার কাছে একটা সুখবর আছে।"
+    ],
+    "qaAcceptPrefixes": [
+      "by the way"
+    ]
+  },
+  {
+    "id": 7,
+    "word": "Let me think about it",
+    "pos": "phrase",
+    "phonetic": "/lɛt miː θɪŋk əˈbaʊt ɪt/",
+    "bangla": "আমাকে এটা নিয়ে একটু ভাবতে দাও",
+    "patternTip": "Let me think about it — সিদ্ধান্ত নেওয়ার আগে একটু সময় চাইতে এটি ব্যবহার করুন।",
+    "example": "Q: Do you want to take this job offer? — A: Let me think about it.",
+    "example_bn": "প্রশ্ন: তুমি কি এই চাকরির অফারটা নেবে? — উত্তর: আমাকে এটা নিয়ে একটু ভাবতে দাও।",
+    "qaPrompt": "Should we buy the tickets right now?",
+    "qaPromptBn": "আমাদের কি এখনই টিকিট কিনে ফেলা উচিত?",
+    "qaSampleReplies": [
+      "Let me think about it.",
+      "Let me think about it for a minute.",
+      "Give me a day, let me think about it."
+    ],
+    "qaSampleRepliesBn": [
+      "আমাকে এটা নিয়ে একটু ভাবতে দাও।",
+      "আমাকে এক মিনিট এটা নিয়ে ভাবতে দাও।",
+      "আমাকে একদিন সময় দাও, এটা নিয়ে একটু ভাবি।"
+    ],
+    "qaAcceptPrefixes": [
+      "let me think about it",
+      "let me think",
+      "give me a day, let me think",
+      "think about it"
+    ]
+  },
+  {
+    "id": 8,
+    "word": "Sounds good to me",
+    "pos": "phrase",
+    "phonetic": "/saʊndz ɡʊd tə miː/",
+    "bangla": "আমার কাছে ভালোই মনে হচ্ছে",
+    "patternTip": "Sounds good to me — কোনো প্ল্যান বা সময়ে রাজি হতে 'Okay'-এর চেয়ে অনেক স্মার্ট উত্তর।",
+    "example": "Q: Let's meet at 5 PM near TSC. — A: Sounds good to me!",
+    "example_bn": "প্রশ্ন: চলো বিকেল ৫টায় টিএসসির কাছে দেখা করি। — উত্তর: আমার কাছে ভালোই মনে হচ্ছে!",
+    "qaPrompt": "How about we order pizza and study together tonight?",
+    "qaPromptBn": "আজ রাতে পিজ্জা অর্ডার করে একসাথে পড়াশোনা করলে কেমন হয়?",
+    "qaSampleReplies": [
+      "Sounds good to me.",
+      "Sounds good to me, let's do it!",
+      "Yeah, sounds good to me."
+    ],
+    "qaSampleRepliesBn": [
+      "আমার কাছে ভালোই মনে হচ্ছে।",
+      "আমার কাছে ভালোই মনে হচ্ছে, চলো করি!",
+      "হ্যাঁ, আমার কাছে ভালোই মনে হচ্ছে।"
+    ],
+    "qaAcceptPrefixes": [
+      "sounds good to me",
+      "sounds good",
+      "that sounds good",
+      "yeah, sounds good",
+      "yes, sounds good"
+    ]
+  },
+  {
+    "id": 9,
+    "word": "Don't worry about it",
+    "pos": "phrase",
+    "phonetic": "/doʊnt ˈwɜːri əˈbaʊt ɪt/",
+    "bangla": "এটা নিয়ে চিন্তা করো না",
+    "patternTip": "Don't worry about it — কেউ দুঃখ প্রকাশ করলে বা দুশ্চিন্তা করলে সান্ত্বনা দিতে এটি বলুন।",
+    "example": "Q: I'm so sorry I forgot your book! — A: Don't worry about it.",
+    "example_bn": "প্রশ্ন: তোমার বইটা আনতে ভুলে গেছি, আমি খুব দুঃখিত! — উত্তর: এটা নিয়ে চিন্তা করো না।",
+    "qaPrompt": "Sorry I'm ten minutes late for our meeting!",
+    "qaPromptBn": "আমাদের মিটিংয়ে দশ মিনিট দেরি করার জন্য দুঃখিত!",
+    "qaSampleReplies": [
+      "Don't worry about it.",
+      "It's fine, don't worry about it.",
+      "Don't worry about it, we haven't started yet."
+    ],
+    "qaSampleRepliesBn": [
+      "এটা নিয়ে চিন্তা করো না।",
+      "ঠিক আছে, এটা নিয়ে চিন্তা করো না।",
+      "এটা নিয়ে চিন্তা করো না, আমরা এখনো শুরু করিনি।"
+    ],
+    "qaAcceptPrefixes": [
+      "don't worry about it",
+      "do not worry about it",
+      "don't worry",
+      "do not worry",
+      "it's fine, don't worry",
+      "no problem, don't worry"
+    ]
+  },
+  {
+    "id": 10,
+    "word": "It doesn't matter",
+    "pos": "phrase",
+    "phonetic": "/ɪt ˈdʌzənt ˈmætər/",
+    "bangla": "তাতে কিছু যায় আসে না",
+    "patternTip": "It doesn't matter — কোনো ব্যাপার খুব বড় কিছু নয় বা যেকোনো অপশনই চলবে বোঝাতে বলুন।",
+    "example": "Q: Should we sit inside or outside? — A: It doesn't matter, anywhere is fine.",
+    "example_bn": "প্রশ্ন: আমরা কি ভেতরে বসব নাকি বাইরে? — উত্তর: তাতে কিছু যায় আসে না, যেকোনো জায়গাই ঠিক আছে।",
+    "qaPrompt": "Do you want to eat rice or noodles for dinner?",
+    "qaPromptBn": "রাতের খাবারে ভাত খাবে নাকি নুডলস?",
+    "qaSampleReplies": [
+      "It doesn't matter.",
+      "It doesn't matter to me, both are fine.",
+      "Honestly, it doesn't matter."
+    ],
+    "qaSampleRepliesBn": [
+      "তাতে কিছু যায় আসে না।",
+      "আমার কাছে এতে কিছু যায় আসে না, দুটোই ভালো।",
+      "সত্যি বলতে, তাতে কিছু যায় আসে না।"
+    ],
+    "qaAcceptPrefixes": [
+      "it doesn't matter",
+      "it does not matter",
+      "doesn't matter",
+      "honestly, it doesn't matter"
+    ]
+  }
+]

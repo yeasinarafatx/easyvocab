@@ -1,0 +1,290 @@
+[
+  {
+    "id": 1,
+    "word": "I think so",
+    "pos": "phrase",
+    "phonetic": "/aɪ θɪŋk soʊ/",
+    "bangla": "আমারও তাই মনে হয়",
+    "patternTip": "I think so — পুরো বাক্য না ঘুরিয়ে হ্যাঁ-বাচক মতামত জানাতে ছোট্ট এই উত্তর দিন।",
+    "example": "Q: Will it rain today? — A: Yes, I think so.",
+    "example_bn": "প্রশ্ন: আজ কি বৃষ্টি হবে? — উত্তর: হ্যাঁ, আমারও তাই মনে হয়।",
+    "qaPrompt": "Do you think Bangladesh will win today's match?",
+    "qaPromptBn": "তোমার কি মনে হয় আজকের ম্যাচ বাংলাদেশ জিতবে?",
+    "qaSampleReplies": [
+      "I think so.",
+      "Yes, I think so!",
+      "I think so, they are playing well."
+    ],
+    "qaSampleRepliesBn": [
+      "আমারও তাই মনে হয়।",
+      "হ্যাঁ, আমারও তাই মনে হয়!",
+      "আমার তাই মনে হয়, তারা ভালো খেলছে।"
+    ],
+    "qaAcceptPrefixes": [
+      "i think so",
+      "yes, i think so",
+      "yes i think so",
+      "yeah, i think so"
+    ]
+  },
+  {
+    "id": 2,
+    "word": "I don't think so",
+    "pos": "phrase",
+    "phonetic": "/aɪ doʊnt θɪŋk soʊ/",
+    "bangla": "আমার তা মনে হয় না",
+    "patternTip": "I don't think so — ভদ্রভাবে না-বাচক মতামত জানাতে 'I think not'-এর চেয়ে এটি অনেক স্বাভাবিক।",
+    "example": "Q: Is the bank open on Saturday? — A: No, I don't think so.",
+    "example_bn": "প্রশ্ন: শনিবার কি ব্যাংক খোলা থাকে? — উত্তর: না, আমার তা মনে হয় না।",
+    "qaPrompt": "Do you think the shop is still open at 11 PM?",
+    "qaPromptBn": "তোমার কি মনে হয় রাত ১১টায় দোকানটা এখনো খোলা আছে?",
+    "qaSampleReplies": [
+      "I don't think so.",
+      "No, I don't think so.",
+      "I don't think so, it usually closes at ten."
+    ],
+    "qaSampleRepliesBn": [
+      "আমার তা মনে হয় না।",
+      "না, আমার তা মনে হয় না।",
+      "আমার তা মনে হয় না, ওটা সাধারণত দশটায় বন্ধ হয়।"
+    ],
+    "qaAcceptPrefixes": [
+      "i don't think so",
+      "i do not think so",
+      "no, i don't think so",
+      "no i don't think so",
+      "don't think so"
+    ]
+  },
+  {
+    "id": 3,
+    "word": "I agree with you",
+    "pos": "phrase",
+    "phonetic": "/aɪ əˈɡriː wɪð juː/",
+    "bangla": "আমি তোমার সাথে একমত",
+    "patternTip": "I agree with + [ব্যক্তি] — 'I am agree' বলবেন না; সরাসরি 'I agree with you' বলুন।",
+    "example": "Q: Learning English needs daily practice. — A: Yes, I agree with you.",
+    "example_bn": "প্রশ্ন: ইংরেজি শিখতে প্রতিদিন চর্চা দরকার। — উত্তর: হ্যাঁ, আমি তোমার সাথে একমত।",
+    "qaPrompt": "I think waking up early makes the whole day better. What do you say?",
+    "qaPromptBn": "আমার মনে হয় ভোরে উঠলে পুরো দিনটা ভালো কাটে। তুমি কী বলো?",
+    "qaSampleReplies": [
+      "I agree with you.",
+      "I completely agree with you.",
+      "Yes, I agree with you 100 percent."
+    ],
+    "qaSampleRepliesBn": [
+      "আমি তোমার সাথে একমত।",
+      "আমি তোমার সাথে পুরোপুরি একমত।",
+      "হ্যাঁ, আমি তোমার সাথে শতভাগ একমত।"
+    ],
+    "qaAcceptPrefixes": [
+      "i agree with you",
+      "i agree",
+      "i completely agree",
+      "i totally agree",
+      "yes, i agree",
+      "yes i agree"
+    ]
+  },
+  {
+    "id": 4,
+    "word": "That's a great idea",
+    "pos": "phrase",
+    "phonetic": "/ðæts ə ɡreɪt aɪˈdiːə/",
+    "bangla": "এটা দারুণ একটা বুদ্ধি",
+    "patternTip": "That's a great idea — কারও প্রস্তাব আপনার খুব পছন্দ হলে উৎসাহ দিতে এটি বলুন।",
+    "example": "Q: Let's go for street food after class! — A: That's a great idea.",
+    "example_bn": "প্রশ্ন: চলো ক্লাসের পর স্ট্রিট ফুড খেতে যাই! — উত্তর: এটা দারুণ একটা বুদ্ধি।",
+    "qaPrompt": "How about we practice speaking English together every evening?",
+    "qaPromptBn": "প্রতিদিন সন্ধ্যায় একসাথে ইংরেজি বলার চর্চা করলে কেমন হয়?",
+    "qaSampleReplies": [
+      "That's a great idea.",
+      "That's a great idea, let's do it!",
+      "Yes, that's a really great idea."
+    ],
+    "qaSampleRepliesBn": [
+      "এটা দারুণ একটা বুদ্ধি।",
+      "এটা দারুণ একটা বুদ্ধি, চলো শুরু করি!",
+      "হ্যাঁ, এটা সত্যিই দারুণ একটা বুদ্ধি।"
+    ],
+    "qaAcceptPrefixes": [
+      "that's a great idea",
+      "that is a great idea",
+      "great idea",
+      "that's a good idea",
+      "that is a good idea",
+      "yes, that's a great idea"
+    ]
+  },
+  {
+    "id": 5,
+    "word": "You are right",
+    "pos": "phrase",
+    "phonetic": "/juː ɑːr raɪt/",
+    "bangla": "তুমি ঠিক বলেছো",
+    "patternTip": "You are right — কারও যুক্তি সঠিক মনে হলে সহজেই প্রশংসা করতে এটি বলুন।",
+    "example": "Q: We should leave early to avoid traffic. — A: Yes, you are right.",
+    "example_bn": "প্রশ্ন: জ্যাম এড়াতে আমাদের তাড়াতাড়ি বের হওয়া উচিত। — উত্তর: হ্যাঁ, তুমি ঠিক বলেছো।",
+    "qaPrompt": "If we start early, we won't get stuck in traffic. Don't you think?",
+    "qaPromptBn": "আমরা তাড়াতাড়ি বের হলে জ্যামে আটকা পড়ব না। কী মনে হয়?",
+    "qaSampleReplies": [
+      "You are right.",
+      "Yes, you are right.",
+      "You are right, let's leave now."
+    ],
+    "qaSampleRepliesBn": [
+      "তুমি ঠিক বলেছো।",
+      "হ্যাঁ, তুমি ঠিক বলেছো।",
+      "তুমি ঠিক বলেছো, চলো এখনই বের হই।"
+    ],
+    "qaAcceptPrefixes": [
+      "you are right",
+      "you're right",
+      "yes, you are right",
+      "yes, you're right",
+      "yeah, you are right",
+      "yeah, you're right"
+    ]
+  },
+  {
+    "id": 6,
+    "word": "I am not sure",
+    "pos": "phrase",
+    "phonetic": "/aɪ æm nɑːt ʃʊr/",
+    "bangla": "আমি নিশ্চিত নই",
+    "patternTip": "I am not sure — কোনো বিষয়ে পুরোপুরি নিশ্চিত না হলে বিনয়ের সাথে এটি বলুন।",
+    "example": "Q: What time does the train leave? — A: I am not sure, let me check.",
+    "example_bn": "প্রশ্ন: ট্রেনটা কয়টায় ছাড়ে? — উত্তর: আমি নিশ্চিত নই, আমাকে দেখতে দাও।",
+    "qaPrompt": "Do you know how much this ticket costs?",
+    "qaPromptBn": "তুমি কি জানো এই টিকিটটার দাম কত?",
+    "qaSampleReplies": [
+      "I am not sure.",
+      "I am not sure about the exact price.",
+      "Sorry, I am not sure."
+    ],
+    "qaSampleRepliesBn": [
+      "আমি নিশ্চিত নই।",
+      "সঠিক দামটা নিয়ে আমি নিশ্চিত নই।",
+      "দুঃখিত, আমি নিশ্চিত নই।"
+    ],
+    "qaAcceptPrefixes": [
+      "i am not sure",
+      "i'm not sure",
+      "not sure",
+      "sorry, i am not sure",
+      "sorry, i'm not sure"
+    ]
+  },
+  {
+    "id": 7,
+    "word": "In my opinion",
+    "pos": "phrase",
+    "phonetic": "/ɪn maɪ əˈpɪnjən/",
+    "bangla": "আমার মতে",
+    "patternTip": "In my opinion, + [মতামত] — নিজের মতামত গুছিয়ে শুরু করার দারুণ একটি বাক্যাংশ।",
+    "example": "Q: Which phone is better? — A: In my opinion, this one is better.",
+    "example_bn": "প্রশ্ন: কোন ফোনটা বেশি ভালো? — উত্তর: আমার মতে, এইটা বেশি ভালো।",
+    "qaPrompt": "Is online learning better than classroom learning?",
+    "qaPromptBn": "অনলাইনে শেখা কি ক্লাসরুমে শেখার চেয়ে ভালো?",
+    "qaSampleReplies": [
+      "In my opinion, both are good.",
+      "In my opinion, classroom learning is better.",
+      "In my opinion, online learning saves time."
+    ],
+    "qaSampleRepliesBn": [
+      "আমার মতে, দুটোই ভালো।",
+      "আমার মতে, ক্লাসরুমে শেখা বেশি ভালো।",
+      "আমার মতে, অনলাইনে শেখায় সময় বাঁচে।"
+    ],
+    "qaAcceptPrefixes": [
+      "in my opinion",
+      "my opinion"
+    ]
+  },
+  {
+    "id": 8,
+    "word": "It depends on the time",
+    "pos": "phrase",
+    "phonetic": "/ɪt dɪˈpɛndz ɑːn ðə taɪm/",
+    "bangla": "এটা সময়ের ওপর নির্ভর করে",
+    "patternTip": "It depends on + [বিষয়] — সরাসরি হ্যাঁ বা না না বলে শর্ত বোঝাতে 'It depends on...' বলুন।",
+    "example": "Q: Can you come to the meeting? — A: It depends on the time.",
+    "example_bn": "প্রশ্ন: তুমি কি মিটিংয়ে আসতে পারবে? — উত্তর: এটা সময়ের ওপর নির্ভর করে।",
+    "qaPrompt": "Will you be able to join us for dinner tomorrow?",
+    "qaPromptBn": "তুমি কি আগামীকাল আমাদের সাথে ডিনারে যোগ দিতে পারবে?",
+    "qaSampleReplies": [
+      "It depends on the time.",
+      "It depends on the time and place.",
+      "Maybe, it depends on the time."
+    ],
+    "qaSampleRepliesBn": [
+      "এটা সময়ের ওপর নির্ভর করে।",
+      "এটা সময় আর জায়গার ওপর নির্ভর করে।",
+      "হয়তো, এটা সময়ের ওপর নির্ভর করে।"
+    ],
+    "qaAcceptPrefixes": [
+      "it depends on the time",
+      "it depends on",
+      "it depends",
+      "depends on the time",
+      "maybe, it depends"
+    ]
+  },
+  {
+    "id": 9,
+    "word": "I have a different view",
+    "pos": "phrase",
+    "phonetic": "/aɪ hæv ə ˈdɪfrənt vjuː/",
+    "bangla": "আমার ভিন্ন মত আছে",
+    "patternTip": "I have a different view — কারও সাথে একমত না হলে ভদ্র ও পেশাদারভাবে বলার দারুণ উপায়।",
+    "example": "Q: Everyone thinks we should cancel it. — A: Actually, I have a different view.",
+    "example_bn": "প্রশ্ন: সবাই ভাবছে আমাদের এটা বাতিল করা উচিত। — উত্তর: আসলে, আমার ভিন্ন মত আছে।",
+    "qaPrompt": "Don't you think everyone should work from home forever?",
+    "qaPromptBn": "তোমার কি মনে হয় না সবার সবসময় বাসা থেকেই কাজ করা উচিত?",
+    "qaSampleReplies": [
+      "I have a different view.",
+      "Actually, I have a different view on this.",
+      "I respect that, but I have a different view."
+    ],
+    "qaSampleRepliesBn": [
+      "আমার ভিন্ন মত আছে।",
+      "আসলে, এই বিষয়ে আমার ভিন্ন মত আছে।",
+      "আমি তোমার মতকে সম্মান করি, তবে আমার ভিন্ন মত আছে।"
+    ],
+    "qaAcceptPrefixes": [
+      "i have a different view",
+      "i have a different opinion",
+      "actually, i have a different view",
+      "different view"
+    ]
+  },
+  {
+    "id": 10,
+    "word": "That makes sense",
+    "pos": "phrase",
+    "phonetic": "/ðæt meɪks sɛns/",
+    "bangla": "কথাটা যুক্তিসঙ্গত",
+    "patternTip": "That makes sense — কারও ব্যাখ্যা বা যুক্তি আপনার কাছে পরিষ্কার ও ঠিক মনে হলে এটি বলুন।",
+    "example": "Q: Let's finish the easy part first. — A: Yeah, that makes sense.",
+    "example_bn": "প্রশ্ন: চলো আগে সহজ অংশটা শেষ করি। — উত্তর: হ্যাঁ, কথাটা যুক্তিসঙ্গত।",
+    "qaPrompt": "If we book tickets early, they will be much cheaper.",
+    "qaPromptBn": "আমরা আগে টিকিট বুক করলে দাম অনেক কম পড়বে।",
+    "qaSampleReplies": [
+      "That makes sense.",
+      "Yes, that makes sense.",
+      "That makes a lot of sense, let's book now."
+    ],
+    "qaSampleRepliesBn": [
+      "কথাটা যুক্তিসঙ্গত।",
+      "হ্যাঁ, কথাটা যুক্তিসঙ্গত।",
+      "কথাটা খুবই যুক্তিসঙ্গত, চলো এখনই বুক করি।"
+    ],
+    "qaAcceptPrefixes": [
+      "that makes sense",
+      "that makes a lot of sense",
+      "makes sense",
+      "yes, that makes sense",
+      "yeah, that makes sense"
+    ]
+  }
+]

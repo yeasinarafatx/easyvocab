@@ -1,0 +1,295 @@
+[
+  {
+    "id": 1,
+    "word": "I am coming",
+    "pos": "phrase",
+    "phonetic": "/aɪ æm ˈkʌmɪŋ/",
+    "bangla": "আমি আসছি",
+    "patternTip": "I am + [verb + ing] — এই মুহূর্তে কোনো কাজ করছেন বোঝাতে 'am + ing' বলুন।",
+    "example": "Q: Where are you? We are waiting! — A: I am coming right now.",
+    "example_bn": "প্রশ্ন: তুমি কোথায়? আমরা অপেক্ষা করছি! — উত্তর: আমি এখনই আসছি।",
+    "qaPrompt": "Dinner is ready! Where are you?",
+    "qaPromptBn": "রাতের খাবার রেডি! তুমি কোথায়?",
+    "qaSampleReplies": [
+      "I am coming.",
+      "I am coming right now.",
+      "Give me a second, I am coming."
+    ],
+    "qaSampleRepliesBn": [
+      "আমি আসছি।",
+      "আমি এখনই আসছি।",
+      "এক সেকেন্ড দাও, আমি আসছি।"
+    ],
+    "qaAcceptPrefixes": [
+      "i am coming",
+      "i'm coming",
+      "coming",
+      "give me a second, i am coming",
+      "give me a second, i'm coming"
+    ]
+  },
+  {
+    "id": 2,
+    "word": "I am working right now",
+    "pos": "phrase",
+    "phonetic": "/aɪ æm ˈwɜːrkɪŋ raɪt naʊ/",
+    "bangla": "আমি এখন কাজ করছি",
+    "patternTip": "I am working + right now — এই মুহূর্তে ব্যস্ত আছেন জানাতে শেষে 'right now' দিন।",
+    "example": "Q: Can we chat for a minute? — A: Sorry, I am working right now.",
+    "example_bn": "প্রশ্ন: আমরা কি এক মিনিট কথা বলতে পারি? — উত্তর: দুঃখিত, আমি এখন কাজ করছি।",
+    "qaPrompt": "Hey, are you free to play a game?",
+    "qaPromptBn": "এই যে, তুমি কি এখন গেম খেলার জন্য ফ্রি আছো?",
+    "qaSampleReplies": [
+      "I am working right now.",
+      "Sorry, I am working right now.",
+      "I am working right now, call me later."
+    ],
+    "qaSampleRepliesBn": [
+      "আমি এখন কাজ করছি।",
+      "দুঃখিত, আমি এখন কাজ করছি।",
+      "আমি এখন কাজ করছি, পরে ফোন দিও।"
+    ],
+    "qaAcceptPrefixes": [
+      "i am working",
+      "i'm working",
+      "sorry, i am working",
+      "sorry, i'm working",
+      "sorry i am working",
+      "sorry i'm working"
+    ]
+  },
+  {
+    "id": 3,
+    "word": "I am eating lunch",
+    "pos": "phrase",
+    "phonetic": "/aɪ æm ˈiːtɪŋ lʌntʃ/",
+    "bangla": "আমি দুপুরের খাবার খাচ্ছি",
+    "patternTip": "I am eating + [খাবার] — সকাল, দুপুর বা রাতের খাবার খাওয়ার সময় এটি বলুন।",
+    "example": "Q: What are you doing right now? — A: I am eating lunch.",
+    "example_bn": "প্রশ্ন: তুমি এখন কী করছো? — উত্তর: আমি দুপুরের খাবার খাচ্ছি।",
+    "qaPrompt": "It's 2 PM. What are you doing right now?",
+    "qaPromptBn": "দুপুর ২টা বাজে। তুমি এখন কী করছো?",
+    "qaSampleReplies": [
+      "I am eating lunch.",
+      "I am eating lunch right now.",
+      "I am eating lunch at the canteen."
+    ],
+    "qaSampleRepliesBn": [
+      "আমি দুপুরের খাবার খাচ্ছি।",
+      "আমি এখন দুপুরের খাবার খাচ্ছি।",
+      "আমি ক্যান্টিনে দুপুরের খাবার খাচ্ছি।"
+    ],
+    "qaAcceptPrefixes": [
+      "i am eating lunch",
+      "i'm eating lunch",
+      "i am having lunch",
+      "i'm having lunch",
+      "eating lunch"
+    ]
+  },
+  {
+    "id": 4,
+    "word": "I am waiting for you",
+    "pos": "phrase",
+    "phonetic": "/aɪ æm ˈweɪtɪŋ fɔːr juː/",
+    "bangla": "আমি তোমার জন্য অপেক্ষা করছি",
+    "patternTip": "I am waiting for + [ব্যক্তি/জিনিস] — 'waiting'-এর সাথে সবসময় 'for' বসাতে হয়।",
+    "example": "Q: Where are you standing? — A: I am waiting for you at the gate.",
+    "example_bn": "প্রশ্ন: তুমি কোথায় দাঁড়িয়ে আছো? — উত্তর: আমি গেটের সামনে তোমার জন্য অপেক্ষা করছি।",
+    "qaPrompt": "I'm almost at the station. Where are you?",
+    "qaPromptBn": "আমি প্রায় স্টেশনে পৌঁছে গেছি। তুমি কোথায়?",
+    "qaSampleReplies": [
+      "I am waiting for you.",
+      "I am waiting for you outside.",
+      "I am waiting for you near the gate."
+    ],
+    "qaSampleRepliesBn": [
+      "আমি তোমার জন্য অপেক্ষা করছি।",
+      "আমি বাইরে তোমার জন্য অপেক্ষা করছি।",
+      "আমি গেটের কাছে তোমার জন্য অপেক্ষা করছি।"
+    ],
+    "qaAcceptPrefixes": [
+      "i am waiting for you",
+      "i'm waiting for you",
+      "waiting for you",
+      "i am waiting"
+    ]
+  },
+  {
+    "id": 5,
+    "word": "I am reading a book",
+    "pos": "phrase",
+    "phonetic": "/aɪ æm ˈriːdɪŋ ə bʊk/",
+    "bangla": "আমি একটা বই পড়ছি",
+    "patternTip": "I am reading + [a book/the news] — এখন কিছু পড়ছেন বোঝাতে 'reading' ব্যবহার করুন।",
+    "example": "Q: What are you doing in your room? — A: I am reading a book.",
+    "example_bn": "প্রশ্ন: তুমি রুমে বসে কী করছো? — উত্তর: আমি একটা বই পড়ছি।",
+    "qaPrompt": "It's so quiet in your room. What are you doing?",
+    "qaPromptBn": "তোমার রুম একদম চুপচাপ। তুমি কী করছো?",
+    "qaSampleReplies": [
+      "I am reading a book.",
+      "I am reading a really good book.",
+      "I am reading a book right now."
+    ],
+    "qaSampleRepliesBn": [
+      "আমি একটা বই পড়ছি।",
+      "আমি খুব ভালো একটা বই পড়ছি।",
+      "আমি এখন একটা বই পড়ছি।"
+    ],
+    "qaAcceptPrefixes": [
+      "i am reading a book",
+      "i'm reading a book",
+      "i am reading",
+      "i'm reading",
+      "reading a book"
+    ]
+  },
+  {
+    "id": 6,
+    "word": "I am watching a video",
+    "pos": "phrase",
+    "phonetic": "/aɪ æm ˈwɑːtʃɪŋ ə ˈvɪdioʊ/",
+    "bangla": "আমি একটা ভিডিও দেখছি",
+    "patternTip": "I am watching + [video/TV/match] — স্ক্রিনে কোনো কিছু দেখার ক্ষেত্রে 'watching' বলুন।",
+    "example": "Q: What are you looking at on your phone? — A: I am watching a video.",
+    "example_bn": "প্রশ্ন: ফোনে কী দেখছো? — উত্তর: আমি একটা ভিডিও দেখছি।",
+    "qaPrompt": "What are you doing on your phone right now?",
+    "qaPromptBn": "তুমি এখন ফোনে কী করছো?",
+    "qaSampleReplies": [
+      "I am watching a video.",
+      "I am watching a funny video.",
+      "I am watching an English video."
+    ],
+    "qaSampleRepliesBn": [
+      "আমি একটা ভিডিও দেখছি।",
+      "আমি মজার একটা ভিডিও দেখছি।",
+      "আমি একটা ইংরেজি ভিডিও দেখছি।"
+    ],
+    "qaAcceptPrefixes": [
+      "i am watching a video",
+      "i'm watching a video",
+      "i am watching an",
+      "i'm watching an",
+      "i am watching",
+      "i'm watching",
+      "watching a video"
+    ]
+  },
+  {
+    "id": 7,
+    "word": "I am talking on the phone",
+    "pos": "phrase",
+    "phonetic": "/aɪ æm ˈtɔːkɪŋ ɑːn ðə foʊn/",
+    "bangla": "আমি ফোনে কথা বলছি",
+    "patternTip": "talking on the phone — ফোনে কথা বলার ক্ষেত্রে 'in the phone' নয়, 'on the phone' বলুন।",
+    "example": "Q: Can you help me for a second? — A: Hold on, I am talking on the phone.",
+    "example_bn": "প্রশ্ন: একটু সাহায্য করতে পারবে? — উত্তর: একটু দাঁড়াও, আমি ফোনে কথা বলছি।",
+    "qaPrompt": "Why didn't you answer me just now?",
+    "qaPromptBn": "একটু আগে আমার কথার উত্তর দিলে না কেন?",
+    "qaSampleReplies": [
+      "I am talking on the phone.",
+      "Sorry, I am talking on the phone.",
+      "Wait a minute, I am talking on the phone."
+    ],
+    "qaSampleRepliesBn": [
+      "আমি ফোনে কথা বলছি।",
+      "দুঃখিত, আমি ফোনে কথা বলছি।",
+      "এক মিনিট দাঁড়াও, আমি ফোনে কথা বলছি।"
+    ],
+    "qaAcceptPrefixes": [
+      "i am talking on the phone",
+      "i'm talking on the phone",
+      "sorry, i am talking on the phone",
+      "sorry, i'm talking on the phone",
+      "wait a minute, i am talking on the phone",
+      "talking on the phone"
+    ]
+  },
+  {
+    "id": 8,
+    "word": "I am trying my best",
+    "pos": "phrase",
+    "phonetic": "/aɪ æm ˈtraɪɪŋ maɪ bɛst/",
+    "bangla": "আমি আমার সর্বোচ্চ চেষ্টা করছি",
+    "patternTip": "I am trying my best — আপনি মন দিয়ে চেষ্টা করছেন বোঝাতে দারুণ ইতিবাচক বাক্য।",
+    "example": "Q: This task looks really hard! — A: Yeah, I am trying my best.",
+    "example_bn": "প্রশ্ন: এই কাজটা তো বেশ কঠিন মনে হচ্ছে! — উত্তর: হ্যাঁ, আমি আমার সর্বোচ্চ চেষ্টা করছি।",
+    "qaPrompt": "How is your English practice going?",
+    "qaPromptBn": "তোমার ইংরেজি চর্চা কেমন চলছে?",
+    "qaSampleReplies": [
+      "I am trying my best.",
+      "It's not easy, but I am trying my best.",
+      "I am trying my best every day."
+    ],
+    "qaSampleRepliesBn": [
+      "আমি আমার সর্বোচ্চ চেষ্টা করছি।",
+      "সহজ নয়, তবে আমি আমার সর্বোচ্চ চেষ্টা করছি।",
+      "আমি প্রতিদিন আমার সর্বোচ্চ চেষ্টা করছি।"
+    ],
+    "qaAcceptPrefixes": [
+      "i am trying my best",
+      "i'm trying my best",
+      "trying my best",
+      "it's not easy, but i am trying my best",
+      "i am trying"
+    ]
+  },
+  {
+    "id": 9,
+    "word": "It is raining outside",
+    "pos": "phrase",
+    "phonetic": "/ɪt ɪz ˈreɪnɪŋ ˌaʊtˈsaɪd/",
+    "bangla": "বাইরে বৃষ্টি হচ্ছে",
+    "patternTip": "It is + [আবহাওয়া] — বৃষ্টি বা আবহাওয়ার কথা বলতে বাক্য সবসময় 'It is' দিয়ে শুরু হয়।",
+    "example": "Q: Should I take an umbrella? — A: Yes, it is raining outside.",
+    "example_bn": "প্রশ্ন: আমি কি ছাতা নিয়ে যাব? — উত্তর: হ্যাঁ, বাইরে বৃষ্টি হচ্ছে।",
+    "qaPrompt": "How is the weather right now?",
+    "qaPromptBn": "এখন আবহাওয়া কেমন?",
+    "qaSampleReplies": [
+      "It is raining outside.",
+      "It is raining heavily outside.",
+      "Yes, it is raining outside right now."
+    ],
+    "qaSampleRepliesBn": [
+      "বাইরে বৃষ্টি হচ্ছে।",
+      "বাইরে মুষলধারে বৃষ্টি হচ্ছে।",
+      "হ্যাঁ, এখন বাইরে বৃষ্টি হচ্ছে।"
+    ],
+    "qaAcceptPrefixes": [
+      "it is raining",
+      "it's raining",
+      "raining outside",
+      "yes, it is raining",
+      "yes, it's raining"
+    ]
+  },
+  {
+    "id": 10,
+    "word": "I am getting ready",
+    "pos": "phrase",
+    "phonetic": "/aɪ æm ˈɡɛtɪŋ ˈrɛdi/",
+    "bangla": "আমি তৈরি হচ্ছি",
+    "patternTip": "I am getting ready — কোথাও বের হওয়ার জন্য প্রস্তুত হচ্ছেন বোঝাতে এটি বলুন।",
+    "example": "Q: Are you ready to leave? — A: Almost, I am getting ready.",
+    "example_bn": "প্রশ্ন: তুমি কি বের হওয়ার জন্য তৈরি? — উত্তর: প্রায়, আমি তৈরি হচ্ছি।",
+    "qaPrompt": "The car is here! Are you ready to go?",
+    "qaPromptBn": "গাড়ি চলে এসেছে! তুমি কি যাওয়ার জন্য রেডি?",
+    "qaSampleReplies": [
+      "I am getting ready.",
+      "Just five minutes, I am getting ready.",
+      "I am getting ready right now."
+    ],
+    "qaSampleRepliesBn": [
+      "আমি তৈরি হচ্ছি।",
+      "মাত্র পাঁচ মিনিট, আমি তৈরি হচ্ছি।",
+      "আমি এখনই তৈরি হচ্ছি।"
+    ],
+    "qaAcceptPrefixes": [
+      "i am getting ready",
+      "i'm getting ready",
+      "getting ready",
+      "just five minutes, i am getting ready",
+      "just five minutes, i'm getting ready"
+    ]
+  }
+]

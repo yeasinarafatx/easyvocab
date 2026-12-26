@@ -23,7 +23,7 @@ function storeCachedUrl(key: string, objectUrl: string) {
 }
 
 export function preloadEnglishAudio(stage: string, file: string, indices: number[]) {
-  if (typeof window === "undefined") return;
+  if (typeof window === "undefined" || stage === "patterns") return;
 
   for (const index of indices) {
     if (index < 0) continue;
@@ -87,6 +87,11 @@ export function playEnglishWord(params: {
   stopBanglaAudio();
   if ("speechSynthesis" in window) {
     window.speechSynthesis.cancel();
+  }
+
+  if (params.stage === "patterns") {
+    speakEnglishFallback(params.text, params.rate ?? 0.92, params.voiceURI);
+    return;
   }
 
   const url = buildAudioUrl(params.stage, params.file, params.index);

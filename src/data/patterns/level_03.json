@@ -1,0 +1,314 @@
+[
+  {
+    "id": 1,
+    "word": "What is your name?",
+    "pos": "question",
+    "phonetic": "/wʌt ɪz jʊr neɪm/",
+    "bangla": "আপনার নাম কী?",
+    "patternTip": "কারও নাম জানতে বলুন What is your name? — উত্তর: My name is ... বা I am ...।",
+    "example": "Q: What is your name? — A: My name is Nabila.",
+    "example_bn": "প্রশ্ন: আপনার নাম কী? — উত্তর: আমার নাম নাবিলা।",
+    "qaPrompt": "What is your name?",
+    "qaPromptBn": "আপনার নাম কী?",
+    "qaSampleReplies": [
+      "My name is Rafi",
+      "I am Sadia",
+      "My name is Arif, nice to meet you"
+    ],
+    "qaSampleRepliesBn": [
+      "আমার নাম রাফি",
+      "আমি সাদিয়া",
+      "আমার নাম আরিফ, পরিচিত হয়ে ভালো লাগল"
+    ],
+    "qaAcceptPrefixes": [
+      "my name is ",
+      "i am ",
+      "i'm ",
+      "im ",
+      "call me "
+    ]
+  },
+  {
+    "id": 2,
+    "word": "What do you do?",
+    "pos": "question",
+    "phonetic": "/wʌt duː juː duː/",
+    "bangla": "আপনি কী করেন? (পেশা)",
+    "patternTip": "কারও পেশা বা কাজ জানতে বলুন What do you do? — উত্তর: I am a ... বা I work as a ...।",
+    "example": "Q: What do you do? — A: I am a software engineer.",
+    "example_bn": "প্রশ্ন: আপনি কী করেন? — উত্তর: আমি একজন সফটওয়্যার ইঞ্জিনিয়ার।",
+    "qaPrompt": "What do you do?",
+    "qaPromptBn": "আপনি কী করেন?",
+    "qaSampleReplies": [
+      "I am a student",
+      "I work in a bank",
+      "I am a teacher"
+    ],
+    "qaSampleRepliesBn": [
+      "আমি একজন ছাত্র/ছাত্রী",
+      "আমি একটি ব্যাংকে চাকরি করি",
+      "আমি একজন শিক্ষক"
+    ],
+    "qaAcceptPrefixes": [
+      "i am ",
+      "i'm ",
+      "im ",
+      "i work",
+      "i study",
+      "i run",
+      "student",
+      "engineer",
+      "teacher",
+      "business"
+    ]
+  },
+  {
+    "id": 3,
+    "word": "What are you doing?",
+    "pos": "question",
+    "phonetic": "/wʌt ɑːr juː ˈduːɪŋ/",
+    "bangla": "আপনি এখন কী করছেন?",
+    "patternTip": "এই মুহূর্তে কেউ কী করছে জানতে বলুন What are you doing? — উত্তর: I am + verb-ing।",
+    "example": "Q: What are you doing? — A: I am practicing English.",
+    "example_bn": "প্রশ্ন: আপনি এখন কী করছেন? — উত্তর: আমি ইংরেজি প্র্যাকটিস করছি।",
+    "qaPrompt": "What are you doing?",
+    "qaPromptBn": "আপনি এখন কী করছেন?",
+    "qaSampleReplies": [
+      "I am studying English",
+      "I am watching a movie",
+      "I am working right now"
+    ],
+    "qaSampleRepliesBn": [
+      "আমি ইংরেজি পড়ছি",
+      "আমি একটি সিনেমা দেখছি",
+      "আমি এখন কাজ করছি"
+    ],
+    "qaAcceptPrefixes": [
+      "i am ",
+      "i'm ",
+      "im ",
+      "studying",
+      "working",
+      "watching",
+      "reading",
+      "eating",
+      "playing",
+      "nothing much"
+    ]
+  },
+  {
+    "id": 4,
+    "word": "What is this?",
+    "pos": "question",
+    "phonetic": "/wʌt ɪz ðɪs/",
+    "bangla": "এটা কী?",
+    "patternTip": "কাছের কোনো জিনিস চিনতে না পারলে বলুন What is this? — উত্তর: This is a ... বা It is a ...।",
+    "example": "Q: What is this? — A: This is my new notebook.",
+    "example_bn": "প্রশ্ন: এটা কী? — উত্তর: এটা আমার নতুন খাতা।",
+    "qaPrompt": "What is this?",
+    "qaPromptBn": "এটা কী?",
+    "qaSampleReplies": [
+      "This is my phone",
+      "It is a book",
+      "This is a gift for you"
+    ],
+    "qaSampleRepliesBn": [
+      "এটা আমার ফোন",
+      "এটা একটা বই",
+      "এটা আপনার জন্য একটা উপহার"
+    ],
+    "qaAcceptPrefixes": [
+      "this is ",
+      "it is ",
+      "it's ",
+      "its ",
+      "that is ",
+      "that's "
+    ]
+  },
+  {
+    "id": 5,
+    "word": "What happened?",
+    "pos": "question",
+    "phonetic": "/wʌt ˈhæpənd/",
+    "bangla": "কী হয়েছে? / কী ঘটেছে?",
+    "patternTip": "কোনো ঘটনা বা সমস্যা জানতে বলুন What happened? — উত্তর দিন অতীতকালে (Past Tense)।",
+    "example": "Q: You look worried. What happened? — A: I missed my bus.",
+    "example_bn": "প্রশ্ন: আপনাকে চিন্তিত লাগছে। কী হয়েছে? — উত্তর: আমি বাস মিস করেছি।",
+    "qaPrompt": "What happened?",
+    "qaPromptBn": "কী হয়েছে?",
+    "qaSampleReplies": [
+      "Nothing serious, I am okay",
+      "I lost my keys",
+      "There was heavy traffic"
+    ],
+    "qaSampleRepliesBn": [
+      "গুরুতর কিছু না, আমি ঠিক আছি",
+      "আমার চাবি হারিয়ে গেছে",
+      "রাস্তায় অনেক জ্যাম ছিল"
+    ],
+    "qaAcceptPrefixes": [
+      "nothing",
+      "i ",
+      "my ",
+      "there was",
+      "it ",
+      "he ",
+      "she ",
+      "we "
+    ]
+  },
+  {
+    "id": 6,
+    "word": "What do you want?",
+    "pos": "question",
+    "phonetic": "/wʌt duː juː wɑːnt/",
+    "bangla": "আপনি কী চান?",
+    "patternTip": "কেউ কী চাইছে জানতে বলুন What do you want? — উত্তর: I want ... বা ভদ্রভাবে I would like ...।",
+    "example": "Q: What do you want to drink? — A: I want a cup of tea, please.",
+    "example_bn": "প্রশ্ন: আপনি কী পান করতে চান? — উত্তর: আমি এক কাপ চা চাই, প্লিজ।",
+    "qaPrompt": "What do you want?",
+    "qaPromptBn": "আপনি কী চান?",
+    "qaSampleReplies": [
+      "I want a cup of tea",
+      "I would like some water",
+      "I want to learn English"
+    ],
+    "qaSampleRepliesBn": [
+      "আমি এক কাপ চা চাই",
+      "আমার একটু পানি হলে ভালো হতো",
+      "আমি ইংরেজি শিখতে চাই"
+    ],
+    "qaAcceptPrefixes": [
+      "i want",
+      "i would like",
+      "i'd like",
+      "i need",
+      "nothing",
+      "some "
+    ]
+  },
+  {
+    "id": 7,
+    "word": "What time is it?",
+    "pos": "question",
+    "phonetic": "/wʌt taɪm ɪz ɪt/",
+    "bangla": "এখন কয়টা বাজে?",
+    "patternTip": "সময় জানতে বলুন What time is it? — উত্তর: It is + সময় (যেমন: It is five o'clock)।",
+    "example": "Q: Excuse me, what time is it? — A: It is half past three.",
+    "example_bn": "প্রশ্ন: মাফ করবেন, এখন কয়টা বাজে? — উত্তর: এখন সাড়ে তিনটা বাজে।",
+    "qaPrompt": "What time is it?",
+    "qaPromptBn": "এখন কয়টা বাজে?",
+    "qaSampleReplies": [
+      "It is ten o'clock",
+      "It is five thirty",
+      "It is almost eight o'clock"
+    ],
+    "qaSampleRepliesBn": [
+      "এখন দশটা বাজে",
+      "এখন সাড়ে পাঁচটা বাজে",
+      "প্রায় আটটা বাজে"
+    ],
+    "qaAcceptPrefixes": [
+      "it is ",
+      "it's ",
+      "its ",
+      "around ",
+      "almost ",
+      "about "
+    ]
+  },
+  {
+    "id": 8,
+    "word": "What do you mean?",
+    "pos": "question",
+    "phonetic": "/wʌt duː juː miːn/",
+    "bangla": "আপনি কী বোঝাতে চাচ্ছেন?",
+    "patternTip": "কারও কথার অর্থ স্পষ্ট না হলে বলুন What do you mean? — উত্তর: I mean ...।",
+    "example": "Q: What do you mean? — A: I mean we should start early.",
+    "example_bn": "প্রশ্ন: আপনি কী বোঝাতে চাচ্ছেন? — উত্তর: আমি বোঝাচ্ছি আমাদের আগে শুরু করা উচিত।",
+    "qaPrompt": "What do you mean?",
+    "qaPromptBn": "আপনি কী বোঝাতে চাচ্ছেন?",
+    "qaSampleReplies": [
+      "I mean we should hurry",
+      "I mean it is very easy",
+      "Let me explain clearly"
+    ],
+    "qaSampleRepliesBn": [
+      "আমি বোঝাতে চাচ্ছি আমাদের তাড়াতাড়ি করা উচিত",
+      "আমি বোঝাতে চাচ্ছি এটা খুব সহজ",
+      "আমাকে পরিষ্কার করে বুঝিয়ে বলতে দিন"
+    ],
+    "qaAcceptPrefixes": [
+      "i mean",
+      "what i mean",
+      "let me explain",
+      "it means",
+      "nothing"
+    ]
+  },
+  {
+    "id": 9,
+    "word": "What do you think?",
+    "pos": "question",
+    "phonetic": "/wʌt duː juː θɪŋk/",
+    "bangla": "আপনার কী মনে হয়? / আপনার মতামত কী?",
+    "patternTip": "কারও মতামত জানতে বলুন What do you think? — উত্তর: I think ...।",
+    "example": "Q: Should we go out for dinner? What do you think? — A: I think that is a great idea.",
+    "example_bn": "প্রশ্ন: আমরা কি বাইরে ডিনার করতে যাব? আপনার কী মনে হয়? — উত্তর: আমার মনে হয় এটা দারুণ আইডিয়া।",
+    "qaPrompt": "What do you think?",
+    "qaPromptBn": "আপনার কী মনে হয়?",
+    "qaSampleReplies": [
+      "I think it is a good idea",
+      "I think we should try it",
+      "In my opinion, it looks great"
+    ],
+    "qaSampleRepliesBn": [
+      "আমার মনে হয় এটা ভালো আইডিয়া",
+      "আমার মনে হয় আমাদের চেষ্টা করা উচিত",
+      "আমার মতে, এটা দারুণ লাগছে"
+    ],
+    "qaAcceptPrefixes": [
+      "i think",
+      "in my opinion",
+      "i believe",
+      "it is ",
+      "it's ",
+      "good idea",
+      "great idea",
+      "i agree"
+    ]
+  },
+  {
+    "id": 10,
+    "word": "What is the problem?",
+    "pos": "question",
+    "phonetic": "/wʌt ɪz ðə ˈprɑːbləm/",
+    "bangla": "সমস্যাটা কী?",
+    "patternTip": "কী সমস্যা হয়েছে জানতে বলুন What is the problem? — উত্তর: The problem is ... বা No problem।",
+    "example": "Q: What is the problem? — A: My internet is not working.",
+    "example_bn": "প্রশ্ন: সমস্যাটা কী? — উত্তর: আমার ইন্টারনেট কাজ করছে না।",
+    "qaPrompt": "What is the problem?",
+    "qaPromptBn": "সমস্যাটা কী?",
+    "qaSampleReplies": [
+      "My phone is not working",
+      "The problem is I am running late",
+      "There is no problem, everything is fine"
+    ],
+    "qaSampleRepliesBn": [
+      "আমার ফোনটা কাজ করছে না",
+      "সমস্যা হলো আমার দেরি হয়ে যাচ্ছে",
+      "কোনো সমস্যা নেই, সব ঠিক আছে"
+    ],
+    "qaAcceptPrefixes": [
+      "the problem is",
+      "my ",
+      "there is ",
+      "no problem",
+      "nothing",
+      "i ",
+      "it is ",
+      "it's "
+    ]
+  }
+]

@@ -1,0 +1,292 @@
+[
+  {
+    "id": 1,
+    "word": "I want to learn English",
+    "pos": "phrase",
+    "phonetic": "/aɪ wɑːnt tə lɜːrn ˈɪŋɡlɪʃ/",
+    "bangla": "আমি ইংরেজি শিখতে চাই",
+    "patternTip": "I want to + [কাজ] — নিজের কোনো ইচ্ছা বা লক্ষ্য প্রকাশ করতে এটি বলুন।",
+    "example": "Q: Why are you using this app? — A: I want to learn English.",
+    "example_bn": "প্রশ্ন: তুমি এই অ্যাপটা কেন ব্যবহার করছো? — উত্তর: আমি ইংরেজি শিখতে চাই।",
+    "qaPrompt": "What is your main goal this year?",
+    "qaPromptBn": "এই বছর তোমার মূল লক্ষ্য কী?",
+    "qaSampleReplies": [
+      "I want to learn English.",
+      "I want to learn English well.",
+      "I want to learn English for my career."
+    ],
+    "qaSampleRepliesBn": [
+      "আমি ইংরেজি শিখতে চাই।",
+      "আমি ভালো করে ইংরেজি শিখতে চাই।",
+      "আমার ক্যারিয়ারের জন্য আমি ইংরেজি শিখতে চাই।"
+    ],
+    "qaAcceptPrefixes": [
+      "i want to learn english",
+      "i wanna learn english",
+      "i want to speak english",
+      "i want to learn",
+      "want to learn english"
+    ]
+  },
+  {
+    "id": 2,
+    "word": "I want to go home",
+    "pos": "phrase",
+    "phonetic": "/aɪ wɑːnt tə ɡoʊ hoʊm/",
+    "bangla": "আমি বাসায় যেতে চাই",
+    "patternTip": "I want to go + [জায়গা] — 'home'-এর আগে 'to' বসে না, সরাসরি 'go home' বলুন।",
+    "example": "Q: Do you want to stay here? — A: No, I want to go home.",
+    "example_bn": "প্রশ্ন: তুমি কি এখানে থাকতে চাও? — উত্তর: না, আমি বাসায় যেতে চাই।",
+    "qaPrompt": "It's been a long day. What do you want to do now?",
+    "qaPromptBn": "আজকের দিনটা অনেক দীর্ঘ ছিল। এখন তুমি কী করতে চাও?",
+    "qaSampleReplies": [
+      "I want to go home.",
+      "I just want to go home and rest.",
+      "I want to go home now."
+    ],
+    "qaSampleRepliesBn": [
+      "আমি বাসায় যেতে চাই।",
+      "আমি শুধু বাসায় গিয়ে বিশ্রাম নিতে চাই।",
+      "আমি এখন বাসায় যেতে চাই।"
+    ],
+    "qaAcceptPrefixes": [
+      "i want to go home",
+      "i wanna go home",
+      "i just want to go home",
+      "i really want to go home",
+      "want to go home"
+    ]
+  },
+  {
+    "id": 3,
+    "word": "I want a cup of tea",
+    "pos": "phrase",
+    "phonetic": "/aɪ wɑːnt ə kʌp əv tiː/",
+    "bangla": "আমি এক কাপ চা চাই",
+    "patternTip": "I want + [জিনিস] — সরাসরি কোনো খাবার বা জিনিস চাইলে 'want'-এর পর সেটির নাম বসান।",
+    "example": "Q: What would you like to drink? — A: I want a cup of tea.",
+    "example_bn": "প্রশ্ন: আপনি কী পান করতে চান? — উত্তর: আমি এক কাপ চা চাই।",
+    "qaPrompt": "It's raining outside! What do you feel like drinking?",
+    "qaPromptBn": "বাইরে বৃষ্টি হচ্ছে! তোমার কী খেতে ইচ্ছা করছে?",
+    "qaSampleReplies": [
+      "I want a cup of tea.",
+      "I want a hot cup of tea.",
+      "I want a cup of tea with biscuits."
+    ],
+    "qaSampleRepliesBn": [
+      "আমি এক কাপ চা চাই।",
+      "আমি এক কাপ গরম চা চাই।",
+      "আমি বিস্কুটের সাথে এক কাপ চা চাই।"
+    ],
+    "qaAcceptPrefixes": [
+      "i want a cup of tea",
+      "i want a hot cup of tea",
+      "i want some tea",
+      "i want tea",
+      "a cup of tea"
+    ]
+  },
+  {
+    "id": 4,
+    "word": "I don't want to wait",
+    "pos": "phrase",
+    "phonetic": "/aɪ doʊnt wɑːnt tə weɪt/",
+    "bangla": "আমি অপেক্ষা করতে চাই না",
+    "patternTip": "I don't want to + [কাজ] — কোনো কিছু করতে না চাইলে 'don't want to' বলুন।",
+    "example": "Q: Should we stand in this long line? — A: No, I don't want to wait.",
+    "example_bn": "প্রশ্ন: আমরা কি এই লম্বা লাইনে দাঁড়াব? — উত্তর: না, আমি অপেক্ষা করতে চাই না।",
+    "qaPrompt": "The restaurant has a one-hour waiting line. Should we stay?",
+    "qaPromptBn": "রেস্টুরেন্টে এক ঘণ্টার লাইন আছে। আমরা কি অপেক্ষা করব?",
+    "qaSampleReplies": [
+      "I don't want to wait.",
+      "No, I don't want to wait that long.",
+      "Let's go somewhere else, I don't want to wait."
+    ],
+    "qaSampleRepliesBn": [
+      "আমি অপেক্ষা করতে চাই না।",
+      "না, আমি এতক্ষণ অপেক্ষা করতে চাই না।",
+      "চলো অন্য কোথাও যাই, আমি অপেক্ষা করতে চাই না।"
+    ],
+    "qaAcceptPrefixes": [
+      "i don't want to wait",
+      "i do not want to wait",
+      "i don't wanna wait",
+      "no, i don't want to wait",
+      "no i don't want to wait",
+      "don't want to wait"
+    ]
+  },
+  {
+    "id": 5,
+    "word": "I would like to order",
+    "pos": "phrase",
+    "phonetic": "/aɪ wʊd laɪk tə ˈɔːrdər/",
+    "bangla": "আমি অর্ডার করতে চাই",
+    "patternTip": "I would like to + [কাজ] — রেস্টুরেন্ট বা অফিসে 'I want'-এর চেয়ে অনেক ভদ্র রূপ।",
+    "example": "Q: Are you ready, sir? — A: Yes, I would like to order.",
+    "example_bn": "প্রশ্ন: স্যার, আপনি কি প্রস্তুত? — উত্তর: হ্যাঁ, আমি অর্ডার করতে চাই।",
+    "qaPrompt": "Welcome to our restaurant! Are you ready to choose your food?",
+    "qaPromptBn": "আমাদের রেস্টুরেন্টে স্বাগতম! আপনি কি খাবার পছন্দ করতে প্রস্তুত?",
+    "qaSampleReplies": [
+      "I would like to order.",
+      "Yes, I would like to order now.",
+      "I would like to order chicken biryani."
+    ],
+    "qaSampleRepliesBn": [
+      "আমি অর্ডার করতে চাই।",
+      "হ্যাঁ, আমি এখন অর্ডার করতে চাই।",
+      "আমি চিকেন বিরিয়ানি অর্ডার করতে চাই।"
+    ],
+    "qaAcceptPrefixes": [
+      "i would like to order",
+      "i'd like to order",
+      "yes, i would like to order",
+      "yes i would like to order",
+      "yes, i'd like to order",
+      "would like to order"
+    ]
+  },
+  {
+    "id": 6,
+    "word": "I like this place",
+    "pos": "phrase",
+    "phonetic": "/aɪ laɪk ðɪs pleɪs/",
+    "bangla": "আমার এই জায়গাটা ভালো লাগে",
+    "patternTip": "I like + [জায়গা/জিনিস] — কোনো কিছু পছন্দ হলে খুব সহজেই 'I like...' বলুন।",
+    "example": "Q: How do you find the new cafe? — A: I like this place a lot.",
+    "example_bn": "প্রশ্ন: নতুন ক্যাফেটা তোমার কেমন লাগল? — উত্তর: আমার এই জায়গাটা খুব ভালো লাগে।",
+    "qaPrompt": "What do you think of this park?",
+    "qaPromptBn": "এই পার্কটা তোমার কেমন লাগছে?",
+    "qaSampleReplies": [
+      "I like this place.",
+      "I really like this place.",
+      "I like this place, it's very peaceful."
+    ],
+    "qaSampleRepliesBn": [
+      "আমার এই জায়গাটা ভালো লাগে।",
+      "আমার এই জায়গাটা সত্যিই খুব ভালো লাগে।",
+      "আমার এই জায়গাটা ভালো লাগে, খুব শান্ত।"
+    ],
+    "qaAcceptPrefixes": [
+      "i like this place",
+      "i really like this place",
+      "i like it",
+      "like this place"
+    ]
+  },
+  {
+    "id": 7,
+    "word": "I love playing cricket",
+    "pos": "phrase",
+    "phonetic": "/aɪ lʌv ˈpleɪɪŋ ˈkrɪkɪt/",
+    "bangla": "আমি ক্রিকেট খেলতে খুব ভালোবাসি",
+    "patternTip": "I love + [verb + ing] — কোনো শখ খুব বেশি পছন্দ হলে 'love'-এর পর '-ing' যোগ করুন।",
+    "example": "Q: What do you do on Fridays? — A: I love playing cricket with my friends.",
+    "example_bn": "প্রশ্ন: শুক্রবারে তুমি কী করো? — উত্তর: আমি বন্ধুদের সাথে ক্রিকেট খেলতে খুব ভালোবাসি।",
+    "qaPrompt": "What sport do you enjoy the most?",
+    "qaPromptBn": "কোন খেলাটা তোমার সবচেয়ে বেশি ভালো লাগে?",
+    "qaSampleReplies": [
+      "I love playing cricket.",
+      "I love playing cricket on weekends.",
+      "I love playing cricket with my friends."
+    ],
+    "qaSampleRepliesBn": [
+      "আমি ক্রিকেট খেলতে খুব ভালোবাসি।",
+      "আমি ছুটির দিনে ক্রিকেট খেলতে খুব ভালোবাসি।",
+      "আমি বন্ধুদের সাথে ক্রিকেট খেলতে খুব ভালোবাসি।"
+    ],
+    "qaAcceptPrefixes": [
+      "i love playing cricket",
+      "i love cricket",
+      "i like playing cricket",
+      "love playing cricket"
+    ]
+  },
+  {
+    "id": 8,
+    "word": "I don't like traffic",
+    "pos": "phrase",
+    "phonetic": "/aɪ doʊnt laɪk ˈtræfɪk/",
+    "bangla": "আমার জ্যাম একদম ভালো লাগে না",
+    "patternTip": "I don't like + [জিনিস] — কোনো কিছু অপছন্দ বোঝাতে 'I don't like' ব্যবহার করুন।",
+    "example": "Q: Why do you leave so early? — A: Because I don't like traffic.",
+    "example_bn": "প্রশ্ন: তুমি এত ভোরে বের হও কেন? — উত্তর: কারণ আমার জ্যাম একদম ভালো লাগে না।",
+    "qaPrompt": "What is one thing you dislike about the city?",
+    "qaPromptBn": "শহরের কোন জিনিসটা তোমার অপছন্দ?",
+    "qaSampleReplies": [
+      "I don't like traffic.",
+      "I really don't like traffic.",
+      "I don't like traffic jams at all."
+    ],
+    "qaSampleRepliesBn": [
+      "আমার জ্যাম একদম ভালো লাগে না।",
+      "আমার সত্যিই জ্যাম ভালো লাগে না।",
+      "আমার রাস্তার জ্যাম মোটেও ভালো লাগে না।"
+    ],
+    "qaAcceptPrefixes": [
+      "i don't like traffic",
+      "i do not like traffic",
+      "i really don't like traffic",
+      "i hate traffic",
+      "don't like traffic"
+    ]
+  },
+  {
+    "id": 9,
+    "word": "I prefer tea over coffee",
+    "pos": "phrase",
+    "phonetic": "/aɪ prɪˈfɜːr tiː ˈoʊvər ˈkɔːfi/",
+    "bangla": "আমি কফির চেয়ে চা বেশি পছন্দ করি",
+    "patternTip": "I prefer [A] over [B] — দুটোর মধ্যে প্রথমটি বেশি পছন্দ করলে 'prefer ... over ...' বলুন।",
+    "example": "Q: Do you want tea or coffee? — A: I prefer tea over coffee.",
+    "example_bn": "প্রশ্ন: তুমি চা নেবে নাকি কফি? — উত্তর: আমি কফির চেয়ে চা বেশি পছন্দ করি।",
+    "qaPrompt": "Would you rather have tea or coffee right now?",
+    "qaPromptBn": "তুমি এখন চা খাবে নাকি কফি?",
+    "qaSampleReplies": [
+      "I prefer tea over coffee.",
+      "I prefer tea to coffee.",
+      "Usually, I prefer tea over coffee."
+    ],
+    "qaSampleRepliesBn": [
+      "আমি কফির চেয়ে চা বেশি পছন্দ করি।",
+      "আমি কফির তুলনায় চা পছন্দ করি।",
+      "সাধারণত আমি কফির চেয়ে চা বেশি পছন্দ করি।"
+    ],
+    "qaAcceptPrefixes": [
+      "i prefer tea",
+      "prefer tea",
+      "usually, i prefer tea",
+      "usually i prefer tea",
+      "i prefer coffee"
+    ]
+  },
+  {
+    "id": 10,
+    "word": "I really enjoyed it",
+    "pos": "phrase",
+    "phonetic": "/aɪ ˈrɪəli ɪnˈdʒɔɪd ɪt/",
+    "bangla": "আমি এটা খুব উপভোগ করেছি",
+    "patternTip": "I really enjoyed + [জিনিস/it] — খাবার, সিনেমা বা অনুষ্ঠান ভালো লাগলে প্রশংসা করতে বলুন।",
+    "example": "Q: How was the dinner last night? — A: I really enjoyed it.",
+    "example_bn": "প্রশ্ন: গত রাতের ডিনার কেমন ছিল? — উত্তর: আমি এটা খুব উপভোগ করেছি।",
+    "qaPrompt": "How did you like the movie we watched?",
+    "qaPromptBn": "আমরা যে সিনেমাটা দেখলাম সেটা তোমার কেমন লাগল?",
+    "qaSampleReplies": [
+      "I really enjoyed it.",
+      "It was great, I really enjoyed it.",
+      "I really enjoyed it, thank you."
+    ],
+    "qaSampleRepliesBn": [
+      "আমি এটা খুব উপভোগ করেছি।",
+      "দারুণ ছিল, আমি খুব উপভোগ করেছি।",
+      "আমি এটা খুব উপভোগ করেছি, ধন্যবাদ।"
+    ],
+    "qaAcceptPrefixes": [
+      "i really enjoyed it",
+      "i enjoyed it",
+      "really enjoyed it",
+      "it was great, i really enjoyed it",
+      "i really enjoyed"
+    ]
+  }
+]

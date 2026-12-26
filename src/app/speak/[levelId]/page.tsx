@@ -10,19 +10,12 @@ import { playBanglaMeaning, preloadBanglaAudio, stopBanglaAudio } from "@/lib/ba
 import { playEnglishWord, preloadEnglishAudio, stopEnglishAudio } from "@/lib/englishAudio";
 import { saveLevelProgress } from "@/lib/progressSync";
 import { playSound } from "@/lib/sounds";
+import { isQaReplyMatch } from "@/lib/spokenPatterns";
 import { isBanglaTranscriptMatch, isEnglishTranscriptMatch } from "@/lib/speechMatch";
+import type { Word } from "@/lib/dataLoader";
 import { useWordData } from "@/lib/useWordData";
 import { recordWeakWord } from "@/lib/weakWords";
 import SaveWordButton from "@/components/SaveWordButton";
-
-interface Word {
-	word: string;
-	pos: string;
-	phonetic: string;
-	bangla: string;
-	example: string;
-	example_bn?: string;
-}
 
 interface SpeechRecognitionResultItem {
 	transcript: string;
@@ -63,7 +56,7 @@ declare global {
 	}
 }
 
-type Mode = "practice" | "exam";
+type Mode = "practice" | "qa" | "exam";
 type SpeakDirection = "bn-to-en" | "en-to-bn";
 type ListenState = "idle" | "listening";
 type ResultState = "none" | "correct" | "wrong";
@@ -79,15 +72,22 @@ export default function SpeakLevelPage() {
 	const file = `level_${String(Number.isFinite(levelNumber) ? levelNumber : 1).padStart(2, "0")}`;
 	const isDemoLevel = stage === "demo";
 	const returnToDashboard = searchParams.get("from") === "dashboard";
-	const backHref = returnToDashboard ? "/dashboard" : stage === "demo" ? "/demo" : `/stage/${stage}`;
-	const needsPremium = requiresPremium(levelNumber, isDemoLevel);
+	const backHref = returnToDashboard
+		? "/dashboard"
+		: stage === "demo"
+			? "/demo"
+			: stage === "patterns"
+				? "/stage/spoken"
+				: `/stage/${stage}`;
+	const needsPremium = stage === "patterns" ? false : requiresPremium(levelNumber, isDemoLevel);
 	const initialPremium = needsPremium ? getCachedPremiumSnapshotSync() : null;
 
-	const [mode, setMode] = useState<Mode>("practice");
+	const [mode, setMode] = useState<Mode>(() => (stage === "patterns" ? "qa" : "practice"));
 	const [direction, setDirection] = useState<SpeakDirection>("bn-to-en");
 	const [currentIndex, setCurrentIndex] = useState(0);
 	const [listenState, setListenState] = useState<ListenState>("idle");
 	const [resultState, setResultState] = useState<ResultState>("none");
+	const [lastSpoken, setLastSpoken] = useState("");
 	const [attempts, setAttempts] = useState(0);
 	const [examCorrectCount, setExamCorrectCount] = useState(0);
 	const [selectedVoiceURI, setSelectedVoiceURI] = useState<string | null>(null);
@@ -179,6 +179,7 @@ export default function SpeakLevelPage() {
 	const totalWords = words.length;
 	const isCompleted = totalWords > 0 && currentIndex >= totalWords;
 	const activeWord = !isCompleted ? words[currentIndex] : undefined;
+	const supportsQaMode = stage === "patterns" || Boolean(words[0]?.qaPrompt);
 
 	// Sound effects: swipe sound each time a word is spoken correctly, and the
 	// winner sound when the whole level (20 words) is completed. Refs guard
@@ -199,7 +200,7 @@ export default function SpeakLevelPage() {
 		}
 		prevCompletedRef.current = isCompleted;
 	}, [isCompleted]);
-	const examPassThreshold = Math.min(14, totalWords || 14);
+	const examPassThreshold = totalWords > 0 ? Math.min(14, Math.ceil(totalWords * 0.7)) : 14;
 	const examAccuracyPercent = totalWords > 0 ? Math.round((examCorrectCount / totalWords) * 100) : 0;
 	const examPassed = examCorrectCount >= examPassThreshold;
 	const supportsSpeechRecognition =
@@ -219,7 +220,22 @@ export default function SpeakLevelPage() {
 	}, [currentIndex, totalWords]);
 
 	useEffect(() => {
-		if (!isCompleted || mode !== "exam" || typeof window === "undefined" || isDemoLevel) {
+		if (!isCompleted || typeof window === "undefined" || isDemoLevel) {
+			return;
+		}
+
+		if (mode === "qa") {
+			window.localStorage.setItem(`completed_${levelId}`, "true");
+			window.localStorage.setItem(`speak_completed_${levelId}`, "true");
+			void saveLevelProgress(levelId, {
+				completed: true,
+				speakCompleted: true,
+				studiedAtMs: Date.now(),
+			});
+			return;
+		}
+
+		if (mode !== "exam") {
 			return;
 		}
 
@@ -258,8 +274,35 @@ export default function SpeakLevelPage() {
 	const resetWordState = () => {
 		setListenState("idle");
 		setResultState("none");
+		setLastSpoken("");
 		setAttempts(0);
 	};
+
+	const speakEnglishText = (text: string) => {
+		if (typeof window === "undefined" || !("speechSynthesis" in window) || !text.trim()) return;
+		stopBanglaAudio();
+		stopEnglishAudio();
+		window.speechSynthesis.cancel();
+		const utterance = new SpeechSynthesisUtterance(text.trim());
+		utterance.lang = "en-US";
+		utterance.rate = 0.9;
+		if (selectedVoiceURI) {
+			const matched = window.speechSynthesis
+				.getVoices()
+				.find((v) => v.voiceURI === selectedVoiceURI);
+			if (matched) utterance.voice = matched;
+		}
+		window.speechSynthesis.speak(utterance);
+	};
+
+	// In Q&A mode, auto-ask the next question out loud from question #2 onwards
+	useEffect(() => {
+		if (mode !== "qa" || isCompleted || !activeWord?.qaPrompt || currentIndex < 1) return;
+		const timer = window.setTimeout(() => {
+			speakEnglishText(activeWord.qaPrompt || activeWord.word);
+		}, 220);
+		return () => window.clearTimeout(timer);
+	}, [mode, currentIndex, isCompleted, activeWord?.qaPrompt]);
 
 	const handleModeChange = (nextMode: Mode) => {
 		setMode(nextMode);
@@ -324,7 +367,15 @@ export default function SpeakLevelPage() {
 		setAttempts((prev) => prev + 1);
 	};
 
-	const isTranscriptMatch = (transcript: string, wordObj: Word, dir: SpeakDirection) => {
+	const isTranscriptMatch = (
+		transcript: string,
+		wordObj: Word,
+		dir: SpeakDirection,
+		activeMode: Mode = mode
+	) => {
+		if (activeMode === "qa") {
+			return isQaReplyMatch(transcript, wordObj);
+		}
 		if (dir === "en-to-bn") {
 			return isBanglaTranscriptMatch(transcript, wordObj.bangla);
 		}
@@ -335,11 +386,12 @@ export default function SpeakLevelPage() {
 		if (!activeWord) {
 			return;
 		}
+		setLastSpoken(transcript);
 		if (!isDemoLevel) {
 			trackModuleActivity("speak");
 		}
 
-		if (isTranscriptMatch(transcript, activeWord, direction)) {
+		if (isTranscriptMatch(transcript, activeWord, direction, mode)) {
 			setResultState("correct");
 			return;
 		}
@@ -376,6 +428,7 @@ export default function SpeakLevelPage() {
 
 		const targetWordObj = activeWord;
 		const activeDirection = direction;
+		const activeMode = mode;
 
 		if (isIOS) {
 			setResultState("none");
@@ -383,7 +436,7 @@ export default function SpeakLevelPage() {
 
 			const SpeechRecognitionCtor = window.SpeechRecognition || window.webkitSpeechRecognition;
 			const recognition = new SpeechRecognitionCtor();
-			recognition.lang = activeDirection === "en-to-bn" ? "bn-BD" : "en-US";
+			recognition.lang = activeMode !== "qa" && activeDirection === "en-to-bn" ? "bn-BD" : "en-US";
 			recognition.continuous = false;
 			recognition.interimResults = false;
 
@@ -403,7 +456,7 @@ export default function SpeakLevelPage() {
 
 				const selectedTranscript = alternatives[0] ?? "";
 				const matchedTranscript = alternatives.find((t) =>
-					isTranscriptMatch(t, targetWordObj, activeDirection)
+					isTranscriptMatch(t, targetWordObj, activeDirection, activeMode)
 				);
 
 				setListenState("idle");
@@ -472,14 +525,19 @@ export default function SpeakLevelPage() {
 		setResultState("none");
 		setListenState("listening");
 
-		const targetText = activeDirection === "en-to-bn" ? targetWordObj.bangla : targetWordObj.word;
-		const isPhrase = targetText.trim().includes(" ");
+		const targetText =
+			activeMode === "qa"
+				? (targetWordObj.qaSampleReplies?.[0] || targetWordObj.word)
+				: activeDirection === "en-to-bn"
+					? targetWordObj.bangla
+					: targetWordObj.word;
+		const isPhrase = activeMode === "qa" || targetText.trim().includes(" ");
 		// Settle faster after speech pauses: 650ms for single words, 1150ms for phrases
 		const silenceSettleMs = isPhrase ? 1150 : 650;
 
 		const SpeechRecognitionCtor = window.SpeechRecognition || window.webkitSpeechRecognition;
 		const recognition = new SpeechRecognitionCtor();
-		recognition.lang = activeDirection === "en-to-bn" ? "bn-BD" : "en-US";
+		recognition.lang = activeMode !== "qa" && activeDirection === "en-to-bn" ? "bn-BD" : "en-US";
 		recognition.continuous = false;
 		recognition.interimResults = true;
 		recognition.maxAlternatives = 5;
@@ -555,7 +613,7 @@ export default function SpeakLevelPage() {
 			}
 
 			const matchedTranscript = alternatives.find((t) =>
-				isTranscriptMatch(t, targetWordObj, activeDirection)
+				isTranscriptMatch(t, targetWordObj, activeDirection, activeMode)
 			);
 			if (matchedTranscript) {
 				// Correct — respond immediately, even on an interim result.
@@ -784,11 +842,24 @@ export default function SpeakLevelPage() {
 					</div>
 
 					{/* Slim Side-by-Side Mode & Direction Toggles */}
-					<div className="mt-2 grid grid-cols-2 gap-1.5 sm:mt-3.5 sm:gap-2">
+					<div className={`mt-2 grid gap-1.5 sm:mt-3.5 sm:gap-2 ${supportsQaMode ? "grid-cols-3" : "grid-cols-2"}`}>
+						{supportsQaMode ? (
+							<button
+								type="button"
+								onClick={() => handleModeChange("qa")}
+								className={`rounded-xl px-2 py-1.5 text-xs font-bold transition cursor-pointer sm:px-3.5 sm:py-2.5 sm:text-sm ${
+									mode === "qa"
+										? "border border-emerald-300/60 bg-emerald-400/25 text-emerald-100"
+										: "border border-white/15 bg-white/10 text-slate-200 hover:bg-white/20"
+								}`}
+							>
+								💬 Q&amp;A উত্তর
+							</button>
+						) : null}
 						<button
 							type="button"
 							onClick={() => handleModeChange("practice")}
-							className={`rounded-xl px-2.5 py-1.5 text-xs font-bold transition cursor-pointer sm:px-4 sm:py-2.5 sm:text-sm ${
+							className={`rounded-xl px-2 py-1.5 text-xs font-bold transition cursor-pointer sm:px-3.5 sm:py-2.5 sm:text-sm ${
 								mode === "practice"
 									? "border border-cyan-200/45 bg-cyan-200/25 text-cyan-100"
 									: "border border-white/15 bg-white/10 text-slate-200 hover:bg-white/20"
@@ -799,16 +870,17 @@ export default function SpeakLevelPage() {
 						<button
 							type="button"
 							onClick={() => handleModeChange("exam")}
-							className={`rounded-xl px-2.5 py-1.5 text-xs font-bold transition cursor-pointer sm:px-4 sm:py-2.5 sm:text-sm ${
+							className={`rounded-xl px-2 py-1.5 text-xs font-bold transition cursor-pointer sm:px-3.5 sm:py-2.5 sm:text-sm ${
 								mode === "exam"
 									? "border border-amber-300/45 bg-amber-300/25 text-amber-100"
 									: "border border-white/15 bg-white/10 text-slate-200 hover:bg-white/20"
 							}`}
 						>
-							📋 Exam Mode
+							📋 Exam
 						</button>
 					</div>
 
+					{mode !== "qa" ? (
 					<div className="mt-1.5 grid grid-cols-2 gap-1 rounded-xl border border-white/10 bg-slate-950/60 p-1">
 						<button
 							type="button"
@@ -833,6 +905,13 @@ export default function SpeakLevelPage() {
 							EN → BN (বাংলা)
 						</button>
 					</div>
+					) : null}
+
+					{mode === "exam" ? (
+						<div className="mt-2 rounded-xl border border-amber-300/30 bg-amber-400/10 px-3 py-1.5 text-center text-[11px] font-bold text-amber-100 sm:text-xs">
+							🎯 পাস ও পরের লেভেল আনলক করতে কমপক্ষে ৭০% ({examPassThreshold}/{totalWords}) সঠিক বলতে হবে।
+						</div>
+					) : null}
 
 					{!supportsSpeechRecognition ? (
 						<p className="mt-4 text-amber-300">আপনার browser এ Speech Recognition সাপোর্ট নেই। Chrome ব্যবহার করুন।</p>
@@ -860,8 +939,8 @@ export default function SpeakLevelPage() {
 								<p className="mt-3 text-slate-200">Demo সম্পন্ন হয়েছে, landing page এ নেওয়া হচ্ছে...</p>
 							) : (
 								<Link
-									href={`/stage/${stage}`}
-									className="inline-flex rounded-xl border border-white/20 bg-white/10 px-5 py-2.5 text-sm font-semibold text-slate-100 transition-all duration-200 hover:bg-white/20 active:scale-95 active:bg-white/25 cursor-pointer"
+									href={stage === "patterns" ? "/stage/spoken" : `/stage/${stage}`}
+									className="mt-4 inline-flex rounded-xl border border-white/20 bg-white/10 px-5 py-2.5 text-sm font-semibold text-slate-100 transition-all duration-200 hover:bg-white/20 active:scale-95 active:bg-white/25 cursor-pointer"
 								>
 									স্টেজে ফিরে যান
 								</Link>
@@ -870,7 +949,67 @@ export default function SpeakLevelPage() {
 					) : activeWord ? (
 						<>
 							<div className="mt-3 rounded-2xl border border-cyan-200/20 bg-gradient-to-br from-cyan-300/12 to-[#272c3a]/95 px-3.5 py-3 shadow-lg shadow-black/25 sm:mt-4 sm:p-5">
-								{mode === "practice" ? (
+								{mode === "qa" ? (
+									<div className="space-y-3">
+										{/* App Question Bubble */}
+										<div className="flex items-start justify-between gap-3 rounded-xl border border-cyan-300/30 bg-slate-950/60 p-3 sm:p-4">
+											<div className="min-w-0 flex-1">
+												<p className="text-[10px] font-extrabold uppercase tracking-wider text-cyan-300 sm:text-xs">
+													🤖 অ্যাপের প্রশ্ন
+												</p>
+												<h1 className="mt-1 text-xl font-black leading-snug text-white sm:text-3xl">
+													{activeWord.qaPrompt || activeWord.word}
+												</h1>
+												<p className="mt-1 text-sm font-bold text-emerald-300 sm:text-base">
+													{activeWord.qaPromptBn || activeWord.bangla}
+												</p>
+											</div>
+											<button
+												type="button"
+												onClick={() => speakEnglishText(activeWord.qaPrompt || activeWord.word)}
+												className="inline-flex h-10 shrink-0 cursor-pointer items-center gap-1.5 rounded-xl border border-cyan-300/40 bg-cyan-400/15 px-3 text-xs font-extrabold text-cyan-100 transition-colors hover:bg-cyan-400/25 sm:h-11 sm:px-3.5"
+												aria-label="Hear question"
+											>
+												<img src="/icons/premium/megaphone-front-premium.svg" alt="Listen" className="h-4 w-4" />
+												<span>শুনুন</span>
+											</button>
+										</div>
+
+										{activeWord.patternTip ? (
+											<p className="rounded-xl border border-amber-300/25 bg-amber-400/10 px-3 py-1.5 text-center text-[11.5px] font-bold text-amber-100 sm:text-left sm:text-xs">
+												💡 {activeWord.patternTip}
+											</p>
+										) : null}
+
+										{/* Guided Reply Chips — tap any chip to hear, OR say your own natural reply! */}
+										{activeWord.qaSampleReplies && activeWord.qaSampleReplies.length > 0 ? (
+											<div>
+												<p className="mb-2 text-[11px] font-bold text-slate-300 sm:text-xs">
+													🧑 নিচের যেকোনো উত্তর বলুন — অথবা নিজের মতো ইংরেজিতে উত্তর দিন (ট্যাপ করে শুনুন):
+												</p>
+												<div className="grid gap-1.5 sm:grid-cols-3">
+													{activeWord.qaSampleReplies.map((reply, idx) => (
+														<button
+															key={reply}
+															type="button"
+															onClick={() => speakEnglishText(reply)}
+															className="cursor-pointer rounded-xl border border-emerald-300/30 bg-emerald-400/10 px-3 py-2 text-left transition-colors hover:border-emerald-200/60 hover:bg-emerald-400/20"
+														>
+															<p className="text-xs font-extrabold text-white sm:text-[13px]">
+																🔊 {reply}
+															</p>
+															{activeWord.qaSampleRepliesBn?.[idx] ? (
+																<p className="mt-0.5 text-[10.5px] font-semibold text-emerald-200/90">
+																	{activeWord.qaSampleRepliesBn[idx]}
+																</p>
+															) : null}
+														</button>
+													))}
+												</div>
+											</div>
+										) : null}
+									</div>
+								) : mode === "practice" ? (
 									<>
 										{/* Row 1: Symmetrical Centered Word + Phonetic on mobile, clean left on desktop */}
 										<div className="flex flex-wrap items-baseline justify-center gap-x-2 gap-y-0.5 text-center sm:justify-start sm:text-left">
@@ -1005,25 +1144,45 @@ export default function SpeakLevelPage() {
 
 									{listenState === "listening" ? (
 										<p className="text-sm text-rose-300 animate-pulse">
-											{direction === "en-to-bn" ? "🔴 শুনছি... বাংলায় বলুন!" : "🔴 শুনছি... ইংরেজিতে বলুন!"}
+											{mode !== "qa" && direction === "en-to-bn" ? "🔴 শুনছি... বাংলায় বলুন!" : "🔴 শুনছি... ইংরেজিতে উত্তর বলুন!"}
 										</p>
 									) : resultState === "correct" ? (
-										<p className="text-lg font-bold text-emerald-300">✅ সঠিক!</p>
+										<div className="text-center">
+											<p className="text-lg font-bold text-emerald-300">
+												{mode === "qa" ? "✅ বাহ! দারুণ উত্তর হয়েছে!" : "✅ সঠিক!"}
+											</p>
+											{lastSpoken ? (
+												<p className="mt-1 text-xs font-semibold text-cyan-200">
+													আপনি বলেছেন: &ldquo;{lastSpoken}&rdquo;
+												</p>
+											) : null}
+										</div>
 									) : resultState === "wrong" ? (
-										<p className="text-sm text-rose-300">❌ ভুল হয়েছে</p>
+										<div className="text-center">
+											<p className="text-sm text-rose-300">❌ আবার চেষ্টা করুন</p>
+											{lastSpoken ? (
+												<p className="mt-1 text-xs text-slate-300">
+													শোনা গেছে: &ldquo;{lastSpoken}&rdquo;
+												</p>
+											) : null}
+										</div>
 									) : (
 										<p className="text-sm text-slate-300">
-											{direction === "en-to-bn"
-												? "👆 মাইক্রোফোন চাপুন এবং বাংলা অর্থ বলুন"
-												: "👆 মাইক্রোফোন চাপুন এবং ইংরেজিতে বলুন"}
+											{mode === "qa"
+												? "👆 মাইক্রোফোন চাপুন এবং ইংরেজিতে উত্তর বলুন"
+												: direction === "en-to-bn"
+													? "👆 মাইক্রোফোন চাপুন এবং বাংলা অর্থ বলুন"
+													: "👆 মাইক্রোফোন চাপুন এবং ইংরেজিতে বলুন"}
 										</p>
 									)}
 
 									{showHint ? (
 										<p className="text-sm text-amber-200">
-											{direction === "en-to-bn"
-												? `সঠিক বাংলা অর্থ: ${activeWord.bangla}`
-												: `সঠিক শব্দ: ${activeWord.word} (${activeWord.phonetic})`}
+											{mode === "qa"
+												? `উদাহরণ উত্তর: ${activeWord.qaSampleReplies?.[0] || activeWord.word}`
+												: direction === "en-to-bn"
+													? `সঠিক বাংলা অর্থ: ${activeWord.bangla}`
+													: `সঠিক শব্দ: ${activeWord.word} (${activeWord.phonetic})`}
 										</p>
 									) : null}
 

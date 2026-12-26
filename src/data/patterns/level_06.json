@@ -1,0 +1,329 @@
+[
+  {
+    "id": 1,
+    "word": "How are you feeling?",
+    "pos": "question",
+    "phonetic": "/haʊ ɑːr juː ˈfiːlɪŋ/",
+    "bangla": "আপনার এখন কেমন লাগছে?",
+    "patternTip": "কারও শরীর বা মন কেমন আছে জানতে বলুন How are you feeling? — উত্তর: I am feeling ...।",
+    "example": "Q: How are you feeling today? — A: I am feeling much better now.",
+    "example_bn": "প্রশ্ন: আজ আপনার কেমন লাগছে? — উত্তর: এখন অনেক ভালো লাগছে।",
+    "qaPrompt": "How are you feeling?",
+    "qaPromptBn": "আপনার এখন কেমন লাগছে?",
+    "qaSampleReplies": [
+      "I am feeling great today",
+      "I am feeling much better now",
+      "I am feeling a little tired"
+    ],
+    "qaSampleRepliesBn": [
+      "আজ আমার দারুণ লাগছে",
+      "এখন আমার অনেক ভালো লাগছে",
+      "আমার একটু ক্লান্ত লাগছে"
+    ],
+    "qaAcceptPrefixes": [
+      "i am feeling",
+      "i'm feeling",
+      "im feeling",
+      "i feel",
+      "feeling ",
+      "i am ",
+      "i'm ",
+      "good",
+      "better",
+      "great",
+      "tired",
+      "fine"
+    ]
+  },
+  {
+    "id": 2,
+    "word": "How much is this?",
+    "pos": "question",
+    "phonetic": "/haʊ mʌtʃ ɪz ðɪs/",
+    "bangla": "এটার দাম কত?",
+    "patternTip": "কেনাকাটার সময় দাম জানতে বলুন How much is this? — উত্তর: It is + দাম (যেমন: It is 500 taka)।",
+    "example": "Q: How much is this shirt? — A: It is eight hundred taka.",
+    "example_bn": "প্রশ্ন: এই শার্টটার দাম কত? — উত্তর: এটার দাম আটশো টাকা।",
+    "qaPrompt": "How much is this?",
+    "qaPromptBn": "এটার দাম কত?",
+    "qaSampleReplies": [
+      "It is five hundred taka",
+      "It costs two hundred taka",
+      "It is very affordable, only one hundred taka"
+    ],
+    "qaSampleRepliesBn": [
+      "এটার দাম পাঁচশো টাকা",
+      "এটার দাম দুইশো টাকা",
+      "এটার দাম খুব কম, মাত্র একশো টাকা"
+    ],
+    "qaAcceptPrefixes": [
+      "it is ",
+      "it's ",
+      "its ",
+      "it costs",
+      "this is ",
+      "only ",
+      "about ",
+      "taka",
+      "dollars"
+    ]
+  },
+  {
+    "id": 3,
+    "word": "How long will it take?",
+    "pos": "question",
+    "phonetic": "/haʊ lɔːŋ wɪl ɪt teɪk/",
+    "bangla": "এটা কত সময় লাগবে?",
+    "patternTip": "কোনো কাজে বা যেতে কত সময় লাগবে জানতে বলুন How long will it take? — উত্তর: It will take ...।",
+    "example": "Q: How long will it take to reach Gulshan? — A: It will take about thirty minutes.",
+    "example_bn": "প্রশ্ন: গুলশান পৌঁছাতে কত সময় লাগবে? — উত্তর: প্রায় ত্রিশ মিনিট লাগবে।",
+    "qaPrompt": "How long will it take?",
+    "qaPromptBn": "এটা কত সময় লাগবে?",
+    "qaSampleReplies": [
+      "It will take ten minutes",
+      "It will take about an hour",
+      "Not long, maybe fifteen minutes"
+    ],
+    "qaSampleRepliesBn": [
+      "এটা দশ মিনিট লাগবে",
+      "এটা প্রায় এক ঘণ্টা লাগবে",
+      "বেশি না, হয়তো পনেরো মিনিট"
+    ],
+    "qaAcceptPrefixes": [
+      "it will take",
+      "it'll take",
+      "about ",
+      "around ",
+      "maybe ",
+      "not long",
+      "minutes",
+      "hours",
+      "days"
+    ]
+  },
+  {
+    "id": 4,
+    "word": "How far is it?",
+    "pos": "question",
+    "phonetic": "/haʊ fɑːr ɪz ɪt/",
+    "bangla": "এটা কত দূরে?",
+    "patternTip": "দূরত্ব জানতে বলুন How far is it? — উত্তর: It is ... away বা It is not very far।",
+    "example": "Q: How far is the station? — A: It is about two kilometers from here.",
+    "example_bn": "প্রশ্ন: স্টেশনটা কত দূরে? — উত্তর: এখান থেকে প্রায় দুই কিলোমিটার দূরে।",
+    "qaPrompt": "How far is it?",
+    "qaPromptBn": "এটা কত দূরে?",
+    "qaSampleReplies": [
+      "It is very close",
+      "It is about ten minutes by rickshaw",
+      "It is not far from here"
+    ],
+    "qaSampleRepliesBn": [
+      "এটা খুব কাছে",
+      "রিকশায় প্রায় দশ মিনিট লাগবে",
+      "এখান থেকে বেশি দূরে না"
+    ],
+    "qaAcceptPrefixes": [
+      "it is ",
+      "it's ",
+      "its ",
+      "not far",
+      "very close",
+      "about ",
+      "around ",
+      "near"
+    ]
+  },
+  {
+    "id": 5,
+    "word": "How do I get there?",
+    "pos": "question",
+    "phonetic": "/haʊ duː aɪ ɡɛt ðer/",
+    "bangla": "আমি সেখানে কীভাবে যাব?",
+    "patternTip": "রাস্তা বা যাওয়ার উপায় জানতে বলুন How do I get there? — উত্তর: You can take a bus / rickshaw / go straight।",
+    "example": "Q: How do I get there? — A: You can take the metro rail to Farmgate.",
+    "example_bn": "প্রশ্ন: আমি সেখানে কীভাবে যাব? — উত্তর: আপনি মেট্রোরেলে ফার্মগেট যেতে পারেন।",
+    "qaPrompt": "How do I get there?",
+    "qaPromptBn": "আমি সেখানে কীভাবে যাব?",
+    "qaSampleReplies": [
+      "You can take a bus",
+      "Go straight and turn left",
+      "You can take a rickshaw from here"
+    ],
+    "qaSampleRepliesBn": [
+      "আপনি বাসে যেতে পারেন",
+      "সোজা গিয়ে বামে ঘুরুন",
+      "আপনি এখান থেকে রিকশা নিতে পারেন"
+    ],
+    "qaAcceptPrefixes": [
+      "you can ",
+      "take a ",
+      "take the ",
+      "go straight",
+      "turn ",
+      "by ",
+      "walk "
+    ]
+  },
+  {
+    "id": 6,
+    "word": "How was your day?",
+    "pos": "question",
+    "phonetic": "/haʊ wʌz jʊr deɪ/",
+    "bangla": "আপনার দিনটা কেমন কাটল?",
+    "patternTip": "দিনের শেষে কারও দিন কেমন গেল জানতে বলুন How was your day? — উত্তর: It was good / busy / great।",
+    "example": "Q: How was your day? — A: It was really busy, but good.",
+    "example_bn": "প্রশ্ন: আপনার দিনটা কেমন কাটল? — উত্তর: খুব ব্যস্ত ছিলাম, তবে ভালো কেটেছে।",
+    "qaPrompt": "How was your day?",
+    "qaPromptBn": "আপনার দিনটা কেমন কাটল?",
+    "qaSampleReplies": [
+      "It was great, thank you",
+      "It was a bit tiring",
+      "My day was really good"
+    ],
+    "qaSampleRepliesBn": [
+      "দারুণ কেটেছে, ধন্যবাদ",
+      "একটু ক্লান্তিকর ছিল",
+      "আমার দিনটা সত্যিই ভালো কেটেছে"
+    ],
+    "qaAcceptPrefixes": [
+      "it was ",
+      "my day was",
+      "good",
+      "great",
+      "fine",
+      "busy",
+      "tiring",
+      "okay",
+      "not bad"
+    ]
+  },
+  {
+    "id": 7,
+    "word": "How do you know?",
+    "pos": "question",
+    "phonetic": "/haʊ duː juː noʊ/",
+    "bangla": "তুমি কীভাবে জানো?",
+    "patternTip": "কেউ কোনো তথ্য কীভাবে জানল তা বুঝতে বলুন How do you know? — উত্তর: I read / I heard / Someone told me।",
+    "example": "Q: How do you know about the new cafe? — A: My friend told me about it.",
+    "example_bn": "প্রশ্ন: নতুন ক্যাফেটার কথা তুমি কীভাবে জানো? — উত্তর: আমার বন্ধু আমাকে বলেছে।",
+    "qaPrompt": "How do you know?",
+    "qaPromptBn": "তুমি কীভাবে জানো?",
+    "qaSampleReplies": [
+      "My friend told me",
+      "I read it online",
+      "I saw it on the news"
+    ],
+    "qaSampleRepliesBn": [
+      "আমার বন্ধু আমাকে বলেছে",
+      "আমি অনলাইনে পড়েছি",
+      "আমি খবরে দেখেছি"
+    ],
+    "qaAcceptPrefixes": [
+      "i read",
+      "i saw",
+      "i heard",
+      "my ",
+      "someone",
+      "a friend",
+      "because",
+      "i checked"
+    ]
+  },
+  {
+    "id": 8,
+    "word": "How old are you?",
+    "pos": "question",
+    "phonetic": "/haʊ oʊld ɑːr juː/",
+    "bangla": "তোমার বয়স কত?",
+    "patternTip": "বয়স জানতে বলুন How old are you? — উত্তর: I am + বয়স + years old (সংক্ষেপে I am 22)।",
+    "example": "Q: How old are you? — A: I am twenty-two years old.",
+    "example_bn": "প্রশ্ন: তোমার বয়স কত? — উত্তর: আমার বয়স বাইশ বছর।",
+    "qaPrompt": "How old are you?",
+    "qaPromptBn": "তোমার বয়স কত?",
+    "qaSampleReplies": [
+      "I am twenty years old",
+      "I am twenty-five",
+      "I am eighteen years old"
+    ],
+    "qaSampleRepliesBn": [
+      "আমার বয়স বিশ বছর",
+      "আমার বয়স পঁচিশ",
+      "আমার বয়স আঠারো বছর"
+    ],
+    "qaAcceptPrefixes": [
+      "i am ",
+      "i'm ",
+      "im ",
+      "years old"
+    ]
+  },
+  {
+    "id": 9,
+    "word": "How many do you need?",
+    "pos": "question",
+    "phonetic": "/haʊ ˈmɛni duː juː niːd/",
+    "bangla": "আপনার কয়টি দরকার?",
+    "patternTip": "গোনা যায় এমন জিনিসের সংখ্যা জানতে বলুন How many do you need? — উত্তর: I need + সংখ্যা।",
+    "example": "Q: How many chairs do you need? — A: I need three chairs, please.",
+    "example_bn": "প্রশ্ন: আপনার কয়টি চেয়ার দরকার? — উত্তর: আমার তিনটি চেয়ার দরকার, প্লিজ।",
+    "qaPrompt": "How many do you need?",
+    "qaPromptBn": "আপনার কয়টি দরকার?",
+    "qaSampleReplies": [
+      "I need two, please",
+      "Just one is enough",
+      "I need five of them"
+    ],
+    "qaSampleRepliesBn": [
+      "আমার দুটি দরকার, প্লিজ",
+      "মাত্র একটি হলেই চলবে",
+      "আমার ওগুলোর পাঁচটি দরকার"
+    ],
+    "qaAcceptPrefixes": [
+      "i need",
+      "just ",
+      "only ",
+      "one",
+      "two",
+      "three",
+      "four",
+      "five",
+      "a few"
+    ]
+  },
+  {
+    "id": 10,
+    "word": "How can I help you?",
+    "pos": "question",
+    "phonetic": "/haʊ kæn aɪ hɛlp juː/",
+    "bangla": "আমি আপনাকে কীভাবে সাহায্য করতে পারি?",
+    "patternTip": "কাউকে ভদ্রভাবে সাহায্য অফার করতে বলুন How can I help you? — উত্তর: I need ... বা Can you help me with ...?",
+    "example": "Q: Good morning! How can I help you? — A: I am looking for a good English book.",
+    "example_bn": "প্রশ্ন: শুভ সকাল! আমি আপনাকে কীভাবে সাহায্য করতে পারি? — উত্তর: আমি একটি ভালো ইংরেজি বই খুঁজছি।",
+    "qaPrompt": "Hello! How can I help you?",
+    "qaPromptBn": "হ্যালো! আমি আপনাকে কীভাবে সাহায্য করতে পারি?",
+    "qaSampleReplies": [
+      "I need some information",
+      "Can you help me find this address?",
+      "I am just looking around, thank you"
+    ],
+    "qaSampleRepliesBn": [
+      "আমার কিছু তথ্য দরকার",
+      "এই ঠিকানাটা খুঁজে পেতে সাহায্য করতে পারবেন?",
+      "আমি শুধু ঘুরে দেখছি, ধন্যবাদ"
+    ],
+    "qaAcceptPrefixes": [
+      "i need",
+      "i want",
+      "i would like",
+      "i am looking",
+      "i'm looking",
+      "i am just ",
+      "i'm just ",
+      "can you",
+      "could you",
+      "please",
+      "nothing",
+      "just looking"
+    ]
+  }
+]

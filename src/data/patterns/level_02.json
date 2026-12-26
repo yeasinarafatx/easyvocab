@@ -1,0 +1,318 @@
+[
+  {
+    "id": 1,
+    "word": "Hello how are you?",
+    "pos": "question",
+    "phonetic": "/həˈloʊ haʊ ɑːr juː/",
+    "bangla": "হ্যালো, আপনি কেমন আছেন?",
+    "patternTip": "কথোপকথন শুরু করতে বলুন Hello, how are you? — উত্তর: I am fine / I am doing well।",
+    "example": "Q: Hello, how are you? — A: I am doing well, thank you!",
+    "example_bn": "প্রশ্ন: হ্যালো, আপনি কেমন আছেন? — উত্তর: আমি ভালো আছি, ধন্যবাদ!",
+    "qaPrompt": "Hello, how are you?",
+    "qaPromptBn": "হ্যালো, আপনি কেমন আছেন?",
+    "qaSampleReplies": [
+      "I am fine, thank you",
+      "I am doing well, how about you?",
+      "I am good, thanks!"
+    ],
+    "qaSampleRepliesBn": [
+      "আমি ভালো আছি, ধন্যবাদ",
+      "আমি ভালো আছি, আপনি কেমন আছেন?",
+      "আমি ভালো আছি, ধন্যবাদ!"
+    ],
+    "qaAcceptPrefixes": [
+      "i am ",
+      "i'm ",
+      "im ",
+      "fine",
+      "good",
+      "great",
+      "well",
+      "alhamdulillah",
+      "not bad"
+    ]
+  },
+  {
+    "id": 2,
+    "word": "I am doing well",
+    "pos": "phrase",
+    "phonetic": "/aɪ æm ˈduːɪŋ wɛl/",
+    "bangla": "আমি ভালো আছি / ভালো চলছি",
+    "patternTip": "How are you-এর স্মার্ট উত্তর দিতে বলুন I am doing well — সাথে thank you যোগ করুন।",
+    "example": "Q: How have you been lately? — A: I am doing well, thanks for asking.",
+    "example_bn": "প্রশ্ন: ইদানীং কেমন আছেন? — উত্তর: আমি ভালো আছি, জিজ্ঞেস করার জন্য ধন্যবাদ।",
+    "qaPrompt": "How are you doing today?",
+    "qaPromptBn": "আজ কেমন আছেন?",
+    "qaSampleReplies": [
+      "I am doing well, thank you",
+      "I am doing well today",
+      "I am doing great, thanks!"
+    ],
+    "qaSampleRepliesBn": [
+      "আমি ভালো আছি, ধন্যবাদ",
+      "আজ আমি ভালো আছি",
+      "আমি দারুণ আছি, ধন্যবাদ!"
+    ],
+    "qaAcceptPrefixes": [
+      "i am doing",
+      "i'm doing",
+      "im doing",
+      "doing well",
+      "i am fine",
+      "i am good",
+      "i'm good",
+      "i'm fine"
+    ]
+  },
+  {
+    "id": 3,
+    "word": "Nice to meet you",
+    "pos": "phrase",
+    "phonetic": "/naɪs tə miːt juː/",
+    "bangla": "আপনার সাথে পরিচিত হয়ে ভালো লাগল",
+    "patternTip": "প্রথমবার কারও সাথে দেখা হলে বলুন Nice to meet you — উত্তর: Nice to meet you too।",
+    "example": "Q: Hi, I am Tanvir. Nice to meet you! — A: Nice to meet you too, Tanvir.",
+    "example_bn": "প্রশ্ন: হাই, আমি তানভীর। আপনার সাথে পরিচিত হয়ে ভালো লাগল! — উত্তর: আপনার সাথেও পরিচিত হয়ে ভালো লাগল, তানভীর।",
+    "qaPrompt": "Hi, my name is Sarah. Nice to meet you!",
+    "qaPromptBn": "হাই, আমার নাম সারা। আপনার সাথে পরিচিত হয়ে ভালো লাগল!",
+    "qaSampleReplies": [
+      "Nice to meet you too!",
+      "Nice to meet you, Sarah",
+      "Pleased to meet you too"
+    ],
+    "qaSampleRepliesBn": [
+      "আপনার সাথেও পরিচিত হয়ে ভালো লাগল!",
+      "সারা, আপনার সাথে পরিচিত হয়ে ভালো লাগল",
+      "আপনার সাথে পরিচিত হয়ে আনন্দিত হলাম"
+    ],
+    "qaAcceptPrefixes": [
+      "nice to meet",
+      "pleased to meet",
+      "good to meet",
+      "me too",
+      "same here",
+      "hello",
+      "hi"
+    ]
+  },
+  {
+    "id": 4,
+    "word": "Long time no see",
+    "pos": "phrase",
+    "phonetic": "/lɔːŋ taɪm noʊ siː/",
+    "bangla": "অনেক দিন পর দেখা!",
+    "patternTip": "অনেক দিন পর পুরোনো বন্ধু বা পরিচিত কারও সাথে দেখা হলে বলুন Long time no see! — এরপর জিজ্ঞেস করুন How have you been?",
+    "example": "Q: Hey Rafi, long time no see! — A: Yeah, it has been months! How are you?",
+    "example_bn": "প্রশ্ন: আরে রাফি, অনেক দিন পর দেখা! — উত্তর: হ্যাঁ, কয়েক মাস হয়ে গেল! কেমন আছো?",
+    "qaPrompt": "Hey! Long time no see! How have you been?",
+    "qaPromptBn": "আরে! অনেক দিন পর দেখা! কেমন আছো এত দিন?",
+    "qaSampleReplies": [
+      "Yes, long time no see! I am doing well",
+      "Long time no see! I have been busy",
+      "I know! Good to see you again"
+    ],
+    "qaSampleRepliesBn": [
+      "হ্যাঁ, অনেক দিন পর দেখা! আমি ভালো আছি",
+      "অনেক দিন পর দেখা! আমি একটু ব্যস্ত ছিলাম",
+      "তাই তো! আবার দেখা হয়ে ভালো লাগল"
+    ],
+    "qaAcceptPrefixes": [
+      "long time",
+      "yes",
+      "yeah",
+      "i am ",
+      "i'm ",
+      "i have been",
+      "good to see",
+      "nice to see",
+      "i know"
+    ]
+  },
+  {
+    "id": 5,
+    "word": "How is your day?",
+    "pos": "question",
+    "phonetic": "/haʊ ɪz jʊr deɪ/",
+    "bangla": "আপনার দিন কেমন যাচ্ছে?",
+    "patternTip": "কারও দিন কেমন কাটছে জানতে বলুন How is your day? — উত্তর: It is going great / It is busy।",
+    "example": "Q: How is your day? — A: It is going really well so far.",
+    "example_bn": "প্রশ্ন: আপনার দিন কেমন যাচ্ছে? — উত্তর: এখন পর্যন্ত বেশ ভালোই যাচ্ছে।",
+    "qaPrompt": "How is your day?",
+    "qaPromptBn": "আপনার দিন কেমন যাচ্ছে?",
+    "qaSampleReplies": [
+      "It is going great, thanks",
+      "My day is a bit busy today",
+      "It is going well so far"
+    ],
+    "qaSampleRepliesBn": [
+      "দারুণ যাচ্ছে, ধন্যবাদ",
+      "আজ আমার দিনটা একটু ব্যস্ত যাচ্ছে",
+      "এখন পর্যন্ত ভালোই যাচ্ছে"
+    ],
+    "qaAcceptPrefixes": [
+      "it is ",
+      "it's ",
+      "its ",
+      "my day",
+      "going ",
+      "good",
+      "great",
+      "fine",
+      "busy",
+      "okay",
+      "not bad"
+    ]
+  },
+  {
+    "id": 6,
+    "word": "What's up?",
+    "pos": "question",
+    "phonetic": "/wʌts ʌp/",
+    "bangla": "কী খবর? / কেমন চলছে?",
+    "patternTip": "বন্ধুদের সাথে ক্যাজুয়ালি খোঁজ নিতে বলুন What's up? — সহজ উত্তর: Nothing much / All good।",
+    "example": "Q: Hey, what's up? — A: Nothing much, just relaxing at home.",
+    "example_bn": "প্রশ্ন: এই, কী খবর? — উত্তর: তেমন কিছু না, বাসায় বসে বিশ্রাম নিচ্ছি।",
+    "qaPrompt": "Hey, what's up?",
+    "qaPromptBn": "এই, কী খবর?",
+    "qaSampleReplies": [
+      "Nothing much, just chilling",
+      "All good! What about you?",
+      "Not much, just studying English"
+    ],
+    "qaSampleRepliesBn": [
+      "তেমন কিছু না, এমনিই আছি",
+      "সব ভালো! তোমার কী খবর?",
+      "তেমন কিছু না, ইংরেজি পড়ছি"
+    ],
+    "qaAcceptPrefixes": [
+      "nothing much",
+      "not much",
+      "all good",
+      "i am ",
+      "i'm ",
+      "just ",
+      "good",
+      "fine",
+      "everything"
+    ]
+  },
+  {
+    "id": 7,
+    "word": "Everything is fine",
+    "pos": "phrase",
+    "phonetic": "/ˈɛvriθɪŋ ɪz faɪn/",
+    "bangla": "সব কিছু ঠিক আছে",
+    "patternTip": "সব ঠিকঠাক আছে বোঝাতে বলুন Everything is fine — সংক্ষেপে বলতে পারেন All good।",
+    "example": "Q: Is there any issue with your order? — A: No, everything is fine.",
+    "example_bn": "প্রশ্ন: আপনার অর্ডারে কি কোনো সমস্যা হয়েছে? — উত্তর: না, সব কিছু ঠিক আছে।",
+    "qaPrompt": "Is everything okay on your side?",
+    "qaPromptBn": "আপনার ওদিকে কি সব কিছু ঠিক আছে?",
+    "qaSampleReplies": [
+      "Yes, everything is fine",
+      "Everything is fine, don't worry",
+      "Yes, everything is fine here"
+    ],
+    "qaSampleRepliesBn": [
+      "হ্যাঁ, সব কিছু ঠিক আছে",
+      "সব কিছু ঠিক আছে, চিন্তা করবেন না",
+      "হ্যাঁ, এখানে সব কিছু ঠিক আছে"
+    ],
+    "qaAcceptPrefixes": [
+      "everything is fine",
+      "everything is good",
+      "everything is okay",
+      "yes",
+      "all good",
+      "it is fine"
+    ]
+  },
+  {
+    "id": 8,
+    "word": "See you soon",
+    "pos": "phrase",
+    "phonetic": "/siː juː suːn/",
+    "bangla": "শিগগিরই দেখা হবে",
+    "patternTip": "বিদায় নেওয়ার সময় আবার দেখা হবে বোঝাতে বলুন See you soon — নির্দিষ্ট সময় থাকলে See you tomorrow।",
+    "example": "Q: I have to go now. — A: Okay, see you soon!",
+    "example_bn": "প্রশ্ন: আমাকে এখন যেতে হবে। — উত্তর: ঠিক আছে, শিগগিরই দেখা হবে!",
+    "qaPrompt": "I have to leave now. Goodbye!",
+    "qaPromptBn": "আমাকে এখন যেতে হবে। বিদায়!",
+    "qaSampleReplies": [
+      "See you soon!",
+      "Goodbye, see you soon",
+      "Okay, see you later!"
+    ],
+    "qaSampleRepliesBn": [
+      "শিগগিরই দেখা হবে!",
+      "বিদায়, শিগগিরই দেখা হবে",
+      "ঠিক আছে, পরে দেখা হবে!"
+    ],
+    "qaAcceptPrefixes": [
+      "see you",
+      "bye",
+      "goodbye",
+      "take care",
+      "okay"
+    ]
+  },
+  {
+    "id": 9,
+    "word": "Take care",
+    "pos": "phrase",
+    "phonetic": "/teɪk ker/",
+    "bangla": "ভালো থাকবেন / নিজের যত্ন নিও",
+    "patternTip": "বিদায়ের সময় শুভকামনা জানাতে বলুন Take care — বন্ধু বা বড় সবার ক্ষেত্রেই এটি মানানসই।",
+    "example": "Q: I am heading home now. — A: Safe trip! Take care.",
+    "example_bn": "প্রশ্ন: আমি এখন বাসায় যাচ্ছি। — উত্তর: নিরাপদে যেও! ভালো থাকবেন।",
+    "qaPrompt": "Bye for now, take care!",
+    "qaPromptBn": "এখনকার মতো বিদায়, নিজের যত্ন নিও!",
+    "qaSampleReplies": [
+      "You too, take care!",
+      "Thank you, take care as well",
+      "Bye, take care!"
+    ],
+    "qaSampleRepliesBn": [
+      "আপনিও ভালো থাকবেন!",
+      "ধন্যবাদ, আপনিও নিজের যত্ন নেবেন",
+      "বাই, ভালো থাকবেন!"
+    ],
+    "qaAcceptPrefixes": [
+      "take care",
+      "you too",
+      "thank you",
+      "thanks",
+      "bye",
+      "goodbye"
+    ]
+  },
+  {
+    "id": 10,
+    "word": "Have a great day",
+    "pos": "phrase",
+    "phonetic": "/hæv ə ɡreɪt deɪ/",
+    "bangla": "আপনার দিনটি দারুণ কাটুক",
+    "patternTip": "দিনের বেলা বিদায় নিতে বলুন Have a great day — উত্তর: You too / Thank you, same to you।",
+    "example": "Q: Thanks for coming by! Have a great day. — A: Thank you, you too!",
+    "example_bn": "প্রশ্ন: আসার জন্য ধন্যবাদ! আপনার দিনটি দারুণ কাটুক। — উত্তর: ধন্যবাদ, আপনারও!",
+    "qaPrompt": "Have a great day!",
+    "qaPromptBn": "আপনার দিনটি দারুণ কাটুক!",
+    "qaSampleReplies": [
+      "Thank you, you too!",
+      "Thanks! Have a great day too",
+      "Same to you, thank you"
+    ],
+    "qaSampleRepliesBn": [
+      "ধন্যবাদ, আপনারও!",
+      "ধন্যবাদ! আপনার দিনটিও দারুণ কাটুক",
+      "আপনারও তাই হোক, ধন্যবাদ"
+    ],
+    "qaAcceptPrefixes": [
+      "thank you",
+      "thanks",
+      "you too",
+      "same to you",
+      "have a great day",
+      "have a nice day"
+    ]
+  }
+]

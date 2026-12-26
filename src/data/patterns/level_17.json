@@ -1,0 +1,283 @@
+[
+  {
+    "id": 1,
+    "word": "I will call you later",
+    "pos": "phrase",
+    "phonetic": "/aɪ wɪl kɔːl juː ˈleɪtər/",
+    "bangla": "আমি তোমাকে পরে ফোন দেব",
+    "patternTip": "I will + [কাজ] — ভবিষ্যতে কিছু করবেন বা কথা দিচ্ছেন বোঝাতে 'I will' (বা I'll) বলুন।",
+    "example": "Q: Can we talk right now? — A: I'm in a class, I will call you later.",
+    "example_bn": "প্রশ্ন: এখন কি কথা বলা যাবে? — উত্তর: আমি ক্লাসে আছি, তোমাকে পরে ফোন দেব।",
+    "qaPrompt": "I know you're busy right now. When can we talk?",
+    "qaPromptBn": "আমি জানি তুমি এখন ব্যস্ত। আমরা কখন কথা বলতে পারি?",
+    "qaSampleReplies": [
+      "I will call you later.",
+      "I will call you later tonight.",
+      "I'll call you later in the evening."
+    ],
+    "qaSampleRepliesBn": [
+      "আমি তোমাকে পরে ফোন দেব।",
+      "আমি আজ রাতে পরে তোমাকে ফোন দেব।",
+      "আমি সন্ধ্যার দিকে পরে তোমাকে ফোন দেব।"
+    ],
+    "qaAcceptPrefixes": [
+      "i will call you",
+      "i'll call you",
+      "call you later"
+    ]
+  },
+  {
+    "id": 2,
+    "word": "I will be there soon",
+    "pos": "phrase",
+    "phonetic": "/aɪ wɪl biː ðer suːn/",
+    "bangla": "আমি শিগগিরই সেখানে পৌঁছাব",
+    "patternTip": "I will be there + [কখন] — কোথাও যাচ্ছেন এবং দ্রুতই পৌঁছাবেন জানাতে এটি বলুন।",
+    "example": "Q: How long will you take? — A: Don't worry, I will be there soon.",
+    "example_bn": "প্রশ্ন: তোমার আর কতক্ষণ লাগবে? — উত্তর: চিন্তা করো না, আমি শিগগিরই সেখানে পৌঁছাব।",
+    "qaPrompt": "Everyone is already at the restaurant! Where are you?",
+    "qaPromptBn": "সবাই ইতিমধ্যেই রেস্টুরেন্টে চলে এসেছে! তুমি কোথায়?",
+    "qaSampleReplies": [
+      "I will be there soon.",
+      "I'm on my way, I will be there soon.",
+      "I will be there in ten minutes."
+    ],
+    "qaSampleRepliesBn": [
+      "আমি শিগগিরই সেখানে পৌঁছাব।",
+      "আমি পথে আছি, শিগগিরই সেখানে পৌঁছাব।",
+      "আমি দশ মিনিটের মধ্যে সেখানে পৌঁছাব।"
+    ],
+    "qaAcceptPrefixes": [
+      "i will be there",
+      "i'll be there",
+      "be there soon"
+    ]
+  },
+  {
+    "id": 3,
+    "word": "I will let you know",
+    "pos": "phrase",
+    "phonetic": "/aɪ wɪl lɛt juː noʊ/",
+    "bangla": "আমি তোমাকে জানিয়ে দেব",
+    "patternTip": "I will let you know — এখনই নিশ্চিত না হলে পরে জানাবেন বলার সেরা বাক্য।",
+    "example": "Q: Are you coming on Friday? — A: I'm not sure yet, I will let you know.",
+    "example_bn": "প্রশ্ন: তুমি কি শুক্রবারে আসছো? — উত্তর: এখনো নিশ্চিত নই, আমি তোমাকে জানিয়ে দেব।",
+    "qaPrompt": "Can you join our trip this weekend?",
+    "qaPromptBn": "তুমি কি এই ছুটির দিনে আমাদের ভ্রমণে যেতে পারবে?",
+    "qaSampleReplies": [
+      "I will let you know.",
+      "I will let you know by tonight.",
+      "Let me check my schedule, I will let you know."
+    ],
+    "qaSampleRepliesBn": [
+      "আমি তোমাকে জানিয়ে দেব।",
+      "আমি আজ রাতের মধ্যে তোমাকে জানিয়ে দেব।",
+      "আমার শিডিউল দেখে আমি তোমাকে জানিয়ে দেব।"
+    ],
+    "qaAcceptPrefixes": [
+      "i will let you know",
+      "i'll let you know",
+      "let you know"
+    ]
+  },
+  {
+    "id": 4,
+    "word": "I will try my best",
+    "pos": "phrase",
+    "phonetic": "/aɪ wɪl traɪ maɪ bɛst/",
+    "bangla": "আমি আমার সর্বোচ্চ চেষ্টা করব",
+    "patternTip": "I will try my best — কোনো দায়িত্ব বা চ্যালেঞ্জ নেওয়ার সময় আত্মবিশ্বাসের সাথে বলুন।",
+    "example": "Q: Can you finish this by tomorrow? — A: I will try my best.",
+    "example_bn": "প্রশ্ন: তুমি কি এটা আগামীকালের মধ্যে শেষ করতে পারবে? — উত্তর: আমি আমার সর্বোচ্চ চেষ্টা করব।",
+    "qaPrompt": "This presentation is very important. Can you do a great job?",
+    "qaPromptBn": "এই প্রেজেন্টেশনটা খুবই গুরুত্বপূর্ণ। তুমি কি ভালো করতে পারবে?",
+    "qaSampleReplies": [
+      "I will try my best.",
+      "Sure, I will try my best.",
+      "Don't worry, I will try my best."
+    ],
+    "qaSampleRepliesBn": [
+      "আমি আমার সর্বোচ্চ চেষ্টা করব।",
+      "অবশ্যই, আমি আমার সর্বোচ্চ চেষ্টা করব।",
+      "চিন্তা করো না, আমি আমার সর্বোচ্চ চেষ্টা করব।"
+    ],
+    "qaAcceptPrefixes": [
+      "i will try my best",
+      "i'll try my best",
+      "sure, i will try my best",
+      "sure, i'll try my best",
+      "try my best"
+    ]
+  },
+  {
+    "id": 5,
+    "word": "I am going to travel",
+    "pos": "phrase",
+    "phonetic": "/aɪ æm ˈɡoʊɪŋ tə ˈtrævəl/",
+    "bangla": "আমি ঘুরতে যাচ্ছি",
+    "patternTip": "I am going to + [কাজ] — আগে থেকেই ঠিক করা পরিকল্পনা জানাতে 'going to' বলুন।",
+    "example": "Q: What are your plans for the Eid holidays? — A: I am going to travel to Sylhet.",
+    "example_bn": "প্রশ্ন: ঈদের ছুটিতে তোমার কী পরিকল্পনা? — উত্তর: আমি সিলেটে ঘুরতে যাচ্ছি।",
+    "qaPrompt": "What are you planning to do during your vacation?",
+    "qaPromptBn": "ছুটির সময় তুমি কী করার পরিকল্পনা করছো?",
+    "qaSampleReplies": [
+      "I am going to travel.",
+      "I am going to travel to Cox's Bazar.",
+      "I am going to travel with my family."
+    ],
+    "qaSampleRepliesBn": [
+      "আমি ঘুরতে যাচ্ছি।",
+      "আমি কক্সবাজারে ঘুরতে যাচ্ছি।",
+      "আমি পরিবারের সাথে ঘুরতে যাচ্ছি।"
+    ],
+    "qaAcceptPrefixes": [
+      "i am going to travel",
+      "i'm going to travel",
+      "i'm gonna travel",
+      "i am gonna travel",
+      "going to travel"
+    ]
+  },
+  {
+    "id": 6,
+    "word": "I plan to study abroad",
+    "pos": "phrase",
+    "phonetic": "/aɪ plæn tə ˈstʌdi əˈbrɔːd/",
+    "bangla": "আমি বিদেশে পড়াশোনা করার পরিকল্পনা করছি",
+    "patternTip": "I plan to + [লক্ষ্য] — ভবিষ্যতের বড় কোনো পরিকল্পনা বোঝাতে 'I plan to...' বলুন।",
+    "example": "Q: What will you do after graduation? — A: I plan to study abroad.",
+    "example_bn": "প্রশ্ন: গ্র্যাজুয়েশনের পর তুমি কী করবে? — উত্তর: আমি বিদেশে পড়াশোনা করার পরিকল্পনা করছি।",
+    "qaPrompt": "What is your plan after finishing your degree?",
+    "qaPromptBn": "ডিগ্রি শেষ করার পর তোমার কী পরিকল্পনা?",
+    "qaSampleReplies": [
+      "I plan to study abroad.",
+      "I plan to study abroad next year.",
+      "I plan to study abroad for my master's."
+    ],
+    "qaSampleRepliesBn": [
+      "আমি বিদেশে পড়াশোনা করার পরিকল্পনা করছি।",
+      "আমি আগামী বছর বিদেশে পড়াশোনা করার পরিকল্পনা করছি।",
+      "মাস্টার্স করার জন্য আমি বিদেশে পড়াশোনা করার পরিকল্পনা করছি।"
+    ],
+    "qaAcceptPrefixes": [
+      "i plan to study abroad",
+      "i am planning to study abroad",
+      "i'm planning to study abroad",
+      "plan to study abroad"
+    ]
+  },
+  {
+    "id": 7,
+    "word": "Let's go together",
+    "pos": "phrase",
+    "phonetic": "/lɛts ɡoʊ təˈɡɛðər/",
+    "bangla": "চলো একসাথে যাই",
+    "patternTip": "Let's + [কাজ] — কাউকে একসাথে কিছু করার প্রস্তাব দিতে 'Let's' দিয়ে শুরু করুন।",
+    "example": "Q: I'm heading to the bookstore too! — A: Great, let's go together.",
+    "example_bn": "প্রশ্ন: আমিও বইয়ের দোকানে যাচ্ছি! — উত্তর: দারুণ, চলো একসাথে যাই।",
+    "qaPrompt": "I'm going to the same market! Want to share a rickshaw?",
+    "qaPromptBn": "আমিও ওই একই মার্কেটে যাচ্ছি! একসাথে রিকশায় যাবে?",
+    "qaSampleReplies": [
+      "Let's go together.",
+      "Sure, let's go together!",
+      "Great idea, let's go together."
+    ],
+    "qaSampleRepliesBn": [
+      "চলো একসাথে যাই।",
+      "অবশ্যই, চলো একসাথে যাই!",
+      "দারুণ বুদ্ধি, চলো একসাথে যাই।"
+    ],
+    "qaAcceptPrefixes": [
+      "let's go together",
+      "let us go together",
+      "sure, let's go together",
+      "yes, let's go together",
+      "great idea, let's go together"
+    ]
+  },
+  {
+    "id": 8,
+    "word": "Let's meet tomorrow",
+    "pos": "phrase",
+    "phonetic": "/lɛts miːt təˈmɔːroʊ/",
+    "bangla": "চলো আগামীকাল দেখা করি",
+    "patternTip": "Let's meet + [কখন/কোথায়] — দেখা করার সময় ঠিক করতে খুব সহজ এই বাক্য বলুন।",
+    "example": "Q: When can we discuss this? — A: Let's meet tomorrow afternoon.",
+    "example_bn": "প্রশ্ন: আমরা এটা নিয়ে কখন আলোচনা করতে পারি? — উত্তর: চলো আগামীকাল বিকেলে দেখা করি।",
+    "qaPrompt": "It's been a long time! When should we catch up?",
+    "qaPromptBn": "অনেক দিন হয়ে গেল! কবে দেখা করা যায়?",
+    "qaSampleReplies": [
+      "Let's meet tomorrow.",
+      "Let's meet tomorrow evening.",
+      "Let's meet tomorrow for coffee."
+    ],
+    "qaSampleRepliesBn": [
+      "চলো আগামীকাল দেখা করি।",
+      "চলো আগামীকাল সন্ধ্যায় দেখা করি।",
+      "চলো আগামীকাল কফি খেতে দেখা করি।"
+    ],
+    "qaAcceptPrefixes": [
+      "let's meet tomorrow",
+      "let us meet tomorrow",
+      "meet tomorrow"
+    ]
+  },
+  {
+    "id": 9,
+    "word": "We will talk soon",
+    "pos": "phrase",
+    "phonetic": "/wiː wɪl tɔːk suːn/",
+    "bangla": "আমাদের শিগগিরই কথা হবে",
+    "patternTip": "We will talk soon — ফোন রাখার আগে বা বিদায় নেওয়ার সময় আন্তরিক এই বাক্যটি বলুন।",
+    "example": "Q: Alright, I have to run now. — A: Okay, take care! We will talk soon.",
+    "example_bn": "প্রশ্ন: ঠিক আছে, আমাকে এখন যেতে হবে। — উত্তর: আচ্ছা, ভালো থেকো! আমাদের শিগগিরই কথা হবে।",
+    "qaPrompt": "I have to go to a meeting now. Take care!",
+    "qaPromptBn": "আমার এখন একটা মিটিংয়ে যেতে হবে। ভালো থেকো!",
+    "qaSampleReplies": [
+      "We will talk soon.",
+      "Okay, we will talk soon.",
+      "Take care, we'll talk soon!"
+    ],
+    "qaSampleRepliesBn": [
+      "আমাদের শিগগিরই কথা হবে।",
+      "ঠিক আছে, আমাদের শিগগিরই কথা হবে।",
+      "ভালো থেকো, আমাদের শিগগিরই কথা হবে!"
+    ],
+    "qaAcceptPrefixes": [
+      "we will talk soon",
+      "we'll talk soon",
+      "okay, we will talk soon",
+      "okay, we'll talk soon",
+      "talk soon"
+    ]
+  },
+  {
+    "id": 10,
+    "word": "I won't be late",
+    "pos": "phrase",
+    "phonetic": "/aɪ woʊnt biː leɪt/",
+    "bangla": "আমার দেরি হবে না",
+    "patternTip": "I won't + [কাজ] — 'will not'-এর সংক্ষিপ্ত রূপ 'won't'; কিছু করবেন না বলে আশ্বস্ত করতে বলুন।",
+    "example": "Q: Please come on time tomorrow. — A: Don't worry, I won't be late.",
+    "example_bn": "প্রশ্ন: আগামীকাল দয়া করে সময়মতো এসো। — উত্তর: চিন্তা করো না, আমার দেরি হবে না।",
+    "qaPrompt": "The program starts at 10 AM sharp. Can you make it on time?",
+    "qaPromptBn": "প্রোগ্রামটা ঠিক সকাল ১০টায় শুরু হবে। সময়মতো আসতে পারবে?",
+    "qaSampleReplies": [
+      "I won't be late.",
+      "I promise, I won't be late.",
+      "Don't worry, I won't be late this time."
+    ],
+    "qaSampleRepliesBn": [
+      "আমার দেরি হবে না।",
+      "কথা দিচ্ছি, আমার দেরি হবে না।",
+      "চিন্তা করো না, এবার আমার দেরি হবে না।"
+    ],
+    "qaAcceptPrefixes": [
+      "i won't be late",
+      "i will not be late",
+      "don't worry, i won't be late",
+      "i promise, i won't be late",
+      "won't be late"
+    ]
+  }
+]

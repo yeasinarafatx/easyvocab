@@ -257,7 +257,7 @@ export default function AdminNotificationsPage() {
     if (
       !dryRun &&
       !window.confirm(
-        "যারা আজকে প্র্যাকটিস করেনি, তাদের সবাইকে Duolingo স্মার্ট রিমাইন্ডার পাঠাতে চান?"
+        "যারা আজকে প্র্যাকটিস করেনি, তাদের সবাইকে স্মার্ট ডেইলি রিমাইন্ডার পাঠাতে চান?"
       )
     ) {
       return;
@@ -439,7 +439,7 @@ export default function AdminNotificationsPage() {
             </div>
 
             <div className="rounded-2xl border border-white/12 bg-slate-950/55 p-4">
-              <h2 className="text-sm font-extrabold text-white">🔥 Duolingo স্মার্ট ডেইলি রিমাইন্ডার</h2>
+              <h2 className="text-sm font-extrabold text-white">🔥 স্মার্ট ডেইলি রিমাইন্ডার</h2>
               <p className="mt-1 text-xs text-slate-300">
                 যারা আজকে পড়েনি, তাদের স্ট্রিক / ভুল শব্দ / কামব্যাক অনুযায়ী পার্সোনালাইজড মেসেজ পাঠায় (দিনে সর্বোচ্চ ১ বার)।
               </p>

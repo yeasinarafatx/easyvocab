@@ -1,0 +1,314 @@
+[
+  {
+    "id": 1,
+    "word": "Who is that?",
+    "pos": "question",
+    "phonetic": "/huː ɪz ðæt/",
+    "bangla": "ওটা কে? / উনি কে?",
+    "patternTip": "দূরে থাকা কাউকে বা ছবিতে কাউকে চিনতে না পারলে বলুন Who is that? — উত্তর: That is ... বা He/She is ...।",
+    "example": "Q: Who is that? — A: That is my older brother.",
+    "example_bn": "প্রশ্ন: উনি কে? — উত্তর: উনি আমার বড় ভাই।",
+    "qaPrompt": "Who is that?",
+    "qaPromptBn": "ওটা কে?",
+    "qaSampleReplies": [
+      "That is my brother",
+      "She is my friend",
+      "He is our English teacher"
+    ],
+    "qaSampleRepliesBn": [
+      "উনি আমার ভাই",
+      "সে আমার বন্ধু",
+      "উনি আমাদের ইংরেজি শিক্ষক"
+    ],
+    "qaAcceptPrefixes": [
+      "that is ",
+      "that's ",
+      "thats ",
+      "he is ",
+      "he's ",
+      "she is ",
+      "she's ",
+      "it is ",
+      "it's ",
+      "my "
+    ]
+  },
+  {
+    "id": 2,
+    "word": "Who called you?",
+    "pos": "question",
+    "phonetic": "/huː kɔːld juː/",
+    "bangla": "তোমাকে কে কল করেছিল?",
+    "patternTip": "কে ফোন করেছিল জানতে বলুন Who called you? — উত্তর: নাম/সম্পর্ক + called me।",
+    "example": "Q: Who called you? — A: My mother called me.",
+    "example_bn": "প্রশ্ন: তোমাকে কে কল করেছিল? — উত্তর: আমার মা আমাকে কল করেছিলেন।",
+    "qaPrompt": "Who called you?",
+    "qaPromptBn": "তোমাকে কে কল করেছিল?",
+    "qaSampleReplies": [
+      "My mother called me",
+      "My friend called me",
+      "It was a wrong number"
+    ],
+    "qaSampleRepliesBn": [
+      "আমার মা কল করেছিলেন",
+      "আমার বন্ধু কল করেছিল",
+      "ওটা রং নাম্বার ছিল"
+    ],
+    "qaAcceptPrefixes": [
+      "my ",
+      "it was ",
+      "a friend",
+      "someone",
+      "nobody",
+      "called me"
+    ]
+  },
+  {
+    "id": 3,
+    "word": "Who is your friend?",
+    "pos": "question",
+    "phonetic": "/huː ɪz jʊr frɛnd/",
+    "bangla": "তোমার বন্ধু কে?",
+    "patternTip": "কারও বন্ধুর পরিচয় জানতে বলুন Who is your friend? — উত্তর: নাম + is my friend।",
+    "example": "Q: Who is your friend? — A: Hasan is my best friend.",
+    "example_bn": "প্রশ্ন: তোমার বন্ধু কে? — উত্তর: হাসান আমার সবচেয়ে ভালো বন্ধু।",
+    "qaPrompt": "Who is your friend?",
+    "qaPromptBn": "তোমার বন্ধু কে?",
+    "qaSampleReplies": [
+      "He is my best friend, Rafi",
+      "My friend is Karim",
+      "That guy in the blue shirt is my friend"
+    ],
+    "qaSampleRepliesBn": [
+      "রাফি আমার সবচেয়ে ভালো বন্ধু",
+      "আমার বন্ধু হলো করিম",
+      "নীল শার্ট পরা ওই ছেলেটা আমার বন্ধু"
+    ],
+    "qaAcceptPrefixes": [
+      "my friend",
+      "my best friend",
+      "is my friend",
+      "is my best friend",
+      "that ",
+      "he is ",
+      "she is "
+    ]
+  },
+  {
+    "id": 4,
+    "word": "Who told you?",
+    "pos": "question",
+    "phonetic": "/huː toʊld juː/",
+    "bangla": "তোমাকে কে বলেছে?",
+    "patternTip": "কোনো খবর কার কাছ থেকে জেনেছে জানতে বলুন Who told you? — উত্তর: নাম/ব্যক্তি + told me।",
+    "example": "Q: Who told you? — A: My sister told me about it.",
+    "example_bn": "প্রশ্ন: তোমাকে কে বলেছে? — উত্তর: আমার বোন আমাকে এ ব্যাপারে বলেছে।",
+    "qaPrompt": "Who told you?",
+    "qaPromptBn": "তোমাকে কে বলেছে?",
+    "qaSampleReplies": [
+      "My sister told me",
+      "A friend told me",
+      "I heard it from my teacher"
+    ],
+    "qaSampleRepliesBn": [
+      "আমার বোন আমাকে বলেছে",
+      "এক বন্ধু আমাকে বলেছে",
+      "আমি আমার শিক্ষকের কাছ থেকে শুনেছি"
+    ],
+    "qaAcceptPrefixes": [
+      "my ",
+      "a friend",
+      "someone",
+      "told me",
+      "i heard",
+      "i saw",
+      "nobody"
+    ]
+  },
+  {
+    "id": 5,
+    "word": "Who can help me?",
+    "pos": "question",
+    "phonetic": "/huː kæn hɛlp miː/",
+    "bangla": "আমাকে কে সাহায্য করতে পারবে?",
+    "patternTip": "সাহায্য করার মতো কাউকে খুঁজতে বলুন Who can help me? — উত্তর: I can help you বা নাম + can help you।",
+    "example": "Q: Who can help me? — A: I can help you right now.",
+    "example_bn": "প্রশ্ন: আমাকে কে সাহায্য করতে পারবে? — উত্তর: আমি এখনই আপনাকে সাহায্য করতে পারি।",
+    "qaPrompt": "Who can help me?",
+    "qaPromptBn": "আমাকে কে সাহায্য করতে পারবে?",
+    "qaSampleReplies": [
+      "I can help you",
+      "Let me help you with that",
+      "My brother can help you"
+    ],
+    "qaSampleRepliesBn": [
+      "আমি আপনাকে সাহায্য করতে পারি",
+      "আমাকে ওটায় সাহায্য করতে দিন",
+      "আমার ভাই আপনাকে সাহায্য করতে পারবে"
+    ],
+    "qaAcceptPrefixes": [
+      "i can",
+      "let me",
+      "my ",
+      "can help",
+      "we can",
+      "he can",
+      "she can"
+    ]
+  },
+  {
+    "id": 6,
+    "word": "Why are you late?",
+    "pos": "question",
+    "phonetic": "/waɪ ɑːr juː leɪt/",
+    "bangla": "আপনার দেরি হলো কেন?",
+    "patternTip": "দেরি হওয়ার কারণ জানতে বলুন Why are you late? — উত্তর: Because ... দিয়ে কারণ বলুন।",
+    "example": "Q: Why are you late? — A: Sorry, I was stuck in traffic.",
+    "example_bn": "প্রশ্ন: আপনার দেরি হলো কেন? — উত্তর: দুঃখিত, আমি জ্যামে আটকে পড়েছিলাম।",
+    "qaPrompt": "Why are you late?",
+    "qaPromptBn": "আপনার দেরি হলো কেন?",
+    "qaSampleReplies": [
+      "Because of heavy traffic",
+      "Sorry, I missed the bus",
+      "Because I woke up late"
+    ],
+    "qaSampleRepliesBn": [
+      "অনেক জ্যামের কারণে",
+      "দুঃখিত, আমি বাস মিস করেছি",
+      "কারণ আমি দেরি করে ঘুম থেকে উঠেছি"
+    ],
+    "qaAcceptPrefixes": [
+      "because",
+      "sorry",
+      "i was",
+      "i missed",
+      "traffic",
+      "there was"
+    ]
+  },
+  {
+    "id": 7,
+    "word": "Why are you sad?",
+    "pos": "question",
+    "phonetic": "/waɪ ɑːr juː sæd/",
+    "bangla": "তোমার মন খারাপ কেন?",
+    "patternTip": "মন খারাপের কারণ জানতে বলুন Why are you sad? — উত্তর: I am sad because ... বা I am just tired।",
+    "example": "Q: Why are you sad? — A: Because I did not do well on my exam.",
+    "example_bn": "প্রশ্ন: তোমার মন খারাপ কেন? — উত্তর: কারণ আমার পরীক্ষাটা ভালো হয়নি।",
+    "qaPrompt": "Why are you sad?",
+    "qaPromptBn": "তোমার মন খারাপ কেন?",
+    "qaSampleReplies": [
+      "I am not sad, just tired",
+      "Because I miss my family",
+      "I had a rough day"
+    ],
+    "qaSampleRepliesBn": [
+      "আমার মন খারাপ না, শুধু ক্লান্ত",
+      "কারণ আমার পরিবারের কথা মনে পড়ছে",
+      "আজকের দিনটা আমার ভালো কাটেনি"
+    ],
+    "qaAcceptPrefixes": [
+      "because",
+      "i am ",
+      "i'm ",
+      "im ",
+      "i had",
+      "i miss",
+      "nothing",
+      "just tired"
+    ]
+  },
+  {
+    "id": 8,
+    "word": "Why did you say that?",
+    "pos": "question",
+    "phonetic": "/waɪ dɪd juː seɪ ðæt/",
+    "bangla": "তুমি ওটা কেন বললে?",
+    "patternTip": "কেউ কোনো কথা কেন বলল জানতে ব্যবহার করুন Why did you say that? — উত্তর: Because ... বা I was just joking।",
+    "example": "Q: Why did you say that? — A: I was just joking, don't take it seriously.",
+    "example_bn": "প্রশ্ন: তুমি ওটা কেন বললে? — উত্তর: আমি শুধু মজা করছিলাম, সিরিয়াসলি নিও না।",
+    "qaPrompt": "Why did you say that?",
+    "qaPromptBn": "তুমি ওটা কেন বললে?",
+    "qaSampleReplies": [
+      "I was just joking",
+      "Because it is the truth",
+      "Sorry, I didn't mean to hurt you"
+    ],
+    "qaSampleRepliesBn": [
+      "আমি শুধু মজা করছিলাম",
+      "কারণ এটাই সত্যি",
+      "দুঃখিত, আমি তোমাকে কষ্ট দিতে চাইনি"
+    ],
+    "qaAcceptPrefixes": [
+      "because",
+      "i was",
+      "sorry",
+      "i didn't",
+      "i just",
+      "just joking"
+    ]
+  },
+  {
+    "id": 9,
+    "word": "Why not?",
+    "pos": "question",
+    "phonetic": "/waɪ nɑːt/",
+    "bangla": "কেন নয়? / অবশ্যই!",
+    "patternTip": "কোনো প্রস্তাবে উৎসাহের সাথে রাজি হতে বা কারণ জানতে বলুন Why not? — উত্তর: Sure, let's go! বা Because ...।",
+    "example": "Q: Shall we get some coffee? — A: Sure, why not?",
+    "example_bn": "প্রশ্ন: চলো একটু কফি খাই? — উত্তর: অবশ্যই, কেন নয়?",
+    "qaPrompt": "Do you want to grab some tea? Why not?",
+    "qaPromptBn": "একটু চা খাবে নাকি? কেন নয়?",
+    "qaSampleReplies": [
+      "Yes, why not! Let's go",
+      "Sure, that sounds great",
+      "Because I am a bit busy right now"
+    ],
+    "qaSampleRepliesBn": [
+      "হ্যাঁ, কেন নয়! চলো যাই",
+      "অবশ্যই, দারুণ হবে",
+      "কারণ আমি এখন একটু ব্যস্ত আছি"
+    ],
+    "qaAcceptPrefixes": [
+      "yes",
+      "sure",
+      "why not",
+      "let's",
+      "lets",
+      "because",
+      "okay",
+      "sounds great",
+      "no"
+    ]
+  },
+  {
+    "id": 10,
+    "word": "Why are you laughing?",
+    "pos": "question",
+    "phonetic": "/waɪ ɑːr juː ˈlæfɪŋ/",
+    "bangla": "তুমি হাসছো কেন?",
+    "patternTip": "কেউ হাসছে দেখে কারণ জানতে বলুন Why are you laughing? — উত্তর: Because ... বা I remembered something funny।",
+    "example": "Q: Why are you laughing? — A: I just saw a really funny video.",
+    "example_bn": "প্রশ্ন: তুমি হাসছো কেন? — উত্তর: আমি এইমাত্র খুব মজার একটা ভিডিও দেখলাম।",
+    "qaPrompt": "Why are you laughing?",
+    "qaPromptBn": "তুমি হাসছো কেন?",
+    "qaSampleReplies": [
+      "Because it is really funny",
+      "I just read a funny joke",
+      "Nothing, I just remembered something funny"
+    ],
+    "qaSampleRepliesBn": [
+      "কারণ এটা সত্যিই খুব মজার",
+      "আমি এইমাত্র একটা মজার জোক পড়লাম",
+      "কিছু না, একটা মজার কথা মনে পড়ে গেল"
+    ],
+    "qaAcceptPrefixes": [
+      "because",
+      "i just",
+      "nothing",
+      "it is ",
+      "it's ",
+      "funny"
+    ]
+  }
+]
