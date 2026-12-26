@@ -3,6 +3,14 @@
 import Link from "next/link";
 import { useParams, useRouter } from "next/navigation";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import {
+  getCdiTextSizeClass,
+  getCdiTheme,
+  IeltsCdiHelpModal,
+  IeltsCdiOptionsModal,
+  type CdiContrast,
+  type CdiTextSize,
+} from "@/components/IeltsCdiModals";
 import IeltsQuestionBlock from "@/components/IeltsQuestionBlock";
 import IeltsResultPanel from "@/components/IeltsResultPanel";
 import PremiumLockedNotice from "@/components/PremiumLockedNotice";
@@ -17,10 +25,13 @@ import { saveIeltsMockAttempt } from "@/lib/ieltsMockProgress";
 import { fetchPremiumSnapshot, getCachedPremiumSnapshotSync } from "@/lib/premium";
 import { playSound } from "@/lib/sounds";
 
-function formatClock(seconds: number): string {
+function formatClock(seconds: number, showExact: boolean): string {
   const safe = Math.max(0, seconds);
   const m = Math.floor(safe / 60);
   const s = safe % 60;
+  if (!showExact && safe >= 60) {
+    return `${Math.ceil(safe / 60)} minutes left`;
+  }
   return `${String(m).padStart(2, "0")}:${String(s).padStart(2, "0")}`;
 }
 
@@ -39,9 +50,23 @@ export default function IeltsReadingExamPage() {
   const [loading, setLoading] = useState(true);
   const [loadError, setLoadError] = useState<string | null>(null);
 
+  // Official CDI Exam State
   const [activePart, setActivePart] = useState<1 | 2 | 3>(1);
+  const [activeQuestion, setActiveQuestion] = useState<number>(1);
   const [mobilePane, setMobilePane] = useState<"passage" | "questions">("passage");
-  const [fontSize, setFontSize] = useState<"sm" | "md" | "lg">("md");
+  const [contrast, setContrast] = useState<CdiContrast>("light");
+  const [textSize, setTextSize] = useState<CdiTextSize>("standard");
+  const [showExactClock, setShowExactClock] = useState(true);
+  const [optionsOpen, setOptionsOpen] = useState(false);
+  const [helpOpen, setHelpOpen] = useState(false);
+  const [notesOpen, setNotesOpen] = useState(false);
+  const [notes, setNotes] = useState<Array<{ id: string; quote: string; text: string }>>([]);
+
+  // Draggable 50/50 split-screen ratio (desktop)
+  const [splitPercent, setSplitPercent] = useState(50);
+  const isDraggingRef = useRef(false);
+  const splitContainerRef = useRef<HTMLDivElement | null>(null);
+
   const [answers, setAnswers] = useState<Record<number, string>>({});
   const [flagged, setFlagged] = useState<Set<number>>(new Set());
   const [secondsLeft, setSecondsLeft] = useState(60 * 60);
@@ -52,7 +77,6 @@ export default function IeltsReadingExamPage() {
   const startedAtRef = useRef<number>(Date.now());
   const submittedRef = useRef(false);
 
-  // Auth & Premium check
   useEffect(() => {
     let active = true;
     void fetchPremiumSnapshot().then((snap) => {
@@ -70,7 +94,6 @@ export default function IeltsReadingExamPage() {
     };
   }, [router, testId]);
 
-  // Fetch Reading JSON on demand
   useEffect(() => {
     let active = true;
     setLoading(true);
@@ -99,6 +122,25 @@ export default function IeltsReadingExamPage() {
     };
   }, [testId]);
 
+  // Drag-to-resize split pane listeners (official CDI desktop feature)
+  useEffect(() => {
+    const onMove = (e: MouseEvent) => {
+      if (!isDraggingRef.current || !splitContainerRef.current) return;
+      const rect = splitContainerRef.current.getBoundingClientRect();
+      const pct = ((e.clientX - rect.left) / rect.width) * 100;
+      setSplitPercent(Math.min(70, Math.max(30, Math.round(pct))));
+    };
+    const onUp = () => {
+      isDraggingRef.current = false;
+    };
+    window.addEventListener("mousemove", onMove);
+    window.addEventListener("mouseup", onUp);
+    return () => {
+      window.removeEventListener("mousemove", onMove);
+      window.removeEventListener("mouseup", onUp);
+    };
+  }, []);
+
   const allQuestions = useMemo<IeltsQuestion[]>(() => {
     if (!testData) return [];
     return testData.passages.flatMap((p) => p.groups.flatMap((g) => g.questions));
@@ -123,7 +165,7 @@ export default function IeltsReadingExamPage() {
       if (!auto) {
         const answeredCount = Object.values(answers).filter((v) => v.trim()).length;
         const ok = window.confirm(
-          `আপনি ${answeredCount}/${allQuestions.length}টি প্রশ্নের উত্তর দিয়েছেন। টেস্ট সাবমিট করতে চান?`
+          `You have answered ${answeredCount} of ${allQuestions.length} questions. Are you sure you want to submit your Reading test?`
         );
         if (!ok) return;
       }
@@ -154,7 +196,6 @@ export default function IeltsReadingExamPage() {
     [testData, answers, allQuestions.length, testId]
   );
 
-  // Live 60-minute countdown timer
   useEffect(() => {
     if (!testData || submitted || loading) return;
     const interval = window.setInterval(() => {
@@ -170,7 +211,9 @@ export default function IeltsReadingExamPage() {
     return () => window.clearInterval(interval);
   }, [testData, submitted, loading, handleSubmit]);
 
-  // Authentic CDI Yellow Text Highlighter
+  const theme = getCdiTheme(contrast);
+  const textSizeClass = getCdiTextSizeClass(textSize);
+
   const handleHighlightSelection = () => {
     if (typeof window === "undefined" || !passageRef.current) return;
     const sel = window.getSelection();
@@ -180,7 +223,7 @@ export default function IeltsReadingExamPage() {
 
     try {
       const mark = document.createElement("mark");
-      mark.className = "ielts-hl cursor-pointer rounded bg-amber-300/40 px-0.5 text-amber-50";
+      mark.className = `ielts-hl cursor-pointer rounded-xs px-0.5 ${theme.highlightClass}`;
       mark.title = "Click to remove highlight";
       mark.onclick = () => {
         const parent = mark.parentNode;
@@ -191,8 +234,23 @@ export default function IeltsReadingExamPage() {
       range.surroundContents(mark);
       sel.removeAllRanges();
     } catch {
-      // Selection spans across multiple paragraphs — ignore safely
+      // Multi-paragraph selection — ignore safely
     }
+  };
+
+  const handleAddNoteFromSelection = () => {
+    if (typeof window === "undefined") return;
+    const selectedText = window.getSelection()?.toString().trim() ?? "";
+    const noteText = window.prompt(
+      selectedText ? `Add note for: "${selectedText.slice(0, 60)}"` : "Enter a study note:"
+    );
+    if (!noteText || !noteText.trim()) return;
+    if (selectedText) handleHighlightSelection();
+    setNotes((prev) => [
+      { id: String(Date.now()), quote: selectedText.slice(0, 80), text: noteText.trim() },
+      ...prev,
+    ]);
+    setNotesOpen(true);
   };
 
   const handleClearHighlights = () => {
@@ -207,13 +265,15 @@ export default function IeltsReadingExamPage() {
   };
 
   const handleJumpToQuestion = (qNum: number) => {
-    const part = questionToPart.get(qNum);
+    const safeQ = Math.min(allQuestions.length || 40, Math.max(1, qNum));
+    setActiveQuestion(safeQ);
+    const part = questionToPart.get(safeQ);
     if (part && part !== activePart) {
       setActivePart(part);
     }
     setMobilePane("questions");
     window.setTimeout(() => {
-      document.getElementById(`ielts-q-${qNum}`)?.scrollIntoView({
+      document.getElementById(`ielts-q-${safeQ}`)?.scrollIntoView({
         behavior: "smooth",
         block: "center",
       });
@@ -225,17 +285,19 @@ export default function IeltsReadingExamPage() {
     setSubmitted(false);
     setAnswers({});
     setFlagged(new Set());
+    setNotes([]);
     setActivePart(1);
+    setActiveQuestion(1);
     setSecondsLeft((testData?.durationMinutes || 60) * 60);
     startedAtRef.current = Date.now();
   };
 
   if (!meta) {
     return (
-      <div className="flex min-h-screen flex-col items-center justify-center bg-[#0f0f1a] px-4 text-center text-slate-100">
-        <p className="text-lg font-extrabold text-rose-300">Mock Test পাওয়া যায়নি</p>
-        <Link href="/ielts-mock" className="mt-4 rounded-xl border border-white/20 bg-white/10 px-4 py-2 text-sm font-bold">
-          ← সব মক টেস্ট
+      <div className="flex min-h-screen flex-col items-center justify-center bg-[#f3f4f6] px-4 text-center text-gray-900">
+        <p className="text-lg font-bold text-red-700">Mock Test not found</p>
+        <Link href="/ielts-mock" className="mt-4 rounded-lg border border-gray-300 bg-white px-4 py-2 text-sm font-bold">
+          ← Back to Mock Tests
         </Link>
       </div>
     );
@@ -243,8 +305,8 @@ export default function IeltsReadingExamPage() {
 
   if (!accessReady) {
     return (
-      <div className="flex min-h-screen items-center justify-center bg-[#0f0f1a] text-slate-200">
-        <p className="text-sm font-semibold">অ্যাক্সেস যাচাই হচ্ছে...</p>
+      <div className="flex min-h-screen items-center justify-center bg-[#f3f4f6] text-gray-800">
+        <p className="text-sm font-semibold">Checking access...</p>
       </div>
     );
   }
@@ -257,18 +319,18 @@ export default function IeltsReadingExamPage() {
 
   if (loading) {
     return (
-      <div className="flex min-h-screen items-center justify-center bg-[#0f0f1a] text-slate-200">
-        <p className="text-sm font-semibold">Reading Mock Test লোড হচ্ছে...</p>
+      <div className="flex min-h-screen items-center justify-center bg-[#f3f4f6] text-gray-800">
+        <p className="text-sm font-semibold">Loading Computer-Delivered IELTS Reading...</p>
       </div>
     );
   }
 
   if (loadError || !testData) {
     return (
-      <div className="flex min-h-screen flex-col items-center justify-center bg-[#0f0f1a] px-4 text-center text-slate-100">
-        <p className="text-sm font-bold text-rose-200">{loadError || "ডাটা লোড করা যায়নি।"}</p>
-        <Link href="/ielts-mock" className="mt-4 rounded-xl border border-white/20 bg-white/10 px-4 py-2 text-sm font-bold">
-          ← সব মক টেস্ট
+      <div className="flex min-h-screen flex-col items-center justify-center bg-[#f3f4f6] px-4 text-center text-gray-900">
+        <p className="text-sm font-bold text-red-700">{loadError || "Failed to load test."}</p>
+        <Link href="/ielts-mock" className="mt-4 rounded-lg border border-gray-300 bg-white px-4 py-2 text-sm font-bold">
+          ← Back to Mock Tests
         </Link>
       </div>
     );
@@ -301,109 +363,170 @@ export default function IeltsReadingExamPage() {
   }
 
   const currentPassage = testData.passages.find((p) => p.part === activePart) ?? testData.passages[0];
-  const answeredCount = Object.values(answers).filter((v) => v.trim()).length;
-  const textSizeClass =
-    fontSize === "sm"
-      ? "text-xs leading-relaxed sm:text-[13px]"
-      : fontSize === "lg"
-        ? "text-base leading-relaxed sm:text-[17px]"
-        : "text-sm leading-relaxed sm:text-[15px]";
+  const currentPartQuestions = currentPassage.groups.flatMap((g) => g.questions);
+  const partFirstQ = currentPartQuestions[0]?.number ?? 1;
+  const partLastQ = currentPartQuestions[currentPartQuestions.length - 1]?.number ?? 13;
 
   return (
-    <div className="flex min-h-[100dvh] flex-col bg-[#0f0f1a] text-slate-100 lg:h-[100dvh] lg:overflow-hidden">
-      {/* Official CDI Top Bar */}
-      <header className="sticky top-0 z-30 shrink-0 border-b border-cyan-300/20 bg-slate-950/95 px-2.5 py-2 backdrop-blur-xl sm:px-5">
-        <div className="mx-auto flex max-w-[1600px] flex-wrap items-center justify-between gap-2">
-          <div className="flex min-w-0 items-center gap-2">
+    <div
+      className={`flex min-h-[100dvh] flex-col font-[Arial,Helvetica,sans-serif] lg:h-[100dvh] lg:overflow-hidden ${theme.pageBg}`}
+    >
+      {/* 1. OFFICIAL IDP / BRITISH COUNCIL TOP EXAM HEADER */}
+      <header className={`sticky top-0 z-30 shrink-0 border-b px-3 py-2 sm:px-5 ${theme.headerBg}`}>
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          {/* Left: Official IELTS Badge + Candidate / Test Info */}
+          <div className="flex min-w-0 items-center gap-2.5">
             <Link
               href="/ielts-mock"
-              className="shrink-0 rounded-lg border border-white/15 bg-white/10 px-2.5 py-1.5 text-xs font-bold text-slate-100 hover:bg-white/20"
+              title="Exit to Mock Test Center"
+              className={`rounded border px-2 py-1 text-xs font-bold transition hover:opacity-80 ${theme.border} ${theme.subtleBg}`}
             >
-              ← লবি
+              ← Exit
             </Link>
-            <div className="min-w-0">
-              <p className="truncate text-xs font-extrabold text-white sm:text-sm">
-                📖 {testData.title} · Reading
-              </p>
-              <p className="text-[10px] font-semibold text-slate-400">
-                Answered: {answeredCount}/{allQuestions.length}
+            <span className="rounded bg-[#e11d48] px-2 py-0.5 text-sm font-black tracking-tight text-white">
+              IELTS
+            </span>
+            <div className="hidden min-w-0 sm:block">
+              <p className="truncate text-xs font-bold leading-tight">
+                {testData.title} — Academic Reading
               </p>
             </div>
           </div>
 
-          {/* Passage Switcher Tabs */}
-          <div className="order-3 flex w-full items-center justify-center gap-1.5 pt-1 sm:order-2 sm:w-auto sm:pt-0">
-            {testData.passages.map((p) => {
-              const qs = p.groups.flatMap((g) => g.questions);
-              const firstQ = qs[0]?.number ?? 1;
-              const lastQ = qs[qs.length - 1]?.number ?? 13;
-              const isActive = p.part === activePart;
-              return (
-                <button
-                  key={p.part}
-                  type="button"
-                  onClick={() => setActivePart(p.part)}
-                  className={`flex-1 cursor-pointer rounded-lg border px-2.5 py-1.5 text-[11px] font-extrabold transition sm:flex-none sm:text-xs ${
-                    isActive
-                      ? "border-cyan-300/65 bg-cyan-400/20 text-cyan-100"
-                      : "border-white/12 bg-white/[0.04] text-slate-300 hover:bg-white/10"
-                  }`}
-                >
-                  P{p.part} <span className="hidden opacity-80 sm:inline">(Q{firstQ}–{lastQ})</span>
-                </button>
-              );
-            })}
-          </div>
+          {/* Center: Official Countdown Timer */}
+          <button
+            type="button"
+            onClick={() => setShowExactClock((v) => !v)}
+            title="Click to toggle minutes / exact seconds"
+            className={`cursor-pointer rounded border px-3 py-1 text-xs font-bold tabular-nums sm:text-sm ${
+              secondsLeft <= 300
+                ? "animate-pulse border-red-600 bg-red-600 text-white"
+                : secondsLeft <= 600
+                  ? "border-amber-500 bg-amber-100 text-amber-950"
+                  : `${theme.border} ${theme.subtleBg} ${theme.text}`
+            }`}
+          >
+            ⏱ {formatClock(secondsLeft, showExactClock)}
+          </button>
 
-          {/* Timer + Font Size + Submit */}
-          <div className="order-2 flex items-center gap-1.5 sm:order-3 sm:gap-2">
-            <div
-              className={`rounded-lg border px-2.5 py-1.5 font-mono text-xs font-black sm:text-sm ${
-                secondsLeft <= 300
-                  ? "animate-pulse border-rose-400/70 bg-rose-500/20 text-rose-200"
-                  : secondsLeft <= 600
-                    ? "border-amber-300/60 bg-amber-400/20 text-amber-200"
-                    : "border-cyan-300/35 bg-cyan-400/12 text-cyan-100"
-              }`}
+          {/* Right: Official Options, Help, Notes, Submit */}
+          <div className="flex items-center gap-1.5 sm:gap-2">
+            <button
+              type="button"
+              onClick={() => setNotesOpen((v) => !v)}
+              className={`hidden cursor-pointer rounded border px-2.5 py-1 text-xs font-bold transition hover:opacity-85 sm:inline-flex sm:items-center sm:gap-1 ${theme.border} ${theme.subtleBg}`}
             >
-              ⏱ {formatClock(secondsLeft)}
-            </div>
-
-            <div className="hidden items-center rounded-lg border border-white/15 bg-white/5 p-0.5 md:flex">
-              {(["sm", "md", "lg"] as const).map((sz) => (
-                <button
-                  key={sz}
-                  type="button"
-                  onClick={() => setFontSize(sz)}
-                  className={`cursor-pointer rounded px-2 py-1 text-[11px] font-bold ${
-                    fontSize === sz ? "bg-cyan-400/25 text-white" : "text-slate-400 hover:text-white"
-                  }`}
-                >
-                  {sz === "sm" ? "A-" : sz === "md" ? "A" : "A+"}
-                </button>
-              ))}
-            </div>
-
+              <span>📝</span>
+              <span>Notes{notes.length > 0 ? ` (${notes.length})` : ""}</span>
+            </button>
+            <button
+              type="button"
+              onClick={() => setHelpOpen(true)}
+              className={`cursor-pointer rounded border px-2.5 py-1 text-xs font-bold transition hover:opacity-85 ${theme.border} ${theme.subtleBg}`}
+            >
+              Help ?
+            </button>
+            <button
+              type="button"
+              onClick={() => setOptionsOpen(true)}
+              className={`cursor-pointer rounded border px-2.5 py-1 text-xs font-bold transition hover:opacity-85 ${theme.border} ${theme.subtleBg}`}
+            >
+              ⚙ Options
+            </button>
             <button
               type="button"
               onClick={() => handleSubmit(false)}
-              className="cursor-pointer rounded-lg bg-gradient-to-r from-cyan-300 to-emerald-300 px-3 py-1.5 text-xs font-extrabold text-[#0f0f1a] shadow-sm transition hover:brightness-110 sm:px-4"
+              className="cursor-pointer rounded bg-[#111827] px-3 py-1.5 text-xs font-bold text-white transition hover:bg-black sm:px-4"
             >
-              Submit ✓
+              Submit
             </button>
           </div>
         </div>
       </header>
 
-      {/* Mobile 2-Tab Switcher (Hidden on Desktop where Split-Screen is active) */}
-      <div className="grid shrink-0 grid-cols-2 gap-1.5 border-b border-white/10 bg-slate-900/90 p-2 lg:hidden">
+      {/* 2. OFFICIAL PART INSTRUCTION BANNER */}
+      <div className={`shrink-0 border-b px-3 py-2 sm:px-5 ${theme.bannerBg}`}>
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <div className="text-xs sm:text-sm">
+            <strong className="font-bold">Part {currentPassage.part}</strong>
+            <span className="ml-2">
+              Read the text and answer questions {partFirstQ}–{partLastQ}.
+            </span>
+          </div>
+
+          {/* Highlight & Note Tools */}
+          <div className="flex items-center gap-1.5">
+            <button
+              type="button"
+              onClick={handleHighlightSelection}
+              className={`cursor-pointer rounded border px-2.5 py-0.5 text-[11px] font-bold transition hover:opacity-85 ${theme.border} ${theme.surfaceBg}`}
+              title="Select passage text, then click Highlight"
+            >
+              🖍 Highlight
+            </button>
+            <button
+              type="button"
+              onClick={handleAddNoteFromSelection}
+              className={`cursor-pointer rounded border px-2.5 py-0.5 text-[11px] font-bold transition hover:opacity-85 ${theme.border} ${theme.surfaceBg}`}
+              title="Select passage text, then click Note"
+            >
+              📝 Note
+            </button>
+            <button
+              type="button"
+              onClick={handleClearHighlights}
+              className={`cursor-pointer rounded border px-2 py-0.5 text-[11px] font-semibold transition hover:opacity-85 ${theme.border} ${theme.surfaceBg}`}
+            >
+              Clear
+            </button>
+          </div>
+        </div>
+      </div>
+
+      {/* Optional Notes Drawer */}
+      {notesOpen ? (
+        <div className={`shrink-0 border-b px-4 py-2.5 ${theme.subtleBg} ${theme.border}`}>
+          <div className="flex items-center justify-between">
+            <p className="text-xs font-bold">📝 Your Exam Notes ({notes.length})</p>
+            <button
+              type="button"
+              onClick={() => setNotesOpen(false)}
+              className="cursor-pointer text-xs font-bold underline"
+            >
+              Close
+            </button>
+          </div>
+          {notes.length === 0 ? (
+            <p className={`mt-1 text-xs ${theme.mutedText}`}>
+              Select text in the passage and click &ldquo;📝 Note&rdquo; to save a note.
+            </p>
+          ) : (
+            <div className="mt-2 flex gap-2 overflow-x-auto pb-1">
+              {notes.map((n) => (
+                <div
+                  key={n.id}
+                  className={`min-w-[200px] max-w-xs shrink-0 rounded border p-2 text-xs ${theme.surfaceBg} ${theme.border}`}
+                >
+                  {n.quote ? (
+                    <p className={`truncate italic ${theme.mutedText}`}>&ldquo;{n.quote}&rdquo;</p>
+                  ) : null}
+                  <p className="mt-0.5 font-semibold">{n.text}</p>
+                </div>
+              ))}
+            </div>
+          )}
+        </div>
+      ) : null}
+
+      {/* Mobile 2-Tab Switcher (< 1024px) */}
+      <div className={`grid shrink-0 grid-cols-2 gap-1.5 border-b p-2 lg:hidden ${theme.bannerBg}`}>
         <button
           type="button"
           onClick={() => setMobilePane("passage")}
-          className={`cursor-pointer rounded-lg py-2 text-xs font-extrabold transition ${
+          className={`cursor-pointer rounded border py-1.5 text-xs font-bold ${
             mobilePane === "passage"
-              ? "bg-cyan-400/25 text-cyan-100"
-              : "bg-white/5 text-slate-300"
+              ? `${theme.accentBg} border-transparent`
+              : `${theme.surfaceBg} ${theme.border}`
           }`}
         >
           📖 Passage {activePart}
@@ -411,69 +534,46 @@ export default function IeltsReadingExamPage() {
         <button
           type="button"
           onClick={() => setMobilePane("questions")}
-          className={`cursor-pointer rounded-lg py-2 text-xs font-extrabold transition ${
+          className={`cursor-pointer rounded border py-1.5 text-xs font-bold ${
             mobilePane === "questions"
-              ? "bg-emerald-400/25 text-emerald-100"
-              : "bg-white/5 text-slate-300"
+              ? `${theme.accentBg} border-transparent`
+              : `${theme.surfaceBg} ${theme.border}`
           }`}
         >
-          ✍️ Questions
+          ✍️ Questions ({partFirstQ}–{partLastQ})
         </button>
       </div>
 
-      {/* Authentic 50/50 CDI Split-Screen Main Area */}
-      <div className="mx-auto grid w-full max-w-[1600px] flex-1 grid-cols-1 lg:min-h-0 lg:grid-cols-2">
-        {/* LEFT PANE: Reading Passage + Yellow Highlighter */}
+      {/* 3. AUTHENTIC DRAGGABLE 50/50 SPLIT-SCREEN AREA */}
+      <div
+        ref={splitContainerRef}
+        className="flex flex-1 flex-col lg:min-h-0 lg:flex-row"
+      >
+        {/* LEFT PANE: Academic Passage */}
         <section
-          className={`flex flex-col border-white/10 lg:min-h-0 lg:border-r ${
-            mobilePane === "passage" ? "flex" : "hidden lg:flex"
-          }`}
+          style={{ flexBasis: `${splitPercent}%` }}
+          className={`flex-col lg:min-h-0 lg:flex-none ${
+            mobilePane === "passage" ? "flex flex-1" : "hidden lg:flex"
+          } ${theme.surfaceBg}`}
         >
-          {/* Highlighter Toolbar */}
-          <div className="flex shrink-0 items-center justify-between gap-2 border-b border-white/10 bg-slate-900/60 px-3.5 py-2 sm:px-5">
-            <span className="text-[11px] font-extrabold uppercase tracking-wider text-cyan-200">
-              Reading Passage {currentPassage.part}
-            </span>
-            <div className="flex items-center gap-1.5">
-              <button
-                type="button"
-                onClick={handleHighlightSelection}
-                className="cursor-pointer rounded-lg border border-amber-300/40 bg-amber-400/15 px-2.5 py-1 text-[11px] font-bold text-amber-100 hover:bg-amber-400/25"
-                title="Select text in passage then click to highlight"
-              >
-                🖍️ Highlight
-              </button>
-              <button
-                type="button"
-                onClick={handleClearHighlights}
-                className="cursor-pointer rounded-lg border border-white/15 bg-white/5 px-2 py-1 text-[11px] font-semibold text-slate-300 hover:bg-white/15"
-              >
-                Clear
-              </button>
-            </div>
-          </div>
-
-          {/* Scrollable Passage Content */}
           <div
             ref={passageRef}
-            className="flex-1 overflow-y-auto px-4 py-4 sm:px-6 sm:py-5"
+            className="flex-1 overflow-y-auto px-4 py-5 sm:px-7 sm:py-6"
           >
-            <h1 className="text-lg font-black leading-snug text-white sm:text-2xl">
+            <h1 className="text-lg font-bold leading-snug sm:text-2xl">
               {currentPassage.title}
             </h1>
             {currentPassage.subtitle ? (
-              <p className="mt-1.5 text-xs font-semibold italic text-cyan-200/90 sm:text-sm">
+              <p className={`mt-1.5 text-xs italic sm:text-sm ${theme.mutedText}`}>
                 {currentPassage.subtitle}
               </p>
             ) : null}
 
-            <div className={`mt-4 space-y-4 text-slate-200 ${textSizeClass}`}>
+            <div className={`mt-4 space-y-4 ${textSizeClass}`}>
               {currentPassage.paragraphs.map((para, idx) => (
-                <p key={idx} className="leading-relaxed">
+                <p key={idx}>
                   {para.label ? (
-                    <span className="mr-2 inline-flex h-5 w-5 items-center justify-center rounded bg-cyan-400/20 text-xs font-black text-cyan-200">
-                      {para.label}
-                    </span>
+                    <strong className="mr-2 font-bold">{para.label}</strong>
                   ) : null}
                   {para.text}
                 </p>
@@ -482,22 +582,39 @@ export default function IeltsReadingExamPage() {
           </div>
         </section>
 
-        {/* RIGHT PANE: Questions */}
-        <section
-          className={`flex flex-col lg:min-h-0 ${
-            mobilePane === "questions" ? "flex" : "hidden lg:flex"
-          }`}
+        {/* OFFICIAL DRAGGABLE VERTICAL RESIZER (Desktop Only) */}
+        <div
+          role="separator"
+          aria-orientation="vertical"
+          title="Drag left or right to resize panes"
+          onMouseDown={() => {
+            isDraggingRef.current = true;
+          }}
+          className={`hidden w-2.5 shrink-0 cursor-col-resize items-center justify-center border-x select-none lg:flex ${theme.bannerBg} ${theme.border}`}
         >
-          <div className="flex-1 space-y-4 overflow-y-auto px-3 py-4 sm:px-5 sm:py-5">
+          <span className="text-[10px] font-bold opacity-60">⋮</span>
+        </div>
+
+        {/* RIGHT PANE: Official Questions Sheet */}
+        <section
+          style={{ flexBasis: `${100 - splitPercent}%` }}
+          className={`flex-col lg:min-h-0 lg:flex-1 ${
+            mobilePane === "questions" ? "flex flex-1" : "hidden lg:flex"
+          } ${theme.subtleBg}`}
+        >
+          <div className="flex-1 space-y-6 overflow-y-auto px-3.5 py-5 sm:px-6 sm:py-6">
             {currentPassage.groups.map((group) => (
               <IeltsQuestionBlock
                 key={group.id}
                 group={group}
                 answers={answers}
                 flagged={flagged}
-                onChangeAnswer={(qNum, val) =>
-                  setAnswers((prev) => ({ ...prev, [qNum]: val }))
-                }
+                activeQuestion={activeQuestion}
+                onFocusQuestion={(qNum) => setActiveQuestion(qNum)}
+                onChangeAnswer={(qNum, val) => {
+                  setActiveQuestion(qNum);
+                  setAnswers((prev) => ({ ...prev, [qNum]: val }));
+                }}
                 onToggleFlag={(qNum) =>
                   setFlagged((prev) => {
                     const next = new Set(prev);
@@ -506,41 +623,111 @@ export default function IeltsReadingExamPage() {
                     return next;
                   })
                 }
+                contrast={contrast}
+                textSize={textSize}
               />
             ))}
           </div>
         </section>
       </div>
 
-      {/* Official Bottom 1–40 Question Navigator Bar */}
-      <footer className="sticky bottom-0 z-20 shrink-0 border-t border-white/12 bg-slate-950/95 px-2.5 py-2 backdrop-blur-xl sm:px-5">
-        <div className="mx-auto flex max-w-[1600px] items-center gap-1 overflow-x-auto pb-0.5">
-          {allQuestions.map((q) => {
-            const isAnswered = Boolean(answers[q.number]?.trim());
-            const isFlagged = flagged.has(q.number);
-            const inActivePart = questionToPart.get(q.number) === activePart;
+      {/* 4. OFFICIAL INSPERA / IDP BOTTOM NAVIGATION BAR */}
+      <footer className={`sticky bottom-0 z-20 shrink-0 border-t px-2.5 py-2 sm:px-4 ${theme.headerBg}`}>
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          {/* Part Tabs with Answered Count */}
+          <div className="flex items-center gap-1">
+            {testData.passages.map((p) => {
+              const qs = p.groups.flatMap((g) => g.questions);
+              const doneInPart = qs.filter((q) => Boolean(answers[q.number]?.trim())).length;
+              const isActive = p.part === activePart;
+              return (
+                <button
+                  key={p.part}
+                  type="button"
+                  onClick={() => {
+                    setActivePart(p.part);
+                    setActiveQuestion(qs[0]?.number ?? 1);
+                  }}
+                  className={`cursor-pointer rounded border px-2 py-1 text-[11px] font-bold transition sm:px-2.5 sm:text-xs ${
+                    isActive
+                      ? `${theme.accentBg} border-transparent`
+                      : `${theme.subtleBg} ${theme.border} hover:opacity-85`
+                  }`}
+                >
+                  Part {p.part} <span className="opacity-80">({doneInPart}/{qs.length})</span>
+                </button>
+              );
+            })}
+          </div>
 
-            return (
-              <button
-                key={q.number}
-                type="button"
-                onClick={() => handleJumpToQuestion(q.number)}
-                className={`flex h-7 w-7 shrink-0 cursor-pointer items-center justify-center rounded-md border text-[11px] font-extrabold transition ${
-                  isFlagged
-                    ? "border-amber-300 bg-amber-400/25 text-amber-100"
-                    : isAnswered
-                      ? "border-emerald-300/60 bg-emerald-400/25 text-emerald-100"
-                      : inActivePart
-                        ? "border-cyan-300/35 bg-white/10 text-slate-200 hover:bg-white/20"
-                        : "border-white/10 bg-white/[0.03] text-slate-400 hover:bg-white/10"
-                }`}
-              >
-                {q.number}
-              </button>
-            );
-          })}
+          {/* Official 1-40 Question Squares */}
+          <div className="order-3 flex w-full items-center gap-1 overflow-x-auto pb-0.5 lg:order-2 lg:w-auto lg:flex-1 lg:justify-center">
+            {allQuestions.map((q) => {
+              const isAnswered = Boolean(answers[q.number]?.trim());
+              const isFlagged = flagged.has(q.number);
+              const isCurrent = activeQuestion === q.number;
+
+              return (
+                <button
+                  key={q.number}
+                  type="button"
+                  onClick={() => handleJumpToQuestion(q.number)}
+                  className={`relative flex h-7 w-7 shrink-0 cursor-pointer items-center justify-center rounded-sm border text-[11px] font-bold transition ${
+                    isCurrent
+                      ? "border-2 border-[#1d4ed8] bg-[#dbeafe] text-[#1e3a8a]"
+                      : isAnswered
+                        ? contrast === "light"
+                          ? "border-[#111827] bg-[#111827] text-white"
+                          : "border-blue-400 bg-blue-600 text-white"
+                        : `${theme.border} ${theme.surfaceBg} ${theme.text} hover:opacity-80`
+                  }`}
+                >
+                  {q.number}
+                  {isFlagged ? (
+                    <span className="absolute -right-0.5 -top-0.5 h-2 w-2 rounded-full bg-amber-400 ring-1 ring-black" />
+                  ) : null}
+                </button>
+              );
+            })}
+          </div>
+
+          {/* Official Previous / Next Question Arrows */}
+          <div className="order-2 flex shrink-0 items-center gap-1 lg:order-3">
+            <button
+              type="button"
+              disabled={activeQuestion <= 1}
+              onClick={() => handleJumpToQuestion(activeQuestion - 1)}
+              aria-label="Previous question"
+              className={`flex h-8 w-8 cursor-pointer items-center justify-center rounded border text-sm font-bold disabled:opacity-35 ${theme.border} ${theme.subtleBg}`}
+            >
+              ←
+            </button>
+            <button
+              type="button"
+              disabled={activeQuestion >= allQuestions.length}
+              onClick={() => handleJumpToQuestion(activeQuestion + 1)}
+              aria-label="Next question"
+              className={`flex h-8 w-8 cursor-pointer items-center justify-center rounded border text-sm font-bold disabled:opacity-35 ${theme.border} ${theme.subtleBg}`}
+            >
+              →
+            </button>
+          </div>
         </div>
       </footer>
+
+      <IeltsCdiOptionsModal
+        open={optionsOpen}
+        onClose={() => setOptionsOpen(false)}
+        contrast={contrast}
+        setContrast={setContrast}
+        textSize={textSize}
+        setTextSize={setTextSize}
+      />
+      <IeltsCdiHelpModal
+        open={helpOpen}
+        onClose={() => setHelpOpen(false)}
+        module="reading"
+      />
     </div>
   );
 }

@@ -3,6 +3,13 @@
 import Link from "next/link";
 import { useParams, useRouter } from "next/navigation";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import {
+  getCdiTheme,
+  IeltsCdiHelpModal,
+  IeltsCdiOptionsModal,
+  type CdiContrast,
+  type CdiTextSize,
+} from "@/components/IeltsCdiModals";
 import IeltsQuestionBlock from "@/components/IeltsQuestionBlock";
 import IeltsResultPanel from "@/components/IeltsResultPanel";
 import PremiumLockedNotice from "@/components/PremiumLockedNotice";
@@ -39,7 +46,14 @@ export default function IeltsListeningExamPage() {
   const [loading, setLoading] = useState(true);
   const [loadError, setLoadError] = useState<string | null>(null);
 
+  // Official CDI State
   const [activePart, setActivePart] = useState<1 | 2 | 3 | 4>(1);
+  const [activeQuestion, setActiveQuestion] = useState<number>(1);
+  const [contrast, setContrast] = useState<CdiContrast>("light");
+  const [textSize, setTextSize] = useState<CdiTextSize>("standard");
+  const [optionsOpen, setOptionsOpen] = useState(false);
+  const [helpOpen, setHelpOpen] = useState(false);
+
   const [answers, setAnswers] = useState<Record<number, string>>({});
   const [flagged, setFlagged] = useState<Set<number>>(new Set());
   const [secondsLeft, setSecondsLeft] = useState(32 * 60);
@@ -47,12 +61,12 @@ export default function IeltsListeningExamPage() {
   const [timeSpent, setTimeSpent] = useState(0);
   const [showTranscript, setShowTranscript] = useState(false);
 
-  // Audio player state
+  // Official Listening Audio Controls
   const audioRef = useRef<HTMLAudioElement | null>(null);
   const [isPlaying, setIsPlaying] = useState(false);
   const [audioCurrent, setAudioCurrent] = useState(0);
   const [audioDuration, setAudioDuration] = useState(0);
-  const [playbackRate, setPlaybackRate] = useState<0.9 | 1>(1);
+  const [volume, setVolume] = useState(1);
   const [audioError, setAudioError] = useState<string | null>(null);
 
   const startedAtRef = useRef<number>(Date.now());
@@ -121,7 +135,6 @@ export default function IeltsListeningExamPage() {
     return map;
   }, [testData]);
 
-  // Reset audio state cleanly when switching Part
   useEffect(() => {
     setIsPlaying(false);
     setAudioCurrent(0);
@@ -130,9 +143,9 @@ export default function IeltsListeningExamPage() {
     if (audioRef.current) {
       audioRef.current.pause();
       audioRef.current.load();
-      audioRef.current.playbackRate = playbackRate;
+      audioRef.current.volume = volume;
     }
-  }, [activePart, playbackRate]);
+  }, [activePart, volume]);
 
   const handleSubmit = useCallback(
     (auto = false) => {
@@ -140,7 +153,7 @@ export default function IeltsListeningExamPage() {
       if (!auto) {
         const answeredCount = Object.values(answers).filter((v) => v.trim()).length;
         const ok = window.confirm(
-          `আপনি ${answeredCount}/${allQuestions.length}টি প্রশ্নের উত্তর দিয়েছেন। টেস্ট সাবমিট করতে চান?`
+          `You have answered ${answeredCount} of ${allQuestions.length} questions. Are you sure you want to submit your Listening test?`
         );
         if (!ok) return;
       }
@@ -191,9 +204,9 @@ export default function IeltsListeningExamPage() {
     const el = audioRef.current;
     if (!el) return;
     if (el.paused) {
-      el.playbackRate = playbackRate;
+      el.volume = volume;
       void el.play().catch(() => {
-        setAudioError("অডিও প্লে করতে আবার ক্লিক করুন।");
+        setAudioError("Click Play again to start audio.");
       });
     } else {
       el.pause();
@@ -201,12 +214,14 @@ export default function IeltsListeningExamPage() {
   };
 
   const handleJumpToQuestion = (qNum: number) => {
-    const part = questionToPart.get(qNum);
+    const safeQ = Math.min(allQuestions.length || 40, Math.max(1, qNum));
+    setActiveQuestion(safeQ);
+    const part = questionToPart.get(safeQ);
     if (part && part !== activePart) {
       setActivePart(part);
     }
     window.setTimeout(() => {
-      document.getElementById(`ielts-q-${qNum}`)?.scrollIntoView({
+      document.getElementById(`ielts-q-${safeQ}`)?.scrollIntoView({
         behavior: "smooth",
         block: "center",
       });
@@ -220,16 +235,17 @@ export default function IeltsListeningExamPage() {
     setAnswers({});
     setFlagged(new Set());
     setActivePart(1);
+    setActiveQuestion(1);
     setSecondsLeft((testData?.durationMinutes || 32) * 60);
     startedAtRef.current = Date.now();
   };
 
   if (!meta) {
     return (
-      <div className="flex min-h-screen flex-col items-center justify-center bg-[#0f0f1a] px-4 text-center text-slate-100">
-        <p className="text-lg font-extrabold text-rose-300">Mock Test পাওয়া যায়নি</p>
-        <Link href="/ielts-mock" className="mt-4 rounded-xl border border-white/20 bg-white/10 px-4 py-2 text-sm font-bold">
-          ← সব মক টেস্ট
+      <div className="flex min-h-screen flex-col items-center justify-center bg-[#f3f4f6] px-4 text-center text-gray-900">
+        <p className="text-lg font-bold text-red-700">Mock Test not found</p>
+        <Link href="/ielts-mock" className="mt-4 rounded-lg border border-gray-300 bg-white px-4 py-2 text-sm font-bold">
+          ← Back to Mock Tests
         </Link>
       </div>
     );
@@ -237,8 +253,8 @@ export default function IeltsListeningExamPage() {
 
   if (!accessReady) {
     return (
-      <div className="flex min-h-screen items-center justify-center bg-[#0f0f1a] text-slate-200">
-        <p className="text-sm font-semibold">অ্যাক্সেস যাচাই হচ্ছে...</p>
+      <div className="flex min-h-screen items-center justify-center bg-[#f3f4f6] text-gray-800">
+        <p className="text-sm font-semibold">Checking access...</p>
       </div>
     );
   }
@@ -251,18 +267,18 @@ export default function IeltsListeningExamPage() {
 
   if (loading) {
     return (
-      <div className="flex min-h-screen items-center justify-center bg-[#0f0f1a] text-slate-200">
-        <p className="text-sm font-semibold">Listening Mock Test লোড হচ্ছে...</p>
+      <div className="flex min-h-screen items-center justify-center bg-[#f3f4f6] text-gray-800">
+        <p className="text-sm font-semibold">Loading Computer-Delivered IELTS Listening...</p>
       </div>
     );
   }
 
   if (loadError || !testData) {
     return (
-      <div className="flex min-h-screen flex-col items-center justify-center bg-[#0f0f1a] px-4 text-center text-slate-100">
-        <p className="text-sm font-bold text-rose-200">{loadError || "ডাটা লোড করা যায়নি।"}</p>
-        <Link href="/ielts-mock" className="mt-4 rounded-xl border border-white/20 bg-white/10 px-4 py-2 text-sm font-bold">
-          ← সব মক টেস্ট
+      <div className="flex min-h-screen flex-col items-center justify-center bg-[#f3f4f6] px-4 text-center text-gray-900">
+        <p className="text-sm font-bold text-red-700">{loadError || "Failed to load test."}</p>
+        <Link href="/ielts-mock" className="mt-4 rounded-lg border border-gray-300 bg-white px-4 py-2 text-sm font-bold">
+          ← Back to Mock Tests
         </Link>
       </div>
     );
@@ -291,19 +307,19 @@ export default function IeltsListeningExamPage() {
           onRetry={handleRetry}
         />
 
-        {/* Post-Submit Audio Transcript Review */}
+        {/* Post-Submit Transcript Viewer */}
         <div className="mx-auto w-full max-w-5xl px-2.5 sm:px-6">
           <div className="rounded-2xl border border-cyan-200/20 bg-slate-900/80 p-4 sm:p-6">
             <div className="flex flex-wrap items-center justify-between gap-2">
               <h2 className="text-base font-extrabold text-white sm:text-lg">
-                📜 অডিও ট্রান্সক্রিপ্ট (Full Listening Script)
+                📜 Audio Transcript (Full Listening Script)
               </h2>
               <button
                 type="button"
                 onClick={() => setShowTranscript((prev) => !prev)}
                 className="cursor-pointer rounded-xl border border-cyan-300/40 bg-cyan-400/15 px-3.5 py-1.5 text-xs font-extrabold text-cyan-100 hover:bg-cyan-400/25"
               >
-                {showTranscript ? "ট্রান্সক্রিপ্ট লুকান ▲" : "ট্রান্সক্রিপ্ট দেখুন ▼"}
+                {showTranscript ? "Hide Transcript ▲" : "Show Transcript ▼"}
               </button>
             </div>
 
@@ -331,226 +347,285 @@ export default function IeltsListeningExamPage() {
     );
   }
 
+  const theme = getCdiTheme(contrast);
   const currentPart = testData.parts.find((p) => p.part === activePart) ?? testData.parts[0];
-  const answeredCount = Object.values(answers).filter((v) => v.trim()).length;
+  const currentPartQuestions = currentPart.groups.flatMap((g) => g.questions);
+  const partFirstQ = currentPartQuestions[0]?.number ?? 1;
+  const partLastQ = currentPartQuestions[currentPartQuestions.length - 1]?.number ?? 10;
   const audioSrc = `/api/audio/ielts?test=${encodeURIComponent(meta.fileKey)}&part=${currentPart.part}`;
 
   return (
-    <div className="flex min-h-[100dvh] flex-col bg-[#0f0f1a] text-slate-100">
-      {/* Official CDI Top Bar */}
-      <header className="sticky top-0 z-30 shrink-0 border-b border-cyan-300/20 bg-slate-950/95 px-2.5 py-2 backdrop-blur-xl sm:px-5">
-        <div className="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-2">
-          <div className="flex min-w-0 items-center gap-2">
+    <div className={`flex min-h-[100dvh] flex-col font-[Arial,Helvetica,sans-serif] ${theme.pageBg}`}>
+      {/* 1. OFFICIAL IDP / BRITISH COUNCIL TOP EXAM HEADER */}
+      <header className={`sticky top-0 z-30 shrink-0 border-b px-3 py-2 sm:px-5 ${theme.headerBg}`}>
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <div className="flex min-w-0 items-center gap-2.5">
             <Link
               href="/ielts-mock"
-              className="shrink-0 rounded-lg border border-white/15 bg-white/10 px-2.5 py-1.5 text-xs font-bold text-slate-100 hover:bg-white/20"
+              className={`rounded border px-2 py-1 text-xs font-bold transition hover:opacity-80 ${theme.border} ${theme.subtleBg}`}
             >
-              ← লবি
+              ← Exit
             </Link>
-            <div className="min-w-0">
-              <p className="truncate text-xs font-extrabold text-white sm:text-sm">
-                🎧 {testData.title} · Listening
-              </p>
-              <p className="text-[10px] font-semibold text-slate-400">
-                Answered: {answeredCount}/{allQuestions.length}
-              </p>
+            <span className="rounded bg-[#e11d48] px-2 py-0.5 text-sm font-black tracking-tight text-white">
+              IELTS
+            </span>
+            <p className="hidden truncate text-xs font-bold sm:block">
+              {testData.title} — Listening
+            </p>
+          </div>
+
+          <div
+            className={`rounded border px-3 py-1 text-xs font-bold tabular-nums sm:text-sm ${
+              secondsLeft <= 180
+                ? "animate-pulse border-red-600 bg-red-600 text-white"
+                : `${theme.border} ${theme.subtleBg} ${theme.text}`
+            }`}
+          >
+            ⏱ {formatClock(secondsLeft)}
+          </div>
+
+          <div className="flex items-center gap-1.5 sm:gap-2">
+            {/* Official Volume Slider */}
+            <div className="hidden items-center gap-1.5 md:flex">
+              <span className="text-xs">🔊</span>
+              <input
+                type="range"
+                min={0}
+                max={1}
+                step={0.05}
+                value={volume}
+                onChange={(e) => {
+                  const v = Number(e.target.value);
+                  setVolume(v);
+                  if (audioRef.current) audioRef.current.volume = v;
+                }}
+                aria-label="Audio volume"
+                className="w-16 cursor-pointer accent-[#1d4ed8]"
+              />
             </div>
-          </div>
 
-          {/* Part 1-4 Switcher */}
-          <div className="order-3 flex w-full items-center justify-center gap-1.5 pt-1 sm:order-2 sm:w-auto sm:pt-0">
-            {testData.parts.map((p) => {
-              const isActive = p.part === activePart;
-              return (
-                <button
-                  key={p.part}
-                  type="button"
-                  onClick={() => setActivePart(p.part)}
-                  className={`flex-1 cursor-pointer rounded-lg border px-2.5 py-1.5 text-[11px] font-extrabold transition sm:flex-none sm:text-xs ${
-                    isActive
-                      ? "border-cyan-300/65 bg-cyan-400/20 text-cyan-100"
-                      : "border-white/12 bg-white/[0.04] text-slate-300 hover:bg-white/10"
-                  }`}
-                >
-                  Part {p.part}
-                </button>
-              );
-            })}
-          </div>
-
-          {/* Timer + Submit */}
-          <div className="order-2 flex items-center gap-1.5 sm:order-3 sm:gap-2">
-            <div
-              className={`rounded-lg border px-2.5 py-1.5 font-mono text-xs font-black sm:text-sm ${
-                secondsLeft <= 180
-                  ? "animate-pulse border-rose-400/70 bg-rose-500/20 text-rose-200"
-                  : "border-cyan-300/35 bg-cyan-400/12 text-cyan-100"
-              }`}
+            <button
+              type="button"
+              onClick={() => setHelpOpen(true)}
+              className={`cursor-pointer rounded border px-2.5 py-1 text-xs font-bold transition hover:opacity-85 ${theme.border} ${theme.subtleBg}`}
             >
-              ⏱ {formatClock(secondsLeft)}
-            </div>
+              Help ?
+            </button>
+            <button
+              type="button"
+              onClick={() => setOptionsOpen(true)}
+              className={`cursor-pointer rounded border px-2.5 py-1 text-xs font-bold transition hover:opacity-85 ${theme.border} ${theme.subtleBg}`}
+            >
+              ⚙ Options
+            </button>
             <button
               type="button"
               onClick={() => handleSubmit(false)}
-              className="cursor-pointer rounded-lg bg-gradient-to-r from-cyan-300 to-emerald-300 px-3 py-1.5 text-xs font-extrabold text-[#0f0f1a] shadow-sm transition hover:brightness-110 sm:px-4"
+              className="cursor-pointer rounded bg-[#111827] px-3 py-1.5 text-xs font-bold text-white transition hover:bg-black sm:px-4"
             >
-              Submit ✓
+              Submit
             </button>
           </div>
         </div>
       </header>
 
-      {/* Studio Audio Player Bar (Sticky below header) */}
-      <div className="sticky top-[88px] z-20 border-b border-white/10 bg-slate-900/95 px-3 py-2.5 backdrop-blur-xl sm:top-[53px] sm:px-5">
-        <div className="mx-auto max-w-5xl">
-          <audio
-            ref={audioRef}
-            src={audioSrc}
-            preload="metadata"
-            onPlay={() => {
-              setIsPlaying(true);
-              setAudioError(null);
-            }}
-            onPause={() => setIsPlaying(false)}
-            onEnded={() => setIsPlaying(false)}
-            onLoadedMetadata={(e) => setAudioDuration(e.currentTarget.duration || 0)}
-            onTimeUpdate={(e) => setAudioCurrent(e.currentTarget.currentTime || 0)}
-            onError={() => {
-              setIsPlaying(false);
-              setAudioError("এই পার্টের স্টুডিও অডিও এখনো লোড হয়নি বা নেটওয়ার্ক স্লো।");
-            }}
-          />
+      {/* 2. OFFICIAL PART BANNER + AUDIO PLAYER BAR */}
+      <div className={`sticky top-[45px] z-20 shrink-0 border-b px-3 py-2 sm:px-5 ${theme.bannerBg}`}>
+        <div className="mx-auto flex max-w-5xl flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
+          <div className="text-xs sm:text-sm">
+            <strong className="font-bold">Part {currentPart.part}</strong>
+            <span className="ml-2">
+              Listen and answer questions {partFirstQ}–{partLastQ}.
+            </span>
+          </div>
 
-          <div className="flex flex-wrap items-center gap-2.5 sm:gap-3">
+          <div className="flex flex-1 items-center gap-2 sm:max-w-md">
+            <audio
+              ref={audioRef}
+              src={audioSrc}
+              preload="metadata"
+              onPlay={() => {
+                setIsPlaying(true);
+                setAudioError(null);
+              }}
+              onPause={() => setIsPlaying(false)}
+              onEnded={() => setIsPlaying(false)}
+              onLoadedMetadata={(e) => setAudioDuration(e.currentTarget.duration || 0)}
+              onTimeUpdate={(e) => setAudioCurrent(e.currentTarget.currentTime || 0)}
+              onError={() => {
+                setIsPlaying(false);
+                setAudioError("Audio failed to load. Check connection and retry.");
+              }}
+            />
             <button
               type="button"
               onClick={togglePlay}
-              className="inline-flex shrink-0 cursor-pointer items-center gap-1.5 rounded-xl bg-gradient-to-r from-cyan-300 to-emerald-300 px-3.5 py-2 text-xs font-extrabold text-[#0f0f1a] shadow-sm transition hover:brightness-110"
+              className={`shrink-0 cursor-pointer rounded px-3 py-1 text-xs font-bold transition ${theme.accentBg}`}
             >
-              <span>{isPlaying ? "⏸ Pause" : "▶ Play Part " + currentPart.part}</span>
+              {isPlaying ? "⏸ Pause" : `▶ Play Part ${currentPart.part}`}
             </button>
-
-            <div className="flex min-w-[160px] flex-1 items-center gap-2">
-              <span className="font-mono text-[11px] font-bold text-cyan-200">
-                {formatClock(audioCurrent)}
-              </span>
-              <input
-                type="range"
-                min={0}
-                max={audioDuration || 1}
-                step={0.5}
-                value={audioCurrent}
-                onChange={(e) => {
-                  const val = Number(e.target.value);
-                  if (audioRef.current) audioRef.current.currentTime = val;
-                  setAudioCurrent(val);
-                }}
-                aria-label="Audio progress"
-                className="h-1.5 flex-1 cursor-pointer accent-cyan-300"
-              />
-              <span className="font-mono text-[11px] font-bold text-slate-400">
-                {formatClock(audioDuration)}
-              </span>
-            </div>
-
-            <button
-              type="button"
-              onClick={() => setPlaybackRate((r) => (r === 1 ? 0.9 : 1))}
-              className="shrink-0 cursor-pointer rounded-lg border border-white/15 bg-white/8 px-2.5 py-1.5 text-[11px] font-bold text-slate-200 hover:bg-white/15"
-              title="Toggle playback speed"
-            >
-              {playbackRate === 1 ? "1.0x" : "0.9x"}
-            </button>
+            <span className="font-mono text-[11px] font-bold tabular-nums">
+              {formatClock(audioCurrent)}
+            </span>
+            <input
+              type="range"
+              min={0}
+              max={audioDuration || 1}
+              step={0.5}
+              value={audioCurrent}
+              onChange={(e) => {
+                const val = Number(e.target.value);
+                if (audioRef.current) audioRef.current.currentTime = val;
+                setAudioCurrent(val);
+              }}
+              aria-label="Audio progress"
+              className="h-1.5 flex-1 cursor-pointer accent-[#1d4ed8]"
+            />
+            <span className={`font-mono text-[11px] font-bold tabular-nums ${theme.mutedText}`}>
+              {formatClock(audioDuration)}
+            </span>
           </div>
-
-          {audioError ? (
-            <p className="mt-1.5 text-[11px] font-semibold text-amber-200">{audioError}</p>
-          ) : null}
         </div>
+        {audioError ? (
+          <p className="mx-auto mt-1 max-w-5xl text-[11px] font-bold text-red-600">{audioError}</p>
+        ) : null}
       </div>
 
-      {/* Main Questions Content */}
-      <main className="mx-auto w-full max-w-4xl flex-1 px-2.5 py-4 sm:px-6 sm:py-6">
-        <div className="mb-4 rounded-2xl border border-cyan-300/25 bg-cyan-400/[0.07] p-3.5 sm:p-4">
-          <p className="text-[11px] font-extrabold uppercase tracking-wider text-cyan-200">
-            Listening Part {currentPart.part}
-          </p>
-          <h1 className="mt-0.5 text-base font-extrabold text-white sm:text-xl">
-            {currentPart.title}
-          </h1>
-          <p className="mt-1 text-xs font-medium text-slate-300 sm:text-sm">
-            {currentPart.context}
-          </p>
-        </div>
-
-        <div className="space-y-4">
-          {currentPart.groups.map((group) => (
-            <IeltsQuestionBlock
-              key={group.id}
-              group={group}
-              answers={answers}
-              flagged={flagged}
-              onChangeAnswer={(qNum, val) =>
-                setAnswers((prev) => ({ ...prev, [qNum]: val }))
-              }
-              onToggleFlag={(qNum) =>
-                setFlagged((prev) => {
-                  const next = new Set(prev);
-                  if (next.has(qNum)) next.delete(qNum);
-                  else next.add(qNum);
-                  return next;
-                })
-              }
-            />
-          ))}
-        </div>
-
-        {/* Next Part Helper Button */}
-        {activePart < 4 ? (
-          <div className="mt-5 flex justify-end">
-            <button
-              type="button"
-              onClick={() => {
-                setActivePart((p) => (p < 4 ? ((p + 1) as 1 | 2 | 3 | 4) : p));
-                window.scrollTo({ top: 0, behavior: "smooth" });
-              }}
-              className="cursor-pointer rounded-xl border border-cyan-300/45 bg-cyan-400/15 px-4 py-2.5 text-xs font-extrabold text-cyan-100 hover:bg-cyan-400/25 sm:text-sm"
-            >
-              পরের পার্ট (Part {activePart + 1}) →
-            </button>
+      {/* 3. OFFICIAL LISTENING QUESTION SHEET */}
+      <main className="mx-auto w-full max-w-4xl flex-1 px-3 py-5 sm:px-6 sm:py-6">
+        <div className={`rounded-md border p-4 shadow-xs sm:p-6 ${theme.surfaceBg} ${theme.border}`}>
+          <div className={`mb-5 border-b pb-3 ${theme.border}`}>
+            <h1 className="text-base font-bold sm:text-xl">
+              Part {currentPart.part}: {currentPart.title}
+            </h1>
+            <p className={`mt-1 text-xs sm:text-sm ${theme.mutedText}`}>
+              {currentPart.context}
+            </p>
           </div>
-        ) : null}
+
+          <div className="space-y-6">
+            {currentPart.groups.map((group) => (
+              <IeltsQuestionBlock
+                key={group.id}
+                group={group}
+                answers={answers}
+                flagged={flagged}
+                activeQuestion={activeQuestion}
+                onFocusQuestion={(qNum) => setActiveQuestion(qNum)}
+                onChangeAnswer={(qNum, val) => {
+                  setActiveQuestion(qNum);
+                  setAnswers((prev) => ({ ...prev, [qNum]: val }));
+                }}
+                onToggleFlag={(qNum) =>
+                  setFlagged((prev) => {
+                    const next = new Set(prev);
+                    if (next.has(qNum)) next.delete(qNum);
+                    else next.add(qNum);
+                    return next;
+                  })
+                }
+                contrast={contrast}
+                textSize={textSize}
+              />
+            ))}
+          </div>
+        </div>
       </main>
 
-      {/* Bottom Official 1–40 Question Navigator */}
-      <footer className="sticky bottom-0 z-20 shrink-0 border-t border-white/12 bg-slate-950/95 px-2.5 py-2 backdrop-blur-xl sm:px-5">
-        <div className="mx-auto flex max-w-5xl items-center gap-1 overflow-x-auto pb-0.5">
-          {allQuestions.map((q) => {
-            const isAnswered = Boolean(answers[q.number]?.trim());
-            const isFlagged = flagged.has(q.number);
-            const inActivePart = questionToPart.get(q.number) === activePart;
+      {/* 4. OFFICIAL INSPERA / IDP BOTTOM NAVIGATION BAR */}
+      <footer className={`sticky bottom-0 z-20 shrink-0 border-t px-2.5 py-2 sm:px-4 ${theme.headerBg}`}>
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <div className="flex items-center gap-1">
+            {testData.parts.map((p) => {
+              const qs = p.groups.flatMap((g) => g.questions);
+              const doneInPart = qs.filter((q) => Boolean(answers[q.number]?.trim())).length;
+              const isActive = p.part === activePart;
+              return (
+                <button
+                  key={p.part}
+                  type="button"
+                  onClick={() => {
+                    setActivePart(p.part);
+                    setActiveQuestion(qs[0]?.number ?? 1);
+                  }}
+                  className={`cursor-pointer rounded border px-2 py-1 text-[11px] font-bold transition sm:px-2.5 sm:text-xs ${
+                    isActive
+                      ? `${theme.accentBg} border-transparent`
+                      : `${theme.subtleBg} ${theme.border} hover:opacity-85`
+                  }`}
+                >
+                  Part {p.part} <span className="opacity-80">({doneInPart}/{qs.length})</span>
+                </button>
+              );
+            })}
+          </div>
 
-            return (
-              <button
-                key={q.number}
-                type="button"
-                onClick={() => handleJumpToQuestion(q.number)}
-                className={`flex h-7 w-7 shrink-0 cursor-pointer items-center justify-center rounded-md border text-[11px] font-extrabold transition ${
-                  isFlagged
-                    ? "border-amber-300 bg-amber-400/25 text-amber-100"
-                    : isAnswered
-                      ? "border-emerald-300/60 bg-emerald-400/25 text-emerald-100"
-                      : inActivePart
-                        ? "border-cyan-300/35 bg-white/10 text-slate-200 hover:bg-white/20"
-                        : "border-white/10 bg-white/[0.03] text-slate-400 hover:bg-white/10"
-                }`}
-              >
-                {q.number}
-              </button>
-            );
-          })}
+          <div className="order-3 flex w-full items-center gap-1 overflow-x-auto pb-0.5 lg:order-2 lg:w-auto lg:flex-1 lg:justify-center">
+            {allQuestions.map((q) => {
+              const isAnswered = Boolean(answers[q.number]?.trim());
+              const isFlagged = flagged.has(q.number);
+              const isCurrent = activeQuestion === q.number;
+
+              return (
+                <button
+                  key={q.number}
+                  type="button"
+                  onClick={() => handleJumpToQuestion(q.number)}
+                  className={`relative flex h-7 w-7 shrink-0 cursor-pointer items-center justify-center rounded-sm border text-[11px] font-bold transition ${
+                    isCurrent
+                      ? "border-2 border-[#1d4ed8] bg-[#dbeafe] text-[#1e3a8a]"
+                      : isAnswered
+                        ? contrast === "light"
+                          ? "border-[#111827] bg-[#111827] text-white"
+                          : "border-blue-400 bg-blue-600 text-white"
+                        : `${theme.border} ${theme.surfaceBg} ${theme.text} hover:opacity-80`
+                  }`}
+                >
+                  {q.number}
+                  {isFlagged ? (
+                    <span className="absolute -right-0.5 -top-0.5 h-2 w-2 rounded-full bg-amber-400 ring-1 ring-black" />
+                  ) : null}
+                </button>
+              );
+            })}
+          </div>
+
+          <div className="order-2 flex shrink-0 items-center gap-1 lg:order-3">
+            <button
+              type="button"
+              disabled={activeQuestion <= 1}
+              onClick={() => handleJumpToQuestion(activeQuestion - 1)}
+              aria-label="Previous question"
+              className={`flex h-8 w-8 cursor-pointer items-center justify-center rounded border text-sm font-bold disabled:opacity-35 ${theme.border} ${theme.subtleBg}`}
+            >
+              ←
+            </button>
+            <button
+              type="button"
+              disabled={activeQuestion >= allQuestions.length}
+              onClick={() => handleJumpToQuestion(activeQuestion + 1)}
+              aria-label="Next question"
+              className={`flex h-8 w-8 cursor-pointer items-center justify-center rounded border text-sm font-bold disabled:opacity-35 ${theme.border} ${theme.subtleBg}`}
+            >
+              →
+            </button>
+          </div>
         </div>
       </footer>
+
+      <IeltsCdiOptionsModal
+        open={optionsOpen}
+        onClose={() => setOptionsOpen(false)}
+        contrast={contrast}
+        setContrast={setContrast}
+        textSize={textSize}
+        setTextSize={setTextSize}
+      />
+      <IeltsCdiHelpModal
+        open={helpOpen}
+        onClose={() => setHelpOpen(false)}
+        module="listening"
+      />
     </div>
   );
 }
