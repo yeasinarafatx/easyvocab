@@ -26,6 +26,24 @@ export default function IeltsMockLobbyPage() {
   const [attempts, setAttempts] = useState<IeltsMockAttempt[]>(() => getLocalIeltsAttemptsSync());
   const [filter, setFilter] = useState<"all" | "done" | "pending">("all");
 
+  // Interleave tests cleanly: Free Demo (#1) first, then 2 Normal + 1 Map rhythm across all 30 tests
+  const orderedTests = useMemo(() => {
+    const freeTest = IELTS_MOCK_TESTS.find((t) => t.isFree);
+    const rest = IELTS_MOCK_TESTS.filter((t) => !t.isFree);
+    const normalPool = rest.filter((t) => !IELTS_MAP_TEST_IDS.has(t.id));
+    const mapPool = rest.filter((t) => IELTS_MAP_TEST_IDS.has(t.id));
+
+    const result = freeTest ? [freeTest] : [];
+    let nIdx = 0;
+    let mIdx = 0;
+    while (nIdx < normalPool.length || mIdx < mapPool.length) {
+      if (nIdx < normalPool.length) result.push(normalPool[nIdx++]);
+      if (nIdx < normalPool.length) result.push(normalPool[nIdx++]);
+      if (mIdx < mapPool.length) result.push(mapPool[mIdx++]);
+    }
+    return result;
+  }, []);
+
   useEffect(() => {
     let active = true;
     void fetchPremiumSnapshot().then((snap) => {
@@ -169,117 +187,127 @@ export default function IeltsMockLobbyPage() {
           </div>
 
           {/* Mock Test Cards Grid */}
-          <div className="mt-3.5 grid grid-cols-1 gap-4 md:grid-cols-2">
-            {IELTS_MOCK_TESTS.filter((test) => {
-              const hasAttempt =
-                getBestBandForTest(attempts, test.slug, "listening") !== null ||
-                getBestBandForTest(attempts, test.slug, "reading") !== null;
-              if (filter === "done") return hasAttempt;
-              if (filter === "pending") return !hasAttempt;
-              return true;
-            }).map((test) => {
-              const locked = !test.isFree && (!premiumReady || !isPremium);
-              const bestL = getBestBandForTest(attempts, test.slug, "listening");
-              const bestR = getBestBandForTest(attempts, test.slug, "reading");
+          <div className="mt-3.5 grid grid-cols-1 gap-3.5 sm:grid-cols-2 lg:grid-cols-3">
+            {orderedTests
+              .filter((test) => {
+                const hasAttempt =
+                  getBestBandForTest(attempts, test.slug, "listening") !== null ||
+                  getBestBandForTest(attempts, test.slug, "reading") !== null;
+                if (filter === "done") return hasAttempt;
+                if (filter === "pending") return !hasAttempt;
+                return true;
+              })
+              .map((test, displayIdx) => {
+                const locked = !test.isFree && (!premiumReady || !isPremium);
+                const bestL = getBestBandForTest(attempts, test.slug, "listening");
+                const bestR = getBestBandForTest(attempts, test.slug, "reading");
+                const isMapTest = IELTS_MAP_TEST_IDS.has(test.id);
+                const displayNum = String(displayIdx + 1).padStart(2, "0");
 
-              return (
-                <div
-                  key={test.slug}
-                  className={`flex flex-col justify-between rounded-2xl border p-4 shadow-lg shadow-black/25 transition sm:p-5 ${
-                    locked
-                      ? "border-amber-300/25 bg-gradient-to-br from-amber-400/[0.07] to-slate-900/85"
-                      : "border-cyan-200/30 bg-gradient-to-br from-cyan-400/[0.10] via-slate-900/85 to-[#122634]/90"
-                  }`}
-                >
-                  <div>
-                    <div className="flex items-center justify-between gap-2">
-                      <div className="flex flex-wrap items-center gap-1.5">
-                        <span
-                          className={`rounded-full border px-2.5 py-0.5 text-[10.5px] font-extrabold uppercase tracking-wider ${
-                            test.isFree
-                              ? "border-emerald-300/50 bg-emerald-400/20 text-emerald-200"
-                              : locked
-                                ? "border-amber-300/45 bg-amber-400/15 text-amber-200"
-                                : "border-cyan-300/45 bg-cyan-400/15 text-cyan-100"
-                          }`}
-                        >
-                          {test.isFree ? "FREE DEMO" : locked ? "👑 PREMIUM" : "UNLOCKED"}
-                        </span>
-                        {IELTS_MAP_TEST_IDS.has(test.id) ? (
-                          <span className="rounded-full border border-violet-300/45 bg-violet-400/18 px-2 py-0.5 text-[10px] font-extrabold text-violet-100">
-                            🗺️ Map
+                return (
+                  <div
+                    key={test.slug}
+                    className={`flex flex-col justify-between rounded-2xl border p-4 shadow-lg shadow-black/20 transition ${
+                      locked
+                        ? "border-amber-300/25 bg-gradient-to-br from-amber-400/[0.06] to-slate-900/85"
+                        : "border-cyan-200/30 bg-gradient-to-br from-cyan-400/[0.09] via-slate-900/85 to-[#122634]/90 hover:border-cyan-200/55"
+                    }`}
+                  >
+                    <div>
+                      <div className="flex items-center justify-between gap-2">
+                        <div className="flex flex-wrap items-center gap-1.5">
+                          <span
+                            className={`rounded-full border px-2 py-0.5 text-[10px] font-extrabold uppercase tracking-wider ${
+                              test.isFree
+                                ? "border-emerald-300/50 bg-emerald-400/20 text-emerald-200"
+                                : locked
+                                  ? "border-amber-300/45 bg-amber-400/15 text-amber-200"
+                                  : "border-cyan-300/40 bg-cyan-400/15 text-cyan-100"
+                            }`}
+                          >
+                            {test.isFree ? "FREE DEMO" : locked ? "👑 PRO" : "OPEN"}
                           </span>
-                        ) : null}
+                          {isMapTest ? (
+                            <span className="rounded-full border border-violet-300/45 bg-violet-400/18 px-2 py-0.5 text-[10px] font-extrabold text-violet-100">
+                              🗺️ Map
+                            </span>
+                          ) : null}
+                        </div>
+
+                        <div className="flex items-center gap-1">
+                          {bestL !== null ? (
+                            <span className="rounded-md border border-cyan-300/35 bg-cyan-400/15 px-1.5 py-0.5 text-[10px] font-extrabold text-cyan-100">
+                              🎧 {formatBand(bestL)}
+                            </span>
+                          ) : null}
+                          {bestR !== null ? (
+                            <span className="rounded-md border border-emerald-300/35 bg-emerald-400/15 px-1.5 py-0.5 text-[10px] font-extrabold text-emerald-100">
+                              📖 {formatBand(bestR)}
+                            </span>
+                          ) : null}
+                        </div>
                       </div>
 
-                      <div className="flex items-center gap-1.5">
-                        {bestL !== null ? (
-                          <span className="rounded-md border border-cyan-300/35 bg-cyan-400/15 px-2 py-0.5 text-[10.5px] font-extrabold text-cyan-100">
-                            🎧 {formatBand(bestL)}
+                      <h2 className="mt-2.5 text-base font-extrabold text-white sm:text-lg">
+                        Mock Test {displayNum}
+                      </h2>
+
+                      {/* Clean Keyword Chips Only */}
+                      <div className="mt-2.5 flex flex-wrap gap-1.5">
+                        {test.readingTopics.slice(0, 2).map((topic) => (
+                          <span
+                            key={topic}
+                            className="rounded-md border border-white/10 bg-white/[0.04] px-2 py-0.5 text-[10.5px] font-semibold text-slate-300"
+                          >
+                            {topic}
                           </span>
-                        ) : null}
-                        {bestR !== null ? (
-                          <span className="rounded-md border border-emerald-300/35 bg-emerald-400/15 px-2 py-0.5 text-[10.5px] font-extrabold text-emerald-100">
-                            📖 {formatBand(bestR)}
+                        ))}
+                        {test.listeningTopics.slice(0, 1).map((topic) => (
+                          <span
+                            key={topic}
+                            className="rounded-md border border-cyan-300/15 bg-cyan-400/[0.06] px-2 py-0.5 text-[10.5px] font-semibold text-cyan-200/90"
+                          >
+                            {topic}
                           </span>
-                        ) : null}
+                        ))}
                       </div>
                     </div>
 
-                    <h2 className="mt-2.5 text-lg font-extrabold text-white sm:text-xl">
-                      {test.title}
-                    </h2>
-                    <p className="mt-0.5 text-xs font-semibold text-emerald-300/95">
-                      {test.banglaSubtitle}
-                    </p>
-
-                    <div className="mt-3 space-y-1.5 rounded-xl border border-white/10 bg-slate-950/50 p-2.5 text-[11.5px] text-slate-300">
-                      <p className="leading-snug">
-                        <strong className="text-cyan-200">🎧 Listening (40 Q · 30m):</strong>{" "}
-                        {test.listeningTopics.join(" · ")}
-                      </p>
-                      <p className="leading-snug">
-                        <strong className="text-emerald-200">📖 Reading (40 Q · 60m):</strong>{" "}
-                        {test.readingTopics.join(" · ")}
-                      </p>
+                    {/* Action Buttons */}
+                    <div className="mt-4">
+                      {locked ? (
+                        <Link
+                          href="/payment"
+                          onClick={() =>
+                            trackMetaEvent("Lead", { content_name: `Locked IELTS ${test.slug}` })
+                          }
+                          className="flex w-full items-center justify-center gap-1.5 rounded-xl border border-amber-300/45 bg-amber-400/18 py-2 text-xs font-extrabold text-amber-100 transition hover:bg-amber-400/28"
+                        >
+                          <span>👑</span>
+                          <span>প্রিমিয়াম আনলক →</span>
+                        </Link>
+                      ) : (
+                        <div className="grid grid-cols-2 gap-2">
+                          <Link
+                            href={`/ielts-mock/${test.slug}/listening`}
+                            className="flex items-center justify-center gap-1 rounded-xl border border-cyan-300/45 bg-cyan-400/18 px-2.5 py-2 text-xs font-extrabold text-cyan-100 transition hover:bg-cyan-400/28"
+                          >
+                            <span>🎧</span>
+                            <span>Listening</span>
+                          </Link>
+                          <Link
+                            href={`/ielts-mock/${test.slug}/reading`}
+                            className="flex items-center justify-center gap-1 rounded-xl bg-gradient-to-r from-cyan-300 to-emerald-300 px-2.5 py-2 text-xs font-extrabold text-[#0f0f1a] shadow-sm transition hover:brightness-110"
+                          >
+                            <span>📖</span>
+                            <span>Reading</span>
+                          </Link>
+                        </div>
+                      )}
                     </div>
                   </div>
-
-                  {/* Action Buttons */}
-                  <div className="mt-4">
-                    {locked ? (
-                      <Link
-                        href="/payment"
-                        onClick={() =>
-                          trackMetaEvent("Lead", { content_name: `Locked IELTS ${test.slug}` })
-                        }
-                        className="flex w-full items-center justify-center gap-2 rounded-xl border border-amber-300/45 bg-amber-400/18 py-2.5 text-xs font-extrabold text-amber-100 transition hover:bg-amber-400/28 sm:text-sm"
-                      >
-                        <span>👑</span>
-                        <span>প্রিমিয়াম আনলক করে টেস্ট দিন →</span>
-                      </Link>
-                    ) : (
-                      <div className="grid grid-cols-2 gap-2.5">
-                        <Link
-                          href={`/ielts-mock/${test.slug}/listening`}
-                          className="flex items-center justify-center gap-1.5 rounded-xl border border-cyan-300/45 bg-cyan-400/18 px-3 py-2.5 text-xs font-extrabold text-cyan-100 transition hover:bg-cyan-400/28 sm:text-sm"
-                        >
-                          <span>🎧</span>
-                          <span>Listening দিন</span>
-                        </Link>
-                        <Link
-                          href={`/ielts-mock/${test.slug}/reading`}
-                          className="flex items-center justify-center gap-1.5 rounded-xl bg-gradient-to-r from-cyan-300 to-emerald-300 px-3 py-2.5 text-xs font-extrabold text-[#0f0f1a] shadow-sm transition hover:brightness-110 sm:text-sm"
-                        >
-                          <span>📖</span>
-                          <span>Reading দিন</span>
-                        </Link>
-                      </div>
-                    )}
-                  </div>
-                </div>
-              );
-            })}
+                );
+              })}
           </div>
         </section>
       </main>
