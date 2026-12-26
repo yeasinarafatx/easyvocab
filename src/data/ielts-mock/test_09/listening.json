@@ -1,0 +1,660 @@
+{
+  "testId": "test-9",
+  "title": "Academic Mock Test 09",
+  "durationMinutes": 32,
+  "parts": [
+    {
+      "part": 1,
+      "title": "Weekend Pottery & Art Workshop Registration",
+      "context": "You will hear a man calling a community arts centre to register for a weekend pottery and art workshop.",
+      "audioFile": "audio/ielts/test_09/part_1.mp3",
+      "transcript": [
+        {
+          "speaker": "Receptionist",
+          "voice": "au-female",
+          "text": "Good afternoon, Riverbank Arts Centre. Claire speaking—how can I help?"
+        },
+        {
+          "speaker": "Oliver",
+          "voice": "gb-male",
+          "text": "Hi Claire, I'd like to register for your weekend pottery and art workshop next month. My name is Oliver Penrose—that's P-E-N-R-O-S-E."
+        },
+        {
+          "speaker": "Receptionist",
+          "voice": "au-female",
+          "text": "Thanks, Oliver! Could I take your phone number as well?"
+        },
+        {
+          "speaker": "Oliver",
+          "voice": "gb-male",
+          "text": "My mobile is 07814 532906. Oh, and my email is openrose@mailhub.co.uk."
+        },
+        {
+          "speaker": "Receptionist",
+          "voice": "au-female",
+          "text": "Great. We're running two weekend dates in May: the 10th and the 17th. The 10th is already full, so would the 17th suit you?"
+        },
+        {
+          "speaker": "Oliver",
+          "voice": "gb-male",
+          "text": "May 17th is actually better for me anyway. I saw two course tracks online—Wheel Throwing and Botanical Watercolour. I'll go with Wheel Throwing, please."
+        },
+        {
+          "speaker": "Receptionist",
+          "voice": "au-female",
+          "text": "Lovely choice. Are you a complete beginner or have you tried clay before?"
+        },
+        {
+          "speaker": "Oliver",
+          "voice": "gb-male",
+          "text": "Complete beginner, I'm afraid. And is the fee still eighty-five pounds?"
+        },
+        {
+          "speaker": "Receptionist",
+          "voice": "au-female",
+          "text": "It's eighty-five for non-members, or seventy-two pounds if you hold a local library card, which includes firing and glazing in the kiln."
+        },
+        {
+          "speaker": "Oliver",
+          "voice": "gb-male",
+          "text": "Oh brilliant, I do have a library card! Should I bring my own apron or tools?"
+        },
+        {
+          "speaker": "Receptionist",
+          "voice": "au-female",
+          "text": "We supply clay, wheels, and tools, though we ask participants to bring an old towel for wiping hands. Sessions start at 9:30 in the Courtyard Studio, and free parking is available behind the bakery across the road."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p1-g1",
+          "rangeLabel": "Questions 1–10",
+          "instruction": "Complete the registration form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 1,
+              "type": "fill",
+              "prompt": "Participant's surname: Oliver ___",
+              "answer": "Penrose",
+              "acceptedAnswers": ["Penrose", "penrose"],
+              "explanation": "Oliver spells his surname clearly: P-E-N-R-O-S-E. (অলিভার তার পদবি বানান করে বলেন: P-E-N-R-O-S-E।)"
+            },
+            {
+              "number": 2,
+              "type": "fill",
+              "prompt": "Contact phone number: ___",
+              "answer": "07814 532906",
+              "acceptedAnswers": ["07814 532906", "07814532906"],
+              "explanation": "Oliver gives his mobile number as 07814 532906. (অলিভারের মোবাইল নম্বর: 07814 532906।)"
+            },
+            {
+              "number": 3,
+              "type": "fill",
+              "prompt": "Workshop date booked: May ___",
+              "answer": "17",
+              "acceptedAnswers": ["17", "17th", "seventeenth"],
+              "explanation": "May 10th is full, so Oliver books May 17th. (১০ মে পূর্ণ থাকায় ১৭ মে বুক করা হয়।)"
+            },
+            {
+              "number": 4,
+              "type": "fill",
+              "prompt": "Selected course track: ___ Throwing",
+              "answer": "Wheel",
+              "acceptedAnswers": ["Wheel", "wheel"],
+              "explanation": "Oliver chooses the Wheel Throwing track instead of Botanical Watercolour. (অলিভার Wheel Throwing কোর্সটি বেছে নেন।)"
+            },
+            {
+              "number": 5,
+              "type": "fill",
+              "prompt": "Experience level: complete ___",
+              "answer": "beginner",
+              "explanation": "Oliver confirms he is a complete beginner. (অলিভার জানান তিনি সম্পূর্ণ beginner।)"
+            },
+            {
+              "number": 6,
+              "type": "fill",
+              "prompt": "Discounted workshop fee (with library card): £___",
+              "answer": "72",
+              "acceptedAnswers": ["72", "seventy-two", "seventy two"],
+              "explanation": "Non-members pay £85, while library card holders pay £72. (লাইব্রেরি কার্ড থাকায় ফি ৭২ পাউন্ড।)"
+            },
+            {
+              "number": 7,
+              "type": "fill",
+              "prompt": "Fee includes glazing and firing in the ___.",
+              "answer": "kiln",
+              "explanation": "Claire states the fee 'includes firing and glazing in the kiln.' (ফির মধ্যে kiln-এ ফায়ারিং ও গ্লেজিং অন্তর্ভুক্ত।)"
+            },
+            {
+              "number": 8,
+              "type": "fill",
+              "prompt": "Item participant must bring: an old ___",
+              "answer": "towel",
+              "explanation": "Tools and clay are supplied, but participants must bring an old towel. (হাত মোছার জন্য একটি পুরোনো towel আনতে বলা হয়েছে।)"
+            },
+            {
+              "number": 9,
+              "type": "fill",
+              "prompt": "Room location: the ___ Studio (starts at 9:30)",
+              "answer": "Courtyard",
+              "acceptedAnswers": ["Courtyard", "courtyard"],
+              "explanation": "Claire says sessions start at 9:30 in the Courtyard Studio. (সেশনটি Courtyard Studio-তে অনুষ্ঠিত হবে।)"
+            },
+            {
+              "number": 10,
+              "type": "fill",
+              "prompt": "Free parking location: behind the ___ across the road",
+              "answer": "bakery",
+              "explanation": "Claire notes free parking is available behind the bakery across the road. (রাস্তার ওপারে bakery-র পেছনে ফ্রি পার্কিং রয়েছে।)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "title": "Historic Coastal Lighthouse Tour",
+      "context": "You will hear a heritage tour guide giving an orientation talk to visitors at a historic coastal lighthouse.",
+      "audioFile": "audio/ielts/test_09/part_2.mp3",
+      "transcript": [
+        {
+          "speaker": "Guide",
+          "voice": "gb-male",
+          "text": "Welcome everyone to St Jude's Head Lighthouse! Before we head inside, let me share a few essential details about the site and today's tour."
+        },
+        {
+          "speaker": "Guide",
+          "voice": "gb-male",
+          "text": "Although the first timber beacon stood on this cliff in 1794, the granite tower you see today was completed in 1836 after a severe winter gale destroyed the original structure. Electric lighting wasn't installed until 1928."
+        },
+        {
+          "speaker": "Guide",
+          "voice": "gb-male",
+          "text": "Please note that today's outer cliff walkway is temporarily closed. It isn't because of high tides or masonry repairs—seabird wardens spotted nesting puffins right beside the railing this morning."
+        },
+        {
+          "speaker": "Guide",
+          "voice": "gb-male",
+          "text": "If you plan to climb all 142 spiral steps to the lantern room, please leave large rucksacks in the free lockers downstairs. Cameras are welcome, and flat shoes are fine."
+        },
+        {
+          "speaker": "Guide",
+          "voice": "gb-male",
+          "text": "At midday, our volunteer historian will give a twenty-minute demonstration of the old foghorn mechanism in the courtyard—previously this ran at two o'clock, so do check your watches."
+        },
+        {
+          "speaker": "Guide",
+          "voice": "gb-male",
+          "text": "Before leaving, you can pick up our illustrated souvenir booklet free of charge at the boatman's kiosk, rather than at the main ticket desk or café."
+        },
+        {
+          "speaker": "Guide",
+          "voice": "gb-male",
+          "text": "Now, let me highlight five stops along our self-guided indoor trail. First, the Keepers' Kitchen displays an original cast-iron cooking range used to feed three families."
+        },
+        {
+          "speaker": "Guide",
+          "voice": "gb-male",
+          "text": "Next door, the Oil Store houses a collection of brass fuel canisters that once kept the wick burning through winter storms. Above that, the Watch Room features handwritten weather logbooks dating back over a century."
+        },
+        {
+          "speaker": "Guide",
+          "voice": "gb-male",
+          "text": "At the summit, the Lantern Gallery showcases our rotating French glass lens, still visible twenty miles out to sea. Finally, stop by the Boathouse Annex to see a restored wooden rescue dinghy built in 1905."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p2-g1",
+          "rangeLabel": "Questions 11–15",
+          "instruction": "Choose the correct letter, A, B or C.",
+          "type": "mcq",
+          "questions": [
+            {
+              "number": 11,
+              "type": "mcq",
+              "prompt": "When was the current granite lighthouse tower completed?",
+              "options": [
+                "A. 1794",
+                "B. 1836",
+                "C. 1928"
+              ],
+              "answer": "B",
+              "acceptedAnswers": ["B", "1836"],
+              "explanation": "1794 was the first timber beacon and 1928 was electric lighting; the granite tower was completed in 1836. (বর্তমান গ্রানাইট টাওয়ারটি ১৮৩৬ সালে নির্মিত হয়।)"
+            },
+            {
+              "number": 12,
+              "type": "mcq",
+              "prompt": "Why is the outer cliff walkway closed today?",
+              "options": [
+                "A. High tides have flooded the lower steps.",
+                "B. Nesting seabirds were discovered near the path.",
+                "C. Engineers are repairing loose granite blocks."
+              ],
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "The guide rules out high tides and masonry repairs, explaining that wardens spotted nesting puffins beside the railing. (রেলিংয়ের পাশে পাফিন পাখি বাসা বাঁধায় পথটি বন্ধ রাখা হয়েছে।)"
+            },
+            {
+              "number": 13,
+              "type": "mcq",
+              "prompt": "What must visitors do before climbing to the lantern room?",
+              "options": [
+                "A. Store large rucksacks in downstairs lockers.",
+                "B. Leave cameras with the tour guide.",
+                "C. Change into hiking boots."
+              ],
+              "answer": "A",
+              "acceptedAnswers": ["A"],
+              "explanation": "Visitors are asked to leave large rucksacks in the free lockers downstairs; cameras and flat shoes are allowed. (বড় ব্যাকপ্যাক নিচের লকারে রেখে উঠতে বলা হয়েছে।)"
+            },
+            {
+              "number": 14,
+              "type": "mcq",
+              "prompt": "What time does the foghorn demonstration take place today?",
+              "options": [
+                "A. 12:00 pm",
+                "B. 1:30 pm",
+                "C. 2:00 pm"
+              ],
+              "answer": "A",
+              "acceptedAnswers": ["A", "12:00", "midday"],
+              "explanation": "Previously it ran at 2:00 pm, but today it takes place at midday (12:00 pm). (আগে দুপুর ২টায় হলেও আজ দুপুর ১২টায় প্রদর্শনী হবে।)"
+            },
+            {
+              "number": 15,
+              "type": "mcq",
+              "prompt": "Where can visitors collect the free souvenir booklet?",
+              "options": [
+                "A. The main ticket desk",
+                "B. The lighthouse café",
+                "C. The boatman's kiosk"
+              ],
+              "answer": "C",
+              "acceptedAnswers": ["C"],
+              "explanation": "The guide specifies the boatman's kiosk, rather than the ticket desk or café. (বোটম্যানস কিয়স্ক থেকে ফ্রি স্যুভেনির বুকলেট সংগ্রহ করা যাবে।)"
+            }
+          ]
+        },
+        {
+          "id": "p2-g2",
+          "rangeLabel": "Questions 16–20",
+          "instruction": "What exhibit is displayed in each part of the lighthouse? Choose FIVE answers from the box and write the correct letter, A–G, next to Questions 16–20.",
+          "type": "match",
+          "sharedOptions": [
+            "A. Handwritten weather logbooks",
+            "B. A rotating French glass lens",
+            "C. A restored wooden rescue dinghy",
+            "D. An antique naval compass",
+            "E. A cast-iron cooking range",
+            "F. Brass fuel canisters",
+            "G. Framed oil paintings of shipwrecks"
+          ],
+          "questions": [
+            {
+              "number": 16,
+              "type": "match",
+              "prompt": "The Keepers' Kitchen",
+              "answer": "E",
+              "acceptedAnswers": ["E"],
+              "explanation": "The Keepers' Kitchen displays an original cast-iron cooking range. (Keepers' Kitchen-এ ঢালাই লোহার রান্নার চুলা রয়েছে।)"
+            },
+            {
+              "number": 17,
+              "type": "match",
+              "prompt": "The Oil Store",
+              "answer": "F",
+              "acceptedAnswers": ["F"],
+              "explanation": "The Oil Store houses brass fuel canisters. (Oil Store-এ পিতলের জ্বালানি ক্যানিস্টার রাখা আছে।)"
+            },
+            {
+              "number": 18,
+              "type": "match",
+              "prompt": "The Watch Room",
+              "answer": "A",
+              "acceptedAnswers": ["A"],
+              "explanation": "The Watch Room features handwritten weather logbooks dating back over a century. (Watch Room-এ হাতে লেখা আবহাওয়ার লগবুক রয়েছে।)"
+            },
+            {
+              "number": 19,
+              "type": "match",
+              "prompt": "The Lantern Gallery",
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "The Lantern Gallery showcases the rotating French glass lens. (Lantern Gallery-তে ঘূর্ণায়মান ফরাসি কাচের লেন্স রয়েছে।)"
+            },
+            {
+              "number": 20,
+              "type": "match",
+              "prompt": "The Boathouse Annex",
+              "answer": "C",
+              "acceptedAnswers": ["C"],
+              "explanation": "The Boathouse Annex displays a restored wooden rescue dinghy built in 1905. (Boathouse Annex-এ ১৯০৫ সালের কাঠের উদ্ধারকারী নৌকা রয়েছে।)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "title": "Smart Urban Traffic Flow Simulation Project",
+      "context": "You will hear two civil engineering students, Hannah and Priya, discussing their smart urban traffic simulation project with their tutor, Dr Evans.",
+      "audioFile": "audio/ielts/test_09/part_3.mp3",
+      "transcript": [
+        {
+          "speaker": "Dr Evans",
+          "voice": "gb-male",
+          "text": "Come in, Hannah and Priya. How is your smart urban traffic flow simulation progressing ahead of next week's seminar?"
+        },
+        {
+          "speaker": "Hannah",
+          "voice": "au-female",
+          "text": "Mostly well, Dr Evans! We originally planned to model the entire city ring road, but the dataset was massive, so we narrowed our scope to six busy downtown junctions."
+        },
+        {
+          "speaker": "Priya",
+          "voice": "gb-female",
+          "text": "The biggest surprise in our baseline run was pedestrian crossings. We expected delivery vans to cause the worst bottlenecks, yet uncoordinated crosswalk timers actually slowed bus speeds by eighteen per cent."
+        },
+        {
+          "speaker": "Dr Evans",
+          "voice": "gb-male",
+          "text": "That's a strong finding. Did you encounter any issues with the council's real-time sensor feeds?"
+        },
+        {
+          "speaker": "Hannah",
+          "voice": "au-female",
+          "text": "Yes—the file format was fine, and the timestamps matched, but two magnetic road loops near the station dropped out during heavy rain, leaving gaps in our evening peak data."
+        },
+        {
+          "speaker": "Priya",
+          "voice": "gb-female",
+          "text": "To fix that, we're considering either estimating missing counts from last year's survey or requesting CCTV counts from the transport office. Dr Evans, which is safer academically?"
+        },
+        {
+          "speaker": "Dr Evans",
+          "voice": "gb-male",
+          "text": "Definitely request the CCTV counts—relying on last year's survey would distort your current peak-hour comparison. Also, keep your presentation slides focused on one clear map rather than crowded tables."
+        },
+        {
+          "speaker": "Hannah",
+          "voice": "au-female",
+          "text": "Got it. Let's review our five simulation modules before we run the final test. The Signal Optimiser needs adjusting because its green-wave timing currently favours private cars over trams."
+        },
+        {
+          "speaker": "Priya",
+          "voice": "gb-female",
+          "text": "Right. Meanwhile, the Bus Priority module is already validated against live timetables, so we can leave that untouched. Our Emission Estimator still lacks cold-start fuel data for hybrid taxis."
+        },
+        {
+          "speaker": "Hannah",
+          "voice": "au-female",
+          "text": "And the Cyclist Routing layer runs far too slowly on our lab laptops, so I'll simplify its mesh geometry tonight. Lastly, the Emergency Override module hasn't been tested with ambulance sirens yet, so we need a fresh trial tomorrow."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p3-g1",
+          "rangeLabel": "Questions 21–25",
+          "instruction": "Choose the correct letter, A, B or C.",
+          "type": "mcq",
+          "questions": [
+            {
+              "number": 21,
+              "type": "mcq",
+              "prompt": "Why did Hannah and Priya narrow their simulation to six downtown junctions?",
+              "options": [
+                "A. The city ring road dataset was too large to process.",
+                "B. The council refused access to ring road traffic maps.",
+                "C. Dr Evans instructed them to focus on bus lanes only."
+              ],
+              "answer": "A",
+              "acceptedAnswers": ["A"],
+              "explanation": "Hannah explains that modelling the entire ring road involved a massive dataset, so they narrowed the scope to six junctions. (রিং রোডের ডেটাসেট বিশাল হওয়ায় তারা ছয়টি মোড় বেছে নিয়েছে।)"
+            },
+            {
+              "number": 22,
+              "type": "mcq",
+              "prompt": "What surprised the students most in their baseline simulation results?",
+              "options": [
+                "A. Delivery vans blocked intersections more than expected.",
+                "B. Uncoordinated pedestrian crossing timers sharply slowed buses.",
+                "C. Private car numbers fell during the evening rush hour."
+              ],
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "Priya says they expected delivery vans to be worst, 'yet uncoordinated crosswalk timers actually slowed bus speeds by eighteen per cent.' (অসমন্বিত পথচারী ক্রসিং টাইমার বাসের গতি ১৮% কমিয়ে দিয়েছে।)"
+            },
+            {
+              "number": 23,
+              "type": "mcq",
+              "prompt": "What problem occurred with the council's real-time traffic sensor feeds?",
+              "options": [
+                "A. The data files used an unreadable format.",
+                "B. The timestamps did not align with the simulation clock.",
+                "C. Two road sensors failed during heavy rain."
+              ],
+              "answer": "C",
+              "acceptedAnswers": ["C"],
+              "explanation": "Hannah confirms file format and timestamps were fine, but two magnetic road loops dropped out during heavy rain. (ভারী বৃষ্টিতে দুটি ম্যাগনেটিক রোড সেন্সর কাজ করা বন্ধ করে দিয়েছিল।)"
+            },
+            {
+              "number": 24,
+              "type": "mcq",
+              "prompt": "How does Dr Evans advise the students to fill the missing evening peak data?",
+              "options": [
+                "A. Estimate counts using last year's traffic survey.",
+                "B. Request CCTV vehicle counts from the transport office.",
+                "C. Exclude the station junctions from the final report."
+              ],
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "Dr Evans recommends requesting CCTV counts because last year's survey would distort current peak-hour comparisons. (ড. ইভান্স পরিবহন অফিস থেকে সিসিটিভি কাউন্ট সংগ্রহের পরামর্শ দেন।)"
+            },
+            {
+              "number": 25,
+              "type": "mcq",
+              "prompt": "What does Dr Evans suggest for next week's seminar presentation?",
+              "options": [
+                "A. Centre the slides around one clear map instead of dense tables.",
+                "B. Hand out printed spreadsheets to the audience.",
+                "C. Run a live simulation during the talk."
+              ],
+              "answer": "A",
+              "acceptedAnswers": ["A"],
+              "explanation": "Dr Evans advises keeping slides 'focused on one clear map rather than crowded tables.' (ভরাট টেবিলের বদলে একটি স্পষ্ট মানচিত্রে মনোযোগ দিতে বলেছেন।)"
+            }
+          ]
+        },
+        {
+          "id": "p3-g2",
+          "rangeLabel": "Questions 26–30",
+          "instruction": "What is the current status of each simulation module? Choose FIVE answers from the box and write the correct letter, A–G, next to Questions 26–30.",
+          "type": "match",
+          "sharedOptions": [
+            "A. Already validated and ready to keep unchanged",
+            "B. Needs timing adjustment to prioritise trams",
+            "C. Missing hybrid taxi cold-start fuel data",
+            "D. Requires a fresh trial with emergency vehicles",
+            "E. Runs too slowly and needs simplified geometry",
+            "F. Deleted due to software licensing limits",
+            "G. Waiting for approval from the city mayor"
+          ],
+          "questions": [
+            {
+              "number": 26,
+              "type": "match",
+              "prompt": "Signal Optimiser",
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "Hannah says its green-wave timing currently favours private cars over trams and needs adjusting. (ট্রামের বদলে প্রাইভেট কারকে অগ্রাধিকার দেওয়ায় এর টাইমিং সমন্বয় করতে হবে।)"
+            },
+            {
+              "number": 27,
+              "type": "match",
+              "prompt": "Bus Priority module",
+              "answer": "A",
+              "acceptedAnswers": ["A"],
+              "explanation": "Priya confirms it is already validated against live timetables and can be left untouched. (এটি ইতিমধ্যেই যাচাই করা হয়েছে এবং অপরিবর্তিত রাখা যাবে।)"
+            },
+            {
+              "number": 28,
+              "type": "match",
+              "prompt": "Emission Estimator",
+              "answer": "C",
+              "acceptedAnswers": ["C"],
+              "explanation": "Priya notes it still lacks cold-start fuel data for hybrid taxis. (এতে হাইব্রিড ট্যাক্সির কোল্ড-স্টার্ট জ্বালানি ডেটা নেই।)"
+            },
+            {
+              "number": 29,
+              "type": "match",
+              "prompt": "Cyclist Routing layer",
+              "answer": "E",
+              "acceptedAnswers": ["E"],
+              "explanation": "Hannah says it runs too slowly on lab laptops, so she will simplify its mesh geometry. (এটি খুব ধীরগতিতে চলে, তাই এর জ্যামিতি সহজ করতে হবে।)"
+            },
+            {
+              "number": 30,
+              "type": "match",
+              "prompt": "Emergency Override module",
+              "answer": "D",
+              "acceptedAnswers": ["D"],
+              "explanation": "Hannah says it hasn't been tested with ambulance sirens yet and needs a fresh trial tomorrow. (অ্যাম্বুলেন্স সাইরেন দিয়ে এর নতুন পরীক্ষা প্রয়োজন।)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 4,
+      "title": "Lecture: Magnetic Navigation in Long-Distance Bird Migration",
+      "context": "You will hear an ornithology professor giving a university lecture on how migratory birds sense and use the Earth's magnetic field.",
+      "audioFile": "audio/ielts/test_09/part_4.mp3",
+      "transcript": [
+        {
+          "speaker": "Professor",
+          "voice": "au-male",
+          "text": "Good morning, everyone. Today we're examining how migratory birds cross oceans and continents using Earth's invisible magnetic field."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "au-male",
+          "text": "Consider the bar-tailed godwit, which flies over eleven thousand kilometres non-stop from Alaska to New Zealand every autumn. Even beneath thick cloud cover, migrants stay accurate, proving they possess an internal magnetic compass."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "au-male",
+          "text": "Unlike a needle compass pointing north or south, a bird's compass measures inclination—the angle at which magnetic field lines dip toward Earth's surface, distinguishing poleward from equatorward flight."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "au-male",
+          "text": "Research points to a light-sensitive protein called cryptochrome inside the eye's retina. When blue light hits this molecule, a quantum reaction involving pairs of electrons lets birds literally see magnetic patterns."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "au-male",
+          "text": "Many species also have a magnetic map sense tied to microscopic iron-rich crystals in the upper beak. Signals travel along the trigeminal nerve to the brain, pinpointing geographic coordinates."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "au-male",
+          "text": "Displacement trials confirm this dual system. When researchers anaesthetised the beak nerve in homing pigeons, the birds kept flying in a straight compass direction but could not correct for being moved off course."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "au-male",
+          "text": "Unfortunately, human activity interferes with this sense. Trials with European robins reveal that weak electromagnetic noise from urban electronics and AM radio towers disorients captive migrants."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "au-male",
+          "text": "Likewise, artificial skyglow from bright skyscrapers disrupts retinal proteins, pulling nocturnal songbirds off route. Dimming office towers during peak migration helps protect these ancient aerial highways."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p4-g1",
+          "rangeLabel": "Questions 31–40",
+          "instruction": "Complete the lecture notes below. Write ONE WORD ONLY for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 31,
+              "type": "fill",
+              "prompt": "The bar-tailed godwit migrates non-stop from ___ to New Zealand each autumn.",
+              "answer": "Alaska",
+              "acceptedAnswers": ["Alaska", "alaska"],
+              "explanation": "The professor states the bar-tailed godwit flies over 11,000 km non-stop from Alaska to New Zealand. (সঠিক শব্দ: Alaska।)"
+            },
+            {
+              "number": 32,
+              "type": "fill",
+              "prompt": "Birds can navigate accurately even under dense ___ cover, showing they rely on magnetic sensing.",
+              "answer": "cloud",
+              "explanation": "The lecture notes they remain accurate 'even beneath thick cloud cover'. (সঠিক শব্দ: cloud।)"
+            },
+            {
+              "number": 33,
+              "type": "fill",
+              "prompt": "Rather than pointing north or south, an avian compass detects magnetic ___, or the dip angle of field lines.",
+              "answer": "inclination",
+              "explanation": "The professor explains that a bird's compass measures inclination—the angle at which magnetic field lines dip. (সঠিক শব্দ: inclination।)"
+            },
+            {
+              "number": 34,
+              "type": "fill",
+              "prompt": "A light-sensitive protein known as ___ is found inside the bird's retina.",
+              "answer": "cryptochrome",
+              "explanation": "The lecture identifies 'a light-sensitive protein called cryptochrome located inside the retina'. (সঠিক শব্দ: cryptochrome।)"
+            },
+            {
+              "number": 35,
+              "type": "fill",
+              "prompt": "When struck by blue light, this protein triggers a quantum reaction involving pairs of ___.",
+              "answer": "electrons",
+              "explanation": "The professor states it triggers 'a quantum reaction involving pairs of electrons'. (সঠিক শব্দ: electrons।)"
+            },
+            {
+              "number": 36,
+              "type": "fill",
+              "prompt": "A separate magnetic map sense relies on tiny iron-rich crystals situated in the upper ___.",
+              "answer": "beak",
+              "explanation": "The lecture mentions 'microscopic iron-rich crystals in the upper beak'. (সঠিক শব্দ: beak।)"
+            },
+            {
+              "number": 37,
+              "type": "fill",
+              "prompt": "Information from these crystals reaches the brain via the ___ nerve.",
+              "answer": "trigeminal",
+              "explanation": "The professor explains nerve signals 'travel along the trigeminal nerve to the brain'. (সঠিক শব্দ: trigeminal।)"
+            },
+            {
+              "number": 38,
+              "type": "fill",
+              "prompt": "Displacement trials with homing ___ showed that numbing the beak nerve removes map correction while leaving compass flight intact.",
+              "answer": "pigeons",
+              "explanation": "The lecture cites studies where researchers anaesthetised the beak nerve in homing pigeons. (সঠিক শব্দ: pigeons।)"
+            },
+            {
+              "number": 39,
+              "type": "fill",
+              "prompt": "Captive European robins become disoriented by weak electromagnetic ___ from urban electronics and AM radio towers.",
+              "answer": "noise",
+              "explanation": "The professor states that 'weak electromagnetic noise emitted by everyday urban electronics and AM radio towers completely disorients captive migrants.' (সঠিক শব্দ: noise।)"
+            },
+            {
+              "number": 40,
+              "type": "fill",
+              "prompt": "Artificial ___ from illuminated skyscrapers interferes with retinal proteins and pulls night-flying birds off course.",
+              "answer": "skyglow",
+              "explanation": "The lecture warns that 'artificial skyglow from brightly lit skyscrapers disrupts the blue-light activation of retinal proteins'. (সঠিক শব্দ: skyglow।)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

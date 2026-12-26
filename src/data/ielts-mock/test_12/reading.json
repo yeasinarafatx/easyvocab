@@ -1,0 +1,509 @@
+{
+  "testId": "test-12",
+  "title": "Academic Mock Test 12",
+  "durationMinutes": 60,
+  "passages": [
+    {
+      "part": 1,
+      "title": "Floating Solar Farms: Generating Clean Power on Reservoirs",
+      "subtitle": "You should spend about 20 minutes on Questions 1–13, which are based on Reading Passage 1 below.",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "As nations accelerate their transition away from fossil fuels, utility-scale solar arrays face an unexpected bottleneck: land scarcity. In densely populated regions of Asia and Europe, flat agricultural plains and forest tracts are fiercely contested, driving up land lease costs and triggering protracted local opposition. In response, energy engineers have turned to an abundant yet underused surface—inland water bodies. Floating photovoltaic systems, commonly called floatovoltaics, mount standard silicon solar panels onto interlocking high-density polyethylene pontoons anchored to the bed of hydroelectric reservoirs, irrigation ponds, and flooded quarries, turning idle expanses into productive clean-energy assets."
+        },
+        {
+          "label": "B",
+          "text": "Far from being a mere space-saving compromise, placing panels over water delivers a measurable boost in electrical performance. Conventional silicon cells lose efficiency as their operating temperature climbs on hot summer afternoons, sometimes shedding a tenth of their rated capacity during heatwaves. Because reservoir water absorbs heat and promotes natural evaporative cooling beneath the buoyant frames, floating arrays typically generate between five and fifteen per cent more electricity than identical ground-mounted installations nearby. Moreover, open reservoirs rarely suffer from shading by trees, hillsides, or tall buildings, allowing panels to capture uninterrupted sunlight from morning until dusk."
+        },
+        {
+          "label": "C",
+          "text": "The environmental partnership between solar arrays and reservoirs works in both directions. By covering a strategic fraction of a water body, floating panels act as a physical shade canopy that reduces surface wind speeds and blocks intense solar radiation across the hottest months. Hydrological measurements in arid regions such as California, India, and southern Spain show that covered sections lose up to seventy per cent less freshwater to evaporation during dry summers, preserving vital supplies for downstream farms and towns. Reduced sunlight penetration also curtails the explosive growth of toxic algal blooms, lowering chemical treatment expenses for municipal drinking-water utilities."
+        },
+        {
+          "label": "D",
+          "text": "Pairing floatovoltaics with existing hydroelectric dams unlocks an additional infrastructural advantage. Hydroelectric facilities already possess high-voltage substations and transmission lines connecting them to national grids, eliminating one of the largest capital expenses of new renewable projects. Operators can run floating solar panels at full output during sunny midday hours while conserving water behind the dam, then release stored water through turbines after sunset or during cloudy spells. This hybrid dispatch smooths out intermittent solar generation without requiring costly lithium-ion battery banks."
+        },
+        {
+          "label": "E",
+          "text": "Despite these synergies, deploying electrical equipment over water introduces demanding engineering challenges. Mooring cables and elastic tethers must accommodate dramatic seasonal swings in reservoir depth—sometimes exceeding twenty metres—without allowing rafts to drift or collide with dam spillways during storms. Salt-free inland reservoirs are gentler than marine environments, yet constant humidity, condensation, and ultraviolet glare still accelerate corrosion in metal brackets and junction boxes. Maintenance crews must also clean bird droppings from panels using lightweight robotic brushes or narrow service walkways rather than heavy wheeled vehicles."
+        },
+        {
+          "label": "F",
+          "text": "Ecologists further caution that floatovoltaics should never blanket an entire lake. Excessive coverage can lower dissolved oxygen levels in deeper layers, disrupting benthic invertebrates, submerged aquatic plants, and fish spawning habitats. Consequently, most environmental guidelines recommend capping surface coverage at thirty per cent and prioritising artificial water bodies—such as wastewater lagoons, mine-pit lakes, and irrigation basins—over natural wetlands. When sited thoughtfully alongside acoustic monitoring and wildlife corridors, global satellite analyses suggest that covering just ten per cent of the world's man-made reservoirs could supply electricity equivalent to several hundred large coal-fired power stations."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p1-g1",
+          "rangeLabel": "Questions 1–6",
+          "instruction": "Do the following statements agree with the information given in Reading Passage 1? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+          "type": "tfng",
+          "questions": [
+            {
+              "number": 1,
+              "type": "tfng",
+              "prompt": "Floating solar arrays use completely different photovoltaic cell materials from ground-mounted solar farms.",
+              "answer": "FALSE",
+              "explanation": "Paragraph A states that floatovoltaics 'mount standard silicon solar panels onto interlocking high-density polyethylene pontoons.' (প্যারাগ্রাফ A অনুযায়ী, ফ্লোটিং সোলার ফার্মে সাধারণ সিলিকন প্যানেলই ব্যবহার করা হয়।)"
+            },
+            {
+              "number": 2,
+              "type": "tfng",
+              "prompt": "Cooler operating temperatures over water enable floating solar panels to produce more electricity than identical arrays on land.",
+              "answer": "TRUE",
+              "explanation": "Paragraph B explains that natural evaporative cooling beneath the buoyant frames helps floating arrays generate 5 to 15 per cent more electricity than identical ground-mounted installations. (পানির শীতল প্রভাবের কারণে ফ্লোটিং প্যানেল স্থলভাগের চেয়ে বেশি বিদ্যুৎ উৎপাদন করে।)"
+            },
+            {
+              "number": 3,
+              "type": "tfng",
+              "prompt": "Covering parts of a reservoir with solar panels can help municipalities spend less on treating drinking water.",
+              "answer": "TRUE",
+              "explanation": "Paragraph C notes that reduced sunlight curtails toxic algal blooms, 'lowering chemical treatment expenses for municipal drinking-water utilities.' (শৈবালের বৃদ্ধি কমায় পৌর পানির রাসায়নিক পরিশোধন খরচ কমে।)"
+            },
+            {
+              "number": 4,
+              "type": "tfng",
+              "prompt": "China currently generates more electricity from floating solar farms than India and Spain combined.",
+              "answer": "NOT GIVEN",
+              "explanation": "Paragraph C mentions hydrological measurements in California, India, and southern Spain, but never mentions China's electricity output or compares countries. (প্যাসেজে চীন ও অন্য দেশের উৎপাদনের তুলনা নেই।)"
+            },
+            {
+              "number": 5,
+              "type": "tfng",
+              "prompt": "Combining floating solar panels with hydroelectric dams requires building expensive new lithium-ion battery banks.",
+              "answer": "FALSE",
+              "explanation": "Paragraph D states that hybrid dispatch with hydroelectric dams smooths out intermittent solar generation 'without requiring costly lithium-ion battery banks.' (জলবিদ্যুৎ বাঁধের সাথে সমন্বয়ের ফলে ব্যয়বহুল লিথিয়াম-আয়ন ব্যাটারি ব্যাংকের প্রয়োজন হয় না।)"
+            },
+            {
+              "number": 6,
+              "type": "tfng",
+              "prompt": "Several European governments have passed laws banning floating solar installations on natural wetlands.",
+              "answer": "NOT GIVEN",
+              "explanation": "Paragraph F says most environmental guidelines recommend prioritising artificial water bodies over natural wetlands, but does not mention specific European laws banning them. (ইউরোপীয় সরকারের কোনো নিষেধাজ্ঞার আইনের কথা প্যাসেজে নেই।)"
+            }
+          ]
+        },
+        {
+          "id": "p1-g2",
+          "rangeLabel": "Questions 7–13",
+          "instruction": "Complete the notes below. Choose ONE WORD ONLY from the passage for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 7,
+              "type": "fill",
+              "prompt": "Solar panels are attached to buoyant polyethylene ___ anchored to the bottom of reservoirs.",
+              "answer": "pontoons",
+              "explanation": "Paragraph A: 'mount standard silicon solar panels onto interlocking high-density polyethylene pontoons anchored to the bed of hydroelectric reservoirs.' (সঠিক শব্দ: pontoons।)"
+            },
+            {
+              "number": 8,
+              "type": "fill",
+              "prompt": "In dry regions, shading by floating panels can cut freshwater loss from ___ by up to seventy per cent.",
+              "answer": "evaporation",
+              "explanation": "Paragraph C: 'covered sections lose up to seventy per cent less freshwater to evaporation during dry summers.' (সঠিক শব্দ: evaporation।)"
+            },
+            {
+              "number": 9,
+              "type": "fill",
+              "prompt": "Existing hydroelectric dams already have transmission lines and high-voltage ___ linked to the grid.",
+              "answer": "substations",
+              "explanation": "Paragraph D: 'Hydroelectric facilities already possess high-voltage substations and transmission lines connecting them to national grids.' (সঠিক শব্দ: substations।)"
+            },
+            {
+              "number": 10,
+              "type": "fill",
+              "prompt": "During sunny periods, operators save water behind the dam and later release it through ___ when skies darken.",
+              "answer": "turbines",
+              "explanation": "Paragraph D: 'then release stored water through turbines after sunset or during cloudy spells.' (সঠিক শব্দ: turbines।)"
+            },
+            {
+              "number": 11,
+              "type": "fill",
+              "prompt": "High humidity and glare over reservoirs speed up ___ in metal brackets and electrical boxes.",
+              "answer": "corrosion",
+              "explanation": "Paragraph E: 'constant humidity, condensation, and ultraviolet glare still accelerate corrosion in metal brackets and junction boxes.' (সঠিক শব্দ: corrosion।)"
+            },
+            {
+              "number": 12,
+              "type": "fill",
+              "prompt": "Crews remove bird droppings using narrow walkways or lightweight robotic ___.",
+              "answer": "brushes",
+              "explanation": "Paragraph E: 'clean bird droppings from panels using lightweight robotic brushes or narrow service walkways.' (সঠিক শব্দ: brushes।)"
+            },
+            {
+              "number": 13,
+              "type": "fill",
+              "prompt": "Covering an entire lake could reduce dissolved ___ in deeper water and harm aquatic life.",
+              "answer": "oxygen",
+              "explanation": "Paragraph F: 'Excessive coverage can lower dissolved oxygen levels in deeper layers, disrupting benthic invertebrates and fish spawning habitats.' (সঠিক শব্দ: oxygen।)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "title": "The Lost Manuscripts and Libraries of Timbuktu",
+      "subtitle": "You should spend about 20 minutes on Questions 14–26, which are based on Reading Passage 2 below.",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "In the popular European imagination, the name Timbuktu became shorthand for an unimaginably remote outpost at the edge of the known world. Yet between the fourteenth and sixteenth centuries, this Saharan crossroads on the northern bend of the Niger River was one of the most vibrant intellectual capitals of the medieval era. Positioned where trans-Saharan camel caravans carrying Mediterranean salt, textiles, and paper met riverboats transporting West African gold and kola nuts, Timbuktu prospered under the Mali and Songhai empires. Wealthy merchants did not merely accumulate bullion; they invested heavily in books, turning rare manuscripts into the city's most prized status symbols."
+        },
+        {
+          "label": "B",
+          "text": "At the height of its golden age, Timbuktu hosted three great mosque-universities—Sankore, Djinguereber, and Sidi Yahya—attracting an estimated 25,000 students from across West and North Africa. Rather than being confined to a single imperial archive, scholarly collections were decentralised across hundreds of private family libraries. Copyists worked tirelessly in courtyard workshops, using reed pens and inks brewed from acacia gum and soot to reproduce treatises in Arabic as well as local languages such as Songhai and Fulfulde written in Arabic script, a tradition known as Ajami. Scholars studied not only theology and Islamic jurisprudence, but also astronomy, trigonometry, medicine, poetry, and commercial ethics."
+        },
+        {
+          "label": "C",
+          "text": "Timbuktu's era of unmatched prosperity ended abruptly in 1591, when a Moroccan expeditionary force armed with early firearms crossed the desert and defeated the Songhai army at the Battle of Tondibi. Prominent jurists and astronomers—including the celebrated scholar Ahmad Baba, who claimed to own 1,600 volumes—were exiled to Marrakesh, and many libraries were scattered. Over subsequent centuries, shifting trade routes toward Atlantic ports reduced Timbuktu's economic clout. Yet the manuscripts did not vanish. Succeeding generations of local families hid leather-bound folios inside mud-brick walls, buried them in metal trunks beneath courtyard sand, or carried them into desert camps to protect them from colonial collectors and regional conflicts."
+        },
+        {
+          "label": "D",
+          "text": "For much of the twentieth century, European historians persisted in portraying sub-Saharan Africa as an exclusively oral continent lacking written scholarly traditions. That misconception began to crumble after the establishment of the Ahmed Baba Institute in 1973 and, more dramatically, through the tireless fieldwork of librarian Abdel Kader Haidara in the 1980s and 1990s. Travelling by canoe and donkey cart to remote villages along the Niger bend, Haidara persuaded cautious custodians to register, conserve, and display their ancestral collections. Cataloguers soon realised that hundreds of thousands of manuscripts had survived—far more than earlier archaeologists had dared imagine."
+        },
+        {
+          "label": "E",
+          "text": "In 2012, this fragile heritage faced its gravest modern peril when armed extremists occupied northern Mali and targeted historic shrines and cultural archives. Recognising the danger, Haidara and a covert network of archivists, riverboat captains, and teenage couriers launched a daring nine-month rescue operation. Packing fragile folios into nearly 2,500 metal footlockers, they smuggled an estimated 350,000 manuscripts out of Timbuktu by donkey cart, covered pirogues, and battered trucks along checkpoints to the southern capital, Bamako. Though several thousand documents left at the Ahmed Baba Institute were burned before liberation, the vast majority of the city's textual memory escaped destruction."
+        },
+        {
+          "label": "F",
+          "text": "Survival in Bamako, however, created an unexpected conservation dilemma. Accustomed for centuries to the bone-dry air of the Sahara, the centuries-old paper and goat-leather bindings proved acutely vulnerable to southern Mali's humid monsoon seasons, which encourage mould and insect damage. In response, international conservation teams partnered with Malian archivists to construct climate-controlled storage boxes, train local bookbinders, and digitise over 200,000 manuscripts into open-access online repositories. Today, historians worldwide can read medieval Timbuktu's legal rulings on women's property rights, eclipse calculations, and peaceful dispute resolution—challenging outdated narratives about Africa's intellectual past."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p2-g1",
+          "rangeLabel": "Questions 14–18",
+          "instruction": "Reading Passage 2 has six paragraphs, A–F. Which paragraph contains the following information? Choose the correct letter, A–F, for each question.",
+          "type": "match",
+          "sharedOptions": ["A", "B", "C", "D", "E", "F"],
+          "questions": [
+            {
+              "number": 14,
+              "type": "match",
+              "prompt": "A description of the raw materials used by scribes to write and copy manuscripts.",
+              "answer": "B",
+              "explanation": "Paragraph B states that copyists used 'reed pens and inks brewed from acacia gum and soot' to reproduce treatises. (প্যারাগ্রাফ B-তে কালি ও কলমের উপকরণের কথা বলা হয়েছে।)"
+            },
+            {
+              "number": 15,
+              "type": "match",
+              "prompt": "An account of a secret, multi-month effort to evacuate manuscripts from an occupied city.",
+              "answer": "E",
+              "explanation": "Paragraph E describes the nine-month covert rescue operation in 2012 that smuggled 350,000 manuscripts out of Timbuktu to Bamako. (প্যারাগ্রাফ E-তে ২০১২ সালের গোপন উদ্ধার অভিযানের বিবরণ রয়েছে।)"
+            },
+            {
+              "number": 16,
+              "type": "match",
+              "prompt": "How a change in local climate threatened manuscripts after they were moved to safety.",
+              "answer": "F",
+              "explanation": "Paragraph F explains that manuscripts accustomed to dry Saharan air became vulnerable to Bamako's humid monsoon seasons, encouraging mould and insect damage. (প্যারাগ্রাফ F-তে বামাকোর আর্দ্র আবহাওয়ায় পান্ডুলিপির ক্ষতির ঝুঁকির কথা বলা হয়েছে।)"
+            },
+            {
+              "number": 17,
+              "type": "match",
+              "prompt": "The military event that ended Timbuktu's golden age and forced leading scholars into exile.",
+              "answer": "C",
+              "explanation": "Paragraph C details the 1591 Moroccan expedition that defeated the Songhai army at the Battle of Tondibi and exiled scholars such as Ahmad Baba. (প্যারাগ্রাফ C-তে ১৫৯১ সালের সামরিক পরাজয়ের কথা বলা হয়েছে।)"
+            },
+            {
+              "number": 18,
+              "type": "match",
+              "prompt": "Why books became highly valued possessions among wealthy merchants in medieval Timbuktu.",
+              "answer": "A",
+              "explanation": "Paragraph A explains how trans-Saharan trade brought wealth to Timbuktu and merchants invested heavily in books, making rare manuscripts 'the city's most prized status symbols.' (প্যারাগ্রাফ A-তে বণিকদের কাছে বইয়ের মর্যাদার কথা বলা হয়েছে।)"
+            }
+          ]
+        },
+        {
+          "id": "p2-g2",
+          "rangeLabel": "Questions 19–22",
+          "instruction": "Choose the correct letter, A, B, C or D.",
+          "type": "mcq",
+          "questions": [
+            {
+              "number": 19,
+              "type": "mcq",
+              "prompt": "How were Timbuktu's manuscript collections organised during its golden age?",
+              "options": [
+                "A. They were stored exclusively inside a single royal palace archive.",
+                "B. They were distributed across hundreds of private family libraries.",
+                "C. They were kept strictly inside the Sankore Mosque treasury.",
+                "D. They were shipped to North Africa immediately after copying."
+              ],
+              "answer": "B. They were distributed across hundreds of private family libraries.",
+              "explanation": "Paragraph B states that 'Rather than being confined to a single imperial archive, scholarly collections were decentralised across hundreds of private family libraries.' (পান্ডুলিপিগুলো শত শত পারিবারিক গ্রন্থাগারে ছড়িয়ে ছিল।)"
+            },
+            {
+              "number": 20,
+              "type": "mcq",
+              "prompt": "How did local families protect manuscripts in the centuries following 1591?",
+              "options": [
+                "A. By selling copies to Atlantic port merchants for safekeeping.",
+                "B. By sealing them inside mud-brick walls, buried trunks, or desert camps.",
+                "C. By transferring all folios to Marrakesh under Moroccan protection.",
+                "D. By printing new editions on European iron printing presses."
+              ],
+              "answer": "B. By sealing them inside mud-brick walls, buried trunks, or desert camps.",
+              "explanation": "Paragraph C explains that families 'hid leather-bound folios inside mud-brick walls, buried them in metal trunks beneath courtyard sand, or carried them into desert camps.' (পরিবারগুলো মাটির দেয়াল ও বালির নিচে ট্রাংকে লুকিয়ে রেখেছিল।)"
+            },
+            {
+              "number": 21,
+              "type": "mcq",
+              "prompt": "What longstanding assumption did Abdel Kader Haidara's fieldwork help overturn?",
+              "options": [
+                "A. That Timbuktu was located far from any major river trade route.",
+                "B. That sub-Saharan Africa possessed only oral traditions without written scholarship.",
+                "C. That Arabic script was never used to record West African languages.",
+                "D. That medieval Islamic scholars rejected astronomy and medicine."
+              ],
+              "answer": "B. That sub-Saharan Africa possessed only oral traditions without written scholarship.",
+              "explanation": "Paragraph D notes that European historians portrayed sub-Saharan Africa as 'an exclusively oral continent lacking written scholarly traditions', a misconception overturned by the Ahmed Baba Institute and Haidara's work. (সাব-সাহারান আফ্রিকায় লিখিত ঐতিহ্য ছিল না—এই ভুল ধারণা ভেঙে দেওয়া হয়।)"
+            },
+            {
+              "number": 22,
+              "type": "mcq",
+              "prompt": "What benefit has resulted from the international digitisation project in Bamako?",
+              "options": [
+                "A. All physical manuscripts have been permanently returned to European museums.",
+                "B. Researchers globally can freely inspect medieval legal and scientific texts online.",
+                "C. Local bookbinders are no longer needed to maintain physical folios.",
+                "D. The humidity problem in southern Mali has been eliminated."
+              ],
+              "answer": "B. Researchers globally can freely inspect medieval legal and scientific texts online.",
+              "explanation": "Paragraph F notes that over 200,000 manuscripts were digitised into open-access online repositories, allowing historians worldwide to read legal rulings, eclipse calculations, and dispute resolution texts. (অনলাইন আর্কাইভের মাধ্যমে বিশ্বজুড়ে গবেষকরা পান্ডুলিপি পড়তে পারছেন।)"
+            }
+          ]
+        },
+        {
+          "id": "p2-g3",
+          "rangeLabel": "Questions 23–26",
+          "instruction": "Complete the summary below. Choose ONE WORD AND/OR A NUMBER from the passage for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 23,
+              "type": "fill",
+              "prompt": "In Timbuktu, local languages written using Arabic script belonged to a literary tradition called ___.",
+              "answer": "Ajami",
+              "acceptedAnswers": ["Ajami", "ajami"],
+              "explanation": "Paragraph B: 'local languages such as Songhai and Fulfulde written in Arabic script, a tradition known as Ajami.' (সঠিক শব্দ: Ajami।)"
+            },
+            {
+              "number": 24,
+              "type": "fill",
+              "prompt": "The renowned jurist Ahmad Baba reported possessing ___ books before he was exiled to Marrakesh.",
+              "answer": "1,600",
+              "acceptedAnswers": ["1600", "1,600"],
+              "explanation": "Paragraph C: 'the celebrated scholar Ahmad Baba, who claimed to own 1,600 volumes'. (সঠিক উত্তর: 1,600।)"
+            },
+            {
+              "number": 25,
+              "type": "fill",
+              "prompt": "During the 2012 evacuation, rescuers packed manuscripts into roughly 2,500 metal ___ for transport.",
+              "answer": "footlockers",
+              "explanation": "Paragraph E: 'Packing fragile folios into nearly 2,500 metal footlockers, they smuggled an estimated 350,000 manuscripts out of Timbuktu.' (সঠিক শব্দ: footlockers।)"
+            },
+            {
+              "number": 26,
+              "type": "fill",
+              "prompt": "In Bamako's damp monsoon climate, the antique paper and leather bindings risked damage from insects and ___.",
+              "answer": "mould",
+              "acceptedAnswers": ["mould", "mold"],
+              "explanation": "Paragraph F: 'vulnerable to southern Mali's humid monsoon seasons, which encourage mould and insect damage.' (সঠিক শব্দ: mould।)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "title": "The Neuroscience of Habit Loops and Behavioural Change",
+      "subtitle": "You should spend about 20 minutes on Questions 27–40, which are based on Reading Passage 3 below.",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Roughly forty per cent of the actions people perform each day—from brewing morning coffee and fastening a seatbelt to checking a smartphone at a traffic light—are not the product of conscious deliberation. Instead, they are habits: automated behavioural sequences executed with minimal mental effort. From an evolutionary perspective, habit formation is an indispensable energy-saving adaptation. Because conscious reasoning in the prefrontal cortex consumes substantial metabolic resources and sustained attention, the brain continuously looks for recurring routines that can be delegated to deeper, faster neural circuits, freeing working memory for novel problems, strategic planning, and unexpected threats."
+        },
+        {
+          "label": "B",
+          "text": "Groundbreaking experiments conducted at the Massachusetts Institute of Technology in the late 1990s revealed how this delegation unfolds physically. Using microelectrodes to monitor rodents navigating T-shaped mazes in search of chocolate, neuroscientist Ann Graybiel and her colleagues observed a striking shift in electrical activity. On early trials, the animals' brains fired intensely throughout the maze as they sniffed corners and weighed directions. Once the route became familiar, however, activity in the decision-making cortex fell quiet; instead, a subcortical cluster called the basal ganglia fired sharp bursts only at the start and end of the sequence—a phenomenon researchers termed chunking."
+        },
+        {
+          "label": "C",
+          "text": "Behavioural scientists model this automated sequence as a three-part habit loop consisting of a cue, a routine, and a reward. A cue—such as a specific time of day, an emotional state like boredom, or the ping of a notification—signals the basal ganglia to launch a stored script. The routine is the physical or mental action itself, and the reward is the outcome that tells the brain whether the loop is worth encoding for future use. Crucially, dopamine—often mischaracterised simply as a pleasure chemical—plays its decisive role during learning: once a habit is well established, dopamine surges not when the reward arrives, but the instant the cue is detected, generating an urgent craving that drives the routine."
+        },
+        {
+          "label": "D",
+          "text": "This neurological architecture explains why breaking an entrenched habit through sheer willpower is notoriously fragile. Brain imaging confirms that neural pathways encoded in the basal ganglia are rarely erased completely; they merely go dormant when unused. Whenever a person experiences acute stress, sleep deprivation, or cognitive fatigue, the prefrontal cortex loses its regulatory grip, and control reverts automatically to older, well-worn habit circuits. That is why an exhausted commuter who resolved to cook healthy dinners may find themselves pulling into a fast-food drive-through before consciously registering the decision."
+        },
+        {
+          "label": "E",
+          "text": "Rather than attempting to extinguish a habit by brute self-denial, psychologists increasingly advocate habit substitution and environmental redesign. In habit substitution, individuals retain the original cue and deliver a comparable reward while deliberately swapping the middle routine—for instance, replacing an afternoon sugary snack triggered by office fatigue with a brisk five-minute walk, a brief conversation with a colleague, and herbal tea. Equally powerful is friction engineering: making unwanted routines slightly harder to initiate—such as keeping a phone in another room overnight or logging out of distracting websites—while placing cues for desired behaviours in plain sight, like leaving running shoes beside the front door."
+        },
+        {
+          "label": "F",
+          "text": "Popular self-help books frequently claim that forming a new habit takes precisely twenty-one days, a myth loosely derived from a 1960 plastic surgeon's casual observation about patients adjusting to their new appearance. Rigorous longitudinal research led by Phillippa Lally at University College London paints a far more variable picture. Tracking volunteers adopting daily health behaviours, Lally's team found that automaticity plateaued anywhere from eighteen to 254 days, with a median of sixty-six days depending on the task's complexity. Encouragingly, missing an occasional single day did not derail long-term habit formation—suggesting that sustainable behavioural change rests less on rigid perfection than on patient, cue-aligned repetition."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p3-g1",
+          "rangeLabel": "Questions 27–31",
+          "instruction": "Do the following statements agree with the claims of the writer in Reading Passage 3? Choose YES if the statement agrees with the claims of the writer, NO if the statement contradicts the claims of the writer, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+          "type": "ynng",
+          "questions": [
+            {
+              "number": 27,
+              "type": "ynng",
+              "prompt": "Delegating repeated actions to automatic neural circuits helps conserve mental resources for unfamiliar challenges.",
+              "answer": "YES",
+              "explanation": "Paragraph A states that habit formation is an energy-saving adaptation that delegates recurring routines to deeper circuits, 'freeing working memory for novel problems and unexpected threats.' (অভ্যাস গঠনের ফলে নতুন সমস্যার জন্য মানসিক শক্তি সাশ্রয় হয়।)"
+            },
+            {
+              "number": 28,
+              "type": "ynng",
+              "prompt": "Describing dopamine solely as a chemical of pleasure accurately captures its main role in established habits.",
+              "answer": "NO",
+              "explanation": "Paragraph C says dopamine is 'often mischaracterised simply as a pleasure chemical' and explains that in established habits it surges when the cue is detected, generating craving. (ডোপামিনকে শুধু আনন্দের রাসায়নিক বলা ভুল; এটি কিউ দেখেই আকাঙ্ক্ষা তৈরি করে।)"
+            },
+            {
+              "number": 29,
+              "type": "ynng",
+              "prompt": "Once a person stops performing a bad habit for several months, its neural pathway disappears permanently from the basal ganglia.",
+              "answer": "NO",
+              "explanation": "Paragraph D explicitly states that 'neural pathways encoded in the basal ganglia are rarely erased completely; they merely go dormant when unused.' (বেসাল গ্যাংলিয়ার স্নায়ুপথ পুরোপুরি মুছে যায় না, বরং সুপ্ত থাকে।)"
+            },
+            {
+              "number": 30,
+              "type": "ynng",
+              "prompt": "Physical exercise habits take significantly longer to automate than dietary habits for most adults.",
+              "answer": "NOT GIVEN",
+              "explanation": "Paragraph F notes that automaticity varies from 18 to 254 days depending on task complexity, but never specifically compares exercise habits against dietary habits. (ব্যায়াম ও খাদ্যাভ্যাসের সময়ের সরাসরি তুলনা প্যাসেজে নেই।)"
+            },
+            {
+              "number": 31,
+              "type": "ynng",
+              "prompt": "Skipping a single day occasionally does not ruin the overall process of building a new habit.",
+              "answer": "YES",
+              "explanation": "Paragraph F confirms that 'missing an occasional single day did not derail long-term habit formation'. (মাঝেমধ্যে একদিন বাদ পড়লে দীর্ঘমেয়াদী অভ্যাস গঠন নষ্ট হয় না।)"
+            }
+          ]
+        },
+        {
+          "id": "p3-g2",
+          "rangeLabel": "Questions 32–36",
+          "instruction": "Choose the correct letter, A, B, C or D.",
+          "type": "mcq",
+          "questions": [
+            {
+              "number": 32,
+              "type": "mcq",
+              "prompt": "What did Ann Graybiel's MIT maze experiments demonstrate once rodents learned the route?",
+              "options": [
+                "A. Their prefrontal cortex stayed intensely active throughout the entire maze.",
+                "B. Their basal ganglia fired mainly at the beginning and end of the routine.",
+                "C. They stopped responding to chocolate rewards after several days.",
+                "D. They forgot the route whenever the maze walls were painted."
+              ],
+              "answer": "B. Their basal ganglia fired mainly at the beginning and end of the routine.",
+              "explanation": "Paragraph B states that once the route became familiar, 'the basal ganglia fired sharp bursts only at the start and end of the sequence—a phenomenon researchers termed chunking.' (রুট মুখস্থ হলে বেসাল গ্যাংলিয়া কেবল শুরুতে ও শেষে সক্রিয় হতো।)"
+            },
+            {
+              "number": 33,
+              "type": "mcq",
+              "prompt": "According to Paragraph D, why do people often relapse into old habits when they are exhausted?",
+              "options": [
+                "A. Sleep deprivation prevents the basal ganglia from functioning.",
+                "B. Stress causes the prefrontal cortex to lose regulatory control over older circuits.",
+                "C. Exhausted individuals forget what their original cues look like.",
+                "D. Willpower increases dopamine production during evening commutes."
+              ],
+              "answer": "B. Stress causes the prefrontal cortex to lose regulatory control over older circuits.",
+              "explanation": "Paragraph D explains that under acute stress, sleep deprivation, or fatigue, 'the prefrontal cortex loses its regulatory grip, and control reverts automatically to older, well-worn habit circuits.' (ক্লান্তি ও চাপে প্রিফ্রন্টাল কর্টেক্স নিয়ন্ত্রণ হারায়।)"
+            },
+            {
+              "number": 34,
+              "type": "mcq",
+              "prompt": "What is the central principle of 'habit substitution' described in Paragraph E?",
+              "options": [
+                "A. Eliminating all environmental cues from a person's home and office.",
+                "B. Keeping the same cue and reward while replacing the middle behaviour.",
+                "C. Relying on strict self-denial until cravings vanish permanently.",
+                "D. Performing two unrelated habits simultaneously to save time."
+              ],
+              "answer": "B. Keeping the same cue and reward while replacing the middle behaviour.",
+              "explanation": "Paragraph E explains that in habit substitution, 'individuals retain the original cue and deliver a comparable reward while deliberately swapping the middle routine.' (কিউ ও রিওয়ার্ড ঠিক রেখে মাঝের কাজটি বদলানো হয়।)"
+            },
+            {
+              "number": 35,
+              "type": "mcq",
+              "prompt": "Why does the writer mention leaving running shoes beside the front door in Paragraph E?",
+              "options": [
+                "A. To illustrate how making desired cues visible supports friction engineering.",
+                "B. To argue that morning workouts are more effective than evening exercise.",
+                "C. To show why athletes rarely struggle with cognitive fatigue.",
+                "D. To criticise popular self-help books for giving trivial advice."
+              ],
+              "answer": "A. To illustrate how making desired cues visible supports friction engineering.",
+              "explanation": "Paragraph E gives leaving running shoes beside the front door as an example of friction engineering: 'placing cues for desired behaviours in plain sight'. (ভালো অভ্যাসের কিউ চোখের সামনে রাখার উদাহরণ হিসেবে জুতা রাখার কথা বলা হয়েছে।)"
+            },
+            {
+              "number": 36,
+              "type": "mcq",
+              "prompt": "What did Phillippa Lally's longitudinal study at University College London reveal about habit formation?",
+              "options": [
+                "A. Almost all volunteers automated new routines in exactly twenty-one days.",
+                "B. Complex tasks could never become automatic regardless of repetition.",
+                "C. The time needed for automaticity varied widely, with a median of sixty-six days.",
+                "D. Volunteers who missed a single day had to restart from the beginning."
+              ],
+              "answer": "C. The time needed for automaticity varied widely, with a median of sixty-six days.",
+              "explanation": "Paragraph F reports that automaticity plateaued 'anywhere from eighteen to 254 days, with a median of sixty-six days depending on the task's complexity.' (অভ্যাস স্থায়ী হতে ১৮ থেকে ২৫৪ দিন এবং গড়ে ৬৬ দিন লাগে।)"
+            }
+          ]
+        },
+        {
+          "id": "p3-g3",
+          "rangeLabel": "Questions 37–40",
+          "instruction": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 37,
+              "type": "fill",
+              "prompt": "Researchers use the term ___ to describe how the brain compresses a familiar sequence into a single unit.",
+              "answer": "chunking",
+              "explanation": "Paragraph B: 'a phenomenon researchers termed chunking.' (সঠিক শব্দ: chunking।)"
+            },
+            {
+              "number": 38,
+              "type": "fill",
+              "prompt": "Once a habit is established, detecting a cue triggers a dopamine surge that creates an urgent ___.",
+              "answer": "craving",
+              "explanation": "Paragraph C: 'dopamine surges not when the reward arrives, but the instant the cue is detected, generating an urgent craving that drives the routine.' (সঠিক শব্দ: craving।)"
+            },
+            {
+              "number": 39,
+              "type": "fill",
+              "prompt": "Adjusting one's surroundings to make bad habits harder to start is known as ___ engineering.",
+              "answer": "friction",
+              "explanation": "Paragraph E: 'Equally powerful is friction engineering: making unwanted routines slightly harder to initiate'. (সঠিক শব্দ: friction।)"
+            },
+            {
+              "number": 40,
+              "type": "fill",
+              "prompt": "The popular twenty-one-day myth originated from a 1960 plastic ___ commenting on patients' adjustment.",
+              "answer": "surgeon",
+              "acceptedAnswers": ["surgeon", "surgeon's"],
+              "explanation": "Paragraph F: 'a myth loosely derived from a 1960 plastic surgeon's casual observation about patients adjusting to their new appearance.' (সঠিক শব্দ: surgeon।)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,688 @@
+{
+  "testId": "test-16",
+  "title": "Academic Mock Test 16",
+  "durationMinutes": 32,
+  "parts": [
+    {
+      "part": 1,
+      "title": "Oakbridge Dental Clinic New Patient Appointment",
+      "context": "You will hear a British patient phoning a receptionist at Oakbridge Dental Clinic to register as a new patient and book his first check-up.",
+      "audioFile": "audio/ielts/test_16/part_1.mp3",
+      "transcript": [
+        {
+          "speaker": "Receptionist",
+          "voice": "gb-female",
+          "text": "Good morning, Oakbridge Dental Clinic, Sarah speaking. How can I help you today?"
+        },
+        {
+          "speaker": "Daniel",
+          "voice": "gb-male",
+          "text": "Hello Sarah. I've just moved to the neighbourhood and I'd like to register as a new patient and book a routine check-up."
+        },
+        {
+          "speaker": "Receptionist",
+          "voice": "gb-female",
+          "text": "Certainly. Could I take your full name and date of birth to start your file?"
+        },
+        {
+          "speaker": "Daniel",
+          "voice": "gb-male",
+          "text": "Yes, it's Daniel Hargreaves — that's spelled H-A-R-G-R-E-A-V-E-S. My date of birth is 19 April 1994."
+        },
+        {
+          "speaker": "Receptionist",
+          "voice": "gb-female",
+          "text": "Thank you, Daniel. And what is your current home address and postcode?"
+        },
+        {
+          "speaker": "Daniel",
+          "voice": "gb-male",
+          "text": "I live at 42 Hawthorne Crescent, Oakbridge, and the postcode is OB4 7LN."
+        },
+        {
+          "speaker": "Receptionist",
+          "voice": "gb-female",
+          "text": "Great. Do you have any medical allergies or specific dental concerns we should note for the dentist?"
+        },
+        {
+          "speaker": "Daniel",
+          "voice": "gb-male",
+          "text": "I'm allergic to penicillin, so please flag that. No toothache at the moment, though I've noticed some mild sensitivity on my lower left molar when drinking cold water."
+        },
+        {
+          "speaker": "Receptionist",
+          "voice": "gb-female",
+          "text": "I've added both notes. Our standard new-patient examination used to be 55 pounds, though this year it's 65 pounds, which includes digital X-rays and a gum assessment."
+        },
+        {
+          "speaker": "Daniel",
+          "voice": "gb-male",
+          "text": "That's fine. Could I book an early morning slot next week? Tuesday won't work for me, so Thursday morning would be ideal."
+        },
+        {
+          "speaker": "Receptionist",
+          "voice": "gb-female",
+          "text": "We have 9:15 a.m. next Thursday with Dr. Patel. Please arrive ten minutes early with photo ID, and note that patient parking is behind the pharmacy on Elm Street."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p1-g1",
+          "rangeLabel": "Questions 1–10",
+          "instruction": "Complete the patient registration form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 1,
+              "type": "fill",
+              "prompt": "Patient's surname: Daniel ___",
+              "answer": "Hargreaves",
+              "acceptedAnswers": ["Hargreaves", "hargreaves"],
+              "explanation": "Daniel spells his surname clearly: H-A-R-G-R-E-A-V-E-S. (ড্যানিয়েল তার পদবি বানান করে বলেন: Hargreaves।)"
+            },
+            {
+              "number": 2,
+              "type": "fill",
+              "prompt": "Date of birth: ___ April 1994",
+              "answer": "19",
+              "acceptedAnswers": ["19", "19th", "nineteenth"],
+              "explanation": "Daniel states his date of birth is '19 April 1994'. (তার জন্মতারিখ ১৯ এপ্রিল ১৯৯৪।)"
+            },
+            {
+              "number": 3,
+              "type": "fill",
+              "prompt": "Street address: 42 ___ Crescent",
+              "answer": "Hawthorne",
+              "acceptedAnswers": ["Hawthorne", "hawthorne"],
+              "explanation": "Daniel says he lives at '42 Hawthorne Crescent'. (তার ঠিকানা 42 Hawthorne Crescent।)"
+            },
+            {
+              "number": 4,
+              "type": "fill",
+              "prompt": "Known medical allergy: ___",
+              "answer": "penicillin",
+              "acceptedAnswers": ["penicillin", "Penicillin"],
+              "explanation": "Daniel asks the receptionist to flag that he is 'allergic to penicillin'. (তার পেনিসিলিনে অ্যালার্জি আছে।)"
+            },
+            {
+              "number": 5,
+              "type": "fill",
+              "prompt": "Current dental issue: mild ___ on lower left molar",
+              "answer": "sensitivity",
+              "acceptedAnswers": ["sensitivity"],
+              "explanation": "Daniel says he has no toothache, 'though I've noticed some mild sensitivity on my lower left molar'. (তার নিচের বাম মাড়ির দাঁতে হালকা সংবেদনশীলতা বা sensitivity আছে।)"
+            },
+            {
+              "number": 6,
+              "type": "fill",
+              "prompt": "New-patient examination fee: £___",
+              "answer": "65",
+              "acceptedAnswers": ["65", "£65"],
+              "explanation": "Sarah mentions £55 as the old fee, then clarifies 'this year it's 65 pounds'. (আগে ৫৫ পাউন্ড ছিল, এ বছর ফি ৬৫ পাউন্ড।)"
+            },
+            {
+              "number": 7,
+              "type": "fill",
+              "prompt": "Fee covers digital X-rays and a ___ assessment",
+              "answer": "gum",
+              "acceptedAnswers": ["gum"],
+              "explanation": "Sarah says the £65 fee 'includes digital X-rays and a gum assessment'. (ফি-এর মধ্যে ডিজিটাল এক্স-রে ও মাড়ি বা gum পরীক্ষা অন্তর্ভুক্ত।)"
+            },
+            {
+              "number": 8,
+              "type": "fill",
+              "prompt": "Booked appointment day: next ___",
+              "answer": "Thursday",
+              "acceptedAnswers": ["Thursday", "thursday"],
+              "explanation": "Tuesday is ruled out; Daniel requests Thursday and Sarah books him for 'next Thursday'. (মঙ্গলবার সম্ভব নয়, তাই বৃহস্পতিবার অ্যাপয়েন্টমেন্ট নেওয়া হয়েছে।)"
+            },
+            {
+              "number": 9,
+              "type": "fill",
+              "prompt": "Appointment time: ___ a.m.",
+              "answer": "9:15",
+              "acceptedAnswers": ["9:15", "9.15", "nine fifteen"],
+              "explanation": "Sarah confirms the slot is at '9:15 a.m. next Thursday with Dr. Patel'. (অ্যাপয়েন্টমেন্টের সময় সকাল ৯:১৫।)"
+            },
+            {
+              "number": 10,
+              "type": "fill",
+              "prompt": "Patient car park location: behind the ___ on Elm Street",
+              "answer": "pharmacy",
+              "acceptedAnswers": ["pharmacy"],
+              "explanation": "Sarah notes that 'patient parking is behind the pharmacy on Elm Street'. (পার্কিংটি এলম স্ট্রিটের ফার্মেসির পেছনে।)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "title": "Estuary Wetland Reserve Visitor Briefing",
+      "context": "You will hear an Australian park ranger giving a welcome briefing to visitors arriving at the Pelican Point Estuary Wetland Reserve.",
+      "audioFile": "audio/ielts/test_16/part_2.mp3",
+      "transcript": [
+        {
+          "speaker": "Ranger",
+          "voice": "au-female",
+          "text": "Welcome everyone to Pelican Point Estuary Wetland Reserve! Before you head onto the boardwalks, I'll share a few updates. Although our reserve was once drained for cattle grazing in the 1950s, the tidal sluices were reopened in 1998, restoring over four hundred hectares of saltmarsh."
+        },
+        {
+          "speaker": "Ranger",
+          "voice": "au-female",
+          "text": "Please note one trail closure today. The southern mudflat loop is shut not because of high tides or storm damage, but to protect a colony of nesting shorebirds that arrived two weeks early."
+        },
+        {
+          "speaker": "Ranger",
+          "voice": "au-female",
+          "text": "We lend complimentary binoculars at the desk, though we do ask visitors to keep voices low inside hides and never use camera flashes, as sudden bursts of light scatter feeding waders."
+        },
+        {
+          "speaker": "Ranger",
+          "voice": "au-female",
+          "text": "If you're joining our midday guided kayak paddle, meet at the timber jetty at 11:45. Beginners are welcome, and lifejackets are provided, though waterproof footwear is essential."
+        },
+        {
+          "speaker": "Ranger",
+          "voice": "au-female",
+          "text": "At the end of your visit, please drop borrowed trail maps into the recycling box beside the main exit gate rather than leaving them at the café or car park kiosk."
+        },
+        {
+          "speaker": "Ranger",
+          "voice": "au-female",
+          "text": "Now let's review five key zones on your reserve map. First, Heron Hide offers elevated viewing slots overlooking freshwater reedbeds where kingfishers hunt."
+        },
+        {
+          "speaker": "Ranger",
+          "voice": "au-female",
+          "text": "Second, Mangrove Walk winds through tangled aerial roots that shelter juvenile crab and mullet populations."
+        },
+        {
+          "speaker": "Ranger",
+          "voice": "au-female",
+          "text": "Third, the Tidal Tower provides a panoramic rooftop deck ideal for tracking migratory pelicans riding thermal currents."
+        },
+        {
+          "speaker": "Ranger",
+          "voice": "au-female",
+          "text": "Finally, the Saltmarsh Lab displays live salinity gauges and water-quality charts, while the Shellfish Cove lets families inspect fossilised oyster reefs along the low-tide shoreline."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p2-g1",
+          "rangeLabel": "Questions 11–15",
+          "instruction": "Choose the correct letter, A, B or C.",
+          "type": "mcq",
+          "questions": [
+            {
+              "number": 11,
+              "type": "mcq",
+              "prompt": "When was the saltmarsh at Pelican Point restored by reopening the tidal sluices?",
+              "options": [
+                "A. In the 1950s",
+                "B. In 1998",
+                "C. Two weeks ago"
+              ],
+              "answer": "B",
+              "acceptedAnswers": ["B", "1998"],
+              "explanation": "The 1950s was when the area was drained for cattle; the tidal sluices were reopened in 1998 to restore the saltmarsh. (১৯৯৮ সালে জোয়ারের স্লুইস গেট খুলে জলাভূমি পুনরুদ্ধার করা হয়।)"
+            },
+            {
+              "number": 12,
+              "type": "mcq",
+              "prompt": "Why is the southern mudflat loop closed to visitors today?",
+              "options": [
+                "A. Unusually high tides have flooded the boardwalk.",
+                "B. A recent storm damaged the wooden railings.",
+                "C. Nesting shorebirds arrived ahead of schedule."
+              ],
+              "answer": "C",
+              "acceptedAnswers": ["C"],
+              "explanation": "The ranger rules out high tides and storm damage, explaining it is shut 'to protect a colony of nesting shorebirds that arrived two weeks early.' (নির্ধারিত সময়ের আগে আসা বাসা বাঁধা পাখিদের সুরক্ষার জন্য পথটি বন্ধ।)"
+            },
+            {
+              "number": 13,
+              "type": "mcq",
+              "prompt": "What does the ranger ask photographers NOT to use inside the viewing hides?",
+              "options": [
+                "A. Camera flashes",
+                "B. Borrowed binoculars",
+                "C. Zoom lenses"
+              ],
+              "answer": "A",
+              "acceptedAnswers": ["A"],
+              "explanation": "The ranger warns visitors to 'never use camera flashes, as sudden bursts of light scatter feeding waders.' (হঠাৎ আলোয় পাখি ভয় পায় বলে ক্যামেরার ফ্ল্যাশ ব্যবহার নিষেধ।)"
+            },
+            {
+              "number": 14,
+              "type": "mcq",
+              "prompt": "What must visitors bring themselves for the midday guided kayak paddle?",
+              "options": [
+                "A. A lifejacket",
+                "B. Waterproof footwear",
+                "C. Prior kayaking certificates"
+              ],
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "Beginners are welcome and lifejackets are provided, 'though waterproof footwear is essential.' (লাইফজ্যাকেট দেওয়া হবে, তবে ওয়াটারপ্রুফ জুতো আনা আবশ্যক।)"
+            },
+            {
+              "number": 15,
+              "type": "mcq",
+              "prompt": "Where should visitors return borrowed trail maps when leaving?",
+              "options": [
+                "A. Inside the reserve café",
+                "B. At the car park kiosk",
+                "C. In the box beside the main exit gate"
+              ],
+              "answer": "C",
+              "acceptedAnswers": ["C"],
+              "explanation": "Visitors are asked to drop trail maps 'into the recycling box beside the main exit gate rather than leaving them at the café or car park kiosk.' (প্রধান প্রস্থান গেটের পাশের রিসাইক্লিং বক্সে ম্যাপ জমা দিতে হবে।)"
+            }
+          ]
+        },
+        {
+          "id": "p2-g2",
+          "rangeLabel": "Questions 16–20",
+          "instruction": "What main feature is associated with each zone of the reserve? Choose FIVE answers from the box and write the correct letter, A–G, next to Questions 16–20.",
+          "type": "match",
+          "sharedOptions": [
+            "A. Fossilised oyster reefs along the shore",
+            "B. Aerial roots sheltering young crabs and fish",
+            "C. Elevated views of kingfishers over reedbeds",
+            "D. A nocturnal bat-listening station",
+            "E. Live salinity and water-quality monitors",
+            "F. Rooftop views of migrating pelicans",
+            "G. An exhibition of historic fishing boats"
+          ],
+          "questions": [
+            {
+              "number": 16,
+              "type": "match",
+              "prompt": "Heron Hide",
+              "answer": "C",
+              "acceptedAnswers": ["C"],
+              "explanation": "Heron Hide offers elevated viewing slots overlooking freshwater reedbeds where kingfishers hunt. (Heron Hide থেকে রিডবেডে মাছরাঙা শিকার দেখা যায়।)"
+            },
+            {
+              "number": 17,
+              "type": "match",
+              "prompt": "Mangrove Walk",
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "Mangrove Walk winds through tangled aerial roots that shelter juvenile crab and mullet populations. (Mangrove Walk-এর শিকড় ছোট কাঁকড়া ও মাছের আশ্রয়স্থল।)"
+            },
+            {
+              "number": 18,
+              "type": "match",
+              "prompt": "Tidal Tower",
+              "answer": "F",
+              "acceptedAnswers": ["F"],
+              "explanation": "The Tidal Tower has a rooftop deck ideal for tracking migratory pelicans riding thermal currents. (Tidal Tower-এর ছাদ থেকে পরিযায়ী পেলিকান দেখা যায়।)"
+            },
+            {
+              "number": 19,
+              "type": "match",
+              "prompt": "Saltmarsh Lab",
+              "answer": "E",
+              "acceptedAnswers": ["E"],
+              "explanation": "The Saltmarsh Lab displays live salinity gauges and water-quality charts. (Saltmarsh Lab-এ লবণাক্ততা ও পানির মানের লাইভ ডেটা দেখানো হয়।)"
+            },
+            {
+              "number": 20,
+              "type": "match",
+              "prompt": "Shellfish Cove",
+              "answer": "A",
+              "acceptedAnswers": ["A"],
+              "explanation": "Shellfish Cove lets families inspect fossilised oyster reefs along the low-tide shoreline. (Shellfish Cove-এ জীবাশ্মীভূত ঝিনুকের প্রাচীর দেখা যায়।)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "title": "Circular Fashion Textile Recycling Research",
+      "context": "You will hear a British sustainable-design tutor discussing a dissertation on circular fashion and textile recycling with two postgraduate students, Sophie and Maya.",
+      "audioFile": "audio/ielts/test_16/part_3.mp3",
+      "transcript": [
+        {
+          "speaker": "Dr. Ellis",
+          "voice": "gb-male",
+          "text": "Morning, Sophie and Maya. How did your factory visits go for the circular fashion textile recycling project?"
+        },
+        {
+          "speaker": "Sophie",
+          "voice": "gb-female",
+          "text": "Eye-opening, Dr. Ellis. We assumed dye removal was the main bottleneck, yet engineers told us blended garments—especially cotton with elastane—actually jam automated sorting lines."
+        },
+        {
+          "speaker": "Maya",
+          "voice": "us-female",
+          "text": "I was worried about the chemical recycling trial. The solvent bath separated polyester cleanly and water use stayed low, yet the energy cost was higher than expected."
+        },
+        {
+          "speaker": "Dr. Ellis",
+          "voice": "gb-male",
+          "text": "Interesting contrast. When you cite the 2021 industry survey, make sure you point out that its figures came from voluntary brand self-reports rather than independent factory audits."
+        },
+        {
+          "speaker": "Sophie",
+          "voice": "gb-female",
+          "text": "Good point, we'll flag that limitation. Maya and I were also debating whether to include luxury leather goods in our case studies. I think sticking strictly to everyday knitwear and denim makes our comparison far tighter."
+        },
+        {
+          "speaker": "Maya",
+          "voice": "us-female",
+          "text": "I originally wanted leather in there, too, but after checking the lab testing schedule, I agree with Sophie—leather requires completely different chemical protocols."
+        },
+        {
+          "speaker": "Dr. Ellis",
+          "voice": "gb-male",
+          "text": "Sensible call. Now let's check the five sections of your draft report. Your Executive Summary is crisp and well-balanced, so leave it completely as it is."
+        },
+        {
+          "speaker": "Sophie",
+          "voice": "gb-female",
+          "text": "Great! What about the Fibre-Sorting Flowchart and the Consumer Survey chapter?"
+        },
+        {
+          "speaker": "Dr. Ellis",
+          "voice": "gb-male",
+          "text": "The Fibre-Sorting Flowchart needs clearer labels for infrared scanner stages. In the Consumer Survey chapter, cut the redundant demographic pie charts by half."
+        },
+        {
+          "speaker": "Maya",
+          "voice": "us-female",
+          "text": "And our Policy Section and Reference List?"
+        },
+        {
+          "speaker": "Dr. Ellis",
+          "voice": "gb-male",
+          "text": "In the Policy Section, add a brief comparison with France's garment-repair subsidy scheme. Finally, your Reference List must update two European Union directives to their 2025 versions."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p3-g1",
+          "rangeLabel": "Questions 21–25",
+          "instruction": "Choose the correct letter, A, B or C.",
+          "type": "mcq",
+          "questions": [
+            {
+              "number": 21,
+              "type": "mcq",
+              "prompt": "What surprised Sophie during the recycling factory visits?",
+              "options": [
+                "A. Removing dark dyes from cotton was impossible.",
+                "B. Blended fabrics containing elastane were the main obstacle to sorting.",
+                "C. Most factories still sorted donated garments entirely by hand."
+              ],
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "Sophie expected dye removal to be the main bottleneck, but engineers revealed 'blended garments—especially cotton mixed with tiny percentages of elastane—are what actually jam automated sorting lines.' (ইলাস্টেন মিশ্রিত কাপড়ই স্বয়ংক্রিয় বাছাইয়ের মূল বাধা দেখে সোফি অবাক হন।)"
+            },
+            {
+              "number": 22,
+              "type": "mcq",
+              "prompt": "What drawback did Maya notice in the chemical recycling trial?",
+              "options": [
+                "A. It consumed excessive amounts of fresh water.",
+                "B. It failed to separate polyester fibres cleanly.",
+                "C. It required more energy than anticipated."
+              ],
+              "answer": "C",
+              "acceptedAnswers": ["C"],
+              "explanation": "Maya states that polyester separated cleanly and water use stayed low, 'yet the energy cost was higher than expected.' (রাসায়নিক রিসাইক্লিংয়ে প্রত্যাশার চেয়ে বেশি শক্তি খরচ হয়েছিল।)"
+            },
+            {
+              "number": 23,
+              "type": "mcq",
+              "prompt": "Why does Dr. Ellis urge caution when citing the 2021 industry survey?",
+              "options": [
+                "A. Its data relied on voluntary reports from brands rather than independent audits.",
+                "B. It only surveyed luxury fashion houses in North America.",
+                "C. Its findings were contradicted by earlier government records."
+              ],
+              "answer": "A",
+              "acceptedAnswers": ["A"],
+              "explanation": "Dr. Ellis points out that 'its figures came from voluntary brand self-reports rather than independent factory audits.' (২০২১ সালের জরিপটি স্বাধীন অডিট নয়, বরং ব্র্যান্ডগুলোর স্বেচ্ছাপ্রদত্ত তথ্যের ওপর ভিত্তি করে তৈরি।)"
+            },
+            {
+              "number": 24,
+              "type": "mcq",
+              "prompt": "What do Sophie and Maya agree to do regarding luxury leather goods?",
+              "options": [
+                "A. Test them using the same solvent bath as polyester.",
+                "B. Exclude them from the current research report.",
+                "C. Move them into a short appendix at the end."
+              ],
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "Sophie suggests sticking to knitwear and denim, and Maya agrees to drop leather because it requires different chemical protocols. (ভিন্ন রাসায়নিক প্রক্রিয়ার কারণে তারা চামড়াজাত পণ্য বাদ দেওয়ার সিদ্ধান্ত নেয়।)"
+            },
+            {
+              "number": 25,
+              "type": "mcq",
+              "prompt": "How does Dr. Ellis react to the students' decision to narrow their fabric categories?",
+              "options": [
+                "A. He supports their choice.",
+                "B. He worries it will make the report too brief.",
+                "C. He advises them to consult the lab technician first."
+              ],
+              "answer": "A",
+              "acceptedAnswers": ["A"],
+              "explanation": "Dr. Ellis responds immediately with 'Sensible call,' showing his approval. (ড. এলিস এটিকে বিচক্ষণ সিদ্ধান্ত বলে সমর্থন করেন।)"
+            }
+          ]
+        },
+        {
+          "id": "p3-g2",
+          "rangeLabel": "Questions 26–30",
+          "instruction": "What revision does Dr. Ellis recommend for each section of the draft report? Choose FIVE answers from the box and write the correct letter, A–G, next to Questions 26–30.",
+          "type": "match",
+          "sharedOptions": [
+            "A. Add a comparison with France's repair subsidy",
+            "B. Keep the section unchanged",
+            "C. Reduce the demographic pie charts by half",
+            "D. Update two EU directives to 2025 versions",
+            "E. Clarify labels on the infrared scanner stages",
+            "F. Translate the mill engineer interviews",
+            "G. Rewrite the cost-benefit formula"
+          ],
+          "questions": [
+            {
+              "number": 26,
+              "type": "match",
+              "prompt": "Executive Summary",
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "Dr. Ellis says the Executive Summary is crisp and well-balanced, 'so leave it completely as it is.' (এক্সিকিউটিভ সামারি অপরিবর্তিত রাখতে বলা হয়েছে।)"
+            },
+            {
+              "number": 27,
+              "type": "match",
+              "prompt": "Fibre-Sorting Flowchart",
+              "answer": "E",
+              "acceptedAnswers": ["E"],
+              "explanation": "Dr. Ellis notes that 'the Fibre-Sorting Flowchart needs clearer labels for infrared scanner stages.' (ইনফ্রারেড স্ক্যানার ধাপগুলোর লেবেল আরও স্পষ্ট করতে হবে।)"
+            },
+            {
+              "number": 28,
+              "type": "match",
+              "prompt": "Consumer Survey chapter",
+              "answer": "C",
+              "acceptedAnswers": ["C"],
+              "explanation": "Dr. Ellis instructs them to 'cut the redundant demographic pie charts by half.' (অতিরিক্ত ডেমোগ্রাফিক পাই চার্ট অর্ধেক কমাতে বলা হয়েছে।)"
+            },
+            {
+              "number": 29,
+              "type": "match",
+              "prompt": "Policy Section",
+              "answer": "A",
+              "acceptedAnswers": ["A"],
+              "explanation": "Dr. Ellis tells them to 'add a brief comparison with France's garment-repair subsidy scheme.' (ফ্রান্সের পোশাক মেরামত ভর্তুকি প্রকল্পের সাথে তুলনা যোগ করতে হবে।)"
+            },
+            {
+              "number": 30,
+              "type": "match",
+              "prompt": "Reference List",
+              "answer": "D",
+              "acceptedAnswers": ["D"],
+              "explanation": "Dr. Ellis says the Reference List 'must update two European Union directives to their 2025 versions.' (দুটি ইইউ নির্দেশিকা ২০২৫ সংস্করণে হালনাগাদ করতে হবে।)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 4,
+      "title": "Lecture: The Mechanical Revolution of the Movable-Type Printing Press",
+      "context": "You will hear part of a university history of technology lecture on the engineering breakthroughs and social impact of Johannes Gutenberg's movable-type printing press.",
+      "audioFile": "audio/ielts/test_16/part_4.mp3",
+      "transcript": [
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "Good afternoon. Today we examine how Johannes Gutenberg's workshop in Mainz fused metallurgy, chemistry, and mechanics into Europe's movable-type printing press."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "Before 1450, European books were hand-copied onto costly animal parchment inside monasteries, so one Bible took over a year."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "While ceramic and metal movable type had already been pioneered centuries earlier in East Asia, Gutenberg—trained originally as a goldsmith—engineered a precision hand mould capable of casting thousands of identical metal letters."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "Equally crucial was his alloy. Blending lead, tin, and antimony created a metal that melted easily yet resisted shrinking while cooling."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "Water-based inks beaded off metal, so Gutenberg made a thick ink from linseed oil and soot that clung evenly to each letter."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "To transfer that ink uniformly onto rag paper, he adapted the heavy wooden screw press long used by Rhineland winegrowers to crush grapes, applying rapid, even downward pressure."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "The economic consequences were dramatic. Within fifty years, printing shops had spread to over two hundred European towns, slashing book prices by roughly eighty percent."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "Cheaper books accelerated literacy far beyond the clergy, encouraging printers to publish handbooks, maps, and medical manuals in everyday vernacular languages rather than solely in Latin."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "For early scientists, identical printed diagrams meant researchers across different countries could finally compare identical botanical drawings and astronomical tables without copyists introducing new errors."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "Ironically, Gutenberg himself lost control of his workshop after defaulting on a business loan, yet his integrated mechanical system laid the enduring blueprint for modern mass communication."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p4-g1",
+          "rangeLabel": "Questions 31–40",
+          "instruction": "Complete the lecture notes below. Write ONE WORD ONLY for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 31,
+              "type": "fill",
+              "prompt": "Prior to 1450, European manuscripts were hand-copied onto expensive animal ___.",
+              "answer": "parchment",
+              "acceptedAnswers": ["parchment"],
+              "explanation": "The professor states books were copied 'onto costly animal parchment inside monastic scriptoria'. (সঠিক শব্দ: parchment।)"
+            },
+            {
+              "number": 32,
+              "type": "fill",
+              "prompt": "Gutenberg drew on his early training as a ___ to design a precision hand mould.",
+              "answer": "goldsmith",
+              "acceptedAnswers": ["goldsmith"],
+              "explanation": "The professor notes Gutenberg was 'trained originally as a goldsmith'. (সঠিক শব্দ: goldsmith।)"
+            },
+            {
+              "number": 33,
+              "type": "fill",
+              "prompt": "His durable type alloy combined lead, tin, and ___ so letters would not shrink while cooling.",
+              "answer": "antimony",
+              "acceptedAnswers": ["antimony"],
+              "explanation": "The professor explains Gutenberg blended 'lead, tin, and antimony'. (সঠিক শব্দ: antimony।)"
+            },
+            {
+              "number": 34,
+              "type": "fill",
+              "prompt": "Because water-based ink ran off metal type, Gutenberg developed a thick ink made from soot and ___ oil.",
+              "answer": "linseed",
+              "acceptedAnswers": ["linseed"],
+              "explanation": "The professor says he formulated an oil-based ink 'using linseed oil and soot'. (সঠিক শব্দ: linseed।)"
+            },
+            {
+              "number": 35,
+              "type": "fill",
+              "prompt": "To press inked letters onto rag paper, he modified the wooden screw press used by local ___.",
+              "answer": "winegrowers",
+              "acceptedAnswers": ["winegrowers"],
+              "explanation": "The professor notes he adapted the screw press 'long used by Rhineland winegrowers to crush grapes'. (সঠিক শব্দ: winegrowers।)"
+            },
+            {
+              "number": 36,
+              "type": "fill",
+              "prompt": "Within five decades, printing presses operated in more than two hundred European ___.",
+              "answer": "towns",
+              "acceptedAnswers": ["towns"],
+              "explanation": "The professor says 'printing shops had spread to over two hundred European towns'. (সঠিক শব্দ: towns।)"
+            },
+            {
+              "number": 37,
+              "type": "fill",
+              "prompt": "Lower production costs expanded ___ beyond religious institutions.",
+              "answer": "literacy",
+              "acceptedAnswers": ["literacy"],
+              "explanation": "The professor explains 'Cheaper books accelerated literacy far beyond the clergy'. (সঠিক শব্দ: literacy।)"
+            },
+            {
+              "number": 38,
+              "type": "fill",
+              "prompt": "Printers increasingly issued manuals and maps in everyday ___ languages instead of only Latin.",
+              "answer": "vernacular",
+              "acceptedAnswers": ["vernacular"],
+              "explanation": "The professor mentions publishing 'in everyday vernacular languages rather than solely in Latin'. (সঠিক শব্দ: vernacular।)"
+            },
+            {
+              "number": 39,
+              "type": "fill",
+              "prompt": "Uniformly printed ___ allowed scholars across Europe to examine identical botanical and astronomical data.",
+              "answer": "diagrams",
+              "acceptedAnswers": ["diagrams"],
+              "explanation": "The professor states 'identical printed diagrams meant researchers across different countries could finally compare identical botanical drawings and astronomical tables'. (সঠিক শব্দ: diagrams।)"
+            },
+            {
+              "number": 40,
+              "type": "fill",
+              "prompt": "Despite inventing the press, Gutenberg eventually lost his workshop after failing to repay a ___.",
+              "answer": "loan",
+              "acceptedAnswers": ["loan"],
+              "explanation": "The professor concludes Gutenberg lost control of his workshop 'after defaulting on a business loan'. (সঠিক শব্দ: loan।)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

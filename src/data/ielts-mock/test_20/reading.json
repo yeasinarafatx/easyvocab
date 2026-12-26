@@ -1,0 +1,506 @@
+{
+  "testId": "test-20",
+  "title": "Academic Mock Test 20",
+  "durationMinutes": 60,
+  "passages": [
+    {
+      "part": 1,
+      "title": "Carbon-Capture Concrete: Turning Emissions into Building Stone",
+      "subtitle": "You should spend about 20 minutes on Questions 1–13, which are based on Reading Passage 1 below.",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Concrete is the second most widely consumed substance on Earth after water, forming the structural foundations of modern bridges, hospitals, highways, and apartment towers. Yet its primary binding ingredient, ordinary Portland cement, carries an enormous environmental cost. Manufacturing cement accounts for roughly eight percent of global carbon dioxide emissions—more than the entire commercial aviation industry combined. About half of those emissions come from burning coal or natural gas to heat industrial rotary kilns above 1,400 degrees Celsius, while the remaining share arises from a chemical reaction called calcination, in which heated limestone decomposes and releases trapped carbon dioxide directly into the atmosphere."
+        },
+        {
+          "label": "B",
+          "text": "Faced with urgent climate targets, materials scientists and construction startups have begun reimagining concrete not as an unavoidable polluter, but as a permanent geological vault for greenhouse gases. The core principle behind carbon-capture concrete is mineralization. When purified carbon dioxide collected from industrial smokestacks is injected into wet concrete during mixing, it reacts rapidly with calcium ions dissolved in the cement paste. Within seconds, the gas converts into microscopic crystals of calcium carbonate—essentially synthetic limestone—locking the carbon away inside the hardened slab for centuries."
+        },
+        {
+          "label": "C",
+          "text": "Crucially, this chemical transformation does more than merely store waste gas. The newly formed mineral crystals reinforce the internal microstructure of the concrete, boosting its compressive strength by up to ten percent. Because the resulting mixture is stronger than conventional concrete, ready-mix producers can reduce the proportion of carbon-intensive Portland cement in each batch by roughly five percent without compromising structural safety. Even if a carbon-cured building is demolished decades later and crushed into gravel, the mineralised carbon remains chemically bound rather than escaping back into the air."
+        },
+        {
+          "label": "D",
+          "text": "A second, more radical pathway targets the curing phase of precast building blocks, paving stones, and railway sleepers. Instead of relying on steam chambers, manufacturers place freshly moulded blocks inside sealed curing vessels flooded with concentrated carbon dioxide gas. Over twenty-four hours, the gas diffuses through the porous matrix and reacts with alternative magnesium- or slag-based binders derived from steelmaking waste. Some pilot facilities in Canada and northern Europe report that such precast pavers actually absorb more carbon dioxide during curing than was emitted during their fabrication, making them genuinely carbon-negative components."
+        },
+        {
+          "label": "E",
+          "text": "Despite encouraging laboratory data and high-profile commercial trials—including airport taxiways in Atlanta and data-centre foundations across North America—widespread adoption still confronts stubborn practical barriers. Capturing, purifying, and liquefying industrial exhaust gas requires specialised pipelines or tanker deliveries, which raises upfront costs for small concrete plants located far from heavy refineries. In addition, municipal building codes in many countries remain prescriptive: rather than testing whether a new slab meets load-bearing standards, regulations often mandate fixed minimum percentages of traditional Portland cement, slowing approval for low-carbon recipes."
+        },
+        {
+          "label": "F",
+          "text": "Engineers also caution against viewing carbon-mineralised concrete as a standalone cure for global construction emissions. Injecting carbon dioxide into standard ready-mix trucks currently offsets only a modest fraction of cement's total carbon footprint. Achieving deep, lasting decarbonisation will require combining carbon mineralisation with supplementary cementitious materials such as calcined clay, electric kiln heating powered by renewable grids, recycled construction aggregates, and smarter architectural designs that use less concrete overall. Nevertheless, by turning a notorious climate liability into durable artificial stone, carbon-capture concrete demonstrates how industrial chemistry can reshape the physical fabric of future cities."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p1-g1",
+          "rangeLabel": "Questions 1–6",
+          "instruction": "Do the following statements agree with the information given in Reading Passage 1? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+          "type": "tfng",
+          "questions": [
+            {
+              "number": 1,
+              "type": "tfng",
+              "prompt": "Global cement production generates a larger share of carbon dioxide emissions than commercial aviation.",
+              "answer": "TRUE",
+              "explanation": "Paragraph A states that manufacturing cement accounts for roughly eight percent of global CO2 emissions—'more than the entire commercial aviation industry combined.' (প্যারাগ্রাফ A অনুযায়ী, সিমেন্ট উৎপাদন পুরো বাণিজ্যিক বিমান চলাচল খাতের চেয়েও বেশি কার্বন ডাই-অক্সাইড নিঃসরণ করে।)"
+            },
+            {
+              "number": 2,
+              "type": "tfng",
+              "prompt": "All carbon dioxide emissions from cement factories are caused by burning fossil fuels to heat kilns.",
+              "answer": "FALSE",
+              "explanation": "Paragraph A explains that only about half of the emissions come from burning fossil fuels, while the remaining share arises from the chemical reaction called calcination. (শুধু অর্ধেক জীবাশ্ম জ্বালানি থেকে আসে; বাকি অর্ধেক ক্যালসিনেশন নামক রাসায়নিক বিক্রিয়া থেকে তৈরি হয়।)"
+            },
+            {
+              "number": 3,
+              "type": "tfng",
+              "prompt": "Carbon stored inside carbon-capture concrete is released back into the atmosphere when a building is demolished.",
+              "answer": "FALSE",
+              "explanation": "Paragraph C states that even if a carbon-cured building is demolished and crushed into gravel, 'the mineralised carbon remains chemically bound rather than escaping back into the air.' (ভবন ভেঙে গুঁড়ো করা হলেও খনিজকৃত কার্বন বাতাসে ফিরে যায় না, রাসায়নিকভাবে আবদ্ধ থাকে।)"
+            },
+            {
+              "number": 4,
+              "type": "tfng",
+              "prompt": "Canada currently produces more carbon-negative precast paving stones than any European country.",
+              "answer": "NOT GIVEN",
+              "explanation": "Paragraph D mentions pilot facilities in both Canada and northern Europe, but never compares their production volumes. (কানাডা ইউরোপের চেয়ে বেশি পেভিং স্টোন উৎপাদন করে কিনা তা প্যাসেজে বলা হয়নি।)"
+            },
+            {
+              "number": 5,
+              "type": "tfng",
+              "prompt": "Small concrete plants situated far from refineries face higher initial expenses when obtaining purified carbon dioxide.",
+              "answer": "TRUE",
+              "explanation": "Paragraph E notes that capturing, purifying, and liquefying exhaust gas requires pipelines or tanker deliveries, 'which raises upfront costs for small concrete plants located far from heavy refineries.' (রিফাইনারি থেকে দূরের ছোট কারখানাগুলোর প্রাথমিক খরচ বেড়ে যায়।)"
+            },
+            {
+              "number": 6,
+              "type": "tfng",
+              "prompt": "Most national governments have already replaced prescriptive cement rules with performance-based building codes.",
+              "answer": "NOT GIVEN",
+              "explanation": "Paragraph E says municipal building codes in many countries remain prescriptive, but gives no information on whether most national governments have already replaced them. (অধিকাংশ জাতীয় সরকার নিয়ম পরিবর্তন করেছে কিনা তা প্যাসেজে উল্লেখ নেই।)"
+            }
+          ]
+        },
+        {
+          "id": "p1-g2",
+          "rangeLabel": "Questions 7–13",
+          "instruction": "Complete the notes below. Choose ONE WORD ONLY from the passage for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 7,
+              "type": "fill",
+              "prompt": "During cement manufacture, heating limestone triggers a chemical process known as ___, releasing carbon dioxide.",
+              "answer": "calcination",
+              "explanation": "Paragraph A: 'arises from a chemical reaction called calcination, in which heated limestone releases trapped carbon dioxide'. (সঠিক শব্দ: calcination।)"
+            },
+            {
+              "number": 8,
+              "type": "fill",
+              "prompt": "Injected carbon dioxide reacts with dissolved ___ ions inside wet cement paste to form synthetic limestone crystals.",
+              "answer": "calcium",
+              "explanation": "Paragraph B: 'it reacts rapidly with calcium ions dissolved in the cement paste.' (সঠিক শব্দ: calcium।)"
+            },
+            {
+              "number": 9,
+              "type": "fill",
+              "prompt": "Because mineral crystals increase concrete's compressive ___, producers can safely cut Portland cement content by about five percent.",
+              "answer": "strength",
+              "explanation": "Paragraph C: 'boosting its compressive strength by up to ten percent.' (সঠিক শব্দ: strength।)"
+            },
+            {
+              "number": 10,
+              "type": "fill",
+              "prompt": "Precast blocks can be cured in sealed chambers using alternative binders made from magnesium or steelmaking ___.",
+              "answer": "waste",
+              "explanation": "Paragraph D: 'reacts with alternative magnesium- or slag-based binders derived from steelmaking waste.' (সঠিক শব্দ: waste।)"
+            },
+            {
+              "number": 11,
+              "type": "fill",
+              "prompt": "Commercial demonstrations of carbon-capture concrete include data-centre foundations and airport ___ in Atlanta.",
+              "answer": "taxiways",
+              "explanation": "Paragraph E: 'including airport taxiways in Atlanta and data-centre foundations across North America'. (সঠিক শব্দ: taxiways।)"
+            },
+            {
+              "number": 12,
+              "type": "fill",
+              "prompt": "Delivering liquefied exhaust gas to remote plants requires tanker transport or specialised ___.",
+              "answer": "pipelines",
+              "explanation": "Paragraph E: 'requires specialised pipelines or tanker deliveries'. (সঠিক শব্দ: pipelines।)"
+            },
+            {
+              "number": 13,
+              "type": "fill",
+              "prompt": "Engineers recommend pairing carbon mineralisation with electric kilns and supplementary materials like calcined ___.",
+              "answer": "clay",
+              "explanation": "Paragraph F: 'combining carbon mineralisation with supplementary materials such as calcined clay'. (সঠিক শব্দ: clay।)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "title": "From Caesar Ciphers to Quantum Keys: The History of Cryptography",
+      "subtitle": "You should spend about 20 minutes on Questions 14–26, which are based on Reading Passage 2 below.",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "For more than two millennia, states, merchants, and generals have relied on cryptography—the art of concealing written messages—to protect sensitive plans from prying eyes. One of the earliest documented methods was the Caesar cipher, used by Roman commander Julius Caesar in the first century BCE. By shifting every letter of the alphabet forward by a fixed number of positions—typically three—an ordinary military dispatch became unintelligible to illiterate interceptors. Yet because the system offered only twenty-five possible shifts, any determined rival could crack it through simple trial and error."
+        },
+        {
+          "label": "B",
+          "text": "For centuries, monoalphabetic substitution ciphers, in which each plaintext letter was replaced by a consistent symbol or alternate letter, seemed virtually impenetrable. That illusion ended in ninth-century Baghdad, when the polymath Al-Kindi authored a groundbreaking treatise on deciphering encrypted messages. Al-Kindi realised that every human language exhibits a characteristic statistical fingerprint: in Arabic or English, certain letters such as E, T, and A recur far more often than Z or Q. By counting symbol frequencies in a sufficiently long ciphertext and matching them against known linguistic averages, a cryptanalyst could systematically unravel any simple substitution code—a technique still known as frequency analysis."
+        },
+        {
+          "label": "C",
+          "text": "Renaissance cryptographers responded with polyalphabetic ciphers, most famously the Vigenère cipher, which employed a repeating keyword to alter the substitution alphabet from one letter to the next. This flattened out frequency patterns and earned the cipher a reputation as 'le chiffre indéchiffrable' for nearly three hundred years. During the twentieth century, mechanisation accelerated the arms race between code-makers and code-breakers. In the Second World War, Germany's Enigma machine routed electrical signals through rotating wired wheels and a plugboard, generating trillions of possible daily configurations. Nevertheless, Polish mathematicians and British analysts at Bletchley Park—including Alan Turing—exploited subtle mechanical flaws and predictable military greetings to construct electromechanical decryption machines called Bombes, shortening the conflict by an estimated two years."
+        },
+        {
+          "label": "D",
+          "text": "All classical ciphers shared a fundamental logistical weakness known as the key-distribution problem: before two parties could communicate privately, they first had to meet physically or dispatch a trusted courier to share a secret key. As global banking and computer networks expanded in the 1970s, shipping paper codebooks became impossible. The breakthrough arrived with public-key, or asymmetric, cryptography, pioneered independently by Whitfield Diffie, Martin Hellman, and later the creators of the RSA algorithm. Instead of one shared secret, each user generates a mathematically linked pair of keys: a public key broadcast openly to encrypt incoming messages, and a private key kept strictly confidential to decrypt them."
+        },
+        {
+          "label": "E",
+          "text": "Modern internet commerce, online banking, and encrypted messaging depend heavily on this mathematical asymmetry. RSA security rests on a simple numerical disparity: multiplying two enormous prime numbers together takes a laptop milliseconds, whereas factoring the resulting 600-digit product back into its original primes would require conventional supercomputers billions of years. However, the looming emergence of large-scale quantum computers threatens to overturn that assumption. In 1994, mathematician Peter Shor proved that a sufficiently powerful quantum processor could factor large integers exponentially faster than classical machines, potentially rendering today's public-key infrastructure obsolete."
+        },
+        {
+          "label": "F",
+          "text": "To prepare for a post-quantum era, cryptographers are pursuing two complementary defences. The first is quantum key distribution (QKD), which encodes cryptographic keys onto individual photons travelling through fibre-optic cables or satellite links. Under the laws of quantum mechanics, any eavesdropper attempting to measure a photon inevitably disturbs its quantum state, instantly alerting legitimate users to the intrusion. Because QKD requires costly optical hardware, international standards bodies are simultaneously deploying post-quantum mathematical algorithms—such as lattice-based cryptography—designed to run on existing silicon chips while remaining resistant to both classical and quantum attacks."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p2-g1",
+          "rangeLabel": "Questions 14–18",
+          "instruction": "Reading Passage 2 has six paragraphs, A–F. Which paragraph contains the following information? Choose the correct letter, A–F, for each question.",
+          "type": "match",
+          "sharedOptions": ["A", "B", "C", "D", "E", "F"],
+          "questions": [
+            {
+              "number": 14,
+              "type": "match",
+              "prompt": "A method of breaking codes by comparing how often specific symbols appear in a message.",
+              "answer": "B",
+              "explanation": "Paragraph B describes Al-Kindi's frequency analysis, matching symbol counts in a ciphertext against known letter frequencies in a language. (প্যারাগ্রাফ B-তে আল-কিন্দির ফ্রিকোয়েন্সি অ্যানালিসিস পদ্ধতির বিবরণ রয়েছে।)"
+            },
+            {
+              "number": 15,
+              "type": "match",
+              "prompt": "An explanation of why future quantum machines could undermine current online encryption.",
+              "answer": "E",
+              "explanation": "Paragraph E explains Peter Shor's 1994 proof that a large-scale quantum computer could factor huge integers exponentially faster, threatening RSA public-key encryption. (প্যারাগ্রাফ E-তে কোয়ান্টাম কম্পিউটার কীভাবে বর্তমান এনক্রিপশন ভাঙতে পারে তা ব্যাখ্যা করা হয়েছে।)"
+            },
+            {
+              "number": 16,
+              "type": "match",
+              "prompt": "The practical difficulty of exchanging secret keys before digital networks could scale globally.",
+              "answer": "D",
+              "explanation": "Paragraph D outlines the key-distribution problem, where parties previously had to meet physically or send couriers, which became impossible for 1970s global networks. (প্যারাগ্রাফ D-তে গোপন কী বিনিময়ের লজিস্টিক সমস্যাটি আলোচিত হয়েছে।)"
+            },
+            {
+              "number": 17,
+              "type": "match",
+              "prompt": "A defence mechanism that reveals the presence of an interceptor through physical laws.",
+              "answer": "F",
+              "explanation": "Paragraph F explains that in quantum key distribution (QKD), measuring a photon disturbs its quantum state, instantly alerting users to an eavesdropper. (প্যারাগ্রাফ F-তে QKD কীভাবে আড়িপাতা শনাক্ত করে তা বলা হয়েছে।)"
+            },
+            {
+              "number": 18,
+              "type": "match",
+              "prompt": "Details of how wartime analysts took advantage of routine message openings to break a mechanical cipher.",
+              "answer": "C",
+              "explanation": "Paragraph C notes that Polish mathematicians and Bletchley Park analysts exploited mechanical flaws and 'predictable military greetings' to break Enigma. (প্যারাগ্রাফ C-তে অনুমেয় সামরিক অভিবাদন কাজে লাগিয়ে এনিগমা ভাঙার কথা বলা হয়েছে।)"
+            }
+          ]
+        },
+        {
+          "id": "p2-g2",
+          "rangeLabel": "Questions 19–22",
+          "instruction": "Choose the correct letter, A, B, C or D.",
+          "type": "mcq",
+          "questions": [
+            {
+              "number": 19,
+              "type": "mcq",
+              "prompt": "Why was Julius Caesar's alphabet-shift cipher relatively easy for a determined opponent to break?",
+              "options": [
+                "A. It required Roman generals to reuse the same parchment tablets.",
+                "B. It only allowed a very small number of possible letter shifts.",
+                "C. It left military place names unencrypted for speed.",
+                "D. It could only be applied to short numerical messages."
+              ],
+              "answer": "B. It only allowed a very small number of possible letter shifts.",
+              "explanation": "Paragraph A states that because the Caesar cipher 'offered only twenty-five possible shifts, any determined rival could crack it through simple trial and error.' (মাত্র ২৫টি সম্ভাব্য শিফট থাকায় চেষ্টা করেই এটি সহজে ভাঙা যেত।)"
+            },
+            {
+              "number": 20,
+              "type": "mcq",
+              "prompt": "How did the Vigenère cipher resist frequency analysis for nearly three centuries?",
+              "options": [
+                "A. By replacing written letters with random mathematical equations.",
+                "B. By using a repeating keyword that changed the substitution alphabet across the text.",
+                "C. By transmitting messages through rotating electrical wheels.",
+                "D. By removing the most common vowels before encryption."
+              ],
+              "answer": "B. By using a repeating keyword that changed the substitution alphabet across the text.",
+              "explanation": "Paragraph C explains that the Vigenère cipher 'employed a repeating keyword to alter the substitution alphabet from one letter to the next', flattening frequency patterns. (পুনরাবৃত্ত কীওয়ার্ড ব্যবহার করে প্রতিটি অক্ষরের জন্য বর্ণমালা বদলে দেওয়ায় এটি ফ্রিকোয়েন্সি অ্যানালিসিস প্রতিরোধ করত।)"
+            },
+            {
+              "number": 21,
+              "type": "mcq",
+              "prompt": "In asymmetric (public-key) cryptography, what is the role of the public key?",
+              "options": [
+                "A. To decrypt confidential messages received from banks.",
+                "B. To verify the physical identity of a courier delivering codebooks.",
+                "C. To allow anyone to encrypt messages intended for the key's owner.",
+                "D. To detect whether a photon has been measured during transmission."
+              ],
+              "answer": "C. To allow anyone to encrypt messages intended for the key's owner.",
+              "explanation": "Paragraph D states that each user generates 'a public key broadcast openly to encrypt incoming messages, and a private key kept strictly confidential to decrypt them.' (পাবলিক কী সবার জন্য উন্মুক্ত থাকে যাতে অন্যরা বার্তা এনক্রিপ্ট করে পাঠাতে পারে।)"
+            },
+            {
+              "number": 22,
+              "type": "mcq",
+              "prompt": "Why are standards bodies developing lattice-based algorithms alongside quantum key distribution?",
+              "options": [
+                "A. Because quantum key distribution cannot detect eavesdroppers over satellite links.",
+                "B. Because lattice-based algorithms can run on existing computer hardware without expensive optical equipment.",
+                "C. Because Peter Shor proved that quantum key distribution is vulnerable to supercomputers.",
+                "D. Because lattice-based systems are the only ciphers permitted in European banking."
+              ],
+              "answer": "B. Because lattice-based algorithms can run on existing computer hardware without expensive optical equipment.",
+              "explanation": "Paragraph F explains that 'Because QKD requires costly optical hardware,' standards bodies are deploying post-quantum algorithms like lattice-based cryptography 'designed to run on existing silicon chips'. (QKD-র জন্য ব্যয়বহুল অপটিক্যাল হার্ডওয়্যার লাগে, তাই বর্তমান চিপে চালানোর উপযোগী ল্যাটিস-ভিত্তিক অ্যালগরিদম তৈরি হচ্ছে।)"
+            }
+          ]
+        },
+        {
+          "id": "p2-g3",
+          "rangeLabel": "Questions 23–26",
+          "instruction": "Complete the summary below. Choose ONE WORD AND/OR A NUMBER from the passage for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 23,
+              "type": "fill",
+              "prompt": "In ninth-century ___, the scholar Al-Kindi introduced frequency analysis to crack monoalphabetic substitution ciphers.",
+              "answer": "Baghdad",
+              "explanation": "Paragraph B: 'ended in ninth-century Baghdad, when the polymath Al-Kindi authored a groundbreaking treatise'. (সঠিক শব্দ: Baghdad।)"
+            },
+            {
+              "number": 24,
+              "type": "fill",
+              "prompt": "Code-breakers at Bletchley Park built electromechanical decryption devices known as ___ to decipher Enigma traffic.",
+              "answer": "Bombes",
+              "explanation": "Paragraph C: 'construct electromechanical decryption machines called Bombes'. (সঠিক শব্দ: Bombes।)"
+            },
+            {
+              "number": 25,
+              "type": "fill",
+              "prompt": "The security of RSA encryption relies on the difficulty of factoring a 600-digit product back into its original ___ numbers.",
+              "answer": "prime",
+              "explanation": "Paragraph E: 'multiplying two enormous prime numbers together... factoring the resulting 600-digit product back into its original primes'. (সঠিক শব্দ: prime।)"
+            },
+            {
+              "number": 26,
+              "type": "fill",
+              "prompt": "Quantum key distribution encodes secret keys onto single ___ transmitted via optical fibres or satellites.",
+              "answer": "photons",
+              "explanation": "Paragraph F: 'encodes cryptographic keys onto individual photons travelling through fibre-optic cables or satellite links.' (সঠিক শব্দ: photons।)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "title": "Cellular Senescence and the Science of Human Longevity",
+      "subtitle": "You should spend about 20 minutes on Questions 27–40, which are based on Reading Passage 3 below.",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Over the past century, clean sanitation, childhood vaccines, and modern antibiotics have roughly doubled average human life expectancy across much of the world. Yet extending total lifespan has revealed a stubborn biomedical paradox: people are living far longer than previous generations, but the final decade of life is increasingly shadowed by overlapping chronic illnesses such as osteoarthritis, cardiovascular disease, and neurodegeneration. Rather than treating each age-related condition in isolation once debilitating symptoms appear, a rapidly growing discipline called geroscience seeks to target the underlying biological mechanisms of ageing itself, aiming to expand 'healthspan'—the number of years an individual spends free from serious physical or cognitive disability."
+        },
+        {
+          "label": "B",
+          "text": "At the forefront of geroscience sits a phenomenon discovered in 1961 by biologist Leonard Hayflick: cellular senescence. Hayflick demonstrated that normal human cells cannot divide indefinitely; after roughly fifty divisions, protective caps at the ends of chromosomes called telomeres shorten to a critical threshold, prompting the cell to enter permanent growth arrest. Initially, senescence serves a vital defensive purpose. By halting division in cells whose DNA has been damaged by radiation or metabolic stress, the body prevents potential malignancies from spiralling into tumours. In youth, the immune system efficiently clears these retired cells away once their protective job is complete."
+        },
+        {
+          "label": "C",
+          "text": "As decades pass, however, immune surveillance weakens and senescent cells begin accumulating inside joints, blood vessels, and vital organs. Nicknamed 'zombie cells' by science journalists, these lingering cells refuse to die yet remain metabolically hyperactive. They secrete a potent cocktail of inflammatory proteins and tissue-degrading enzymes known collectively as the senescence-associated secretory phenotype (SASP). While brief bursts of SASP signalling help coordinate wound healing after an injury, chronic exposure acts like a smouldering internal fire, damaging healthy neighbouring cells and accelerating frailty across multiple organ systems."
+        },
+        {
+          "label": "D",
+          "text": "In 2011, researchers at the Mayo Clinic electrified the longevity community by genetically engineering mice so that senescent cells could be selectively eliminated on command. Remarkably, animals purged of these cells developed fewer cataracts, retained stronger muscles, and lived up to thirty percent longer in good health than untreated littermates. Those landmark findings sparked an intense race to develop 'senolytics'—pharmaceutical compounds designed to trigger programmed self-destruction exclusively in senescent cells while sparing healthy dividing tissue. Early candidates, including combinations of repurposed cancer drugs and plant-derived flavonoids such as fisetin, have already shown encouraging safety signals in small human pilot trials for idiopathic pulmonary fibrosis and diabetic kidney disease."
+        },
+        {
+          "label": "E",
+          "text": "Still, veteran biologists urge healthy scepticism before proclaiming an anti-ageing revolution. Laboratory mice are inbred, live in sterile cages, and possess fundamentally different telomere biology from humans, meaning dramatic rodent gains frequently shrink or vanish in large human clinical trials. Furthermore, indiscriminately wiping out every senescent cell could prove hazardous: recent studies indicate that certain senescent cells inside the lungs and liver act as essential biological sentinels, signalling stem cells to repair damaged tissue after viral infections. Future therapies may therefore favour 'senomorphics'—drugs that quiet harmful inflammatory secretions without destroying the cells altogether."
+        },
+        {
+          "label": "F",
+          "text": "Even if safe longevity pharmaceuticals reach mainstream clinics within the next two decades, bioethicists, economists, and demographers warn that their societal consequences will be profound. Without deliberate public-health policies and fair pricing frameworks, expensive geroscience treatments could widen existing social disparities, granting affluent populations extra decades of vitality while lower-income communities continue to struggle with basic preventive care. Equally important, leading scientists emphasise that no experimental pill can substitute for proven lifestyle fundamentals such as regular resistance exercise, adequate restorative sleep, and balanced nutrition. Ultimately, the true promise of longevity science is not mythical immortality, but compressing late-life illness into the briefest possible window."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p3-g1",
+          "rangeLabel": "Questions 27–31",
+          "instruction": "Do the following statements agree with the views of the writer in Reading Passage 3? Choose YES if the statement agrees with the views of the writer, NO if the statement contradicts the views of the writer, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+          "type": "ynng",
+          "questions": [
+            {
+              "number": 27,
+              "type": "ynng",
+              "prompt": "Geroscience aims to address the root biological processes of ageing rather than treating each late-life disease separately.",
+              "answer": "YES",
+              "explanation": "Paragraph A states that rather than treating each age-related condition in isolation, geroscience 'seeks to target the underlying biological mechanisms of ageing itself'. (জেরোসায়েন্স প্রতিটি রোগ আলাদাভাবে না দেখে বার্ধক্যের মূল জৈবিক প্রক্রিয়াকে লক্ষ্য করে।)"
+            },
+            {
+              "number": 28,
+              "type": "ynng",
+              "prompt": "Cellular senescence plays no beneficial role at any stage of a person's life.",
+              "answer": "NO",
+              "explanation": "Paragraph B explains that senescence 'serves a vital defensive purpose' by preventing DNA-damaged cells from forming tumours, and Paragraph C/E note its roles in wound healing and tissue repair. (সেলুলার সেনেসেন্স ক্যান্সার প্রতিরোধ ও ক্ষত সারাতে গুরুত্বপূর্ণ ইতিবাচক ভূমিকা রাখে।)"
+            },
+            {
+              "number": 29,
+              "type": "ynng",
+              "prompt": "Impressive longevity results achieved in laboratory mice can be assumed to translate reliably to human patients.",
+              "answer": "NO",
+              "explanation": "Paragraph E warns that laboratory mice have different telomere biology and sterile living conditions, 'meaning dramatic rodent gains frequently shrink or vanish in large human clinical trials.' (ইঁদুরের ওপর পাওয়া চমকপ্রদ ফল মানুষের ক্লিনিক্যাল ট্রায়ালে প্রায়ই কমে যায় বা হারিয়ে যায়।)"
+            },
+            {
+              "number": 30,
+              "type": "ynng",
+              "prompt": "Regulatory agencies in the United States have already approved fisetin as a standard prescription drug for ageing.",
+              "answer": "NOT GIVEN",
+              "explanation": "Paragraph D mentions that fisetin has shown encouraging safety signals in small human pilot trials, but says nothing about US regulatory approval as a standard prescription drug. (যুক্তরাষ্ট্রের নিয়ন্ত্রক সংস্থা ফিসেটিনকে অনুমোদন দিয়েছে কিনা তা প্যাসেজে নেই।)"
+            },
+            {
+              "number": 31,
+              "type": "ynng",
+              "prompt": "Experimental longevity pills will eventually make regular exercise and healthy sleep unnecessary.",
+              "answer": "NO",
+              "explanation": "Paragraph F explicitly states that 'no experimental pill can substitute for proven fundamentals such as regular resistance exercise, adequate sleep, and balanced nutrition.' (কোনো ওষুধই ব্যায়াম, ঘুম ও পুষ্টিকর খাবারের বিকল্প হতে পারবে না।)"
+            }
+          ]
+        },
+        {
+          "id": "p3-g2",
+          "rangeLabel": "Questions 32–36",
+          "instruction": "Choose the correct letter, A, B, C or D.",
+          "type": "mcq",
+          "questions": [
+            {
+              "number": 32,
+              "type": "mcq",
+              "prompt": "What biomedical paradox is highlighted in Paragraph A?",
+              "options": [
+                "A. Vaccines have become less effective among older populations.",
+                "B. Longer average lifespans have not eliminated years of late-life chronic illness.",
+                "C. Antibiotics accelerate the onset of osteoarthritis in elderly patients.",
+                "D. Average life expectancy has begun to decline despite modern medicine."
+              ],
+              "answer": "B. Longer average lifespans have not eliminated years of late-life chronic illness.",
+              "explanation": "Paragraph A describes the paradox that while people are living far longer, 'the final decade of life is increasingly shadowed by chronic illnesses'. (গড় আয়ু বাড়লেও জীবনের শেষ দশক দীর্ঘস্থায়ী রোগে আক্রান্ত হচ্ছে—এটিই প্যারাডক্স।)"
+            },
+            {
+              "number": 33,
+              "type": "mcq",
+              "prompt": "According to Paragraph B, what triggers a normal human cell to enter senescence after roughly fifty divisions?",
+              "options": [
+                "A. An attack by overactive immune cells.",
+                "B. The shortening of protective telomeres to a critical limit.",
+                "C. A sudden surplus of inflammatory SASP proteins.",
+                "D. Exposure to plant-derived flavonoids in the bloodstream."
+              ],
+              "answer": "B. The shortening of protective telomeres to a critical limit.",
+              "explanation": "Paragraph B states that after roughly fifty divisions, 'protective caps at the ends of chromosomes called telomeres shorten to a critical threshold, prompting the cell to enter permanent growth arrest.' (টেলোমিয়ার একটি নির্দিষ্ট সীমায় ছোট হয়ে গেলে কোষ বিভাজন বন্ধ করে।)"
+            },
+            {
+              "number": 34,
+              "type": "mcq",
+              "prompt": "Why does the writer compare chronic SASP secretions to a 'smouldering internal fire' in Paragraph C?",
+              "options": [
+                "A. To show that senescent cells raise a patient's body temperature dangerously.",
+                "B. To illustrate how persistent inflammation gradually harms surrounding healthy tissue.",
+                "C. To explain why immune cells multiply rapidly in older joints.",
+                "D. To emphasise that wound healing occurs faster in elderly organs."
+              ],
+              "answer": "B. To illustrate how persistent inflammation gradually harms surrounding healthy tissue.",
+              "explanation": "Paragraph C explains that chronic SASP exposure acts like a smouldering internal fire, 'damaging healthy neighbouring cells and accelerating frailty across multiple organ systems.' (দীর্ঘস্থায়ী প্রদাহ কীভাবে আশপাশের সুস্থ কোষের ক্ষতি করে তা বোঝাতে এই উপমা ব্যবহৃত হয়েছে।)"
+            },
+            {
+              "number": 35,
+              "type": "mcq",
+              "prompt": "How do 'senomorphic' drugs differ from 'senolytic' drugs?",
+              "options": [
+                "A. Senomorphics suppress harmful secretions without killing the senescent cells.",
+                "B. Senomorphics lengthen chromosomal telomeres inside dividing cancer cells.",
+                "C. Senomorphics eliminate senescent cells exclusively inside the liver and lungs.",
+                "D. Senomorphics have already been proven effective in large human longevity trials."
+              ],
+              "answer": "A. Senomorphics suppress harmful secretions without killing the senescent cells.",
+              "explanation": "Paragraph E defines senomorphics as 'drugs that quiet harmful inflammatory secretions without destroying the cells altogether', whereas senolytics trigger cell self-destruction. (সেনোমরফিক ওষুধ কোষ ধ্বংস না করেই ক্ষতিকর প্রদাহজনিত নিঃসরণ শান্ত করে।)"
+            },
+            {
+              "number": 36,
+              "type": "mcq",
+              "prompt": "What concern do ethicists and demographers raise in Paragraph F?",
+              "options": [
+                "A. Longevity treatments will force hospitals to close geriatric wards prematurely.",
+                "B. High costs could restrict access to wealthier groups and deepen health inequalities.",
+                "C. Extending healthspan will cause people to abandon preventive vaccinations.",
+                "D. Pharmaceutical firms will refuse to test geroscience drugs in human trials."
+              ],
+              "answer": "B. High costs could restrict access to wealthier groups and deepen health inequalities.",
+              "explanation": "Paragraph F warns that without deliberate public-health policies, expensive treatments 'could widen existing disparities, granting affluent populations extra decades of vitality' while lower-income groups lack basic care. (ব্যয়বহুল চিকিৎসা ধনী-দরিদ্রের স্বাস্থ্যবৈষম্য বাড়াতে পারে।)"
+            }
+          ]
+        },
+        {
+          "id": "p3-g3",
+          "rangeLabel": "Questions 37–40",
+          "instruction": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 37,
+              "type": "fill",
+              "prompt": "By halting the division of cells with damaged DNA, senescence stops potential malignancies from developing into ___.",
+              "answer": "tumours",
+              "acceptedAnswers": ["tumours", "tumors"],
+              "explanation": "Paragraph B: 'the body prevents potential malignancies from spiralling into tumours.' (সঠিক শব্দ: tumours।)"
+            },
+            {
+              "number": 38,
+              "type": "fill",
+              "prompt": "In the 2011 Mayo Clinic study, mice cleared of senescent cells developed fewer ___ and kept stronger muscles.",
+              "answer": "cataracts",
+              "explanation": "Paragraph D: 'animals purged of these cells developed fewer cataracts, retained stronger muscles'. (সঠিক শব্দ: cataracts।)"
+            },
+            {
+              "number": 39,
+              "type": "fill",
+              "prompt": "Some senescent cells in the lungs and liver act as biological ___, guiding stem cells to repair tissue after viral infections.",
+              "answer": "sentinels",
+              "explanation": "Paragraph E: 'certain senescent cells inside the lungs and liver act as essential biological sentinels, signalling stem cells to repair damaged tissue'. (সঠিক শব্দ: sentinels।)"
+            },
+            {
+              "number": 40,
+              "type": "fill",
+              "prompt": "Rather than chasing immortality, longevity researchers aim to compress late-life ___ into the shortest possible period.",
+              "answer": "illness",
+              "explanation": "Paragraph F: 'the true promise of longevity science is not mythical immortality, but compressing late-life illness into the briefest possible window.' (সঠিক শব্দ: illness।)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,688 @@
+{
+  "testId": "test-11",
+  "title": "Academic Mock Test 11",
+  "durationMinutes": 32,
+  "parts": [
+    {
+      "part": 1,
+      "title": "City Photography Club Membership Sign-up",
+      "context": "You will hear a man phoning the secretary of a local photography club to inquire about joining.",
+      "audioFile": "audio/ielts/test_11/part_1.mp3",
+      "transcript": [
+        {
+          "speaker": "Secretary",
+          "voice": "gb-female",
+          "text": "Good morning, Bristol City Photography Club, Hannah speaking. How can I help you?"
+        },
+        {
+          "speaker": "Caller",
+          "voice": "gb-male",
+          "text": "Hello Hannah. I've recently moved to the area and I'd love to sign up for annual membership."
+        },
+        {
+          "speaker": "Secretary",
+          "voice": "gb-female",
+          "text": "Wonderful! Let's get your details down. Could I take your full name and postcode please?"
+        },
+        {
+          "speaker": "Caller",
+          "voice": "gb-male",
+          "text": "It's Martin Pendelton — spelled P-E-N-D-E-L-T-O-N. My address is 14 Harbour View, postcode BS6 4RT."
+        },
+        {
+          "speaker": "Secretary",
+          "voice": "gb-female",
+          "text": "Got it, Martin. Which membership tier would you like? Our full rate is 65 pounds a year, or 48 pounds if you're a student or retired."
+        },
+        {
+          "speaker": "Caller",
+          "voice": "gb-male",
+          "text": "I'll need the full rate, please. Does that include access to the darkroom as well as the weekly critique nights?"
+        },
+        {
+          "speaker": "Secretary",
+          "voice": "gb-female",
+          "text": "Yes, weekly meetings are every Thursday at seven-thirty in the Riverside Arts Centre. We used to meet on Tuesdays, so ignore the old brochure."
+        },
+        {
+          "speaker": "Caller",
+          "voice": "gb-male",
+          "text": "Good to know! And what's the main focus of next month's field trip? I mostly shoot wildlife, though I'm keen to try street portraits."
+        },
+        {
+          "speaker": "Secretary",
+          "voice": "gb-female",
+          "text": "Next month's outing on 19 October is an architectural walk around the old dockyard, led by our club president. We're doing landscape photography in November."
+        },
+        {
+          "speaker": "Caller",
+          "voice": "gb-male",
+          "text": "Sounds great. Should I bring a tripod, or is handheld fine for the dockyard session?"
+        },
+        {
+          "speaker": "Secretary",
+          "voice": "gb-female",
+          "text": "Definitely bring a tripod because we'll stay until dusk for long-exposure shots. I'll email your welcome pack today—just pay by bank transfer before Friday."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p1-g1",
+          "rangeLabel": "Questions 1–10",
+          "instruction": "Complete the membership form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 1,
+              "type": "fill",
+              "prompt": "Applicant's surname: Martin ___",
+              "answer": "Pendelton",
+              "acceptedAnswers": ["Pendelton", "pendelton"],
+              "explanation": "Martin spells his surname clearly: P-E-N-D-E-L-T-O-N. (মার্টিন তার পদবি বানান করে বলেন: Pendelton।)"
+            },
+            {
+              "number": 2,
+              "type": "fill",
+              "prompt": "Street address: 14 ___ View",
+              "answer": "Harbour",
+              "acceptedAnswers": ["Harbour", "harbour"],
+              "explanation": "He gives his address as 14 Harbour View. (তার ঠিকানা 14 Harbour View।)"
+            },
+            {
+              "number": 3,
+              "type": "fill",
+              "prompt": "Postcode: BS6 ___",
+              "answer": "4RT",
+              "acceptedAnswers": ["4RT", "4rt"],
+              "explanation": "He states his postcode is BS6 4RT. (তার পোস্টকোড BS6 4RT।)"
+            },
+            {
+              "number": 4,
+              "type": "fill",
+              "prompt": "Annual full membership fee: £___",
+              "answer": "65",
+              "acceptedAnswers": ["65", "£65"],
+              "explanation": "The full rate is 65 pounds a year (£48 is the student/retired distractor). (পূর্ণ সদস্যপদ ফি বছরে ৬৫ পাউন্ড।)"
+            },
+            {
+              "number": 5,
+              "type": "fill",
+              "prompt": "Membership includes access to the ___ and weekly critique nights.",
+              "answer": "darkroom",
+              "acceptedAnswers": ["darkroom", "Darkroom"],
+              "explanation": "Martin asks if it includes access to the darkroom, and Hannah confirms yes. (সদস্যপদে ডার্করুম ব্যবহারের সুবিধা অন্তর্ভুক্ত।)"
+            },
+            {
+              "number": 6,
+              "type": "fill",
+              "prompt": "Weekly meeting day: every ___",
+              "answer": "Thursday",
+              "acceptedAnswers": ["Thursday", "thursday"],
+              "explanation": "Hannah says meetings are every Thursday—Tuesday is a distractor from the old brochure. (সাপ্তাহিক সভা প্রতি বৃহস্পতিবার হয়, মঙ্গলবার পুরোনো তথ্য।)"
+            },
+            {
+              "number": 7,
+              "type": "fill",
+              "prompt": "Meeting venue: ___ Arts Centre",
+              "answer": "Riverside",
+              "acceptedAnswers": ["Riverside", "riverside"],
+              "explanation": "Meetings take place in the Riverside Arts Centre. (সভার স্থান Riverside Arts Centre।)"
+            },
+            {
+              "number": 8,
+              "type": "fill",
+              "prompt": "Date of next month's field trip: ___ October",
+              "answer": "19",
+              "acceptedAnswers": ["19", "19th", "nineteen"],
+              "explanation": "Hannah says next month's outing is on 19 October. (আগামী মাসের ফিল্ড ট্রিপ ১৯ অক্টোবর।)"
+            },
+            {
+              "number": 9,
+              "type": "fill",
+              "prompt": "Location of the October architectural walk: the old ___",
+              "answer": "dockyard",
+              "acceptedAnswers": ["dockyard", "Dockyard"],
+              "explanation": "It is an architectural walk around the old dockyard. (অক্টোবরের ওয়াকটি পুরোনো ডকইয়ার্ড এলাকায় হবে।)"
+            },
+            {
+              "number": 10,
+              "type": "fill",
+              "prompt": "Recommended equipment to bring for dusk shots: a ___",
+              "answer": "tripod",
+              "acceptedAnswers": ["tripod", "Tripod"],
+              "explanation": "Hannah advises: 'Definitely bring a tripod because we'll stay until dusk for long-exposure shots.' (সন্ধ্যার লং-এক্সপোজার ছবির জন্য ট্রাইপড আনতে বলা হয়েছে।)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "title": "National Theatre Backstage Visitor Tour",
+      "context": "You will hear a tour guide briefing a group of visitors before a backstage tour of the National Theatre.",
+      "audioFile": "audio/ielts/test_11/part_2.mp3",
+      "transcript": [
+        {
+          "speaker": "Guide",
+          "voice": "gb-male",
+          "text": "Welcome to the National Theatre backstage tour. I'm Gareth, and over the next seventy-five minutes you'll see how productions come to life."
+        },
+        {
+          "speaker": "Guide",
+          "voice": "gb-male",
+          "text": "First, some brief history. Although the company was founded in 1963, this concrete riverside building opened to the public in 1976 after construction delays."
+        },
+        {
+          "speaker": "Guide",
+          "voice": "gb-male",
+          "text": "One route change today: stagehands are testing a revolving hydraulic platform on the main Olivier stage, so we'll view it from the upper balcony instead."
+        },
+        {
+          "speaker": "Guide",
+          "voice": "gb-male",
+          "text": "You may take flash-free photos in corridors and workshops, but filming inside rehearsal rooms is strictly forbidden to protect actors' privacy."
+        },
+        {
+          "speaker": "Guide",
+          "voice": "gb-male",
+          "text": "In the carpentry workshop, stay near the yellow safety line because timber deliveries move through constantly. Earplugs aren't needed today as the saws are off."
+        },
+        {
+          "speaker": "Guide",
+          "voice": "gb-male",
+          "text": "Afterwards, your wristband gives a twenty per cent discount at the bookshop—not the café—plus free costume archive entry."
+        },
+        {
+          "speaker": "Guide",
+          "voice": "gb-male",
+          "text": "Here are the five departments on our route. The Paint Frame studio lowers a giant vertical canvas through a floor slot so artists paint upright."
+        },
+        {
+          "speaker": "Guide",
+          "voice": "gb-male",
+          "text": "Next, the Armoury and Props store makes lightweight foam replicas of medieval swords and food platters."
+        },
+        {
+          "speaker": "Guide",
+          "voice": "gb-male",
+          "text": "Upstairs, the Millinery workshop steams and sculpts period hats from felt and straw, while the Wig Department hand-knots hair strands onto fine lace."
+        },
+        {
+          "speaker": "Guide",
+          "voice": "gb-male",
+          "text": "Finally, the Sound Control booth houses our digital mixing desk with over two hundred microphone channels. Follow me!"
+        }
+      ],
+      "groups": [
+        {
+          "id": "p2-g1",
+          "rangeLabel": "Questions 11–15",
+          "instruction": "Choose the correct letter, A, B or C.",
+          "type": "mcq",
+          "questions": [
+            {
+              "number": 11,
+              "type": "mcq",
+              "prompt": "When did the current riverside theatre building open to the public?",
+              "options": [
+                "A. 1963",
+                "B. 1976",
+                "C. 1975"
+              ],
+              "answer": "B",
+              "acceptedAnswers": ["B", "1976"],
+              "explanation": "The company was founded in 1963, but the riverside building opened to the public in 1976. (কোম্পানি ১৯৬৩ সালে প্রতিষ্ঠিত হলেও বর্তমান ভবনটি ১৯৭৬ সালে খোলে।)"
+            },
+            {
+              "number": 12,
+              "type": "mcq",
+              "prompt": "Why can visitors NOT walk across the main Olivier stage today?",
+              "options": [
+                "A. Actors are holding a private dress rehearsal.",
+                "B. Technicians are testing a moving hydraulic platform.",
+                "C. The wooden floorboards are being repainted."
+              ],
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "Gareth explains that stagehands are testing a revolving hydraulic platform for tonight's premiere. (হাইড্রোলিক প্ল্যাটফর্ম পরীক্ষার কারণে আজ মূল মঞ্চে হাঁটা যাবে না।)"
+            },
+            {
+              "number": 13,
+              "type": "mcq",
+              "prompt": "What is the theatre's rule on cameras during the tour?",
+              "options": [
+                "A. Flash photography is allowed only in the workshops.",
+                "B. Recording video inside rehearsal rooms is prohibited.",
+                "C. All cameras must be left at the stage door."
+              ],
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "Snapshots without flash are allowed in corridors and workshops, but 'filming inside the rehearsal rooms is strictly forbidden.' (রিহার্সাল রুমে ভিডিও ধারণ সম্পূর্ণ নিষিদ্ধ।)"
+            },
+            {
+              "number": 14,
+              "type": "mcq",
+              "prompt": "What safety instruction does Gareth give for the carpentry workshop?",
+              "options": [
+                "A. Put on protective earplugs before entering.",
+                "B. Avoid touching freshly varnished timber.",
+                "C. Keep near the yellow line due to moving deliveries."
+              ],
+              "answer": "C",
+              "acceptedAnswers": ["C"],
+              "explanation": "He asks visitors to stay close to the yellow safety line because timber deliveries move through frequently; earplugs aren't needed today. (কাঠ পরিবহনের কারণে হলুদ নিরাপত্তা রেখার কাছে থাকতে বলা হয়েছে।)"
+            },
+            {
+              "number": 15,
+              "type": "mcq",
+              "prompt": "Where can tour visitors use their twenty per cent wristband discount?",
+              "options": [
+                "A. At the theatre bookshop",
+                "B. At the riverside café",
+                "C. At the main box office"
+              ],
+              "answer": "A",
+              "acceptedAnswers": ["A"],
+              "explanation": "Gareth clarifies the 20% discount applies at the bookshop—explicitly not the café. (২০% ছাড় শুধু বুকশপে প্রযোজ্য, ক্যাফেতে নয়।)"
+            }
+          ]
+        },
+        {
+          "id": "p2-g2",
+          "rangeLabel": "Questions 16–20",
+          "instruction": "What distinctive feature is associated with each backstage department? Choose FIVE answers from the box and write the correct letter, A–G, next to Questions 16–20.",
+          "type": "match",
+          "sharedOptions": [
+            "A. Hand-knotting hair strands onto delicate lace",
+            "B. A digital mixing desk handling over 200 channels",
+            "C. Automated sewing machines for stage curtains",
+            "D. A vertical scenery canvas lowered into the floor",
+            "E. Period hats sculpted with steam from felt and straw",
+            "F. Lightweight foam replicas of weapons and food",
+            "G. A historic pipe organ used for sound effects"
+          ],
+          "questions": [
+            {
+              "number": 16,
+              "type": "match",
+              "prompt": "Paint Frame studio",
+              "answer": "D",
+              "acceptedAnswers": ["D"],
+              "explanation": "The Paint Frame studio has a giant vertical canvas lowered through a slot in the floor. (Paint Frame স্টুডিওতে মেঝের ফাঁক দিয়ে নামানো খাড়া ক্যানভাস আছে।)"
+            },
+            {
+              "number": 17,
+              "type": "match",
+              "prompt": "Armoury and Props store",
+              "answer": "F",
+              "acceptedAnswers": ["F"],
+              "explanation": "The Armoury and Props store is known for lightweight foam replicas of medieval swords and food platters. (এখানে ফোমের তৈরি হালকা তলোয়ার ও খাবারের রেপ্লিকা থাকে।)"
+            },
+            {
+              "number": 18,
+              "type": "match",
+              "prompt": "Millinery workshop",
+              "answer": "E",
+              "acceptedAnswers": ["E"],
+              "explanation": "The Millinery workshop steams and sculpts period hats from felt and straw. (মিলিনারি ওয়ার্কশপে ভাপ দিয়ে ঐতিহাসিক টুপি তৈরি করা হয়।)"
+            },
+            {
+              "number": 19,
+              "type": "match",
+              "prompt": "Wig Department",
+              "answer": "A",
+              "acceptedAnswers": ["A"],
+              "explanation": "The Wig Department hand-knots thousands of individual strands onto fine lace. (উইগ ডিপার্টমেন্টে সূক্ষ্ম লেসের ওপর হাতে চুল বাঁধা হয়।)"
+            },
+            {
+              "number": 20,
+              "type": "match",
+              "prompt": "Sound Control booth",
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "The Sound Control booth houses a digital mixing desk with over two hundred live microphone channels. (সাউন্ড কন্ট্রোল বুথে ২০০-র বেশি চ্যানেলের ডিজিটাল মিক্সিং ডেস্ক আছে।)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "title": "Reforestation Seed-Drone Research Project",
+      "context": "You will hear two environmental science students, Owen and Maya, discussing their research project on reforestation drones with their tutor.",
+      "audioFile": "audio/ielts/test_11/part_3.mp3",
+      "transcript": [
+        {
+          "speaker": "Tutor",
+          "voice": "au-female",
+          "text": "Come in, Owen and Maya. I read your draft proposal on seed-planting drones for wildfire sites. How's the literature review?"
+        },
+        {
+          "speaker": "Owen",
+          "voice": "gb-male",
+          "text": "Good, Dr Patel. What surprised me most wasn't drone speed, but bare-seed losses—birds and rodents eat nearly eighty per cent of them."
+        },
+        {
+          "speaker": "Maya",
+          "voice": "us-female",
+          "text": "Yes, so newer teams fire biodegradable pods packed with hydrogel and chili powder to deter squirrels, though germination still drops on sun-baked clay."
+        },
+        {
+          "speaker": "Tutor",
+          "voice": "au-female",
+          "text": "Good point. Are you still comparing drone seeding with manual planting across all three burned valleys?"
+        },
+        {
+          "speaker": "Owen",
+          "voice": "gb-male",
+          "text": "Our flight-permit budget only covers two valleys, so we'll compare one steep ridge and one flat valley floor to test terrain effects."
+        },
+        {
+          "speaker": "Maya",
+          "voice": "us-female",
+          "text": "Instead of blurry satellite photos, we'll use low-altitude multispectral cameras to count surviving saplings after six months."
+        },
+        {
+          "speaker": "Tutor",
+          "voice": "au-female",
+          "text": "Smart adjustment. Let's quickly check which technical hurdle each component solves."
+        },
+        {
+          "speaker": "Owen",
+          "voice": "gb-male",
+          "text": "The LiDAR scanner spots rocks and fallen logs so pods aren't wasted on bare stone. The pneumatic launcher fires pods deep into dry topsoil."
+        },
+        {
+          "speaker": "Maya",
+          "voice": "us-female",
+          "text": "The biodegradable pod casing retains moisture during early dry spells, while our weather-sensor module pauses flights whenever crosswinds exceed safety limits."
+        },
+        {
+          "speaker": "Tutor",
+          "voice": "au-female",
+          "text": "And the mycorrhizal fungi inside the pod?"
+        },
+        {
+          "speaker": "Maya",
+          "voice": "us-female",
+          "text": "That helps young roots absorb phosphorus and nitrogen from ash-depleted wildfire soil."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p3-g1",
+          "rangeLabel": "Questions 21–25",
+          "instruction": "Choose the correct letter, A, B or C.",
+          "type": "mcq",
+          "questions": [
+            {
+              "number": 21,
+              "type": "mcq",
+              "prompt": "What surprised Owen most during the literature review?",
+              "options": [
+                "A. The high flight speed of modern agricultural drones.",
+                "B. The huge proportion of bare seeds eaten by wildlife.",
+                "C. The battery life required to cover mountain valleys."
+              ],
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "Owen says what surprised him most was how poorly bare seeds survive because birds and rodents eat nearly 80% of them. (পাখি ও ইঁদুর প্রায় ৮০% খোলা বীজ খেয়ে ফেলে—এটি ওয়েনকে সবচেয়ে বেশি অবাক করেছে।)"
+            },
+            {
+              "number": 22,
+              "type": "mcq",
+              "prompt": "Why is chili powder added to the newer biodegradable seed pods?",
+              "options": [
+                "A. To discourage squirrels from eating the seeds.",
+                "B. To accelerate germination on sun-baked clay.",
+                "C. To prevent fungal infections in wet soil."
+              ],
+              "answer": "A",
+              "acceptedAnswers": ["A"],
+              "explanation": "Maya explains that pods are packed with hydrogel and chili powder 'to deter squirrels.' (কাঠবিড়ালি দূরে রাখতে বীজের পডে মরিচের গুঁড়া মেশানো হয়।)"
+            },
+            {
+              "number": 23,
+              "type": "mcq",
+              "prompt": "Why did Owen and Maya reduce their study sites from three valleys to two?",
+              "options": [
+                "A. One valley had already recovered naturally.",
+                "B. Their flight-permit budget was insufficient for three.",
+                "C. The tutor advised them to shorten the timeline."
+              ],
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "Owen states: 'our flight-permit budget only covers two.' (ফ্লাইট পারমিটের বাজেট কম থাকায় তারা দুটি স্থানে সীমাবদ্ধ রেখেছে।)"
+            },
+            {
+              "number": 24,
+              "type": "mcq",
+              "prompt": "What variable do the students intend to test by choosing a steep ridge and a flat valley floor?",
+              "options": [
+                "A. How terrain affects planting outcomes.",
+                "B. How altitude drains drone batteries.",
+                "C. Whether manual planters prefer flat ground."
+              ],
+              "answer": "A",
+              "acceptedAnswers": ["A"],
+              "explanation": "Owen says they chose one steep ridge and one flat valley floor 'to test terrain effects.' (ভূপ্রকৃতির প্রভাব পরীক্ষা করতে তারা খাড়া ও সমতল দুটি জায়গা বেছে নিয়েছে।)"
+            },
+            {
+              "number": 25,
+              "type": "mcq",
+              "prompt": "Why will the students use low-altitude multispectral cameras rather than satellite images?",
+              "options": [
+                "A. Satellite data is blocked by smoke in summer.",
+                "B. Satellite photos lack the clarity to detect tiny saplings.",
+                "C. Multispectral cameras can also plant replacement seeds."
+              ],
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "Maya says satellite photos are 'too blurry for tiny saplings', so they will use low-altitude multispectral cameras instead. (স্যাটেলাইট ছবি ছোট চারার জন্য অস্পষ্ট হওয়ায় মাল্টিস্পেকট্রাল ক্যামেরা ব্যবহার করা হবে।)"
+            }
+          ]
+        },
+        {
+          "id": "p3-g2",
+          "rangeLabel": "Questions 26–30",
+          "instruction": "What specific problem does each system component address? Choose FIVE answers from the box and write the correct letter, A–G, next to Questions 26–30.",
+          "type": "match",
+          "sharedOptions": [
+            "A. Halts drone operations during dangerous crosswinds",
+            "B. Helps young roots extract nutrients from burned soil",
+            "C. Recharges drone batteries automatically between flights",
+            "D. Drives pods deep enough into hard dry topsoil",
+            "E. Keeps seedlings hydrated during initial dry weather",
+            "F. Tracks deer grazing patterns at night",
+            "G. Avoids dropping seeds onto rocks and fallen timber"
+          ],
+          "questions": [
+            {
+              "number": 26,
+              "type": "match",
+              "prompt": "LiDAR mapping scanner",
+              "answer": "G",
+              "acceptedAnswers": ["G"],
+              "explanation": "Owen explains the LiDAR scanner spots rocky outcrops and fallen logs so pods aren't wasted on bare stone. (LiDAR স্ক্যানার পাথর ও পড়ে থাকা গাছ চিহ্নিত করে বীজের অপচয় রোধ করে।)"
+            },
+            {
+              "number": 27,
+              "type": "match",
+              "prompt": "Pneumatic launcher",
+              "answer": "D",
+              "acceptedAnswers": ["D"],
+              "explanation": "The pneumatic launcher fires pods fast enough to penetrate dry topsoil. (নিউম্যাটিক লঞ্চার শুষ্ক মাটিতে পড ঢুকিয়ে দিতে সাহায্য করে।)"
+            },
+            {
+              "number": 28,
+              "type": "match",
+              "prompt": "Biodegradable pod casing",
+              "answer": "E",
+              "acceptedAnswers": ["E"],
+              "explanation": "Maya says the biodegradable pod casing retains moisture during early dry spells. (পডের আবরণ শুষ্ক সময়ে আর্দ্রতা ধরে রাখে।)"
+            },
+            {
+              "number": 29,
+              "type": "match",
+              "prompt": "Weather-sensor module",
+              "answer": "A",
+              "acceptedAnswers": ["A"],
+              "explanation": "The weather-sensor module pauses flights automatically whenever crosswinds exceed safety limits. (ঝোড়ো বাতাসে এটি স্বয়ংক্রিয়ভাবে ফ্লাইট থামিয়ে দেয়।)"
+            },
+            {
+              "number": 30,
+              "type": "match",
+              "prompt": "Mycorrhizal fungi",
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "Maya explains mycorrhizal fungi help young roots absorb phosphorus and nitrogen from ash-depleted soil. (এই ছত্রাক পোড়া মাটি থেকে পুষ্টি শোষণে শিকড়কে সাহায্য করে।)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 4,
+      "title": "Lecture: The History and Science of Traditional Silk Weaving",
+      "context": "You will hear part of a university lecture on the history and material science of traditional silk weaving.",
+      "audioFile": "audio/ielts/test_11/part_4.mp3",
+      "transcript": [
+        {
+          "speaker": "Professor",
+          "voice": "gb-female",
+          "text": "Good afternoon, everyone. Today we're examining traditional silk weaving, from its Neolithic Chinese origins to the remarkable protein chemistry still inspiring modern materials engineers."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-female",
+          "text": "Archaeological finds in Henan province show Chinese artisans cultivated silkworms over five thousand years ago. Domesticated Bombyx mori eats exclusively fresh mulberry leaves before spinning a nine-hundred-metre cocoon filament."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-female",
+          "text": "Raw silk's shimmer comes from the triangular cross-section of its fibroin strands. Like miniature glass prisms, these flat facets refract incoming light."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-female",
+          "text": "Before weaving, hot water softens a sticky natural gum called sericin, letting workers unwind several filaments together into durable thread."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-female",
+          "text": "Han authorities guarded sericulture fiercely—smuggling eggs meant execution—because bolts of silk functioned almost like currency along Eurasian caravan routes."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-female",
+          "text": "For intricate brocade patterns, Chinese weavers invented the drawloom, where an assistant above lifted warp threads while the weaver threw the shuttle below."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-female",
+          "text": "By the sixth century, silk reached Byzantium and later Italian cities like Lucca and Venice, where water-powered throwing mills boosted thread uniformity."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-female",
+          "text": "In 1804, Joseph Marie Jacquard mechanised pattern weaving using punched cards—a binary idea that later inspired mechanical computers."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-female",
+          "text": "Today, biomedical scientists turn purified silk fibroin into dissolvable surgical sutures and biosensors because it is strong and compatible with human tissue."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p4-g1",
+          "rangeLabel": "Questions 31–40",
+          "instruction": "Complete the lecture notes below. Write ONE WORD ONLY for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 31,
+              "type": "fill",
+              "prompt": "Domesticated Bombyx mori silkworms eat only fresh ___ leaves.",
+              "answer": "mulberry",
+              "acceptedAnswers": ["mulberry", "Mulberry"],
+              "explanation": "The professor states Bombyx mori 'feeds exclusively on fresh mulberry leaves.' (রেশম পোকা শুধু তাজা mulberry বা তুঁত পাতা খায়।)"
+            },
+            {
+              "number": 32,
+              "type": "fill",
+              "prompt": "Silk's natural lustre comes from the ___ cross-section of its fibroin strands.",
+              "answer": "triangular",
+              "acceptedAnswers": ["triangular", "Triangular"],
+              "explanation": "She notes raw silk owes its shimmer to 'the triangular cross-section of its fibroin protein strands.' (ত্রিভুজাকার বা triangular প্রস্থচ্ছেদের কারণে রেশম চকচক করে।)"
+            },
+            {
+              "number": 33,
+              "type": "fill",
+              "prompt": "The flat surfaces of silk fibres refract light much like tiny glass ___.",
+              "answer": "prisms",
+              "acceptedAnswers": ["prisms", "Prisms"],
+              "explanation": "She compares the fibres to 'miniature glass prisms' that refract incoming light. (সঠিক শব্দ: prisms।)"
+            },
+            {
+              "number": 34,
+              "type": "fill",
+              "prompt": "Hot water softens a natural sticky gum known as ___ so cocoon filaments can be unwound.",
+              "answer": "sericin",
+              "acceptedAnswers": ["sericin", "Sericin"],
+              "explanation": "Cocoons are immersed in hot water 'to soften a sticky natural gum called sericin.' (সঠিক শব্দ: sericin।)"
+            },
+            {
+              "number": 35,
+              "type": "fill",
+              "prompt": "Along Han-era caravan routes, bolts of silk were often used like ___.",
+              "answer": "currency",
+              "acceptedAnswers": ["currency", "Currency"],
+              "explanation": "The professor says bolts of silk 'functioned almost like currency along Eurasian caravan routes.' (হান আমলে রেশমের কাপড় মুদ্রার মতো ব্যবহৃত হতো।)"
+            },
+            {
+              "number": 36,
+              "type": "fill",
+              "prompt": "On the Chinese ___, an assistant lifted specific warp threads from above the frame.",
+              "answer": "drawloom",
+              "acceptedAnswers": ["drawloom", "Drawloom"],
+              "explanation": "Chinese weavers invented the drawloom to produce complex brocade patterns efficiently. (সঠিক শব্দ: drawloom।)"
+            },
+            {
+              "number": 37,
+              "type": "fill",
+              "prompt": "Italian cities such as Lucca and Venice improved thread consistency using water-powered throwing ___.",
+              "answer": "mills",
+              "acceptedAnswers": ["mills", "Mills"],
+              "explanation": "She mentions 'water-powered throwing mills dramatically boosted thread uniformity.' (সঠিক শব্দ: mills।)"
+            },
+            {
+              "number": 38,
+              "type": "fill",
+              "prompt": "In 1804, Jacquard automated patterned silk weaving with punched ___.",
+              "answer": "cards",
+              "acceptedAnswers": ["cards", "Cards"],
+              "explanation": "Joseph Marie Jacquard mechanised pattern weaving using punched cards. (সঠিক শব্দ: cards।)"
+            },
+            {
+              "number": 39,
+              "type": "fill",
+              "prompt": "Modern biomedical scientists turn purified silk fibroin into dissolvable surgical ___.",
+              "answer": "sutures",
+              "acceptedAnswers": ["sutures", "Sutures"],
+              "explanation": "Researchers are repurposing silk fibroin into 'dissolvable surgical sutures and flexible biosensors.' (সঠিক শব্দ: sutures।)"
+            },
+            {
+              "number": 40,
+              "type": "fill",
+              "prompt": "Silk is prized in medicine because it is strong and safe in contact with human ___.",
+              "answer": "tissue",
+              "acceptedAnswers": ["tissue", "Tissue"],
+              "explanation": "The professor explains silk fibroin is 'completely compatible with human tissue.' (সঠিক শব্দ: tissue।)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

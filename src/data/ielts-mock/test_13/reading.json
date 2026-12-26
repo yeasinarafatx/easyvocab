@@ -1,0 +1,507 @@
+{
+  "testId": "test-13",
+  "title": "Academic Mock Test 13",
+  "durationMinutes": 60,
+  "passages": [
+    {
+      "part": 1,
+      "title": "Algae Biofuels: Microscopic Factories for Clean Aviation Fuel",
+      "subtitle": "You should spend about 20 minutes on Questions 1–13, which are based on Reading Passage 1 below.",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Decarbonising long-haul commercial aviation remains one of the most stubborn challenges in global climate policy. While passenger cars and urban buses can transition readily to lithium-ion batteries, jet airliners require liquid fuels with exceptionally high energy density to cross oceans safely. First-generation biofuels derived from maize, sugarcane, or palm oil have drawn sharp criticism because they compete directly with food production for fertile farmland and freshwater. Consequently, energy researchers have turned their attention to microalgae—single-celled photosynthetic organisms capable of converting sunlight, water, and carbon dioxide into energy-rich lipids that can be refined into drop-in sustainable aviation fuel."
+        },
+        {
+          "label": "B",
+          "text": "Microalgae offer striking biological advantages over terrestrial oilseed crops. Under favourable conditions, certain marine strains can double their biomass in less than twenty-four hours, yielding up to twenty times more oil per hectare than soybeans or rapeseed. Crucially, algae cultivation does not require arable soil; shallow lined ponds can be constructed on arid desert plains or degraded industrial land. Furthermore, many productive species thrive in brackish groundwater or coastal seawater, sparing scarce municipal drinking supplies while absorbing nutrient runoff from agricultural drainage or wastewater treatment plants."
+        },
+        {
+          "label": "C",
+          "text": "Commercial growers typically choose between two primary cultivation architectures: open raceway ponds and closed photobioreactors. Open raceways are oval concrete or plastic-lined channels where rotating paddlewheels circulate water to keep cells suspended near the sunlit surface. They are inexpensive to build and operate, yet exposed cultures face rapid evaporation, fluctuating temperatures, and contamination from invasive zooplankton or competing wild algae. Closed photobioreactors, by contrast, encase cultures inside transparent glass or acrylic tubes that protect strains from predators and allow precise injection of concentrated flue gas from nearby power stations. However, their high capital and cooling costs currently restrict them to high-value pharmaceutical pigments rather than bulk fuel."
+        },
+        {
+          "label": "D",
+          "text": "Even when microalgae flourish, harvesting the tiny cells poses a formidable engineering hurdle. Mature cultures remain highly dilute—often consisting of more than ninety-nine per cent water—meaning vast volumes must be processed to recover a modest mass of biomass. Mechanical centrifuges separate cells reliably but consume substantial electricity, undermining the net carbon balance of the resulting fuel. To reduce energy demand, process engineers employ flocculation, adding benign mineral salts or biodegradable polymers that cause individual cells to clump together and settle naturally to the bottom of collection tanks before final dewatering."
+        },
+        {
+          "label": "E",
+          "text": "Once concentrated into a damp paste, algal lipids are extracted and upgraded through hydroprocessing into hydrocarbons chemically indistinguishable from conventional kerosene. Because the resulting fuel matches existing jet engine specifications, airlines can blend it into standard airport refuelling pipelines without redesigning turbines or aircraft tanks. Life-cycle assessments indicate that well-managed algal jet fuel can cut net greenhouse gas emissions by up to seventy per cent compared with fossil petroleum, as the carbon released during flight roughly offsets the carbon dioxide absorbed during cultivation."
+        },
+        {
+          "label": "F",
+          "text": "Despite several successful demonstration flights over the past decade, algae-derived aviation fuel still costs several times more per litre than fossil kerosene. Industry analysts increasingly agree that standalone fuel farms are unlikely to achieve commercial viability in the near term. Instead, pioneering companies are adopting a biorefinery strategy: first extracting lucrative omega-3 fatty acids, animal feed proteins, and natural dyes from each harvest, and then converting the residual oils into aviation fuel. Coupled with genetic editing techniques that boost cellular oil accumulation without slowing growth, this integrated model may eventually allow microscopic organisms to power cleaner skies."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p1-g1",
+          "rangeLabel": "Questions 1–6",
+          "instruction": "Do the following statements agree with the information given in Reading Passage 1? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+          "type": "tfng",
+          "questions": [
+            {
+              "number": 1,
+              "type": "tfng",
+              "prompt": "Lithium-ion batteries are currently practical for powering long-haul commercial jet airliners across oceans.",
+              "answer": "FALSE",
+              "explanation": "Paragraph A states that while cars and buses can use batteries, 'jet airliners require liquid fuels with exceptionally high energy density to cross oceans safely.' (প্যারাগ্রাফ A অনুযায়ী, দূরপাল্লার বিমানের জন্য ব্যাটারি নয় বরং উচ্চ শক্তির তরল জ্বালানি প্রয়োজন।)"
+            },
+            {
+              "number": 2,
+              "type": "tfng",
+              "prompt": "Some marine microalgae species can produce significantly more oil per hectare than conventional crops such as soybeans.",
+              "answer": "TRUE",
+              "explanation": "Paragraph B states that certain marine strains yield 'up to twenty times more oil per hectare than soybeans or rapeseed.' (প্যারাগ্রাফ B অনুযায়ী, কিছু সামুদ্রিক শৈবাল সয়াবিনের তুলনায় প্রতি হেক্টরে ২০ গুণ পর্যন্ত বেশি তেল উৎপাদন করতে পারে।)"
+            },
+            {
+              "number": 3,
+              "type": "tfng",
+              "prompt": "Closed photobioreactors are presently more affordable to construct than open raceway ponds.",
+              "answer": "FALSE",
+              "explanation": "Paragraph C notes that open raceways are 'inexpensive to build and operate', whereas closed photobioreactors have 'high capital and cooling costs'. (ওপেন রেসওয়ে পন্ড তৈরি করা সস্তা, কিন্তু ফটোবায়োরিয়্যাক্টর অনেক ব্যয়বহুল।)"
+            },
+            {
+              "number": 4,
+              "type": "tfng",
+              "prompt": "European airlines have already committed to purchasing half of all global algal jet fuel output by 2035.",
+              "answer": "NOT GIVEN",
+              "explanation": "The passage mentions demonstration flights and airline blending, but never mentions any commitment by European airlines for 2035. (২০৩৫ সালের মধ্যে ইউরোপীয় এয়ারলাইনসের কোনো চুক্তির কথা প্যাসেজে নেই।)"
+            },
+            {
+              "number": 5,
+              "type": "tfng",
+              "prompt": "Algal aviation fuel requires major modifications to existing commercial jet engines before it can be used.",
+              "answer": "FALSE",
+              "explanation": "Paragraph E explains that airlines can blend it into standard pipelines 'without redesigning turbines or aircraft tanks' because it is chemically indistinguishable from conventional kerosene. (বর্তমান জেট ইঞ্জিন বা ট্যাংক পরিবর্তন না করেই এটি ব্যবহার করা যায়।)"
+            },
+            {
+              "number": 6,
+              "type": "tfng",
+              "prompt": "Genetic editing of microalgae is currently banned in several major aviation markets.",
+              "answer": "NOT GIVEN",
+              "explanation": "Paragraph F mentions genetic editing techniques that boost oil accumulation, but says nothing about bans or regulations in aviation markets. (জেনেটিক এডিটিং নিষিদ্ধ হওয়ার কোনো তথ্য প্যাসেজে নেই।)"
+            }
+          ]
+        },
+        {
+          "id": "p1-g2",
+          "rangeLabel": "Questions 7–13",
+          "instruction": "Complete the notes below. Choose ONE WORD ONLY from the passage for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 7,
+              "type": "fill",
+              "prompt": "First-generation biofuels from maize or palm oil are criticised because they compete with food crops for freshwater and fertile ___.",
+              "answer": "farmland",
+              "explanation": "Paragraph A: 'they compete directly with food production for fertile farmland and freshwater.' (সঠিক শব্দ: farmland।)"
+            },
+            {
+              "number": 8,
+              "type": "fill",
+              "prompt": "Algae can be cultivated in shallow ponds built on dry desert plains or degraded industrial land without needing arable ___.",
+              "answer": "soil",
+              "explanation": "Paragraph B: 'Crucially, algae cultivation does not require arable soil; shallow lined ponds can be constructed on arid desert plains...' (সঠিক শব্দ: soil।)"
+            },
+            {
+              "number": 9,
+              "type": "fill",
+              "prompt": "In open raceway ponds, rotating ___ keep algal cells moving close to the sunlit water surface.",
+              "answer": "paddlewheels",
+              "explanation": "Paragraph C: 'where rotating paddlewheels circulate water to keep cells suspended near the sunlit surface.' (সঠিক শব্দ: paddlewheels।)"
+            },
+            {
+              "number": 10,
+              "type": "fill",
+              "prompt": "Because closed photobioreactors are expensive to build and cool, they are mainly used to produce pharmaceutical ___.",
+              "answer": "pigments",
+              "explanation": "Paragraph C: 'their high capital and cooling costs currently restrict them to high-value pharmaceutical pigments rather than bulk fuel.' (সঠিক শব্দ: pigments।)"
+            },
+            {
+              "number": 11,
+              "type": "fill",
+              "prompt": "Engineers use a process called ___ to make microscopic algal cells clump together and sink in collection tanks.",
+              "answer": "flocculation",
+              "explanation": "Paragraph D: 'process engineers employ flocculation, adding benign mineral salts or biodegradable polymers that cause individual cells to clump together'. (সঠিক শব্দ: flocculation।)"
+            },
+            {
+              "number": 12,
+              "type": "fill",
+              "prompt": "Hydroprocessing converts extracted algal lipids into hydrocarbons that match conventional ___.",
+              "answer": "kerosene",
+              "explanation": "Paragraph E: 'upgraded through hydroprocessing into hydrocarbons chemically indistinguishable from conventional kerosene.' (সঠিক শব্দ: kerosene।)"
+            },
+            {
+              "number": 13,
+              "type": "fill",
+              "prompt": "Under a ___ strategy, companies sell valuable omega-3 acids, proteins, and dyes alongside aviation fuel.",
+              "answer": "biorefinery",
+              "explanation": "Paragraph F: 'pioneering companies are adopting a biorefinery strategy: first extracting lucrative omega-3 fatty acids, animal feed proteins, and natural dyes...' (সঠিক শব্দ: biorefinery।)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "title": "The Antikythera Mechanism: Decoding an Ancient Greek Computer",
+      "subtitle": "You should spend about 20 minutes on Questions 14–26, which are based on Reading Passage 2 below.",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "In the spring of 1900, Greek sponge divers seeking shelter from a Mediterranean gale anchored off the tiny island of Antikythera. Descending roughly forty-five metres to the seabed, diver Elias Stadiatos stumbled upon the sprawling wreckage of a first-century BCE Roman cargo vessel laden with marble statues, bronze sculptures, and glassware. Among the rescued artefacts was a shoebox-sized lump of corroded bronze and calcified wood that initially attracted little notice. Months later, when the encrustation split open at the National Archaeological Museum in Athens, curators were astonished to see finely cut triangular gear teeth and faint Greek inscriptions—an object that seemed utterly out of place in antiquity."
+        },
+        {
+          "label": "B",
+          "text": "For decades, historians struggled to reconcile the device's mechanical sophistication with classical Greek technology, which was largely associated with simple levers, pulleys, and water clocks. Because the fragile fragments were fused into eighty-two heavily oxidised pieces, physical disassembly was impossible. In 1959, Yale physicist Derek de Solla Price proposed that the artefact was an astronomical calculating device, yet conventional photographs could not penetrate the dense mineral crust. The first major breakthrough arrived in the 1970s when Price collaborated with Greek radiologist Charalampos Karakalos to produce gamma-ray and X-ray images, revealing at least thirty interlocking bronze gears hidden inside."
+        },
+        {
+          "label": "C",
+          "text": "A far deeper revelation emerged in 2005 through an international research project employing custom high-resolution X-ray micro-focus computed tomography alongside surface imaging known as polynomial texture mapping. Scanning the fragments in three dimensions allowed researchers to count exact gear teeth and read previously invisible micro-inscriptions—some letters barely two millimetres tall—engraved on internal cover plates. Those texts functioned effectively as a built-in user manual, confirming that the machine was operated by turning a hand crank on its wooden casing to rotate pointers across front and rear bronze dials."
+        },
+        {
+          "label": "D",
+          "text": "Detailed reconstruction of the gear trains uncovered astonishing mathematical ingenuity. The front dial tracked the positions of the Sun and Moon through the zodiac alongside a 365-day Egyptian calendar ring that could be adjusted for leap years. Most remarkably, an epicyclic pin-and-slot gear arrangement mounted slightly off-centre reproduced the subtle speeding up and slowing down of the Moon's elliptical orbit—a celestial irregularity first described mathematically by the astronomer Hipparchus. On the back face, two spiral dials traced the nineteen-year Metonic calendar cycle and the 223-month Saros eclipse cycle, predicting not only when lunar and solar eclipses would occur, but even their approximate timing and colour."
+        },
+        {
+          "label": "E",
+          "text": "The mechanism did not merely serve abstract astronomy; it also anchored civic life. A small subsidiary dial inside the upper spiral tracked the four-year Olympiad cycle, displaying the names of major pan-Hellenic athletic festivals including Olympia, Delphi, Isthmia, and Nemea. By linking celestial rhythms to communal festivals and agricultural calendars, the device reflected an ancient Greek worldview in which cosmos and society operated according to unified, discoverable laws. Scholars still debate who built it: some point to the workshop of the philosopher Posidonius on Rhodes, while others note dialect clues in the calendar inscriptions pointing toward Syracuse or Corinth."
+        },
+        {
+          "label": "F",
+          "text": "Perhaps the greatest mystery surrounding the Antikythera Mechanism is why no comparable geared instruments survive from the ensuing thousand years. Historians doubt that the device was an isolated miracle; such precision implies generations of incremental craftsmanship and specialised metalworking tools. Instead, bronze was routinely melted down and recycled once empires collapsed or instruments broke, leaving almost no archaeological trace. Only when geared astronomical astrolabes appeared in the medieval Islamic world and mechanical cathedral clocks arose in fourteenth-century Europe did humanity match—and eventually surpass—the bronze intelligence recovered from the Aegean floor."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p2-g1",
+          "rangeLabel": "Questions 14–18",
+          "instruction": "Reading Passage 2 has six paragraphs, A–F. Which paragraph contains the following information? Choose the correct letter, A–F, for each question.",
+          "type": "match",
+          "sharedOptions": ["A", "B", "C", "D", "E", "F"],
+          "questions": [
+            {
+              "number": 14,
+              "type": "match",
+              "prompt": "An explanation of why similar ancient geared devices have rarely survived into modern times.",
+              "answer": "F",
+              "explanation": "Paragraph F explains that bronze was 'routinely melted down and recycled once empires collapsed or instruments broke, leaving almost no archaeological trace.' (প্যারাগ্রাফ F-তে ব্রোঞ্জ গলিয়ে পুনর্ব্যবহার করার কারণে পুরোনো যন্ত্র টিকে না থাকার কারণ বলা হয়েছে।)"
+            },
+            {
+              "number": 15,
+              "type": "match",
+              "prompt": "The accidental discovery of the shipwreck during bad weather.",
+              "answer": "A",
+              "explanation": "Paragraph A describes Greek sponge divers seeking shelter from a Mediterranean gale off Antikythera and finding the Roman cargo vessel. (প্যারাগ্রাফ A-তে ঝড়ের কবল থেকে বাঁচতে গিয়ে দুর্ঘটনাবশত জাহাজের ধ্বংসাবশেষ আবিষ্কারের কথা আছে।)"
+            },
+            {
+              "number": 16,
+              "type": "match",
+              "prompt": "How tiny hidden inscriptions served as operating instructions for the device.",
+              "answer": "C",
+              "explanation": "Paragraph C notes that micro-inscriptions on internal cover plates 'functioned effectively as a built-in user manual'. (প্যারাগ্রাফ C-তে ক্ষুদ্র খোদাই করা লেখাগুলো কীভাবে ইউজার ম্যানুয়াল হিসেবে কাজ করত তা বলা হয়েছে।)"
+            },
+            {
+              "number": 17,
+              "type": "match",
+              "prompt": "A reference to how the machine kept track of major ancient Greek sporting events.",
+              "answer": "E",
+              "explanation": "Paragraph E describes a subsidiary dial tracking the four-year Olympiad cycle and displaying pan-Hellenic athletic festivals such as Olympia and Delphi. (প্যারাগ্রাফ E-তে প্রাচীন গ্রিক ক্রীড়া উৎসব ট্র্যাক করার ডায়ালের কথা আছে।)"
+            },
+            {
+              "number": 18,
+              "type": "match",
+              "prompt": "The mechanical feature used to model variations in the Moon's orbital speed.",
+              "answer": "D",
+              "explanation": "Paragraph D explains that 'an epicyclic pin-and-slot gear arrangement mounted slightly off-centre reproduced the subtle speeding up and slowing down of the Moon's elliptical orbit.' (প্যারাগ্রাফ D-তে চাঁদের কক্ষপথের গতির পরিবর্তন দেখানোর গিয়ার প্রযুক্তির বিবরণ আছে।)"
+            }
+          ]
+        },
+        {
+          "id": "p2-g2",
+          "rangeLabel": "Questions 19–22",
+          "instruction": "Choose the correct letter, A, B, C or D.",
+          "type": "mcq",
+          "questions": [
+            {
+              "number": 19,
+              "type": "mcq",
+              "prompt": "Why was the corroded bronze lump initially overlooked after being brought up from the shipwreck?",
+              "options": [
+                "A. Divers assumed it was a broken fragment of a marble statue.",
+                "B. Its gear teeth and inscriptions were concealed until the crust split open later.",
+                "C. Museum curators believed it came from a nineteenth-century vessel.",
+                "D. It was damaged beyond recognition during transport to Athens."
+              ],
+              "answer": "B. Its gear teeth and inscriptions were concealed until the crust split open later.",
+              "explanation": "Paragraph A states that it looked like a corroded lump of bronze and calcified wood until 'the encrustation split open at the National Archaeological Museum in Athens', revealing gear teeth and inscriptions. (খোলস ফেটে যাওয়ার আগে গিয়ারের দাঁত ও লেখা দেখা যায়নি।)"
+            },
+            {
+              "number": 20,
+              "type": "mcq",
+              "prompt": "What prevented researchers from taking the Antikythera fragments apart physically?",
+              "options": [
+                "A. Greek heritage laws prohibited touching any metal artefacts.",
+                "B. The fragments were fused together by heavy oxidation and were too fragile.",
+                "C. The wooden casing was permanently sealed with molten lead.",
+                "D. Earlier curators had glued the eighty-two pieces into a single block."
+              ],
+              "answer": "B. The fragments were fused together by heavy oxidation and were too fragile.",
+              "explanation": "Paragraph B notes: 'Because the fragile fragments were fused into eighty-two heavily oxidised pieces, physical disassembly was impossible.' (অতিরিক্ত জারণ ও ভঙ্গুরতার কারণে টুকরোগুলো আলাদা করা অসম্ভব ছিল।)"
+            },
+            {
+              "number": 21,
+              "type": "mcq",
+              "prompt": "What did the 2005 imaging project achieve that earlier 1970s X-rays could not?",
+              "options": [
+                "A. It proved that the device was powered by falling water rather than a crank.",
+                "B. It restored the original wooden box to working condition.",
+                "C. It enabled accurate tooth counts and reading of microscopic internal text in 3D.",
+                "D. It identified the exact name of the craftsman who forged the gears."
+              ],
+              "answer": "C. It enabled accurate tooth counts and reading of microscopic internal text in 3D.",
+              "explanation": "Paragraph C explains that 3D micro-focus CT and polynomial texture mapping allowed researchers 'to count exact gear teeth and read previously invisible micro-inscriptions'. (২০০৫ সালের থ্রিডি স্ক্যানে গিয়ারের দাঁত গোনা ও ক্ষুদ্র লেখা পড়া সম্ভব হয়।)"
+            },
+            {
+              "number": 22,
+              "type": "mcq",
+              "prompt": "Why do scholars remain uncertain about the exact geographical origin of the mechanism?",
+              "options": [
+                "A. The calendar inscriptions contain dialect features pointing to different regions than Rhodes.",
+                "B. No Greek astronomer had written about eclipse cycles before the first century BCE.",
+                "C. The Roman cargo ship had no record of its departure port.",
+                "D. The front dial uses exclusively Babylonian symbols."
+              ],
+              "answer": "A. The calendar inscriptions contain dialect features pointing to different regions than Rhodes.",
+              "explanation": "Paragraph E notes that while some point to Posidonius's workshop on Rhodes, 'others note dialect clues in the calendar inscriptions pointing toward Syracuse or Corinth.' (রোডস ছাড়াও সিরাকিউজ বা করিন্থের উপভাষার চিহ্ন থাকায় উৎস নিয়ে বিতর্ক রয়েছে।)"
+            }
+          ]
+        },
+        {
+          "id": "p2-g3",
+          "rangeLabel": "Questions 23–26",
+          "instruction": "Complete the summary below. Choose ONE WORD AND/OR A NUMBER from the passage for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 23,
+              "type": "fill",
+              "prompt": "In the 1970s, gamma-ray and X-ray scans revealed a minimum of ___ interlocking bronze gears inside the fragments.",
+              "answer": "thirty",
+              "acceptedAnswers": ["thirty", "30"],
+              "explanation": "Paragraph B: 'revealing at least thirty interlocking bronze gears hidden inside.' (সঠিক উত্তর: thirty।)"
+            },
+            {
+              "number": 24,
+              "type": "fill",
+              "prompt": "Users operated the astronomical device by turning a hand ___ attached to its wooden housing.",
+              "answer": "crank",
+              "explanation": "Paragraph C: 'the machine was operated by turning a hand crank on its wooden casing to rotate pointers across front and rear bronze dials.' (সঠিক শব্দ: crank।)"
+            },
+            {
+              "number": 25,
+              "type": "fill",
+              "prompt": "On the rear face, the 223-month Saros spiral dial could predict the timing and even the ___ of eclipses.",
+              "answer": "colour",
+              "acceptedAnswers": ["colour", "color"],
+              "explanation": "Paragraph D: 'predicting not only when lunar and solar eclipses would occur, but even their approximate timing and colour.' (সঠিক শব্দ: colour।)"
+            },
+            {
+              "number": 26,
+              "type": "fill",
+              "prompt": "Comparable mechanical complexity did not reappear until medieval Islamic astrolabes and fourteenth-century European cathedral ___.",
+              "answer": "clocks",
+              "explanation": "Paragraph F: 'Only when geared astronomical astrolabes appeared in the medieval Islamic world and mechanical cathedral clocks arose in fourteenth-century Europe...' (সঠিক শব্দ: clocks।)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "title": "Digital Minimalism and Attention Restoration in Knowledge Work",
+      "subtitle": "You should spend about 20 minutes on Questions 27–40, which are based on Reading Passage 3 below.",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Over the past two decades, white-collar workplaces have undergone a quiet transformation in how tasks are coordinated. Instant messaging channels, cloud document alerts, and mobile email clients promise frictionless collaboration, allowing distributed teams to resolve queries in seconds rather than days. Yet empirical studies of knowledge workers reveal an unsettling paradox: as communication tools have grown faster, sustained intellectual output has increasingly fractured. Observational research tracking software engineers, analysts, and academics indicates that the average employee switches between digital windows every few minutes, rarely enjoying an unbroken forty-minute block in which to wrestle with complex problems."
+        },
+        {
+          "label": "B",
+          "text": "Cognitive psychologist Sophie Leroy coined the term 'attention residue' to describe the hidden cost of this constant context switching. When a worker pauses a demanding report to answer a seemingly trivial chat message, their mind does not instantaneously snap back to the original task once the notification is cleared. Instead, a measurable portion of working memory remains preoccupied with the interrupted exchange for several minutes afterward. Repeated dozens of times per day, these micro-interruptions degrade analytical accuracy, heighten subjective stress, and leave employees feeling exhausted at five o'clock despite having completed remarkably little substantive work."
+        },
+        {
+          "label": "C",
+          "text": "In response, a growing movement known as digital minimalism has urged professionals to reconsider their default relationship with workplace and personal software. Far from advocating a nostalgic retreat from modern technology, proponents argue for strict intentionality: adopting a digital tool only when its concrete benefits decisively outweigh its cognitive tax. Computer scientist Cal Newport and allied organisational theorists contend that knowledge work thrives when 'deep work'—distraction-free concentration that pushes cognitive capabilities—is deliberately segregated from 'shallow work' such as scheduling, inbox triage, and routine status updates."
+        },
+        {
+          "label": "D",
+          "text": "Complementing these workflow reforms is Attention Restoration Theory, originally formulated by environmental psychologists Rachel and Stephen Kaplan in the late 1980s. The Kaplans distinguished between 'directed attention', the effortful mental focus required to read dense spreadsheets or filter out irrelevant stimuli, and 'soft fascination', the effortless engagement elicited by natural settings such as rustling leaves, moving clouds, or flowing water. Because directed attention relies on finite neural resources that fatigue over extended sessions, brief pauses spent scrolling through social media feeds fail to restore cognitive vitality; they merely substitute one demanding stream of stimuli for another. Stepping outdoors into a park, or even gazing briefly at greenery through a window, allows depleted attentional circuits to replenish."
+        },
+        {
+          "label": "E",
+          "text": "Critics, however, caution against treating digital overload purely as a failure of individual willpower. Organisational sociologists observe that when junior staff silence their messaging apps to protect deep focus, they often incur subtle reputational penalties from managers who equate rapid replies with dedication. In fiercely competitive firms, constant availability functions as a performative signal of commitment rather than a genuine measure of productivity. Expecting individual employees to practise digital minimalism inside a hyper-responsive corporate culture is therefore akin to asking swimmers to stay dry while immersed in a fast-moving river."
+        },
+        {
+          "label": "F",
+          "text": "Consequently, the most durable gains appear to emerge when attention management is redesigned at the team level rather than left to personal discipline. Pilot trials at several European technology and consulting firms have experimented with collective 'quiet hours', asynchronous decision logs, and explicit response-time norms that distinguish urgent emergencies from routine questions. Early evaluations across participating departments show encouraging reductions in chronic burnout alongside steadier, higher-quality project delivery, though managers initially reported discomfort at losing instant visibility into employees' moment-by-moment activity. Ultimately, protecting human attention in an era of ubiquitous digital connectivity may prove less a technical challenge than a cultural test of whether modern organisations genuinely value visible busyness or sustained cognitive depth."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p3-g1",
+          "rangeLabel": "Questions 27–31",
+          "instruction": "Do the following statements agree with the views of the writer in Reading Passage 3? Choose YES if the statement agrees with the views of the writer, NO if the statement contradicts the views of the writer, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+          "type": "ynng",
+          "questions": [
+            {
+              "number": 27,
+              "type": "ynng",
+              "prompt": "Faster workplace communication tools have generally made it easier for knowledge workers to maintain long periods of uninterrupted concentration.",
+              "answer": "NO",
+              "explanation": "Paragraph A states the opposite paradox: 'as communication tools have grown faster, sustained intellectual output has increasingly fractured', and employees rarely enjoy an unbroken forty-minute block. (দ্রুত যোগাযোগের টুল আসার পর দীর্ঘসময় মনোযোগ ধরে রাখা বরং কমে গেছে।)"
+            },
+            {
+              "number": 28,
+              "type": "ynng",
+              "prompt": "Digital minimalism encourages professionals to abandon modern digital software altogether.",
+              "answer": "NO",
+              "explanation": "Paragraph C explicitly clarifies: 'Far from advocating a nostalgic retreat from modern technology, proponents argue for strict intentionality: adopting a digital tool only when its concrete benefits decisively outweigh its cognitive tax.' (ডিজিটাল মিনিমালিজম প্রযুক্তি পুরোপুরি ছাড়তে বলে না, বরং সচেতনভাবে ব্যবহার করতে বলে।)"
+            },
+            {
+              "number": 29,
+              "type": "ynng",
+              "prompt": "Checking social media during a work break is an effective way to restore fatigued directed attention.",
+              "answer": "NO",
+              "explanation": "Paragraph D states that 'brief pauses spent scrolling through social media feeds fail to restore cognitive vitality; they merely substitute one demanding stream of stimuli for another.' (বিরতির সময় সোশ্যাল মিডিয়া দেখলে মনোযোগ পুনরুদ্ধার হয় না।)"
+            },
+            {
+              "number": 30,
+              "type": "ynng",
+              "prompt": "Remote workers experience significantly more attention residue than employees working in open-plan offices.",
+              "answer": "NOT GIVEN",
+              "explanation": "The passage discusses distributed teams and attention residue, but never compares the amount of attention residue between remote workers and open-plan office staff. (রিমোট ও অফিস কর্মীদের মধ্যে অ্যাটেনশন রেসিডিউ-এর কোনো তুলনা প্যাসেজে নেই।)"
+            },
+            {
+              "number": 31,
+              "type": "ynng",
+              "prompt": "Individual discipline alone is unlikely to overcome digital overload if the surrounding company culture rewards instant replies.",
+              "answer": "YES",
+              "explanation": "Paragraphs E and F agree with this view, comparing individual minimalism in a hyper-responsive culture to 'asking swimmers to stay dry while immersed in a fast-moving river', and concluding that durable gains require team-level redesign. (প্রতিষ্ঠানের সংস্কৃতি না বদলালে কেবল ব্যক্তিগত শৃঙ্খলায় ডিজিটাল ওভারলোড দূর করা সম্ভব নয়।)"
+            }
+          ]
+        },
+        {
+          "id": "p3-g2",
+          "rangeLabel": "Questions 32–36",
+          "instruction": "Choose the correct letter, A, B, C or D.",
+          "type": "mcq",
+          "questions": [
+            {
+              "number": 32,
+              "type": "mcq",
+              "prompt": "What does Sophie Leroy's concept of 'attention residue' refer to?",
+              "options": [
+                "A. The long-term memory loss caused by working extended overtime hours.",
+                "B. The lingering mental distraction that remains after switching briefly to another task.",
+                "C. The physical eye strain resulting from reading spreadsheets on bright screens.",
+                "D. The tendency of workers to forget passwords across multiple cloud platforms."
+              ],
+              "answer": "B. The lingering mental distraction that remains after switching briefly to another task.",
+              "explanation": "Paragraph B explains that after answering a brief message, 'a measurable portion of working memory remains preoccupied with the interrupted exchange for several minutes afterward.' (এক কাজ থেকে অন্য কাজে যাওয়ার পর আগের কাজের চিন্তা মাথায় থেকে যাওয়াই অ্যাটেনশন রেসিডিউ।)"
+            },
+            {
+              "number": 33,
+              "type": "mcq",
+              "prompt": "According to Paragraph C, how should 'deep work' and 'shallow work' be organised?",
+              "options": [
+                "A. They should be deliberately separated rather than mixed continuously.",
+                "B. Shallow work should be automated completely before deep work begins.",
+                "C. Junior employees should handle shallow work while senior managers do deep work.",
+                "D. Both types should be performed simultaneously to maximise daily output."
+              ],
+              "answer": "A. They should be deliberately separated rather than mixed continuously.",
+              "explanation": "Paragraph C states that knowledge work thrives when deep work 'is deliberately segregated from shallow work such as scheduling, inbox triage, and routine status updates.' (ডিপ ওয়ার্ক ও শ্যালো ওয়ার্ক সচেতনভাবে আলাদা রাখা উচিত।)"
+            },
+            {
+              "number": 34,
+              "type": "mcq",
+              "prompt": "Why does natural scenery help restore mental energy according to Attention Restoration Theory?",
+              "options": [
+                "A. It eliminates all external sensory input from the environment.",
+                "B. It triggers effortless 'soft fascination' that lets directed attention circuits recover.",
+                "C. It forces the brain to practise filtering out distracting background noise.",
+                "D. It increases heart rate and adrenaline levels during office breaks."
+              ],
+              "answer": "B. It triggers effortless 'soft fascination' that lets directed attention circuits recover.",
+              "explanation": "Paragraph D explains that natural settings elicit effortless 'soft fascination', allowing depleted directed attention circuits to replenish. (প্রাকৃতিক দৃশ্য সহজাত 'সফট ফ্যাসিনেশন' তৈরি করে, যা ক্লান্ত মনোযোগ পুনরুদ্ধারে সাহায্য করে।)"
+            },
+            {
+              "number": 35,
+              "type": "mcq",
+              "prompt": "Why might junior employees hesitate to mute their workplace chat notifications?",
+              "options": [
+                "A. Company software automatically blocks employees from changing notification settings.",
+                "B. They risk being judged as less committed by managers who value immediate replies.",
+                "C. They prefer answering routine messages rather than working on complex reports.",
+                "D. Clients generally refuse to communicate through asynchronous logs."
+              ],
+              "answer": "B. They risk being judged as less committed by managers who value immediate replies.",
+              "explanation": "Paragraph E explains that junior staff 'often incur subtle reputational penalties from managers who equate rapid replies with dedication.' (দ্রুত উত্তর না দিলে ম্যানেজাররা তাদের কম নিবেদিত মনে করতে পারেন বলে তারা আশঙ্কা করে।)"
+            },
+            {
+              "number": 36,
+              "type": "mcq",
+              "prompt": "What initial difficulty was observed during team-level quiet-hour trials in European firms?",
+              "options": [
+                "A. Project delivery timelines slowed down noticeably during the first quarter.",
+                "B. Employees reported higher levels of burnout from longer uninterrupted sessions.",
+                "C. Managers felt uneasy about having less immediate visibility into staff activity.",
+                "D. Urgent customer emergencies were routinely missed during quiet hours."
+              ],
+              "answer": "C. Managers felt uneasy about having less immediate visibility into staff activity.",
+              "explanation": "Paragraph F notes that despite lower burnout and steadier delivery, 'managers initially reported discomfort at losing instant visibility into employees' moment-by-moment activity.' (কর্মীদের তাৎক্ষণিক কার্যক্রম দেখতে না পাওয়ায় ম্যানেজাররা শুরুতে অস্বস্তি বোধ করেছিলেন।)"
+            }
+          ]
+        },
+        {
+          "id": "p3-g3",
+          "rangeLabel": "Questions 37–40",
+          "instruction": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 37,
+              "type": "fill",
+              "prompt": "Frequent micro-interruptions reduce analytical ___ and increase feelings of stress.",
+              "answer": "accuracy",
+              "explanation": "Paragraph B: 'Repeated dozens of times per day, these micro-interruptions degrade analytical accuracy, heighten subjective stress...' (সঠিক শব্দ: accuracy।)"
+            },
+            {
+              "number": 38,
+              "type": "fill",
+              "prompt": "In competitive companies, staying constantly available acts as a performative ___ of dedication.",
+              "answer": "signal",
+              "explanation": "Paragraph E: 'constant availability functions as a performative signal of commitment rather than a genuine measure of productivity.' (সঠিক শব্দ: signal।)"
+            },
+            {
+              "number": 39,
+              "type": "fill",
+              "prompt": "European pilot programmes tested collective quiet hours, clear response-time norms, and asynchronous decision ___.",
+              "answer": "logs",
+              "explanation": "Paragraph F: 'experimented with collective quiet hours, asynchronous decision logs, and explicit response-time norms'. (সঠিক শব্দ: logs।)"
+            },
+            {
+              "number": 40,
+              "type": "fill",
+              "prompt": "Ultimately, safeguarding attention tests whether workplaces prioritise visible ___ over real cognitive depth.",
+              "answer": "busyness",
+              "explanation": "Paragraph F: 'a cultural test of whether organisations value visible busyness or genuine cognitive depth.' (সঠিক শব্দ: busyness।)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

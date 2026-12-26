@@ -1,0 +1,507 @@
+{
+  "testId": "test-18",
+  "title": "Academic Mock Test 18",
+  "durationMinutes": 60,
+  "passages": [
+    {
+      "part": 1,
+      "title": "Agrivoltaics: Co-Locating Solar Panels and Food Crops",
+      "subtitle": "You should spend about 20 minutes on Questions 1–13, which are based on Reading Passage 1 below.",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "As nations race to decarbonise electricity grids while feeding a projected global population of nearly ten billion by 2050, competition for flat, sunlit land has sharpened dramatically. Utility-scale solar farms are frequently sited on former pasture or arable fields, prompting concern among rural communities that renewable energy threatens local food security. In response, agronomists and solar engineers have championed agrivoltaics—a dual-use approach that elevates photovoltaic panels on raised steel racks so crops can grow or livestock can graze directly underneath. First proposed conceptually in 1981 by German physicists Adolf Goetzberger and Armin Zastrow, the practice has expanded rapidly over the past decade across Japan, France, India, and the arid American Southwest."
+        },
+        {
+          "label": "B",
+          "text": "At first glance, shading agricultural land appears counterproductive, since plants require sunlight to drive photosynthesis. Yet many food crops reach a light-saturation point well before midday desert sun peaks; beyond that threshold, excess solar radiation adds heat stress without increasing growth. By filtering intense afternoon glare, elevated panels create a cooler microclimate beneath the array. Field trials led by the University of Arizona demonstrated that chiltepin peppers and cherry tomatoes grown under elevated solar panels yielded substantially more fruit than identical plants in open sun, while retaining higher soil moisture between irrigation cycles."
+        },
+        {
+          "label": "C",
+          "text": "Surprisingly, the partnership benefits electricity generation as well. Standard silicon solar modules lose conversion efficiency whenever their surface temperature climbs above 25 degrees Celsius. Because growing plants continuously release water vapour through a process called transpiration, crops beneath an agrivoltaic canopy act like a natural evaporative cooler. In Arizona test plots, panels positioned above irrigated vegetation stayed roughly nine degrees Celsius cooler during summer afternoons than panels mounted over bare gravel, lifting electrical output by up to three percent during peak demand hours."
+        },
+        {
+          "label": "D",
+          "text": "Not every species thrives in partial shade, however, making crop selection critical. Leafy greens such as lettuce, spinach, and kale, alongside berries and root vegetables like radishes, generally adapt well to intermittent shadows. By contrast, sun-hungry staples such as maize and wheat often suffer measurable yield drops unless panel rows are spaced widely apart or fitted with semi-transparent glass. To bridge this gap, several European pilot farms employ single-axis tracking panels whose tilt angles are adjusted algorithmically throughout the day, prioritising sunlight for crops during delicate sprouting stages and angling toward maximum power generation after harvest."
+        },
+        {
+          "label": "E",
+          "text": "Beyond horticulture, agrivoltaics has found a low-cost ally in pastoral farming. Across northern Europe and Australia, solar developers increasingly invite shepherds to graze flocks of sheep beneath standard-height arrays. Sheep keep weeds trimmed without the fuel costs or panel-scratching risks of mechanical mowers, while the panels shelter animals from harsh wind and midday heat. Farmers also report improved fleece quality and lower veterinary stress, although cattle and goats are usually excluded because heavier beasts can damage racking supports and goats notoriously chew insulated wiring."
+        },
+        {
+          "label": "F",
+          "text": "Despite these synergies, significant economic and engineering hurdles remain. Raising panels three to four metres high so combine harvesters and tractors can pass underneath requires heavier foundations and reinforced steel, pushing upfront installation costs twenty to forty percent above conventional ground-mounted arrays. Furthermore, agricultural zoning regulations in many countries still penalise landowners who combine energy and farming, revoking rural tax exemptions once electricity is sold to the grid. Proponents argue that updated subsidies, standardised insurance policies, and shared grid-connection fees will be essential before agrivoltaics shifts from boutique demonstration plots to mainstream rural infrastructure."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p1-g1",
+          "rangeLabel": "Questions 1–6",
+          "instruction": "Do the following statements agree with the information given in Reading Passage 1? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+          "type": "tfng",
+          "questions": [
+            {
+              "number": 1,
+              "type": "tfng",
+              "prompt": "The concept of combining solar panels with agriculture was first introduced in the 1980s by two German physicists.",
+              "answer": "TRUE",
+              "explanation": "Paragraph A states that agrivoltaics was 'First proposed conceptually in 1981 by German physicists Adolf Goetzberger and Armin Zastrow'. (প্যারাগ্রাফ A অনুযায়ী ১৯৮১ সালে দুজন জার্মান পদার্থবিজ্ঞানী প্রথম এই ধারণা দেন।)"
+            },
+            {
+              "number": 2,
+              "type": "tfng",
+              "prompt": "All food crops experience slower growth when exposed to partial shade beneath solar arrays.",
+              "answer": "FALSE",
+              "explanation": "Paragraph B explains that many crops reach a light-saturation point before midday sun peaks, and University of Arizona trials showed chiltepin peppers and cherry tomatoes yielded substantially more fruit under elevated panels. (প্যারাগ্রাফ B অনুযায়ী সব ফসল ছায়ায় ক্ষতিগ্রস্ত হয় না; বরং কিছু ফসলের ফলন বাড়ে।)"
+            },
+            {
+              "number": 3,
+              "type": "tfng",
+              "prompt": "Japan currently generates more electricity from agrivoltaic installations than France or India.",
+              "answer": "NOT GIVEN",
+              "explanation": "Paragraph A mentions that agrivoltaics has expanded rapidly across Japan, France, India, and the US Southwest, but makes no comparison of their electricity generation totals. (জাপান ফ্রান্স বা ভারতের চেয়ে বেশি বিদ্যুৎ উৎপাদন করে কিনা তা প্যাসেজে বলা নেই।)"
+            },
+            {
+              "number": 4,
+              "type": "tfng",
+              "prompt": "Moisture released by plants growing underneath solar panels can help improve the panels' electrical output.",
+              "answer": "TRUE",
+              "explanation": "Paragraph C explains that plant transpiration cools the panels by roughly nine degrees Celsius in Arizona plots, 'lifting electrical output by up to three percent during peak demand hours.' (উদ্ভিদের প্রস্বেদনের ফলে প্যানেল ঠান্ডা থাকে এবং বিদ্যুৎ উৎপাদন বাড়ে।)"
+            },
+            {
+              "number": 5,
+              "type": "tfng",
+              "prompt": "Goats are preferred over sheep for controlling weeds beneath solar arrays because they graze more thoroughly.",
+              "answer": "FALSE",
+              "explanation": "Paragraph E states that sheep are widely used while 'cattle and goats are usually excluded because heavier beasts can damage racking supports and goats notoriously chew insulated wiring.' (ছাগল তার চিবিয়ে নষ্ট করে বলে সাধারণত ভেড়াকেই বেছে নেওয়া হয়, ছাগল বাদ দেওয়া হয়।)"
+            },
+            {
+              "number": 6,
+              "type": "tfng",
+              "prompt": "Insurance companies in Europe have already created a unified policy covering agrivoltaic machinery.",
+              "answer": "NOT GIVEN",
+              "explanation": "Paragraph F notes that 'standardised insurance policies... will be essential' in the future, but does not state that European insurers have already created one. (ইউরোপে ইতিমধ্যে একক বীমা নীতি তৈরি হয়েছে কিনা তা প্যাসেজে উল্লেখ নেই।)"
+            }
+          ]
+        },
+        {
+          "id": "p1-g2",
+          "rangeLabel": "Questions 7–13",
+          "instruction": "Complete the notes below. Choose ONE WORD ONLY from the passage for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 7,
+              "type": "fill",
+              "prompt": "Elevated solar arrays shield crops from intense afternoon glare, forming a cooler ___ beneath the panels.",
+              "answer": "microclimate",
+              "explanation": "Paragraph B: 'elevated panels create a cooler microclimate beneath the array.' (সঠিক শব্দ: microclimate।)"
+            },
+            {
+              "number": 8,
+              "type": "fill",
+              "prompt": "Water vapour released by plants through ___ helps keep overhead silicon modules cooler.",
+              "answer": "transpiration",
+              "explanation": "Paragraph C: 'growing plants continuously release water vapour through a process called transpiration'. (সঠিক শব্দ: transpiration।)"
+            },
+            {
+              "number": 9,
+              "type": "fill",
+              "prompt": "Compared with panels over bare ___, modules above irrigated crops remained around nine degrees Celsius cooler.",
+              "answer": "gravel",
+              "explanation": "Paragraph C: 'stayed roughly nine degrees Celsius cooler during summer afternoons than panels mounted over bare gravel'. (সঠিক শব্দ: gravel।)"
+            },
+            {
+              "number": 10,
+              "type": "fill",
+              "prompt": "Sun-loving crops like ___ and wheat can suffer yield reductions unless panel spacing is widened.",
+              "answer": "maize",
+              "explanation": "Paragraph D: 'sun-hungry staples such as maize and wheat often suffer measurable yield drops'. (সঠিক শব্দ: maize।)"
+            },
+            {
+              "number": 11,
+              "type": "fill",
+              "prompt": "Sheep grazing under panels eliminate the risk of mechanical ___ scratching solar surfaces.",
+              "answer": "mowers",
+              "explanation": "Paragraph E: 'Sheep keep weeds trimmed without the fuel costs or panel-scratching risks of mechanical mowers'. (সঠিক শব্দ: mowers।)"
+            },
+            {
+              "number": 12,
+              "type": "fill",
+              "prompt": "Shepherds grazing flocks under arrays also observe better ___ quality and reduced animal stress.",
+              "answer": "fleece",
+              "explanation": "Paragraph E: 'Farmers also report improved fleece quality and lower veterinary stress'. (সঠিক শব্দ: fleece।)"
+            },
+            {
+              "number": 13,
+              "type": "fill",
+              "prompt": "Mounting panels high enough for ___ and combine harvesters increases structural costs significantly.",
+              "answer": "tractors",
+              "explanation": "Paragraph F: 'Raising panels three to four metres high so combine harvesters and tractors can pass underneath'. (সঠিক শব্দ: tractors।)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "title": "From Variolation to mRNA: A Brief History of Vaccination",
+      "subtitle": "You should spend about 20 minutes on Questions 14–26, which are based on Reading Passage 2 below.",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Long before germ theory explained why infectious diseases spread, physicians in Asia and the Ottoman Empire noticed a vital pattern: survivors of smallpox never contracted the deadly illness a second time. By the sixteenth century, Chinese healers were grinding dried smallpox scabs into a fine powder and blowing it into a healthy patient's nostrils through a silver tube, while practitioners in Constantinople inserted minute amounts of fluid from mild pustules into tiny skin scratches. This procedure, known as variolation, induced a controlled infection that usually conferred lifelong immunity. However, it remained hazardous: roughly two percent of variolated individuals died, and inoculated patients could accidentally spark fresh community outbreaks."
+        },
+        {
+          "label": "B",
+          "text": "A decisive breakthrough arrived in rural England in 1796, when country doctor Edward Jenner investigated folk wisdom claiming that dairymaids who caught cowpox—a mild bovine ailment—seemed immune to smallpox. Jenner inoculated an eight-year-old boy named James Phipps with matter taken from a cowpox lesion on a milkmaid's hand. Weeks later, when Jenner controversially exposed the boy to live smallpox virus, Phipps remained completely healthy. Naming the method 'vaccination' after vacca, the Latin word for cow, Jenner offered a far safer alternative to variolation. Within a decade, European governments and even Spanish royal expeditions were transporting cowpox lymph across oceans to immunise colonial populations."
+        },
+        {
+          "label": "C",
+          "text": "For nearly a century, smallpox vaccination stood alone because no one understood how to replicate Jenner's success against other pathogens. That changed in the 1880s when French chemist Louis Pasteur discovered that microbes could be deliberately weakened—or attenuated—in the laboratory. After returning from holiday to find that aged cultures of fowl cholera bacteria failed to kill chickens and instead protected them against fresh virulent strains, Pasteur engineered attenuated vaccines for anthrax and rabies. Soon afterward, immunologists developed inactivated vaccines using heat- or chemical-killed pathogens, followed in the twentieth century by subunit vaccines that present only purified surface proteins rather than whole organisms."
+        },
+        {
+          "label": "D",
+          "text": "Scientific triumph did not automatically guarantee global eradication; logistics proved just as demanding as laboratory discovery. Traditional liquid smallpox vaccines spoiled rapidly in tropical heat, thwarting campaigns in Africa and South Asia. During the 1950s, British microbiologist Leslie Collier perfected a freeze-drying technique that kept vaccine potency intact for weeks without refrigeration. Paired with Benjamin Rubin's bifurcated needle—a simple two-pronged steel tool requiring a fraction of the usual dose—and a 'ring vaccination' strategy that targeted contacts around each new case, the World Health Organization officially declared smallpox eradicated in 1980, the first human disease ever wiped from the planet."
+        },
+        {
+          "label": "E",
+          "text": "A fundamentally different paradigm emerged in the twenty-first century with messenger RNA (mRNA) vaccines. Rather than injecting weakened microbes or lab-grown proteins, mRNA platforms deliver a fragile genetic blueprint wrapped inside microscopic lipid nanoparticles. Once inside human cells, cellular ribosomes read the temporary instructions to manufacture a harmless fragment of a viral protein, prompting the immune system to build antibodies and memory cells before the mRNA degrades harmlessly within days. Pioneers Katalin Karikó and Drew Weissman spent years overcoming severe inflammatory reactions to synthetic RNA by modifying one of its chemical building blocks, pseudouridine—work that enabled rapid vaccine development during the COVID-19 pandemic."
+        },
+        {
+          "label": "F",
+          "text": "Looking ahead, vaccine scientists are applying these genetic and structural insights to some of medicine's most elusive targets, including malaria, tuberculosis, and universal influenza shots capable of neutralising rapidly mutating strains. Yet historians of public health emphasise that biological ingenuity alone has never been sufficient. From nineteenth-century anti-vaccination leagues in Victorian Britain to contemporary digital misinformation, public trust, transparent safety monitoring, and equitable manufacturing capacity in low-income regions remain decisive factors determining whether future breakthroughs translate into saved lives."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p2-g1",
+          "rangeLabel": "Questions 14–18",
+          "instruction": "Reading Passage 2 has six paragraphs, A–F. Which paragraph contains the following information? Choose the correct letter, A–F, for each question.",
+          "type": "match",
+          "sharedOptions": ["A", "B", "C", "D", "E", "F"],
+          "questions": [
+            {
+              "number": 14,
+              "type": "match",
+              "prompt": "An accidental laboratory observation that helped launch the deliberate weakening of disease-causing microbes.",
+              "answer": "C",
+              "explanation": "Paragraph C describes how Louis Pasteur returned from holiday to find aged fowl cholera cultures failed to kill chickens and instead protected them, inspiring attenuated vaccines. (প্যারাগ্রাফ C-তে পাস্তুরের ল্যাবরেটরি পর্যবেক্ষণের বিবরণ আছে।)"
+            },
+            {
+              "number": 15,
+              "type": "match",
+              "prompt": "Practical innovations that allowed immunisation teams to reach hot climates without continuous cold storage.",
+              "answer": "D",
+              "explanation": "Paragraph D details Leslie Collier's freeze-drying technique that preserved potency without refrigeration, alongside the bifurcated needle and ring vaccination. (প্যারাগ্রাফ D-তে ফ্রিজ-ড্রাইং প্রযুক্তির কথা আছে যা রেফ্রিজারেশন ছাড়াই গরম অঞ্চলে টিকা পৌঁছে দিতে সাহায্য করে।)"
+            },
+            {
+              "number": 16,
+              "type": "match",
+              "prompt": "The explanation of a chemical adjustment that prevented synthetic genetic material from triggering harmful inflammation.",
+              "answer": "E",
+              "explanation": "Paragraph E explains how Katalin Karikó and Drew Weissman overcame inflammatory reactions to synthetic RNA by modifying pseudouridine. (প্যারাগ্রাফ E-তে সিউডোইউরিডিন পরিবর্তনের মাধ্যমে প্রদাহ কমানোর কথা আছে।)"
+            },
+            {
+              "number": 17,
+              "type": "match",
+              "prompt": "Early immunisation practices that carried a notable risk of death or triggering new infections.",
+              "answer": "A",
+              "explanation": "Paragraph A describes sixteenth-century Chinese and Ottoman variolation, noting that roughly two percent died and inoculated patients could spark community outbreaks. (প্যারাগ্রাফ A-তে ভ্যারিওলেশনের ঝুঁকির কথা বলা হয়েছে।)"
+            },
+            {
+              "number": 18,
+              "type": "match",
+              "prompt": "A reminder that social confidence and fair production access are just as vital as scientific invention.",
+              "answer": "F",
+              "explanation": "Paragraph F notes that public trust, transparent safety monitoring, and equitable manufacturing capacity in low-income regions remain decisive alongside biological ingenuity. (প্যারাগ্রাফ F-তে জনআস্থা ও ন্যায্য উৎপাদনের গুরুত্ব তুলে ধরা হয়েছে।)"
+            }
+          ]
+        },
+        {
+          "id": "p2-g2",
+          "rangeLabel": "Questions 19–22",
+          "instruction": "Choose the correct letter, A, B, C or D.",
+          "type": "mcq",
+          "questions": [
+            {
+              "number": 19,
+              "type": "mcq",
+              "prompt": "What prompted Edward Jenner to test cowpox as a protection against smallpox?",
+              "options": [
+                "A. Written manuals imported from sixteenth-century China",
+                "B. Rural observations that milkmaids infected with cowpox avoided smallpox",
+                "C. Laboratory experiments conducted by Louis Pasteur in France",
+                "D. Official requests from Spanish royal colonial expeditions"
+              ],
+              "answer": "B. Rural observations that milkmaids infected with cowpox avoided smallpox",
+              "explanation": "Paragraph B states Jenner investigated 'folk wisdom claiming that dairymaids who caught cowpox—a mild bovine ailment—seemed immune to smallpox.' (গোয়ালিনীদের কাউপক্স হলে গুটিবসন্ত হয় না—এই লোকবিশ্বাস থেকেই জেনার পরীক্ষা চালান।)"
+            },
+            {
+              "number": 20,
+              "type": "mcq",
+              "prompt": "How do subunit vaccines differ from Pasteur's early attenuated vaccines?",
+              "options": [
+                "A. They rely on living microbes weakened through prolonged storage.",
+                "B. They introduce only purified surface proteins instead of entire pathogens.",
+                "C. They require patients to inhale powdered scabs through a metal tube.",
+                "D. They use lipid nanoparticles to instruct ribosomes inside cells."
+              ],
+              "answer": "B. They introduce only purified surface proteins instead of entire pathogens.",
+              "explanation": "Paragraph C explains that subunit vaccines 'present only purified surface proteins rather than whole organisms.' (সাবইউনিট টিকা সম্পূর্ণ জীবাণুর বদলে শুধু বিশুদ্ধ সারফেস প্রোটিন ব্যবহার করে।)"
+            },
+            {
+              "number": 21,
+              "type": "mcq",
+              "prompt": "What was a major advantage of Benjamin Rubin's bifurcated needle during the smallpox campaign?",
+              "options": [
+                "A. It could freeze-dry liquid doses in tropical field clinics.",
+                "B. It automatically tracked contacts of infected villagers.",
+                "C. It administered vaccination using a much smaller quantity of vaccine.",
+                "D. It eliminated the need for sterilisation between patients."
+              ],
+              "answer": "C. It administered vaccination using a much smaller quantity of vaccine.",
+              "explanation": "Paragraph D describes the bifurcated needle as 'a simple two-pronged steel tool requiring a fraction of the usual dose'. (দুই কাঁটাযুক্ত এই সুচটি স্বাভাবিকের চেয়ে অনেক কম ডোজে টিকা দিতে পারত।)"
+            },
+            {
+              "number": 22,
+              "type": "mcq",
+              "prompt": "According to Paragraph E, what happens to mRNA vaccine instructions after human cells manufacture the target viral protein?",
+              "options": [
+                "A. They permanently integrate into the patient's chromosomes.",
+                "B. They break down safely within a few days.",
+                "C. They remain active in the bloodstream for several years.",
+                "D. They convert into lipid nanoparticles to destroy live viruses."
+              ],
+              "answer": "B. They break down safely within a few days.",
+              "explanation": "Paragraph E states that 'the mRNA degrades harmlessly within days' after prompting the immune system to build antibodies and memory cells. (কয়েক দিনের মধ্যেই এমআরএনএ ক্ষতিকর কিছু না করেই ভেঙে যায়।)"
+            }
+          ]
+        },
+        {
+          "id": "p2-g3",
+          "rangeLabel": "Questions 23–26",
+          "instruction": "Complete the summary below. Choose ONE WORD AND/OR A NUMBER from the passage for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 23,
+              "type": "fill",
+              "prompt": "In sixteenth-century China, healers blew powdered smallpox scabs into patients' nostrils using a ___ tube.",
+              "answer": "silver",
+              "explanation": "Paragraph A: 'blowing it into a healthy patient's nostrils through a silver tube'. (সঠিক শব্দ: silver।)"
+            },
+            {
+              "number": 24,
+              "type": "fill",
+              "prompt": "Edward Jenner coined the term 'vaccination' from vacca, the Latin word meaning ___.",
+              "answer": "cow",
+              "explanation": "Paragraph B: 'Naming the method \"vaccination\" after vacca, the Latin word for cow'. (সঠিক শব্দ: cow।)"
+            },
+            {
+              "number": 25,
+              "type": "fill",
+              "prompt": "Thanks to freeze-dried doses and ring vaccination, the World Health Organization confirmed smallpox was eradicated in ___.",
+              "answer": "1980",
+              "acceptedAnswers": ["1980"],
+              "explanation": "Paragraph D: 'the World Health Organization officially declared smallpox eradicated in 1980'. (সঠিক সাল: 1980।)"
+            },
+            {
+              "number": 26,
+              "type": "fill",
+              "prompt": "In mRNA vaccines, the genetic blueprint is protected inside tiny ___ nanoparticles before entering human cells.",
+              "answer": "lipid",
+              "explanation": "Paragraph E: 'mRNA platforms deliver a fragile genetic blueprint wrapped inside microscopic lipid nanoparticles.' (সঠিক শব্দ: lipid।)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "title": "The Emotional Psychology of Procrastination",
+      "subtitle": "You should spend about 20 minutes on Questions 27–40, which are based on Reading Passage 3 below.",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "For generations, popular self-help manuals have framed procrastination as a straightforward failure of time management or personal willpower. According to this conventional view, people who put off writing a report or filing taxes simply lack adequate planners, reminders, or discipline. Yet over the past two decades, clinical psychologists and behavioural scientists have dismantled that assumption. Chronic procrastination—defined as the voluntary delay of an intended course of action despite expecting to be worse off for the delay—is rarely about misjudging the clock. Instead, researchers such as Timothy Pychyl and Fuschia Sirois argue that it is fundamentally an emotion-regulation problem: people avoid tasks not because they are lazy, but because the tasks trigger unpleasant feelings such as boredom, self-doubt, resentment, or fear of failure."
+        },
+        {
+          "label": "B",
+          "text": "When an assignment evokes anxiety or insecurity, the human brain treats the task much like a threat. Neuroimaging studies indicate a recurring tug-of-war between the limbic system—an ancient neural network wired for immediate threat avoidance and pleasure—and the prefrontal cortex, which governs long-term planning and abstract goals. Under emotional strain, the limbic system often overrides rational foresight, nudging us to close a blank document and scroll through social media instead. That momentary escape delivers instant relief, which psychologists call negative reinforcement: because avoidance temporarily lowers stress, the brain quietly learns to repeat the same evasion whenever similar discomfort arises."
+        },
+        {
+          "label": "C",
+          "text": "Another surprising driver of procrastination is how humans perceive their future selves. In a series of fMRI experiments led by Hal Hershfield, participants thinking about themselves ten years in the future showed neural activation patterns closely resembling those observed when they thought about complete strangers. When a deadline feels emotionally distant, the brain implicitly treats the future person who will suffer the consequences of delay as someone else entirely. Prioritising today's comfort at the expense of tomorrow's stress therefore feels intuitively reasonable in the moment, even though the procrastinator consciously knows a painful midnight rush awaits."
+        },
+        {
+          "label": "D",
+          "text": "Perfectionism frequently intensifies this cycle rather than curing it. Although perfectionists appear outwardly ambitious, many tie their self-worth rigidly to flawless performance. Facing a complex project whose outcome cannot be guaranteed, they experience paralysing dread that an imperfect draft will expose inadequacy. Delaying the work provides a fragile psychological shield: if a rushed submission receives criticism, the author can attribute the setback to insufficient time rather than lack of ability—a defensive mechanism known in social psychology as self-handicapping. Ironically, this protective manoeuvre undermines both achievement and wellbeing."
+        },
+        {
+          "label": "E",
+          "text": "Crucially, harsh self-criticism rarely breaks the habit. Conventional wisdom suggests that scolding oneself for wasting an afternoon should motivate sharper focus tomorrow, yet longitudinal studies of university students reveal the opposite. Students who responded to earlier procrastination with intense guilt and shame were significantly more likely to procrastinate again before subsequent exams, because self-blame amplified the exact negative emotions that fuelled avoidance in the first place. Conversely, participants who practised self-forgiveness—acknowledging the slip without condemning their character—reported lower distress and began studying earlier for the next test."
+        },
+        {
+          "label": "F",
+          "text": "Because procrastination stems from emotional friction rather than mere scheduling errors, effective remedies focus on lowering the emotional threshold required to begin. Breaking an intimidating project into a tiny, concrete first action—such as opening a blank file and drafting three rough bullet points—calms the brain's threat response enough for the prefrontal cortex to regain control. Complementary strategies include removing frictionless digital distractions, setting compassionate boundaries around work sessions, and cultivating vivid empathy for one's future self through mental rehearsal. Recognising that procrastination is a misguided attempt to protect our immediate mood, rather than a permanent moral flaw, empowers individuals to replace guilt-driven cycles with calmer, steadier, and far more sustainable momentum."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p3-g1",
+          "rangeLabel": "Questions 27–31",
+          "instruction": "Do the following statements agree with the views or claims of the writer in Reading Passage 3? Choose YES if the statement agrees with the views of the writer, NO if the statement contradicts the views of the writer, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+          "type": "ynng",
+          "questions": [
+            {
+              "number": 27,
+              "type": "ynng",
+              "prompt": "Traditional self-help books have accurately identified poor time-management tools as the primary cause of chronic procrastination.",
+              "answer": "NO",
+              "explanation": "Paragraph A states that psychologists have 'dismantled that assumption' and that chronic procrastination is 'rarely about misjudging the clock' but is instead an emotion-regulation problem. (প্যারাগ্রাফ A অনুযায়ী সময় ব্যবস্থাপনার অভাবই মূল কারণ—এই প্রচলিত ধারণাটি বিজ্ঞানীরা খণ্ডন করেছেন।)"
+            },
+            {
+              "number": 28,
+              "type": "ynng",
+              "prompt": "Feeling temporary relief after avoiding a stressful task makes people more likely to repeat the avoidance later.",
+              "answer": "YES",
+              "explanation": "Paragraph B explains that instant relief acts as negative reinforcement: 'because avoidance temporarily lowers stress, the brain quietly learns to repeat the same evasion whenever similar discomfort arises.' (সাময়িক স্বস্তি মস্তিষ্ককে বারবার কাজ এড়িয়ে যেতে শেখায়।)"
+            },
+            {
+              "number": 29,
+              "type": "ynng",
+              "prompt": "Women experience stronger neural disconnection from their future selves than men do.",
+              "answer": "NOT GIVEN",
+              "explanation": "Paragraph C discusses Hal Hershfield's fMRI experiments on future-self perception, but makes no mention of any gender differences. (পুরুষ ও নারীর মধ্যে পার্থক্য সম্পর্কে প্যাসেজে কোনো তথ্য নেই।)"
+            },
+            {
+              "number": 30,
+              "type": "ynng",
+              "prompt": "Perfectionists who delay starting a task sometimes do so to protect their belief in their own competence.",
+              "answer": "YES",
+              "explanation": "Paragraph D explains self-handicapping: if a rushed submission is criticised, perfectionists 'can attribute the setback to insufficient time rather than lack of ability'. (নিজের সক্ষমতা নিয়ে আত্মবিশ্বাস রক্ষা করতেই অনেক পারফেকশনিস্ট কাজ পিছিয়ে দেন।)"
+            },
+            {
+              "number": 31,
+              "type": "ynng",
+              "prompt": "Scolding oneself harshly after procrastinating is an effective way to ensure earlier preparation for the next deadline.",
+              "answer": "NO",
+              "explanation": "Paragraph E states that 'harsh self-criticism rarely breaks the habit' and that students who felt intense guilt and shame were 'significantly more likely to procrastinate again'. (নিজেকে কঠোর ভর্ৎসনা করলে বরং পরবর্তীতে আবারও গড়িমসি করার প্রবণতা বাড়ে।)"
+            }
+          ]
+        },
+        {
+          "id": "p3-g2",
+          "rangeLabel": "Questions 32–36",
+          "instruction": "Choose the correct letter, A, B, C or D.",
+          "type": "mcq",
+          "questions": [
+            {
+              "number": 32,
+              "type": "mcq",
+              "prompt": "According to researchers Timothy Pychyl and Fuschia Sirois, what lies at the root of chronic procrastination?",
+              "options": [
+                "A. An inability to estimate how many hours a task requires",
+                "B. Difficulty managing uncomfortable feelings associated with a task",
+                "C. A genetic deficiency in the brain's prefrontal cortex",
+                "D. Excessive reliance on digital calendars and reminder apps"
+              ],
+              "answer": "B. Difficulty managing uncomfortable feelings associated with a task",
+              "explanation": "Paragraph A notes that Pychyl and Sirois argue procrastination is 'fundamentally an emotion-regulation problem' driven by unpleasant feelings like boredom, self-doubt, or fear of failure. (তাদের মতে কাজসংশ্লিষ্ট অপ্রীতিকর আবেগ নিয়ন্ত্রণের সমস্যাই এর মূল কারণ।)"
+            },
+            {
+              "number": 33,
+              "type": "mcq",
+              "prompt": "What do neuroimaging studies in Paragraph B reveal about the brain during procrastination?",
+              "options": [
+                "A. The prefrontal cortex shuts down completely whenever social media is open.",
+                "B. The limbic system prioritises immediate comfort over the prefrontal cortex's long-term goals.",
+                "C. Both brain regions cooperate to delay work until midnight.",
+                "D. Memory centres erase awareness of upcoming deadlines."
+              ],
+              "answer": "B. The limbic system prioritises immediate comfort over the prefrontal cortex's long-term goals.",
+              "explanation": "Paragraph B describes a tug-of-war in which the limbic system—wired for immediate threat avoidance and pleasure—overrides the prefrontal cortex's long-term planning under emotional strain. (আবেগীয় চাপে লিম্বিক সিস্টেম দীর্ঘমেয়াদি পরিকল্পনার ওপর প্রাধান্য পায়।)"
+            },
+            {
+              "number": 34,
+              "type": "mcq",
+              "prompt": "What did Hal Hershfield's fMRI experiments demonstrate about how people view their future selves?",
+              "options": [
+                "A. Brain activity resembles the pattern seen when imagining unfamiliar people.",
+                "B. People feel stronger empathy for themselves ten years ahead than for close friends.",
+                "C. Participants cannot remember past mistakes made under deadline pressure.",
+                "D. Thinking about distant deadlines immediately triggers panic in the limbic system."
+              ],
+              "answer": "A. Brain activity resembles the pattern seen when imagining unfamiliar people.",
+              "explanation": "Paragraph C reports that thinking about oneself ten years in the future produced 'neural activation patterns closely resembling those observed when they thought about complete strangers.' (ভবিষ্যতের নিজেকে নিয়ে ভাবার সময় মস্তিষ্ক যেন কোনো অপরিচিত মানুষের কথা ভাবছে এমন সংকেত দেখায়।)"
+            },
+            {
+              "number": 35,
+              "type": "mcq",
+              "prompt": "In Paragraph E, what outcome was linked to students who forgave themselves for earlier procrastination?",
+              "options": [
+                "A. They lowered their academic standards for subsequent exams.",
+                "B. They stopped using study timetables altogether.",
+                "C. They experienced less distress and started preparing earlier next time.",
+                "D. They became more vulnerable to perfectionist self-handicapping."
+              ],
+              "answer": "C. They experienced less distress and started preparing earlier next time.",
+              "explanation": "Paragraph E states that participants who practised self-forgiveness 'reported lower distress and began studying earlier for the next test.' (যারা নিজেকে ক্ষমা করেছেন, তারা কম মানসিক চাপে ভুগেছেন এবং পরের পরীক্ষার জন্য আগেভাগে পড়া শুরু করেছেন।)"
+            },
+            {
+              "number": 36,
+              "type": "mcq",
+              "prompt": "Why does Paragraph F recommend breaking a daunting project into a tiny first action?",
+              "options": [
+                "A. It tricks colleagues into believing the project is nearly finished.",
+                "B. It reduces the brain's threat reaction so rational planning can take over.",
+                "C. It eliminates the need to remove digital distractions.",
+                "D. It guarantees a flawless first draft for perfectionists."
+              ],
+              "answer": "B. It reduces the brain's threat reaction so rational planning can take over.",
+              "explanation": "Paragraph F explains that a tiny concrete first action 'calms the threat response enough for the prefrontal cortex to regain control.' (ছোট একটি প্রথম ধাপ মস্তিষ্কের হুমকির অনুভূতি কমিয়ে যুক্তিবাদী অংশকে নিয়ন্ত্রণ ফিরে পেতে সাহায্য করে।)"
+            }
+          ]
+        },
+        {
+          "id": "p3-g3",
+          "rangeLabel": "Questions 37–40",
+          "instruction": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 37,
+              "type": "fill",
+              "prompt": "Psychologists describe the brain's habit of repeating task avoidance after brief stress relief as negative ___.",
+              "answer": "reinforcement",
+              "explanation": "Paragraph B: 'That momentary escape delivers instant relief, which psychologists call negative reinforcement'. (সঠিক শব্দ: reinforcement।)"
+            },
+            {
+              "number": 38,
+              "type": "fill",
+              "prompt": "Brain scans show that when people picture themselves a decade ahead, they process that future self almost like complete ___.",
+              "answer": "strangers",
+              "explanation": "Paragraph C: 'closely resembling those observed when they thought about complete strangers.' (সঠিক শব্দ: strangers।)"
+            },
+            {
+              "number": 39,
+              "type": "fill",
+              "prompt": "Perfectionists who delay work so they can blame criticism on lack of time rather than ability are practising a defence called ___.",
+              "answer": "self-handicapping",
+              "acceptedAnswers": ["self-handicapping", "self handicapping"],
+              "explanation": "Paragraph D: 'a defensive mechanism known in social psychology as self-handicapping.' (সঠিক শব্দ: self-handicapping।)"
+            },
+            {
+              "number": 40,
+              "type": "fill",
+              "prompt": "Along with removing easy digital distractions, building vivid ___ for one's future self helps overcome emotional avoidance.",
+              "answer": "empathy",
+              "explanation": "Paragraph F: 'cultivating vivid empathy for one's future self.' (সঠিক শব্দ: empathy।)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

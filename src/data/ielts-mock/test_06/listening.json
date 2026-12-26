@@ -1,0 +1,698 @@
+{
+  "testId": "test-6",
+  "title": "Academic Mock Test 06",
+  "durationMinutes": 32,
+  "parts": [
+    {
+      "part": 1,
+      "title": "University Sports & Gym Membership Inquiry",
+      "context": "You will hear a telephone conversation between a university sports centre receptionist and a postgraduate student inquiring about a gym membership.",
+      "audioFile": "audio/ielts/test_06/part_1.mp3",
+      "transcript": [
+        {
+          "speaker": "Receptionist",
+          "voice": "gb-female",
+          "text": "Good afternoon, Westbridge University Sports Centre, Clara speaking. How can I help?"
+        },
+        {
+          "speaker": "Student",
+          "voice": "gb-male",
+          "text": "Hello! I'm a new postgraduate student and I'd like to sign up for an annual gym membership."
+        },
+        {
+          "speaker": "Receptionist",
+          "voice": "gb-female",
+          "text": "Lovely, I can set that up now. Could I take your full name and student department first?"
+        },
+        {
+          "speaker": "Student",
+          "voice": "gb-male",
+          "text": "Sure, it's Oliver Grant—that's G-R-A-N-T—and I'm in the Chemistry department."
+        },
+        {
+          "speaker": "Receptionist",
+          "voice": "gb-female",
+          "text": "Great, Oliver. What's your campus hall or street address, and your best mobile number?"
+        },
+        {
+          "speaker": "Student",
+          "voice": "gb-male",
+          "text": "I'm living at 18 Elmwood Avenue, and my mobile is 07714 508 923."
+        },
+        {
+          "speaker": "Receptionist",
+          "voice": "gb-female",
+          "text": "Got it. Now, we offer two student tiers. Off-peak access is 24 pounds a month, whereas the all-inclusive Gold pass is 32 pounds and covers the swimming pool and squash courts."
+        },
+        {
+          "speaker": "Student",
+          "voice": "gb-male",
+          "text": "I'll take the Gold pass—I swim most mornings before lab work. Do I need an induction session first?"
+        },
+        {
+          "speaker": "Receptionist",
+          "voice": "gb-female",
+          "text": "Yes, every new member completes a thirty-minute equipment induction. We have a slot tomorrow at 10:45 with our trainer, Marcus, in Studio B."
+        },
+        {
+          "speaker": "Student",
+          "voice": "gb-male",
+          "text": "Ten-forty-five in Studio B is perfect. Should I bring a padlock for the changing-room lockers?"
+        },
+        {
+          "speaker": "Receptionist",
+          "voice": "gb-female",
+          "text": "Our lockers work with a refundable one-pound coin, not padlocks—just bring clean indoor trainers and a small towel. Oh, and please bring your student card so we can activate gate entry."
+        },
+        {
+          "speaker": "Student",
+          "voice": "gb-male",
+          "text": "Will do! Thanks very much, Clara. See you tomorrow morning."
+        }
+      ],
+      "groups": [
+        {
+          "id": "t6-l-p1-g1",
+          "rangeLabel": "Questions 1–10",
+          "instruction": "Complete the membership form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 1,
+              "type": "fill",
+              "prompt": "Applicant Surname: Oliver ___",
+              "answer": "Grant",
+              "acceptedAnswers": [],
+              "explanation": "Student নিজের পদবি বানান করে বলেন: 'Oliver Grant—that's G-R-A-N-T'।"
+            },
+            {
+              "number": 2,
+              "type": "fill",
+              "prompt": "Academic Department: ___",
+              "answer": "Chemistry",
+              "acceptedAnswers": [],
+              "explanation": "Student বলেন: 'I'm in the Chemistry department'।"
+            },
+            {
+              "number": 3,
+              "type": "fill",
+              "prompt": "Street Address: 18 ___ Avenue",
+              "answer": "Elmwood",
+              "acceptedAnswers": [],
+              "explanation": "Student ঠিকানা বলেন: '18 Elmwood Avenue'।"
+            },
+            {
+              "number": 4,
+              "type": "fill",
+              "prompt": "Mobile Phone Number: ___",
+              "answer": "07714 508 923",
+              "acceptedAnswers": ["07714508923"],
+              "explanation": "Student মোবাইল নম্বর বলেন: '07714 508 923'।"
+            },
+            {
+              "number": 5,
+              "type": "fill",
+              "prompt": "Selected Membership Tier: ___ pass",
+              "answer": "Gold",
+              "acceptedAnswers": [],
+              "explanation": "Student বলেন: 'I'll take the Gold pass'।"
+            },
+            {
+              "number": 6,
+              "type": "fill",
+              "prompt": "Monthly Fee for Selected Tier: £___",
+              "answer": "32",
+              "acceptedAnswers": ["thirty-two", "thirty two"],
+              "explanation": "Receptionist বলেন Gold pass-এর ফি '32 pounds' (24 pounds হলো off-peak tier)।"
+            },
+            {
+              "number": 7,
+              "type": "fill",
+              "prompt": "Included Facilities: gym, swimming pool, and ___ courts",
+              "answer": "squash",
+              "acceptedAnswers": [],
+              "explanation": "Receptionist বলেন Gold pass 'covers the swimming pool and squash courts'।"
+            },
+            {
+              "number": 8,
+              "type": "fill",
+              "prompt": "Induction Appointment Time (tomorrow): ___ a.m.",
+              "answer": "10:45",
+              "acceptedAnswers": ["10.45", "ten forty-five", "ten forty five"],
+              "explanation": "Receptionist বলেন: 'We have a slot tomorrow at 10:45 with our trainer, Marcus'।"
+            },
+            {
+              "number": 9,
+              "type": "fill",
+              "prompt": "Induction Location: Studio ___",
+              "answer": "B",
+              "acceptedAnswers": [],
+              "explanation": "Receptionist বলেন: 'with our trainer, Marcus, in Studio B'।"
+            },
+            {
+              "number": 10,
+              "type": "fill",
+              "prompt": "Items to Bring: indoor trainers, a small ___, and student card",
+              "answer": "towel",
+              "acceptedAnswers": [],
+              "explanation": "Receptionist বলেন: 'just bring clean indoor trainers and a small towel'।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "title": "Heritage Harbour Guided Walking Tour",
+      "context": "You will hear a tour guide welcoming visitors to the Heritage Harbour Guided Walking Tour in Melbourne.",
+      "audioFile": "audio/ielts/test_06/part_2.mp3",
+      "transcript": [
+        {
+          "speaker": "Guide",
+          "voice": "au-female",
+          "text": "Good morning everyone, and welcome to the Heritage Harbour Guided Walking Tour! My name's Tessa, and I'll be leading our ninety-minute loop along the historic docks."
+        },
+        {
+          "speaker": "Guide",
+          "voice": "au-female",
+          "text": "Many visitors assume this harbour began as a naval base, yet it was actually established in 1854 as a timber and wool export terminal during the regional gold boom."
+        },
+        {
+          "speaker": "Guide",
+          "voice": "au-female",
+          "text": "Before we set off, a quick safety note: several timber wharves become slippery after morning sea spray, so please stay inside the yellow painted walkways and avoid leaning over the mooring rails."
+        },
+        {
+          "speaker": "Guide",
+          "voice": "au-female",
+          "text": "We'll make a fifteen-minute rest stop halfway through at the Old Customs Courtyard, where complimentary bottled water and public restrooms are available."
+        },
+        {
+          "speaker": "Guide",
+          "voice": "au-female",
+          "text": "At the end of the walk, your tour wristband gives you half-price entry to the Maritime Archive next door—just note it closes early at four o'clock on Sundays."
+        },
+        {
+          "speaker": "Guide",
+          "voice": "au-female",
+          "text": "Now, let me preview five stops along our route. First, the Red Brick Warehouse now operates as a weekend craft and ceramics market run by local artisans."
+        },
+        {
+          "speaker": "Guide",
+          "voice": "au-female",
+          "text": "Beside it stands the Iron Crane Pier, which is currently cordoned off while structural engineers reinforce its rusted steel pilings."
+        },
+        {
+          "speaker": "Guide",
+          "voice": "au-female",
+          "text": "Further west, the Signalman's Cottage displays original nineteenth-century brass weather instruments and harbour logbooks."
+        },
+        {
+          "speaker": "Guide",
+          "voice": "au-female",
+          "text": "On the outer breakwater, the Dry Dock Basin hosts our restored 1912 steam tugboat, which fires up its whistle every hour."
+        },
+        {
+          "speaker": "Guide",
+          "voice": "au-female",
+          "text": "Finally, the Sailmakers' Loft overlooks the bay and houses a rooftop seafood café—an ideal spot for lunch after we finish. Let's head out!"
+        }
+      ],
+      "groups": [
+        {
+          "id": "t6-l-p2-g1",
+          "rangeLabel": "Questions 11–15",
+          "instruction": "Choose the correct letter, A, B, or C.",
+          "type": "mcq",
+          "questions": [
+            {
+              "number": 11,
+              "type": "mcq",
+              "prompt": "How long will the guided walking tour last?",
+              "options": [
+                "A. 60 minutes",
+                "B. 75 minutes",
+                "C. 90 minutes"
+              ],
+              "answer": "C",
+              "acceptedAnswers": [],
+              "explanation": "Guide বলেন: 'I'll be leading our ninety-minute loop along the historic docks'।"
+            },
+            {
+              "number": 12,
+              "type": "mcq",
+              "prompt": "What was the harbour's original purpose when it opened in 1854?",
+              "options": [
+                "A. A naval defence base",
+                "B. A terminal for exporting timber and wool",
+                "C. A passenger ferry port for gold miners"
+              ],
+              "answer": "B",
+              "acceptedAnswers": [],
+              "explanation": "Guide বলেন naval base নয়, বরং এটি 'established in 1854 as a timber and wool export terminal'।"
+            },
+            {
+              "number": 13,
+              "type": "mcq",
+              "prompt": "Why does Tessa ask visitors to stay inside the yellow painted walkways?",
+              "options": [
+                "A. Delivery trucks use the outer edge of the docks.",
+                "B. Sea spray makes the wooden wharves slippery.",
+                "C. Seabirds are currently nesting near the rails."
+              ],
+              "answer": "B",
+              "acceptedAnswers": [],
+              "explanation": "Guide বলেন: 'several timber wharves become slippery after morning sea spray, so please stay inside the yellow painted walkways'।"
+            },
+            {
+              "number": 14,
+              "type": "mcq",
+              "prompt": "What is provided free of charge at the Old Customs Courtyard rest stop?",
+              "options": [
+                "A. Bottled water",
+                "B. Coffee and pastries",
+                "C. Printed harbour maps"
+              ],
+              "answer": "A",
+              "acceptedAnswers": [],
+              "explanation": "Guide বলেন: 'where complimentary bottled water and public restrooms are available'।"
+            },
+            {
+              "number": 15,
+              "type": "mcq",
+              "prompt": "What benefit does the tour wristband offer after the walk?",
+              "options": [
+                "A. Free entry to the Maritime Archive",
+                "B. A 50% discount at the Maritime Archive",
+                "C. Priority boarding on the harbour ferry"
+              ],
+              "answer": "B",
+              "acceptedAnswers": [],
+              "explanation": "Guide বলেন: 'your tour wristband gives you half-price entry to the Maritime Archive next door' (half-price = 50% discount)।"
+            }
+          ]
+        },
+        {
+          "id": "t6-l-p2-g2",
+          "rangeLabel": "Questions 16–20",
+          "instruction": "What feature or current status applies to each stop along the harbour route? Choose FIVE answers from the box and select the correct letter, A–G.",
+          "type": "match",
+          "sharedOptions": [
+            "A. Closed temporarily for structural repairs",
+            "B. Features a rooftop seafood café",
+            "C. Hosts a local artisan craft market",
+            "D. Contains a restored early-twentieth-century steam tugboat",
+            "E. Exhibits historic weather instruments and logbooks",
+            "F. Offers guided kayaking sessions",
+            "G. Serves as the tour's departure point"
+          ],
+          "questions": [
+            {
+              "number": 16,
+              "type": "match",
+              "prompt": "Red Brick Warehouse",
+              "answer": "C",
+              "acceptedAnswers": [],
+              "explanation": "Guide বলেন Red Brick Warehouse 'now operates as a weekend craft and ceramics market run by local artisans' (C)।"
+            },
+            {
+              "number": 17,
+              "type": "match",
+              "prompt": "Iron Crane Pier",
+              "answer": "A",
+              "acceptedAnswers": [],
+              "explanation": "Guide বলেন Iron Crane Pier 'is currently cordoned off while structural engineers reinforce its rusted steel pilings' (A)।"
+            },
+            {
+              "number": 18,
+              "type": "match",
+              "prompt": "Signalman's Cottage",
+              "answer": "E",
+              "acceptedAnswers": [],
+              "explanation": "Guide বলেন Signalman's Cottage 'displays original nineteenth-century brass weather instruments and harbour logbooks' (E)।"
+            },
+            {
+              "number": 19,
+              "type": "match",
+              "prompt": "Dry Dock Basin",
+              "answer": "D",
+              "acceptedAnswers": [],
+              "explanation": "Guide বলেন Dry Dock Basin 'hosts our restored 1912 steam tugboat' (D)।"
+            },
+            {
+              "number": 20,
+              "type": "match",
+              "prompt": "Sailmakers' Loft",
+              "answer": "B",
+              "acceptedAnswers": [],
+              "explanation": "Guide বলেন Sailmakers' Loft 'houses a rooftop seafood café' (B)।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "title": "Solar Desalination Engineering Study",
+      "context": "You will hear two engineering students, Priya and Liam, discussing their solar desalination research project with their faculty tutor, Dr. Evans.",
+      "audioFile": "audio/ielts/test_06/part_3.mp3",
+      "transcript": [
+        {
+          "speaker": "Dr. Evans",
+          "voice": "gb-male",
+          "text": "Come in, Priya and Liam. How's your solar desalination prototype progressing ahead of next week's lab review?"
+        },
+        {
+          "speaker": "Priya",
+          "voice": "gb-female",
+          "text": "Overall really well, Dr. Evans. Originally we planned to test reverse-osmosis membranes, but we switched to a passive multi-stage solar still because remote coastal villages rarely have technicians to replace high-pressure pumps."
+        },
+        {
+          "speaker": "Liam",
+          "voice": "au-male",
+          "text": "Yeah, our biggest surprise during last week's tank trials wasn't solar efficiency—it was how quickly salt crystals clogged the evaporation wick after just forty-eight hours."
+        },
+        {
+          "speaker": "Dr. Evans",
+          "voice": "gb-male",
+          "text": "Salt fouling is classic in passive stills. How did you solve it?"
+        },
+        {
+          "speaker": "Priya",
+          "voice": "gb-female",
+          "text": "We angled the absorber plate and added a nocturnal flush channel so concentrated brine drains back into the seawater reservoir overnight by gravity."
+        },
+        {
+          "speaker": "Dr. Evans",
+          "voice": "gb-male",
+          "text": "Clever! What about your daily freshwater yield? Your draft report cited six litres per square metre, which seemed slightly optimistic."
+        },
+        {
+          "speaker": "Liam",
+          "voice": "au-male",
+          "text": "Right—six litres was our computer simulation. In actual rooftop tests under partial cloud, we averaged 4.2 litres per square metre, so we'll revise the abstract to report the measured figure."
+        },
+        {
+          "speaker": "Dr. Evans",
+          "voice": "gb-male",
+          "text": "Good call. Let's review your five prototype components before you freeze the design. First, the polycarbonate cover—are you keeping it?"
+        },
+        {
+          "speaker": "Priya",
+          "voice": "gb-female",
+          "text": "We're replacing it with tempered glass because the polycarbonate scratched easily and lost transparency."
+        },
+        {
+          "speaker": "Liam",
+          "voice": "au-male",
+          "text": "Second, the black carbon-sponge absorber performed brilliantly, so we're keeping it unchanged. Third, the copper condenser coil is too expensive, so we're swapping it for marine-grade aluminium."
+        },
+        {
+          "speaker": "Priya",
+          "voice": "gb-female",
+          "text": "Fourth, the foam insulation layer needs to be doubled in thickness to cut nighttime heat loss. And fifth, the digital flow sensor will be removed altogether—a simple mechanical gauge is far more reliable in humid salt air."
+        }
+      ],
+      "groups": [
+        {
+          "id": "t6-l-p3-g1",
+          "rangeLabel": "Questions 21–25",
+          "instruction": "Choose the correct letter, A, B, or C.",
+          "type": "mcq",
+          "questions": [
+            {
+              "number": 21,
+              "type": "mcq",
+              "prompt": "Why did Priya and Liam abandon reverse-osmosis membranes in favour of a passive solar still?",
+              "options": [
+                "A. Reverse-osmosis units cannot operate on seawater.",
+                "B. Remote coastal communities lack specialists to maintain high-pressure pumps.",
+                "C. The university lab did not have enough funding to buy membranes."
+              ],
+              "answer": "B",
+              "acceptedAnswers": [],
+              "explanation": "Priya বলেন: 'remote coastal villages rarely have technicians to replace high-pressure pumps'।"
+            },
+            {
+              "number": 22,
+              "type": "mcq",
+              "prompt": "What unexpectedly disrupted their tank trials last week?",
+              "options": [
+                "A. Salt crystals rapidly blocked the evaporation wick.",
+                "B. The solar panel overheated within two hours.",
+                "C. The seawater reservoir developed a leak."
+              ],
+              "answer": "A",
+              "acceptedAnswers": [],
+              "explanation": "Liam বলেন: 'our biggest surprise... was how quickly salt crystals clogged the evaporation wick after just forty-eight hours'।"
+            },
+            {
+              "number": 23,
+              "type": "mcq",
+              "prompt": "How does their revised design prevent salt build-up?",
+              "options": [
+                "A. By using an electric pump to rinse the wick every morning",
+                "B. By letting concentrated brine drain away overnight via gravity",
+                "C. By replacing the wick with a disposable paper filter daily"
+              ],
+              "answer": "B",
+              "acceptedAnswers": [],
+              "explanation": "Priya বলেন: 'added a nocturnal flush channel so concentrated brine drains back into the seawater reservoir overnight by gravity'।"
+            },
+            {
+              "number": 24,
+              "type": "mcq",
+              "prompt": "What freshwater output figure will they put in the revised abstract?",
+              "options": [
+                "A. 6.0 litres per square metre",
+                "B. 4.8 litres per square metre",
+                "C. 4.2 litres per square metre"
+              ],
+              "answer": "C",
+              "acceptedAnswers": [],
+              "explanation": "Liam বলেন: 'we averaged 4.2 litres per square metre, so we'll revise the abstract to report the measured figure' (6.0 ছিল শুধু simulation)।"
+            },
+            {
+              "number": 25,
+              "type": "mcq",
+              "prompt": "Why do the students decide to stop using the polycarbonate cover?",
+              "options": [
+                "A. It scratched too easily and became less transparent.",
+                "B. It melted under peak midday temperatures.",
+                "C. It was heavier than tempered glass."
+              ],
+              "answer": "A",
+              "acceptedAnswers": [],
+              "explanation": "Priya বলেন: 'because the polycarbonate scratched easily and lost transparency'।"
+            }
+          ]
+        },
+        {
+          "id": "t6-l-p3-g2",
+          "rangeLabel": "Questions 26–30",
+          "instruction": "What decision have the students made about each prototype component? Choose FIVE answers from the box and select the correct letter, A–G.",
+          "type": "match",
+          "sharedOptions": [
+            "A. Keep it exactly as it is",
+            "B. Replace it with tempered glass",
+            "C. Substitute a cheaper corrosion-resistant metal",
+            "D. Double its thickness to reduce heat loss",
+            "E. Remove it in favour of a mechanical gauge",
+            "F. Paint it black to boost absorption",
+            "G. Send it to an external lab for testing"
+          ],
+          "questions": [
+            {
+              "number": 26,
+              "type": "match",
+              "prompt": "Polycarbonate cover",
+              "answer": "B",
+              "acceptedAnswers": [],
+              "explanation": "Priya বলেন: 'We're replacing it with tempered glass' (B)।"
+            },
+            {
+              "number": 27,
+              "type": "match",
+              "prompt": "Carbon-sponge absorber",
+              "answer": "A",
+              "acceptedAnswers": [],
+              "explanation": "Liam বলেন: 'performed brilliantly, so we're keeping it unchanged' (A)।"
+            },
+            {
+              "number": 28,
+              "type": "match",
+              "prompt": "Copper condenser coil",
+              "answer": "C",
+              "acceptedAnswers": [],
+              "explanation": "Liam বলেন copper খুব দামি, তাই 'swapping it for marine-grade aluminium' (C)।"
+            },
+            {
+              "number": 29,
+              "type": "match",
+              "prompt": "Foam insulation layer",
+              "answer": "D",
+              "acceptedAnswers": [],
+              "explanation": "Priya বলেন: 'needs to be doubled in thickness to cut nighttime heat loss' (D)।"
+            },
+            {
+              "number": 30,
+              "type": "match",
+              "prompt": "Digital flow sensor",
+              "answer": "E",
+              "acceptedAnswers": [],
+              "explanation": "Priya বলেন: 'will be removed altogether—a simple mechanical gauge is far more reliable' (E)।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 4,
+      "title": "Lecture: The Engineering Evolution of Suspension Bridges",
+      "context": "You will hear an engineering professor giving a lecture on the historical and structural evolution of suspension bridges.",
+      "audioFile": "audio/ielts/test_06/part_4.mp3",
+      "transcript": [
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "Good morning, everyone. Today we examine how suspension bridges evolved from simple braided-fibre crossings into the longest clear-span structures ever engineered."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "Early examples appeared in the Andes and the Himalayas, where artisans twisted mountain grass or yak hide into flexible cables capable of spanning deep mountain gorges."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "The modern era began in 1826 when Scottish engineer Thomas Telford completed the Menai Suspension Bridge in Wales, suspending a flat timber roadway from massive wrought-iron chains."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "A decisive breakthrough arrived in the 1840s when John Roebling replaced brittle iron links with spun steel wire, dramatically increasing tensile strength while cutting dead weight."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "Roebling's masterpiece, the Brooklyn Bridge, opened in 1883 and anchored its colossal masonry towers deep beneath the riverbed using pressurised underwater chambers called caissons."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "Yet longer spans introduced a hidden aerodynamic hazard. In 1940, Washington's Tacoma Narrows Bridge collapsed just four months after opening when moderate winds triggered violent torsional oscillation."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "That disaster transformed civil engineering: ever since, designers have tested scale models inside wind tunnels and sculpted streamlined box decks that let gusts slice smoothly past."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "Another major challenge in seismic zones is protecting towers from earthquakes. Japan's Akashi Kaikyo Bridge, completed in 1998, incorporates giant tuned mass dampers inside its steel towers to absorb shaking."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "Today, Turkey's 1915 Canakkale Bridge holds the world record with a central span exceeding two kilometres, relying on twin aerodynamic decks separated by an open central gap for stability."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "Looking ahead, researchers are investigating lightweight carbon-fibre cables that resist saltwater corrosion and could eventually allow single spans stretching beyond three kilometres."
+        }
+      ],
+      "groups": [
+        {
+          "id": "t6-l-p4-g1",
+          "rangeLabel": "Questions 31–40",
+          "instruction": "Complete the lecture notes below. Write ONE WORD ONLY for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 31,
+              "type": "fill",
+              "prompt": "Early Himalayan and Andean bridges used twisted grass or yak hide to cross deep mountain ___.",
+              "answer": "gorges",
+              "acceptedAnswers": [],
+              "explanation": "Professor বলেন: 'flexible cables capable of spanning deep mountain gorges'।"
+            },
+            {
+              "number": 32,
+              "type": "fill",
+              "prompt": "In 1826, Thomas Telford's Menai Suspension Bridge hung a flat timber deck from heavy wrought-iron ___.",
+              "answer": "chains",
+              "acceptedAnswers": [],
+              "explanation": "Professor বলেন: 'suspending a flat timber roadway from massive wrought-iron chains'।"
+            },
+            {
+              "number": 33,
+              "type": "fill",
+              "prompt": "John Roebling improved tensile strength and lowered weight by introducing spun ___ wire.",
+              "answer": "steel",
+              "acceptedAnswers": [],
+              "explanation": "Professor বলেন: 'replaced brittle iron links with spun steel wire'।"
+            },
+            {
+              "number": 34,
+              "type": "fill",
+              "prompt": "Builders of the Brooklyn Bridge used pressurised underwater chambers known as ___ to lay deep foundations.",
+              "answer": "caissons",
+              "acceptedAnswers": [],
+              "explanation": "Professor বলেন: 'using pressurised underwater chambers called caissons'।"
+            },
+            {
+              "number": 35,
+              "type": "fill",
+              "prompt": "In 1940, the Tacoma Narrows Bridge failed when moderate wind caused destructive torsional ___.",
+              "answer": "oscillation",
+              "acceptedAnswers": [],
+              "explanation": "Professor বলেন: 'moderate winds triggered violent torsional oscillation'।"
+            },
+            {
+              "number": 36,
+              "type": "fill",
+              "prompt": "Following the 1940 collapse, bridge engineers routinely evaluate scale models in wind ___.",
+              "answer": "tunnels",
+              "acceptedAnswers": [],
+              "explanation": "Professor বলেন: 'designers have tested scale models inside wind tunnels'।"
+            },
+            {
+              "number": 37,
+              "type": "fill",
+              "prompt": "Modern bridges use streamlined ___ decks to allow wind gusts to pass smoothly.",
+              "answer": "box",
+              "acceptedAnswers": [],
+              "explanation": "Professor বলেন: 'sculpted streamlined box decks that let gusts slice smoothly past'।"
+            },
+            {
+              "number": 38,
+              "type": "fill",
+              "prompt": "Japan's Akashi Kaikyo Bridge reduces earthquake movement using tuned mass ___ inside its towers.",
+              "answer": "dampers",
+              "acceptedAnswers": [],
+              "explanation": "Professor বলেন: 'incorporates giant tuned mass dampers inside its steel towers to absorb shaking'।"
+            },
+            {
+              "number": 39,
+              "type": "fill",
+              "prompt": "Turkey's 1915 Canakkale Bridge achieves aerodynamic stability through twin decks with an open central ___.",
+              "answer": "gap",
+              "acceptedAnswers": [],
+              "explanation": "Professor বলেন: 'twin aerodynamic decks separated by an open central gap for stability'।"
+            },
+            {
+              "number": 40,
+              "type": "fill",
+              "prompt": "Future ultra-long bridges may use carbon-fibre cables that resist saltwater ___.",
+              "answer": "corrosion",
+              "acceptedAnswers": [],
+              "explanation": "Professor বলেন: 'lightweight carbon-fibre cables that resist saltwater corrosion'।"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

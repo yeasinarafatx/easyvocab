@@ -1,0 +1,506 @@
+{
+  "testId": "test-19",
+  "title": "Academic Mock Test 19",
+  "durationMinutes": 60,
+  "passages": [
+    {
+      "part": 1,
+      "title": "Biodegradable Electronics: Solving the Global E-Waste Crisis",
+      "subtitle": "You should spend about 20 minutes on Questions 1–13, which are based on Reading Passage 1 below.",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Every year, humanity discards more than sixty million tonnes of electronic waste, ranging from obsolete smartphones and household appliances to industrial sensors. Traditional circuit boards are engineered for maximum durability, combining fibreglass substrates, flame-retardant resins, and heavy metals such as lead, mercury, and cadmium. While this resilience ensures reliable performance during a device's service life, it becomes a severe environmental liability once the product is abandoned. Less than a quarter of global e-waste is formally recycled; the remainder accumulates in open landfills or is processed in informal dismantling yards, where toxic leachates contaminate surrounding soil and groundwater for decades."
+        },
+        {
+          "label": "B",
+          "text": "In response, materials scientists have pioneered a radically different design philosophy known as transient or biodegradable electronics. Rather than striving for indefinite longevity, these circuits are built to function flawlessly for a predetermined period and then dissolve harmlessly when exposed to moisture, soil microbes, or mild enzymes. The field first gained prominence in biomedical engineering, where temporary internal monitors—such as sensors tracking intracranial pressure after brain surgery—previously required a painful second operation solely for removal. By fabricating microchips from water-soluble compounds, clinicians can now let the hardware vanish naturally inside the body once healing is complete."
+        },
+        {
+          "label": "C",
+          "text": "Replacing conventional silicon wafers and plastic boards requires unconventional raw materials. Researchers have discovered that ultra-thin sheets of monocrystalline silicon, sliced to mere nanometres in thickness, actually hydrolyse into benign silicic acid when immersed in biological fluids or damp earth. For the insulating substrate that supports the circuit, teams are turning to cellulose nanofibres derived from wood pulp, purified silk fibroin spun by silkworms, and even dried mushroom mycelium. Conductive pathways are printed using biocompatible metals like magnesium, zinc, and molybdenum, all of which corrode at predictable rates without leaving hazardous residues behind."
+        },
+        {
+          "label": "D",
+          "text": "Beyond hospital wards, biodegradable electronics hold immense promise for precision agriculture and environmental monitoring. Farmers increasingly deploy thousands of wireless probes across vast fields to measure soil moisture, nitrate levels, and crop temperature. Retrieving tiny plastic-and-copper sensors from hundreds of hectares at the end of a harvest is labour-intensive and economically impractical. Paper-based transient sensors, coated with a thin layer of natural beeswax to delay decomposition during the growing season, can simply be ploughed into the earth after harvest, where rainwater and bacteria break them down into harmless organic matter and trace minerals."
+        },
+        {
+          "label": "E",
+          "text": "Yet translating laboratory prototypes into mainstream consumer gadgets such as laptops or televisions remains formidable. High-performance processors generate intense heat and demand microscopic tolerances that soft organic substrates struggle to maintain. Equally challenging is controlling the exact trigger for degradation: a smartphone must survive accidental rainstorms and humid summers for several years before dissolving on command in a composting facility. Engineers are currently experimenting with protective encapsulants—polymers that remain completely impermeable under normal conditions but unzip rapidly when bathed in a specific mild alkaline solution at recycling centres."
+        },
+        {
+          "label": "F",
+          "text": "Economic and regulatory hurdles also slow commercial adoption. Conventional electronics manufacturing relies on multi-billion-dollar fabrication plants optimised for rigid fibreglass and copper etching, whereas organic substrates often require lower processing temperatures and alternative printing techniques. Nevertheless, tightening producer-responsibility laws in Europe and East Asia are steadily shifting the financial equation. Even if fully compostable smartphones remain a decade away, hybrid designs—pairing reusable processor modules with biodegradable casings, antennas, and single-use diagnostic strips—could soon eliminate millions of tonnes of persistent electronic refuse from the planet's ecosystems."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p1-g1",
+          "rangeLabel": "Questions 1–6",
+          "instruction": "Do the following statements agree with the information given in Reading Passage 1? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+          "type": "tfng",
+          "questions": [
+            {
+              "number": 1,
+              "type": "tfng",
+              "prompt": "More than half of the world's discarded electronic equipment currently undergoes formal recycling.",
+              "answer": "FALSE",
+              "explanation": "Paragraph A states that 'Less than a quarter of global e-waste is formally recycled.' (প্যারাগ্রাফ A অনুযায়ী, বৈশ্বিক ই-বর্জ্যের এক-চতুর্থাংশেরও কম আনুষ্ঠানিকভাবে রিসাইকেল করা হয়।)"
+            },
+            {
+              "number": 2,
+              "type": "tfng",
+              "prompt": "Biodegradable electronics first became widely known through applications inside the human body.",
+              "answer": "TRUE",
+              "explanation": "Paragraph B notes that 'The field first gained prominence in biomedical engineering', such as temporary internal monitors after brain surgery. (প্যারাগ্রাফ B অনুযায়ী, বায়োমেডিকেল ইঞ্জিনিয়ারিং বা মানবদেহের অভ্যন্তরীণ মনিটরের মাধ্যমেই ক্ষেত্রটি প্রথম পরিচিতি পায়।)"
+            },
+            {
+              "number": 3,
+              "type": "tfng",
+              "prompt": "Ultra-thin silicon sheets can break down safely into a harmless acid when exposed to damp soil or body fluids.",
+              "answer": "TRUE",
+              "explanation": "Paragraph C explains that ultra-thin sheets of monocrystalline silicon 'actually hydrolyse into benign silicic acid when immersed in biological fluids or damp earth.' (অত্যন্ত পাতলা সিলিকন শিট আর্দ্র মাটি বা দেহরসে নিরাপদ সিলিসিক অ্যাসিডে রূপান্তরিত হয়।)"
+            },
+            {
+              "number": 4,
+              "type": "tfng",
+              "prompt": "Silk fibroin substrates are significantly cheaper to produce than cellulose nanofibres from wood pulp.",
+              "answer": "NOT GIVEN",
+              "explanation": "Paragraph C lists both cellulose nanofibres and purified silk fibroin as substrate materials, but makes no comparison of their production costs. (সিল্ক ফাইব্রোইন ও সেলুলোজ ন্যানোফাইবারের উৎপাদন খরচের কোনো তুলনা প্যাসেজে নেই।)"
+            },
+            {
+              "number": 5,
+              "type": "tfng",
+              "prompt": "Farmers are legally required to collect paper-based transient sensors from fields before ploughing.",
+              "answer": "FALSE",
+              "explanation": "Paragraph D states that paper-based transient sensors 'can simply be ploughed into the earth after harvest', where rainwater and bacteria break them down. (ফসল কাটার পর এগুলো সংগ্রহ করতে হয় না, বরং মাটির সাথে মিশিয়ে চাষ দেওয়া যায়।)"
+            },
+            {
+              "number": 6,
+              "type": "tfng",
+              "prompt": "European electronics manufacturers have already replaced most fibreglass circuit boards with mycelium.",
+              "answer": "NOT GIVEN",
+              "explanation": "Paragraph F mentions tightening producer-responsibility laws in Europe and East Asia, but does not state that manufacturers have already replaced most fibreglass boards with mycelium. (ইউরোপীয় নির্মাতারা বেশিরভাগ ফাইবারগ্লাস বোর্ড মাইসেলিয়াম দিয়ে বদলে ফেলেছে কিনা তা প্যাসেজে বলা হয়নি।)"
+            }
+          ]
+        },
+        {
+          "id": "p1-g2",
+          "rangeLabel": "Questions 7–13",
+          "instruction": "Complete the notes below. Choose ONE WORD ONLY from the passage for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 7,
+              "type": "fill",
+              "prompt": "When discarded devices end up in landfills or informal yards, toxic ___ can pollute nearby soil and water.",
+              "answer": "leachates",
+              "explanation": "Paragraph A: 'where toxic leachates contaminate soil and groundwater for decades.' (সঠিক শব্দ: leachates।)"
+            },
+            {
+              "number": 8,
+              "type": "fill",
+              "prompt": "In the past, removing temporary post-surgery brain monitors required patients to undergo a second ___.",
+              "answer": "operation",
+              "explanation": "Paragraph B: 'previously required a painful second operation solely for removal.' (সঠিক শব্দ: operation।)"
+            },
+            {
+              "number": 9,
+              "type": "fill",
+              "prompt": "Alternative insulating boards are being made from wood-derived cellulose, silkworm silk, and dried mushroom ___.",
+              "answer": "mycelium",
+              "explanation": "Paragraph C: 'purified silk fibroin spun by silkworms, and even dried mushroom mycelium.' (সঠিক শব্দ: mycelium।)"
+            },
+            {
+              "number": 10,
+              "type": "fill",
+              "prompt": "Metals such as magnesium, zinc, and molybdenum break down predictably without leaving dangerous ___ in the environment.",
+              "answer": "residues",
+              "explanation": "Paragraph C: 'all of which corrode at predictable rates without leaving hazardous residues behind.' (সঠিক শব্দ: residues।)"
+            },
+            {
+              "number": 11,
+              "type": "fill",
+              "prompt": "Agricultural paper sensors are coated with natural ___ so they do not dissolve before the harvest is over.",
+              "answer": "beeswax",
+              "explanation": "Paragraph D: 'coated with a thin layer of natural beeswax to delay decomposition during the growing season'. (সঠিক শব্দ: beeswax।)"
+            },
+            {
+              "number": 12,
+              "type": "fill",
+              "prompt": "New protective polymers resist daily weather but break apart quickly inside a mild ___ liquid at recycling plants.",
+              "answer": "alkaline",
+              "explanation": "Paragraph E: 'unzip rapidly when bathed in a specific mild alkaline solution at recycling centres.' (সঠিক শব্দ: alkaline।)"
+            },
+            {
+              "number": 13,
+              "type": "fill",
+              "prompt": "Near-term hybrid devices may combine reusable processor modules with compostable antennas, diagnostic strips, and ___.",
+              "answer": "casings",
+              "explanation": "Paragraph F: 'pairing reusable processor modules with biodegradable casings, antennas, and single-use diagnostic strips'. (সঠিক শব্দ: casings।)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "title": "Ancient Persian Qanats: Gravity-Fed Underground Aqueducts",
+      "subtitle": "You should spend about 20 minutes on Questions 14–26, which are based on Reading Passage 2 below.",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Across the arid Iranian plateau, where annual rainfall rarely surpasses 150 millimetres and fierce summer winds rapidly evaporate open surface reservoirs, settled agriculture should have been nearly impossible. Yet nearly three millennia ago, ancient Persian hydraulic engineers devised an extraordinary subterranean solution: the qanat. A qanat is a gently sloping underground tunnel that taps a deep aquifer in upland mountain foothills and channels fresh water by gravity alone—sometimes for more than fifty kilometres—to lowland farms, orchards, and desert towns. Operating without mechanical pumps, dams, or external power, thousands of these subterranean aqueducts still sustain oasis communities today."
+        },
+        {
+          "label": "B",
+          "text": "Constructing a qanat demanded remarkable geological intuition and surveying precision. Specialists known as muqannis first inspected alluvial fans at the base of mountain ranges, searching for subtle surface clues such as deep-rooted desert shrubs or damp seepage patches that betrayed hidden groundwater. Once a promising site was chosen, workers sank a deep vertical test shaft—called the mother well—until it struck the water table. In some regions, this initial shaft descended over 100 metres through compacted gravel and bedrock. Only after confirming a reliable, year-round inflow did the team survey the exact route and gradient to the destination village."
+        },
+        {
+          "label": "C",
+          "text": "Excavation normally proceeded from the lowland outlet back toward the mother well so that groundwater could drain away safely behind the diggers. Maintaining a precise, gentle slope—typically between one and two metres of vertical drop per kilometre—was critical. If the gradient were too steep, rushing water would erode the unlined earthen walls and trigger catastrophic tunnel collapses; if too flat, silt would settle and choke the passage. To align the underground gallery and hoist excavated spoil to the surface, crews dug vertical access shafts every twenty to fifty metres. Viewed from the air, these crater-like ventilation shafts resemble strings of giant anthills marching across the desert floor."
+        },
+        {
+          "label": "D",
+          "text": "Because water travelled deep beneath the scorching desert crust, qanats virtually eliminated evaporative loss, delivering cool, crystal-clear water even at the height of July. Equally important was their inherent ecological sustainability across arid basins. Unlike modern electric borewells, which can aggressively pump a finite aquifer dry within a single human generation, a qanat draws only the natural surplus that flows passively into its gallery under gravity. Consequently, discharge fluctuates gently with seasonal snowmelt in the surrounding mountains, automatically preventing over-extraction and preserving groundwater reserves for centuries."
+        },
+        {
+          "label": "E",
+          "text": "Beyond engineering, qanats shaped intricate social and legal institutions. Because building and periodically desilting a tunnel required collective labour and sustained capital, ownership was usually divided among village shareholders who received fixed time-slots of water flow. A respected local water master, or mirab, oversaw equitable distribution using a simple copper bowl with a pinhole in its base—a water clock known as a fenjan—floating in a larger basin. Each time the bowl filled and sank, a single time unit elapsed, ensuring that upstream landowners could not monopolise water at the expense of downstream smallholders."
+        },
+        {
+          "label": "F",
+          "text": "During the Achaemenid Empire, Persian rulers actively encouraged qanat construction by granting tax exemptions to families who brought barren land under irrigation, and the technology subsequently spread west to North Africa and Spain and east along the Silk Road to western China. In the twentieth century, however, the rapid proliferation of diesel-powered deep wells lowered regional water tables below the level of historic mother wells, causing thousands of ancient qanats to run dry. Today, as Iran and neighbouring arid nations confront acute groundwater depletion, hydrologists are rehabilitating surviving qanats—recognised by UNESCO as World Heritage—as models of climate-resilient water stewardship."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p2-g1",
+          "rangeLabel": "Questions 14–18",
+          "instruction": "Reading Passage 2 has six paragraphs, A–F. Which paragraph contains the following information? Choose the correct letter, A–F, for each question.",
+          "type": "match",
+          "sharedOptions": ["A", "B", "C", "D", "E", "F"],
+          "questions": [
+            {
+              "number": 14,
+              "type": "match",
+              "prompt": "An explanation of the hazards caused if an underground channel is built with an inaccurate incline.",
+              "answer": "C",
+              "explanation": "Paragraph C explains that too steep a gradient causes erosion and tunnel collapses, whereas too flat a gradient lets silt settle and block the passage. (প্যারাগ্রাফ C-তে ঢাল বেশি বা কম হলে কী বিপদ ঘটে তার ব্যাখ্যা রয়েছে।)"
+            },
+            {
+              "number": 15,
+              "type": "match",
+              "prompt": "A description of a measuring device used to guarantee fair sharing of irrigation water among villagers.",
+              "answer": "E",
+              "explanation": "Paragraph E describes the fenjan, a floating copper bowl with a pinhole used by the mirab to measure fixed time-slots of water flow equitably. (প্যারাগ্রাফ E-তে ন্যায্য পানি বণ্টনের জন্য 'ফেনজান' নামক জলঘড়ির বিবরণ আছে।)"
+            },
+            {
+              "number": 16,
+              "type": "match",
+              "prompt": "Reasons why modern mechanical pumping has threatened the survival of historic subterranean aqueducts.",
+              "answer": "F",
+              "explanation": "Paragraph F notes that twentieth-century diesel-powered deep wells lowered regional water tables below historic mother wells, causing thousands of qanats to dry up. (প্যারাগ্রাফ F-তে ডিজেলচালিত গভীর নলকূপের কারণে কানাত শুকিয়ে যাওয়ার কারণ বর্ণিত হয়েছে।)"
+            },
+            {
+              "number": 17,
+              "type": "match",
+              "prompt": "Natural landscape signs that traditional specialists looked for before digging a test shaft.",
+              "answer": "B",
+              "explanation": "Paragraph B states that muqannis searched alluvial fans for deep-rooted desert shrubs or damp seepage patches indicating hidden groundwater. (প্যারাগ্রাফ B-তে ভূগর্ভস্থ পানির চিহ্ন হিসেবে মরুভূমির গাছপালা ও স্যাঁতসেঁতে জায়গা খোঁজার কথা আছে।)"
+            },
+            {
+              "number": 18,
+              "type": "match",
+              "prompt": "A contrast between qanats and powered wells regarding long-term aquifer conservation.",
+              "answer": "D",
+              "explanation": "Paragraph D contrasts electric borewells that can pump an aquifer dry within a generation with qanats, which passively draw only natural surplus and prevent over-extraction. (প্যারাগ্রাফ D-তে বৈদ্যুতিক নলকূপ ও কানাতের টেকসই পানি উত্তোলনের তুলনা করা হয়েছে।)"
+            }
+          ]
+        },
+        {
+          "id": "p2-g2",
+          "rangeLabel": "Questions 19–22",
+          "instruction": "Choose the correct letter, A, B, C or D.",
+          "type": "mcq",
+          "questions": [
+            {
+              "number": 19,
+              "type": "mcq",
+              "prompt": "Why did qanat builders usually start digging from the lowland exit rather than the mountain source?",
+              "options": [
+                "A. The soil near lowland villages was much harder and safer to tunnel through.",
+                "B. It allowed accumulating groundwater to flow away behind the labourers.",
+                "C. It eliminated the need to sink vertical ventilation shafts along the route.",
+                "D. Local rulers prohibited digging on mountain slopes during winter."
+              ],
+              "answer": "B. It allowed accumulating groundwater to flow away behind the labourers.",
+              "explanation": "Paragraph C states that excavation proceeded from the lowland outlet back toward the mother well 'so that groundwater could drain away safely behind the diggers.' (খননকারীদের পেছন দিয়ে ভূগর্ভস্থ পানি নিরাপদে বেরিয়ে যাওয়ার জন্যই নিচু প্রান্ত থেকে খনন শুরু করা হতো।)"
+            },
+            {
+              "number": 20,
+              "type": "mcq",
+              "prompt": "What do the vertical access shafts along a qanat look like when observed from above?",
+              "options": [
+                "A. Straight stone walls dividing agricultural plots.",
+                "B. Wide circular lakes reflecting the desert sky.",
+                "C. Lines of oversized anthills crossing the arid landscape.",
+                "D. Clusters of mudbrick chimneys rising above rooftops."
+              ],
+              "answer": "C. Lines of oversized anthills crossing the arid landscape.",
+              "explanation": "Paragraph C notes: 'Viewed from the air, these crater-like ventilation shafts resemble strings of giant anthills marching across the desert floor.' (আকাশ থেকে দেখলে এগুলো মরুভূমির ওপর সারি বাঁধা বিশাল উইপোকার ঢিবির মতো মনে হয়।)"
+            },
+            {
+              "number": 21,
+              "type": "mcq",
+              "prompt": "What was the primary role of the mirab in a traditional qanat community?",
+              "options": [
+                "A. Designing new copper mining tools for tunnel excavation.",
+                "B. Collecting imperial land taxes on behalf of Achaemenid governors.",
+                "C. Managing the fair timing and allocation of water among shareholders.",
+                "D. Drilling emergency electric borewells during severe droughts."
+              ],
+              "answer": "C. Managing the fair timing and allocation of water among shareholders.",
+              "explanation": "Paragraph E explains that the mirab 'oversaw equitable distribution using a simple copper bowl... ensuring that upstream landowners could not monopolise water.' (মিরাবের কাজ ছিল অংশীদারদের মধ্যে ন্যায্য সময় অনুযায়ী পানি বণ্টন তদারকি করা।)"
+            },
+            {
+              "number": 22,
+              "type": "mcq",
+              "prompt": "How did Achaemenid monarchs promote the expansion of qanat irrigation?",
+              "options": [
+                "A. By offering tax relief to households that made arid land productive.",
+                "B. By importing Roman concrete pipes to reinforce earthen galleries.",
+                "C. By banning the cultivation of deep-rooted desert shrubs.",
+                "D. By transferring village water rights to state-owned monopolies."
+              ],
+              "answer": "A. By offering tax relief to households that made arid land productive.",
+              "explanation": "Paragraph F states that Persian rulers encouraged qanat construction 'by granting tax exemptions to families who brought barren land under irrigation.' (অনুর্বর জমিতে সেচ আনার জন্য পরিবারগুলোকে কর ছাড় দিয়ে কানাত নির্মাণে উৎসাহিত করা হতো।)"
+            }
+          ]
+        },
+        {
+          "id": "p2-g3",
+          "rangeLabel": "Questions 23–26",
+          "instruction": "Complete the summary below. Choose ONE WORD AND/OR A NUMBER from the passage for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 23,
+              "type": "fill",
+              "prompt": "On the Iranian plateau, annual rainfall seldom exceeds ___ millimetres, making open surface reservoirs inefficient.",
+              "answer": "150",
+              "acceptedAnswers": ["150", "one hundred and fifty"],
+              "explanation": "Paragraph A: 'where annual rainfall rarely surpasses 150 millimetres'. (সঠিক উত্তর: 150।)"
+            },
+            {
+              "number": 24,
+              "type": "fill",
+              "prompt": "Before surveying the tunnel path, workers dug a deep vertical test shaft known as the ___ well to locate reliable groundwater.",
+              "answer": "mother",
+              "explanation": "Paragraph B: 'workers sank a deep vertical test shaft—called the mother well—until it struck the water table.' (সঠিক শব্দ: mother।)"
+            },
+            {
+              "number": 25,
+              "type": "fill",
+              "prompt": "Because qanat discharge responds passively to mountain ___, the system naturally avoids over-extracting aquifer reserves.",
+              "answer": "snowmelt",
+              "explanation": "Paragraph D: 'discharge fluctuates gently with seasonal snowmelt in the mountains, automatically preventing over-extraction'. (সঠিক শব্দ: snowmelt।)"
+            },
+            {
+              "number": 26,
+              "type": "fill",
+              "prompt": "During the Achaemenid era and beyond, qanat engineering spread eastward along the Silk Road as far as western ___.",
+              "answer": "China",
+              "explanation": "Paragraph F: 'and east along the Silk Road to western China.' (সঠিক শব্দ: China।)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "title": "Mind-Wandering and the Default Mode Network in Creativity",
+      "subtitle": "You should spend about 20 minutes on Questions 27–40, which are based on Reading Passage 3 below.",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "For much of the twentieth century, both classroom teachers and cognitive psychologists treated daydreaming as a mental failure—an undesirable lapse in attention to be corrected through stricter discipline. Productivity manuals urged workers to eliminate idle moments and maintain relentless focus on the task in front of them. Yet nearly everyone has experienced the opposite paradox: struggling fruitlessly over a stubborn problem at a desk, only to have the solution crystallise effortlessly in the shower or during an aimless evening walk. Over the past two decades, neuroimaging research has overturned the view of the resting brain as merely idling, revealing instead a remarkably active neural architecture behind creative insight."
+        },
+        {
+          "label": "B",
+          "text": "The turning point arrived in the late 1990s, when neuroscientists reviewing positron emission tomography scans noticed a puzzling pattern. Whenever volunteers stopped performing a demanding external task and simply lay quietly in the scanner, a distinct constellation of brain regions—spanning the medial prefrontal cortex, the posterior cingulate cortex, and parts of the parietal lobe—consistently increased its metabolic activity. Neurologist Marcus Raichle coined the term 'default mode network' (DMN) to describe this interconnected system. Far from powering down during rest, the DMN consumes nearly as much energy as focused analytical work, weaving together autobiographical memories, social simulations, and hypothetical future scenarios."
+        },
+        {
+          "label": "C",
+          "text": "Subsequent behavioural experiments confirmed a direct link between this spontaneous mental drift and divergent thinking—the capacity to generate multiple original solutions to an open-ended problem. In a landmark 2012 study led by Benjamin Baird and Jonathan Schooler, participants were asked to list unusual uses for everyday objects such as a brick or a paperclip. After an initial brainstorming round, one group took a break performing an undemanding task designed to encourage mind-wandering, another performed a cognitively taxing task, and a third rested quietly. When everyone returned to the original problem, the group that had engaged in the easy, mind-wandering activity improved its creative output by roughly forty percent, whereas the other groups showed negligible gains."
+        },
+        {
+          "label": "D",
+          "text": "Crucially, however, creativity does not arise from unchecked daydreaming alone. Contemporary network neuroscience demonstrates that original breakthroughs require a dynamic partnership between three large-scale brain systems: the default mode network, which generates remote associations; the executive control network, which evaluates ideas against practical constraints; and the salience network, which acts as a dynamic switchboard deciding which nascent thoughts deserve conscious scrutiny. In ordinary daily life, the DMN and the executive control network tend to operate in opposition—when one activates, the other quiets down. Brain scans of improvising jazz musicians, poets, and visual artists, however, reveal an unusual ability to co-activate both networks simultaneously."
+        },
+        {
+          "label": "E",
+          "text": "Not all mind-wandering is equally fertile, and psychologists caution against romanticising every distraction. Clinical studies distinguish sharply between 'positive-constructive daydreaming'—playful, curious mental exploration—and 'guilty-dysphoric' rumination, in which an anxious mind loops repetitively over past regrets or perceived threats. While the former broadens associative breadth and nurtures insight, the latter narrows cognition and depletes emotional resilience. Furthermore, incubation breaks only yield creative dividends if a person has already invested rigorous focused effort in understanding the problem beforehand; wandering off before absorbing the relevant facts merely produces superficial fluff rather than genuine synthesis."
+        },
+        {
+          "label": "F",
+          "text": "These findings carry provocative implications for modern workplace culture and digital habits. Today, the micro-intervals that once invited gentle mental drift—waiting for a train, standing in a coffee queue, or walking between meetings—are routinely filled by reflexive smartphone scrolling. Although checking social feeds feels effortless, it supplies continuous external stimulation that suppresses the DMN's inward associative work. If organisations genuinely value original thinking over sheer busyness, they may need to rethink open-plan surveillance and hyper-scheduled calendars, intentionally carving out protected periods of unstimulated solitude where the brain's background machinery can quietly connect distant dots."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p3-g1",
+          "rangeLabel": "Questions 27–31",
+          "instruction": "Do the following statements agree with the views of the writer in Reading Passage 3? Choose YES if the statement agrees with the views of the writer, NO if the statement contradicts the views of the writer, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+          "type": "ynng",
+          "questions": [
+            {
+              "number": 27,
+              "type": "ynng",
+              "prompt": "Recent brain-imaging studies support the traditional twentieth-century belief that a resting brain is largely inactive.",
+              "answer": "NO",
+              "explanation": "Paragraph A states that neuroimaging research 'has overturned the view of the resting brain as merely idling, revealing instead a remarkably active neural architecture.' (প্যারাগ্রাফ A অনুযায়ী, আধুনিক ব্রেন ইমেজিং পুরোনো ধারণা উল্টে দিয়ে প্রমাণ করেছে যে বিশ্রামের সময়ও মস্তিষ্ক অত্যন্ত সক্রিয় থাকে।)"
+            },
+            {
+              "number": 28,
+              "type": "ynng",
+              "prompt": "The default mode network uses almost as much metabolic energy as concentrated analytical thinking.",
+              "answer": "YES",
+              "explanation": "Paragraph B states: 'Far from powering down during rest, the DMN consumes nearly as much energy as focused analytical work.' (প্যারাগ্রাফ B অনুযায়ী, DMN প্রায় গভীর বিশ্লেষণমূলক কাজের সমান শক্তি খরচ করে।)"
+            },
+            {
+              "number": 29,
+              "type": "ynng",
+              "prompt": "Jazz musicians tend to score higher on standard verbal intelligence tests than poets or visual artists.",
+              "answer": "NOT GIVEN",
+              "explanation": "Paragraph D mentions brain scans of jazz musicians, poets, and visual artists co-activating two networks, but makes no comparison of their verbal intelligence scores. (জ্যাজ সংগীতশিল্পীদের মৌখিক বুদ্ধিমত্তা কবি বা চিত্রশিল্পীদের চেয়ে বেশি কিনা তা প্যাসেজে নেই।)"
+            },
+            {
+              "number": 30,
+              "type": "ynng",
+              "prompt": "Taking a mind-wandering break can still produce profound creative breakthroughs even if a person has not studied the problem first.",
+              "answer": "NO",
+              "explanation": "Paragraph E argues that incubation breaks only yield creative dividends 'if a person has already invested rigorous focused effort in understanding the problem beforehand; wandering off before absorbing the relevant facts merely produces superficial fluff.' (আগে বিষয়টি ভালোভাবে না বুঝে মন ভাসালে প্রকৃত সৃজনশীল সমাধান আসে না।)"
+            },
+            {
+              "number": 31,
+              "type": "ynng",
+              "prompt": "Browsing a smartphone during short daily waits interferes with the inward associative processes of the default mode network.",
+              "answer": "YES",
+              "explanation": "Paragraph F states that checking social feeds 'supplies continuous external stimulation that suppresses the DMN's inward associative work.' (অবসর মুহূর্তে স্মার্টফোন স্ক্রল করলে তা DMN-এর অভ্যন্তরীণ সৃজনশীল কাজে বাধা দেয়।)"
+            }
+          ]
+        },
+        {
+          "id": "p3-g2",
+          "rangeLabel": "Questions 32–36",
+          "instruction": "Choose the correct letter, A, B, C or D.",
+          "type": "mcq",
+          "questions": [
+            {
+              "number": 32,
+              "type": "mcq",
+              "prompt": "What unexpected finding did neuroscientists observe in PET scans during the late 1990s?",
+              "options": [
+                "A. Overall blood flow dropped to zero when volunteers closed their eyes.",
+                "B. A specific set of brain regions became more active during quiet rest.",
+                "C. The parietal lobe only functioned during complex mathematical tasks.",
+                "D. Autobiographical memories were stored exclusively outside the cortex."
+              ],
+              "answer": "B. A specific set of brain regions became more active during quiet rest.",
+              "explanation": "Paragraph B states that when volunteers lay quietly in the scanner, 'a distinct constellation of brain regions... consistently increased its metabolic activity.' (বিশ্রামের সময় মস্তিষ্কের একটি নির্দিষ্ট অংশের সক্রিয়তা বেড়ে যেতে দেখা যায়।)"
+            },
+            {
+              "number": 33,
+              "type": "mcq",
+              "prompt": "In Baird and Schooler's 2012 experiment, which group achieved the largest creative improvement after the break?",
+              "options": [
+                "A. Volunteers who completed an easy activity that let their minds drift.",
+                "B. Volunteers who solved a highly demanding cognitive puzzle.",
+                "C. Volunteers who sat silently with no task at all.",
+                "D. Volunteers who skipped the initial brainstorming session."
+              ],
+              "answer": "A. Volunteers who completed an easy activity that let their minds drift.",
+              "explanation": "Paragraph C reports that 'the group that had engaged in the easy, mind-wandering activity improved its creative output by roughly forty percent, whereas the other groups showed negligible gains.' (সহজ ও মন ভাসানোর সুযোগ দেওয়া কাজে যুক্ত দলটির সৃজনশীলতা প্রায় ৪০% বেড়েছিল।)"
+            },
+            {
+              "number": 34,
+              "type": "mcq",
+              "prompt": "What function does the salience network perform in the three-network model of creativity?",
+              "options": [
+                "A. It shuts down the executive control network permanently during art creation.",
+                "B. It generates random emotional memories from early childhood.",
+                "C. It acts as a switchboard selecting promising ideas for conscious evaluation.",
+                "D. It prevents the brain from consuming excessive metabolic energy."
+              ],
+              "answer": "C. It acts as a switchboard selecting promising ideas for conscious evaluation.",
+              "explanation": "Paragraph D describes the salience network as 'a dynamic switchboard deciding which nascent thoughts deserve conscious scrutiny.' (সেলিয়েন্স নেটওয়ার্ক একটি সুইচবোর্ডের মতো কাজ করে, যা কোন ধারণাগুলো সচেতনভাবে যাচাই করা উচিত তা বেছে নেয়।)"
+            },
+            {
+              "number": 35,
+              "type": "mcq",
+              "prompt": "According to Paragraph E, how does 'guilty-dysphoric' rumination differ from positive-constructive daydreaming?",
+              "options": [
+                "A. It occurs only in professional artists and musicians.",
+                "B. It restricts cognitive breadth and weakens emotional resilience.",
+                "C. It helps workers recall factual details more accurately.",
+                "D. It requires a quiet environment completely free of digital devices."
+              ],
+              "answer": "B. It restricts cognitive breadth and weakens emotional resilience.",
+              "explanation": "Paragraph E explains that guilty-dysphoric rumination 'narrows cognition and depletes emotional resilience', unlike playful daydreaming. (দুশ্চিন্তাগ্রস্ত বা অনুশোচনামূলক চিন্তা ভাবনার পরিধি সংকুচিত করে এবং মানসিক সহনশীলতা কমিয়ে দেয়।)"
+            },
+            {
+              "number": 36,
+              "type": "mcq",
+              "prompt": "What does the writer recommend for organisations seeking more original thinking from employees?",
+              "options": [
+                "A. Installing stricter open-plan monitoring to reduce idle breaks.",
+                "B. Encouraging staff to check social media feeds between meetings.",
+                "C. Scheduling deliberate periods of quiet, unstimulated time.",
+                "D. Replacing all collaborative meetings with individual written tests."
+              ],
+              "answer": "C. Scheduling deliberate periods of quiet, unstimulated time.",
+              "explanation": "Paragraph F suggests that organisations should rethink hyper-scheduled calendars and carve out 'protected periods of unstimulated solitude where the brain's background machinery can quietly connect distant dots.' (মৌলিক চিন্তার জন্য কর্মীদের নিরিবিলি ও বাহ্যিক উদ্দীপনামুক্ত সময় দেওয়ার পরামর্শ দেওয়া হয়েছে।)"
+            }
+          ]
+        },
+        {
+          "id": "p3-g3",
+          "rangeLabel": "Questions 37–40",
+          "instruction": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 37,
+              "type": "fill",
+              "prompt": "In the 2012 experiment, participants were asked to brainstorm unusual uses for ordinary items like a paperclip or a ___.",
+              "answer": "brick",
+              "explanation": "Paragraph C: 'participants were asked to list unusual uses for everyday objects such as a brick or a paperclip.' (সঠিক শব্দ: brick।)"
+            },
+            {
+              "number": 38,
+              "type": "fill",
+              "prompt": "While the default mode network produces remote associations, the executive control network tests them against practical ___.",
+              "answer": "constraints",
+              "explanation": "Paragraph D: 'the executive control network, which evaluates ideas against practical constraints'. (সঠিক শব্দ: constraints।)"
+            },
+            {
+              "number": 39,
+              "type": "fill",
+              "prompt": "Unlike most people in everyday situations, improvising artists can co-activate the DMN and executive network ___.",
+              "answer": "simultaneously",
+              "explanation": "Paragraph D: 'reveal an unusual ability to co-activate both networks simultaneously.' (সঠিক শব্দ: simultaneously।)"
+            },
+            {
+              "number": 40,
+              "type": "fill",
+              "prompt": "To foster genuine creativity, companies may need to reduce hyper-scheduled calendars and protect periods of unstimulated ___.",
+              "answer": "solitude",
+              "explanation": "Paragraph F: 'intentionally carving out protected periods of unstimulated solitude'. (সঠিক শব্দ: solitude।)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

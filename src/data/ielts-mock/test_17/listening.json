@@ -1,0 +1,673 @@
+{
+  "testId": "test-17",
+  "title": "Academic Mock Test 17",
+  "durationMinutes": 32,
+  "parts": [
+    {
+      "part": 1,
+      "title": "Mediterranean Weekend Cookery Class Booking",
+      "context": "You will hear an Australian visitor phoning a British cookery school receptionist to book a place on a weekend Mediterranean cooking workshop.",
+      "audioFile": "audio/ielts/test_17/part_1.mp3",
+      "transcript": [
+        {
+          "speaker": "Receptionist",
+          "voice": "gb-female",
+          "text": "Good afternoon, Olive Tree Cookery School. Claire speaking. How can I help you today?"
+        },
+        {
+          "speaker": "Liam",
+          "voice": "au-male",
+          "text": "Hi Claire, I'm over from Melbourne for a few weeks and I'd love to book a spot on your Mediterranean weekend cookery class."
+        },
+        {
+          "speaker": "Receptionist",
+          "voice": "gb-female",
+          "text": "Wonderful! Let me open our booking form. Could I take your full name and a contact telephone number?"
+        },
+        {
+          "speaker": "Liam",
+          "voice": "au-male",
+          "text": "Sure, it's Liam Patterson — spelled P-A-T-T-E-R-S-O-N. My UK mobile is 07842 619350."
+        },
+        {
+          "speaker": "Receptionist",
+          "voice": "gb-female",
+          "text": "Thanks, Liam. We have two Mediterranean weekends next month: Greek coastal dishes on 11 May, or Sicilian street food on 18 May. Which appeals more?"
+        },
+        {
+          "speaker": "Liam",
+          "voice": "au-male",
+          "text": "I'm attending a wedding on the eleventh, so let's go for the Sicilian session on 18 May, please."
+        },
+        {
+          "speaker": "Receptionist",
+          "voice": "gb-female",
+          "text": "Great choice! The full-day workshop costs 95 pounds—down from 110 pounds if you book ten days ahead—and includes all organic ingredients, a linen apron, and a printed recipe booklet."
+        },
+        {
+          "speaker": "Liam",
+          "voice": "au-male",
+          "text": "Brilliant. Do you cater for dietary requirements? I'm not vegetarian, though I have a mild allergy to shellfish."
+        },
+        {
+          "speaker": "Receptionist",
+          "voice": "gb-female",
+          "text": "No problem at all—I'll note 'no shellfish' for Chef Marco so he substitutes fresh sea bass instead. Classes run from 10:15 a.m. to 4:30 p.m. in our Courtyard Kitchen on Harbour Lane."
+        },
+        {
+          "speaker": "Liam",
+          "voice": "au-male",
+          "text": "Perfect. Should I bring anything with me on the day?"
+        },
+        {
+          "speaker": "Receptionist",
+          "voice": "gb-female",
+          "text": "Just wear closed-toe shoes and bring two reusable containers so you can take your leftover pastries home."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p1-g1",
+          "rangeLabel": "Questions 1–10",
+          "instruction": "Complete the booking notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 1,
+              "type": "fill",
+              "prompt": "Participant's surname: Liam ___",
+              "answer": "Patterson",
+              "acceptedAnswers": ["Patterson", "patterson"],
+              "explanation": "Liam spells his surname clearly: P-A-T-T-E-R-S-O-N. (লিয়াম তার পদবি বানান করে বলেন: Patterson।)"
+            },
+            {
+              "number": 2,
+              "type": "fill",
+              "prompt": "Chosen workshop theme: ___ street food",
+              "answer": "Sicilian",
+              "acceptedAnswers": ["Sicilian", "sicilian"],
+              "explanation": "Because Liam has a wedding on 11 May, he selects the Sicilian street food session. (১১ মে বিয়ের অনুষ্ঠান থাকায় তিনি Sicilian সেশনটি বেছে নেন।)"
+            },
+            {
+              "number": 3,
+              "type": "fill",
+              "prompt": "Workshop date: ___ May",
+              "answer": "18",
+              "acceptedAnswers": ["18", "18th", "eighteenth"],
+              "explanation": "Liam confirms he wants the Sicilian session on 18 May. (ক্লাসের তারিখ ১৮ মে।)"
+            },
+            {
+              "number": 4,
+              "type": "fill",
+              "prompt": "Advance booking fee: £___",
+              "answer": "95",
+              "acceptedAnswers": ["95", "£95"],
+              "explanation": "Claire explains the workshop costs 95 pounds (down from 110 pounds when booked ahead). (আগাম বুকিংয়ের ফি ৯৫ পাউন্ড।)"
+            },
+            {
+              "number": 5,
+              "type": "fill",
+              "prompt": "Fee includes ingredients, a printed recipe booklet, and a linen ___",
+              "answer": "apron",
+              "acceptedAnswers": ["apron"],
+              "explanation": "Claire lists 'all organic ingredients, a linen apron, and a printed recipe booklet'. (ফি-এর মধ্যে লিনেন অ্যাপ্রোন অন্তর্ভুক্ত।)"
+            },
+            {
+              "number": 6,
+              "type": "fill",
+              "prompt": "Dietary allergy noted: ___",
+              "answer": "shellfish",
+              "acceptedAnswers": ["shellfish"],
+              "explanation": "Liam says he is not vegetarian, 'though I have a mild allergy to shellfish.' (লিয়ামের শেলফিশে অ্যালার্জি রয়েছে।)"
+            },
+            {
+              "number": 7,
+              "type": "fill",
+              "prompt": "Session start time: ___ a.m.",
+              "answer": "10:15",
+              "acceptedAnswers": ["10:15", "10.15", "ten fifteen"],
+              "explanation": "Claire states: 'Classes run from 10:15 a.m. to 4:30 p.m.' (সকাল ১০:১৫ মিনিটে ক্লাস শুরু হয়।)"
+            },
+            {
+              "number": 8,
+              "type": "fill",
+              "prompt": "Venue address: Courtyard Kitchen on ___ Lane",
+              "answer": "Harbour",
+              "acceptedAnswers": ["Harbour", "harbour"],
+              "explanation": "Claire gives the location as 'our Courtyard Kitchen on Harbour Lane.' (ক্লাসের স্থান Harbour Lane-এ।)"
+            },
+            {
+              "number": 9,
+              "type": "fill",
+              "prompt": "Required footwear: closed-toe ___",
+              "answer": "shoes",
+              "acceptedAnswers": ["shoes"],
+              "explanation": "Claire advises Liam to 'wear closed-toe shoes'. (নিরাপত্তার জন্য বন্ধ জুতো পরতে হবে।)"
+            },
+            {
+              "number": 10,
+              "type": "fill",
+              "prompt": "Items to bring for leftover pastries: two reusable ___",
+              "answer": "containers",
+              "acceptedAnswers": ["containers"],
+              "explanation": "Claire asks him to 'bring two reusable containers so you can take your leftover pastries home.' (বাড়তি পেস্ট্রি নেওয়ার জন্য দুটি কনটেইনার আনতে হবে।)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "title": "Harbour City Aquarium Visitor Audio Guide",
+      "context": "You will hear an audio guide welcoming visitors to the Harbour City Aquarium and introducing its main marine galleries.",
+      "audioFile": "audio/ielts/test_17/part_2.mp3",
+      "transcript": [
+        {
+          "speaker": "Audio Guide",
+          "voice": "gb-male",
+          "text": "Welcome to Harbour City Aquarium, inside a restored nineteenth-century grain warehouse. It originally stored barley, opened as a marine centre in 1998, and added a glass ocean tunnel in 2014."
+        },
+        {
+          "speaker": "Audio Guide",
+          "voice": "gb-male",
+          "text": "Please note one schedule change today. The midday diver feeding talk is postponed until half past one—not due to filter maintenance or a school visit, but because our marine vet is examining the leopard sharks."
+        },
+        {
+          "speaker": "Audio Guide",
+          "voice": "gb-male",
+          "text": "Photography is welcome throughout the aquarium, provided you switch off your camera flash. Sudden bright flashes do not damage our acrylic tank walls, but they disorient deep-water fish adapted to dim light."
+        },
+        {
+          "speaker": "Audio Guide",
+          "voice": "gb-male",
+          "text": "If you need a break, the Pier View Café serves hot meals on the upper deck, and this spring we have opened a shaded outdoor picnic terrace overlooking the seal sanctuary."
+        },
+        {
+          "speaker": "Audio Guide",
+          "voice": "gb-male",
+          "text": "At the end of your tour, please drop your audio handset into the blue collection tray by the exit turnstiles rather than at the café counter or the cloakroom desk."
+        },
+        {
+          "speaker": "Audio Guide",
+          "voice": "gb-male",
+          "text": "Now let's preview five featured galleries on your floor plan. First, the Tidal Pool Zone lets children gently touch living starfish under ranger supervision."
+        },
+        {
+          "speaker": "Audio Guide",
+          "voice": "gb-male",
+          "text": "Next, walk through the Kelp Forest Hall to observe giant Pacific octopuses weaving between swaying underwater fronds."
+        },
+        {
+          "speaker": "Audio Guide",
+          "voice": "gb-male",
+          "text": "On the lower level, the Abyssal Glow Room illuminates transparent deep-sea jellyfish using subtle ultraviolet lighting."
+        },
+        {
+          "speaker": "Audio Guide",
+          "voice": "gb-male",
+          "text": "Finally, the Coral Lagoon showcases endangered green sea turtles rescued from nets, while Polar Cove features rescued sub-Antarctic penguins behind tall glass."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p2-g1",
+          "rangeLabel": "Questions 11–15",
+          "instruction": "Choose the correct letter, A, B or C.",
+          "type": "mcq",
+          "questions": [
+            {
+              "number": 11,
+              "type": "mcq",
+              "prompt": "When did the Harbour City Aquarium first open to the public?",
+              "options": [
+                "A. In the nineteenth century",
+                "B. In 1998",
+                "C. In 2014"
+              ],
+              "answer": "B",
+              "acceptedAnswers": ["B", "1998"],
+              "explanation": "The nineteenth-century date refers to the original warehouse and 2014 to the glass tunnel expansion; the marine centre opened in 1998. (অ্যাকোয়ারিয়ামটি ১৯৯৮ সালে প্রথম চালু হয়।)"
+            },
+            {
+              "number": 12,
+              "type": "mcq",
+              "prompt": "Why has the midday diver feeding talk been delayed today?",
+              "options": [
+                "A. Staff are servicing the water filtration system.",
+                "B. A large school group arrived late.",
+                "C. A veterinarian is examining the leopard sharks."
+              ],
+              "answer": "C",
+              "acceptedAnswers": ["C"],
+              "explanation": "The guide rules out filter maintenance and a school visit, explaining that 'our marine vet is completing a routine health check on the leopard sharks.' (পশুচিকিৎসক লেপার্ড শার্কের স্বাস্থ্য পরীক্ষা করায় সময় পিছিয়েছে।)"
+            },
+            {
+              "number": 13,
+              "type": "mcq",
+              "prompt": "Why must visitors turn off camera flashes inside the galleries?",
+              "options": [
+                "A. Bright flashes confuse fish used to low-light habitats.",
+                "B. Flashes gradually weaken the acrylic viewing glass.",
+                "C. Reflections spoil photos taken by other guests."
+              ],
+              "answer": "A",
+              "acceptedAnswers": ["A"],
+              "explanation": "The guide states flashes do not harm tank walls, 'but they disorient deep-water fish adapted to dim light.' (হঠাৎ উজ্জ্বল ফ্ল্যাশ গভীর পানির মাছদের বিভ্রান্ত করে।)"
+            },
+            {
+              "number": 14,
+              "type": "mcq",
+              "prompt": "What new facility has been added for visitors this spring?",
+              "options": [
+                "A. A hot-food café on the upper deck",
+                "B. An outdoor picnic terrace beside the seal area",
+                "C. A larger cloakroom near the entrance"
+              ],
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "The Pier View Café is an existing venue, whereas 'this spring we have opened a shaded outdoor picnic terrace overlooking the seal sanctuary.' (এই বসন্তে সিল স্যাঙ্কচুয়ারির পাশে আউটডোর পিকনিক টেরেস খোলা হয়েছে।)"
+            },
+            {
+              "number": 15,
+              "type": "mcq",
+              "prompt": "Where should visitors return their audio handsets when leaving?",
+              "options": [
+                "A. At the cloakroom desk",
+                "B. At the café counter",
+                "C. In the blue tray near the exit turnstiles"
+              ],
+              "answer": "C",
+              "acceptedAnswers": ["C"],
+              "explanation": "Visitors are asked to place handsets 'into the blue collection tray by the exit turnstiles rather than at the café counter or the cloakroom desk.' (এক্সিট টার্নস্টাইলের পাশের নীল ট্রেতে হ্যান্ডসেট জমা দিতে হবে।)"
+            }
+          ]
+        },
+        {
+          "id": "p2-g2",
+          "rangeLabel": "Questions 16–20",
+          "instruction": "What marine creature is featured in each gallery? Choose FIVE answers from the box and write the correct letter, A–G, next to Questions 16–20.",
+          "type": "match",
+          "sharedOptions": [
+            "A. Rescued sub-Antarctic penguins",
+            "B. Giant Pacific octopuses",
+            "C. Living starfish",
+            "D. Bottlenose dolphins",
+            "E. Transparent deep-sea jellyfish",
+            "F. Rescued green sea turtles",
+            "G. Electric eels"
+          ],
+          "questions": [
+            {
+              "number": 16,
+              "type": "match",
+              "prompt": "Tidal Pool Zone",
+              "answer": "C",
+              "acceptedAnswers": ["C"],
+              "explanation": "The Tidal Pool Zone lets children gently touch living starfish under supervision. (Tidal Pool Zone-এ জীবন্ত স্টারফিশ দেখা ও ছোঁয়া যায়।)"
+            },
+            {
+              "number": 17,
+              "type": "match",
+              "prompt": "Kelp Forest Hall",
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "In the Kelp Forest Hall, visitors observe giant Pacific octopuses moving among underwater fronds. (Kelp Forest Hall-এ জায়ান্ট প্যাসিফিক অক্টোপাস রয়েছে।)"
+            },
+            {
+              "number": 18,
+              "type": "match",
+              "prompt": "Abyssal Glow Room",
+              "answer": "E",
+              "acceptedAnswers": ["E"],
+              "explanation": "The Abyssal Glow Room illuminates transparent deep-sea jellyfish using ultraviolet lighting. (Abyssal Glow Room-এ স্বচ্ছ গভীর সাগরের জেলিফিশ প্রদর্শিত হয়।)"
+            },
+            {
+              "number": 19,
+              "type": "match",
+              "prompt": "Coral Lagoon",
+              "answer": "F",
+              "acceptedAnswers": ["F"],
+              "explanation": "The Coral Lagoon showcases endangered green sea turtles rescued from fishing nets. (Coral Lagoon-এ উদ্ধারকৃত সবুজ সামুদ্রিক কচ্ছপ রয়েছে।)"
+            },
+            {
+              "number": 20,
+              "type": "match",
+              "prompt": "Polar Cove",
+              "answer": "A",
+              "acceptedAnswers": ["A"],
+              "explanation": "The Polar Cove features rescued sub-Antarctic penguins swimming behind glass. (Polar Cove-এ উদ্ধারকৃত সাব-অ্যান্টার্কটিক পেঙ্গুইন দেখা যায়।)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "title": "Rural Solar Microgrid Energy Research Paper",
+      "context": "You will hear an Australian engineering tutor discussing a joint research paper on rural solar microgrids with two British postgraduate students, Owen and Priya.",
+      "audioFile": "audio/ielts/test_17/part_3.mp3",
+      "transcript": [
+        {
+          "speaker": "Dr. Reid",
+          "voice": "au-female",
+          "text": "Come in, Owen and Priya. Let's review your draft paper on East African solar microgrids. What surprised you most in the data?"
+        },
+        {
+          "speaker": "Owen",
+          "voice": "gb-male",
+          "text": "We assumed battery cost would be the main reason grids failed, yet our survey of eighteen villages showed that delayed spare-part deliveries caused far more extended blackouts than battery wear."
+        },
+        {
+          "speaker": "Priya",
+          "voice": "gb-female",
+          "text": "Also, when we compared flat monthly tariffs with pay-as-you-go mobile meters, households using mobile meters wasted thirty percent less evening power and paid bills much more consistently."
+        },
+        {
+          "speaker": "Dr. Reid",
+          "voice": "au-female",
+          "text": "That's a strong finding. Did your interviews reveal any unexpected daytime demand?"
+        },
+        {
+          "speaker": "Owen",
+          "voice": "gb-male",
+          "text": "Yes—originally designers sized panels mainly for evening lighting, but smallholder farmers immediately hooked up electric grain mills at noon, which actually improved system revenue."
+        },
+        {
+          "speaker": "Priya",
+          "voice": "gb-female",
+          "text": "However, we ran into a snag with our weather logs. Two hilltop radiation sensors were damaged by dust storms, so we had to calibrate missing days using satellite irradiance data."
+        },
+        {
+          "speaker": "Dr. Reid",
+          "voice": "au-female",
+          "text": "Smart workaround—be sure to explain that limitation transparently in your methodology. Now, before submitting next Friday, let's check what action each section still needs."
+        },
+        {
+          "speaker": "Owen",
+          "voice": "gb-male",
+          "text": "For the Literature Review, I need to add two recent Kenyan case studies published this year. In the Methodology, Priya will insert a clear schematic diagram of the inverter layout."
+        },
+        {
+          "speaker": "Priya",
+          "voice": "gb-female",
+          "text": "In Results, we'll replace the dense numeric table with a bar chart of village uptime. For Discussion, we'll trim repetitive paragraphs to meet the word limit."
+        },
+        {
+          "speaker": "Dr. Reid",
+          "voice": "au-female",
+          "text": "And in your Conclusion, add policy recommendations for training local technicians before uploading the final PDF."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p3-g1",
+          "rangeLabel": "Questions 21–25",
+          "instruction": "Choose the correct letter, A, B or C.",
+          "type": "mcq",
+          "questions": [
+            {
+              "number": 21,
+              "type": "mcq",
+              "prompt": "What was the biggest cause of prolonged blackouts in the eighteen villages surveyed?",
+              "options": [
+                "A. Rapid degradation of lithium batteries",
+                "B. Slow delivery of replacement components",
+                "C. Lack of sufficient sunlight during winter"
+              ],
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "Owen explains that contrary to expectations about battery cost, 'delayed spare-part deliveries caused far more extended blackouts than battery wear.' (যন্ত্রাংশ পৌঁছাতে দেরি হওয়াই দীর্ঘ ব্ল্যাকআউটের প্রধান কারণ ছিল।)"
+            },
+            {
+              "number": 22,
+              "type": "mcq",
+              "prompt": "What advantage did pay-as-you-go mobile meters show over flat monthly tariffs?",
+              "options": [
+                "A. Lower evening electricity waste and steadier bill payments",
+                "B. Higher electricity output from rooftop solar panels",
+                "C. Elimination of all maintenance fees for villagers"
+              ],
+              "answer": "A",
+              "acceptedAnswers": ["A"],
+              "explanation": "Priya reports that mobile-meter households 'wasted thirty percent less evening power and paid bills much more consistently.' (মোবাইল মিটারে সন্ধ্যার বিদ্যুৎ অপচয় কমেছে এবং বিল পরিশোধ নিয়মিত হয়েছে।)"
+            },
+            {
+              "number": 23,
+              "type": "mcq",
+              "prompt": "How did farmers using electric grain mills at midday affect the microgrids?",
+              "options": [
+                "A. They forced engineers to disconnect residential lighting.",
+                "B. They boosted the financial income of the grid operators.",
+                "C. They permanently overheated the village transformers."
+              ],
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "Owen notes that farmers hooking up electric grain mills at noon 'actually improved system revenue.' (দুপুরে শস্য ভাঙানোর কল চালানোয় সিস্টেমের আয় বেড়েছে।)"
+            },
+            {
+              "number": 24,
+              "type": "mcq",
+              "prompt": "How did the students solve the problem of dust-damaged radiation sensors?",
+              "options": [
+                "A. By excluding the two affected villages from the study",
+                "B. By borrowing backup sensors from a local airport",
+                "C. By calibrating the missing readings with satellite data"
+              ],
+              "answer": "C",
+              "acceptedAnswers": ["C"],
+              "explanation": "Priya states they 'had to calibrate missing days using satellite irradiance data.' (তারা স্যাটেলাইট ডেটা ব্যবহার করে হারিয়ে যাওয়া তথ্য সমন্বয় করেছেন।)"
+            },
+            {
+              "number": 25,
+              "type": "mcq",
+              "prompt": "What does Dr. Reid advise the students to do regarding the sensor setback?",
+              "options": [
+                "A. Describe the limitation openly in their methodology section.",
+                "B. Delay submission until new sensors can be installed.",
+                "C. Move the weather analysis into an optional appendix."
+              ],
+              "answer": "A",
+              "acceptedAnswers": ["A"],
+              "explanation": "Dr. Reid tells them: 'be sure to explain that limitation transparently in your methodology.' (ড. রিড মেথডোলজিতে সীমাবদ্ধতাটি স্বচ্ছভাবে ব্যাখ্যা করতে বলেন।)"
+            }
+          ]
+        },
+        {
+          "id": "p3-g2",
+          "rangeLabel": "Questions 26–30",
+          "instruction": "What revision is planned for each section of the research paper? Choose FIVE answers from the box and write the correct letter, A–G, next to Questions 26–30.",
+          "type": "match",
+          "sharedOptions": [
+            "A. Replace a dense table with a bar chart",
+            "B. Shorten repetitive text to fit the word limit",
+            "C. Add two recent Kenyan case studies",
+            "D. Rewrite the abstract in simpler language",
+            "E. Insert an inverter schematic diagram",
+            "F. Add policy advice on training local technicians",
+            "G. Update the bibliography formatting style"
+          ],
+          "questions": [
+            {
+              "number": 26,
+              "type": "match",
+              "prompt": "Literature Review",
+              "answer": "C",
+              "acceptedAnswers": ["C"],
+              "explanation": "Owen says: 'For the Literature Review, I need to add two recent Kenyan case studies published this year.' (Literature Review-তে কেনিয়ার সাম্প্রতিক দুটি কেস স্টাডি যোগ করা হবে।)"
+            },
+            {
+              "number": 27,
+              "type": "match",
+              "prompt": "Methodology",
+              "answer": "E",
+              "acceptedAnswers": ["E"],
+              "explanation": "Owen notes: 'In the Methodology, Priya will insert a clear schematic diagram of the inverter layout.' (Methodology-তে ইনভার্টারের স্কিম্যাটিক ডায়াগ্রাম যুক্ত করা হবে।)"
+            },
+            {
+              "number": 28,
+              "type": "match",
+              "prompt": "Results",
+              "answer": "A",
+              "acceptedAnswers": ["A"],
+              "explanation": "Priya says they will 'replace the dense numeric table with a clean bar chart comparing village uptime.' (Results অংশে জটিল টেবিলের বদলে বার চার্ট দেওয়া হবে।)"
+            },
+            {
+              "number": 29,
+              "type": "match",
+              "prompt": "Discussion",
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "Priya mentions: 'for the Discussion, we should trim repetitive paragraphs to stay under the word limit.' (Discussion থেকে পুনরাবৃত্তিমূলক অনুচ্ছেদ বাদ দিয়ে শব্দসংখ্যা কমানো হবে।)"
+            },
+            {
+              "number": 30,
+              "type": "match",
+              "prompt": "Conclusion",
+              "answer": "F",
+              "acceptedAnswers": ["F"],
+              "explanation": "Dr. Reid advises them to 'include concrete policy recommendations for training local technicians' in the Conclusion. (Conclusion-এ স্থানীয় টেকনিশিয়ান প্রশিক্ষণের নীতিগত সুপারিশ যোগ করতে হবে।)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 4,
+      "title": "Lecture: The Archaeological Evolution of Ceramic Pottery",
+      "context": "You will hear an archaeology professor giving a university lecture on how ceramic pottery developed from prehistoric times to modern scientific analysis.",
+      "audioFile": "audio/ielts/test_17/part_4.mp3",
+      "transcript": [
+        {
+          "speaker": "Professor",
+          "voice": "gb-female",
+          "text": "Good morning. Today we examine ceramic pottery. Unlike wooden baskets or leather pouches that decay in damp soil, fired clay endures for millennia, making broken shards an archaeologist's primary archive."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-female",
+          "text": "Textbooks once linked pottery strictly to Neolithic farming. Yet excavations at Xianrendong Cave in China revealed scorched vessels twenty thousand years old—made by mobile Ice Age hunter-gatherers."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-female",
+          "text": "Early potters quickly learned that pure wet clay shrinks and cracks when dried. To prevent fractures during firing, they mixed raw clay with coarse additives known as temper, such as crushed shells, sand, or chopped straw."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-female",
+          "text": "Initially, vessels were hand-shaped by coiling ropes of clay and baked in shallow open bonfires. Around 3500 BCE in Mesopotamia, however, the invention of the fast spinning wheel revolutionised output, enabling artisans to throw thin, symmetrical jars in minutes."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-female",
+          "text": "A second technological leap arrived with enclosed kilns. By controlling airflow inside a brick chamber, potters achieved temperatures above a thousand degrees Celsius, producing denser stoneware and watertight glazes made from melted silica."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-female",
+          "text": "In ancient China, refining kaolin clay eventually yielded translucent porcelain—prized along maritime trade routes for its delicate strength and ringing tone when tapped."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-female",
+          "text": "Because pottery styles changed rapidly across regions, archaeologists use decorative motifs and rim shapes to establish relative dates for buried occupation layers, a method called seriation."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-female",
+          "text": "Today, laboratory chemistry reveals even more. By extracting microscopic fatty residues absorbed into unglazed vessel walls, researchers identify whether a pot boiled milk, fermented grain, or rendered marine oil."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p4-g1",
+          "rangeLabel": "Questions 31–40",
+          "instruction": "Complete the lecture notes below. Write ONE WORD ONLY for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 31,
+              "type": "fill",
+              "prompt": "Unlike leather or wooden containers, fired clay survives for millennia, making broken ___ vital evidence for archaeologists.",
+              "answer": "shards",
+              "acceptedAnswers": ["shards"],
+              "explanation": "The professor states: 'fired clay endures for millennia, making broken shards an archaeologist's primary archive.' (সঠিক শব্দ: shards।)"
+            },
+            {
+              "number": 32,
+              "type": "fill",
+              "prompt": "Discoveries at Xianrendong Cave in China showed that the earliest pottery was made by mobile ___-gatherers rather than farmers.",
+              "answer": "hunter",
+              "acceptedAnswers": ["hunter"],
+              "explanation": "The vessels were 'created by mobile Ice Age hunter-gatherers.' (সঠিক শব্দ: hunter।)"
+            },
+            {
+              "number": 33,
+              "type": "fill",
+              "prompt": "Potters prevented clay from cracking by mixing in coarse additives called ___, such as sand or crushed shells.",
+              "answer": "temper",
+              "acceptedAnswers": ["temper"],
+              "explanation": "The professor explains: 'they mixed raw clay with coarse additives known as temper'. (সঠিক শব্দ: temper।)"
+            },
+            {
+              "number": 34,
+              "type": "fill",
+              "prompt": "The earliest hand-coiled pots were hardened in shallow open ___.",
+              "answer": "bonfires",
+              "acceptedAnswers": ["bonfires"],
+              "explanation": "The professor notes vessels were 'baked in shallow open bonfires.' (সঠিক শব্দ: bonfires।)"
+            },
+            {
+              "number": 35,
+              "type": "fill",
+              "prompt": "Around 3500 BCE in Mesopotamia, the spinning ___ allowed artisans to produce thin symmetrical jars rapidly.",
+              "answer": "wheel",
+              "acceptedAnswers": ["wheel"],
+              "explanation": "The lecture states: 'the invention of the fast spinning wheel revolutionised output'. (সঠিক শব্দ: wheel।)"
+            },
+            {
+              "number": 36,
+              "type": "fill",
+              "prompt": "Enclosed brick ___ allowed potters to control airflow and reach temperatures over 1,000 degrees Celsius.",
+              "answer": "kilns",
+              "acceptedAnswers": ["kilns"],
+              "explanation": "The professor says: 'A second technological leap arrived with enclosed kilns.' (সঠিক শব্দ: kilns।)"
+            },
+            {
+              "number": 37,
+              "type": "fill",
+              "prompt": "High firing temperatures enabled watertight glazes created from melted ___.",
+              "answer": "silica",
+              "acceptedAnswers": ["silica"],
+              "explanation": "The professor mentions 'watertight glazes made from melted silica.' (সঠিক শব্দ: silica।)"
+            },
+            {
+              "number": 38,
+              "type": "fill",
+              "prompt": "In ancient China, refining kaolin clay produced translucent ___ traded across sea routes.",
+              "answer": "porcelain",
+              "acceptedAnswers": ["porcelain"],
+              "explanation": "The lecture states: 'refining kaolin clay eventually yielded translucent porcelain'. (সঠিক শব্দ: porcelain।)"
+            },
+            {
+              "number": 39,
+              "type": "fill",
+              "prompt": "Dating buried soil layers by tracking changes in pottery decoration and rim shape is known as ___.",
+              "answer": "seriation",
+              "acceptedAnswers": ["seriation"],
+              "explanation": "The professor defines this dating method as 'seriation'. (সঠিক শব্দ: seriation।)"
+            },
+            {
+              "number": 40,
+              "type": "fill",
+              "prompt": "Chemists analyse microscopic fatty ___ trapped in unglazed walls to identify ancient diets.",
+              "answer": "residues",
+              "acceptedAnswers": ["residues"],
+              "explanation": "The professor explains: 'extracting microscopic fatty residues absorbed into unglazed vessel walls'. (সঠিক শব্দ: residues।)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

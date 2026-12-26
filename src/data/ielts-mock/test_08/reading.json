@@ -1,0 +1,508 @@
+{
+  "testId": "test-8",
+  "title": "Academic Mock Test 08",
+  "durationMinutes": 60,
+  "passages": [
+    {
+      "part": 1,
+      "title": "Tidal Lagoon Power: Harnessing Predictable Ocean Energy",
+      "subtitle": "You should spend about 20 minutes on Questions 1–13, which are based on Reading Passage 1 below.",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "As nations race to decarbonise their electricity grids, wind and solar power have captured the bulk of renewable energy investment. Yet both technologies suffer from a fundamental operational drawback: intermittency. Passing clouds can obscure solar arrays within seconds, and stagnant high-pressure anticyclones can leave offshore wind turbines motionless for days at a time. Tidal lagoon power offers a compelling complement because ocean tides are governed by the gravitational pull of the Moon and the Sun rather than unpredictable local weather. Engineers can forecast tidal cycles with near-total precision decades in advance, enabling national grid operators to plan baseload electricity supply with far greater certainty."
+        },
+        {
+          "label": "B",
+          "text": "A tidal lagoon functions much like a coastal hydroelectric reservoir. Builders construct a U-shaped rock seawall extending several kilometres out from the shoreline, enclosing a vast basin of seawater. Embedded within a concrete housing at the base of the wall are bidirectional bulb turbines and movable sluice gates. As the incoming tide rises outside the barrier, the gates remain shut until a substantial height difference—known as a hydrostatic head—develops between the open sea and the enclosed basin. Once the water level differential peaks, the gates open and rushing seawater spins the turbines to generate electricity."
+        },
+        {
+          "label": "C",
+          "text": "Crucially, modern lagoon designs generate power on both the incoming flood tide and the outgoing ebb tide, producing four distinct generation windows every twenty-four hours. Unlike older tidal barrages built directly across river estuaries, such as the La Rance station completed in northern France in 1966, a coastal lagoon leaves the main river channel unobstructed. This distinction is vital for marine ecology: migratory fish such as salmon and sea trout can still navigate estuaries freely, and natural riverine sediment continues to flow outward rather than silting up shipping lanes behind a solid dam."
+        },
+        {
+          "label": "D",
+          "text": "The United Kingdom possesses some of the largest tidal ranges in the world, particularly along the Bristol Channel, where the vertical gap between high and low water can exceed fourteen metres during spring tides. A proposed pilot project in Swansea Bay drew international attention in the 2010s as a blueprint for a fleet of larger lagoons across Wales and northern England. Its curving rock bund was designed to double as a public promenade, cycling track, water-sports arena, and mariculture zone for farming oysters and mussels, transforming heavy coastal energy infrastructure into a lasting civic amenity for surrounding towns."
+        },
+        {
+          "label": "E",
+          "text": "Despite its engineering elegance, tidal lagoon power faces steep economic hurdles. Constructing miles of armoured sea wall capable of withstanding century-scale winter storms requires immense upfront capital, meaning the initial cost per megawatt-hour is significantly higher than that of offshore wind farms. However, proponents point out that standard financial models penalise tidal projects unfairly. While wind turbines typically require major replacement after twenty-five years, a well-built rock seawall can operate for up to 120 years, requiring only periodic refurbishment of its mechanical turbines every few decades."
+        },
+        {
+          "label": "F",
+          "text": "Environmental researchers also urge caution before large-scale deployment proceeds across sensitive coastlines. Even with low-speed turbine blades designed to minimise injury, fish passing through the underwater sluices face abrupt pressure changes and potential collision risks. Furthermore, altering local wave patterns and tidal currents inside the enclosed basin may gradually reshape nearby mudflats that migratory shorebirds rely upon for winter foraging. Consequently, marine engineers are now testing acoustic deterrent devices and specialised fish-friendly screens to steer wildlife safely away from turbine intakes, aiming to reconcile ultra-reliable clean electricity with fragile coastal ecosystems."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p1-g1",
+          "rangeLabel": "Questions 1–6",
+          "instruction": "Do the following statements agree with the information given in Reading Passage 1? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+          "type": "tfng",
+          "questions": [
+            {
+              "number": 1,
+              "type": "tfng",
+              "prompt": "Tidal lagoon electricity output can be predicted accurately many years ahead because tides do not depend on local weather.",
+              "answer": "TRUE",
+              "explanation": "Paragraph A states that tides are governed by lunar and solar gravity rather than local weather, allowing engineers to 'forecast tidal cycles with near-total precision decades in advance'. (প্যারাগ্রাফ A অনুযায়ী, জোয়ার-ভাটা আবহাওয়ার ওপর নির্ভরশীল না হওয়ায় দশকের পর দশক আগে থেকেই নির্ভুলভাবে পূর্বাভাস দেওয়া যায়।)"
+            },
+            {
+              "number": 2,
+              "type": "tfng",
+              "prompt": "In a tidal lagoon, sluice gates remain open continuously so seawater can flow gently through the turbines.",
+              "answer": "FALSE",
+              "explanation": "Paragraph B explains that 'the gates remain shut until a substantial height difference—known as a hydrostatic head—develops' before opening to rush water through the turbines. (স্লুইস গেট সবসময় খোলা থাকে না; পানির উচ্চতার পার্থক্য তৈরি না হওয়া পর্যন্ত এগুলো বন্ধ রাখা হয়।)"
+            },
+            {
+              "number": 3,
+              "type": "tfng",
+              "prompt": "The La Rance tidal barrage in France has generated more electricity than any other marine power plant in Europe.",
+              "answer": "NOT GIVEN",
+              "explanation": "Paragraph C mentions that the La Rance station was completed in northern France in 1966 across a river estuary, but makes no comparison of its electricity output with other European plants. (প্যারাগ্রাফ C-তে লা র‍্যান্স স্টেশনের বিদ্যুৎ উৎপাদনের তুলনা দেওয়া নেই।)"
+            },
+            {
+              "number": 4,
+              "type": "tfng",
+              "prompt": "Coastal tidal lagoons allow migratory fish to move through river estuaries more freely than traditional estuary barrages do.",
+              "answer": "TRUE",
+              "explanation": "Paragraph C states that unlike estuary barrages, a coastal lagoon leaves the main river channel unobstructed so 'migratory fish such as salmon and sea trout can still navigate estuaries freely'. (কোস্টাল ল্যাগুন মূল নদীর পথ খোলা রাখে, ফলে পরিযায়ী মাছ সহজে চলাচল করতে পারে।)"
+            },
+            {
+              "number": 5,
+              "type": "tfng",
+              "prompt": "Offshore wind turbines generally last longer without major replacement than a tidal lagoon's rock seawall.",
+              "answer": "FALSE",
+              "explanation": "Paragraph E states the opposite: wind turbines typically need major replacement after 25 years, whereas a well-built rock seawall can operate for up to 120 years. (উইন্ড টারবাইন সাধারণত ২৫ বছর টেকে, কিন্তু রক সিওয়াল ১২০ বছর পর্যন্ত কার্যকর থাকতে পারে।)"
+            },
+            {
+              "number": 6,
+              "type": "tfng",
+              "prompt": "Acoustic deterrent devices have already eliminated all fish collisions in operating tidal lagoons.",
+              "answer": "NOT GIVEN",
+              "explanation": "Paragraph F says marine engineers 'are now testing acoustic deterrent devices to steer fish safely away from turbine intakes', not that they have already eliminated all collisions in operating lagoons. (এগুলো এখনো পরীক্ষামূলক পর্যায়ে আছে; সব সংঘর্ষ দূর হয়েছে কি না তা বলা হয়নি।)"
+            }
+          ]
+        },
+        {
+          "id": "p1-g2",
+          "rangeLabel": "Questions 7–13",
+          "instruction": "Complete the notes below. Choose ONE WORD ONLY from the passage for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 7,
+              "type": "fill",
+              "prompt": "Unlike wind and solar power, tidal lagoons avoid the problem of ___ because lunar and solar gravity are predictable.",
+              "answer": "intermittency",
+              "explanation": "Paragraph A: 'Yet both technologies suffer from a fundamental operational drawback: intermittency.' (সঠিক শব্দ: intermittency।)"
+            },
+            {
+              "number": 8,
+              "type": "fill",
+              "prompt": "Tidal lagoons use movable sluice gates and bidirectional bulb ___ housed in concrete at the base of the seawall.",
+              "answer": "turbines",
+              "explanation": "Paragraph B: 'Embedded within a concrete housing at the base of the wall are bidirectional bulb turbines and movable sluice gates.' (সঠিক শব্দ: turbines।)"
+            },
+            {
+              "number": 9,
+              "type": "fill",
+              "prompt": "Because a coastal lagoon does not block the main river channel, natural ___ can still flow out without clogging shipping routes.",
+              "answer": "sediment",
+              "explanation": "Paragraph C: 'natural riverine sediment continues to flow outward rather than silting up shipping lanes behind a solid dam.' (সঠিক শব্দ: sediment।)"
+            },
+            {
+              "number": 10,
+              "type": "fill",
+              "prompt": "The Swansea Bay proposal planned to use the rock bund for cycling, walking, and farming mussels and ___.",
+              "answer": "oysters",
+              "explanation": "Paragraph D: 'a mariculture zone for farming oysters and mussels'. (সঠিক শব্দ: oysters।)"
+            },
+            {
+              "number": 11,
+              "type": "fill",
+              "prompt": "Building seawalls strong enough to survive severe winter storms demands high upfront ___.",
+              "answer": "capital",
+              "explanation": "Paragraph E: 'Constructing miles of armoured sea wall capable of withstanding century-scale winter storms requires immense upfront capital.' (সঠিক শব্দ: capital।)"
+            },
+            {
+              "number": 12,
+              "type": "fill",
+              "prompt": "A rock seawall can last up to 120 years and only needs periodic ___ of its mechanical turbines.",
+              "answer": "refurbishment",
+              "explanation": "Paragraph E: 'requiring only periodic refurbishment of its mechanical turbines every few decades.' (সঠিক শব্দ: refurbishment।)"
+            },
+            {
+              "number": 13,
+              "type": "fill",
+              "prompt": "Changes to wave patterns inside a lagoon could affect nearby ___ where migratory shorebirds feed in winter.",
+              "answer": "mudflats",
+              "explanation": "Paragraph F: 'altering local wave patterns inside the enclosed basin may gradually reshape nearby mudflats that migratory shorebirds rely upon for winter foraging.' (সঠিক শব্দ: mudflats।)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "title": "Inca Rope Bridges: Woven Engineering Across the Andes",
+      "subtitle": "You should spend about 20 minutes on Questions 14–26, which are based on Reading Passage 2 below.",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "At the height of the Inca Empire in the fifteenth and early sixteenth centuries, the Qhapaq Ñan—an imperial highway network stretching roughly 40,000 kilometres from modern Colombia to central Chile—bound together some of the most formidable mountain terrain on Earth. Because the high Andes are cleaved by sheer granite canyons and torrential glacial rivers, traditional stone arches were often impractical to construct or highly vulnerable to frequent earthquakes. Inca engineers solved this formidable geographic barrier not with iron or cut masonry, but with wild mountain grass. Across hundreds of deep gorges, they suspended flexible bridges woven entirely from twisted plant fibres, enabling royal messengers, pack llamas, and imperial armies to cross dizzying chasms spanning up to fifty metres."
+        },
+        {
+          "label": "B",
+          "text": "When Spanish conquistadors first encountered these swaying structures in the 1530s, many were initially terrified to lead their armoured horses across them. Yet colonial chroniclers soon expressed astonishment at their load-bearing capacity. Unlike rigid European timber or stone bridges, which could fracture under seismic tremors or gale-force canyon winds, an Inca suspension bridge absorbed external forces by flexing and dispersing tension along its cables. In structural engineering terms, the Incas had perfected tensile architecture centuries before the Industrial Revolution introduced iron-chain suspension bridges to Europe."
+        },
+        {
+          "label": "C",
+          "text": "Remarkably, one authentic Inca rope bridge—Q'eswachaka, spanning twenty-eight metres across the Apurímac River gorge in southern Peru—still survives today through an unbroken annual rebuilding ritual. Every June, roughly a thousand villagers from four neighbouring Quechua communities gather for three days of collaborative labour and celebration to dismantle the weathered span and weave a brand-new bridge using methods passed down orally for over five centuries. Because the natural ichu mountain grass decays rapidly under harsh Andean ultraviolet radiation and seasonal rain, continuity depends not on preserving original materials, but on preserving collective technical knowledge across generations."
+        },
+        {
+          "label": "D",
+          "text": "The construction process follows a disciplined hierarchy of twisting and braiding that multiplies fibre strength exponentially. In the weeks preceding the festival, families harvest tough stalks of ichu grass, pound them with smooth stones to make them pliable, and soak them briefly in water. Villagers then roll two-ply cords between their palms—known as q'eswa—which are braided together into thicker ropes. At the canyon rim, master bridge builders called chakakamayuq direct teams to twist dozens of these ropes into four massive floor cables, each as thick as a human torso, alongside two upper handrail cables."
+        },
+        {
+          "label": "E",
+          "text": "Anchoring and suspending the new span requires perilous precision. Once the old bridge is cut loose and swept away by the river below, men haul the heavy new cables across the gorge using lighter guide lines and lash them tightly around recessed stone abutments carved into the cliffside. Next, two weavers inch outward from opposite banks, balancing precariously thirty metres above the rapids as they tie vertical rope hangers between the handrails and the floor cables. Finally, bundles of slender willow branches are lashed across the base to form a textured walkway, preventing feet from slipping through the weave."
+        },
+        {
+          "label": "F",
+          "text": "Modern civil engineers who have tested samples of Q'eswachaka's grass cables in university laboratories have noted a subtle mechanical advantage: the coiled fibres tighten around one another whenever downward weight is applied, increasing internal friction and actively resisting slippage. In 2013, UNESCO formally inscribed the knowledge, skills, and rituals of Q'eswachaka on its Representative List of the Intangible Cultural Heritage of Humanity. Even though a modern steel truss bridge now carries motor traffic and heavy freight a short distance downstream, the Quechua communities continue to renew the grass span each year—not out of practical transport necessity, but as a living tribute to communal solidarity and ancestral ingenuity."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p2-g1",
+          "rangeLabel": "Questions 14–18",
+          "instruction": "Reading Passage 2 has six paragraphs, A–F. Which paragraph contains the following information? Choose the correct letter, A–F, for each question.",
+          "type": "match",
+          "sharedOptions": ["A", "B", "C", "D", "E", "F"],
+          "questions": [
+            {
+              "number": 14,
+              "type": "match",
+              "prompt": "Why the survival of Q'eswachaka relies on shared community expertise rather than durable building materials.",
+              "answer": "C",
+              "explanation": "Paragraph C notes that because ichu grass decays rapidly in Andean weather, 'continuity depends not on preserving original materials, but on preserving collective technical knowledge.' (প্যারাগ্রাফ C-তে বলা হয়েছে যে উপাদানের বদলে যৌথ কারিগরি জ্ঞান সংরক্ষণের ওপরই সেতুটির টিকে থাকা নির্ভর করে।)"
+            },
+            {
+              "number": 15,
+              "type": "match",
+              "prompt": "Laboratory findings explaining how the structure of twisted grass fibres reacts under weight.",
+              "answer": "F",
+              "explanation": "Paragraph F reports that engineers testing samples found 'the coiled fibres tighten around one another whenever weight is applied, increasing internal friction and resisting slippage.' (প্যারাগ্রাফ F-তে ওজনের চাপে ঘাসের তন্তু কীভাবে শক্ত হয়ে আটকে যায় তা ল্যাব পরীক্ষায় দেখা গেছে।)"
+            },
+            {
+              "number": 16,
+              "type": "match",
+              "prompt": "The reaction of European newcomers when they first had to cross Inca suspension bridges.",
+              "answer": "B",
+              "explanation": "Paragraph B states that Spanish conquistadors in the 1530s 'were initially terrified to lead their armoured horses across them', though chroniclers later expressed astonishment at their strength. (প্যারাগ্রাফ B-তে স্প্যানিশ অভিযাত্রীদের প্রাথমিক ভয় এবং পরবর্তী বিস্ময়ের কথা বলা হয়েছে।)"
+            },
+            {
+              "number": 17,
+              "type": "match",
+              "prompt": "A step-by-step account of how raw mountain grass is prepared and combined into thick structural cables.",
+              "answer": "D",
+              "explanation": "Paragraph D details harvesting ichu grass, pounding it with stones, soaking it, rolling q'eswa cords, and twisting them into four floor cables and two handrail cables. (প্যারাগ্রাফ D-তে ঘাস সংগ্রহ থেকে মোটা কেবল তৈরি করার ধাপগুলো বর্ণনা করা হয়েছে।)"
+            },
+            {
+              "number": 18,
+              "type": "match",
+              "prompt": "How the walking surface of the bridge is finished so travellers can keep their footing.",
+              "answer": "E",
+              "explanation": "Paragraph E explains that 'bundles of slender willow branches are lashed across the base to form a textured walkway, preventing feet from slipping through the weave.' (প্যারাগ্রাফ E-তে পা পিছলে যাওয়া রোধে উইলো ডাল বেঁধে হাঁটার পথ তৈরির কথা আছে।)"
+            }
+          ]
+        },
+        {
+          "id": "p2-g2",
+          "rangeLabel": "Questions 19–22",
+          "instruction": "Choose the correct letter, A, B, C or D.",
+          "type": "mcq",
+          "questions": [
+            {
+              "number": 19,
+              "type": "mcq",
+              "prompt": "According to Paragraph A, why did Inca engineers favour woven rope bridges over stone arches in many Andean canyons?",
+              "options": [
+                "A. Stone quarries were located too far from the Qhapaq Ñan highway.",
+                "B. Stone arches were difficult to build in deep gorges and prone to earthquake damage.",
+                "C. Woven bridges could support heavier military wagons than masonry arches.",
+                "D. Glacial rivers regularly dissolved the mortar used in Inca stone bridges."
+              ],
+              "answer": "B. Stone arches were difficult to build in deep gorges and prone to earthquake damage.",
+              "explanation": "Paragraph A states that because of sheer canyons and glacial rivers, 'stone arches were often impractical to construct or vulnerable to frequent earthquakes'. (গভীর গিরিখাতে পাথরের খিলান নির্মাণ অবাস্তব ছিল এবং ভূমিকম্পে ক্ষতিগ্রস্ত হওয়ার ঝুঁকি ছিল।)"
+            },
+            {
+              "number": 20,
+              "type": "mcq",
+              "prompt": "What structural advantage did Inca rope bridges have over rigid European bridges of the same era?",
+              "options": [
+                "A. They required no maintenance once anchored to granite cliffs.",
+                "B. They could bend and distribute tension during high winds and tremors.",
+                "C. They were reinforced internally with iron chains imported from the coast.",
+                "D. They were immune to rot caused by high-altitude rainfall."
+              ],
+              "answer": "B. They could bend and distribute tension during high winds and tremors.",
+              "explanation": "Paragraph B explains that unlike rigid bridges that could fracture under tremors or winds, an Inca bridge 'absorbed external forces by flexing and dispersing tension along its cables'. (ভূমিকম্প ও ঝোড়ো বাতাসে নমনীয়ভাবে টান ছড়িয়ে দিয়ে এটি শক্তি শোষণ করত।)"
+            },
+            {
+              "number": 21,
+              "type": "mcq",
+              "prompt": "What is the role of the chakakamayuq during the annual Q'eswachaka reconstruction?",
+              "options": [
+                "A. They represent UNESCO officials monitoring heritage standards.",
+                "B. They cut the old bridge cables before villagers arrive at the gorge.",
+                "C. They supervise teams in twisting the ropes into primary bridge cables.",
+                "D. They collect tolls from travellers crossing the Apurímac River."
+              ],
+              "answer": "C. They supervise teams in twisting the ropes into primary bridge cables.",
+              "explanation": "Paragraph D identifies the chakakamayuq as 'master bridge builders' who 'direct teams to twist dozens of these ropes into four massive floor cables... alongside two upper handrail cables'. (চাকাকামাইয়ুক হলেন প্রধান সেতু নির্মাতা, যারা দড়ি পাকিয়ে মূল কেবল তৈরির তদারকি করেন।)"
+            },
+            {
+              "number": 22,
+              "type": "mcq",
+              "prompt": "Why do local Quechua communities still rebuild Q'eswachaka every June despite having a modern steel bridge nearby?",
+              "options": [
+                "A. The steel bridge is closed to pedestrians during winter months.",
+                "B. Rebuilding the grass bridge honours community unity and ancestral craft.",
+                "C. Local livestock refuse to cross the metallic surface of the truss bridge.",
+                "D. Peruvian law requires four villages to maintain the historic highway."
+              ],
+              "answer": "B. Rebuilding the grass bridge honours community unity and ancestral craft.",
+              "explanation": "Paragraph F states they renew it each year 'not out of practical necessity, but as a living tribute to communal solidarity and ancestral ingenuity'. (ব্যবহারিক প্রয়োজনে নয়, বরং সামাজিক সংহতি ও পূর্বপুরুষদের দক্ষতার প্রতি শ্রদ্ধা জানাতেই তারা এটি পুনর্নির্মাণ করে।)"
+            }
+          ]
+        },
+        {
+          "id": "p2-g3",
+          "rangeLabel": "Questions 23–26",
+          "instruction": "Complete the summary below. Choose ONE WORD AND/OR A NUMBER from the passage for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 23,
+              "type": "fill",
+              "prompt": "The Qhapaq Ñan imperial highway system covered approximately ___ kilometres across the Andes.",
+              "answer": "40,000",
+              "acceptedAnswers": ["40000"],
+              "explanation": "Paragraph A: 'an imperial highway network stretching roughly 40,000 kilometres from modern Colombia to central Chile'. (সঠিক উত্তর: 40,000।)"
+            },
+            {
+              "number": 24,
+              "type": "fill",
+              "prompt": "Before braiding ichu grass into cords, villagers pound the stalks with smooth ___ to increase flexibility.",
+              "answer": "stones",
+              "explanation": "Paragraph D: 'pound them with smooth stones to make them pliable'. (সঠিক শব্দ: stones।)"
+            },
+            {
+              "number": 25,
+              "type": "fill",
+              "prompt": "Heavy new cables are pulled across the gorge with guide lines and fastened to recessed stone ___ cut into the cliffs.",
+              "answer": "abutments",
+              "explanation": "Paragraph E: 'lash them tightly around recessed stone abutments carved into the cliffside'. (সঠিক শব্দ: abutments।)"
+            },
+            {
+              "number": 26,
+              "type": "fill",
+              "prompt": "In 2013, Q'eswachaka's building traditions were recognised by ___ as Intangible Cultural Heritage.",
+              "answer": "UNESCO",
+              "acceptedAnswers": ["unesco"],
+              "explanation": "Paragraph F: 'In 2013, UNESCO inscribed the knowledge, skills, and rituals of Q'eswachaka on its Representative List of the Intangible Cultural Heritage of Humanity.' (সঠিক উত্তর: UNESCO।)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "title": "Cognitive Load Theory in Modern Classroom Design",
+      "subtitle": "You should spend about 20 minutes on Questions 27–40, which are based on Reading Passage 3 below.",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Walk into many contemporary classrooms and you will encounter a dazzling array of multimedia: animated slide transitions, colourful wall posters, interactive quizzes, and background videos playing alongside teacher explanations. Well-meaning educators often assume that richer sensory stimulation automatically translates into deeper engagement and superior learning. Yet cognitive psychologists have warned for nearly four decades that human mental architecture imposes strict bottlenecks on how much novel information a student can process at one time. Developed by Australian educational psychologist John Sweller in the late 1980s, Cognitive Load Theory (CLT) argues that instructional materials succeed or fail depending on how wisely they respect the fragile limits of working memory."
+        },
+        {
+          "label": "B",
+          "text": "CLT rests on a sharp distinction between two complementary memory systems. Working memory—the conscious mental workspace where we temporarily hold and manipulate unfamiliar facts—is notoriously tiny, capable of holding roughly four to seven discrete elements for only a few seconds without active rehearsal. Long-term memory, by contrast, is effectively limitless and stores accumulated knowledge in richly organised networks called schemas. Once a learner has mastered basic arithmetic procedures or grammatical syntax, those entire schemas can be retrieved into working memory as a single compact unit, freeing precious mental bandwidth for complex higher-order reasoning. Genuine learning, in Sweller's influential view, is therefore defined as a lasting structural change in long-term memory."
+        },
+        {
+          "label": "C",
+          "text": "To guide practical lesson design, cognitive theorists divide mental effort during learning into three distinct categories. Intrinsic load stems from the inherent complexity of the subject matter itself—balancing an unfamiliar chemical equation naturally requires tracking more interacting variables simultaneously than memorising isolated vocabulary definitions. Extraneous load, however, is unproductive mental strain caused solely by poor instructional presentation, such as forcing students to flip back and forth between a diagram on one page and explanatory text on another. Finally, germane load represents the constructive cognitive effort devoted to linking new concepts into durable long-term schemas. Effective teaching therefore seeks to carefully manage intrinsic load, slash extraneous load, and maximise germane load."
+        },
+        {
+          "label": "D",
+          "text": "One of the most counterintuitive findings to emerge from CLT is the 'worked-example effect'. Traditional discovery-learning advocates frequently insist that novices learn best by wrestling with unsolved problems from the outset. Controlled classroom experiments, however, repeatedly demonstrate the opposite: beginners who study fully solved step-by-step examples before attempting similar tasks acquire problem-solving skills faster and make fewer errors than peers thrown directly into unguided practice. When novices search blindly for a solution strategy, their working memory becomes saturated with trial-and-error dead ends, leaving almost no capacity to encode the underlying rule."
+        },
+        {
+          "label": "E",
+          "text": "Crucially, however, instructional techniques that aid beginners can actively hinder advanced learners—a phenomenon known as the 'expertise reversal effect'. Once a student has built robust schemas in a domain, forcing them to read through detailed worked examples or redundant explanatory captions creates extraneous load by competing with the automated procedures they already possess. In the same vein, the 'redundancy effect' warns against reading aloud lengthy slide text verbatim while students simultaneously try to read it silently. Because both spoken words and on-screen prose compete for the brain's verbal processing channel, pairing concise spoken narration with clean visual diagrams consistently outperforms text-heavy presentations."
+        },
+        {
+          "label": "F",
+          "text": "Despite its growing influence on national curricula and teacher-training programmes, Cognitive Load Theory is not universally accepted without reservation. Critics argue that CLT experiments have focused disproportionately on highly structured domains like mathematics, computer programming, and physics, leaving open questions about how well its principles apply to open-ended creative writing, historical interpretation, or collaborative classroom debate. Others caution that stripping classrooms of all aesthetic warmth or playful exploration in the name of cognitive efficiency risks undermining student motivation and natural curiosity. Even its strongest proponents concede that CLT is not a rigid recipe for sterile lecturing, but rather a practical diagnostic lens: by removing accidental confusion, teachers give students the mental breathing room needed for genuine intellectual discovery."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p3-g1",
+          "rangeLabel": "Questions 27–31",
+          "instruction": "Do the following statements agree with the views of the writer in Reading Passage 3? Choose YES if the statement agrees with the views of the writer, NO if the statement contradicts the views of the writer, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+          "type": "ynng",
+          "questions": [
+            {
+              "number": 27,
+              "type": "ynng",
+              "prompt": "Adding more multimedia features to a lesson does not necessarily lead to better student learning.",
+              "answer": "YES",
+              "explanation": "Paragraph A contrasts the assumption that richer sensory stimulation yields superior learning with psychologists' warning that human mental architecture imposes strict bottlenecks on processing novel information. (বেশি মাল্টিমিডিয়া যোগ করলেই শেখা ভালো হয় না, কারণ মানুষের ওয়ার্কিং মেমোরির সীমাবদ্ধতা রয়েছে।)"
+            },
+            {
+              "number": 28,
+              "type": "ynng",
+              "prompt": "Experienced learners can process complex ideas more easily because stored schemas occupy less space in working memory.",
+              "answer": "YES",
+              "explanation": "Paragraph B states that once knowledge is mastered, 'entire schemas can be retrieved into working memory as a single compact unit, freeing mental bandwidth for higher-order reasoning'. (দীর্ঘমেয়াদি স্মৃতিতে থাকা স্কিমা একটি একক ইউনিট হিসেবে কাজ করে ওয়ার্কিং মেমোরির চাপ কমায়।)"
+            },
+            {
+              "number": 29,
+              "type": "ynng",
+              "prompt": "John Sweller originally developed Cognitive Load Theory while studying primary school reading difficulties.",
+              "answer": "NOT GIVEN",
+              "explanation": "Paragraph A states Sweller developed CLT in the late 1980s in Australia, but never mentions whether he was studying primary school reading difficulties. (প্যাসেজে সোয়েলারের প্রাথমিক গবেষণার নির্দিষ্ট বিষয়বস্তু উল্লেখ নেই।)"
+            },
+            {
+              "number": 30,
+              "type": "ynng",
+              "prompt": "Asking beginners to solve unfamiliar problems without guidance is the fastest way for them to grasp underlying rules.",
+              "answer": "NO",
+              "explanation": "Paragraph D explicitly contradicts this, noting that controlled experiments show novices studying worked examples learn faster, whereas unguided trial-and-error saturates working memory and leaves almost no capacity to encode the underlying rule. (নির্দেশনাহীন অনুশীলন নয়, বরং ধাপে ধাপে সমাধান করা উদাহরণ দেখে নতুন শিক্ষার্থীরা দ্রুত শেখে।)"
+            },
+            {
+              "number": 31,
+              "type": "ynng",
+              "prompt": "Cognitive Load Theory should be applied strictly to eliminate all playful activities from classrooms.",
+              "answer": "NO",
+              "explanation": "Paragraph F notes that even CLT's strongest proponents concede it is 'not a rigid recipe for sterile lecturing, but rather a diagnostic lens' to remove accidental confusion. (প্যারাগ্রাফ F অনুযায়ী, এটি কোনো কঠোর বা নীরস শিক্ষাপদ্ধতি নয়, বরং অপ্রয়োজনীয় বিভ্রান্তি দূর করার একটি মাধ্যম।)"
+            }
+          ]
+        },
+        {
+          "id": "p3-g2",
+          "rangeLabel": "Questions 32–36",
+          "instruction": "Choose the correct letter, A, B, C or D.",
+          "type": "mcq",
+          "questions": [
+            {
+              "number": 32,
+              "type": "mcq",
+              "prompt": "In Paragraph C, forcing students to flip between a diagram on one page and text on another is given as an example of",
+              "options": [
+                "A. unavoidable intrinsic load.",
+                "B. poorly designed extraneous load.",
+                "C. productive germane load.",
+                "D. long-term schema consolidation."
+              ],
+              "answer": "B. poorly designed extraneous load.",
+              "explanation": "Paragraph C defines extraneous load as unproductive strain caused by poor presentation, citing 'forcing students to flip back and forth between a diagram on one page and explanatory text on another'. (এক পাতার ডায়াগ্রাম ও অন্য পাতার লেখার মধ্যে বারবার পাতা ওল্টানো দুর্বল উপস্থাপনাজনিত extraneous load-এর উদাহরণ।)"
+            },
+            {
+              "number": 33,
+              "type": "mcq",
+              "prompt": "Why does unguided problem-solving hinder novice learners according to Paragraph D?",
+              "options": [
+                "A. It prevents teachers from grading assignments accurately.",
+                "B. It encourages students to copy strategies from their peers.",
+                "C. Trial-and-error searching uses up working memory needed to learn the rule.",
+                "D. Beginners lack the motivation to complete lengthy tasks alone."
+              ],
+              "answer": "C. Trial-and-error searching uses up working memory needed to learn the rule.",
+              "explanation": "Paragraph D explains that when novices search blindly, 'their working memory becomes saturated with trial-and-error dead ends, leaving almost no capacity to encode the underlying rule'. (অন্ধভাবে চেষ্টা করতে গিয়ে ওয়ার্কিং মেমোরি ভরে যায়, ফলে মূল নিয়মটি শেখার জায়গা থাকে না।)"
+            },
+            {
+              "number": 34,
+              "type": "mcq",
+              "prompt": "What does the 'expertise reversal effect' in Paragraph E demonstrate?",
+              "options": [
+                "A. Advanced students forget basic principles if they stop practising.",
+                "B. Instructional aids that help beginners can slow down experienced learners.",
+                "C. Experts rely more heavily on working memory than novices do.",
+                "D. Visual diagrams are ineffective for university-level courses."
+              ],
+              "answer": "B. Instructional aids that help beginners can slow down experienced learners.",
+              "explanation": "Paragraph E states that 'instructional techniques that aid beginners can actively hinder advanced learners', because detailed worked examples compete with their automated schemas. (নতুনদের জন্য সহায়ক পদ্ধতি অভিজ্ঞ শিক্ষার্থীদের জন্য উল্টো বাধা হয়ে দাঁড়াতে পারে।)"
+            },
+            {
+              "number": 35,
+              "type": "mcq",
+              "prompt": "According to the 'redundancy effect' in Paragraph E, what should a teacher avoid during a slide presentation?",
+              "options": [
+                "A. Combining short spoken explanations with clean visual diagrams.",
+                "B. Speaking aloud the exact long paragraphs written on the screen.",
+                "C. Allowing students to ask questions before the presentation ends.",
+                "D. Using colour coding to highlight key diagram components."
+              ],
+              "answer": "B. Speaking aloud the exact long paragraphs written on the screen.",
+              "explanation": "Paragraph E explains that the redundancy effect 'warns against reading aloud lengthy slide text verbatim while students simultaneously try to read it silently', as both overload the verbal channel. (স্লাইডে থাকা দীর্ঘ লেখা হুবহু পড়ে শোনানো এড়িয়ে চলা উচিত, কারণ এতে মস্তিষ্কের ভার্বাল চ্যানেলে চাপ পড়ে।)"
+            },
+            {
+              "number": 36,
+              "type": "mcq",
+              "prompt": "What reservation do critics express about Cognitive Load Theory in Paragraph F?",
+              "options": [
+                "A. Its experiments have never been replicated outside Australia.",
+                "B. It ignores the existence of long-term memory schemas.",
+                "C. Its findings may not transfer easily to creative or open-ended subjects.",
+                "D. It requires expensive classroom technology that schools cannot afford."
+              ],
+              "answer": "C. Its findings may not transfer easily to creative or open-ended subjects.",
+              "explanation": "Paragraph F notes that critics point out CLT experiments have focused heavily on structured fields like maths and physics, leaving open how well it applies to 'open-ended creative writing or collaborative debate'. (সমালোচকদের মতে, গণিত ও পদার্থবিজ্ঞানের বাইরে সৃজনশীল বা উন্মুক্ত বিষয়ে এর প্রয়োগযোগ্যতা নিয়ে প্রশ্ন রয়েছে।)"
+            }
+          ]
+        },
+        {
+          "id": "p3-g3",
+          "rangeLabel": "Questions 37–40",
+          "instruction": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 37,
+              "type": "fill",
+              "prompt": "While working memory can hold only a few items briefly, long-term memory stores information in organised networks called ___.",
+              "answer": "schemas",
+              "explanation": "Paragraph B: 'Long-term memory, by contrast, is effectively limitless and stores knowledge in organised networks called schemas.' (সঠিক শব্দ: schemas।)"
+            },
+            {
+              "number": 38,
+              "type": "fill",
+              "prompt": "The inherent difficulty of a topic, such as balancing a chemical equation, determines its ___ load.",
+              "answer": "intrinsic",
+              "acceptedAnswers": ["Intrinsic"],
+              "explanation": "Paragraph C: 'Intrinsic load stems from the inherent complexity of the subject matter itself'. (সঠিক শব্দ: intrinsic।)"
+            },
+            {
+              "number": 39,
+              "type": "fill",
+              "prompt": "Reading long slide text aloud while students read it silently overloads the brain's ___ processing channel.",
+              "answer": "verbal",
+              "explanation": "Paragraph E: 'both spoken words and on-screen prose compete for the brain's verbal processing channel'. (সঠিক শব্দ: verbal।)"
+            },
+            {
+              "number": 40,
+              "type": "fill",
+              "prompt": "Critics warn that making classrooms overly efficient by removing aesthetic warmth could harm student curiosity and ___.",
+              "answer": "motivation",
+              "explanation": "Paragraph F: 'stripping classrooms of all aesthetic warmth or playful exploration in the name of efficiency risks undermining student motivation and curiosity.' (সঠিক শব্দ: motivation।)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

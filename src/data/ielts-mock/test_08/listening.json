@@ -1,0 +1,688 @@
+{
+  "testId": "test-8",
+  "title": "Academic Mock Test 08",
+  "durationMinutes": 32,
+  "parts": [
+    {
+      "part": 1,
+      "title": "Highland Car Rental Booking Call",
+      "context": "You will hear a man phoning a car rental agency in Scotland to book a vehicle for a trip.",
+      "audioFile": "audio/ielts/test_08/part_1.mp3",
+      "transcript": [
+        {
+          "speaker": "Agent",
+          "voice": "gb-female",
+          "text": "Good morning, Highland Car Rental, Inverness. Clara speaking. How can I help?"
+        },
+        {
+          "speaker": "Callahan",
+          "voice": "gb-male",
+          "text": "Hi Clara, I'd like to book a car for a Highland trip next month. My name is Owen Callahan—C-A-L-L-A-H-A-N."
+        },
+        {
+          "speaker": "Agent",
+          "voice": "gb-female",
+          "text": "Thanks, Owen. Could I take your contact phone number?"
+        },
+        {
+          "speaker": "Callahan",
+          "voice": "gb-male",
+          "text": "My mobile is 07700 831490. Wait—that's my work phone. Use my personal number: 07700 624915."
+        },
+        {
+          "speaker": "Agent",
+          "voice": "gb-female",
+          "text": "Got it, 07700 624915. When and where would you like to pick up?"
+        },
+        {
+          "speaker": "Callahan",
+          "voice": "gb-male",
+          "text": "Our train arrives Friday the 14th of June, so let's start Saturday the 15th of June from the railway station desk, not the airport."
+        },
+        {
+          "speaker": "Agent",
+          "voice": "gb-female",
+          "text": "Saturday the 15th at the station desk. Our compact hatchback is £42 a day, or a roomy hybrid estate is £58 a day."
+        },
+        {
+          "speaker": "Callahan",
+          "voice": "gb-male",
+          "text": "We have camping gear, so the hybrid estate. Are mileage and insurance included?"
+        },
+        {
+          "speaker": "Agent",
+          "voice": "gb-female",
+          "text": "Unlimited mileage and basic cover are included; zero-excess cover adds £11 daily. Need a sat-nav or roof box?"
+        },
+        {
+          "speaker": "Callahan",
+          "voice": "gb-male",
+          "text": "Skip the sat-nav and child seat—just the roof box and zero-excess cover. We'll return it in Aberdeen on the 22nd."
+        },
+        {
+          "speaker": "Agent",
+          "voice": "gb-female",
+          "text": "Great. There's a £35 one-way fee for Aberdeen, plus a refundable £250 security deposit on a credit card at pick-up."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p1-g1",
+          "rangeLabel": "Questions 1–10",
+          "instruction": "Complete the booking form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 1,
+              "type": "fill",
+              "prompt": "Customer surname: Owen ___",
+              "answer": "Callahan",
+              "acceptedAnswers": ["Callahan", "callahan"],
+              "explanation": "Owen spells his surname clearly: C-A-L-L-A-H-A-N. (ওয়েন তার পদবি বানান করে বলেন: C-A-L-L-A-H-A-N।)"
+            },
+            {
+              "number": 2,
+              "type": "fill",
+              "prompt": "Personal mobile number: 07700 ___",
+              "answer": "624915",
+              "acceptedAnswers": ["624915", "624 915"],
+              "explanation": "He rejects 831490 (work phone) and gives his personal number: 07700 624915. (অফিসের নম্বর বাদ দিয়ে তিনি ব্যক্তিগত নম্বর 07700 624915 দেন।)"
+            },
+            {
+              "number": 3,
+              "type": "fill",
+              "prompt": "Rental start date: Saturday ___ June",
+              "answer": "15",
+              "acceptedAnswers": ["15", "15th", "fifteen", "fifteenth"],
+              "explanation": "He arrives on Friday the 14th, but starts the car rental on Saturday the 15th of June. (১৪ তারিখ পৌঁছালেও গাড়ি ভাড়া শুরু হবে ১৫ জুন শনিবার।)"
+            },
+            {
+              "number": 4,
+              "type": "fill",
+              "prompt": "Pick-up location: Inverness ___ desk",
+              "answer": "station",
+              "acceptedAnswers": ["station", "Station", "railway station"],
+              "explanation": "He chooses to collect the car from the railway station desk instead of the airport. (এয়ারপোর্টের বদলে তিনি স্টেশন ডেস্ক থেকে গাড়ি নেবেন।)"
+            },
+            {
+              "number": 5,
+              "type": "fill",
+              "prompt": "Vehicle type chosen: ___ estate",
+              "answer": "hybrid",
+              "acceptedAnswers": ["hybrid", "Hybrid"],
+              "explanation": "Because they have hiking packs and camping gear, he selects the hybrid estate. (ক্যাম্পিং ও হাইকিংয়ের সরঞ্জাম থাকায় তিনি hybrid estate বেছে নেন।)"
+            },
+            {
+              "number": 6,
+              "type": "fill",
+              "prompt": "Daily rental rate for chosen vehicle: £___",
+              "answer": "58",
+              "acceptedAnswers": ["58", "£58", "fifty-eight", "fifty eight"],
+              "explanation": "£42 is for the compact hatchback; the hybrid estate costs £58 per day. (হাইব্রিড এস্টেটের দৈনিক ভাড়া £58।)"
+            },
+            {
+              "number": 7,
+              "type": "fill",
+              "prompt": "Daily cost for zero-excess insurance upgrade: £___",
+              "answer": "11",
+              "acceptedAnswers": ["11", "£11", "eleven"],
+              "explanation": "Clara explains that upgrading to zero-excess cover adds £11 per day. (জিরো-এক্সেস কভারের জন্য প্রতিদিন £11 অতিরিক্ত লাগবে।)"
+            },
+            {
+              "number": 8,
+              "type": "fill",
+              "prompt": "Additional equipment requested: a ___ box",
+              "answer": "roof",
+              "acceptedAnswers": ["roof", "Roof"],
+              "explanation": "He skips the sat-nav and child seat, requesting only a roof box for their tent poles. (তিনি কেবল তাঁবুর খুঁটির জন্য একটি roof box নিতে চান।)"
+            },
+            {
+              "number": 9,
+              "type": "fill",
+              "prompt": "Drop-off city: ___",
+              "answer": "Aberdeen",
+              "acceptedAnswers": ["Aberdeen", "aberdeen"],
+              "explanation": "Owen states they will return the vehicle at the Aberdeen branch on the 22nd. (তারা গাড়িটি Aberdeen শাখায় জমা দেবেন।)"
+            },
+            {
+              "number": 10,
+              "type": "fill",
+              "prompt": "Refundable security deposit required at pick-up: £___",
+              "answer": "250",
+              "acceptedAnswers": ["250", "£250", "two hundred and fifty"],
+              "explanation": "£35 is the one-way drop-off fee, whereas the refundable security deposit is £250. (ফেরতযোগ্য সিকিউরিটি ডিপোজিট হলো £250।)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "title": "Greenbelt Eco-Park Trail Audio Guide",
+      "context": "You will hear a park ranger recording an audio guide for visitors exploring the Greenbelt Eco-Park.",
+      "audioFile": "audio/ielts/test_08/part_2.mp3",
+      "transcript": [
+        {
+          "speaker": "Ranger",
+          "voice": "gb-female",
+          "text": "Welcome to Greenbelt Eco-Park. Before exploring our twelve-kilometre trails, here are today's quick updates and highlights."
+        },
+        {
+          "speaker": "Ranger",
+          "voice": "gb-female",
+          "text": "Historically, this site operated as a limestone quarry until 1988 before volunteers restored it into a wildlife sanctuary in 2004."
+        },
+        {
+          "speaker": "Ranger",
+          "voice": "gb-female",
+          "text": "Note one diversion: the northern boardwalk is closed—not from flooding, as the stream has dropped, but while crews reinforce weathered support posts."
+        },
+        {
+          "speaker": "Ranger",
+          "voice": "gb-female",
+          "text": "Cyclists on the Ridge Loop must stay below fifteen kilometres per hour and ring their bell before bends, since families with pushchairs share the track."
+        },
+        {
+          "speaker": "Ranger",
+          "voice": "gb-female",
+          "text": "Water refills at the Visitor Hub are free. Our eco-shop stopped selling plastic ponchos and now lends reusable waxed-cotton capes for a returnable deposit."
+        },
+        {
+          "speaker": "Ranger",
+          "voice": "gb-female",
+          "text": "To join tonight's guided bat walk at dusk, sign up at the ranger cabin before four o'clock—online booking isn't available."
+        },
+        {
+          "speaker": "Ranger",
+          "voice": "gb-female",
+          "text": "Now for five stops along the circuit. Stop One, Heron Marsh, offers a recessed timber hide with eye-level views of nesting wading birds."
+        },
+        {
+          "speaker": "Ranger",
+          "voice": "gb-female",
+          "text": "Stop Two, the Quarry Amphitheatre, reveals fossilised sea shells embedded inside the pale cliff face. Stop Three, Willow Hollow, is a quiet picnic grove shaded by living arches."
+        },
+        {
+          "speaker": "Ranger",
+          "voice": "gb-female",
+          "text": "Stop Four, the Solar Orchard, grows shade-tolerant berry bushes beneath raised solar panels. Finally, Stop Five, Beacon Hill, features a bronze compass pointing out distant peaks."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p2-g1",
+          "rangeLabel": "Questions 11–15",
+          "instruction": "Choose the correct letter, A, B or C.",
+          "type": "mcq",
+          "questions": [
+            {
+              "number": 11,
+              "type": "mcq",
+              "prompt": "What was the Greenbelt Eco-Park site used for until 1988?",
+              "options": [
+                "A. A commercial timber plantation",
+                "B. A limestone quarry",
+                "C. A municipal reservoir"
+              ],
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "The ranger states the land originally operated as a limestone quarry until 1988 before later restoration. (১৯৮৮ সাল পর্যন্ত এই জায়গাটি চুনাপাথরের খনি বা limestone quarry ছিল।)"
+            },
+            {
+              "number": 12,
+              "type": "mcq",
+              "prompt": "Why is the northern boardwalk closed today?",
+              "options": [
+                "A. Heavy rain has flooded the stream.",
+                "B. Rare birds are nesting beside the path.",
+                "C. Workers are strengthening old support posts."
+              ],
+              "answer": "C",
+              "acceptedAnswers": ["C"],
+              "explanation": "She rules out flooding, explaining that conservation crews are reinforcing weathered support posts. (বন্যার কারণে নয়, বরং পুরনো খুঁটি মজবুত করার কাজ চলায় এটি বন্ধ।)"
+            },
+            {
+              "number": 13,
+              "type": "mcq",
+              "prompt": "What rule applies to cyclists using the Ridge Loop?",
+              "options": [
+                "A. They must stay below 15 km/h on the shared track.",
+                "B. They are banned from riding on weekends.",
+                "C. They must dismount whenever crossing wooden bridges."
+              ],
+              "answer": "A",
+              "acceptedAnswers": ["A"],
+              "explanation": "Cyclists are asked to keep their speed below 15 kilometres per hour because families with pushchairs share the track. (রিজ লুপে সাইকেলের গতি ঘণ্টায় ১৫ কিমির নিচে রাখতে বলা হয়েছে।)"
+            },
+            {
+              "number": 14,
+              "type": "mcq",
+              "prompt": "What change has the Visitor Hub eco-shop recently introduced?",
+              "options": [
+                "A. It charges a small fee to refill water bottles.",
+                "B. It lends reusable waxed-cotton capes instead of selling plastic ponchos.",
+                "C. It sells binoculars made from recycled aluminium."
+              ],
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "Water refills are free; the shop stopped selling plastic ponchos and now lends reusable waxed-cotton capes. (প্লাস্টিক পঞ্চো বিক্রি বন্ধ করে এখন পুনর্ব্যবহারযোগ্য কেপ ভাড়া দেওয়া হয়।)"
+            },
+            {
+              "number": 15,
+              "type": "mcq",
+              "prompt": "How can visitors reserve a spot on the dusk bat walk?",
+              "options": [
+                "A. By registering through the park website",
+                "B. By signing up at the ranger cabin before 4 p.m.",
+                "C. By phoning the Visitor Hub after 5 p.m."
+              ],
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "Online booking isn't available; visitors must sign up in person at the ranger cabin before four o'clock. (বিকেল ৪টার আগে রেঞ্জার কেবিনে গিয়ে নাম লেখাতে হবে।)"
+            }
+          ]
+        },
+        {
+          "id": "p2-g2",
+          "rangeLabel": "Questions 16–20",
+          "instruction": "What feature can visitors see at each stop along the main circuit? Choose FIVE answers from the box and write the correct letter, A–G, next to Questions 16–20.",
+          "type": "match",
+          "sharedOptions": [
+            "A. Fossilised sea shells in a cliff face",
+            "B. A bronze compass showing distant peaks",
+            "C. A timber hide for watching wading birds",
+            "D. An underground rainwater cistern",
+            "E. Berry bushes growing under solar panels",
+            "F. A picnic area shaded by living arches",
+            "G. A wooden suspension footbridge"
+          ],
+          "questions": [
+            {
+              "number": 16,
+              "type": "match",
+              "prompt": "Heron Marsh",
+              "answer": "C",
+              "acceptedAnswers": ["C"],
+              "explanation": "Heron Marsh has a recessed timber hide offering eye-level views of nesting wading birds. (Heron Marsh-এ পাখি দেখার কাঠের হাইড রয়েছে।)"
+            },
+            {
+              "number": 17,
+              "type": "match",
+              "prompt": "Quarry Amphitheatre",
+              "answer": "A",
+              "acceptedAnswers": ["A"],
+              "explanation": "The Quarry Amphitheatre features exposed fossilised sea shells embedded in the pale cliff face. (Quarry Amphitheatre-এর পাহাড়ের গায়ে সামুদ্রিক ঝিনুকের জীবাশ্ম দেখা যায়।)"
+            },
+            {
+              "number": 18,
+              "type": "match",
+              "prompt": "Willow Hollow",
+              "answer": "F",
+              "acceptedAnswers": ["F"],
+              "explanation": "Willow Hollow is described as a quiet picnic grove shaded by woven living arches. (Willow Hollow হলো জীবন্ত গাছের তোরণ দিয়ে ছায়াঘেরা পিকনিক এলাকা।)"
+            },
+            {
+              "number": 19,
+              "type": "match",
+              "prompt": "Solar Orchard",
+              "answer": "E",
+              "acceptedAnswers": ["E"],
+              "explanation": "The Solar Orchard shows shade-tolerant berry bushes flourishing beneath raised photovoltaic panels. (Solar Orchard-এ সোলার প্যানেলের নিচে বেরি গাছ চাষ করা হয়।)"
+            },
+            {
+              "number": 20,
+              "type": "match",
+              "prompt": "Beacon Hill",
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "Beacon Hill features a panoramic bronze compass pointing out distant peaks. (Beacon Hill-এ দূরের পাহাড়ের চূড়া নির্দেশকারী ব্রোঞ্জের কম্পাস রয়েছে।)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "title": "Zero-Waste Packaging Supply Chain Study",
+      "context": "You will hear two business students, Sam and Priya, discussing their research project on zero-waste packaging with their tutor, Dr. Hayes.",
+      "audioFile": "audio/ielts/test_08/part_3.mp3",
+      "transcript": [
+        {
+          "speaker": "Dr. Hayes",
+          "voice": "au-female",
+          "text": "Come in, Sam and Priya. How is your zero-waste packaging supply-chain study progressing?"
+        },
+        {
+          "speaker": "Sam",
+          "voice": "gb-male",
+          "text": "Well, Dr. Hayes. We planned to compare twelve supermarkets, but half wouldn't share logistics data, so we focused on four regional organic grocers."
+        },
+        {
+          "speaker": "Priya",
+          "voice": "us-female",
+          "text": "What shocked me wasn't buying stainless-steel containers—it was reverse logistics. Collecting and sanitising empty jars made up nearly forty per cent of operating costs."
+        },
+        {
+          "speaker": "Dr. Hayes",
+          "voice": "au-female",
+          "text": "A classic circular-retail bottleneck. Did customer return rates meet expectations?"
+        },
+        {
+          "speaker": "Sam",
+          "voice": "gb-male",
+          "text": "Only when deposits were refunded instantly via a mobile app. Paper vouchers dropped returns below fifty per cent because shoppers lost them."
+        },
+        {
+          "speaker": "Dr. Hayes",
+          "voice": "au-female",
+          "text": "For your methodology, skip adding another consumer survey—your transaction logs are strong. Instead, verify water and energy figures from the washing facility."
+        },
+        {
+          "speaker": "Priya",
+          "voice": "us-female",
+          "text": "Good idea. Sam and I also agreed our executive summary is too dense, so we'll rewrite it before Friday—the financial tables look solid."
+        },
+        {
+          "speaker": "Dr. Hayes",
+          "voice": "au-female",
+          "text": "Let's assign the remaining tasks. Who's auditing the washing facility's utility bills?"
+        },
+        {
+          "speaker": "Priya",
+          "voice": "us-female",
+          "text": "I'll do that alone since I know the manager. Sam, could you map the delivery truck routes alone using GIS?"
+        },
+        {
+          "speaker": "Sam",
+          "voice": "gb-male",
+          "text": "Sure. Should we expand the section comparing European glass-deposit laws?"
+        },
+        {
+          "speaker": "Dr. Hayes",
+          "voice": "au-female",
+          "text": "Delete that completely—it distracts from your regional focus. Ask environmental engineering to check your carbon-footprint formula, then draft the final recommendations together."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p3-g1",
+          "rangeLabel": "Questions 21–25",
+          "instruction": "Choose the correct letter, A, B or C.",
+          "type": "mcq",
+          "questions": [
+            {
+              "number": 21,
+              "type": "mcq",
+              "prompt": "Why did Sam and Priya reduce the number of retailers in their study?",
+              "options": [
+                "A. They ran out of funding to visit distant warehouses.",
+                "B. Several supermarkets refused to provide logistics data.",
+                "C. Dr. Hayes advised them to study only organic chains."
+              ],
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "Sam explains that half of the twelve supermarkets wouldn't share logistics data, so they focused on four regional organic grocers. (অর্ধেক সুপারমার্কেট লজিস্টিকস তথ্য দিতে রাজি না হওয়ায় তারা চারটি আঞ্চলিক দোকানে গবেষণা সীমাবদ্ধ করে।)"
+            },
+            {
+              "number": 22,
+              "type": "mcq",
+              "prompt": "What surprised Priya most about the retailers' cost breakdown?",
+              "options": [
+                "A. The high purchase price of stainless-steel containers",
+                "B. The expense of collecting and sanitising empty containers",
+                "C. The cost of training checkout staff on deposit refunds"
+              ],
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "Priya says reverse logistics—collecting, transporting, and sanitising empty jars—accounted for nearly 40% of operating costs. (খালি পাত্র সংগ্রহ, পরিবহন ও জীবাণুমুক্ত করার খরচ প্রায় ৪০ শতাংশ ছিল, যা প্রিয়াকে অবাক করে।)"
+            },
+            {
+              "number": 23,
+              "type": "mcq",
+              "prompt": "When were customer container return rates highest?",
+              "options": [
+                "A. When deposits were refunded instantly through a mobile app",
+                "B. When stores offered paper discount vouchers",
+                "C. When drivers collected jars from customers' homes"
+              ],
+              "answer": "A",
+              "acceptedAnswers": ["A"],
+              "explanation": "Sam notes return rates met expectations only with immediate mobile app refunds, while paper vouchers were often lost. (মোবাইল অ্যাপে তাৎক্ষণিক রিফান্ড দিলে পাত্র ফেরতের হার সবচেয়ে বেশি ছিল।)"
+            },
+            {
+              "number": 24,
+              "type": "mcq",
+              "prompt": "What does Dr. Hayes advise the students to do to strengthen their methodology?",
+              "options": [
+                "A. Run an additional consumer questionnaire",
+                "B. Collect more point-of-sale transaction logs",
+                "C. Verify water and energy data from the washing facility"
+              ],
+              "answer": "C",
+              "acceptedAnswers": ["C"],
+              "explanation": "Dr. Hayes says to skip another survey and instead verify water and energy figures from the commercial washing facility. (ওয়াশিং ফ্যাসিলিটির পানি ও শক্তির হিসাব যাচাই করতে ড. হেইস পরামর্শ দেন।)"
+            },
+            {
+              "number": 25,
+              "type": "mcq",
+              "prompt": "Which part of the report do both students agree needs to be rewritten before Friday?",
+              "options": [
+                "A. The executive summary",
+                "B. The financial tables",
+                "C. The warehouse floor plans"
+              ],
+              "answer": "A",
+              "acceptedAnswers": ["A"],
+              "explanation": "Priya says the financial tables look solid, but they both agree the executive summary is too dense and must be rewritten. (দুজনেই একমত হন যে executive summary-টি খুব জটিল হয়ে গেছে এবং তা পুনরায় লিখতে হবে।)"
+            }
+          ]
+        },
+        {
+          "id": "p3-g2",
+          "rangeLabel": "Questions 26–30",
+          "instruction": "What decision is made about each remaining task? Choose FIVE answers from the box and write the correct letter, A–G, next to Questions 26–30.",
+          "type": "match",
+          "sharedOptions": [
+            "A. Priya will complete it alone",
+            "B. Sam will complete it alone",
+            "C. Both students will do it together",
+            "D. Delete it from the report",
+            "E. Ask another university department to check it",
+            "F. Move it to an online appendix",
+            "G. Leave it unchanged"
+          ],
+          "questions": [
+            {
+              "number": 26,
+              "type": "match",
+              "prompt": "Auditing the washing facility's utility bills",
+              "answer": "A",
+              "acceptedAnswers": ["A"],
+              "explanation": "Priya says she will handle it alone because she already has the plant manager's direct contact. (প্রিয়া একাই ইউটিলিটি বিল অডিট করবেন।)"
+            },
+            {
+              "number": 27,
+              "type": "match",
+              "prompt": "Mapping the delivery truck routes",
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "Priya asks Sam to map the routes himself using GIS software, and Sam agrees. (স্যাম একাই GIS সফটওয়্যার দিয়ে ট্রাকের রুট ম্যাপ করবেন।)"
+            },
+            {
+              "number": 28,
+              "type": "match",
+              "prompt": "Comparing European glass-deposit laws",
+              "answer": "D",
+              "acceptedAnswers": ["D"],
+              "explanation": "Dr. Hayes tells them to cut it completely because it distracts from their regional focus. (ড. হেইস এটি রিপোর্ট থেকে সম্পূর্ণ বাদ দিতে বলেন।)"
+            },
+            {
+              "number": 29,
+              "type": "match",
+              "prompt": "Checking the carbon-footprint formula",
+              "answer": "E",
+              "acceptedAnswers": ["E"],
+              "explanation": "Dr. Hayes advises asking the environmental engineering department to review their formula. (এনভায়রনমেন্টাল ইঞ্জিনিয়ারিং বিভাগকে দিয়ে ফর্মুলাটি যাচাই করাতে বলা হয়।)"
+            },
+            {
+              "number": 30,
+              "type": "match",
+              "prompt": "Drafting the final recommendations",
+              "answer": "C",
+              "acceptedAnswers": ["C"],
+              "explanation": "Dr. Hayes recommends that both students draft the final recommendations together after checking all figures. (সব হিসাব যাচাইয়ের পর তারা দুজনে মিলে চূড়ান্ত সুপারিশগুলো লিখবেন।)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 4,
+      "title": "Lecture: The Origins and Evolution of Musical Notation",
+      "context": "You will hear part of a musicology lecture on how written musical notation developed over time.",
+      "audioFile": "audio/ielts/test_08/part_4.mp3",
+      "transcript": [
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "Good morning. Today we're examining how humanity solved a tricky cultural problem: capturing fleeting musical sound on a flat surface."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "The earliest complete melody comes from ancient Syria around 1400 BCE. Archaeologists excavated a clay tablet in Ugarit detailing tuning instructions for a nine-stringed harp."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "Later, ancient Greek theorists placed alphabetic letters above poetic lyrics to indicate pitch, though it remained mainly an academic tool for scholars."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "In early medieval Europe, sacred chants survived through oral memory. As monasteries spread across distant regions, church leaders worried melodies would drift and lose uniformity."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "Around the ninth century, scribes added curved marks called neumes above Latin texts. Neumes showed whether tunes rose or fell, without specifying exact intervals."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "The decisive breakthrough came in the eleventh century from Guido of Arezzo, who introduced a four-line staff using coloured ink so every line represented a fixed pitch."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "For the first time, trained singers could sight-read unfamiliar melodies accurately without hearing a teacher sing them first."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "When composers began combining multiple vocal lines, thirteenth-century theorists developed mensural notation, using distinct note shapes to measure precise rhythm and duration."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "By 1501, Venetian printer Ottaviano Petrucci used movable metal type to publish polyphonic sheet music, slashing copying costs across Europe."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "Finally, twentieth-century avant-garde composers created abstract graphic scores—using lines and geometric shapes—specifically to invite improvisation from performers."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p4-g1",
+          "rangeLabel": "Questions 31–40",
+          "instruction": "Complete the lecture notes below. Write ONE WORD ONLY for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 31,
+              "type": "fill",
+              "prompt": "The oldest known complete melody was discovered on a clay ___ in ancient Syria.",
+              "answer": "tablet",
+              "acceptedAnswers": ["tablet", "Tablet"],
+              "explanation": "The professor notes archaeologists excavated a clay tablet in Ugarit dating to around 1400 BCE. (প্রাচীন সিরিয়ায় একটি মাটির ফলক বা clay tablet-এ সবচেয়ে পুরনো সুরটি পাওয়া যায়।)"
+            },
+            {
+              "number": 32,
+              "type": "fill",
+              "prompt": "The Ugarit inscription contained tuning instructions for a nine-stringed ___.",
+              "answer": "harp",
+              "acceptedAnswers": ["harp", "Harp"],
+              "explanation": "The cuneiform symbols detailed tuning instructions for a nine-stringed harp. (এতে নয় তারের একটি harp টিউন করার নির্দেশনা ছিল।)"
+            },
+            {
+              "number": 33,
+              "type": "fill",
+              "prompt": "Ancient Greek notation placed letters above poetic lyrics to mark ___.",
+              "answer": "pitch",
+              "acceptedAnswers": ["pitch", "Pitch"],
+              "explanation": "Greek theorists placed letters above lyrics to indicate pitch. (প্রাচীন গ্রিক পদ্ধতিতে কবিতার ওপরে অক্ষর বসিয়ে pitch নির্দেশ করা হতো।)"
+            },
+            {
+              "number": 34,
+              "type": "fill",
+              "prompt": "In early medieval monasteries, church leaders worried that oral chants would lose ___ across distant regions.",
+              "answer": "uniformity",
+              "acceptedAnswers": ["uniformity", "Uniformity"],
+              "explanation": "Church leaders feared melodies passed down by oral memory would drift and lose uniformity. (মৌখিক চর্চার ফলে সুরের অভিন্নতা বা uniformity নষ্ট হওয়ার আশঙ্কা ছিল।)"
+            },
+            {
+              "number": 35,
+              "type": "fill",
+              "prompt": "Ninth-century marks called ___ showed whether a tune moved up or down, but not exact intervals.",
+              "answer": "neumes",
+              "acceptedAnswers": ["neumes", "Neumes"],
+              "explanation": "Scribes added small curved marks called neumes above Latin texts. (নবম শতাব্দীতে বাঁকা চিহ্নগুলোকে neumes বলা হতো।)"
+            },
+            {
+              "number": 36,
+              "type": "fill",
+              "prompt": "In the 11th century, Guido of Arezzo created a four-line ___ using coloured ink to fix pitches.",
+              "answer": "staff",
+              "acceptedAnswers": ["staff", "Staff"],
+              "explanation": "Guido introduced a four-line staff so every line and space represented a fixed pitch. (গুইদো চার লাইনের একটি staff উদ্ভাবন করেন।)"
+            },
+            {
+              "number": 37,
+              "type": "fill",
+              "prompt": "Thirteenth-century mensural notation used different note shapes to record duration and ___.",
+              "answer": "rhythm",
+              "acceptedAnswers": ["rhythm", "Rhythm"],
+              "explanation": "Mensural notation used distinct note shapes to measure precise rhythm and duration. (মেনসুরাল নোটেশন নির্দিষ্ট ছন্দ বা rhythm এবং সময়কাল পরিমাপ করত।)"
+            },
+            {
+              "number": 38,
+              "type": "fill",
+              "prompt": "In 1501, Venetian printer Ottaviano Petrucci published polyphonic sheet music using movable metal ___.",
+              "answer": "type",
+              "acceptedAnswers": ["type", "Type"],
+              "explanation": "Petrucci used movable metal type to publish the first printed collection of polyphonic sheet music. (পেত্রুচ্চি movable metal type ব্যবহার করে প্রথম পলিফোনিক শিট মিউজিক ছাপেন।)"
+            },
+            {
+              "number": 39,
+              "type": "fill",
+              "prompt": "Twentieth-century avant-garde composers used abstract ___ scores to encourage creative interpretation.",
+              "answer": "graphic",
+              "acceptedAnswers": ["graphic", "Graphic"],
+              "explanation": "Avant-garde composers experimented with graphic scores using abstract lines and geometric shapes. (বিংশ শতাব্দীর সুরকাররা graphic scores নিয়ে পরীক্ষা-নিরীক্ষা করেন।)"
+            },
+            {
+              "number": 40,
+              "type": "fill",
+              "prompt": "Graphic scores were specifically designed to invite ___ from performers.",
+              "answer": "improvisation",
+              "acceptedAnswers": ["improvisation", "Improvisation"],
+              "explanation": "The professor says graphic scores used abstract lines and shapes to invite improvisation. (শিল্পীদের তাৎক্ষণিক সৃজনশীলতা বা improvisation উৎসাহিত করতেই গ্রাফিক স্কোর ব্যবহৃত হতো।)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

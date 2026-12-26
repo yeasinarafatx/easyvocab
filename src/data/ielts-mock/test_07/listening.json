@@ -1,0 +1,688 @@
+{
+  "testId": "test-7",
+  "title": "Academic Mock Test 07",
+  "durationMinutes": 32,
+  "parts": [
+    {
+      "part": 1,
+      "title": "Evening Language Course Registration",
+      "context": "You will hear a telephone conversation between a language centre receptionist and a prospective student enquiring about an evening Spanish course.",
+      "audioFile": "audio/ielts/test_07/part_1.mp3",
+      "transcript": [
+        {
+          "speaker": "Receptionist",
+          "voice": "gb-female",
+          "text": "Good afternoon, Westfield Language Centre, Claire speaking. How can I help you today?"
+        },
+        {
+          "speaker": "Caller",
+          "voice": "us-male",
+          "text": "Hi Claire, I'd like to sign up for the evening Spanish course starting next month. My name is Kevin Walsh—that's spelled W-A-L-S-H."
+        },
+        {
+          "speaker": "Receptionist",
+          "voice": "gb-female",
+          "text": "Thanks, Kevin. Have you studied Spanish before, or are you looking for our complete beginners' class?"
+        },
+        {
+          "speaker": "Caller",
+          "voice": "us-male",
+          "text": "I did two years in college, so I'd probably fit best in the intermediate group. Could you check if there's space on Tuesday evenings?"
+        },
+        {
+          "speaker": "Receptionist",
+          "voice": "gb-female",
+          "text": "Tuesday is actually full, I'm afraid, but we still have three seats left in the Thursday intermediate class. It runs from 6:30 to 8:30."
+        },
+        {
+          "speaker": "Caller",
+          "voice": "us-male",
+          "text": "Thursday at 6:30 works even better for me. What date does the ten-week term begin?"
+        },
+        {
+          "speaker": "Receptionist",
+          "voice": "gb-female",
+          "text": "The term starts on the 14th of October, and classes take place in the Elmwood Building, room 208."
+        },
+        {
+          "speaker": "Caller",
+          "voice": "us-male",
+          "text": "Great, 14th of October in Elmwood Building. How much is the tuition fee, and does it cover the coursebook?"
+        },
+        {
+          "speaker": "Receptionist",
+          "voice": "gb-female",
+          "text": "The standard tuition is 185 pounds, which includes all online audio exercises, though the printed workbook is an extra 22 pounds."
+        },
+        {
+          "speaker": "Caller",
+          "voice": "us-male",
+          "text": "That sounds very reasonable. Do you offer any parking nearby, or is public transport easier?"
+        },
+        {
+          "speaker": "Receptionist",
+          "voice": "gb-female",
+          "text": "There's free evening parking behind the library after six o'clock, and our cycle rack is right by the entrance. Could I take your email and phone number to send the booking link?"
+        },
+        {
+          "speaker": "Caller",
+          "voice": "us-male",
+          "text": "Sure, my mobile is 07914 582 410, and my email is kevin.walsh at harbor.org—that's H-A-R-B-O-R."
+        }
+      ],
+      "groups": [
+        {
+          "id": "t7-l-p1-g1",
+          "rangeLabel": "Questions 1–10",
+          "instruction": "Complete the registration form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 1,
+              "type": "fill",
+              "prompt": "Applicant Surname: Kevin ___",
+              "answer": "Walsh",
+              "acceptedAnswers": [],
+              "explanation": "Caller নিজের পদবি বানান করে বলেন: 'Kevin Walsh—that's spelled W-A-L-S-H'।"
+            },
+            {
+              "number": 2,
+              "type": "fill",
+              "prompt": "Course Level: ___ Spanish",
+              "answer": "intermediate",
+              "acceptedAnswers": ["Intermediate"],
+              "explanation": "Caller বলেন: 'I'd probably fit best in the intermediate group' এবং Receptionist তা নিশ্চিত করেন।"
+            },
+            {
+              "number": 3,
+              "type": "fill",
+              "prompt": "Assigned Class Day: ___ evenings",
+              "answer": "Thursday",
+              "acceptedAnswers": ["Thursdays"],
+              "explanation": "Tuesday ক্লাস পূর্ণ থাকায় Receptionist বলেন: 'three seats left in the Thursday intermediate class'।"
+            },
+            {
+              "number": 4,
+              "type": "fill",
+              "prompt": "Class Start Time: ___ p.m.",
+              "answer": "6:30",
+              "acceptedAnswers": ["6.30", "six thirty"],
+              "explanation": "Receptionist সময় জানান: 'It runs from 6:30 to 8:30'।"
+            },
+            {
+              "number": 5,
+              "type": "fill",
+              "prompt": "Term Start Date: ___ October",
+              "answer": "14th",
+              "acceptedAnswers": ["14", "fourteenth"],
+              "explanation": "Receptionist বলেন: 'The term starts on the 14th of October'।"
+            },
+            {
+              "number": 6,
+              "type": "fill",
+              "prompt": "Location: ___ Building, Room 208",
+              "answer": "Elmwood",
+              "acceptedAnswers": [],
+              "explanation": "Receptionist ভবনের নাম বলেন: 'in the Elmwood Building, room 208'।"
+            },
+            {
+              "number": 7,
+              "type": "fill",
+              "prompt": "Standard Tuition Fee: £___",
+              "answer": "185",
+              "acceptedAnswers": ["one hundred and eighty-five", "one hundred eighty five"],
+              "explanation": "Receptionist ফি জানান: 'The standard tuition is 185 pounds'।"
+            },
+            {
+              "number": 8,
+              "type": "fill",
+              "prompt": "Optional Printed ___ Cost: £22",
+              "answer": "workbook",
+              "acceptedAnswers": [],
+              "explanation": "Receptionist বলেন: 'the printed workbook is an extra 22 pounds'।"
+            },
+            {
+              "number": 9,
+              "type": "fill",
+              "prompt": "Free Evening Parking Available Behind: the ___",
+              "answer": "library",
+              "acceptedAnswers": [],
+              "explanation": "Receptionist বলেন: 'free evening parking behind the library after six o'clock'।"
+            },
+            {
+              "number": 10,
+              "type": "fill",
+              "prompt": "Applicant Mobile Number: ___",
+              "answer": "07914 582 410",
+              "acceptedAnswers": ["07914582410"],
+              "explanation": "Caller মোবাইল নম্বর দেন: '07914 582 410'।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "title": "City Zoo Night Safari Visitor Briefing",
+      "context": "You will hear a zoo ranger giving a welcome briefing to visitors before the start of an evening Night Safari tour.",
+      "audioFile": "audio/ielts/test_07/part_2.mp3",
+      "transcript": [
+        {
+          "speaker": "Ranger",
+          "voice": "au-male",
+          "text": "Good evening everyone, and welcome to the City Zoo Night Safari! I'm Lachlan, your lead ranger tonight. Before we head down the lantern trail, let me share a few essential details."
+        },
+        {
+          "speaker": "Ranger",
+          "voice": "au-male",
+          "text": "Many guests assume our nocturnal tours were launched mainly to beat the summer heat, but we actually started them ten years ago to fund our endangered owl breeding programme."
+        },
+        {
+          "speaker": "Ranger",
+          "voice": "au-male",
+          "text": "During the walk, please keep your cameras on silent mode and disable all flash photography. Bright flashes startle nocturnal mammals and can temporarily blind sensitive eyes."
+        },
+        {
+          "speaker": "Ranger",
+          "voice": "au-male",
+          "text": "Because the hillside paths get chilly after sunset, we lend out fleece blankets at the gift kiosk free of charge—just return them before you leave."
+        },
+        {
+          "speaker": "Ranger",
+          "voice": "au-male",
+          "text": "We'll pause halfway through the route at 8:45 for a twenty-minute supper break by the lake. Remember that food isn't permitted inside any animal viewing hides."
+        },
+        {
+          "speaker": "Ranger",
+          "voice": "au-male",
+          "text": "If light rain starts later tonight, the tour continues as normal along our covered boardwalks, so there's no need to worry about cancellations."
+        },
+        {
+          "speaker": "Ranger",
+          "voice": "au-male",
+          "text": "Now let's review tonight's five featured enclosures. First, the Rainforest Canopy House is where you'll hear a live acoustic recording of wild tree frogs alongside our real colony."
+        },
+        {
+          "speaker": "Ranger",
+          "voice": "au-male",
+          "text": "Next is the Savanna Overlook, which is hosting a guided keeper talk about how lions hunt after dusk. Then at the Nocturnal Marsupial Tunnel, you'll walk through a darkened glass corridor to spot sugar gliders."
+        },
+        {
+          "speaker": "Ranger",
+          "voice": "au-male",
+          "text": "Unfortunately, the Reptile Dome is closed for roof maintenance this week, so we'll bypass it. Finally, the Raptor Amphitheatre ends our evening with a silent flight demonstration by our barn owls."
+        },
+        {
+          "speaker": "Ranger",
+          "voice": "au-male",
+          "text": "Please stay behind the timber handrails at all times, keep voices low, and let's head out through the north archway!"
+        }
+      ],
+      "groups": [
+        {
+          "id": "t7-l-p2-g1",
+          "rangeLabel": "Questions 11–15",
+          "instruction": "Choose the correct letter, A, B, or C.",
+          "type": "mcq",
+          "questions": [
+            {
+              "number": 11,
+              "type": "mcq",
+              "prompt": "Why did the zoo originally introduce Night Safari tours?",
+              "options": [
+                "A. To help visitors escape daytime summer heat",
+                "B. To raise money for an owl conservation project",
+                "C. To reduce overcrowding at the weekend gates"
+              ],
+              "answer": "B",
+              "acceptedAnswers": [],
+              "explanation": "Ranger বলেন: 'we actually started them ten years ago to fund our endangered owl breeding programme'।"
+            },
+            {
+              "number": 12,
+              "type": "mcq",
+              "prompt": "What rule applies to photography during the safari?",
+              "options": [
+                "A. Cameras must be left at the entrance kiosk.",
+                "B. Only video recording without audio is allowed.",
+                "C. Flash must be switched off and cameras kept silent."
+              ],
+              "answer": "C",
+              "acceptedAnswers": [],
+              "explanation": "Ranger নির্দেশ দেন: 'please keep your cameras on silent mode and disable all flash photography'।"
+            },
+            {
+              "number": 13,
+              "type": "mcq",
+              "prompt": "What item can visitors borrow at no cost from the gift kiosk?",
+              "options": [
+                "A. Fleece blankets",
+                "B. Night-vision binoculars",
+                "C. Waterproof ponchos"
+              ],
+              "answer": "A",
+              "acceptedAnswers": [],
+              "explanation": "Ranger জানান: 'we lend out fleece blankets at the gift kiosk free of charge'।"
+            },
+            {
+              "number": 14,
+              "type": "mcq",
+              "prompt": "When does the supper break by the lake take place?",
+              "options": [
+                "A. 8:15 p.m.",
+                "B. 8:45 p.m.",
+                "C. 9:05 p.m."
+              ],
+              "answer": "B",
+              "acceptedAnswers": [],
+              "explanation": "Ranger বলেন: 'We'll pause halfway through the route at 8:45 for a twenty-minute supper break by the lake'।"
+            },
+            {
+              "number": 15,
+              "type": "mcq",
+              "prompt": "What happens if there is light rain during the evening?",
+              "options": [
+                "A. The tour moves onto sheltered boardwalks.",
+                "B. Guests are given vouchers for another night.",
+                "C. The outdoor walk is shortened by half."
+              ],
+              "answer": "A",
+              "acceptedAnswers": [],
+              "explanation": "Ranger বলেন: 'the tour continues as normal along our covered boardwalks, so there's no need to worry about cancellations'।"
+            }
+          ]
+        },
+        {
+          "id": "t7-l-p2-g2",
+          "rangeLabel": "Questions 16–20",
+          "instruction": "What activity or status applies to each zoo enclosure tonight? Choose FIVE answers from the box and select the correct letter, A–G.",
+          "type": "match",
+          "sharedOptions": [
+            "A. Features a glass walkway for spotting gliding mammals",
+            "B. Offers a hands-on animal feeding session",
+            "C. Presents a silent bird-of-prey flight display",
+            "D. Temporarily shut for structural repairs",
+            "E. Includes a keeper talk on nocturnal hunting",
+            "F. Plays wild amphibian sound recordings",
+            "G. Reserved for private photography groups"
+          ],
+          "questions": [
+            {
+              "number": 16,
+              "type": "match",
+              "prompt": "Rainforest Canopy House",
+              "answer": "F",
+              "acceptedAnswers": [],
+              "explanation": "Ranger বলেন Rainforest Canopy House-এ 'live acoustic recording of wild tree frogs' শোনা যাবে (F)।"
+            },
+            {
+              "number": 17,
+              "type": "match",
+              "prompt": "Savanna Overlook",
+              "answer": "E",
+              "acceptedAnswers": [],
+              "explanation": "Ranger জানান Savanna Overlook-এ 'a guided keeper talk about how lions hunt after dusk' হবে (E)।"
+            },
+            {
+              "number": 18,
+              "type": "match",
+              "prompt": "Nocturnal Marsupial Tunnel",
+              "answer": "A",
+              "acceptedAnswers": [],
+              "explanation": "Ranger বলেন এখানে 'darkened glass corridor to spot sugar gliders' রয়েছে (A)।"
+            },
+            {
+              "number": 19,
+              "type": "match",
+              "prompt": "Reptile Dome",
+              "answer": "D",
+              "acceptedAnswers": [],
+              "explanation": "Ranger জানান: 'the Reptile Dome is closed for roof maintenance this week' (D)।"
+            },
+            {
+              "number": 20,
+              "type": "match",
+              "prompt": "Raptor Amphitheatre",
+              "answer": "C",
+              "acceptedAnswers": [],
+              "explanation": "Ranger বলেন Raptor Amphitheatre-এ 'a silent flight demonstration by our barn owls' হবে (C)।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "title": "Urban Pollinators Fieldwork Thesis Review",
+      "context": "You will hear two ecology students, Oliver and Chloe, discussing their joint fieldwork thesis on urban pollinators with their academic supervisor, Dr. Bennett.",
+      "audioFile": "audio/ielts/test_07/part_3.mp3",
+      "transcript": [
+        {
+          "speaker": "Dr. Bennett",
+          "voice": "gb-female",
+          "text": "Come in, Oliver and Chloe. I've read your draft chapter on urban bee and hoverfly diversity across the twelve city sites. Overall, your dataset looks promising, though a few methodological gaps need attention."
+        },
+        {
+          "speaker": "Oliver",
+          "voice": "gb-male",
+          "text": "Thanks, Dr. Bennett. What surprised us most was that small rooftop gardens attracted nearly as many solitary bee species as the large municipal parks, provided they had native clover and thyme."
+        },
+        {
+          "speaker": "Chloe",
+          "voice": "au-female",
+          "text": "Yes, whereas manicured ornamental flowerbeds with double-petalled roses had almost zero visits—bees simply couldn't reach the pollen inside those tightly packed blooms."
+        },
+        {
+          "speaker": "Dr. Bennett",
+          "voice": "gb-female",
+          "text": "That's a strong finding. However, I noticed you sampled the allotment plots mainly in the early morning, while the roadside verges were surveyed after lunch. Won't temperature differences skew your comparison?"
+        },
+        {
+          "speaker": "Oliver",
+          "voice": "gb-male",
+          "text": "Good catch. We realised that too late for May's counts, so we've already scheduled two extra rotated survey rounds in June to balance morning and afternoon temperatures."
+        },
+        {
+          "speaker": "Chloe",
+          "voice": "au-female",
+          "text": "We also want to cut the section on honeybee hive economics—it feels disconnected from our wild pollinator focus. Would you agree?"
+        },
+        {
+          "speaker": "Dr. Bennett",
+          "voice": "gb-female",
+          "text": "Definitely drop the economics subsection and expand your discussion of pesticide drift instead. Now let's review your five remaining thesis sections and decide what each needs before the August deadline."
+        },
+        {
+          "speaker": "Oliver",
+          "voice": "gb-male",
+          "text": "For the Literature Review, I need to integrate three recent European studies on street-light disruption. For the Site Maps, Chloe is adding high-resolution elevation contours so readers see rooftop height."
+        },
+        {
+          "speaker": "Chloe",
+          "voice": "au-female",
+          "text": "Right, and our Species Identification Appendix needs verification from the museum entomologist so our hoverfly names are airtight. In the Statistical Analysis, we're switching from basic averages to a regression model."
+        },
+        {
+          "speaker": "Dr. Bennett",
+          "voice": "gb-female",
+          "text": "Excellent. And for the Policy Recommendations at the end, keep it practical—format it as a concise two-page checklist for city park managers. Send me the updated draft by Friday week."
+        }
+      ],
+      "groups": [
+        {
+          "id": "t7-l-p3-g1",
+          "rangeLabel": "Questions 21–25",
+          "instruction": "Choose the correct letter, A, B, or C.",
+          "type": "mcq",
+          "questions": [
+            {
+              "number": 21,
+              "type": "mcq",
+              "prompt": "What finding surprised Oliver the most about rooftop gardens?",
+              "options": [
+                "A. They hosted almost as many solitary bee species as large public parks.",
+                "B. Wind speeds on rooftops prevented hoverflies from landing.",
+                "C. Rooftops attracted more butterflies than bumblebees."
+              ],
+              "answer": "A",
+              "acceptedAnswers": [],
+              "explanation": "Oliver বলেন: 'small rooftop gardens attracted nearly as many solitary bee species as the large municipal parks'।"
+            },
+            {
+              "number": 22,
+              "type": "mcq",
+              "prompt": "According to Chloe, why did bees avoid ornamental double-petalled roses?",
+              "options": [
+                "A. The flowers lacked a strong scent.",
+                "B. The tightly packed petals blocked access to pollen.",
+                "C. Gardeners sprayed them daily with water."
+              ],
+              "answer": "B",
+              "acceptedAnswers": [],
+              "explanation": "Chloe ব্যাখ্যা করেন: 'bees simply couldn't reach the pollen inside those tightly packed blooms'।"
+            },
+            {
+              "number": 23,
+              "type": "mcq",
+              "prompt": "What methodological flaw does Dr. Bennett point out?",
+              "options": [
+                "A. Too few city sites were included in the study.",
+                "B. Different habitat types were surveyed at different times of day.",
+                "C. The students miscounted bumblebees during rainy weather."
+              ],
+              "answer": "B",
+              "acceptedAnswers": [],
+              "explanation": "Dr. Bennett বলেন allotment plots সকালে আর roadside verges দুপুরে সার্ভে করা হয়েছে, যা তাপমাত্রার পার্থক্যের কারণে তুলনায় পক্ষপাত তৈরি করবে।"
+            },
+            {
+              "number": 24,
+              "type": "mcq",
+              "prompt": "How are the students fixing the sampling issue?",
+              "options": [
+                "A. By removing all May data from the thesis",
+                "B. By conducting two additional rotated survey rounds in June",
+                "C. By borrowing historical insect counts from the council"
+              ],
+              "answer": "B",
+              "acceptedAnswers": [],
+              "explanation": "Oliver বলেন: 'we've already scheduled two extra rotated survey rounds in June to balance morning and afternoon temperatures'।"
+            },
+            {
+              "number": 25,
+              "type": "mcq",
+              "prompt": "What topic does Dr. Bennett advise the students to expand in place of honeybee economics?",
+              "options": [
+                "A. Pesticide drift",
+                "B. Urban soil acidity",
+                "C. Winter hibernation boxes"
+              ],
+              "answer": "A",
+              "acceptedAnswers": [],
+              "explanation": "Dr. Bennett বলেন: 'Definitely drop the economics subsection and expand your discussion of pesticide drift instead'।"
+            }
+          ]
+        },
+        {
+          "id": "t7-l-p3-g2",
+          "rangeLabel": "Questions 26–30",
+          "instruction": "What revision is planned for each section of the thesis? Choose FIVE answers from the box and select the correct letter, A–G.",
+          "type": "match",
+          "sharedOptions": [
+            "A. Add rooftop height details using elevation contours",
+            "B. Have insect classifications checked by a museum specialist",
+            "C. Present as a brief practical checklist for council managers",
+            "D. Translate survey questionnaires into two languages",
+            "E. Replace simple averages with a regression model",
+            "F. Incorporate recent European research on artificial lighting",
+            "G. Remove all colour photographs to cut printing costs"
+          ],
+          "questions": [
+            {
+              "number": 26,
+              "type": "match",
+              "prompt": "Literature Review",
+              "answer": "F",
+              "acceptedAnswers": [],
+              "explanation": "Oliver বলেন Literature Review-তে 'three recent European studies on street-light disruption' যুক্ত করবেন (F)।"
+            },
+            {
+              "number": 27,
+              "type": "match",
+              "prompt": "Site Maps",
+              "answer": "A",
+              "acceptedAnswers": [],
+              "explanation": "Oliver জানান Site Maps-এ Chloe 'high-resolution elevation contours so readers see rooftop height' যোগ করছেন (A)।"
+            },
+            {
+              "number": 28,
+              "type": "match",
+              "prompt": "Species Identification Appendix",
+              "answer": "B",
+              "acceptedAnswers": [],
+              "explanation": "Chloe বলেন এটিতে 'verification from the museum entomologist' প্রয়োজন (B)।"
+            },
+            {
+              "number": 29,
+              "type": "match",
+              "prompt": "Statistical Analysis",
+              "answer": "E",
+              "acceptedAnswers": [],
+              "explanation": "Chloe বলেন: 'switching from basic averages to a regression model' (E)।"
+            },
+            {
+              "number": 30,
+              "type": "match",
+              "prompt": "Policy Recommendations",
+              "answer": "C",
+              "acceptedAnswers": [],
+              "explanation": "Dr. Bennett পরামর্শ দেন: 'format it as a concise two-page checklist for city park managers' (C)।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 4,
+      "title": "Lecture: The Global History of Traditional Papermaking",
+      "context": "You will hear an academic lecture about the origins, spread, and technical evolution of traditional papermaking.",
+      "audioFile": "audio/ielts/test_07/part_4.mp3",
+      "transcript": [
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "Good morning, everyone. Today we're tracing the global journey of traditional papermaking—an invention that transformed literacy, administration, and science far more quietly than gunpowder or the compass."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "Although Egyptian papyrus and medieval parchment preceded it, true paper is defined by plant fibres suspended in water and lifted onto a mesh screen. Chinese court chronicles credit an official named Cai Lun with standardising this craft around 105 CE during the Han Dynasty."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "Early Chinese workshops recycled worn hemp ropes, old fishing nets, and the inner bark of the mulberry tree, beating the wet pulp with wooden mallets until individual fibres separated."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "From China, papermaking travelled eastward to Korea and Japan by the seventh century. Japanese artisans refined the craft into washi, adding a slippery plant mucilage to slow water drainage so they could form remarkably thin yet durable sheets."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "Westward expansion accelerated in the eighth century, when workshops flourished in Samarkand along the Silk Road. Because mulberry bark was scarce in arid Central Asia, craftsmen switched primarily to linen and cotton rags."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "In Baghdad and Damascus, papermakers introduced water-powered trip hammers to pulp rags faster and coated finished sheets with starch to prevent ink from bleeding—an essential upgrade for calligraphers and scholars."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "By the twelfth century, the technology reached Spain and Italy. Italian mills in Fabriano pioneered two major innovations: replacing starch with animal gelatin for stronger sizing, and sewing brass wire patterns onto moulds to leave translucent watermarks."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "For centuries, rag paper remained expensive because linen scraps were always in short supply. That bottleneck finally broke in the nineteenth century when chemists developed processes to extract cellulose from wood pulp."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "Ironically, cheap wood-pulp paper contained acidic compounds that caused nineteenth-century books to yellow and crumble within decades, whereas thousand-year-old handmade rag manuscripts survive crisp and intact today."
+        }
+      ],
+      "groups": [
+        {
+          "id": "t7-l-p4-g1",
+          "rangeLabel": "Questions 31–40",
+          "instruction": "Complete the lecture notes below. Write ONE WORD ONLY for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 31,
+              "type": "fill",
+              "prompt": "True paper is formed by lifting wet plant fibres onto a ___ screen.",
+              "answer": "mesh",
+              "acceptedAnswers": [],
+              "explanation": "Professor বলেন: 'plant fibres suspended in water and lifted onto a mesh screen'।"
+            },
+            {
+              "number": 32,
+              "type": "fill",
+              "prompt": "Around 105 CE, Han Dynasty official Cai Lun standardised paper made from hemp ropes, fishing nets, and ___ bark.",
+              "answer": "mulberry",
+              "acceptedAnswers": [],
+              "explanation": "Professor বলেন: 'the inner bark of the mulberry tree'।"
+            },
+            {
+              "number": 33,
+              "type": "fill",
+              "prompt": "Workers separated wet plant fibres by beating the pulp with wooden ___.",
+              "answer": "mallets",
+              "acceptedAnswers": [],
+              "explanation": "Professor বলেন: 'beating the wet pulp with wooden mallets until individual fibres separated'।"
+            },
+            {
+              "number": 34,
+              "type": "fill",
+              "prompt": "In Japan, artisans added plant mucilage to slow water ___ and create thin, strong sheets.",
+              "answer": "drainage",
+              "acceptedAnswers": [],
+              "explanation": "Professor বলেন: 'adding a slippery plant mucilage to slow water drainage'।"
+            },
+            {
+              "number": 35,
+              "type": "fill",
+              "prompt": "In Central Asia, Samarkand workshops relied mainly on cotton and linen ___.",
+              "answer": "rags",
+              "acceptedAnswers": [],
+              "explanation": "Professor বলেন: 'craftsmen switched primarily to linen and cotton rags'।"
+            },
+            {
+              "number": 36,
+              "type": "fill",
+              "prompt": "Baghdad papermakers coated sheets with ___ so that ink would not spread.",
+              "answer": "starch",
+              "acceptedAnswers": [],
+              "explanation": "Professor বলেন: 'coated finished sheets with starch to prevent ink from bleeding'।"
+            },
+            {
+              "number": 37,
+              "type": "fill",
+              "prompt": "Italian mills in Fabriano improved paper sizing by substituting animal ___.",
+              "answer": "gelatin",
+              "acceptedAnswers": [],
+              "explanation": "Professor বলেন: 'replacing starch with animal gelatin for stronger sizing'।"
+            },
+            {
+              "number": 38,
+              "type": "fill",
+              "prompt": "Italian craftsmen also created translucent ___ using brass wire sewn onto moulds.",
+              "answer": "watermarks",
+              "acceptedAnswers": [],
+              "explanation": "Professor বলেন: 'sewing brass wire patterns onto moulds to leave translucent watermarks'।"
+            },
+            {
+              "number": 39,
+              "type": "fill",
+              "prompt": "In the nineteenth century, chemists lowered costs by obtaining ___ from wood pulp.",
+              "answer": "cellulose",
+              "acceptedAnswers": [],
+              "explanation": "Professor বলেন: 'chemists developed processes to extract cellulose from wood pulp'।"
+            },
+            {
+              "number": 40,
+              "type": "fill",
+              "prompt": "Unlike ancient rag manuscripts, early wood-pulp books tended to yellow and ___ due to acidity.",
+              "answer": "crumble",
+              "acceptedAnswers": [],
+              "explanation": "Professor বলেন: 'caused nineteenth-century books to yellow and crumble within decades'।"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

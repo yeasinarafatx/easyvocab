@@ -1,0 +1,507 @@
+{
+  "testId": "test-16",
+  "title": "Academic Mock Test 16",
+  "durationMinutes": 60,
+  "passages": [
+    {
+      "part": 1,
+      "title": "Hydrogen Aviation: Zero-Emission Regional Flight",
+      "subtitle": "You should spend about 20 minutes on Questions 1–13, which are based on Reading Passage 1 below.",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Commercial aviation currently accounts for roughly two and a half percent of global carbon dioxide emissions, yet its overall climate impact is amplified by high-altitude nitrogen oxides and persistent contrails that trap outgoing heat. While passenger cars and short-haul coastal ferries are rapidly transitioning to lithium-ion batteries, commercial aviation faces a stubborn physics barrier: jet fuel packs around forty times more energy per kilogram than the best modern battery packs. For regional commuter routes carrying between twenty and ninety passengers across distances under 1,500 kilometres, aerospace engineers increasingly view hydrogen—the lightest element in the universe—as the most realistic pathway to genuine zero-emission flight."
+        },
+        {
+          "label": "B",
+          "text": "Two distinct propulsion architectures are competing to bring hydrogen aircraft into scheduled service. The first employs proton-exchange membrane fuel cells, which combine stored hydrogen with atmospheric oxygen to generate electricity silently, spinning electric propellers while releasing only pure water vapour from the exhaust. Fuel-cell powertrains are especially well suited to twin-propeller regional aircraft because they operate efficiently at lower cruise altitudes and eliminate nitrogen oxide emissions entirely. The alternative approach modifies conventional gas turbines to burn liquid hydrogen directly, offering higher thrust for larger airliners but still producing trace amounts of nitrogen oxides at elevated combustion temperatures."
+        },
+        {
+          "label": "C",
+          "text": "Despite holding nearly three times the gravimetric energy density of kerosene, hydrogen presents formidable storage headaches. At ambient temperature and pressure, hydrogen gas occupies so much volume that an aircraft would require an impractically swollen fuselage. Engineers therefore compress the gas to 700 bars inside carbon-fibre cylinders or chill it to minus 253 degrees Celsius into a dense cryogenic liquid. Cryogenic storage saves weight on longer regional trips, yet it demands double-walled vacuum tanks mounted behind the rear cabin bulkhead rather than inside the thin wings where traditional kerosene sits, subtly shifting the aircraft's centre of gravity."
+        },
+        {
+          "label": "D",
+          "text": "Recent flight demonstrations have moved the technology decisively beyond laboratory drawings. In 2023, two competing British and American start-ups successfully flew retrofitted commuter planes powered on one side by megawatt-class hydrogen fuel cells while retaining a standard turbine engine on the opposite wing as a safety backup. Test pilots reported noticeably quieter cabin acoustics and smoother throttle response during climb. Nevertheless, converting an experimental prototype into a commercially certified airliner requires thousands of endurance hours, lightning-strike verification, and rigorous crashworthiness testing of pressurised fuel lines by international aviation regulators."
+        },
+        {
+          "label": "E",
+          "text": "Even when zero-emission airframes earn certification, their environmental credentials depend entirely on how the hydrogen is manufactured. Today, over ninety percent of industrial hydrogen is 'grey' hydrogen derived from natural gas through steam methane reforming, a process that vents substantial carbon dioxide. True decarbonisation requires 'green' hydrogen produced by splitting water inside renewable-powered electrolysers. Moreover, regional airports must construct dedicated liquefaction plants, insulated underground pipelines, and specialised refuelling trucks—capital investments that airport authorities are reluctant to fund until airlines sign firm aircraft orders."
+        },
+        {
+          "label": "F",
+          "text": "To break this chicken-and-egg deadlock, several European governments and regional carriers are pioneering tightly focused 'hydrogen corridors' linking remote island communities and coastal hubs where short flights are essential for medical care, postal logistics, and local commerce. Scotland's Highlands and Islands airports, surrounded by abundant offshore wind capacity, have already hosted ground-refuelling trials alongside local renewable energy suppliers and university engineers. Industry analysts emphasise that hydrogen will not replace long-haul widebody jets crossing major oceans anytime soon; however, on regional commuter networks, zero-emission hydrogen flight could become a routine sight by the mid-2030s."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p1-g1",
+          "rangeLabel": "Questions 1–6",
+          "instruction": "Do the following statements agree with the information given in Reading Passage 1? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+          "type": "tfng",
+          "questions": [
+            {
+              "number": 1,
+              "type": "tfng",
+              "prompt": "Modern lithium-ion batteries store roughly the same amount of energy per kilogram as conventional jet fuel.",
+              "answer": "FALSE",
+              "explanation": "Paragraph A states that 'jet fuel packs around forty times more energy per kilogram than the best modern battery packs.' (জেট ফুয়েলে ব্যাটারির তুলনায় প্রায় ৪০ গুণ বেশি শক্তি থাকে।)"
+            },
+            {
+              "number": 2,
+              "type": "tfng",
+              "prompt": "Hydrogen fuel-cell aircraft emit only water vapour during flight.",
+              "answer": "TRUE",
+              "explanation": "Paragraph B explains that fuel cells spin electric propellers 'while releasing only pure water vapour from the exhaust' and eliminate nitrogen oxide emissions entirely. (হাইড্রোজেন ফুয়েল সেল শুধু বিশুদ্ধ জলীয় বাষ্প নির্গত করে।)"
+            },
+            {
+              "number": 3,
+              "type": "tfng",
+              "prompt": "Liquid hydrogen can be stored directly inside the thin wings of regional aircraft just like kerosene.",
+              "answer": "FALSE",
+              "explanation": "Paragraph C states that cryogenic tanks must be mounted 'behind the rear cabin bulkhead rather than inside the thin wings where traditional kerosene sits.' (তরল হাইড্রোজেন ডানার ভেতরে নয়, বরং পেছনের কেবিন বাল্কহেডের পেছনে রাখতে হয়।)"
+            },
+            {
+              "number": 4,
+              "type": "tfng",
+              "prompt": "The 2023 test flights using hydrogen fuel cells were funded primarily by European commercial airlines.",
+              "answer": "NOT GIVEN",
+              "explanation": "Paragraph D mentions that two competing British and American start-ups flew retrofitted commuter planes in 2023, but gives no information about who funded those flights. (২০২৩ সালের পরীক্ষামূলক ফ্লাইটের অর্থায়ন কারা করেছিল তা প্যাসেজে নেই।)"
+            },
+            {
+              "number": 5,
+              "type": "tfng",
+              "prompt": "Most hydrogen manufactured globally at present is produced using renewable-powered electrolysers.",
+              "answer": "FALSE",
+              "explanation": "Paragraph E notes that 'over ninety percent of industrial hydrogen is grey hydrogen derived from natural gas', not renewable-powered green hydrogen. (বর্তমানে ৯০%-এর বেশি হাইড্রোজেন প্রাকৃতিক গ্যাস থেকে তৈরি হয়।)"
+            },
+            {
+              "number": 6,
+              "type": "tfng",
+              "prompt": "Ticket prices on Scotland's hydrogen corridors are expected to be lower than ferry fares.",
+              "answer": "NOT GIVEN",
+              "explanation": "Paragraph F discusses ground-refuelling trials in Scotland's Highlands and Islands, but never compares aircraft ticket prices with ferry fares. (স্কটল্যান্ডে বিমান ভাড়া ও ফেরি ভাড়ার তুলনা প্যাসেজে নেই।)"
+            }
+          ]
+        },
+        {
+          "id": "p1-g2",
+          "rangeLabel": "Questions 7–13",
+          "instruction": "Complete the notes below. Choose ONE WORD ONLY from the passage for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 7,
+              "type": "fill",
+              "prompt": "Aviation's climate impact is worsened by high-altitude nitrogen oxides and long-lasting ___.",
+              "answer": "contrails",
+              "explanation": "Paragraph A: 'amplified by high-altitude nitrogen oxides and persistent contrails.' (সঠিক শব্দ: contrails।)"
+            },
+            {
+              "number": 8,
+              "type": "fill",
+              "prompt": "Modified gas turbines burning liquid hydrogen directly can deliver greater ___ for larger aircraft.",
+              "answer": "thrust",
+              "explanation": "Paragraph B: 'modifies conventional gas turbines to burn liquid hydrogen directly, offering higher thrust for larger airliners'. (সঠিক শব্দ: thrust।)"
+            },
+            {
+              "number": 9,
+              "type": "fill",
+              "prompt": "Storing hydrogen gas at normal pressure would require an excessively large aircraft ___.",
+              "answer": "fuselage",
+              "explanation": "Paragraph C: 'an aircraft would require an impractically swollen fuselage.' (সঠিক শব্দ: fuselage।)"
+            },
+            {
+              "number": 10,
+              "type": "fill",
+              "prompt": "During 2023 test flights, pilots noted quieter cabin ___ and smoother throttle control.",
+              "answer": "acoustics",
+              "explanation": "Paragraph D: 'Test pilots reported noticeably quieter cabin acoustics and smoother throttle response during climb.' (সঠিক শব্দ: acoustics।)"
+            },
+            {
+              "number": 11,
+              "type": "fill",
+              "prompt": "Commercial certification demands extensive endurance trials and crashworthiness checks by international ___.",
+              "answer": "regulators",
+              "explanation": "Paragraph D: 'rigorous crashworthiness testing of pressurised fuel lines by international aviation regulators.' (সঠিক শব্দ: regulators।)"
+            },
+            {
+              "number": 12,
+              "type": "fill",
+              "prompt": "Zero-carbon 'green' hydrogen is created by splitting water in renewable-powered ___.",
+              "answer": "electrolysers",
+              "explanation": "Paragraph E: 'green hydrogen produced by splitting water inside renewable-powered electrolysers.' (সঠিক শব্দ: electrolysers।)"
+            },
+            {
+              "number": 13,
+              "type": "fill",
+              "prompt": "Regional hydrogen corridors are being tested in Scotland's Highlands and Islands, where offshore ___ power is plentiful.",
+              "answer": "wind",
+              "explanation": "Paragraph F: 'Scotland's Highlands and Islands airports, surrounded by abundant offshore wind capacity'. (সঠিক শব্দ: wind।)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "title": "Maya Astronomy and Calendrical Precision",
+      "subtitle": "You should spend about 20 minutes on Questions 14–26, which are based on Reading Passage 2 below.",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Without glass lenses, brass astrolabes, or mechanical clocks, astronomers of the Classic Maya civilisation (circa 250–900 CE) charted celestial cycles across the rainforests of southern Mexico and Central America with astonishing accuracy. Working from elevated stone plazas and specially aligned temple doorways, priest-scholars tracked the rising and setting points of the sun, moon, Venus, and Mars along the jagged horizon. Their calculations were not mere academic curiosities; in Maya political theology, predicting eclipses and planetary conjunctions affirmed a ruler's sacred mandate to mediate between human society and cosmic order."
+        },
+        {
+          "label": "B",
+          "text": "The intellectual backbone of Maya astronomy was an extraordinarily sophisticated vigesimal, or base-20, positional number system that enabled complex chronological arithmetic. Unlike ancient Roman numerals, which lacked place value and made multiplication or long-distance calendrical projection notoriously cumbersome, Maya scribes wrote numbers vertically using just three symbols: a dot for one, a bar for five, and a stylised shell representing zero. This early conceptual mastery of zero—centuries before Europe adopted Indo-Arabic numerals—allowed astronomers to manipulate vast intervals spanning millions of days, recording precise astronomical intervals on carved limestone stelae and folding bark-paper books called codices."
+        },
+        {
+          "label": "C",
+          "text": "Rather than relying on a single calendar, the Maya wove together interlocking cycles of differing lengths. Daily ritual life followed the Tzolk'in, a 260-day sacred count combining thirteen numbers with twenty named days. Alongside it ran the Haab', a 365-day solar calendar comprising eighteen months of twenty days plus five unlucky closing days known as Wayeb'. Every fifty-two solar years, both cycles returned simultaneously to their exact starting permutation, completing the 'Calendar Round.' For historical chronicles and long-term astronomy, scribes employed the Long Count, a linear tally counting days elapsed from a mythological creation date in 3114 BCE."
+        },
+        {
+          "label": "D",
+          "text": "Nowhere is Maya observational skill more vividly preserved than in the Dresden Codex, one of only four pre-Columbian Maya screenfold manuscripts to survive the Spanish colonial era and its systematic destruction of indigenous libraries. Its famous Venus Table tracks the planet's synodic cycle—the time Venus takes to return to the same position relative to the sun—at 584 days, subdivided into morning star, evening star, and invisibility phases. Aware that the true average cycle is actually 583.92 days, Maya mathematicians ingeniously inserted periodic four-day and eight-day corrections over a span of centuries, keeping their predictions accurate to within a single day over nearly five hundred years."
+        },
+        {
+          "label": "E",
+          "text": "Astronomy was also sculpted directly into Maya civic architecture. At the northern Yucatan city of Chichen Itza stands El Caracol, a circular masonry tower whose narrow upper windows align precisely with the northernmost and southernmost setting positions of Venus as well as the equinox sunsets. Similarly, at cities such as Uaxactun in Guatemala, builders erected 'E-Groups'—a western radial pyramid facing three eastern temples positioned so that an observer on the pyramid witnessed the sun rising directly behind the central temple on the equinoxes and behind the outer temples on the June and December solstices."
+        },
+        {
+          "label": "F",
+          "text": "Contemporary archaeoastronomers caution against romanticising the Maya as purely detached scientists pursuing knowledge for its own sake; their planetary tables were deeply entangled with state divination, warfare timing, and agricultural rites tied to the onset of seasonal rains. Notably, the Dresden Codex Venus tables include menacing illustrations warning of drought, crop failure, or conflict whenever Venus reappeared as the Morning Star. Yet this fusion of ritual purpose and empirical rigour drove generations of patient naked-eye record-keeping across royal courts, producing eclipse warnings and lunar tables whose mathematical precision rivalled—and in several cases surpassed—contemporary European astronomy."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p2-g1",
+          "rangeLabel": "Questions 14–18",
+          "instruction": "Reading Passage 2 has six paragraphs, A–F. Which paragraph contains the following information? Choose the correct letter, A–F, for each question.",
+          "type": "match",
+          "sharedOptions": ["A", "B", "C", "D", "E", "F"],
+          "questions": [
+            {
+              "number": 14,
+              "type": "match",
+              "prompt": "Details of how Maya buildings were physically arranged to mark seasonal solar events.",
+              "answer": "E",
+              "explanation": "Paragraph E describes El Caracol at Chichen Itza and E-Groups at Uaxactun, whose alignments marked equinoxes and solstices. (প্যারাগ্রাফ E-তে সূর্যের অয়নকাল ও বিষুব চিহ্নিত করতে স্থাপত্য নকশার বিবরণ আছে।)"
+            },
+            {
+              "number": 15,
+              "type": "match",
+              "prompt": "An explanation of the symbols used in the Maya base-20 mathematical notation.",
+              "answer": "B",
+              "explanation": "Paragraph B explains the vigesimal (base-20) system using a dot for one, a bar for five, and a shell for zero. (প্যারাগ্রাফ B-তে মায়া গণিতের তিনটি প্রতীকের ব্যাখ্যা আছে।)"
+            },
+            {
+              "number": 16,
+              "type": "match",
+              "prompt": "A warning against viewing Maya skywatchers exclusively as modern-style detached scientists.",
+              "answer": "F",
+              "explanation": "Paragraph F notes that archaeoastronomers 'caution against romanticising the Maya as purely detached scientists' because astronomy was tied to divination, warfare, and ritual. (প্যারাগ্রাফ F-তে মায়াদের কেবল আধুনিক বিজ্ঞানী হিসেবে না দেখার সতর্কতা দেওয়া হয়েছে।)"
+            },
+            {
+              "number": 17,
+              "type": "match",
+              "prompt": "How scribes compensated for a slight discrepancy in the apparent orbital cycle of Venus.",
+              "answer": "D",
+              "explanation": "Paragraph D explains that Maya mathematicians inserted periodic four-day and eight-day corrections because the true Venus cycle is 583.92 days rather than 584 days. (প্যারাগ্রাফ D-তে শুক্র গ্রহের চক্রের সূক্ষ্ম পার্থক্য সংশোধনের কৌশল বর্ণিত আছে।)"
+            },
+            {
+              "number": 18,
+              "type": "match",
+              "prompt": "An account of how two distinct calendars coincided every fifty-two solar years.",
+              "answer": "C",
+              "explanation": "Paragraph C describes how the 260-day Tzolk'in and 365-day Haab' returned to the same starting permutation every 52 solar years to form the Calendar Round. (প্যারাগ্রাফ C-তে প্রতি ৫২ সৌর বছরে দুটি ক্যালেন্ডারের মিলনের কথা আছে।)"
+            }
+          ]
+        },
+        {
+          "id": "p2-g2",
+          "rangeLabel": "Questions 19–22",
+          "instruction": "Choose the correct letter, A, B, C or D.",
+          "type": "mcq",
+          "questions": [
+            {
+              "number": 19,
+              "type": "mcq",
+              "prompt": "According to Paragraph A, why was predicting eclipses politically important for Maya rulers?",
+              "options": [
+                "A. It allowed rulers to collect taxes from neighbouring rainforest cities.",
+                "B. It demonstrated a leader's sacred authority to link society with cosmic order.",
+                "C. It proved that Maya telescopes were superior to those of rival empires.",
+                "D. It helped armies navigate across oceans during night-time expeditions."
+              ],
+              "answer": "B. It demonstrated a leader's sacred authority to link society with cosmic order.",
+              "explanation": "Paragraph A states that 'predicting eclipses and planetary conjunctions affirmed a ruler's sacred mandate to mediate between human society and cosmic order.' (গ্রহণের পূর্বাভাস শাসকের পবিত্র কর্তৃত্ব প্রমাণ করত।)"
+            },
+            {
+              "number": 20,
+              "type": "mcq",
+              "prompt": "What major advantage did the Maya numerical system hold over ancient Roman numerals?",
+              "options": [
+                "A. It used letters from the spoken alphabet to simplify memorisation.",
+                "B. It relied on positional place value and an explicit symbol for zero.",
+                "C. It limited calculations to intervals shorter than one solar year.",
+                "D. It could be carved faster into bronze than into limestone."
+              ],
+              "answer": "B. It relied on positional place value and an explicit symbol for zero.",
+              "explanation": "Paragraph B contrasts Roman numerals, which lacked place value, with the Maya positional system using a stylised shell for zero. (মায়া সংখ্যা পদ্ধতিতে স্থানীয় মান ও শূন্যের প্রতীক ছিল।)"
+            },
+            {
+              "number": 21,
+              "type": "mcq",
+              "prompt": "What does the survival of the Dresden Codex reveal about Maya Venus calculations?",
+              "options": [
+                "A. Maya scribes copied their planetary tables directly from Spanish missionaries.",
+                "B. Their calendar drifted by more than a week every fifty years.",
+                "C. Periodic adjustments kept their Venus predictions accurate within one day over nearly five centuries.",
+                "D. They ignored Venus entirely whenever lunar eclipses were expected."
+              ],
+              "answer": "C. Periodic adjustments kept their Venus predictions accurate within one day over nearly five centuries.",
+              "explanation": "Paragraph D explains that periodic four-day and eight-day corrections kept Venus predictions 'accurate to within a single day over nearly five hundred years.' (নিয়মিত সংশোধনের ফলে প্রায় ৫০০ বছরেও তাদের হিসাব মাত্র এক দিনের মধ্যে নির্ভুল ছিল।)"
+            },
+            {
+              "number": 22,
+              "type": "mcq",
+              "prompt": "What did the menacing illustrations in the Dresden Codex Venus tables signify?",
+              "options": [
+                "A. Warnings of drought or warfare associated with Venus's return as Morning Star.",
+                "B. Instructions for dismantling circular masonry towers after a solstice.",
+                "C. Records of volcanic eruptions that destroyed Uaxactun.",
+                "D. Myths explaining how the shell symbol for zero was invented."
+              ],
+              "answer": "A. Warnings of drought or warfare associated with Venus's return as Morning Star.",
+              "explanation": "Paragraph F notes that the Venus tables 'include menacing illustrations warning of drought or conflict whenever Venus reappeared as the Morning Star.' (শুক্র গ্রহ মর্নিং স্টার হিসেবে উদিত হলে খরা বা যুদ্ধের সতর্কতা বোঝাত।)"
+            }
+          ]
+        },
+        {
+          "id": "p2-g3",
+          "rangeLabel": "Questions 23–26",
+          "instruction": "Complete the summary below. Choose ONE WORD AND/OR A NUMBER from the passage for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 23,
+              "type": "fill",
+              "prompt": "In Maya notation, a dot signified one, a bar signified five, and a stylised ___ represented zero.",
+              "answer": "shell",
+              "explanation": "Paragraph B: 'a dot for one, a bar for five, and a stylised shell representing zero.' (সঠিক শব্দ: shell।)"
+            },
+            {
+              "number": 24,
+              "type": "fill",
+              "prompt": "The 365-day solar Haab' calendar ended with ___ unlucky days called Wayeb'.",
+              "answer": "five",
+              "acceptedAnswers": ["five", "5"],
+              "explanation": "Paragraph C: 'eighteen months of twenty days plus five unlucky closing days known as Wayeb'.' (সঠিক উত্তর: five বা 5।)"
+            },
+            {
+              "number": 25,
+              "type": "fill",
+              "prompt": "Only ___ pre-Columbian Maya screenfold codices survived the Spanish colonial period.",
+              "answer": "four",
+              "acceptedAnswers": ["four", "4"],
+              "explanation": "Paragraph D: 'one of only four pre-Columbian Maya screenfold manuscripts to survive the Spanish colonial era.' (সঠিক উত্তর: four বা 4।)"
+            },
+            {
+              "number": 26,
+              "type": "fill",
+              "prompt": "At Chichen Itza, the circular tower called El Caracol featured upper ___ aligned with Venus and equinox sunsets.",
+              "answer": "windows",
+              "explanation": "Paragraph E: 'a circular masonry tower whose narrow upper windows align precisely with the northernmost and southernmost setting positions of Venus'. (সঠিক শব্দ: windows।)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "title": "Metacognition and Self-Regulated Learning in Higher Education",
+      "subtitle": "You should spend about 20 minutes on Questions 27–40, which are based on Reading Passage 3 below.",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "When university students receive disappointing examination results, many assume the obvious remedy is simply to spend more hours hunched over textbooks and lecture slides. Yet cognitive psychologists have long observed across diverse academic disciplines that raw study time is a surprisingly weak predictor of genuine academic mastery. Far more decisive is metacognition—often defined as 'thinking about one's own thinking'—the capacity to monitor what one genuinely understands, diagnose subtle gaps in comprehension, and adjust study strategies accordingly. Pioneered by developmental psychologist John Flavell in the 1970s, metacognitive research has reshaped how educators understand the divide between passive memorisers and resilient, independent learners."
+        },
+        {
+          "label": "B",
+          "text": "A central obstacle for undergraduates is what memory researchers term the 'illusion of competence.' When students repeatedly highlight lecture notes or re-read textbook chapters until the prose feels familiar, their brains mistake processing fluency for durable recall. Because the material looks recognisable on the page, learners experience a comforting sense of mastery that collapses the moment they face a blank exam sheet. Empirical classroom experiments consistently demonstrate that low-effort passive strategies—such as re-reading and verbatim copying—yield far weaker long-term retention than effortful techniques like retrieval practice, where learners actively test themselves without looking at their notes."
+        },
+        {
+          "label": "C",
+          "text": "Metacognition operates most powerfully inside a broader framework known as self-regulated learning (SRL), famously modelled by educational psychologist Barry Zimmerman as a three-phase cycle. During the forethought phase, effective learners set concrete goals, estimate task difficulty, and choose appropriate methods before opening a book. In the performance phase, they track their concentration, notice confusion early, and switch tactics when an explanation fails to click. Finally, in the self-reflection phase after receiving feedback or grades, they evaluate whether errors stemmed from flawed strategy rather than fixed lack of ability, feeding those insights back into their next study plan."
+        },
+        {
+          "label": "D",
+          "text": "Strikingly, however, even students who are explicitly taught about retrieval practice and spaced repetition in first-year study seminars frequently abandon them when left unsupervised before high-stakes exams. Psychologist Nate Kornell and colleagues found that because effortful recall feels noticeably slower, more awkward, and more frustrating in the short term than smooth re-reading, students systematically misjudge which technique is actually helping them learn. This 'desirable difficulty' paradox explains why metacognitive awareness alone does not automatically guarantee lasting behavioural change: learners must be convinced through direct experience to tolerate temporary struggle as a reliable signal of deeper neural encoding rather than a sign of failure."
+        },
+        {
+          "label": "E",
+          "text": "The rapid spread of generative artificial intelligence tools across university campuses has made metacognitive skill even more urgent. When software can summarise dense journal articles or draft structured essays in seconds, students face a seductive form of 'cognitive offloading.' Used thoughtfully—for instance, to generate diagnostic quiz questions or critique a student's own outline—digital tools can scaffold self-regulation. Used indiscriminately to bypass initial drafting and problem-solving, however, automation strips away the productive friction through which learners calibrate their own understanding, leaving them unable to verify whether an AI-generated argument is accurate or subtly flawed."
+        },
+        {
+          "label": "F",
+          "text": "Fortunately, metacognition is not an innate personality trait reserved for elite scholars or naturally gifted students; it can be cultivated deliberately across every university discipline. Institutions that embed brief 'exam wrappers'—structured post-test reflections asking students to analyse how they prepared, how accurately they predicted their score, and what types of errors they made—report measurable gains in calibration accuracy within a single semester. Ultimately, the core goal of higher education cannot be merely to transmit static facts that may become obsolete within a decade; it must equip graduates with the reflective judgement to audit their own knowledge and learn autonomously throughout life."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p3-g1",
+          "rangeLabel": "Questions 27–31",
+          "instruction": "Do the following statements agree with the views of the writer in Reading Passage 3? Choose YES if the statement agrees with the claims of the writer, NO if the statement contradicts the claims of the writer, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+          "type": "ynng",
+          "questions": [
+            {
+              "number": 27,
+              "type": "ynng",
+              "prompt": "Increasing the total number of hours spent studying is the strongest predictor of university exam success.",
+              "answer": "NO",
+              "explanation": "Paragraph A states that 'raw study time is a surprisingly weak predictor of academic mastery' and that metacognition is far more decisive. (শুধু পড়ার ঘণ্টা বাড়ানো সাফল্যের শক্তিশালী পূর্বাভাস নয়।)"
+            },
+            {
+              "number": 28,
+              "type": "ynng",
+              "prompt": "Familiarity gained from re-reading textbooks can trick students into overestimating their readiness for exams.",
+              "answer": "YES",
+              "explanation": "Paragraph B explains that re-reading causes brains to 'mistake processing fluency for durable recall,' creating an illusion of competence that collapses on an exam. (বারবার পড়ে পরিচিত লাগাকে শিক্ষার্থীরা ভুল করে প্রকৃত প্রস্তুতি মনে করে।)"
+            },
+            {
+              "number": 29,
+              "type": "ynng",
+              "prompt": "Barry Zimmerman's three-phase model was originally developed to train medical surgeons before being adapted for universities.",
+              "answer": "NOT GIVEN",
+              "explanation": "Paragraph C outlines Zimmerman's three-phase self-regulated learning cycle, but makes no mention of medical surgeons. (ব্যারি জিমারম্যানের মডেল সার্জনদের জন্য তৈরি হয়েছিল কিনা তা প্যাসেজে নেই।)"
+            },
+            {
+              "number": 30,
+              "type": "ynng",
+              "prompt": "Simply informing students that retrieval practice works is enough to ensure they use it consistently on their own.",
+              "answer": "NO",
+              "explanation": "Paragraph D explicitly states that even students explicitly taught about retrieval practice 'frequently abandon them when left unsupervised' and that awareness alone does not guarantee behavioural change. (শুধু কৌশল শেখানোই শিক্ষার্থীদের নিয়মিত ব্যবহার নিশ্চিত করতে যথেষ্ট নয়।)"
+            },
+            {
+              "number": 31,
+              "type": "ynng",
+              "prompt": "Higher education should prioritise developing lifelong self-directed learning skills rather than solely transferring fixed facts.",
+              "answer": "YES",
+              "explanation": "Paragraph F concludes that higher education 'cannot be merely to transmit static facts' and 'must equip graduates with the reflective judgement to audit their own knowledge and learn autonomously throughout life.' (উচ্চশিক্ষার লক্ষ্য কেবল স্থির তথ্য দেওয়া নয়, বরং আজীবন স্ব-নির্দেশিত শেখার দক্ষতা তৈরি করা।)"
+            }
+          ]
+        },
+        {
+          "id": "p3-g2",
+          "rangeLabel": "Questions 32–36",
+          "instruction": "Choose the correct letter, A, B, C or D.",
+          "type": "mcq",
+          "questions": [
+            {
+              "number": 32,
+              "type": "mcq",
+              "prompt": "According to Paragraph B, why does retrieval practice outperform highlighting and re-reading?",
+              "options": [
+                "A. It reduces the overall time required to read a chapter.",
+                "B. It forces learners to actively recall information without viewing their notes.",
+                "C. It eliminates the need to attend university lectures.",
+                "D. It relies on visual colour-coding to boost processing fluency."
+              ],
+              "answer": "B. It forces learners to actively recall information without viewing their notes.",
+              "explanation": "Paragraph B contrasts passive re-reading with effortful retrieval practice, 'where learners actively test themselves without looking at their notes,' yielding stronger retention. (নোট না দেখে সক্রিয়ভাবে মনে করার চর্চা দীর্ঘমেয়াদি স্মৃতিশক্তি বাড়ায়।)"
+            },
+            {
+              "number": 33,
+              "type": "mcq",
+              "prompt": "In Zimmerman's self-reflection phase (Paragraph C), what do effective self-regulated learners do after receiving grades?",
+              "options": [
+                "A. Attribute mistakes to ineffective study methods rather than unchangeable intelligence.",
+                "B. Avoid reviewing graded exams to protect their self-confidence.",
+                "C. Memorise the lecturer's feedback word for word.",
+                "D. Switch to an easier academic subject for the following term."
+              ],
+              "answer": "A. Attribute mistakes to ineffective study methods rather than unchangeable intelligence.",
+              "explanation": "Paragraph C notes that during self-reflection, effective learners 'evaluate whether errors stemmed from flawed strategy rather than fixed lack of ability.' (তারা ভুলের কারণ হিসেবে স্থির অক্ষমতার বদলে ভুল কৌশলকে চিহ্নিত করে।)"
+            },
+            {
+              "number": 34,
+              "type": "mcq",
+              "prompt": "What does Nate Kornell's research in Paragraph D reveal about the 'desirable difficulty' paradox?",
+              "options": [
+                "A. Students prefer spaced repetition because it feels effortless and quick.",
+                "B. Short-term frustration during active recall leads students to underestimate its true effectiveness.",
+                "C. Difficult exams discourage students from ever using textbooks again.",
+                "D. Neural encoding only occurs when learners study in complete silence."
+              ],
+              "answer": "B. Short-term frustration during active recall leads students to underestimate its true effectiveness.",
+              "explanation": "Paragraph D explains that because effortful recall feels slower and more frustrating in the short term, 'students systematically misjudge which technique is helping them learn.' (স্বল্পমেয়াদে কঠিন লাগার কারণে শিক্ষার্থীরা কার্যকর কৌশলটিকে ভুলভাবে কম কার্যকর মনে করে।)"
+            },
+            {
+              "number": 35,
+              "type": "mcq",
+              "prompt": "According to Paragraph E, what is the main danger of indiscriminate 'cognitive offloading' to AI tools?",
+              "options": [
+                "A. Universities may ban laptops from lecture halls permanently.",
+                "B. Students lose the productive struggle needed to judge whether AI output is accurate.",
+                "C. AI tools are unable to summarise academic journal articles quickly.",
+                "D. Software subscriptions are too expensive for most undergraduates."
+              ],
+              "answer": "B. Students lose the productive struggle needed to judge whether AI output is accurate.",
+              "explanation": "Paragraph E warns that bypassing initial drafting strips away productive friction, 'leaving them unable to verify whether an AI-generated argument is accurate or subtly flawed.' (এআই-এর ওপর অতিরিক্ত নির্ভরতায় শিক্ষার্থীরা যুক্তির সত্যতা যাচাইয়ের ক্ষমতা হারায়।)"
+            },
+            {
+              "number": 36,
+              "type": "mcq",
+              "prompt": "Why does the writer mention 'exam wrappers' in Paragraph F?",
+              "options": [
+                "A. To show that metacognitive accuracy can be trained through structured classroom practices.",
+                "B. To argue that final exams should be replaced entirely by oral interviews.",
+                "C. To prove that only elite scholars benefit from post-test reflection.",
+                "D. To illustrate how printed exam booklets prevent cheating."
+              ],
+              "answer": "A. To show that metacognitive accuracy can be trained through structured classroom practices.",
+              "explanation": "Paragraph F cites exam wrappers as evidence that metacognition is not innate and 'can be cultivated deliberately,' producing measurable gains in calibration accuracy within one semester. (এক্সাম র‍্যাপারের মাধ্যমে এক সেমিস্টারেই মেটাকগনিটিভ দক্ষতা উন্নত করা যায়।)"
+            }
+          ]
+        },
+        {
+          "id": "p3-g3",
+          "rangeLabel": "Questions 37–40",
+          "instruction": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 37,
+              "type": "fill",
+              "prompt": "Research into metacognition was pioneered during the 1970s by developmental psychologist John ___.",
+              "answer": "Flavell",
+              "explanation": "Paragraph A: 'Pioneered by developmental psychologist John Flavell in the 1970s'. (সঠিক শব্দ: Flavell।)"
+            },
+            {
+              "number": 38,
+              "type": "fill",
+              "prompt": "In Zimmerman's ___ phase, students set clear objectives and estimate how challenging a task will be before studying.",
+              "answer": "forethought",
+              "explanation": "Paragraph C: 'During the forethought phase, effective learners set concrete goals, estimate task difficulty, and choose appropriate methods'. (সঠিক শব্দ: forethought।)"
+            },
+            {
+              "number": 39,
+              "type": "fill",
+              "prompt": "Learners need to view temporary mental struggle as evidence of deeper neural ___ rather than personal failure.",
+              "answer": "encoding",
+              "explanation": "Paragraph D: 'tolerate temporary struggle as a reliable signal of deeper neural encoding rather than a sign of failure.' (সঠিক শব্দ: encoding।)"
+            },
+            {
+              "number": 40,
+              "type": "fill",
+              "prompt": "Structured post-test reflections known as exam wrappers help improve students' ___ accuracy within a single term.",
+              "answer": "calibration",
+              "explanation": "Paragraph F: 'report measurable gains in calibration accuracy within a single semester.' (সঠিক শব্দ: calibration।)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,683 @@
+{
+  "testId": "test-18",
+  "title": "Academic Mock Test 18",
+  "durationMinutes": 32,
+  "parts": [
+    {
+      "part": 1,
+      "title": "International Student Travel Insurance Inquiry",
+      "context": "You will hear an international student phoning a British travel insurance advisor to arrange policy cover for her upcoming study year.",
+      "audioFile": "audio/ielts/test_18/part_1.mp3",
+      "transcript": [
+        {
+          "speaker": "Advisor",
+          "voice": "gb-male",
+          "text": "Good afternoon, Meridian Student Insurance. Daniel speaking. How can I help you today?"
+        },
+        {
+          "speaker": "Nadia",
+          "voice": "gb-female",
+          "text": "Hello Daniel. I'm starting a postgraduate course in Edinburgh next month and I need annual student travel insurance."
+        },
+        {
+          "speaker": "Advisor",
+          "voice": "gb-male",
+          "text": "Certainly. Could I take your full name and current UK contact address to open a quote?"
+        },
+        {
+          "speaker": "Nadia",
+          "voice": "gb-female",
+          "text": "Yes, my name is Nadia Beaumont — that's spelled B-E-A-U-M-O-N-T. I'll be living at 19 Meadows Crescent."
+        },
+        {
+          "speaker": "Advisor",
+          "voice": "gb-male",
+          "text": "Thank you. And when would you like the policy to begin? Most students choose 1 September."
+        },
+        {
+          "speaker": "Nadia",
+          "voice": "gb-female",
+          "text": "Actually, my orientation starts early, so I need cover from 24 August for twelve months."
+        },
+        {
+          "speaker": "Advisor",
+          "voice": "gb-male",
+          "text": "No problem. Our Standard plan costs 74 pounds, while our Plus plan is 96 pounds and includes winter sports and gadget protection."
+        },
+        {
+          "speaker": "Nadia",
+          "voice": "gb-female",
+          "text": "I'll take the Plus plan, mainly because I'm bringing an expensive laptop and plan to ski in January."
+        },
+        {
+          "speaker": "Advisor",
+          "voice": "gb-male",
+          "text": "Great choice. The Plus plan covers medical emergencies up to five million pounds, with a standard excess of 50 pounds per claim. Do you have any pre-existing medical conditions?"
+        },
+        {
+          "speaker": "Nadia",
+          "voice": "gb-female",
+          "text": "Just mild asthma, though I haven't needed hospital treatment. How will I receive my policy certificate?"
+        },
+        {
+          "speaker": "Advisor",
+          "voice": "gb-male",
+          "text": "We'll email your PDF certificate within an hour, and our 24-hour emergency helpline is printed on your wallet card. Your reference code is TR-482."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p1-g1",
+          "rangeLabel": "Questions 1–10",
+          "instruction": "Complete the policy quotation notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 1,
+              "type": "fill",
+              "prompt": "Applicant's surname: Nadia ___",
+              "answer": "Beaumont",
+              "acceptedAnswers": ["Beaumont", "beaumont"],
+              "explanation": "Nadia spells her surname clearly: B-E-A-U-M-O-N-T. (নাদিয়া তার পদবি বানান করে বলেন: Beaumont।)"
+            },
+            {
+              "number": 2,
+              "type": "fill",
+              "prompt": "UK address: 19 ___ Crescent",
+              "answer": "Meadows",
+              "acceptedAnswers": ["Meadows", "meadows"],
+              "explanation": "Nadia says she will be living at '19 Meadows Crescent'. (তার ঠিকানা 19 Meadows Crescent।)"
+            },
+            {
+              "number": 3,
+              "type": "fill",
+              "prompt": "Requested policy start date: ___ August",
+              "answer": "24",
+              "acceptedAnswers": ["24", "24th", "twenty-four"],
+              "explanation": "1 September is mentioned as a distractor; Nadia needs cover from '24 August'. (১ সেপ্টেম্বর নয়, তার পলিসি শুরু হবে ২৪ আগস্ট।)"
+            },
+            {
+              "number": 4,
+              "type": "fill",
+              "prompt": "Selected cover tier: ___ plan",
+              "answer": "Plus",
+              "acceptedAnswers": ["Plus", "plus"],
+              "explanation": "Between Standard and Plus, Nadia says 'I'll take the Plus plan'. (তিনি Plus প্ল্যানটি বেছে নেন।)"
+            },
+            {
+              "number": 5,
+              "type": "fill",
+              "prompt": "Annual premium for chosen plan: £___",
+              "answer": "96",
+              "acceptedAnswers": ["96", "£96"],
+              "explanation": "Daniel states the Standard plan is £74, while the Plus plan is '96 pounds'. (Plus প্ল্যানের বার্ষিক ফি ৯৬ পাউন্ড।)"
+            },
+            {
+              "number": 6,
+              "type": "fill",
+              "prompt": "Valuable item student wants covered: ___",
+              "answer": "laptop",
+              "acceptedAnswers": ["laptop", "Laptop"],
+              "explanation": "Nadia says she chose Plus mainly because she is 'bringing an expensive laptop'. (তিনি দামি ল্যাপটপের সুরক্ষার জন্য এটি বেছে নিয়েছেন।)"
+            },
+            {
+              "number": 7,
+              "type": "fill",
+              "prompt": "Emergency medical cover limit: £___ million",
+              "answer": "five",
+              "acceptedAnswers": ["five", "5"],
+              "explanation": "Daniel confirms medical emergencies are covered 'up to five million pounds'. (জরুরি চিকিৎসা কভারের সীমা ৫ মিলিয়ন পাউন্ড।)"
+            },
+            {
+              "number": 8,
+              "type": "fill",
+              "prompt": "Standard claim excess: £___",
+              "answer": "50",
+              "acceptedAnswers": ["50", "fifty", "£50"],
+              "explanation": "Daniel notes 'a standard excess of 50 pounds per claim'. (প্রতি ক্লেইমে স্ট্যান্ডার্ড এক্সেস ৫০ পাউন্ড।)"
+            },
+            {
+              "number": 9,
+              "type": "fill",
+              "prompt": "Declared pre-existing medical condition: mild ___",
+              "answer": "asthma",
+              "acceptedAnswers": ["asthma", "Asthma"],
+              "explanation": "Nadia declares 'Just mild asthma'. (তার পূর্ববর্তী শারীরিক অবস্থা হলো মৃদু অ্যাজমা।)"
+            },
+            {
+              "number": 10,
+              "type": "fill",
+              "prompt": "Quotation reference code: ___",
+              "answer": "TR-482",
+              "acceptedAnswers": ["TR-482", "TR482", "tr-482", "tr482"],
+              "explanation": "Daniel concludes: 'Your reference code is TR-482.' (রেফারেন্স কোডটি হলো TR-482।)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "title": "Northgate University Campus Orientation Tour",
+      "context": "You will hear a student union guide welcoming new undergraduates on an orientation tour of Northgate University campus.",
+      "audioFile": "audio/ielts/test_18/part_2.mp3",
+      "transcript": [
+        {
+          "speaker": "Guide",
+          "voice": "gb-female",
+          "text": "Welcome everyone to Northgate University! Before we walk around the main quadrangle, let me share a few essential updates for freshers' week."
+        },
+        {
+          "speaker": "Guide",
+          "voice": "gb-female",
+          "text": "First, your student ID cards are no longer issued at the Registry Annex or the Sports Hall. Because of building renovations, collect them from the Student Union Atrium between ten and four today."
+        },
+        {
+          "speaker": "Guide",
+          "voice": "gb-female",
+          "text": "Second, our free electric campus shuttle runs every fifteen minutes during term time, not every thirty minutes as printed in last year's brochure. You simply tap your student card when boarding."
+        },
+        {
+          "speaker": "Guide",
+          "voice": "gb-female",
+          "text": "Regarding bicycles, please do not lock bikes to railings outside the Science Block. Use the covered racks behind the library, which are monitored by security cameras overnight."
+        },
+        {
+          "speaker": "Guide",
+          "voice": "gb-female",
+          "text": "If you need academic writing help, the Study Skills Centre offers free drop-in coaching every Wednesday afternoon, without needing an advance appointment."
+        },
+        {
+          "speaker": "Guide",
+          "voice": "gb-female",
+          "text": "One final reminder: the welcome concert tonight has moved indoors to the Assembly Theatre because heavy wind is forecast, though tickets remain free."
+        },
+        {
+          "speaker": "Guide",
+          "voice": "gb-female",
+          "text": "Now let's review five key buildings marked on your campus map. The Founders' Library is open twenty-four hours a day and contains soundproof booths for group presentations."
+        },
+        {
+          "speaker": "Guide",
+          "voice": "gb-female",
+          "text": "Next door, the Kelvin Building houses our robotics workshop and 3D-printing lab, while the Ashworth Centre opposite the pond provides confidential counselling and medical appointments."
+        },
+        {
+          "speaker": "Guide",
+          "voice": "gb-female",
+          "text": "Further east, the Pavilion Dining Hall serves affordable vegetarian and halal hot meals until nine each evening, and the Meadow Sports Complex features a heated Olympic swimming pool and climbing wall."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p2-g1",
+          "rangeLabel": "Questions 11–15",
+          "instruction": "Choose the correct letter, A, B or C.",
+          "type": "mcq",
+          "questions": [
+            {
+              "number": 11,
+              "type": "mcq",
+              "prompt": "Where should new students collect their ID cards today?",
+              "options": [
+                "A. The Registry Annex",
+                "B. The Sports Hall",
+                "C. The Student Union Atrium"
+              ],
+              "answer": "C",
+              "acceptedAnswers": ["C"],
+              "explanation": "The guide explains that due to renovations, ID cards are collected from the Student Union Atrium rather than the Registry Annex or Sports Hall. (সংস্কারের কারণে আইডি কার্ড এখন Student Union Atrium থেকে সংগ্রহ করতে হবে।)"
+            },
+            {
+              "number": 12,
+              "type": "mcq",
+              "prompt": "How frequently does the campus electric shuttle operate during term time?",
+              "options": [
+                "A. Every 15 minutes",
+                "B. Every 20 minutes",
+                "C. Every 30 minutes"
+              ],
+              "answer": "A",
+              "acceptedAnswers": ["A"],
+              "explanation": "Thirty minutes was printed in last year's brochure; the shuttle actually runs every fifteen minutes. (গত বছরের ব্রোশিওরে ৩০ মিনিট লেখা থাকলেও শাটলটি প্রতি ১৫ মিনিটে চলে।)"
+            },
+            {
+              "number": 13,
+              "type": "mcq",
+              "prompt": "Why does the guide recommend parking bicycles behind the library?",
+              "options": [
+                "A. Free puncture repair kits are available there.",
+                "B. The covered racks have overnight security camera coverage.",
+                "C. It is closer to the Science Block entrance."
+              ],
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "The guide notes that the covered racks behind the library 'are monitored by security cameras overnight.' (লাইব্রেরির পেছনের ছাউনিযুক্ত র‍্যাকগুলোতে রাতভর সিকিউরিটি ক্যামেরার নজরদারি থাকে।)"
+            },
+            {
+              "number": 14,
+              "type": "mcq",
+              "prompt": "When can students attend drop-in writing coaching without booking ahead?",
+              "options": [
+                "A. Every Monday morning",
+                "B. Every Wednesday afternoon",
+                "C. Every Friday evening"
+              ],
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "The Study Skills Centre offers free drop-in coaching 'every Wednesday afternoon, without needing an advance appointment.' (প্রতি বুধবার বিকেলে অ্যাপয়েন্টমেন্ট ছাড়াই সহায়তা পাওয়া যায়।)"
+            },
+            {
+              "number": 15,
+              "type": "mcq",
+              "prompt": "Why has tonight's welcome concert been relocated to the Assembly Theatre?",
+              "options": [
+                "A. Strong winds are expected.",
+                "B. More tickets were sold than planned.",
+                "C. The outdoor stage lighting broke down."
+              ],
+              "answer": "A",
+              "acceptedAnswers": ["A"],
+              "explanation": "The guide explains the concert moved indoors 'because heavy wind is forecast'. (তীব্র বাতাসের পূর্বাভাস থাকায় কনসার্টটি ভেতরে সরানো হয়েছে।)"
+            }
+          ]
+        },
+        {
+          "id": "p2-g2",
+          "rangeLabel": "Questions 16–20",
+          "instruction": "What main facility is located in each campus building? Choose FIVE answers from the box and write the correct letter, A–G, next to Questions 16–20.",
+          "type": "match",
+          "sharedOptions": [
+            "A. Confidential counselling and medical care",
+            "B. Robotics workshop and 3D-printing lab",
+            "C. Heated Olympic pool and climbing wall",
+            "D. Campus radio broadcasting studio",
+            "E. 24-hour study space with soundproof booths",
+            "F. Vegetarian and halal hot meals until 9 p.m.",
+            "G. Second-hand textbook exchange shop"
+          ],
+          "questions": [
+            {
+              "number": 16,
+              "type": "match",
+              "prompt": "Founders' Library",
+              "answer": "E",
+              "acceptedAnswers": ["E"],
+              "explanation": "The Founders' Library is open 24 hours a day and contains soundproof booths for group presentations. (Founders' Library ২৪ ঘণ্টা খোলা থাকে এবং এতে সাউন্ডপ্রুফ বুথ আছে।)"
+            },
+            {
+              "number": 17,
+              "type": "match",
+              "prompt": "Kelvin Building",
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "The Kelvin Building houses the robotics workshop and 3D-printing lab. (Kelvin Building-এ রোবোটিক্স ওয়ার্কশপ ও থ্রিডি-প্রিন্টিং ল্যাব রয়েছে।)"
+            },
+            {
+              "number": 18,
+              "type": "match",
+              "prompt": "Ashworth Centre",
+              "answer": "A",
+              "acceptedAnswers": ["A"],
+              "explanation": "The Ashworth Centre provides confidential counselling and medical appointments. (Ashworth Centre-এ গোপনীয় কাউন্সেলিং ও চিকিৎসা সেবা দেওয়া হয়।)"
+            },
+            {
+              "number": 19,
+              "type": "match",
+              "prompt": "Pavilion Dining Hall",
+              "answer": "F",
+              "acceptedAnswers": ["F"],
+              "explanation": "The Pavilion Dining Hall serves affordable vegetarian and halal hot meals until nine each evening. (Pavilion Dining Hall-এ রাত ৯টা পর্যন্ত নিরামিষ ও হালাল গরম খাবার পাওয়া যায়।)"
+            },
+            {
+              "number": 20,
+              "type": "match",
+              "prompt": "Meadow Sports Complex",
+              "answer": "C",
+              "acceptedAnswers": ["C"],
+              "explanation": "The Meadow Sports Complex features a heated Olympic swimming pool and climbing wall. (Meadow Sports Complex-এ অলিম্পিক সুইমিং পুল ও ক্লাইম্বিং ওয়াল আছে।)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "title": "Himalayan Glacier Melt Modeling Seminar",
+      "context": "You will hear two environmental science students, Hannah and Liam, discussing their Himalayan glacier melt modeling project with their British tutor, Dr Patel.",
+      "audioFile": "audio/ielts/test_18/part_3.mp3",
+      "transcript": [
+        {
+          "speaker": "Dr Patel",
+          "voice": "gb-male",
+          "text": "Good morning, Hannah and Liam. Let's review your draft modeling report on Himalayan glacier retreat before next Friday's seminar."
+        },
+        {
+          "speaker": "Hannah",
+          "voice": "au-female",
+          "text": "Thanks, Dr Patel. We planned to track twelve glaciers across Nepal and Bhutan, but cloud cover ruined half the optical satellite images, so we narrowed to five Khumbu valleys."
+        },
+        {
+          "speaker": "Liam",
+          "voice": "us-male",
+          "text": "That improved precision. What surprised me most was dark rock debris: a thin dust layer accelerates melting by absorbing heat, whereas thick boulder cover insulates the ice underneath."
+        },
+        {
+          "speaker": "Dr Patel",
+          "voice": "gb-male",
+          "text": "A classic glaciology nuance! How did you validate your runoff predictions?"
+        },
+        {
+          "speaker": "Hannah",
+          "voice": "au-female",
+          "text": "Older government river gauges had seasonal gaps, so we calibrated our model against automated ultrasonic stream sensors installed in 2019."
+        },
+        {
+          "speaker": "Liam",
+          "voice": "us-male",
+          "text": "Our projections show summer runoff rising over the next fifteen years before declining sharply past a tipping point, threatening dry-season irrigation."
+        },
+        {
+          "speaker": "Dr Patel",
+          "voice": "gb-male",
+          "text": "Solid analysis. Before you submit, strengthen your sensitivity appendix by testing two separate monsoon rainfall scenarios rather than assuming constant precipitation."
+        },
+        {
+          "speaker": "Hannah",
+          "voice": "au-female",
+          "text": "Got it. Now let's confirm our five revision tasks for the report sections. For the Satellite Dataset, we should replace cloudy optical scenes with radar elevation maps."
+        },
+        {
+          "speaker": "Liam",
+          "voice": "us-male",
+          "text": "Agreed. In the Debris Layer section, I'll add a cross-sectional diagram comparing thin dust and thick boulders, and for the Runoff Forecast, we'll plot error bars showing model uncertainty."
+        },
+        {
+          "speaker": "Dr Patel",
+          "voice": "gb-male",
+          "text": "Excellent. For Downstream Agriculture, cite recent village canal surveys rather than national averages, and in the Policy Conclusion, recommend early-warning sensors for glacial lake outbursts."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p3-g1",
+          "rangeLabel": "Questions 21–25",
+          "instruction": "Choose the correct letter, A, B or C.",
+          "type": "mcq",
+          "questions": [
+            {
+              "number": 21,
+              "type": "mcq",
+              "prompt": "Why did Hannah and Liam reduce their study from twelve glaciers to five?",
+              "options": [
+                "A. They ran out of funding for fieldwork in Bhutan.",
+                "B. Cloud cover made many optical satellite images unusable.",
+                "C. Dr Patel told them twelve valleys were too many for one term."
+              ],
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "Hannah explains that 'high cloud cover ruined half the optical satellite images', prompting them to focus on five well-documented Khumbu valleys. (ঘন মেঘের কারণে অর্ধেক অপটিক্যাল স্যাটেলাইট ছবি নষ্ট হয়ে যাওয়ায় তারা ৫টি উপত্যকায় সীমাবদ্ধ থাকেন।)"
+            },
+            {
+              "number": 22,
+              "type": "mcq",
+              "prompt": "What finding about rock debris on glaciers surprised Liam most?",
+              "options": [
+                "A. Debris thickness determines whether it speeds up melting or insulates the ice.",
+                "B. Rock debris completely stops melting regardless of air temperature.",
+                "C. Glaciers in the Khumbu region contain no surface dust."
+              ],
+              "answer": "A",
+              "acceptedAnswers": ["A"],
+              "explanation": "Liam notes that 'a thin dust layer accelerates melting by absorbing heat, whereas thick boulder cover insulates the ice underneath.' (পাতলা ধুলো গলন বাড়ায় কিন্তু পুরু পাথরের স্তর বরফকে অন্তরক হিসেবে রক্ষা করে।)"
+            },
+            {
+              "number": 23,
+              "type": "mcq",
+              "prompt": "How did the students calibrate their meltwater runoff model?",
+              "options": [
+                "A. Using historical government river gauges exclusively",
+                "B. Using interviews with local mountain guides",
+                "C. Using automated ultrasonic stream sensors from 2019"
+              ],
+              "answer": "C",
+              "acceptedAnswers": ["C"],
+              "explanation": "Hannah states that because older government gauges had seasonal gaps, they calibrated against 'automated ultrasonic stream sensors installed in 2019.' (২০১৯ সালে বসানো অটোমেটেড আল্ট্রাসনিক সেন্সর দিয়ে মডেলটি ক্যালিব্রেট করা হয়।)"
+            },
+            {
+              "number": 24,
+              "type": "mcq",
+              "prompt": "What long-term runoff trend do their projections predict?",
+              "options": [
+                "A. Runoff will decline immediately next summer.",
+                "B. Runoff will rise for about fifteen years before falling steeply.",
+                "C. Runoff will stay constant for the next century."
+              ],
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "Liam explains that 'peak summer runoff will increase over the next fifteen years before declining sharply once glacier volume shrinks past a tipping point'. (আগামী ১৫ বছর পানির প্রবাহ বাড়বে, তারপর হিমবাহ কমে যাওয়ায় দ্রুত হ্রাস পাবে।)"
+            },
+            {
+              "number": 25,
+              "type": "mcq",
+              "prompt": "What improvement does Dr Patel ask them to make to the sensitivity appendix?",
+              "options": [
+                "A. Test two different monsoon rainfall scenarios.",
+                "B. Remove all precipitation variables from the model.",
+                "C. Extend the simulation period to 200 years."
+              ],
+              "answer": "A",
+              "acceptedAnswers": ["A"],
+              "explanation": "Dr Patel advises them to strengthen the sensitivity appendix 'by testing two separate monsoon rainfall scenarios rather than assuming constant precipitation.' (ড. প্যাটেল দুটি ভিন্ন মৌসুমি বৃষ্টিপাতের পরিস্থিতি পরীক্ষা করতে বলেন।)"
+            }
+          ]
+        },
+        {
+          "id": "p3-g2",
+          "rangeLabel": "Questions 26–30",
+          "instruction": "What revision will the students make to each section of their report? Choose FIVE answers from the box and write the correct letter, A–G, next to Questions 26–30.",
+          "type": "match",
+          "sharedOptions": [
+            "A. Plot error bars showing model uncertainty",
+            "B. Cite recent village canal surveys",
+            "C. Add a cross-sectional diagram of debris thickness",
+            "D. Translate the abstract into Nepali",
+            "E. Replace cloudy optical scenes with radar elevation maps",
+            "F. Recommend early-warning sensors for glacial lake outbursts",
+            "G. Include photographs of historical climbing expeditions"
+          ],
+          "questions": [
+            {
+              "number": 26,
+              "type": "match",
+              "prompt": "Satellite Dataset",
+              "answer": "E",
+              "acceptedAnswers": ["E"],
+              "explanation": "Hannah says for the Satellite Dataset they will 'replace cloudy optical scenes with radar elevation maps.' (Satellite Dataset-এ মেঘাচ্ছন্ন ছবির বদলে রাডার এলিভেশন ম্যাপ ব্যবহার করা হবে।)"
+            },
+            {
+              "number": 27,
+              "type": "match",
+              "prompt": "Debris Layer",
+              "answer": "C",
+              "acceptedAnswers": ["C"],
+              "explanation": "Liam says in the Debris Layer section he will 'add a cross-sectional diagram comparing thin dust and thick boulders'. (Debris Layer অংশে পুরুত্বের তুলনামূলক ডায়াগ্রাম যোগ করা হবে।)"
+            },
+            {
+              "number": 28,
+              "type": "match",
+              "prompt": "Runoff Forecast",
+              "answer": "A",
+              "acceptedAnswers": ["A"],
+              "explanation": "Liam notes that for the Runoff Forecast they will 'plot error bars showing model uncertainty.' (Runoff Forecast অংশে অনিশ্চয়তা দেখাতে এরর বার যোগ করা হবে।)"
+            },
+            {
+              "number": 29,
+              "type": "match",
+              "prompt": "Downstream Agriculture",
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "Dr Patel instructs them to 'cite recent village canal surveys rather than national averages' in Downstream Agriculture. (Downstream Agriculture অংশে সাম্প্রতিক গ্রামের খাল জরিপ উদ্ধৃত করতে হবে।)"
+            },
+            {
+              "number": 30,
+              "type": "match",
+              "prompt": "Policy Conclusion",
+              "answer": "F",
+              "acceptedAnswers": ["F"],
+              "explanation": "Dr Patel advises them to 'recommend early-warning sensors for glacial lake outbursts' in the Policy Conclusion. (Policy Conclusion-এ হিমবাহ হ্রদ বিস্ফোরণের আগাম সতর্কতা সেন্সরের সুপারিশ করতে হবে।)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 4,
+      "title": "Lecture: The History and Maritime Impact of the Magnetic Compass",
+      "context": "You will hear an Australian maritime history professor giving a lecture on the origins and oceanic impact of the magnetic compass.",
+      "audioFile": "audio/ielts/test_18/part_4.mp3",
+      "transcript": [
+        {
+          "speaker": "Professor",
+          "voice": "au-male",
+          "text": "Today we're examining a deceptively simple instrument that reshaped global trade and cartography: the magnetic compass."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "au-male",
+          "text": "Long before sailors took it to sea, Chinese artisans during the Han dynasty carved naturally magnetised ore called lodestone into the shape of a spoon that rotated smoothly on a polished bronze plate."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "au-male",
+          "text": "At that early stage, the device was used primarily for divination and aligning buildings harmoniously, rather than for travel."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "au-male",
+          "text": "By the eleventh century, Song dynasty craftsmen magnetised slender iron needles and floated them in water using reed or cork, creating the earliest wet maritime compass."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "au-male",
+          "text": "This freed navigators from relying solely on clear skies and stars, letting Song vessels sail safely during cloudy monsoon seasons."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "au-male",
+          "text": "Via trade networks, compasses reached the Mediterranean by the late twelfth century, where European mariners balanced the needle on a vertical pin above a wind rose, creating the dry compass."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "au-male",
+          "text": "Because ships could steer in winter fog, Mediterranean trading seasons doubled, sparking detailed coastal charts called portolans."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "au-male",
+          "text": "Navigators soon noticed magnetic north rarely matched true north—an angle called magnetic declination that varied across latitudes."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "au-male",
+          "text": "Later, nineteenth-century iron steamships distorted compass readings until engineers placed compensating iron spheres beside the binnacle."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "au-male",
+          "text": "Even today, despite GPS satellites and gyrocompasses, maritime law still requires ships to carry a calibrated magnetic compass as a reliable backup."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p4-g1",
+          "rangeLabel": "Questions 31–40",
+          "instruction": "Complete the lecture notes below. Write ONE WORD ONLY for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 31,
+              "type": "fill",
+              "prompt": "During the Han dynasty, artisans carved naturally magnetised ore known as ___ into a rotating spoon.",
+              "answer": "lodestone",
+              "acceptedAnswers": ["lodestone", "Lodestone"],
+              "explanation": "The professor states artisans carved 'naturally magnetised ore called lodestone into the shape of a spoon'. (সঠিক শব্দ: lodestone।)"
+            },
+            {
+              "number": 32,
+              "type": "fill",
+              "prompt": "The carved magnetic spoon rotated on a smooth plate made of ___.",
+              "answer": "bronze",
+              "acceptedAnswers": ["bronze", "Bronze"],
+              "explanation": "The spoon 'rotated smoothly on a polished bronze plate.' (সঠিক শব্দ: bronze।)"
+            },
+            {
+              "number": 33,
+              "type": "fill",
+              "prompt": "Initially, the Han device was used mainly for ___ and positioning buildings rather than navigation.",
+              "answer": "divination",
+              "acceptedAnswers": ["divination", "Divination"],
+              "explanation": "The professor explains it 'was used primarily for divination and aligning buildings harmoniously'. (সঠিক শব্দ: divination।)"
+            },
+            {
+              "number": 34,
+              "type": "fill",
+              "prompt": "In the Song dynasty, magnetised iron needles were floated in water using a tiny piece of reed or ___.",
+              "answer": "cork",
+              "acceptedAnswers": ["cork", "Cork"],
+              "explanation": "Craftsmen floated needles 'using a sliver of reed or cork'. (সঠিক শব্দ: cork।)"
+            },
+            {
+              "number": 35,
+              "type": "fill",
+              "prompt": "The wet compass enabled Song trading ships to navigate safely during overcast ___ seasons.",
+              "answer": "monsoon",
+              "acceptedAnswers": ["monsoon", "Monsoon"],
+              "explanation": "It allowed Song merchant vessels 'to sail confidently during cloudy monsoon seasons.' (সঠিক শব্দ: monsoon।)"
+            },
+            {
+              "number": 36,
+              "type": "fill",
+              "prompt": "European sailors created the dry compass by balancing the needle on a vertical ___ above a wind rose.",
+              "answer": "pin",
+              "acceptedAnswers": ["pin", "Pin"],
+              "explanation": "European mariners 'mounted the needle on a vertical pin above a circular wind rose'. (সঠিক শব্দ: pin।)"
+            },
+            {
+              "number": 37,
+              "type": "fill",
+              "prompt": "Longer Mediterranean sailing seasons encouraged the production of accurate coastal maps called ___.",
+              "answer": "portolans",
+              "acceptedAnswers": ["portolans", "Portolans"],
+              "explanation": "This sparked 'the rise of detailed coastal charts known as portolans.' (সঠিক শব্দ: portolans।)"
+            },
+            {
+              "number": 38,
+              "type": "fill",
+              "prompt": "The angular gap between magnetic north and true geographic north is termed magnetic ___.",
+              "answer": "declination",
+              "acceptedAnswers": ["declination", "Declination"],
+              "explanation": "The professor defines this angle as 'magnetic declination'. (সঠিক শব্দ: declination।)"
+            },
+            {
+              "number": 39,
+              "type": "fill",
+              "prompt": "On nineteenth-century iron steamships, engineers added compensating iron ___ next to the binnacle to correct interference.",
+              "answer": "spheres",
+              "acceptedAnswers": ["spheres", "Spheres"],
+              "explanation": "Engineers 'placed compensating iron spheres beside the binnacle housing.' (সঠিক শব্দ: spheres।)"
+            },
+            {
+              "number": 40,
+              "type": "fill",
+              "prompt": "Despite modern GPS and gyrocompasses, maritime regulations still mandate a calibrated magnetic compass as a ___.",
+              "answer": "backup",
+              "acceptedAnswers": ["backup", "Backup"],
+              "explanation": "Maritime law still requires ships 'to carry a calibrated magnetic compass as a reliable backup.' (সঠিক শব্দ: backup।)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

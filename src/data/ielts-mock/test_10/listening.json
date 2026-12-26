@@ -1,0 +1,668 @@
+{
+  "testId": "test-10",
+  "title": "Academic Mock Test 10",
+  "durationMinutes": 32,
+  "parts": [
+    {
+      "part": 1,
+      "title": "University Student Housing Office Inquiry",
+      "context": "You will hear an Australian postgraduate student phoning a university accommodation office to apply for a room.",
+      "audioFile": "audio/ielts/test_10/part_1.mp3",
+      "transcript": [
+        {
+          "speaker": "Officer",
+          "voice": "gb-female",
+          "text": "Good afternoon, Northbridge University Housing Office. How can I help you today?"
+        },
+        {
+          "speaker": "Liam",
+          "voice": "au-male",
+          "text": "Hi there. I'm an incoming postgraduate student from Melbourne, and I'd like to apply for university accommodation for the autumn term."
+        },
+        {
+          "speaker": "Officer",
+          "voice": "gb-female",
+          "text": "Certainly, I can take your details right now. Could I have your full name and student reference number?"
+        },
+        {
+          "speaker": "Liam",
+          "voice": "au-male",
+          "text": "Sure, it's Liam Callaghan — spelled C-A-L-L-A-G-H-A-N. My student reference is NB 4829."
+        },
+        {
+          "speaker": "Officer",
+          "voice": "gb-female",
+          "text": "Thanks, Liam. Which department are you joining, and do you prefer a standard room, an en-suite studio, or a family flat?"
+        },
+        {
+          "speaker": "Liam",
+          "voice": "au-male",
+          "text": "I'm joining Environmental Engineering. I originally considered a studio, but they're quite pricey, so I'll go for a standard room in Oakwood Hall rather than Cedar Court."
+        },
+        {
+          "speaker": "Officer",
+          "voice": "gb-female",
+          "text": "Oakwood Hall is lovely and quiet. Standard room rent was 165 pounds a week last year, though it's now 178 pounds weekly, including heating, water, and high-speed internet."
+        },
+        {
+          "speaker": "Liam",
+          "voice": "au-male",
+          "text": "That sounds reasonable. What's the refundable security deposit, and when does the contract officially start?"
+        },
+        {
+          "speaker": "Officer",
+          "voice": "gb-female",
+          "text": "You must pay a 350-pound deposit online by 15 August to secure the room. Contracts officially start on 12 September, though early check-in is available on 10 September."
+        },
+        {
+          "speaker": "Liam",
+          "voice": "au-male",
+          "text": "I'll arrive on 12 September, so that works well. Also, do you have secure bicycle storage?"
+        },
+        {
+          "speaker": "Officer",
+          "voice": "gb-female",
+          "text": "Yes, Oakwood Hall has a covered bike shed accessed by keycard — just tick the storage option on your portal."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p1-g1",
+          "rangeLabel": "Questions 1–10",
+          "instruction": "Complete the form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 1,
+              "type": "fill",
+              "prompt": "Applicant's surname: Liam ___",
+              "answer": "Callaghan",
+              "acceptedAnswers": ["Callaghan", "callaghan"],
+              "explanation": "Liam spells his surname clearly: C-A-L-L-A-G-H-A-N. (লিয়াম তার পদবি বানান করে বলেন: Callaghan।)"
+            },
+            {
+              "number": 2,
+              "type": "fill",
+              "prompt": "Student reference number: NB ___",
+              "answer": "4829",
+              "acceptedAnswers": ["4829"],
+              "explanation": "Liam gives his student reference as NB 4829. (তার স্টুডেন্ট রেফারেন্স নম্বর NB 4829।)"
+            },
+            {
+              "number": 3,
+              "type": "fill",
+              "prompt": "Academic department: ___ Engineering",
+              "answer": "Environmental",
+              "acceptedAnswers": ["Environmental", "environmental"],
+              "explanation": "Liam says: 'I'm studying Environmental Engineering.' (তিনি এনভায়রনমেন্টাল ইঞ্জিনিয়ারিং বিভাগে পড়বেন।)"
+            },
+            {
+              "number": 4,
+              "type": "fill",
+              "prompt": "Chosen room type: ___ room",
+              "answer": "standard",
+              "acceptedAnswers": ["standard", "Standard"],
+              "explanation": "He considers a studio as a distractor, then chooses a 'standard room'. (স্টুডিওর দাম বেশি হওয়ায় তিনি standard রুম বেছে নেন।)"
+            },
+            {
+              "number": 5,
+              "type": "fill",
+              "prompt": "Preferred residence: ___ Hall",
+              "answer": "Oakwood",
+              "acceptedAnswers": ["Oakwood", "oakwood"],
+              "explanation": "He prefers Oakwood Hall rather than Cedar Court. (সিডার কোর্টের বদলে তিনি Oakwood Hall পছন্দ করেন।)"
+            },
+            {
+              "number": 6,
+              "type": "fill",
+              "prompt": "Current weekly rent: £___",
+              "answer": "178",
+              "acceptedAnswers": ["178", "£178"],
+              "explanation": "£165 was last year's rate; the current weekly rent is £178. (গত বছর £165 ছিল, এ বছর সাপ্তাহিক ভাড়া £178।)"
+            },
+            {
+              "number": 7,
+              "type": "fill",
+              "prompt": "Refundable security deposit: £___",
+              "answer": "350",
+              "acceptedAnswers": ["350", "£350"],
+              "explanation": "The officer states: 'You'll need to pay a 350-pound deposit online.' (সিকিউরিটি ডিপোজিট ৩৫০ পাউন্ড।)"
+            },
+            {
+              "number": 8,
+              "type": "fill",
+              "prompt": "Deposit payment deadline: 15 ___",
+              "answer": "August",
+              "acceptedAnswers": ["August", "august"],
+              "explanation": "The deposit must be paid online by 15 August. (১৫ আগস্টের মধ্যে ডিপোজিট জমা দিতে হবে।)"
+            },
+            {
+              "number": 9,
+              "type": "fill",
+              "prompt": "Official contract start date: ___ September",
+              "answer": "12",
+              "acceptedAnswers": ["12", "12th", "twelve"],
+              "explanation": "Early check-in is 10 September, but contracts officially start on 12 September (and Liam will arrive on 12 September). (চুক্তি আনুষ্ঠানিকভাবে ১২ সেপ্টেম্বর শুরু হবে।)"
+            },
+            {
+              "number": 10,
+              "type": "fill",
+              "prompt": "Bike shed entry method: by ___",
+              "answer": "keycard",
+              "acceptedAnswers": ["keycard", "key card"],
+              "explanation": "The officer notes Oakwood Hall has 'a covered bike shed accessed by keycard'. (বাইক শেডে keycard দিয়ে প্রবেশ করতে হয়।)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "title": "National Science Centre Exhibition Briefing",
+      "context": "You will hear an exhibition coordinator briefing a group of visitors at the National Science Centre.",
+      "audioFile": "audio/ielts/test_10/part_2.mp3",
+      "transcript": [
+        {
+          "speaker": "Coordinator",
+          "voice": "gb-female",
+          "text": "Welcome to the National Science Centre's autumn showcase. Here are a few quick updates before we open."
+        },
+        {
+          "speaker": "Coordinator",
+          "voice": "gb-female",
+          "text": "Construction of this building finished in 1984, though the public galleries officially opened in 1986 after a two-year fit-out, and our West Wing opened in 2019."
+        },
+        {
+          "speaker": "Coordinator",
+          "voice": "gb-female",
+          "text": "One schedule change: the 11 o'clock Robotics Theatre demonstration is cancelled today—not due to a school booking or illness, but because technicians are recalibrating the overhead projection sensors."
+        },
+        {
+          "speaker": "Coordinator",
+          "voice": "gb-female",
+          "text": "Before entering the Deep Ocean Simulator downstairs, please store large backpacks in the free cloakroom, as cabin space is limited. Printed maps aren't necessary since corridors are signposted."
+        },
+        {
+          "speaker": "Coordinator",
+          "voice": "gb-female",
+          "text": "At the Atrium Café, alongside regular sandwiches and espresso, we've launched a plant-based ramen bar this month. When leaving, drop your interactive wristbands into the green chute beside the North Exit—not at the ticket desk."
+        },
+        {
+          "speaker": "Coordinator",
+          "voice": "gb-female",
+          "text": "Now for five permanent galleries you shouldn't miss. In the Energy Hall, the centrepiece is a full-scale wind turbine blade you can walk inside."
+        },
+        {
+          "speaker": "Coordinator",
+          "voice": "gb-female",
+          "text": "Next door, the Bio-Lab displays live bioluminescent algae tanks glowing in the dark. Upstairs, the Space Dome houses a genuine Martian meteorite fragment under magnifying lenses."
+        },
+        {
+          "speaker": "Coordinator",
+          "voice": "gb-female",
+          "text": "Across the bridge, the Sound Studio features an echo-free acoustic chamber where you hear your own heartbeat. Finally, the Materials Gallery showcases an ultra-lightweight aerogel sculpture."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p2-g1",
+          "rangeLabel": "Questions 11–15",
+          "instruction": "Choose the correct letter, A, B or C.",
+          "type": "mcq",
+          "questions": [
+            {
+              "number": 11,
+              "type": "mcq",
+              "prompt": "When did the National Science Centre's public galleries officially open?",
+              "options": [
+                "A. 1984",
+                "B. 1986",
+                "C. 2019"
+              ],
+              "answer": "B",
+              "acceptedAnswers": ["B", "1986"],
+              "explanation": "Construction finished in 1984, and the West Wing was added in 2019, but the public galleries officially opened in 1986. (১৯৮৪ সালে নির্মাণ শেষ হলেও জনসাধারণের জন্য ১৯৮৬ সালে খোলে।)"
+            },
+            {
+              "number": 12,
+              "type": "mcq",
+              "prompt": "Why has the 11 o'clock Robotics Theatre demonstration been cancelled today?",
+              "options": [
+                "A. A large school group booked the hall.",
+                "B. The presenter is absent due to illness.",
+                "C. Technicians are recalibrating projection sensors."
+              ],
+              "answer": "C",
+              "acceptedAnswers": ["C"],
+              "explanation": "The coordinator rules out school bookings and illness, saying technicians are recalibrating the overhead projection sensors. (প্রজেকশন সেন্সর রিক্যালিব্রেট করার কারণে প্রদর্শনী বাতিল হয়েছে।)"
+            },
+            {
+              "number": 13,
+              "type": "mcq",
+              "prompt": "What are visitors advised to do before entering the Deep Ocean Simulator?",
+              "options": [
+                "A. Store large backpacks in the cloakroom.",
+                "B. Pick up a printed corridor map.",
+                "C. Book a separate motion-platform ticket."
+              ],
+              "answer": "A",
+              "acceptedAnswers": ["A"],
+              "explanation": "She asks visitors to leave large backpacks in the free cloakroom because the motion platform has strict cabin space limits. (কেবিনে জায়গা কম থাকায় বড় ব্যাগ ক্লোকরুমে রাখতে বলা হয়েছে।)"
+            },
+            {
+              "number": 14,
+              "type": "mcq",
+              "prompt": "What food option is newly introduced at the Atrium Café this month?",
+              "options": [
+                "A. Artisan sandwiches",
+                "B. Specialty espresso",
+                "C. A plant-based ramen bar"
+              ],
+              "answer": "C",
+              "acceptedAnswers": ["C"],
+              "explanation": "Sandwiches and espresso are regular items; a plant-based ramen bar is new this month. (প্ল্যান্ট-বেসড রামেন বার এ মাসে নতুন চালু হয়েছে।)"
+            },
+            {
+              "number": 15,
+              "type": "mcq",
+              "prompt": "Where should visitors return their interactive wristbands?",
+              "options": [
+                "A. The main ticket desk",
+                "B. The green chute near the North Exit",
+                "C. The cloakroom counter"
+              ],
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "Visitors should drop wristbands into 'the green chute beside the North Exit—not at the ticket desk'. (নর্থ এক্সিটের পাশের সবুজ চুটে রিস্টব্যান্ড জমা দিতে হবে।)"
+            }
+          ]
+        },
+        {
+          "id": "p2-g2",
+          "rangeLabel": "Questions 16–20",
+          "instruction": "What signature exhibit is featured in each gallery? Choose FIVE answers from the box and write the correct letter, A–G, next to Questions 16–20.",
+          "type": "match",
+          "sharedOptions": [
+            "A. An ultra-lightweight aerogel sculpture",
+            "B. A genuine Martian meteorite fragment",
+            "C. A vintage steam locomotive engine",
+            "D. A full-scale wind turbine blade",
+            "E. Live bioluminescent algae tanks",
+            "F. A solar-powered racing catamaran",
+            "G. An echo-free acoustic chamber"
+          ],
+          "questions": [
+            {
+              "number": 16,
+              "type": "match",
+              "prompt": "Energy Hall",
+              "answer": "D",
+              "acceptedAnswers": ["D"],
+              "explanation": "The Energy Hall's centrepiece is a full-scale wind turbine blade. (Energy Hall-এ একটি পূর্ণ আকৃতির উইন্ড টারবাইন ব্লেড আছে।)"
+            },
+            {
+              "number": 17,
+              "type": "match",
+              "prompt": "Bio-Lab",
+              "answer": "E",
+              "acceptedAnswers": ["E"],
+              "explanation": "The Bio-Lab features live bioluminescent algae tanks. (Bio-Lab-এ জীবন্ত বায়োলুমিনেসেন্ট শৈবালের ট্যাংক রয়েছে।)"
+            },
+            {
+              "number": 18,
+              "type": "match",
+              "prompt": "Space Dome",
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "The Space Dome houses a genuine Martian meteorite fragment. (Space Dome-এ মঙ্গল গ্রহের একটি আসল উল্কাপিণ্ডের খণ্ড রয়েছে।)"
+            },
+            {
+              "number": 19,
+              "type": "match",
+              "prompt": "Sound Studio",
+              "answer": "G",
+              "acceptedAnswers": ["G"],
+              "explanation": "The Sound Studio is famous for its echo-free acoustic chamber. (Sound Studio-তে প্রতিধ্বনিহীন অ্যাকুস্টিক চেম্বার রয়েছে।)"
+            },
+            {
+              "number": 20,
+              "type": "match",
+              "prompt": "Materials Gallery",
+              "answer": "A",
+              "acceptedAnswers": ["A"],
+              "explanation": "The Materials Gallery showcases an ultra-lightweight aerogel sculpture. (Materials Gallery-তে অতি-হালকা অ্যারোজেল ভাস্কর্য প্রদর্শিত হয়।)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "title": "Lithium Battery Recycling Seminar Discussion",
+      "context": "You will hear two engineering students, Chloe and Owen, discussing their seminar presentation on lithium-ion battery recycling with their tutor.",
+      "audioFile": "audio/ielts/test_10/part_3.mp3",
+      "transcript": [
+        {
+          "speaker": "Tutor",
+          "voice": "us-male",
+          "text": "Let's review your draft presentation on lithium-ion battery recycling. How did you narrow the topic?"
+        },
+        {
+          "speaker": "Chloe",
+          "voice": "gb-female",
+          "text": "We initially considered smartphones and grid storage too, but there was too much technical variation. So we focused solely on retired electric vehicle packs."
+        },
+        {
+          "speaker": "Owen",
+          "voice": "gb-male",
+          "text": "What surprised me most wasn't chemical recovery costs—it was the manual labour required to disassemble modules safely, since carmakers use different adhesives and bolt layouts."
+        },
+        {
+          "speaker": "Tutor",
+          "voice": "us-male",
+          "text": "Sharp point. Did you compare pyrometallurgical smelting with hydrometallurgical leaching?"
+        },
+        {
+          "speaker": "Chloe",
+          "voice": "gb-female",
+          "text": "Yes. Smelting scales easily but loses lithium in slag. Hydrometallurgy runs at lower temperatures and recovers over 95 per cent of cobalt, nickel, and lithium, though managing the liquid chemical waste is tricky."
+        },
+        {
+          "speaker": "Owen",
+          "voice": "gb-male",
+          "text": "Direct recycling preserves cathode crystals and saves energy, yet it struggles when mixed battery chemistries enter the same sorting line."
+        },
+        {
+          "speaker": "Tutor",
+          "voice": "us-male",
+          "text": "Before Friday, cut two dense data tables from your methodology and add a clear flowchart comparing those three recovery pathways."
+        },
+        {
+          "speaker": "Chloe",
+          "voice": "gb-female",
+          "text": "Will do. Let's confirm the main challenge for each stage. At Collection, it's the fire risk during transport of damaged cells."
+        },
+        {
+          "speaker": "Owen",
+          "voice": "gb-male",
+          "text": "For Diagnostics, slow testing of remaining cell capacity. For Disassembly, the lack of standardised pack designs across manufacturers."
+        },
+        {
+          "speaker": "Chloe",
+          "voice": "gb-female",
+          "text": "For Shredding, toxic dust and electrolyte vapour emissions. And for Refining, removing trace impurities to achieve battery-grade purity."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p3-g1",
+          "rangeLabel": "Questions 21–25",
+          "instruction": "Choose the correct letter, A, B or C.",
+          "type": "mcq",
+          "questions": [
+            {
+              "number": 21,
+              "type": "mcq",
+              "prompt": "Why did Chloe and Owen choose to focus their presentation on electric vehicle batteries?",
+              "options": [
+                "A. Smartphone batteries are already recycled at 95 per cent.",
+                "B. Covering multiple battery types involved too much technical variation.",
+                "C. Grid storage batteries do not contain valuable lithium."
+              ],
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "Chloe explains there was 'far too much technical variation' across smartphones and grid storage, so they narrowed it to retired EV packs. (সব ধরনের ব্যাটারি একসাথে নিলে কারিগরি ভিন্নতা অনেক বেশি হয়ে যেত।)"
+            },
+            {
+              "number": 22,
+              "type": "mcq",
+              "prompt": "What surprised Owen most during their literature review?",
+              "options": [
+                "A. The high price of chemical leaching acids.",
+                "B. The amount of manual labour needed to dismantle battery packs safely.",
+                "C. The short driving lifespan of modern electric vehicles."
+              ],
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "Owen says what surprised him most was 'the manual labour required to disassemble battery modules safely' due to different adhesives and bolt layouts. (ব্যাটারি নিরাপদে খুলতে প্রয়োজনীয় কায়িক শ্রম তাকে সবচেয়ে বেশি অবাক করেছে।)"
+            },
+            {
+              "number": 23,
+              "type": "mcq",
+              "prompt": "What drawback of hydrometallurgical recycling does Chloe mention?",
+              "options": [
+                "A. It fails to recover cobalt and nickel.",
+                "B. It requires higher furnace temperatures than smelting.",
+                "C. Dealing with the resulting liquid chemical waste is difficult."
+              ],
+              "answer": "C",
+              "acceptedAnswers": ["C"],
+              "explanation": "Chloe notes hydrometallurgy recovers over 95% of metals at lower temperatures, 'though managing the liquid chemical waste is tricky'. (তরল রাসায়নিক বর্জ্য ব্যবস্থাপনা কঠিন হওয়াই এর মূল সীমাবদ্ধতা।)"
+            },
+            {
+              "number": 24,
+              "type": "mcq",
+              "prompt": "Why is direct recycling currently difficult to apply on a large scale?",
+              "options": [
+                "A. It performs poorly when different battery chemistries are mixed together.",
+                "B. It destroys the cathode crystal structure during heating.",
+                "C. It consumes more energy than pyrometallurgical smelting."
+              ],
+              "answer": "A",
+              "acceptedAnswers": ["A"],
+              "explanation": "Owen explains direct recycling 'currently struggles when mixed battery chemistries enter the same sorting line'. (ভিন্ন ভিন্ন ব্যাটারি কেমিস্ট্রি মিশে গেলে ডাইরেক্ট রিসাইক্লিং কাজ করতে সমস্যায় পড়ে।)"
+            },
+            {
+              "number": 25,
+              "type": "mcq",
+              "prompt": "What change does the tutor recommend before Friday's seminar?",
+              "options": [
+                "A. Expanding the section on smartphone battery collection.",
+                "B. Replacing two dense tables with a flowchart of recovery pathways.",
+                "C. Removing the discussion of direct recycling altogether."
+              ],
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "The tutor suggests 'cutting two dense data tables from your methodology section and adding a clear flowchart comparing those three recovery pathways'. (দুটি জটিল টেবিল বাদ দিয়ে একটি স্পষ্ট ফ্লোচার্ট যোগ করার পরামর্শ দেওয়া হয়েছে।)"
+            }
+          ]
+        },
+        {
+          "id": "p3-g2",
+          "rangeLabel": "Questions 26–30",
+          "instruction": "Which main challenge do the students link to each stage of the battery recycling chain? Choose FIVE answers from the box and write the correct letter, A–G, next to Questions 26–30.",
+          "type": "match",
+          "sharedOptions": [
+            "A. Lack of standardised pack designs",
+            "B. High electricity tariffs in rural plants",
+            "C. Removing trace metal impurities",
+            "D. Fire risk during transport of damaged cells",
+            "E. Slow testing of remaining cell capacity",
+            "F. Shortage of international shipping containers",
+            "G. Toxic dust and electrolyte vapour emissions"
+          ],
+          "questions": [
+            {
+              "number": 26,
+              "type": "match",
+              "prompt": "Collection",
+              "answer": "D",
+              "acceptedAnswers": ["D"],
+              "explanation": "Chloe links Collection to 'the fire risk during transport of damaged cells'. (Collection ধাপের মূল ঝুঁকি হলো ক্ষতিগ্রস্ত সেলের পরিবহনকালে অগ্নিকাণ্ডের আশঙ্কা।)"
+            },
+            {
+              "number": 27,
+              "type": "match",
+              "prompt": "Diagnostics",
+              "answer": "E",
+              "acceptedAnswers": ["E"],
+              "explanation": "Owen states that for Diagnostics, the bottleneck is 'slow testing of remaining cell capacity'. (Diagnostics ধাপে অবশিষ্ট সক্ষমতা পরীক্ষার ধীরগতি মূল সমস্যা।)"
+            },
+            {
+              "number": 28,
+              "type": "match",
+              "prompt": "Disassembly",
+              "answer": "A",
+              "acceptedAnswers": ["A"],
+              "explanation": "Owen links Disassembly to 'the lack of standardised pack designs across manufacturers'. (Disassembly-তে অভিন্ন প্যাক ডিজাইনের অভাব বড় বাধা।)"
+            },
+            {
+              "number": 29,
+              "type": "match",
+              "prompt": "Shredding",
+              "answer": "G",
+              "acceptedAnswers": ["G"],
+              "explanation": "Chloe highlights 'toxic dust and electrolyte vapour emissions' for Shredding. (Shredding ধাপে বিষাক্ত ধুলা ও ইলেকট্রোলাইট বাষ্প নির্গত হয়।)"
+            },
+            {
+              "number": 30,
+              "type": "match",
+              "prompt": "Refining",
+              "answer": "C",
+              "acceptedAnswers": ["C"],
+              "explanation": "Chloe says the big hurdle for Refining is 'removing trace impurities' to achieve battery-grade purity. (Refining ধাপে সূক্ষ্ম অশুদ্ধি দূর করাই বড় চ্যালেঞ্জ।)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 4,
+      "title": "Lecture: Ancient Water Clocks and Early Precision Measurement",
+      "context": "You will hear part of a history of science lecture on ancient water clocks, known as clepsydrae.",
+      "audioFile": "audio/ielts/test_10/part_4.mp3",
+      "transcript": [
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "Today we're examining the ancient water clock, or clepsydra. Unlike sundials, which failed on cloudy days or after dusk, water clocks measured time continuously indoors and at night."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "The oldest surviving example, found at Egypt's Temple of Karnak around 1417 BCE, was carved from pale alabaster with a tiny base hole so priests could time nocturnal rituals."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "In classical Athens, clay water clocks timed speeches in law courts. Whenever written witness evidence was read aloud, an attendant plugged the spout with wax to pause the flow."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "Early outflow clocks had a physical flaw: as water dropped, decreasing pressure slowed the drip, ruining accuracy. Around 270 BCE, Ctesibius solved this using an inflow clock with a constant-level reservoir."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "Inside Ctesibius's cylinder, a buoyant cork float rose steadily to lift a vertical pointer. He even linked the float to toothed gears that rang bells and turned astronomical dials."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "In 1088, Chinese polymath Su Song built a twelve-metre clock tower in Kaifeng driven by a scoop-wheel and a mechanical escapement—a pivoted lever releasing the wheel at fixed intervals."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "A century later, Al-Jazari built monumental designs like the Elephant Clock, combining multicultural motifs with automated figures."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "In Europe, weight-driven clocks replaced water clocks after the thirteenth century because winter freezing and evaporation distorted precision. Yet clepsydra float valves still inspire modern steam governors and household cisterns."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p4-g1",
+          "rangeLabel": "Questions 31–40",
+          "instruction": "Complete the lecture notes below. Write ONE WORD ONLY for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 31,
+              "type": "fill",
+              "prompt": "Unlike sundials, water clocks worked reliably at night and on ___ days.",
+              "answer": "cloudy",
+              "acceptedAnswers": ["cloudy", "Cloudy"],
+              "explanation": "The professor notes sundials were 'useless on cloudy days or after dusk'. (মেঘলা দিনেও জলঘড়ি সঠিকভাবে সময় মাপতে পারত।)"
+            },
+            {
+              "number": 32,
+              "type": "fill",
+              "prompt": "The oldest known water clock from Egypt's Temple of Karnak was carved out of ___.",
+              "answer": "alabaster",
+              "acceptedAnswers": ["alabaster", "Alabaster"],
+              "explanation": "The Karnak vessel was 'carved from pale alabaster'. (কর্ণাক মন্দিরের জলঘড়িটি অ্যালাবাস্টার পাথরে খোদাই করা ছিল।)"
+            },
+            {
+              "number": 33,
+              "type": "fill",
+              "prompt": "Egyptian priests relied on the vessel to schedule nighttime ___.",
+              "answer": "rituals",
+              "acceptedAnswers": ["rituals", "Rituals"],
+              "explanation": "Priests used it to 'determine the exact hours for nocturnal rituals'. (রাতের ধর্মীয় আচার-অনুষ্ঠানের সময় নির্ধারণে এটি ব্যবহৃত হতো।)"
+            },
+            {
+              "number": 34,
+              "type": "fill",
+              "prompt": "In Athenian law courts, attendants paused the water clock by blocking the spout with ___.",
+              "answer": "wax",
+              "acceptedAnswers": ["wax", "Wax"],
+              "explanation": "An attendant 'plugged the spout with wax to pause the timer'. (সাক্ষ্য পড়ার সময় মোম দিয়ে ছিদ্র বন্ধ করে ঘড়ি থামানো হতো।)"
+            },
+            {
+              "number": 35,
+              "type": "fill",
+              "prompt": "Simple outflow clocks lost accuracy because falling water levels reduced ___.",
+              "answer": "pressure",
+              "acceptedAnswers": ["pressure", "Pressure"],
+              "explanation": "As the water level dropped, 'decreasing pressure caused the flow to slow down'. (পানির স্তর কমলে চাপ কমে যেত, ফলে প্রবাহ ধীর হয়ে যেত।)"
+            },
+            {
+              "number": 36,
+              "type": "fill",
+              "prompt": "In Ctesibius's design, a rising cork ___ moved a vertical pointer up a scale.",
+              "answer": "float",
+              "acceptedAnswers": ["float", "Float"],
+              "explanation": "A 'buoyant cork float rose steadily with the incoming water, lifting a slender vertical pointer'. (কর্কের ফ্লোট পানির সাথে উপরে উঠে নির্দেশকটি নাড়াত।)"
+            },
+            {
+              "number": 37,
+              "type": "fill",
+              "prompt": "Ctesibius also linked the mechanism to toothed ___ to operate bells and astronomical dials.",
+              "answer": "gears",
+              "acceptedAnswers": ["gears", "Gears"],
+              "explanation": "He 'connected the float to toothed gears that rang bells and turned astronomical dials'. (খাঁজকাটা গিয়ারের মাধ্যমে ঘণ্টা ও জ্যোতির্বিজ্ঞানের ডায়াল চলত।)"
+            },
+            {
+              "number": 38,
+              "type": "fill",
+              "prompt": "Su Song's 1088 clock tower in Kaifeng used a pivoted lever called a mechanical ___.",
+              "answer": "escapement",
+              "acceptedAnswers": ["escapement", "Escapement"],
+              "explanation": "The scoop-wheel was 'regulated by a mechanical escapement—a pivoted lever'. (সু সংয়ের ঘড়িটি মেকানিক্যাল এসকেপমেন্ট দ্বারা নিয়ন্ত্রিত ছিল।)"
+            },
+            {
+              "number": 39,
+              "type": "fill",
+              "prompt": "In northern Europe, winter freezing and ___ reduced the long-term precision of water clocks.",
+              "answer": "evaporation",
+              "acceptedAnswers": ["evaporation", "Evaporation"],
+              "explanation": "Water froze in harsh winters and 'evaporation distorted long-term accuracy'. (বরফ জমা ও বাষ্পীভবনের কারণে দীর্ঘমেয়াদি নির্ভুলতা নষ্ট হতো।)"
+            },
+            {
+              "number": 40,
+              "type": "fill",
+              "prompt": "Float valves from ancient water clocks inspired modern devices like steam governors and domestic ___.",
+              "answer": "cisterns",
+              "acceptedAnswers": ["cisterns", "Cisterns"],
+              "explanation": "They inspired 'modern engineering controls, from steam governors to household cisterns'. (আধুনিক বাষ্প গভর্নর ও ঘরোয়া সিস্টার্ন এই ফ্লোট ভালভ থেকে অনুপ্রাণিত।)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

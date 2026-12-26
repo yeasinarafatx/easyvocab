@@ -1,0 +1,678 @@
+{
+  "testId": "test-12",
+  "title": "Academic Mock Test 12",
+  "durationMinutes": 32,
+  "parts": [
+    {
+      "part": 1,
+      "title": "Aquatic Centre Adult Swimming Lesson Booking",
+      "context": "You will hear an Australian woman phoning a community aquatic centre to book adult swimming lessons.",
+      "audioFile": "audio/ielts/test_12/part_1.mp3",
+      "transcript": [
+        {
+          "speaker": "Receptionist",
+          "voice": "gb-male",
+          "text": "Good morning, Riverside Aquatic Centre. Mark speaking. How can I help you today?"
+        },
+        {
+          "speaker": "Hannah",
+          "voice": "au-female",
+          "text": "Hi Mark. I'd like to sign up for your adult swimming lessons starting next month."
+        },
+        {
+          "speaker": "Receptionist",
+          "voice": "gb-male",
+          "text": "Certainly. Could I take your full name and postcode first so I can open a booking profile?"
+        },
+        {
+          "speaker": "Hannah",
+          "voice": "au-female",
+          "text": "Sure, it's Hannah Gallagher — spelled G-A-L-L-A-G-H-E-R. My postcode is BR7 4KT."
+        },
+        {
+          "speaker": "Receptionist",
+          "voice": "gb-male",
+          "text": "Lovely, thank you. And which ability group suits you best: complete beginner, improver, or fitness lane?"
+        },
+        {
+          "speaker": "Hannah",
+          "voice": "au-female",
+          "text": "I can already swim two lengths without stopping, so I'm past complete beginner. I'd like the improver class to fix my breathing technique."
+        },
+        {
+          "speaker": "Receptionist",
+          "voice": "gb-male",
+          "text": "Great choice. We have a Tuesday morning slot at 7:30 and a Thursday evening class at 6:45. Which suits your schedule?"
+        },
+        {
+          "speaker": "Hannah",
+          "voice": "au-female",
+          "text": "Tuesdays clash with my shift at the hospital, so Thursday at 6:45 is much better. How long is the term and what's the fee?"
+        },
+        {
+          "speaker": "Receptionist",
+          "voice": "gb-male",
+          "text": "It's an eight-week course starting on 14 May. Non-members pay 112 pounds, though since you live in the borough, the resident rate is 96 pounds, including locker use."
+        },
+        {
+          "speaker": "Hannah",
+          "voice": "au-female",
+          "text": "96 pounds sounds fair. Do I need to bring any equipment besides goggles and a swimsuit?"
+        },
+        {
+          "speaker": "Receptionist",
+          "voice": "gb-male",
+          "text": "We provide kickboards and floats, but please wear a silicone cap and report to Pool Two ten minutes early for a quick briefing."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p1-g1",
+          "rangeLabel": "Questions 1–10",
+          "instruction": "Complete the booking form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 1,
+              "type": "fill",
+              "prompt": "Applicant's surname: Hannah ___",
+              "answer": "Gallagher",
+              "acceptedAnswers": ["Gallagher", "gallagher"],
+              "explanation": "Hannah spells her surname clearly: G-A-L-L-A-G-H-E-R. (হ্যানা তার পদবি বানান করে বলেন: Gallagher।)"
+            },
+            {
+              "number": 2,
+              "type": "fill",
+              "prompt": "Postcode: BR7 ___",
+              "answer": "4KT",
+              "acceptedAnswers": ["4KT", "4kt"],
+              "explanation": "Hannah gives her postcode as BR7 4KT. (তার পোস্টকোড BR7 4KT।)"
+            },
+            {
+              "number": 3,
+              "type": "fill",
+              "prompt": "Selected ability level: ___ class",
+              "answer": "improver",
+              "acceptedAnswers": ["improver", "Improver"],
+              "explanation": "She is past complete beginner and selects the 'improver' class. (তিনি improver ক্লাস বেছে নেন।)"
+            },
+            {
+              "number": 4,
+              "type": "fill",
+              "prompt": "Main skill to work on: ___ technique",
+              "answer": "breathing",
+              "acceptedAnswers": ["breathing", "Breathing"],
+              "explanation": "Hannah says she wants 'to fix my breathing technique'. (তিনি শ্বাস-প্রশ্বাসের কৌশল ঠিক করতে চান।)"
+            },
+            {
+              "number": 5,
+              "type": "fill",
+              "prompt": "Chosen session day: ___ evening",
+              "answer": "Thursday",
+              "acceptedAnswers": ["Thursday", "thursday"],
+              "explanation": "Tuesdays clash with her hospital shift, so she picks Thursday evening. (মঙ্গলবার কাজ থাকায় তিনি Thursday বেছে নেন।)"
+            },
+            {
+              "number": 6,
+              "type": "fill",
+              "prompt": "Lesson start time: ___ p.m.",
+              "answer": "6:45",
+              "acceptedAnswers": ["6:45", "6.45"],
+              "explanation": "The Thursday evening class starts at 6:45. (বৃহস্পতিবার সন্ধ্যার ক্লাস ৬:৪৫-এ শুরু হয়।)"
+            },
+            {
+              "number": 7,
+              "type": "fill",
+              "prompt": "Course start date: ___ May",
+              "answer": "14",
+              "acceptedAnswers": ["14", "14th", "fourteen"],
+              "explanation": "Mark says it is an eight-week course starting on 14 May. (কোর্সটি ১৪ মে শুরু হবে।)"
+            },
+            {
+              "number": 8,
+              "type": "fill",
+              "prompt": "Course fee for local residents: £___",
+              "answer": "96",
+              "acceptedAnswers": ["96", "£96"],
+              "explanation": "112 pounds is the non-member distractor; the resident rate is 96 pounds. (স্থানীয় বাসিন্দাদের জন্য ফি ৯৬ পাউন্ড।)"
+            },
+            {
+              "number": 9,
+              "type": "fill",
+              "prompt": "Required personal item to wear: a silicone ___",
+              "answer": "cap",
+              "acceptedAnswers": ["cap", "Cap"],
+              "explanation": "Mark asks her to 'wear a silicone cap' in addition to goggles and a swimsuit. (সিলিকন ক্যাপ পরতে বলা হয়েছে।)"
+            },
+            {
+              "number": 10,
+              "type": "fill",
+              "prompt": "Meeting location before first lesson: Pool ___",
+              "answer": "Two",
+              "acceptedAnswers": ["Two", "2", "two"],
+              "explanation": "Mark instructs her to 'report to Pool Two ten minutes early'. (প্রথম ক্লাসের আগে Pool Two-তে উপস্থিত হতে হবে।)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "title": "Glasshouse Botanic Conservatory Audio Guide",
+      "context": "You will hear a curator giving an audio-guide introduction to visitors at the Glasshouse Botanic Conservatory.",
+      "audioFile": "audio/ielts/test_12/part_2.mp3",
+      "transcript": [
+        {
+          "speaker": "Curator",
+          "voice": "gb-female",
+          "text": "Welcome to the Glasshouse Botanic Conservatory. Originally erected in 1892, our cast-iron dome was fully restored in 2016 after a brief closure in 2014."
+        },
+        {
+          "speaker": "Curator",
+          "voice": "gb-female",
+          "text": "Before you explore, please note that the Cloud Forest walkway is closed until two o'clock today—not for pruning, as advertised last week, but because engineers are replacing overhead misting nozzles."
+        },
+        {
+          "speaker": "Curator",
+          "voice": "gb-female",
+          "text": "Inside the tropical zones, humidity exceeds eighty per cent. Photography is welcome, though we ask visitors not to use tripods on the narrow boardwalks so wheelchairs can pass safely."
+        },
+        {
+          "speaker": "Curator",
+          "voice": "gb-female",
+          "text": "If you feel peckish, our Terrace Tea Room serves botanical pastries, and this week only we are offering free samples of freshly brewed hibiscus iced tea."
+        },
+        {
+          "speaker": "Curator",
+          "voice": "gb-female",
+          "text": "When leaving, please return your audio headset to the wooden basket beside the South Arch—don't hand it in at the gift shop counter."
+        },
+        {
+          "speaker": "Curator",
+          "voice": "gb-female",
+          "text": "Now, let's preview five highlight zones. First, the Arid Pavilion houses a century-old giant saguaro cactus shipped from Arizona."
+        },
+        {
+          "speaker": "Curator",
+          "voice": "gb-female",
+          "text": "Moving east, the Alpine Rockery displays miniature mountain gentians grown on chilled granite slabs."
+        },
+        {
+          "speaker": "Curator",
+          "voice": "gb-female",
+          "text": "Next, the Orchid Vault features rare vanilla-scented tropical orchids suspended on cork bark, while the Aquatic Basin showcases giant Amazonian water lilies strong enough to support a small child."
+        },
+        {
+          "speaker": "Curator",
+          "voice": "gb-female",
+          "text": "Finally, the Medicinal Herb Cloister exhibits historic apothecary plants used in medieval herbal remedies."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p2-g1",
+          "rangeLabel": "Questions 11–15",
+          "instruction": "Choose the correct letter, A, B or C.",
+          "type": "mcq",
+          "questions": [
+            {
+              "number": 11,
+              "type": "mcq",
+              "prompt": "In what year was the conservatory's cast-iron dome fully restored?",
+              "options": [
+                "A. 1892",
+                "B. 2014",
+                "C. 2016"
+              ],
+              "answer": "C",
+              "acceptedAnswers": ["C", "2016"],
+              "explanation": "It was built in 1892 and briefly closed in 2014, then fully restored in 2016. (১৮৯২ সালে নির্মিত এবং ২০১৬ সালে সম্পূর্ণ সংস্কার করা হয়।)"
+            },
+            {
+              "number": 12,
+              "type": "mcq",
+              "prompt": "Why is the Cloud Forest walkway closed until two o'clock today?",
+              "options": [
+                "A. Staff are pruning overhanging branches.",
+                "B. Engineers are replacing misting nozzles.",
+                "C. A school tour has reserved the upper deck."
+              ],
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "The curator clarifies it is closed 'not for pruning... but because engineers are replacing overhead misting nozzles.' (মিস্টিং নজল বদলানোর কারণে ওয়াকওয়ে বন্ধ আছে।)"
+            },
+            {
+              "number": 13,
+              "type": "mcq",
+              "prompt": "Why are visitors asked not to use tripods inside the tropical zones?",
+              "options": [
+                "A. High humidity can damage metal camera stands.",
+                "B. Narrow boardwalks must remain clear for wheelchairs.",
+                "C. Flash photography disturbs nocturnal birds."
+              ],
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "She requests no tripods on the narrow boardwalks 'so wheelchairs can pass safely.' (হুইলচেয়ার নিরাপদে চলাচলের জন্য ট্রাইপড নিষেধ করা হয়েছে।)"
+            },
+            {
+              "number": 14,
+              "type": "mcq",
+              "prompt": "What special offer is available at the Terrace Tea Room this week only?",
+              "options": [
+                "A. Discounted botanical pastries",
+                "B. Complimentary hibiscus iced tea samples",
+                "C. A free guided herb-tasting session"
+              ],
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "This week only, the Terrace Tea Room is offering 'free samples of freshly brewed hibiscus iced tea'. (শুধু এই সপ্তাহে বিনামূল্যে হিবিস্কাস আইসড টি-র স্যাম্পল দেওয়া হচ্ছে।)"
+            },
+            {
+              "number": 15,
+              "type": "mcq",
+              "prompt": "Where should visitors return their audio headsets when leaving?",
+              "options": [
+                "A. The gift shop counter",
+                "B. The main entrance ticket booth",
+                "C. The wooden basket beside the South Arch"
+              ],
+              "answer": "C",
+              "acceptedAnswers": ["C"],
+              "explanation": "Visitors should return headsets 'to the wooden basket beside the South Arch—don't hand it in at the gift shop counter.' (সাউথ আর্চের পাশের কাঠের ঝুড়িতে হেডসেট ফেরত দিতে হবে।)"
+            }
+          ]
+        },
+        {
+          "id": "p2-g2",
+          "rangeLabel": "Questions 16–20",
+          "instruction": "What botanical highlight is featured in each zone? Choose FIVE answers from the box and write the correct letter, A–G, next to Questions 16–20.",
+          "type": "match",
+          "sharedOptions": [
+            "A. Rare vanilla-scented orchids on cork bark",
+            "B. Carnivorous pitcher plants from Borneo",
+            "C. A century-old giant saguaro cactus",
+            "D. Historic apothecary plants for medieval remedies",
+            "E. Miniature mountain gentians on chilled granite",
+            "F. Giant Amazonian water lilies",
+            "G. Bonsai cedar trees from northern Japan"
+          ],
+          "questions": [
+            {
+              "number": 16,
+              "type": "match",
+              "prompt": "Arid Pavilion",
+              "answer": "C",
+              "acceptedAnswers": ["C"],
+              "explanation": "The Arid Pavilion houses 'a century-old giant saguaro cactus shipped from Arizona.' (Arid Pavilion-এ শতবর্ষী সাগুয়ারো ক্যাকটাস আছে।)"
+            },
+            {
+              "number": 17,
+              "type": "match",
+              "prompt": "Alpine Rockery",
+              "answer": "E",
+              "acceptedAnswers": ["E"],
+              "explanation": "The Alpine Rockery displays 'miniature mountain gentians grown on chilled granite slabs.' (Alpine Rockery-তে ক্ষুদ্র পাহাড়ি জেনশিয়ান ফুল রয়েছে।)"
+            },
+            {
+              "number": 18,
+              "type": "match",
+              "prompt": "Orchid Vault",
+              "answer": "A",
+              "acceptedAnswers": ["A"],
+              "explanation": "The Orchid Vault features 'rare vanilla-scented tropical orchids suspended on cork bark.' (Orchid Vault-এ ভ্যানিলা সুগন্ধিযুক্ত অর্কিড আছে।)"
+            },
+            {
+              "number": 19,
+              "type": "match",
+              "prompt": "Aquatic Basin",
+              "answer": "F",
+              "acceptedAnswers": ["F"],
+              "explanation": "The Aquatic Basin showcases 'giant Amazonian water lilies'. (Aquatic Basin-এ বিশাল আমাজনিয়ান শাপলা রয়েছে।)"
+            },
+            {
+              "number": 20,
+              "type": "match",
+              "prompt": "Medicinal Herb Cloister",
+              "answer": "D",
+              "acceptedAnswers": ["D"],
+              "explanation": "The Medicinal Herb Cloister exhibits 'historic apothecary plants used in medieval herbal remedies.' (Medicinal Herb Cloister-এ মধ্যযুগীয় ভেষজ উদ্ভিদ আছে।)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "title": "Low-Carbon Green Cement Lab Research",
+      "context": "You will hear two civil engineering students, Chloe and Ben, discussing their low-carbon green cement laboratory project with their tutor, Dr Patel.",
+      "audioFile": "audio/ielts/test_12/part_3.mp3",
+      "transcript": [
+        {
+          "speaker": "Dr Patel",
+          "voice": "gb-male",
+          "text": "Come in, Chloe and Ben. How are your compressive strength trials on the low-carbon cement blends progressing?"
+        },
+        {
+          "speaker": "Chloe",
+          "voice": "gb-female",
+          "text": "Better than expected, Dr Patel. Replacing forty per cent of Portland clinker with calcined clay cut embodied carbon by roughly a third, though our first batch cracked during curing."
+        },
+        {
+          "speaker": "Ben",
+          "voice": "au-male",
+          "text": "At first we blamed the oven temperature, but after checking the logs we realised our water-to-binder ratio was too low, which caused rapid shrinkage."
+        },
+        {
+          "speaker": "Dr Patel",
+          "voice": "gb-male",
+          "text": "Good detective work. What about your literature review on industrial adoption? What's the biggest barrier for construction contractors?"
+        },
+        {
+          "speaker": "Chloe",
+          "voice": "gb-female",
+          "text": "Surprisingly, it isn't raw material cost anymore. Contractors worry most about outdated building codes that still mandate traditional Portland cement percentages for structural columns."
+        },
+        {
+          "speaker": "Ben",
+          "voice": "au-male",
+          "text": "For our next phase, should we test saltwater corrosion or freeze-thaw durability? We only have lab access for three more weeks."
+        },
+        {
+          "speaker": "Dr Patel",
+          "voice": "gb-male",
+          "text": "Stick to freeze-thaw cycles—saltwater chambers take two months to yield reliable curves, so you'd run out of time before your submission deadline."
+        },
+        {
+          "speaker": "Chloe",
+          "voice": "gb-female",
+          "text": "That makes sense. Now let's confirm our five concrete mix samples for the final appendix. Sample Alpha uses volcanic ash, which gives the slowest early setting time."
+        },
+        {
+          "speaker": "Ben",
+          "voice": "au-male",
+          "text": "Sample Beta incorporates blast-furnace slag and achieved our highest 28-day strength, while Sample Gamma uses ground limestone and had the lowest mixing cost."
+        },
+        {
+          "speaker": "Chloe",
+          "voice": "gb-female",
+          "text": "Sample Delta contains recycled glass powder, showing the best resistance to chemical acids, and Sample Epsilon blends rice-husk ash, producing the lightest dry density."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p3-g1",
+          "rangeLabel": "Questions 21–25",
+          "instruction": "Choose the correct letter, A, B or C.",
+          "type": "mcq",
+          "questions": [
+            {
+              "number": 21,
+              "type": "mcq",
+              "prompt": "How much did replacing 40% of Portland clinker with calcined clay reduce embodied carbon?",
+              "options": [
+                "A. By roughly one third",
+                "B. By exactly one half",
+                "C. By nearly two thirds"
+              ],
+              "answer": "A",
+              "acceptedAnswers": ["A"],
+              "explanation": "Chloe reports that replacing 40% of clinker 'cut embodied carbon by roughly a third.' (এটি প্রায় এক-তৃতীয়াংশ কার্বন কমিয়েছে।)"
+            },
+            {
+              "number": 22,
+              "type": "mcq",
+              "prompt": "What caused the students' first cement batch to crack during curing?",
+              "options": [
+                "A. An overly high curing oven temperature",
+                "B. An insufficient water-to-binder ratio",
+                "C. Contaminated calcined clay powder"
+              ],
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "Ben says they initially blamed oven temperature, but discovered 'our water-to-binder ratio was too low, which caused rapid shrinkage.' (পানির অনুপাত কম থাকায় সিমেন্টে ফাটল ধরেছিল।)"
+            },
+            {
+              "number": 23,
+              "type": "mcq",
+              "prompt": "According to Chloe, what is currently the main obstacle preventing contractors from adopting green cement?",
+              "options": [
+                "A. High raw material prices",
+                "B. Outdated building codes requiring traditional cement",
+                "C. A shortage of trained laboratory technicians"
+              ],
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "Chloe explains raw material cost is no longer the main issue; contractors worry most about 'outdated building codes that still mandate traditional Portland cement percentages'. (পুরোনো বিল্ডিং কোডই এখন মূল বাধা।)"
+            },
+            {
+              "number": 24,
+              "type": "mcq",
+              "prompt": "Why does Dr Patel advise the students to test freeze-thaw durability rather than saltwater corrosion?",
+              "options": [
+                "A. The saltwater chamber is currently under repair.",
+                "B. Saltwater testing requires more time than they have left.",
+                "C. Freeze-thaw testing is cheaper for the university department."
+              ],
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "They only have three weeks left, and Dr Patel notes 'saltwater chambers take two months to yield reliable curves'. (লবণাক্ত পানির পরীক্ষায় দুই মাস লাগে, কিন্তু তাদের হাতে মাত্র তিন সপ্তাহ সময় আছে।)"
+            },
+            {
+              "number": 25,
+              "type": "mcq",
+              "prompt": "How many more weeks of laboratory access do Chloe and Ben have?",
+              "options": [
+                "A. Two weeks",
+                "B. Three weeks",
+                "C. Four weeks"
+              ],
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "Ben says: 'We only have lab access for three more weeks.' (তাদের ল্যাব ব্যবহারের সময় আর মাত্র তিন সপ্তাহ।)"
+            }
+          ]
+        },
+        {
+          "id": "p3-g2",
+          "rangeLabel": "Questions 26–30",
+          "instruction": "What distinctive property did each concrete mix sample demonstrate? Choose FIVE answers from the box and write the correct letter, A–G, next to Questions 26–30.",
+          "type": "match",
+          "sharedOptions": [
+            "A. Lowest overall mixing cost",
+            "B. Best resistance to chemical acids",
+            "C. Fastest curing under cold rain",
+            "D. Lightest dry density",
+            "E. Slowest early setting time",
+            "F. Highest 28-day compressive strength",
+            "G. Highest thermal conductivity"
+          ],
+          "questions": [
+            {
+              "number": 26,
+              "type": "match",
+              "prompt": "Sample Alpha (volcanic ash)",
+              "answer": "E",
+              "acceptedAnswers": ["E"],
+              "explanation": "Chloe says Sample Alpha 'gives the slowest early setting time.' (Sample Alpha-র প্রাথমিক সেটিং সময় সবচেয়ে ধীর।)"
+            },
+            {
+              "number": 27,
+              "type": "match",
+              "prompt": "Sample Beta (blast-furnace slag)",
+              "answer": "F",
+              "acceptedAnswers": ["F"],
+              "explanation": "Ben notes Sample Beta 'achieved our highest 28-day strength.' (Sample Beta ২৮ দিনের সর্বোচ্চ শক্তি অর্জন করেছে।)"
+            },
+            {
+              "number": 28,
+              "type": "match",
+              "prompt": "Sample Gamma (ground limestone)",
+              "answer": "A",
+              "acceptedAnswers": ["A"],
+              "explanation": "Ben states Sample Gamma 'had the lowest mixing cost.' (Sample Gamma-র মিশ্রণ খরচ সবচেয়ে কম।)"
+            },
+            {
+              "number": 29,
+              "type": "match",
+              "prompt": "Sample Delta (recycled glass powder)",
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "Chloe reports Sample Delta showed 'the best resistance to chemical acids.' (Sample Delta অ্যাসিড প্রতিরোধে সেরা।)"
+            },
+            {
+              "number": 30,
+              "type": "match",
+              "prompt": "Sample Epsilon (rice-husk ash)",
+              "answer": "D",
+              "acceptedAnswers": ["D"],
+              "explanation": "Chloe says Sample Epsilon produced 'the lightest dry density.' (Sample Epsilon-এর শুষ্ক ঘনত্ব সবচেয়ে হালকা।)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 4,
+      "title": "Lecture: The Geology and Ecosystem of Limestone Caves",
+      "context": "You will hear an Australian geology professor giving a lecture on how limestone caves form and the specialised ecosystems they support.",
+      "audioFile": "audio/ielts/test_12/part_4.mp3",
+      "transcript": [
+        {
+          "speaker": "Professor",
+          "voice": "au-male",
+          "text": "Good morning, everyone. Today we examine karst landscapes and the remarkable underground worlds carved inside limestone bedrock over millions of years."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "au-male",
+          "text": "Limestone itself is a sedimentary rock composed largely of calcite, formed from the compressed shells of ancient marine organisms."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "au-male",
+          "text": "Cave excavation begins when rainwater absorbs carbon dioxide from the atmosphere and soil, creating a weak carbonic acid."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "au-male",
+          "text": "As this mildly acidic water seeps downward through tiny vertical fractures, it slowly dissolves the surrounding rock, widening narrow cracks into subterranean rivers and vaulted caverns."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "au-male",
+          "text": "Once the water table drops and a chamber fills with air, dripping mineral-rich water deposits icicle-shaped stalactites hanging from the ceiling and stalagmites rising from the floor."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "au-male",
+          "text": "Because sunlight cannot penetrate deep cave chambers, photosynthesis is impossible. Instead, many underground food webs rely on nutrients washed in by floods or deposited by roosting bats."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "au-male",
+          "text": "Permanent cave dwellers, known as troglobites, evolve extraordinary adaptations: many cavefish and blind salamanders lose their eyes and skin pigment to conserve scarce energy."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "au-male",
+          "text": "To compensate for total darkness, these creatures develop elongated antennae and sensitive lateral organs that detect faint water vibrations."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "au-male",
+          "text": "Finally, cave conservation is urgent because limestone formations are fragile: human skin oils halt mineral growth, and surface agricultural runoff rapidly pollutes underground aquifers."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p4-g1",
+          "rangeLabel": "Questions 31–40",
+          "instruction": "Complete the lecture notes below. Write ONE WORD ONLY for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 31,
+              "type": "fill",
+              "prompt": "Limestone is a sedimentary rock mainly made of the mineral ___.",
+              "answer": "calcite",
+              "acceptedAnswers": ["calcite", "Calcite"],
+              "explanation": "The professor states limestone is 'composed largely of calcite'. (সঠিক শব্দ: calcite।)"
+            },
+            {
+              "number": 32,
+              "type": "fill",
+              "prompt": "It originated from the compressed ___ of ancient sea creatures.",
+              "answer": "shells",
+              "acceptedAnswers": ["shells", "Shells"],
+              "explanation": "Limestone formed 'from the compressed shells of ancient marine organisms.' (সঠিক শব্দ: shells।)"
+            },
+            {
+              "number": 33,
+              "type": "fill",
+              "prompt": "Rainwater mixes with carbon dioxide from the air and soil to form a weak carbonic ___.",
+              "answer": "acid",
+              "acceptedAnswers": ["acid", "Acid"],
+              "explanation": "Rainwater absorbs carbon dioxide, 'creating a weak carbonic acid.' (সঠিক শব্দ: acid।)"
+            },
+            {
+              "number": 34,
+              "type": "fill",
+              "prompt": "Acidic water trickles downward through small vertical ___ and dissolves the bedrock.",
+              "answer": "fractures",
+              "acceptedAnswers": ["fractures", "Fractures"],
+              "explanation": "The water 'seeps downward through tiny vertical fractures'. (সঠিক শব্দ: fractures।)"
+            },
+            {
+              "number": 35,
+              "type": "fill",
+              "prompt": "Mineral drips create icicle-like ___ hanging down from cave ceilings.",
+              "answer": "stalactites",
+              "acceptedAnswers": ["stalactites", "Stalactites"],
+              "explanation": "Dripping water deposits 'icicle-shaped stalactites hanging from the ceiling'. (সঠিক শব্দ: stalactites।)"
+            },
+            {
+              "number": 36,
+              "type": "fill",
+              "prompt": "Without sunlight, deep cave ecosystems depend on floodwater nutrients or droppings from roosting ___.",
+              "answer": "bats",
+              "acceptedAnswers": ["bats", "Bats"],
+              "explanation": "Underground food webs rely on nutrients 'washed in by floods or deposited by roosting bats.' (সঠিক শব্দ: bats।)"
+            },
+            {
+              "number": 37,
+              "type": "fill",
+              "prompt": "Species that live permanently inside caves are scientifically called ___.",
+              "answer": "troglobites",
+              "acceptedAnswers": ["troglobites", "Troglobites"],
+              "explanation": "The professor notes: 'Permanent cave dwellers, known as troglobites'. (সঠিক শব্দ: troglobites।)"
+            },
+            {
+              "number": 38,
+              "type": "fill",
+              "prompt": "Many cavefish save energy by losing both their eyes and their skin ___.",
+              "answer": "pigment",
+              "acceptedAnswers": ["pigment", "Pigment"],
+              "explanation": "Cavefish and blind salamanders 'lose their eyes and skin pigment to conserve scarce energy.' (সঠিক শব্দ: pigment।)"
+            },
+            {
+              "number": 39,
+              "type": "fill",
+              "prompt": "To navigate in darkness, cave animals sense faint water ___ using specialised organs.",
+              "answer": "vibrations",
+              "acceptedAnswers": ["vibrations", "Vibrations"],
+              "explanation": "They develop sensitive lateral organs 'that detect faint water vibrations.' (সঠিক শব্দ: vibrations।)"
+            },
+            {
+              "number": 40,
+              "type": "fill",
+              "prompt": "Agricultural runoff from the surface can quickly contaminate underground ___.",
+              "answer": "aquifers",
+              "acceptedAnswers": ["aquifers", "Aquifers"],
+              "explanation": "The professor warns that 'surface agricultural runoff rapidly pollutes underground aquifers.' (সঠিক শব্দ: aquifers।)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

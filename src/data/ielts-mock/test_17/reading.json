@@ -1,0 +1,506 @@
+{
+  "testId": "test-17",
+  "title": "Academic Mock Test 17",
+  "durationMinutes": 60,
+  "passages": [
+    {
+      "part": 1,
+      "title": "Self-Healing Asphalt: Extending the Lifespan of Highways",
+      "subtitle": "You should spend about 20 minutes on Questions 1–13, which are based on Reading Passage 1 below.",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Every year, municipal and national transport agencies spend billions of dollars patching potholes and resurfacing motorways damaged by heavy traffic and seasonal weather extremes. Conventional asphalt consists of crushed stone aggregate bound together by bitumen, a sticky petroleum residue refined from crude oil. Over time, repeated wheel loads, ultraviolet sunlight, and freeze-thaw cycles cause the bitumen binder to oxidise and grow brittle. Microscopic fissures soon form across the road surface; once rainwater seeps into these fractures and expands as ice during winter nights, minor surface wear escalates rapidly into hazardous structural failure that shortens pavement lifespans and endangers motorists."
+        },
+        {
+          "label": "B",
+          "text": "In the Netherlands, where porous asphalt is widely laid to drain storm water and dampen tyre noise, road engineers face an especially acute maintenance challenge. While porous pavements improve driver visibility in heavy rain, their open air voids expose more bitumen to oxygen, shortening typical service life to roughly ten years. Searching for a durable solution, materials scientist Erik Schlangen at Delft University of Technology pioneered an ingenious approach: blending tiny fibres of steel wool directly into the asphalt mixture before paving."
+        },
+        {
+          "label": "C",
+          "text": "On its own, steel wool does not stop micro-cracks from appearing. Instead, it turns the road surface into an electrically conductive composite that can be healed on demand. Every few years, before tiny cracks widen into potholes, a specialised maintenance vehicle drives slowly over the lane carrying an electromagnetic induction coil. The coil generates a localised alternating magnetic field that heats the embedded steel fibres to around 85 degrees Celsius without scorching the surrounding stones. Softened by the warmth, the adjacent bitumen melts, flows smoothly into the hairline cracks, and seals them completely as the pavement cools."
+        },
+        {
+          "label": "D",
+          "text": "Full-scale field trials on Dutch motorway sections paved with induction-healing asphalt have produced encouraging results. Twelve test stretches monitored by highway authorities over several winters showed markedly fewer surface raveling defects than adjacent control lanes made with standard bitumen. Engineers estimate that scheduling just one or two brief induction treatments over a highway's lifetime could double its usable lifespan, drastically reducing disruptive lane closures, traffic congestion, and the substantial carbon emissions associated with quarrying fresh stone, transporting heavy aggregates, and manufacturing hot-mix asphalt at high temperatures."
+        },
+        {
+          "label": "E",
+          "text": "A parallel branch of research aims to make pavements repair themselves autonomously without requiring any induction truck or lane closure. Scientists in the United Kingdom and Spain have developed microscopic calcium alginate capsules filled with recycled sunflower oil or other rejuvenating liquids. Mixed directly into the asphalt during construction, these capsules remain intact under normal paving temperatures. When a micro-crack propagates through the binder and slices open a nearby capsule, the released oil softens the hardened bitumen, restoring its flexibility and gluing the fracture shut within days."
+        },
+        {
+          "label": "F",
+          "text": "Despite these promising breakthroughs, widespread commercial adoption still faces practical and financial hurdles. Adding steel wool or oil-filled capsules increases initial paving costs by roughly fifteen to twenty-five percent, a premium that cash-strapped local councils often hesitate to pay even when long-term lifecycle savings are substantial. Furthermore, capsule-based systems can only heal a given crack once, since ruptured capsules cannot refill themselves after releasing their oil. Researchers are now exploring hybrid pavements that combine micro-capsules for early autonomous repair with conductive fibres for periodic induction heating, potentially ushering in a new generation of resilient, low-maintenance highways built to last for decades."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p1-g1",
+          "rangeLabel": "Questions 1–6",
+          "instruction": "Do the following statements agree with the information given in Reading Passage 1? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+          "type": "tfng",
+          "questions": [
+            {
+              "number": 1,
+              "type": "tfng",
+              "prompt": "Exposure to sunlight and temperature cycles gradually makes standard bitumen less flexible.",
+              "answer": "TRUE",
+              "explanation": "Paragraph A states that repeated wheel loads, ultraviolet sunlight, and freeze-thaw cycles cause the bitumen binder to 'oxidise and grow brittle.' (প্যারাগ্রাফ A অনুযায়ী, সূর্যালোক ও তাপমাত্রার পরিবর্তনে বিটুমিন ভঙ্গুর হয়ে পড়ে।)"
+            },
+            {
+              "number": 2,
+              "type": "tfng",
+              "prompt": "Porous asphalt lasts longer than dense conventional asphalt because it drains rainwater quickly.",
+              "answer": "FALSE",
+              "explanation": "Paragraph B explains that porous pavements expose more bitumen to oxygen through open air voids, 'shortening typical service life to roughly ten years.' (পোরাস অ্যাসফল্ট বেশি দিন টেকে না; বরং বাতাসের সংস্পর্শে এর আয়ু কমে প্রায় ১০ বছর হয়ে যায়।)"
+            },
+            {
+              "number": 3,
+              "type": "tfng",
+              "prompt": "Erik Schlangen originally tested copper wiring before choosing steel wool for his asphalt mixture.",
+              "answer": "NOT GIVEN",
+              "explanation": "Paragraph B mentions that Erik Schlangen blended tiny fibres of steel wool into asphalt, but makes no mention of him testing copper wiring first. (তামার তার পরীক্ষা করার কোনো তথ্য প্যাসেজে নেই।)"
+            },
+            {
+              "number": 4,
+              "type": "tfng",
+              "prompt": "Electromagnetic induction heating melts the crushed stone aggregate as well as the bitumen.",
+              "answer": "FALSE",
+              "explanation": "Paragraph C states that the coil heats the steel fibres 'without scorching the surrounding stones', melting only the adjacent bitumen so it flows into cracks. (ইন্ডাকশন তাপ শুধু বিটুমিন গলায়, আশপাশের পাথর পোড়ায় বা গলায় না।)"
+            },
+            {
+              "number": 5,
+              "type": "tfng",
+              "prompt": "Field trials in the Netherlands showed fewer surface defects on induction-healing lanes than on standard control lanes.",
+              "answer": "TRUE",
+              "explanation": "Paragraph D reports that twelve test stretches 'showed markedly fewer surface raveling defects than adjacent control lanes made with standard bitumen.' (নেদারল্যান্ডসের পরীক্ষায় সাধারণ রাস্তার তুলনায় কম ত্রুটি দেখা গেছে।)"
+            },
+            {
+              "number": 6,
+              "type": "tfng",
+              "prompt": "European Union transport regulations currently require all new motorways to use self-healing asphalt.",
+              "answer": "NOT GIVEN",
+              "explanation": "Paragraph F discusses cost hurdles and research into hybrid pavements, but says nothing about European Union regulations mandating self-healing asphalt. (ইউরোপীয় ইউনিয়নের বাধ্যতামূলক নিয়মের কথা প্যাসেজে নেই।)"
+            }
+          ]
+        },
+        {
+          "id": "p1-g2",
+          "rangeLabel": "Questions 7–13",
+          "instruction": "Complete the notes below. Choose ONE WORD ONLY from the passage for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 7,
+              "type": "fill",
+              "prompt": "Standard asphalt binds crushed stone aggregate using a sticky petroleum substance called ___.",
+              "answer": "bitumen",
+              "explanation": "Paragraph A: 'crushed stone aggregate bound together by bitumen, a sticky petroleum residue.' (সঠিক শব্দ: bitumen।)"
+            },
+            {
+              "number": 8,
+              "type": "fill",
+              "prompt": "Porous roads in the Netherlands help drain rainwater and reduce ___ from vehicle tyres.",
+              "answer": "noise",
+              "explanation": "Paragraph B: 'porous asphalt is widely laid to drain storm water and dampen tyre noise'. (সঠিক শব্দ: noise।)"
+            },
+            {
+              "number": 9,
+              "type": "fill",
+              "prompt": "A maintenance truck passes an electromagnetic induction ___ over the road to warm embedded steel fibres.",
+              "answer": "coil",
+              "explanation": "Paragraph C: 'a specialised maintenance vehicle drives slowly over the lane carrying an electromagnetic induction coil.' (সঠিক শব্দ: coil।)"
+            },
+            {
+              "number": 10,
+              "type": "fill",
+              "prompt": "Doubling highway durability cuts traffic ___ and lowers carbon emissions from roadworks.",
+              "answer": "congestion",
+              "explanation": "Paragraph D: 'drastically reducing lane closures, traffic congestion, and the carbon emissions'. (সঠিক শব্দ: congestion।)"
+            },
+            {
+              "number": 11,
+              "type": "fill",
+              "prompt": "Autonomous repair systems embed tiny capsules containing recycled ___ oil into the pavement.",
+              "answer": "sunflower",
+              "explanation": "Paragraph E: 'microscopic calcium alginate capsules filled with recycled sunflower oil or other rejuvenating liquids.' (সঠিক শব্দ: sunflower।)"
+            },
+            {
+              "number": 12,
+              "type": "fill",
+              "prompt": "When a fracture cuts open a capsule, the liquid restores the binder's ___ and seals the crack.",
+              "answer": "flexibility",
+              "explanation": "Paragraph E: 'the released oil softens the hardened bitumen, restoring its flexibility and gluing the fracture shut within days.' (সঠিক শব্দ: flexibility।)"
+            },
+            {
+              "number": 13,
+              "type": "fill",
+              "prompt": "Engineers are investigating ___ pavements that combine oil capsules with conductive fibres.",
+              "answer": "hybrid",
+              "explanation": "Paragraph F: 'Researchers are now exploring hybrid pavements that combine micro-capsules for early autonomous repair with conductive fibres'. (সঠিক শব্দ: hybrid।)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "title": "Viking Sunstones and Polarised Light Navigation",
+      "subtitle": "You should spend about 20 minutes on Questions 14–26, which are based on Reading Passage 2 below.",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Between the ninth and eleventh centuries, Norse seafarers regularly crossed thousands of kilometres of open North Atlantic ocean between Norway, Iceland, Greenland, and eastern North America. They accomplished these voyages long before the magnetic compass reached northern Europe, and under high-latitude skies notorious for persistent fog, low cloud cover, and long twilight hours when neither the sun nor the North Star is visible. How Viking captains maintained steady east-west headings across featureless seas remained one of maritime history's enduring mysteries until scholars re-examined a cryptic phrase in medieval Icelandic sagas: the sólarsteinn, or sunstone."
+        },
+        {
+          "label": "B",
+          "text": "According to the Saga of Saint Olaf, King Olaf once asked a seafarer named Sigurd to point out the sun's position beneath a thick blanket of snow clouds. After Sigurd made his estimate, the king held up a glowing sunstone to the sky and verified the exact spot from which the light radiated. For decades, historians dismissed the episode as literary embellishment or religious symbolism. In 1967, however, Danish archaeologist Thorkild Ramskou proposed a scientific explanation: the legendary sunstone could have been a natural crystal capable of detecting polarised skylight even when the solar disc itself was hidden behind dense overcast."
+        },
+        {
+          "label": "C",
+          "text": "Sunlight travelling directly from the sun is unpolarised, vibrating randomly in all planes perpendicular to its path. Yet when solar rays strike air molecules in Earth's upper atmosphere, they scatter and become partially polarised in concentric rings centred on the sun. Although the human eye cannot normally perceive this atmospheric polarisation pattern, certain birefringent minerals—most notably transparent calcite, widely known as Iceland spar—split incoming polarised light into two distinct rays. When an observer rotates a calcite crystal beneath an overcast sky, the two transmitted images brighten and dim alternately; at the exact angle where both spots match in brightness, the crystal's axis aligns perpendicular to the hidden sun's bearing."
+        },
+        {
+          "label": "D",
+          "text": "Critics initially pointed out that no calcite sunstone had ever been unearthed at a Viking archaeological site. That scepticism weakened considerably in 2013, when researchers analysed a cloudy, rhombohedral calcite crystal recovered from the wreck of an Elizabethan warship that sank near Alderney in the English Channel in 1592. Situated right beside the ship's brass dividers and navigational tools, the crystal retained its optical polarising properties despite four centuries submerged in abrasive sea sand. Although the wreck post-dated the Viking Age by five hundred years, it proved that European mariners genuinely carried Iceland spar aboard vessels as a backup navigational instrument."
+        },
+        {
+          "label": "E",
+          "text": "To test whether sky-polarisation navigation was accurate enough for trans-Atlantic crossings, Hungarian biophysicist Gábor Horváth and his team conducted extensive computer simulations of 3,600 virtual voyages between Bergen in Norway and southern Greenland. Using real-world meteorological cloud data and experimentally measured human reading errors with calcite, tourmaline, and cordierite crystals, the researchers found that navigators taking readings every three hours achieved success rates exceeding ninety-two percent. Remarkably, the simulations indicated that accuracy peaked under partially cloudy skies and around spring equinoxes, closely matching the seasonal sailing windows documented in Norse annals."
+        },
+        {
+          "label": "F",
+          "text": "Even with these compelling optical experiments, maritime archaeologists caution against viewing the sunstone as a standalone miracle device. On open water, Norse captains relied primarily on a rich mental toolkit of environmental cues: wave swell patterns, migrating seabirds, whale feeding zones, water temperature shifts, and wooden bearing dials used when the sun broke through. Calcite crystals likely served as an ingenious complementary check during prolonged overcast spells, enabling Viking crews to calibrate their wooden sun-compasses and sustain remarkably straight latitudinal courses across the unforgiving North Atlantic."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p2-g1",
+          "rangeLabel": "Questions 14–18",
+          "instruction": "Reading Passage 2 has six paragraphs, A–F. Which paragraph contains the following information? Choose the correct letter, A–F, for each question.",
+          "type": "match",
+          "sharedOptions": ["A", "B", "C", "D", "E", "F"],
+          "questions": [
+            {
+              "number": 14,
+              "type": "match",
+              "prompt": "Physical evidence from a sunken sixteenth-century vessel confirming that sailors carried calcite alongside measuring instruments.",
+              "answer": "D",
+              "explanation": "Paragraph D describes the calcite crystal recovered from a 1592 Elizabethan warship wreck near Alderney, found beside brass dividers and navigational tools. (প্যারাগ্রাফ D-তে ১৫৯২ সালের জাহাজডুবি থেকে নেভিগেশন যন্ত্রের পাশে ক্যালসাইট স্ফটিক পাওয়ার প্রমাণ রয়েছে।)"
+            },
+            {
+              "number": 15,
+              "type": "match",
+              "prompt": "An explanation of the optical mechanism by which a rotated crystal reveals the direction of an obscured sun.",
+              "answer": "C",
+              "explanation": "Paragraph C explains atmospheric light polarisation and how rotating Iceland spar splits light into two rays that match in brightness when aligned perpendicular to the hidden sun. (প্যারাগ্রাফ C-তে স্ফটিক ঘুরিয়ে সূর্যের দিক নির্ণয়ের আলোকবিজ্ঞানের ব্যাখ্যা আছে।)"
+            },
+            {
+              "number": 16,
+              "type": "match",
+              "prompt": "A reminder that Viking seafarers combined crystals with natural observations such as wildlife and ocean swells.",
+              "answer": "F",
+              "explanation": "Paragraph F notes that Norse captains relied on wave swell patterns, migrating seabirds, whale feeding zones, water temperature shifts, and wooden bearing dials alongside crystals. (প্যারাগ্রাফ F-তে ঢেউ, পাখি ও তিমির মতো প্রাকৃতিক সংকেতের ব্যবহার উল্লেখ আছে।)"
+            },
+            {
+              "number": 17,
+              "type": "match",
+              "prompt": "Results of large-scale digital voyage modelling evaluating the reliability of crystal-based navigation.",
+              "answer": "E",
+              "explanation": "Paragraph E details Gábor Horváth's computer simulations of 3,600 virtual voyages between Bergen and Greenland, showing success rates over 92%. (প্যারাগ্রাফ E-তে ৩,৬০০ ভার্চুয়াল সমুদ্রযাত্রার কম্পিউটার সিমুলেশনের ফলাফল দেওয়া হয়েছে।)"
+            },
+            {
+              "number": 18,
+              "type": "match",
+              "prompt": "A medieval narrative describing a royal test of someone's ability to locate the sun through snow clouds.",
+              "answer": "B",
+              "explanation": "Paragraph B recounts the Saga of Saint Olaf, where King Olaf asked Sigurd to point out the sun beneath snow clouds and verified it with a sunstone. (প্যারাগ্রাফ B-তে রাজা ওলাফ ও সিগুর্দের গল্পটি বর্ণিত আছে।)"
+            }
+          ]
+        },
+        {
+          "id": "p2-g2",
+          "rangeLabel": "Questions 19–22",
+          "instruction": "Choose the correct letter, A, B, C or D.",
+          "type": "mcq",
+          "questions": [
+            {
+              "number": 19,
+              "type": "mcq",
+              "prompt": "Why did historians long doubt the account of the sunstone in the Saga of Saint Olaf?",
+              "options": [
+                "A. They believed Iceland had no natural crystal deposits.",
+                "B. They assumed the story was symbolic fiction rather than literal fact.",
+                "C. They thought Viking ships only sailed within sight of coastlines.",
+                "D. They knew King Olaf had never travelled across the Atlantic."
+              ],
+              "answer": "B. They assumed the story was symbolic fiction rather than literal fact.",
+              "explanation": "Paragraph B states that for decades, historians 'dismissed the episode as literary embellishment or religious symbolism.' (ঐতিহাসিকেরা গল্পটিকে সাহিত্যিক কল্পনা বা ধর্মীয় প্রতীক হিসেবে উড়িয়ে দিয়েছিলেন।)"
+            },
+            {
+              "number": 20,
+              "type": "mcq",
+              "prompt": "What happens when an observer rotates a piece of Iceland spar until its two transmitted images appear equally bright?",
+              "options": [
+                "A. The crystal absorbs all ultraviolet light from the clouds.",
+                "B. The observer can directly see the outline of the North Star.",
+                "C. The crystal's axis aligns at right angles to the hidden sun's direction.",
+                "D. The stone begins to glow with its own internal heat."
+              ],
+              "answer": "C. The crystal's axis aligns at right angles to the hidden sun's direction.",
+              "explanation": "Paragraph C explains that at the exact angle where both spots match in brightness, 'the crystal's axis aligns perpendicular to the hidden sun's bearing.' (দুটি আলোর বিন্দু সমান উজ্জ্বল হলে স্ফটিকের অক্ষ লুকানো সূর্যের দিকের সাথে লম্বভাবে অবস্থান করে।)"
+            },
+            {
+              "number": 21,
+              "type": "mcq",
+              "prompt": "Why was the 2013 study of the Alderney shipwreck crystal significant despite coming from 1592?",
+              "options": [
+                "A. It contained a Viking runic inscription on its outer surface.",
+                "B. It demonstrated that European sailors actually used calcite as a backup sea tool.",
+                "C. It proved magnetic compasses stopped working in the English Channel.",
+                "D. It showed calcite crystals dissolve quickly in saltwater."
+              ],
+              "answer": "B. It demonstrated that European sailors actually used calcite as a backup sea tool.",
+              "explanation": "Paragraph D states that although the wreck post-dated the Viking Age by 500 years, 'it proved that European mariners genuinely carried Iceland spar aboard vessels as a backup navigational instrument.' (এটি প্রমাণ করে যে ইউরোপীয় নাবিকেরা সত্যিই বিকল্প নেভিগেশন যন্ত্র হিসেবে আইসল্যান্ড স্পার বহন করতেন।)"
+            },
+            {
+              "number": 22,
+              "type": "mcq",
+              "prompt": "What did Gábor Horváth's simulations reveal about taking sunstone readings every three hours?",
+              "options": [
+                "A. Navigators could only succeed when sailing from Greenland back to Norway.",
+                "B. Tourmaline crystals completely failed under partially cloudy skies.",
+                "C. Voyages achieved over a ninety-two percent arrival success rate.",
+                "D. Readings were most accurate during midwinter storms."
+              ],
+              "answer": "C. Voyages achieved over a ninety-two percent arrival success rate.",
+              "explanation": "Paragraph E reports that navigators taking readings every three hours 'achieved success rates exceeding ninety-two percent.' (প্রতি তিন ঘণ্টায় মাপ নিলে ৯২ শতাংশের বেশি যাত্রা সফল হতো।)"
+            }
+          ]
+        },
+        {
+          "id": "p2-g3",
+          "rangeLabel": "Questions 23–26",
+          "instruction": "Complete the summary below. Choose ONE WORD AND/OR A NUMBER from the passage for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 23,
+              "type": "fill",
+              "prompt": "In ___ , Danish archaeologist Thorkild Ramskou suggested that the saga's sunstone was a polarising crystal.",
+              "answer": "1967",
+              "acceptedAnswers": ["1967"],
+              "explanation": "Paragraph B: 'In 1967, however, Danish archaeologist Thorkild Ramskou proposed a scientific explanation'. (সঠিক উত্তর: 1967।)"
+            },
+            {
+              "number": 24,
+              "type": "fill",
+              "prompt": "When sunlight hits air ___ in the upper atmosphere, it scatters into concentric polarised rings.",
+              "answer": "molecules",
+              "explanation": "Paragraph C: 'when solar rays strike air molecules in Earth's upper atmosphere, they scatter and become partially polarised'. (সঠিক শব্দ: molecules।)"
+            },
+            {
+              "number": 25,
+              "type": "fill",
+              "prompt": "The calcite crystal from the Alderney wreck was discovered next to brass ___ and other navigation equipment.",
+              "answer": "dividers",
+              "explanation": "Paragraph D: 'Situated right beside the ship's brass dividers and navigational tools'. (সঠিক শব্দ: dividers।)"
+            },
+            {
+              "number": 26,
+              "type": "fill",
+              "prompt": "During overcast weather, sunstones likely helped captains calibrate wooden bearing ___ for east-west sailing.",
+              "answer": "dials",
+              "explanation": "Paragraph F: 'wooden bearing dials used when the sun broke through.' (সঠিক শব্দ: dials।)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "title": "The Economics of Remote Work and Urban Commercial Districts",
+      "subtitle": "You should spend about 20 minutes on Questions 27–40, which are based on Reading Passage 3 below.",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "For more than a century, the economic vitality of major cities rested on a predictable daily rhythm: millions of commuters poured into central business districts each morning, filled glass-clad office towers, patronised nearby lunch counters, dry cleaners, and bookshops, and retreated to residential suburbs at dusk. The sudden, pandemic-triggered experiment in remote work fractured that long-standing urban geography almost overnight. Even after public health restrictions vanished completely, hybrid schedules—typically two or three days in the office and the remainder working from home—hardened into a permanent fixture of white-collar employment across North America, Europe, and parts of East Asia."
+        },
+        {
+          "label": "B",
+          "text": "Economists who study spatial labour markets refer to the resulting redistribution of spending as the 'doughnut effect'. Using anonymised mobile-phone mobility data and credit-card transaction records, researchers at Stanford University demonstrated that while foot traffic and retail revenue fell sharply in dense metropolitan cores, consumer spending surged in suburban neighbourhoods and mid-sized satellite towns. Coffee shops, gyms, and independent bakeries located near residential streets enjoyed unprecedented weekday demand, whereas downtown sandwich chains and transit-hub kiosks struggled to recover their pre-2020 turnover."
+        },
+        {
+          "label": "C",
+          "text": "The financial consequences extend well beyond small hospitality businesses to the core foundations of municipal budgets. In many Western cities, commercial office real estate accounts for twenty to forty percent of local property tax revenue. Because corporate leases typically run for five to ten years, the full fiscal shock of shrinking office footprints arrives with a delayed fuse rather than an immediate collapse. As long-term leases steadily expire, firms routinely renew for thirty percent less floor space, depressing building valuations, eroding municipal bond ratings, and threatening city governments with a painful 'urban doom loop' in which falling tax receipts force cuts to public transit and street safety, further deterring commuters and residents."
+        },
+        {
+          "label": "D",
+          "text": "Yet predicting the death of the city centre overlooks how resilient urban economies have adapted to technological shocks throughout history. Just as nineteenth-century manufacturing districts evolved into financial hubs and abandoned docklands transformed into cultural quarters, planners argue that mono-functional office zones must diversify into mixed-use neighbourhoods. Converting obsolete mid-century office towers into residential apartments has emerged as a flagship policy in cities from Calgary to London. However, architects warn that residential conversions are notoriously complex and expensive: deep commercial floor plates lack natural light at their centres, and retrofitting plumbing stacks and operable windows often rivals the cost of ground-up construction."
+        },
+        {
+          "label": "E",
+          "text": "Meanwhile, labour economists remain sharply divided over how hybrid work affects long-term productivity and innovation across knowledge-intensive industries. Large-scale workforce surveys consistently show that employees place high monetary value on avoiding lengthy daily commutes, equating two days of weekly remote work to an effective pay rise of roughly five to eight percent. At the same time, empirical studies of software engineers and scientific researchers suggest that spontaneous corridor conversations—what urban theorist Jane Jacobs termed 'knowledge spillovers'—decline noticeably when teams collaborate primarily through scheduled video calls. Junior staff appear particularly vulnerable, receiving significantly less informal mentoring and workplace feedback when senior colleagues work remotely."
+        },
+        {
+          "label": "F",
+          "text": "Rather than witnessing the wholesale abandonment of major cities, we are observing a historic renegotiation of what downtowns are actually for. Central districts that rely solely on captive nine-to-five office workers face prolonged stagnation and rising storefront vacancies, whereas neighbourhoods investing in tree-lined pedestrian plazas, affordable housing, urban universities, and live evening entertainment are already rebounding strongly on weeknights and weekends. Ultimately, remote work has not rendered physical proximity obsolete; it has simply stripped away compulsory attendance, forcing urban cores to compete on genuine livability, architectural charm, and cultural vitality rather than commuter inertia."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p3-g1",
+          "rangeLabel": "Questions 27–31",
+          "instruction": "Do the following statements agree with the views of the writer in Reading Passage 3? Choose YES if the statement agrees with the claims of the writer, NO if the statement contradicts the claims of the writer, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+          "type": "ynng",
+          "questions": [
+            {
+              "number": 27,
+              "type": "ynng",
+              "prompt": "Hybrid working arrangements largely disappeared once pandemic public health restrictions ended.",
+              "answer": "NO",
+              "explanation": "Paragraph A states that even after restrictions vanished, hybrid schedules 'hardened into a permanent fixture of white-collar employment.' (বিধিনিষেধ উঠে যাওয়ার পরেও হাইব্রিড কাজ স্থায়ী হয়ে গেছে।)"
+            },
+            {
+              "number": 28,
+              "type": "ynng",
+              "prompt": "The financial impact of reduced office demand on city tax revenues is delayed because corporate leases last several years.",
+              "answer": "YES",
+              "explanation": "Paragraph C explains that because corporate leases typically run for five to ten years, 'the full fiscal shock of shrinking office footprints arrives with a delayed fuse.' (দীর্ঘমেয়াদি লিজের কারণে শহরের কর আয়ে এর প্রভাব দেরিতে পড়ে।)"
+            },
+            {
+              "number": 29,
+              "type": "ynng",
+              "prompt": "Calgary's municipal government has been more effective at office-to-housing conversion than London's.",
+              "answer": "NOT GIVEN",
+              "explanation": "Paragraph D mentions that office conversion is a flagship policy 'in cities from Calgary to London', but makes no comparison of which city has been more effective. (ক্যালগারি ও লন্ডনের মধ্যে কোন শহর বেশি সফল তা প্যাসেজে তুলনা করা হয়নি।)"
+            },
+            {
+              "number": 30,
+              "type": "ynng",
+              "prompt": "Turning outdated office buildings into apartments is usually much cheaper than constructing new residential blocks.",
+              "answer": "NO",
+              "explanation": "Paragraph D states that retrofitting plumbing stacks and operable windows 'often rivals the cost of ground-up construction', contradicting the claim that it is much cheaper. (অফিস ভবনকে অ্যাপার্টমেন্টে রূপান্তর করা অনেক সময় নতুন ভবন তৈরির মতোই ব্যয়বহুল।)"
+            },
+            {
+              "number": 31,
+              "type": "ynng",
+              "prompt": "Remote work has eliminated the need for people to gather physically in urban centres.",
+              "answer": "NO",
+              "explanation": "Paragraph F explicitly concludes: 'Ultimately, remote work has not rendered physical proximity obsolete'. (রিমোট ওয়ার্ক শহরের কেন্দ্রস্থলে মানুষের সরাসরি উপস্থিতিকে অপ্রয়োজনীয় করে তোলেনি।)"
+            }
+          ]
+        },
+        {
+          "id": "p3-g2",
+          "rangeLabel": "Questions 32–36",
+          "instruction": "Choose the correct letter, A, B, C or D.",
+          "type": "mcq",
+          "questions": [
+            {
+              "number": 32,
+              "type": "mcq",
+              "prompt": "What does the 'doughnut effect' described in Paragraph B refer to?",
+              "options": [
+                "A. The rising popularity of bakery franchises inside central train stations.",
+                "B. A shift in consumer activity away from dense city cores toward surrounding suburbs.",
+                "C. The construction of ring-shaped highways around historic downtowns.",
+                "D. A decline in both suburban and central retail spending simultaneously."
+              ],
+              "answer": "B. A shift in consumer activity away from dense city cores toward surrounding suburbs.",
+              "explanation": "Paragraph B explains that foot traffic and retail revenue fell in metropolitan cores while consumer spending surged in suburban neighbourhoods and satellite towns. (শহরের কেন্দ্র থেকে উপশহরে ভোক্তা ব্যয় সরে যাওয়াকেই 'ডোনাট ইফেক্ট' বলা হয়েছে।)"
+            },
+            {
+              "number": 33,
+              "type": "mcq",
+              "prompt": "What triggers the 'urban doom loop' mentioned in Paragraph C?",
+              "options": [
+                "A. Rising commercial rents that drive technology firms overseas.",
+                "B. Overcrowded public transport caused by returning office workers.",
+                "C. Lower office property taxes leading to public service cuts that push more people away.",
+                "D. Municipal bans on constructing new suburban shopping centres."
+              ],
+              "answer": "C. Lower office property taxes leading to public service cuts that push more people away.",
+              "explanation": "Paragraph C defines the doom loop as falling tax receipts forcing cuts to public transit and street safety, 'further deterring commuters and residents.' (কর কমে যাওয়ায় নাগরিক সেবা হ্রাস পায় এবং ফলে আরও মানুষ শহর ছাড়ে।)"
+            },
+            {
+              "number": 34,
+              "type": "mcq",
+              "prompt": "According to architects in Paragraph D, why are mid-century office towers difficult to convert into homes?",
+              "options": [
+                "A. Their structural frames cannot support the weight of household furniture.",
+                "B. Their wide, deep interiors lack central daylight and require costly plumbing changes.",
+                "C. Local zoning laws prohibit residential living above the tenth floor.",
+                "D. Modern residents refuse to live near historic financial districts."
+              ],
+              "answer": "B. Their wide, deep interiors lack central daylight and require costly plumbing changes.",
+              "explanation": "Paragraph D notes that 'deep commercial floor plates lack natural light at their centres, and retrofitting plumbing stacks and operable windows often rivals the cost of ground-up construction.' (গভীর ফ্লোরের মাঝখানে প্রাকৃতিক আলো পৌঁছায় না এবং প্লাম্বিং ও জানালা বসানো অত্যন্ত ব্যয়বহুল।)"
+            },
+            {
+              "number": 35,
+              "type": "mcq",
+              "prompt": "What concern do empirical studies raise about hybrid schedules in Paragraph E?",
+              "options": [
+                "A. Employees spend more money commuting than they save working from home.",
+                "B. Video conferencing software consumes excessive corporate electricity.",
+                "C. Entry-level employees receive less informal guidance from experienced colleagues.",
+                "D. Senior managers refuse to work from home more than once a month."
+              ],
+              "answer": "C. Entry-level employees receive less informal guidance from experienced colleagues.",
+              "explanation": "Paragraph E states: 'Junior staff appear particularly vulnerable, receiving less informal mentoring when senior colleagues work remotely.' (সিনিয়ররা দূর থেকে কাজ করলে জুনিয়র কর্মীরা অনানুষ্ঠানিক মেন্টরিং কম পান।)"
+            },
+            {
+              "number": 36,
+              "type": "mcq",
+              "prompt": "What distinguishes downtown districts that are currently recovering well, according to Paragraph F?",
+              "options": [
+                "A. They enforce mandatory five-day office attendance for major employers.",
+                "B. They attract visitors through housing, culture, and evening amenities rather than offices alone.",
+                "C. They have abolished commercial property taxes completely.",
+                "D. They replaced all pedestrian plazas with underground commuter parking."
+              ],
+              "answer": "B. They attract visitors through housing, culture, and evening amenities rather than offices alone.",
+              "explanation": "Paragraph F notes that neighbourhoods 'investing in pedestrian plazas, housing, universities, and live entertainment are already rebounding strongly on evenings and weekends.' (আবাসন, বিশ্ববিদ্যালয় ও বিনোদনে বিনিয়োগকারী এলাকাগুলো দ্রুত ঘুরে দাঁড়াচ্ছে।)"
+            }
+          ]
+        },
+        {
+          "id": "p3-g3",
+          "rangeLabel": "Questions 37–40",
+          "instruction": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 37,
+              "type": "fill",
+              "prompt": "Stanford researchers tracked changing urban spending using mobile-phone mobility records and credit-card ___ data.",
+              "answer": "transaction",
+              "explanation": "Paragraph B: 'Using anonymised mobile-phone mobility data and credit-card transaction records'. (সঠিক শব্দ: transaction।)"
+            },
+            {
+              "number": 38,
+              "type": "fill",
+              "prompt": "When long-term corporate leases end, companies frequently renew for less floor space, lowering building ___.",
+              "answer": "valuations",
+              "explanation": "Paragraph C: 'firms routinely renew for thirty percent less floor space, depressing building valuations'. (সঠিক শব্দ: valuations।)"
+            },
+            {
+              "number": 39,
+              "type": "fill",
+              "prompt": "Urban theorist Jane Jacobs used the phrase 'knowledge ___' to describe informal ideas shared through spontaneous office chats.",
+              "answer": "spillovers",
+              "explanation": "Paragraph E: 'spontaneous corridor conversations—what urban theorist Jane Jacobs termed \"knowledge spillovers\"'. (সঠিক শব্দ: spillovers।)"
+            },
+            {
+              "number": 40,
+              "type": "fill",
+              "prompt": "Modern city centres can no longer rely on commuter ___ and must instead compete on genuine livability.",
+              "answer": "inertia",
+              "explanation": "Paragraph F: 'forcing urban cores to compete on genuine livability and cultural vitality rather than commuter inertia.' (সঠিক শব্দ: inertia।)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

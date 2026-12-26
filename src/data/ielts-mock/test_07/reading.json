@@ -1,0 +1,552 @@
+{
+  "testId": "test-7",
+  "title": "Academic Mock Test 07",
+  "durationMinutes": 60,
+  "passages": [
+    {
+      "part": 1,
+      "title": "Lab-Grown Timber: Cultivating Wood Without Cutting Forests",
+      "subtitle": "How cellular agriculture is adapting plant biology to grow tailored wooden structures inside bioreactors.",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Global demand for timber is projected to triple by 2050 as cities expand and architects turn to wood as a lower-carbon alternative to steel and concrete. Yet conventional forestry comes with steep ecological costs: clear-cutting destroys wildlife habitats, disrupts soil watersheds, and releases stored carbon. Even sustainably managed plantations require decades for slow-growing hardwoods such as mahogany or teak to reach maturity, and up to thirty percent of every felled log is lost as sawdust, bark, and offcuts during milling. In response, a small cohort of bioengineers is investigating an unexpected solution: growing real wood tissue directly from living plant cells inside sterile laboratory vessels."
+        },
+        {
+          "label": "B",
+          "text": "The foundational proof of concept emerged in 2021 at the Massachusetts Institute of Technology, where researchers led by Ashley Beckwith extracted cells from the leaves of Zinnia elegans, a common flowering garden plant. Suspended in a liquid nutrient broth containing sugars, minerals, and vitamins, the cells multiplied rapidly without needing sunlight or soil. The team then transferred this cellular slurry into a gel scaffold infused with two plant hormones—auxin and cytokinin. By precisely adjusting the ratio of these hormones, the scientists triggered the soft leaf cells to differentiate into rigid, lignin-rich wood cells similar to those found inside a tree trunk."
+        },
+        {
+          "label": "C",
+          "text": "One of the most compelling advantages of cultivated timber is the ability to print wood directly into finished shapes. Using a modified 3D bioprinter, Beckwith's group extruded cell-laden gel into predetermined forms, such as miniature table frames and curved panels, which then matured into solid wooden objects inside an incubator. Because the material grows directly into its target geometry, it eliminates sawing, planing, and gluing—potentially reducing manufacturing waste to near zero. Moreover, by altering hormone concentrations across different zones of a single gel mould, engineers could theoretically produce a beam that is dense and stiff along its load-bearing core yet lightweight and flexible near its edges."
+        },
+        {
+          "label": "D",
+          "text": "Despite its promise, lab-grown wood faces formidable scaling hurdles before it can compete with sawmills. Tree trunks are not merely uniform blocks of cells; they owe their extraordinary tensile strength to aligned vascular fibres that develop in response to wind sway and gravity over many years. Early laboratory samples lacked this directional grain, making them brittle compared with natural oak or pine. Recent trials have begun addressing this weakness by applying gentle mechanical stretching and electrical pulses to growing gels, encouraging cells to elongate along a single axis, though matching the structural durability of mature heartwood remains elusive."
+        },
+        {
+          "label": "E",
+          "text": "Economic viability presents an even taller barrier. Sterile bioreactors consume substantial electricity for temperature regulation, air filtration, and continuous agitation, while pharmaceutical-grade growth media and plant hormones remain prohibitively expensive. A 2024 techno-economic assessment estimated that lab-grown timber currently costs hundreds of times more per kilogram than plantation-harvested pine. Industry analysts therefore expect the technology to enter commercial markets not as structural lumber for housing, but in high-value niches where rare, endangered species are prized—such as acoustic guitar soundboards, luxury automotive veneers, and bespoke furniture inlays."
+        },
+        {
+          "label": "F",
+          "text": "Forestry ecologists welcome cellular timber as a complementary tool rather than a wholesale replacement for living woodlands. Standing forests perform irreplaceable ecological services—filtering rainwater, cooling regional climates, and sheltering pollinators—that no factory bioreactor can replicate. If cultivated wood eventually relieves logging pressure on threatened tropical hardwoods while allowing degraded forests to regenerate, its greatest contribution may lie not in replacing trees altogether, but in giving ancient ecosystems the breathing room they urgently need."
+        }
+      ],
+      "groups": [
+        {
+          "id": "t7-r-p1-g1",
+          "rangeLabel": "Questions 1–6",
+          "instruction": "Do the following statements agree with the information given in Reading Passage 1? Choose TRUE, FALSE, or NOT GIVEN.",
+          "type": "tfng",
+          "questions": [
+            {
+              "number": 1,
+              "type": "tfng",
+              "prompt": "Roughly half of each harvested tree trunk is wasted during conventional timber milling.",
+              "answer": "FALSE",
+              "acceptedAnswers": ["F"],
+              "explanation": "Paragraph A states that 'up to thirty percent of every felled log is lost as sawdust, bark, and offcuts', যা 'roughly half' (৫০%)-এর বিপরীত।"
+            },
+            {
+              "number": 2,
+              "type": "tfng",
+              "prompt": "The MIT research team needed artificial sunlight lamps to make Zinnia elegans cells multiply in liquid broth.",
+              "answer": "FALSE",
+              "acceptedAnswers": ["F"],
+              "explanation": "Paragraph B explicitly notes that 'the cells multiplied rapidly without needing sunlight or soil'।"
+            },
+            {
+              "number": 3,
+              "type": "tfng",
+              "prompt": "Ashley Beckwith later founded a commercial company to sell lab-grown guitar soundboards.",
+              "answer": "NOT GIVEN",
+              "acceptedAnswers": ["NG"],
+              "explanation": "Paragraph B names Ashley Beckwith and Paragraph E mentions guitar soundboards as a niche market, কিন্তু Beckwith কোনো কোম্পানি প্রতিষ্ঠা করেছেন কি না তা প্যাসেজে বলা নেই।"
+            },
+            {
+              "number": 4,
+              "type": "tfng",
+              "prompt": "3D bioprinting cell-laden gel allows wooden items to grow into their final shape with minimal material waste.",
+              "answer": "TRUE",
+              "acceptedAnswers": ["T"],
+              "explanation": "Paragraph C confirms that growing wood directly into target geometry 'eliminates sawing, planing, and gluing—potentially reducing manufacturing waste to near zero'।"
+            },
+            {
+              "number": 5,
+              "type": "tfng",
+              "prompt": "Early samples of lab-grown wood were stronger and more flexible than natural oak.",
+              "answer": "FALSE",
+              "acceptedAnswers": ["F"],
+              "explanation": "Paragraph D states that early laboratory samples lacked directional grain, 'making them brittle compared with natural oak or pine'।"
+            },
+            {
+              "number": 6,
+              "type": "tfng",
+              "prompt": "Analysts expect lab-grown wood to replace conventional timber in standard house construction before entering luxury markets.",
+              "answer": "FALSE",
+              "acceptedAnswers": ["F"],
+              "explanation": "Paragraph E explains that analysts expect it to enter 'not as structural lumber for housing, but in high-value niches' যেমন গিটার বা লাক্সারি ভিনিয়ার।"
+            }
+          ]
+        },
+        {
+          "id": "t7-r-p1-g2",
+          "rangeLabel": "Questions 7–13",
+          "instruction": "Complete the notes below. Choose ONE WORD ONLY from the passage for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 7,
+              "type": "fill",
+              "prompt": "In 2021, MIT scientists harvested living cells from the ___ of a flowering garden plant.",
+              "answer": "leaves",
+              "acceptedAnswers": [],
+              "explanation": "Paragraph B: 'extracted cells from the leaves of Zinnia elegans, a common flowering garden plant'।"
+            },
+            {
+              "number": 8,
+              "type": "fill",
+              "prompt": "Adjusting the ratio of auxin and cytokinin converted soft cells into stiff wood cells rich in ___.",
+              "answer": "lignin",
+              "acceptedAnswers": [],
+              "explanation": "Paragraph B: 'triggered the soft leaf cells to differentiate into rigid, lignin-rich wood cells'।"
+            },
+            {
+              "number": 9,
+              "type": "fill",
+              "prompt": "Printed gel structures were placed inside an ___ so they could harden into solid wood.",
+              "answer": "incubator",
+              "acceptedAnswers": [],
+              "explanation": "Paragraph C: 'which then matured into solid wooden objects inside an incubator'।"
+            },
+            {
+              "number": 10,
+              "type": "fill",
+              "prompt": "Natural tree trunks develop aligned vascular fibres partly because of gravity and ___ sway.",
+              "answer": "wind",
+              "acceptedAnswers": [],
+              "explanation": "Paragraph D: 'aligned vascular fibres that develop in response to wind sway and gravity over many years'।"
+            },
+            {
+              "number": 11,
+              "type": "fill",
+              "prompt": "To improve cell alignment, researchers have tested mechanical stretching alongside electrical ___.",
+              "answer": "pulses",
+              "acceptedAnswers": [],
+              "explanation": "Paragraph D: 'applying gentle mechanical stretching and electrical pulses to growing gels'।"
+            },
+            {
+              "number": 12,
+              "type": "fill",
+              "prompt": "High production costs stem from expensive hormones, growth media, and the ___ needed to run bioreactors.",
+              "answer": "electricity",
+              "acceptedAnswers": [],
+              "explanation": "Paragraph E: 'Sterile bioreactors consume substantial electricity for temperature regulation, air filtration, and continuous agitation'।"
+            },
+            {
+              "number": 13,
+              "type": "fill",
+              "prompt": "Ecologists stress that living forests provide vital services such as cooling climates and sheltering ___.",
+              "answer": "pollinators",
+              "acceptedAnswers": [],
+              "explanation": "Paragraph F: 'filtering rainwater, cooling regional climates, and sheltering pollinators'।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "title": "Medieval Automata: Early Mechanical Wonders of East and West",
+      "subtitle": "Long before industrial robotics, medieval craftsmen built hydraulic musicians, programmable boats, and clockwork birds.",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Modern readers often associate self-operating machines with the Industrial Revolution or twentieth-century electronics, yet the fascination with automata—mechanical figures that appear to move of their own accord—flourished across the medieval world. From ninth-century Baghdad to thirteenth-century Burgundy, royal courts commissioned elaborate mechanical spectacles to demonstrate scientific mastery, political legitimacy, and divine order. Far from being idle toys, these devices showcased sophisticated understandings of hydrostatics, gear trains, counterweights, and pneumatic valves that laid quiet foundations for later precision engineering."
+        },
+        {
+          "label": "B",
+          "text": "The earliest surviving medieval treatise devoted systematically to automated mechanisms was compiled around 850 CE in Baghdad by three Persian brothers known as the Banu Musa. Their Book of Ingenious Devices described one hundred mechanical contraptions, most of them powered by subtle differences in water and air pressure. Among their inventions were self-refilling drinking troughs, trick pitchers that poured two different liquids from a single spout depending on how the handle was tilted, and a water-driven mechanical flute player. Crucially, the flute player operated via a rotating cylinder studded with raised pins—an early form of programmable memory that could play different melodies whenever the pins were rearranged."
+        },
+        {
+          "label": "C",
+          "text": "Three and a half centuries later, the Artuqid court engineer Ismail al-Jazari pushed medieval automation to unprecedented heights in upper Mesopotamia. Completed in 1206, his illustrated manuscript The Book of Knowledge of Ingenious Mechanical Devices provided workshop-ready blueprints so clear that modern historians have successfully built working replicas from his diagrams. Al-Jazari's most celebrated creation was the Elephant Clock, a monumental water timepiece combining motifs from Indian, Chinese, Greek, and Egyptian traditions. Every half-hour, a hidden float chamber triggered a cascade of bronze spheres, causing a mechanical mahout to strike the elephant, a falcon to drop a ball into a dragon's mouth, and a scribe to rotate a dial marking the elapsed minutes."
+        },
+        {
+          "label": "D",
+          "text": "Al-Jazari also pioneered practical feedback mechanisms and early crankshafts. His hand-washing automaton—a standing brass servant holding a ewer and towel—used a concealed tipping bucket and float valve to dispense a measured volume of water on demand before offering a clean cloth. For royal banquets, he designed a floating mechanical boat carrying four life-sized wooden musicians: two drummers, a harpist, and a flautist. Powered by water dripping steadily from an upper reservoir onto a paddle wheel, the musicians struck rhythms governed by interchangeable wooden pegs set into a camshaft, allowing court attendants to alter the drumbeat without rebuilding the machine."
+        },
+        {
+          "label": "E",
+          "text": "Across the Mediterranean, European rulers encountered Eastern automata through diplomatic embassies and returning Crusaders, sparking a parallel tradition in Latin Christendom. In the late thirteenth century, Count Robert II of Artois transformed his castle gardens at Hesdin in northern France into a theatrical park filled with hydraulic surprises. Visitors strolling along ornate galleries encountered mechanical monkeys clad in badger fur that greeted guests, brass birds that sang when bellows forced air through concealed pipes, and hidden floor jets that drenched unsuspecting courtiers with flour or water. Maintaining these fragile mechanisms required a dedicated salaried official known as the 'governor of the engines'."
+        },
+        {
+          "label": "F",
+          "text": "By the fourteenth century, the invention of the mechanical verge-and-foliot escapement in Europe shifted automata from water power to weight-driven clockwork. Cathedrals in Strasbourg, Prague, and Wells installed monumental astronomical clocks where gilded knights jousted, roosters flapped their wings and crowed, and biblical figures paraded at the strike of each hour. Although historians once dismissed medieval automata as aristocratic novelties, recent scholarship emphasizes their dual role: they served as laboratories for testing cams, gears, and escapements, while simultaneously shaping philosophical debates about whether living bodies themselves might be understood as intricate machines."
+        }
+      ],
+      "groups": [
+        {
+          "id": "t7-r-p2-g1",
+          "rangeLabel": "Questions 14–18",
+          "instruction": "Reading Passage 2 has six paragraphs, A–F. Which paragraph contains the following information? Choose the correct letter, A–F.",
+          "type": "match",
+          "sharedOptions": [
+            "A. Paragraph A",
+            "B. Paragraph B",
+            "C. Paragraph C",
+            "D. Paragraph D",
+            "E. Paragraph E",
+            "F. Paragraph F"
+          ],
+          "questions": [
+            {
+              "number": 14,
+              "type": "match",
+              "prompt": "A description of a European estate where visitors were surprised by comic water and flour traps.",
+              "answer": "E",
+              "acceptedAnswers": [],
+              "explanation": "Paragraph E describes Hesdin in northern France, where hidden floor jets 'drenched unsuspecting courtiers with flour or water'।"
+            },
+            {
+              "number": 15,
+              "type": "match",
+              "prompt": "An explanation of why modern researchers have been able to reconstruct an engineer's medieval machines.",
+              "answer": "C",
+              "acceptedAnswers": [],
+              "explanation": "Paragraph C notes that al-Jazari's manuscript 'provided workshop-ready blueprints so clear that modern historians have successfully built working replicas from his diagrams'।"
+            },
+            {
+              "number": 16,
+              "type": "match",
+              "prompt": "A reference to how automata influenced philosophical ideas regarding the nature of living organisms.",
+              "answer": "F",
+              "acceptedAnswers": [],
+              "explanation": "Paragraph F states they were 'shaping philosophical debates about whether living bodies themselves might be understood as intricate machines'।"
+            },
+            {
+              "number": 17,
+              "type": "match",
+              "prompt": "Details of an early ninth-century device that could change its musical tune by moving pins on a cylinder.",
+              "answer": "B",
+              "acceptedAnswers": [],
+              "explanation": "Paragraph B describes the Banu Musa brothers' water-driven flute player with 'a rotating cylinder studded with raised pins... that could play different melodies whenever the pins were rearranged'।"
+            },
+            {
+              "number": 18,
+              "type": "match",
+              "prompt": "An account of a mechanical banquet boat whose rhythms could be modified by swapping wooden pegs.",
+              "answer": "D",
+              "acceptedAnswers": [],
+              "explanation": "Paragraph D details al-Jazari's floating boat with four wooden musicians whose rhythms were 'governed by interchangeable wooden pegs set into a camshaft'।"
+            }
+          ]
+        },
+        {
+          "id": "t7-r-p2-g2",
+          "rangeLabel": "Questions 19–22",
+          "instruction": "Choose the correct letter, A, B, C, or D.",
+          "type": "mcq",
+          "questions": [
+            {
+              "number": 19,
+              "type": "mcq",
+              "prompt": "According to Paragraph A, why did medieval royal courts commission automata?",
+              "options": [
+                "A. To replace human labourers in royal workshops",
+                "B. To display scientific skill, political authority, and cosmic harmony",
+                "C. To train young soldiers in battlefield mechanics",
+                "D. To generate revenue by charging public admission fees"
+              ],
+              "answer": "B",
+              "acceptedAnswers": [],
+              "explanation": "Paragraph A states royal courts commissioned them 'to demonstrate scientific mastery, political legitimacy, and divine order'।"
+            },
+            {
+              "number": 20,
+              "type": "mcq",
+              "prompt": "What made the Banu Musa brothers' trick pitcher unusual?",
+              "options": [
+                "A. It could heat cold water using concealed charcoal.",
+                "B. It dispensed two separate liquids from one spout based on how it was tilted.",
+                "C. It played musical chords while pouring wine.",
+                "D. It was sculpted entirely from hollow glass."
+              ],
+              "answer": "B",
+              "acceptedAnswers": [],
+              "explanation": "Paragraph B describes 'trick pitchers that poured two different liquids from a single spout depending on how the handle was tilted'।"
+            },
+            {
+              "number": 21,
+              "type": "mcq",
+              "prompt": "What does the writer highlight about al-Jazari's Elephant Clock in Paragraph C?",
+              "options": [
+                "A. It was powered exclusively by coiled steel springs.",
+                "B. It blended artistic symbols from multiple global cultures.",
+                "C. It chimed only once per day at noon.",
+                "D. It was built as a gift for Count Robert II of Artois."
+              ],
+              "answer": "B",
+              "acceptedAnswers": [],
+              "explanation": "Paragraph C notes the Elephant Clock was 'combining motifs from Indian, Chinese, Greek, and Egyptian traditions'।"
+            },
+            {
+              "number": 22,
+              "type": "mcq",
+              "prompt": "What technological shift occurred in European automata during the fourteenth century?",
+              "options": [
+                "A. Craftsmen abandoned metal gears in favour of bamboo tubes.",
+                "B. Water-powered designs gave way to weight-driven clockwork.",
+                "C. Cathedrals banned moving statues from religious buildings.",
+                "D. Steam boilers were introduced to power singing birds."
+              ],
+              "answer": "B",
+              "acceptedAnswers": [],
+              "explanation": "Paragraph F explains that the verge-and-foliot escapement 'shifted automata from water power to weight-driven clockwork'।"
+            }
+          ]
+        },
+        {
+          "id": "t7-r-p2-g3",
+          "rangeLabel": "Questions 23–26",
+          "instruction": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 23,
+              "type": "fill",
+              "prompt": "Al-Jazari's brass hand-washing automaton released a fixed amount of water using a hidden float valve and tipping ___.",
+              "answer": "bucket",
+              "acceptedAnswers": [],
+              "explanation": "Paragraph D: 'used a concealed tipping bucket and float valve to dispense a measured volume of water'।"
+            },
+            {
+              "number": 24,
+              "type": "fill",
+              "prompt": "In the gardens at Hesdin, artificial birds produced music when ___ pushed air through hidden pipes.",
+              "answer": "bellows",
+              "acceptedAnswers": [],
+              "explanation": "Paragraph E: 'brass birds that sang when bellows forced air through concealed pipes'।"
+            },
+            {
+              "number": 25,
+              "type": "fill",
+              "prompt": "The upkeep of the Hesdin castle attractions was entrusted to a paid specialist called the governor of the ___.",
+              "answer": "engines",
+              "acceptedAnswers": [],
+              "explanation": "Paragraph E: 'a dedicated salaried official known as the governor of the engines'।"
+            },
+            {
+              "number": 26,
+              "type": "fill",
+              "prompt": "Modern historians argue that medieval automata acted as testing grounds for gears, cams, and ___.",
+              "answer": "escapements",
+              "acceptedAnswers": [],
+              "explanation": "Paragraph F: 'they served as laboratories for testing cams, gears, and escapements'।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "title": "The Placebo Effect: How Expectation Reshapes Physiology",
+      "subtitle": "Neuroscience is dismantling the myth that placebo responses are 'all in the head', revealing measurable biochemical cascades.",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "For much of modern medical history, the placebo effect was treated as an inconvenient statistical nuisance—background noise to be subtracted from clinical trials so that the 'real' pharmacological action of a drug could be isolated. When patients given inert sugar pills or saline injections reported relief from pain, nausea, or insomnia, clinicians often attributed the improvement to wishful thinking, polite reporting bias, or the natural waxing and waning of symptoms. Over the past three decades, however, brain imaging and neurochemical studies have overturned that dismissive view, demonstrating that placebos trigger tangible, measurable changes inside the nervous and immune systems."
+        },
+        {
+          "label": "B",
+          "text": "The decisive turning point came when neuroscientists began pairing placebo analgesia with pharmacological blockers. In a classic series of experiments, volunteers experiencing acute pain received saline infusions they believed were potent morphine. Many reported substantial pain reduction—yet when researchers quietly administered naloxone, a drug that blocks opioid receptors in the brain, the placebo pain relief vanished almost instantaneously. Functional MRI scans subsequently confirmed that expecting pain relief activates the prefrontal cortex, which in turn signals brainstem nuclei to flood the spinal cord with the body's own endorphins and endocannabinoids. In other words, the brain operates an internal pharmacy that expectation can unlock."
+        },
+        {
+          "label": "C",
+          "text": "Remarkably, placebo mechanisms are not restricted to pain perception. In patients with Parkinson's disease—a neurological disorder marked by dopamine deficiency and motor stiffness—positron emission tomography scans have shown that believing one has received active medication stimulates a genuine surge of endogenous dopamine in the striatum, temporarily improving hand steadiness. Similarly, in conditioning experiments, healthy volunteers who repeatedly pair an immunosuppressant drug with a distinctively flavoured green drink eventually exhibit measurable drops in immune-cell activity when served the green drink alone. Here, unconscious Pavlovian conditioning works alongside conscious belief to steer physiological pathways."
+        },
+        {
+          "label": "D",
+          "text": "Equally revealing is the role of clinical ritual and sensory cues. Studies consistently show that two placebo capsules outperform one, large brightly coloured pills generate stronger expectations than small white ones, and saline injections produce greater analgesic responses than oral tablets. Even more influential is the interpersonal context: when practitioners listen attentively, make eye contact, and express confident empathy, patients exhibit markedly larger placebo gains than when the identical dummy treatment is handed over briskly by a hurried clinician. This finding challenges purely transactional models of healthcare, suggesting that therapeutic trust is not merely a pleasant bedside manner but an active biological catalyst."
+        },
+        {
+          "label": "E",
+          "text": "Until recently, most ethicists assumed that harnessing the placebo effect in routine medicine was impossible because deceiving patients violates informed consent. Yet a growing body of trials led by Ted Kaptchuk at Harvard Medical School has tested 'open-label placebos'—inert pills explicitly labelled as containing no active medicine, accompanied by an honest explanation of how mind-body conditioning works. Surprisingly, patients with irritable bowel syndrome, chronic lower-back pain, and migraine still reported clinically meaningful symptom relief compared with untreated control groups. Researchers hypothesize that the familiar ritual of taking a pill in a supportive clinical setting may activate non-conscious predictive circuits even when the conscious mind knows the capsule is empty."
+        },
+        {
+          "label": "F",
+          "text": "None of this implies that expectation can cure every ailment. Placebo interventions cannot shrink malignant tumours, mend fractured bones, or clear bacterial infections; their power lies primarily in modulating centrally regulated symptoms such as pain, fatigue, itch, and mood. Furthermore, the mirror image of the placebo—known as the nocebo effect—poses a real clinical hazard: warning patients aggressively about potential side effects can itself trigger genuine headaches, dizziness, or gastrointestinal distress via anxiety-driven neurochemistry. The task for twenty-first-century medicine, therefore, is neither to exaggerate the power of belief nor to ignore it, but to integrate honest communication and therapeutic ritual alongside evidence-based treatments."
+        }
+      ],
+      "groups": [
+        {
+          "id": "t7-r-p3-g1",
+          "rangeLabel": "Questions 27–31",
+          "instruction": "Do the following statements agree with the claims of the writer in Reading Passage 3? Choose YES, NO, or NOT GIVEN.",
+          "type": "ynng",
+          "questions": [
+            {
+              "number": 27,
+              "type": "ynng",
+              "prompt": "Modern neuroimaging has proven that placebo responses are merely a form of polite reporting bias.",
+              "answer": "NO",
+              "acceptedAnswers": ["N"],
+              "explanation": "Paragraph A states that brain imaging and neurochemical studies 'have overturned that dismissive view, demonstrating that placebos trigger tangible, measurable changes'।"
+            },
+            {
+              "number": 28,
+              "type": "ynng",
+              "prompt": "Both conscious expectation and unconscious conditioning can contribute to physiological placebo effects.",
+              "answer": "YES",
+              "acceptedAnswers": ["Y"],
+              "explanation": "Paragraph C explicitly confirms: 'unconscious Pavlovian conditioning works alongside conscious belief to steer physiological pathways'।"
+            },
+            {
+              "number": 29,
+              "type": "ynng",
+              "prompt": "The empathetic attitude of a doctor can measurably enhance the biological impact of a placebo treatment.",
+              "answer": "YES",
+              "acceptedAnswers": ["Y"],
+              "explanation": "Paragraph D explains that attentive, empathetic practitioners produce 'markedly larger placebo gains' and calls therapeutic trust 'an active biological catalyst'।"
+            },
+            {
+              "number": 30,
+              "type": "ynng",
+              "prompt": "Open-label placebos are now prescribed more frequently in European hospitals than in North America.",
+              "answer": "NOT GIVEN",
+              "acceptedAnswers": ["NG"],
+              "explanation": "Paragraph E discusses Harvard trials of open-label placebos, কিন্তু ইউরোপ ও উত্তর আমেরিকার হাসপাতালের প্রেসক্রিপশন হারের কোনো তুলনা প্যাসেজে নেই।"
+            },
+            {
+              "number": 31,
+              "type": "ynng",
+              "prompt": "Strong positive expectations have been shown to shrink cancerous tumours in clinical trials.",
+              "answer": "NO",
+              "acceptedAnswers": ["N"],
+              "explanation": "Paragraph F explicitly warns: 'Placebo interventions cannot shrink malignant tumours, mend fractured bones, or clear bacterial infections'।"
+            }
+          ]
+        },
+        {
+          "id": "t7-r-p3-g2",
+          "rangeLabel": "Questions 32–36",
+          "instruction": "Choose the correct letter, A, B, C, or D.",
+          "type": "mcq",
+          "questions": [
+            {
+              "number": 32,
+              "type": "mcq",
+              "prompt": "What did the naloxone experiment in Paragraph B demonstrate?",
+              "options": [
+                "A. Morphine is ineffective when combined with saline infusions.",
+                "B. Placebo pain relief relies on the brain releasing its own opioid-like chemicals.",
+                "C. Functional MRI scanners cannot detect changes in the spinal cord.",
+                "D. Volunteers only felt pain relief when they were unaware of the injection."
+              ],
+              "answer": "B",
+              "acceptedAnswers": [],
+              "explanation": "Paragraph B shows that blocking opioid receptors with naloxone made placebo relief vanish, proving the brain releases its own endorphins/opioid pathways।"
+            },
+            {
+              "number": 33,
+              "type": "mcq",
+              "prompt": "Why does the writer mention the green drink experiment in Paragraph C?",
+              "options": [
+                "A. To show that immune-system responses can be trained through repeated pairing",
+                "B. To argue that herbal drinks are safer than immunosuppressant drugs",
+                "C. To prove that Parkinson's disease is caused by dietary allergies",
+                "D. To illustrate why patients often distrust flavoured liquid medicines"
+              ],
+              "answer": "A",
+              "acceptedAnswers": [],
+              "explanation": "Paragraph C uses the flavoured green drink paired with an immunosuppressant to demonstrate Pavlovian conditioning of immune-cell activity।"
+            },
+            {
+              "number": 34,
+              "type": "mcq",
+              "prompt": "According to Paragraph D, which placebo format tends to generate a stronger analgesic response?",
+              "options": [
+                "A. A single small white tablet",
+                "B. A saline injection rather than an oral pill",
+                "C. A capsule handed over without eye contact",
+                "D. A pill taken without any medical explanation"
+              ],
+              "answer": "B",
+              "acceptedAnswers": [],
+              "explanation": "Paragraph D explicitly states that 'saline injections produce greater analgesic responses than oral tablets'।"
+            },
+            {
+              "number": 35,
+              "type": "mcq",
+              "prompt": "Why were the results of Ted Kaptchuk's open-label placebo trials surprising?",
+              "options": [
+                "A. Patients refused to participate once they learned the pills were empty.",
+                "B. Symptoms improved even though patients knew the pills contained no active drug.",
+                "C. The placebo pills worked better for bacterial infections than for migraines.",
+                "D. Untreated control groups improved faster than those taking dummy capsules."
+              ],
+              "answer": "B",
+              "acceptedAnswers": [],
+              "explanation": "Paragraph E notes that even when pills were explicitly labelled inert, patients 'still reported clinically meaningful symptom relief compared with untreated control groups'।"
+            },
+            {
+              "number": 36,
+              "type": "mcq",
+              "prompt": "What is the writer's main conclusion in Paragraph F?",
+              "options": [
+                "A. Doctors should stop informing patients about possible drug side effects.",
+                "B. Placebo treatments should replace standard pharmaceuticals for chronic illness.",
+                "C. Modern medicine should combine evidence-based care with honest, supportive communication.",
+                "D. Nocebo effects occur only in patients who distrust their physicians."
+              ],
+              "answer": "C",
+              "acceptedAnswers": [],
+              "explanation": "Paragraph F concludes that medicine must 'integrate honest communication and therapeutic ritual alongside evidence-based treatments'।"
+            }
+          ]
+        },
+        {
+          "id": "t7-r-p3-g3",
+          "rangeLabel": "Questions 37–40",
+          "instruction": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 37,
+              "type": "fill",
+              "prompt": "Expecting analgesia activates the prefrontal cortex, prompting brainstem nuclei to release endocannabinoids and ___.",
+              "answer": "endorphins",
+              "acceptedAnswers": [],
+              "explanation": "Paragraph B: 'signals brainstem nuclei to flood the spinal cord with the body's own endorphins and endocannabinoids'।"
+            },
+            {
+              "number": 38,
+              "type": "fill",
+              "prompt": "In Parkinson's patients, believing they received active treatment triggers a release of natural ___ in the striatum.",
+              "answer": "dopamine",
+              "acceptedAnswers": [],
+              "explanation": "Paragraph C: 'stimulates a genuine surge of endogenous dopamine in the striatum'।"
+            },
+            {
+              "number": 39,
+              "type": "fill",
+              "prompt": "Historically, medical ethicists argued that using placebos in practice conflicted with informed ___.",
+              "answer": "consent",
+              "acceptedAnswers": [],
+              "explanation": "Paragraph E: 'because deceiving patients violates informed consent'।"
+            },
+            {
+              "number": 40,
+              "type": "fill",
+              "prompt": "The negative counterpart of the placebo, known as the ___ effect, can cause real symptoms when patients fear side effects.",
+              "answer": "nocebo",
+              "acceptedAnswers": [],
+              "explanation": "Paragraph F: 'the mirror image of the placebo—known as the nocebo effect—poses a real clinical hazard'।"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

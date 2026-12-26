@@ -1,0 +1,505 @@
+{
+  "testId": "test-14",
+  "title": "Academic Mock Test 14",
+  "durationMinutes": 60,
+  "passages": [
+    {
+      "part": 1,
+      "title": "Vacuum-Tube Freight Systems: High-Speed Cargo Logistics",
+      "subtitle": "You should spend about 20 minutes on Questions 1–13, which are based on Reading Passage 1 below.",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Modern supply chains rely heavily on diesel lorries and short-haul cargo aircraft to move time-sensitive merchandise between coastal ports and inland metropolitan centres. While road haulage offers door-to-door flexibility, worsening highway congestion, driver shortages, and rising carbon emissions have prompted logistics engineers to revisit a nineteenth-century pneumatic concept: moving sealed capsules through partially evacuated tubes. By pumping out roughly 99 per cent of the air inside a steel or concrete conduit, aerodynamic drag drops to near zero. Autonomous cargo pods can then glide at speeds exceeding 700 kilometres per hour while consuming a fraction of the electricity needed by conventional high-speed trains."
+        },
+        {
+          "label": "B",
+          "text": "Although early promotional renders focused almost exclusively on futuristic passenger travel, most contemporary developers have pivoted toward freight as their first viable commercial market. Certifying a brand-new propulsion mode for human commuters demands decades of rigorous safety testing, emergency evacuation protocols, and strict comfort limits on lateral acceleration. Palletised parcels, temperature-controlled medical supplies, and high-priority e-commerce shipments face far fewer regulatory obstacles. Because unmanned cargo pods can accelerate more briskly, require no windows, seating, or cabin amenities, they fit inside significantly narrower tubes that slash tunnelling and steel fabrication expenses by nearly half."
+        },
+        {
+          "label": "C",
+          "text": "Inside the guideway, vacuum-tube freight relies on two complementary electromagnetic technologies: magnetic levitation and linear induction motors. Permanent magnets or superconducting coils lift each pod millimetres above the track, eliminating rolling friction and mechanical wear on wheels and axles. Because there is no physical contact during high-speed cruise, maintenance intervals stretch significantly compared with traditional heavy rail. Linear motors embedded periodically along the tube walls deliver brief electromagnetic pulses to accelerate pods upon departure and regenerate electricity during braking, feeding surplus power cleanly back into the local grid."
+        },
+        {
+          "label": "D",
+          "text": "Maintaining a near-vacuum across hundreds of kilometres of sealed infrastructure poses formidable engineering challenges. Long spans of steel tubes naturally expand and contract with seasonal temperature shifts, requiring specialised flexible joints that preserve airtight integrity without buckling the internal alignment. High-capacity vacuum pumps must run intermittently at booster stations along the corridor to remove tiny leaks, while automated airlock chambers transfer incoming pallets from atmospheric warehouses into the depressurised mainline without breaking the seal. Even minor pressure fluctuations can introduce unexpected drag, increase energy consumption, and reduce scheduling precision."
+        },
+        {
+          "label": "E",
+          "text": "Beyond technical hurdles, transport economists point to upfront capital costs and network compatibility as decisive factors. Constructing elevated concrete pylons or deep underground bores across densely populated regions requires protracted land acquisition, utility relocation, and environmental assessments. Critics argue that existing electrified railways could be upgraded with digital signalling for a fraction of the initial expenditure. Proponents counter that tube corridors are particularly viable along dedicated port-to-depot routes—such as linking deep-water container terminals in Rotterdam or Dubai to inland distribution hubs—where predictable high-value cargo volumes justify long-term investment and free up congested motorways."
+        },
+        {
+          "label": "F",
+          "text": "Full-scale pilot installations in the Netherlands, Switzerland, and the United States have already validated solid-state switching mechanisms that allow pods to merge and diverge at speed without moving track rails. Rather than replacing ocean container ships or conventional railways entirely, logistics analysts envision vacuum-tube freight serving as a rapid middle tier between slow maritime transport and costly air cargo. If international industrial consortia succeed in standardising tube diameters, power interfaces, and pod dimensions across borders, silent, weather-proof freight pipelines could quietly reshape continental distribution networks over the coming decades."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p1-g1",
+          "rangeLabel": "Questions 1–6",
+          "instruction": "Do the following statements agree with the information given in Reading Passage 1? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+          "type": "tfng",
+          "questions": [
+            {
+              "number": 1,
+              "type": "tfng",
+              "prompt": "Removing most of the air inside a freight tube allows cargo pods to travel faster while using less electricity than standard high-speed trains.",
+              "answer": "TRUE",
+              "explanation": "Paragraph A states that pumping out roughly 99% of the air drops aerodynamic drag to near zero, allowing pods to glide above 700 km/h 'while consuming a fraction of the electricity needed by conventional high-speed trains.' (প্যারাগ্রাফ A অনুযায়ী, বাতাস কমিয়ে দিলে কম বিদ্যুতে বেশি গতিতে চলা সম্ভব।)"
+            },
+            {
+              "number": 2,
+              "type": "tfng",
+              "prompt": "Most current vacuum-tube developers still consider human passenger services to be their quickest route to commercial launch.",
+              "answer": "FALSE",
+              "explanation": "Paragraph B explains that while early renders focused on passengers, 'most contemporary developers have pivoted toward freight as their first commercial market' due to strict passenger certification requirements. (বর্তমানে বেশিরভাগ ডেভেলপার যাত্রীর বদলে পণ্য পরিবহনকে প্রথম বাজার হিসেবে বেছে নিয়েছে।)"
+            },
+            {
+              "number": 3,
+              "type": "tfng",
+              "prompt": "Magnetic levitation increases the frequency of wheel and axle replacements on vacuum-tube cargo pods.",
+              "answer": "FALSE",
+              "explanation": "Paragraph C notes that magnetic levitation lifts pods above the track, 'eliminating rolling friction and mechanical wear on wheels and axles' and stretching maintenance intervals. (ম্যাগনেটিক লেভিটেশনের ফলে চাকা ও অ্যাক্সেলের ক্ষয় দূর হয় এবং রক্ষণাবেক্ষণের প্রয়োজন কমে।)"
+            },
+            {
+              "number": 4,
+              "type": "tfng",
+              "prompt": "Rotterdam has already completed construction of an operational vacuum-tube link to its inland distribution hubs.",
+              "answer": "NOT GIVEN",
+              "explanation": "Paragraph E mentions linking container terminals in Rotterdam or Dubai to inland hubs only as viable examples proposed by proponents, not as completed projects. (রটারডামে এই প্রকল্পটি ইতিমধ্যেই সম্পন্ন হয়েছে কি না তা প্যাসেজে বলা হয়নি।)"
+            },
+            {
+              "number": 5,
+              "type": "tfng",
+              "prompt": "Test facilities in several countries have demonstrated ways for pods to change lanes without physically shifting the track.",
+              "answer": "TRUE",
+              "explanation": "Paragraph F states that pilot installations in the Netherlands, Switzerland, and the US 'have already validated switching mechanisms that allow pods to merge and diverge at speed without moving track rails.' (কয়েকটি দেশের পরীক্ষামূলক কেন্দ্রে ট্র্যাক না সরিয়েই পড দিক পরিবর্তনের প্রযুক্তি প্রমাণিত হয়েছে।)"
+            },
+            {
+              "number": 6,
+              "type": "tfng",
+              "prompt": "Logistics analysts predict that vacuum-tube pipelines will completely replace ocean container ships within twenty years.",
+              "answer": "FALSE",
+              "explanation": "Paragraph F explicitly states: 'Rather than replacing container ships or conventional railways entirely, logistics analysts envision vacuum-tube freight serving as a middle tier.' (বিশ্লেষকরা মনে করেন এটি কন্টেইনার জাহাজকে পুরোপুরি প্রতিস্থাপন করবে না, বরং মধ্যবর্তী স্তর হিসেবে কাজ করবে।)"
+            }
+          ]
+        },
+        {
+          "id": "p1-g2",
+          "rangeLabel": "Questions 7–13",
+          "instruction": "Complete the notes below. Choose ONE WORD ONLY from the passage for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 7,
+              "type": "fill",
+              "prompt": "Pumping air out of a sealed conduit reduces aerodynamic ___ almost to zero.",
+              "answer": "drag",
+              "explanation": "Paragraph A: 'aerodynamic drag drops to near zero.' (সঠিক শব্দ: drag।)"
+            },
+            {
+              "number": 8,
+              "type": "fill",
+              "prompt": "Because cargo pods do not need passenger windows or cabin amenities, narrower tubes can halve tunnelling and ___ fabrication costs.",
+              "answer": "steel",
+              "explanation": "Paragraph B: 'fit inside narrower tubes that slash tunnelling and steel fabrication expenses by nearly half.' (সঠিক শব্দ: steel।)"
+            },
+            {
+              "number": 9,
+              "type": "fill",
+              "prompt": "During braking, linear induction motors generate power that is sent back into the local ___.",
+              "answer": "grid",
+              "explanation": "Paragraph C: 'regenerate electricity during braking, feeding power back into the local grid.' (সঠিক শব্দ: grid।)"
+            },
+            {
+              "number": 10,
+              "type": "fill",
+              "prompt": "Seasonal temperature changes require flexible ___ so that steel tubes stay airtight.",
+              "answer": "joints",
+              "explanation": "Paragraph D: 'requiring specialised flexible joints that preserve airtight integrity without buckling the internal alignment.' (সঠিক শব্দ: joints।)"
+            },
+            {
+              "number": 11,
+              "type": "fill",
+              "prompt": "Incoming pallets move from normal warehouses into the depressurised mainline via ___ chambers.",
+              "answer": "airlock",
+              "explanation": "Paragraph D: 'while airlock chambers transfer incoming pallets from atmospheric warehouses into the depressurised mainline.' (সঠিক শব্দ: airlock।)"
+            },
+            {
+              "number": 12,
+              "type": "fill",
+              "prompt": "Building elevated pylons or underground bores in crowded areas involves lengthy ___ acquisition.",
+              "answer": "land",
+              "explanation": "Paragraph E: 'requires protracted land acquisition and environmental assessments.' (সঠিক শব্দ: land।)"
+            },
+            {
+              "number": 13,
+              "type": "fill",
+              "prompt": "Cross-border adoption will depend on industrial consortia standardising pod dimensions and tube ___.",
+              "answer": "diameters",
+              "explanation": "Paragraph F: 'If industrial consortia succeed in standardising tube diameters and pod dimensions across borders.' (সঠিক শব্দ: diameters।)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "title": "The Global Spice Trade and Early Maritime Empires",
+      "subtitle": "You should spend about 20 minutes on Questions 14–26, which are based on Reading Passage 2 below.",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Long before petroleum or microchips shaped international politics, dried plant products such as black pepper, cinnamon, cloves, and nutmeg functioned as the world's most coveted strategic commodities. Native to tropical islands across South and Southeast Asia, these aromatics travelled thousands of kilometres along overlapping monsoon sea lanes and overland camel caravans to reach Mediterranean markets. Contrary to a persistent modern myth, medieval Europeans did not purchase expensive spices primarily to disguise the taste of rotting meat—anyone wealthy enough to afford pepper could easily buy fresh livestock. Instead, spices served as status symbols at aristocratic banquets, prized medicinal ingredients, and preservatives for winter sauces."
+        },
+        {
+          "label": "B",
+          "text": "For centuries, the lucrative Asian spice trade operated through a decentralised relay of Gujarati, Malay, Arab, and Venetian merchants. Goods changed hands at bustling entrepôts such as Calicut, Malacca, and Alexandria, with each intermediary adding customs duties and transport mark-ups. When the Ottoman Empire consolidated control over eastern Mediterranean ports in the fifteenth century, European monarchs grew eager to bypass these middlemen altogether. Sponsored by the Portuguese crown, navigators systematically charted the West African coastline until Vasco da Gama rounded the Cape of Good Hope in 1498 and anchored off India's Malabar Coast, inaugurating a direct oceanic link between Europe and Asia."
+        },
+        {
+          "label": "C",
+          "text": "Portugal quickly discovered that European woollen cloth and metalware held little appeal for Asian merchants, who demanded silver bullion instead. Lacking competitive export goods, Portuguese commanders relied on heavily armed caravels to enforce a system of maritime passes known as cartazes, compelling Indian Ocean vessels to pay duties at fortified Portuguese ports. By capturing Goa in 1510 and Malacca in 1511, Lisbon briefly dominated the sea lanes. Yet the crown's monopoly proved leaky: local traders rerouted cargoes through Aceh and the Red Sea, while corruption among distant colonial governors steadily drained royal revenues."
+        },
+        {
+          "label": "D",
+          "text": "In the early seventeenth century, a more ruthlessly organised rival emerged: the Dutch East India Company, or VOC. Backed by joint-stock investors in Amsterdam and granted quasi-governmental powers to wage war and sign treaties, the VOC targeted the Moluccas—the tiny volcanic 'Spice Islands' of eastern Indonesia that were then the sole global source of cloves and nutmeg. To enforce an absolute monopoly, company officials uprooted unauthorised spice groves on neighbouring islands, restricted cultivation to heavily guarded plantations in Banda and Ambon, and even burned surplus stockpiles in Amsterdam whenever European prices threatened to fall."
+        },
+        {
+          "label": "E",
+          "text": "The commercial contest over nutmeg also produced one of history's most striking territorial bargains. By the mid-seventeenth century, English merchants clung to Run, a remote speck of land in the Banda archipelago barely three kilometres long. Following the Second Anglo-Dutch War, the 1667 Treaty of Breda settled competing colonial claims: Britain formally surrendered Run to the Netherlands in exchange for a modestly populated Dutch fur-trading settlement in North America called New Amsterdam. At the time, the Dutch celebrated securing total control over the nutmeg market; few observers foresaw that New Amsterdam—soon renamed New York—would eclipse the spice islands in global wealth."
+        },
+        {
+          "label": "F",
+          "text": "Ultimately, botanical espionage undid even the tightest maritime monopolies. In the late eighteenth century, French horticulturist Pierre Poivre smuggled live nutmeg and clove seedlings out of Dutch territory and successfully propagated them on Mauritius and Réunion in the Indian Ocean. As British and French planters spread these crops to Grenada, Zanzibar, and Penang, global supply surged and prices collapsed. By the nineteenth century, spices had transformed from geopolitical treasures into affordable kitchen staples, leaving behind a legacy of globalised maritime finance, botanical gardens, and interconnected culinary traditions."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p2-g1",
+          "rangeLabel": "Questions 14–18",
+          "instruction": "Reading Passage 2 has six paragraphs, A–F. Which paragraph contains the following information? Choose the correct letter, A–F, for each question.",
+          "type": "match",
+          "sharedOptions": ["A", "B", "C", "D", "E", "F"],
+          "questions": [
+            {
+              "number": 14,
+              "type": "match",
+              "prompt": "A deliberate effort to keep market prices high by destroying excess inventory.",
+              "answer": "D",
+              "explanation": "Paragraph D explains that the VOC 'even burned surplus stockpiles in Amsterdam whenever European prices threatened to fall.' (প্যারাগ্রাফ D-তে দাম ধরে রাখতে উদ্বৃত্ত মসলা পুড়িয়ে ফেলার কথা বলা হয়েছে।)"
+            },
+            {
+              "number": 15,
+              "type": "match",
+              "prompt": "The correction of a common misconception about why medieval buyers valued spices.",
+              "answer": "A",
+              "explanation": "Paragraph A dispels the myth that medieval Europeans bought spices primarily to mask rotting meat, noting they were status symbols, medicines, and sauce preservatives. (প্যারাগ্রাফ A-তে পচা মাংসের গন্ধ ঢাকতে মসলা ব্যবহারের ভুল ধারণাটি খণ্ডন করা হয়েছে।)"
+            },
+            {
+              "number": 16,
+              "type": "match",
+              "prompt": "How secret plant smuggling ended a single empire's exclusive control over key spices.",
+              "answer": "F",
+              "explanation": "Paragraph F describes how Pierre Poivre smuggled live nutmeg and clove seedlings out of Dutch territory to Mauritius and Réunion, breaking the monopoly. (প্যারাগ্রাফ F-তে চারা পাচারের মাধ্যমে ডাচ একচেটিয়া ব্যবসা ভাঙার বিবরণ আছে।)"
+            },
+            {
+              "number": 17,
+              "type": "match",
+              "prompt": "A diplomatic land swap involving a tiny spice-producing island and a North American town.",
+              "answer": "E",
+              "explanation": "Paragraph E details the 1667 Treaty of Breda, in which Britain traded the tiny island of Run for Dutch New Amsterdam (later New York). (প্যারাগ্রাফ E-তে রান দ্বীপ ও নিউ আমস্টারডাম বিনিময়ের চুক্তির কথা আছে।)"
+            },
+            {
+              "number": 18,
+              "type": "match",
+              "prompt": "Why Portuguese officials used armed ships and permits to compensate for weak export demand.",
+              "answer": "C",
+              "explanation": "Paragraph C notes that European woollen cloth and metalware had little appeal in Asia, so Portugal used armed caravels to enforce maritime passes (cartazes). (প্যারাগ্রাফ C-তে ইউরোপীয় পণ্যের চাহিদা কম থাকায় সশস্ত্র জাহাজ ও পারমিট ব্যবস্থা চালুর কথা বলা হয়েছে।)"
+            }
+          ]
+        },
+        {
+          "id": "p2-g2",
+          "rangeLabel": "Questions 19–22",
+          "instruction": "Choose the correct letter, A, B, C or D.",
+          "type": "mcq",
+          "questions": [
+            {
+              "number": 19,
+              "type": "mcq",
+              "prompt": "What motivated European monarchs in the fifteenth century to fund ocean voyages around Africa?",
+              "options": [
+                "A. A sudden shortage of silver mines in Central Europe",
+                "B. A desire to circumvent established intermediaries and Ottoman-controlled ports",
+                "C. An invitation from Venetian merchants seeking faster sea routes",
+                "D. A ban on camel caravans across the Arabian Peninsula"
+              ],
+              "answer": "B. A desire to circumvent established intermediaries and Ottoman-controlled ports",
+              "explanation": "Paragraph B states that after the Ottoman Empire consolidated control over eastern Mediterranean ports, European monarchs grew eager to bypass these middlemen altogether. (মধ্যস্বত্বভোগী ও অটোমান-নিয়ন্ত্রিত বন্দর এড়িয়ে সরাসরি বাণিজ্যের জন্য এই অভিযান পরিচালিত হয়।)"
+            },
+            {
+              "number": 20,
+              "type": "mcq",
+              "prompt": "According to Paragraph C, why did Portugal's spice monopoly eventually weaken?",
+              "options": [
+                "A. Asian merchants refused to accept silver bullion as payment.",
+                "B. Local traders found alternative routes and colonial officials were corrupt.",
+                "C. Portuguese caravels were too slow to navigate the Indian Ocean monsoons.",
+                "D. Lisbon voluntarily opened Goa and Malacca to free trade."
+              ],
+              "answer": "B. Local traders found alternative routes and colonial officials were corrupt.",
+              "explanation": "Paragraph C explains that the monopoly proved leaky because 'local traders rerouted cargoes through Aceh and the Red Sea, while corruption among distant colonial governors steadily drained royal revenues.' (স্থানীয় বণিকদের বিকল্প পথ এবং কর্মকর্তাদের দুর্নীতির কারণে পর্তুগিজ একচেটিয়া দুর্বল হয়ে পড়ে।)"
+            },
+            {
+              "number": 21,
+              "type": "mcq",
+              "prompt": "What distinguished the Dutch East India Company (VOC) from earlier spice traders?",
+              "options": [
+                "A. It avoided military conflict and relied exclusively on peaceful diplomacy.",
+                "B. It combined joint-stock financing with state-like powers to control production directly.",
+                "C. It focused solely on importing black pepper from the Malabar Coast.",
+                "D. It distributed clove seedlings freely to farmers across Indonesia."
+              ],
+              "answer": "B. It combined joint-stock financing with state-like powers to control production directly.",
+              "explanation": "Paragraph D describes the VOC as backed by joint-stock investors and 'granted quasi-governmental powers to wage war and sign treaties', allowing it to restrict cultivation to guarded plantations. (যৌথ মূলধন ও রাষ্ট্রসদৃশ ক্ষমতা ব্যবহার করে VOC সরাসরি উৎপাদন নিয়ন্ত্রণ করত।)"
+            },
+            {
+              "number": 22,
+              "type": "mcq",
+              "prompt": "What was the long-term consequence of propagating nutmeg and cloves in new tropical colonies?",
+              "options": [
+                "A. Spice prices rose sharply due to higher shipping expenses.",
+                "B. European consumers lost interest in tropical seasonings.",
+                "C. Expanded global production made spices inexpensive everyday items.",
+                "D. The Netherlands regained its monopoly through botanical gardens."
+              ],
+              "answer": "C. Expanded global production made spices inexpensive everyday items.",
+              "explanation": "Paragraph F states that as planters spread these crops to Grenada, Zanzibar, and Penang, 'global supply surged and prices collapsed', turning spices into affordable kitchen staples. (উৎপাদন বেড়ে যাওয়ায় দাম কমে মসলা সাধারণ রান্নার উপাদানে পরিণত হয়।)"
+            }
+          ]
+        },
+        {
+          "id": "p2-g3",
+          "rangeLabel": "Questions 23–26",
+          "instruction": "Complete the summary below. Choose ONE WORD AND/OR A NUMBER from the passage for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 23,
+              "type": "fill",
+              "prompt": "In ___, Vasco da Gama sailed around the Cape of Good Hope and reached India's Malabar Coast.",
+              "answer": "1498",
+              "explanation": "Paragraph B: 'until Vasco da Gama rounded the Cape of Good Hope in 1498 and anchored off India's Malabar Coast.' (সঠিক উত্তর: 1498।)"
+            },
+            {
+              "number": 24,
+              "type": "fill",
+              "prompt": "To collect port duties across the Indian Ocean, Portuguese commanders enforced maritime passes called ___.",
+              "answer": "cartazes",
+              "explanation": "Paragraph C: 'enforce a system of maritime passes known as cartazes.' (সঠিক শব্দ: cartazes।)"
+            },
+            {
+              "number": 25,
+              "type": "fill",
+              "prompt": "Under the 1667 Treaty of Breda, Britain handed over the tiny island of ___ in exchange for New Amsterdam.",
+              "answer": "Run",
+              "explanation": "Paragraph E: 'Britain formally surrendered Run to the Netherlands in exchange for a modestly populated Dutch fur-trading settlement.' (সঠিক শব্দ: Run।)"
+            },
+            {
+              "number": 26,
+              "type": "fill",
+              "prompt": "French horticulturist Pierre Poivre smuggled live nutmeg and clove ___ to Mauritius and Réunion.",
+              "answer": "seedlings",
+              "explanation": "Paragraph F: 'smuggled live nutmeg and clove seedlings out of Dutch territory and successfully propagated them on Mauritius and Réunion.' (সঠিক শব্দ: seedlings।)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "title": "Flow State Neuroscience and Peak Creative Performance",
+      "subtitle": "You should spend about 20 minutes on Questions 27–40, which are based on Reading Passage 3 below.",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "When jazz musicians improvise seamlessly on stage, surgeons navigate intricate reconstructive procedures, or software architects lose track of hours while solving an elegant algorithmic problem, they frequently describe a remarkably similar subjective state. Hungarian-American psychologist Mihaly Csikszentmihalyi coined the term 'flow' in the 1970s to capture this condition of effortless absorption, in which self-consciousness recedes, time appears to compress or stretch, and action merges seamlessly with awareness. For decades, flow was studied mainly through retrospective questionnaires and personal interviews. Only in the last fifteen years have portable brain-imaging tools and mobile sensors allowed neuroscientists to observe what actually happens inside the living skull during peak creative engagement."
+        },
+        {
+          "label": "B",
+          "text": "One of the most counterintuitive findings from modern neuroimaging is that intense creative flow does not correspond to a uniform surge of brain activity. In landmark functional MRI studies of improvising jazz pianists and freestyle rappers, neuroscientist Charles Limb observed heightened activation in the medial prefrontal cortex—a region closely linked to autobiographical self-expression—paired with a striking deactivation of the dorsolateral prefrontal cortex. Because the dorsolateral area governs conscious self-monitoring, impulse inhibition, and critical evaluation, its temporary quieting—termed 'transient hypofrontality' by Arne Dietrich—appears to silence the inner critic, enabling spontaneous ideas to surface without premature censorship."
+        },
+        {
+          "label": "C",
+          "text": "Neurochemistry also plays a pivotal role in sustaining this delicate balance between deep focus and cognitive originality. As a practitioner enters flow, the brain releases a finely tuned cascade of potent neurotransmitters: norepinephrine sharpens attentional arousal, dopamine boosts pattern recognition and intellectual curiosity, and endorphins dampen perceptions of physical fatigue. Crucially, this chemical cocktail does not erupt spontaneously during passive relaxation or mindless entertainment. Laboratory experiments consistently confirm Csikszentmihalyi's classic 'challenge-skill ratio': flow emerges most reliably when a task's difficulty sits roughly four per cent above an individual's current comfort zone—demanding enough to prevent boredom, yet attainable enough to avoid debilitating anxiety."
+        },
+        {
+          "label": "D",
+          "text": "Recent electroencephalography (EEG) studies have further refined our understanding by tracking rapid brainwave rhythms across different stages of creative work. Rather than remaining locked in high-frequency beta waves typically associated with analytical stress and rigid planning, experienced practitioners in flow frequently display elevated alpha and theta oscillations along the boundary between conscious reasoning and subconscious association. Simultaneously, functional connectivity shifts away from the default mode network—responsible for anxious rumination and social worry—toward tighter coupling between sensory-motor circuits and the salience network, which dynamically filters relevant environmental cues from background distractions."
+        },
+        {
+          "label": "E",
+          "text": "Despite the commercial enthusiasm surrounding 'flow hacking' in corporate coaching and popular wellness media, cognitive neuroscientists warn against oversimplifying the phenomenon. Transient hypofrontality alone cannot generate technical mastery; a novice pianist who turns off self-criticism will simply play erratic notes rather than inspired jazz. True creative flow depends on years of deliberate, effortful practice that encodes complex motor and conceptual routines into implicit memory, freeing conscious attention for higher-level invention. Furthermore, creative breakthroughs rarely finish inside flow: once novel drafts, designs, or melodies emerge during uninhibited exploration, the executive control network must re-engage to refine, edit, and verify the final work."
+        },
+        {
+          "label": "F",
+          "text": "Understanding these underlying neural mechanics carries profound practical implications for modern knowledge work and organisational design. Because entering deep flow typically requires fifteen to twenty minutes of uninterrupted immersion, workplaces structured around constant instant messaging, open-plan office noise, and fragmented calendar meetings systematically dismantle the cognitive conditions needed for high-value output. Organisations that deliberately protect multi-hour 'deep work' blocks, set clear immediate goals, and offer rapid, non-punitive feedback consistently report both higher creative quality and lower employee burnout. Far from being a mystical gift reserved for rare artistic geniuses, flow represents an accessible biological state that anyone can cultivate—provided our daily environments allow the brain to reach it."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p3-g1",
+          "rangeLabel": "Questions 27–31",
+          "instruction": "Do the following statements agree with the views of the writer in Reading Passage 3? Choose YES if the statement agrees with the views of the writer, NO if the statement contradicts the views of the writer, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+          "type": "ynng",
+          "questions": [
+            {
+              "number": 27,
+              "type": "ynng",
+              "prompt": "Neuroimaging evidence shows that creative flow involves turning up activity evenly across every region of the brain.",
+              "answer": "NO",
+              "explanation": "Paragraph B states that intense creative flow 'does not correspond to a uniform surge of brain activity' and actually involves deactivation of the dorsolateral prefrontal cortex. (নিউরোইমেজিং দেখায় যে ফ্লো অবস্থায় মস্তিষ্কের সব অংশ সমানভাবে সক্রিয় হয় না, বরং কিছু অংশ শান্ত হয়ে যায়।)"
+            },
+            {
+              "number": 28,
+              "type": "ynng",
+              "prompt": "Tasks that are slightly beyond a person's existing comfort level are the most effective triggers for flow.",
+              "answer": "YES",
+              "explanation": "Paragraph C confirms that flow emerges most reliably 'when a task's difficulty sits roughly four per cent above an individual's current comfort zone.' (ব্যক্তির বর্তমান দক্ষতার চেয়ে সামান্য কঠিন কাজ ফ্লো তৈরির জন্য সবচেয়ে কার্যকর।)"
+            },
+            {
+              "number": 29,
+              "type": "ynng",
+              "prompt": "Surgeons achieve deeper theta-wave states during flow than professional jazz musicians do.",
+              "answer": "NOT GIVEN",
+              "explanation": "While surgeons and jazz musicians are both mentioned, the passage never compares the depth of their theta-wave states. (সার্জন ও জ্যাজ মিউজিশিয়ানদের থিটা ওয়েভের গভীরতা তুলনা করা হয়নি।)"
+            },
+            {
+              "number": 30,
+              "type": "ynng",
+              "prompt": "Silencing the inner critic is sufficient on its own for a beginner to produce masterful creative work.",
+              "answer": "NO",
+              "explanation": "Paragraph E explicitly rejects this: 'Transient hypofrontality alone cannot generate mastery; a novice pianist who turns off self-criticism will simply play erratic notes rather than inspired jazz.' (শুধু আত্মসমালোচনা বন্ধ করলেই নবীনরা দারুণ সৃজনশীল কাজ করতে পারে না, এর জন্য দীর্ঘ অনুশীলন প্রয়োজন।)"
+            },
+            {
+              "number": 31,
+              "type": "ynng",
+              "prompt": "Frequent digital notifications and fragmented meetings make it difficult for office workers to enter flow.",
+              "answer": "YES",
+              "explanation": "Paragraph F argues that because deep flow takes 15–20 minutes of uninterrupted immersion, constant instant messaging, open-plan noise, and fragmented meetings 'systematically dismantle the cognitive conditions needed for high-value output.' (বারবার মেসেজ ও মিটিংয়ের ব্যাঘাতের কারণে কর্মক্ষেত্রে ফ্লো অবস্থা তৈরি করা কঠিন হয়ে পড়ে।)"
+            }
+          ]
+        },
+        {
+          "id": "p3-g2",
+          "rangeLabel": "Questions 32–36",
+          "instruction": "Choose the correct letter, A, B, C or D.",
+          "type": "mcq",
+          "questions": [
+            {
+              "number": 32,
+              "type": "mcq",
+              "prompt": "In Charles Limb's brain-imaging studies of improvising musicians, what was the effect of reduced dorsolateral prefrontal activity?",
+              "options": [
+                "A. It caused musicians to forget rehearsed finger movements.",
+                "B. It lowered self-censorship so spontaneous ideas could emerge.",
+                "C. It prevented the medial prefrontal cortex from functioning.",
+                "D. It induced severe physical fatigue during performance."
+              ],
+              "answer": "B. It lowered self-censorship so spontaneous ideas could emerge.",
+              "explanation": "Paragraph B explains that quieting the dorsolateral prefrontal cortex 'appears to silence the inner critic, enabling spontaneous ideas to surface without premature censorship.' (ডরসোল্যাটারাল প্রিফ্রন্টাল কর্টেক্স শান্ত হলে আত্মসমালোচনা কমে এবং স্বতঃস্ফূর্ত ভাবনা বেরিয়ে আসে।)"
+            },
+            {
+              "number": 33,
+              "type": "mcq",
+              "prompt": "According to Paragraph C, what role does dopamine play during a flow episode?",
+              "options": [
+                "A. It eliminates the need for prior skill training.",
+                "B. It triggers passive relaxation after a difficult meeting.",
+                "C. It enhances curiosity and the recognition of patterns.",
+                "D. It blocks norepinephrine from raising alertness."
+              ],
+              "answer": "C. It enhances curiosity and the recognition of patterns.",
+              "explanation": "Paragraph C explicitly states that 'dopamine boosts pattern recognition and curiosity'. (ডোপামিন প্যাটার্ন শনাক্তকরণ ও কৌতূহল বাড়ায়।)"
+            },
+            {
+              "number": 34,
+              "type": "mcq",
+              "prompt": "What shift in brain networks is highlighted by the EEG research described in Paragraph D?",
+              "options": [
+                "A. Activity moves away from rumination networks toward stronger sensory-motor and salience coupling.",
+                "B. High-frequency beta waves completely replace alpha and theta rhythms.",
+                "C. The default mode network becomes dominant to boost social awareness.",
+                "D. Sensory-motor circuits shut down so conscious reasoning can take over."
+              ],
+              "answer": "A. Activity moves away from rumination networks toward stronger sensory-motor and salience coupling.",
+              "explanation": "Paragraph D notes that connectivity shifts away from the default mode network (rumination) toward tighter coupling between sensory-motor circuits and the salience network. (রুমিনেশন নেটওয়ার্ক থেকে সরে গিয়ে সেন্সরি-মোটর ও স্যালিয়েন্স নেটওয়ার্কের সংযোগ দৃঢ় হয়।)"
+            },
+            {
+              "number": 35,
+              "type": "mcq",
+              "prompt": "Why does the writer say that creative breakthroughs rarely finish inside flow?",
+              "options": [
+                "A. Neurotransmitters run out after exactly twenty minutes.",
+                "B. The executive control network must later return to edit and verify the output.",
+                "C. Flow states only occur during physical sports rather than writing.",
+                "D. Implicit memory cannot store complex conceptual routines."
+              ],
+              "answer": "B. The executive control network must later return to edit and verify the output.",
+              "explanation": "Paragraph E explains that after novel drafts or melodies emerge, 'the executive control network must re-engage to refine, edit, and verify the final work.' (নতুন ধারণা তৈরির পর তা পরিমার্জন ও যাচাই করার জন্য এক্সিকিউটিভ কন্ট্রোল নেটওয়ার্ক আবার সক্রিয় হতে হয়।)"
+            },
+            {
+              "number": 36,
+              "type": "mcq",
+              "prompt": "What overall conclusion does the writer draw in Paragraph F about flow?",
+              "options": [
+                "A. It is a rare genetic trait confined to artistic prodigies.",
+                "B. It can be triggered instantly through commercial wellness apps.",
+                "C. It is a natural biological state that depends heavily on supportive work environments.",
+                "D. It increases employee burnout if practised for more than an hour daily."
+              ],
+              "answer": "C. It is a natural biological state that depends heavily on supportive work environments.",
+              "explanation": "Paragraph F concludes that flow is not a mystical gift for rare geniuses, but 'an accessible biological state—provided our environments allow the brain to reach it.' (ফ্লো কোনো অলৌকিক ক্ষমতা নয়, বরং অনুকূল পরিবেশ পেলে সবার জন্যই অর্জনযোগ্য একটি স্বাভাবিক জৈবিক অবস্থা।)"
+            }
+          ]
+        },
+        {
+          "id": "p3-g3",
+          "rangeLabel": "Questions 37–40",
+          "instruction": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 37,
+              "type": "fill",
+              "prompt": "Arne Dietrich used the phrase 'transient ___' to describe the temporary quieting of the dorsolateral prefrontal cortex.",
+              "answer": "hypofrontality",
+              "explanation": "Paragraph B: 'its temporary quieting—termed \"transient hypofrontality\" by Arne Dietrich.' (সঠিক শব্দ: hypofrontality।)"
+            },
+            {
+              "number": 38,
+              "type": "fill",
+              "prompt": "During flow, the brain releases ___ to reduce feelings of physical exhaustion.",
+              "answer": "endorphins",
+              "explanation": "Paragraph C: 'and endorphins dampen physical fatigue.' (সঠিক শব্দ: endorphins।)"
+            },
+            {
+              "number": 39,
+              "type": "fill",
+              "prompt": "Years of deliberate practice store complex motor and conceptual skills within ___ memory.",
+              "answer": "implicit",
+              "explanation": "Paragraph E: 'encodes complex motor and conceptual routines into implicit memory.' (সঠিক শব্দ: implicit।)"
+            },
+            {
+              "number": 40,
+              "type": "fill",
+              "prompt": "Companies that protect uninterrupted work blocks and give quick, non-punitive feedback see better creativity and less employee ___.",
+              "answer": "burnout",
+              "explanation": "Paragraph F: 'consistently report both higher creative quality and lower employee burnout.' (সঠিক শব্দ: burnout।)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

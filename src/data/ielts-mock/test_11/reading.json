@@ -1,0 +1,505 @@
+{
+  "testId": "test-11",
+  "title": "Academic Mock Test 11",
+  "durationMinutes": 60,
+  "passages": [
+    {
+      "part": 1,
+      "title": "Atmospheric Water Harvesters: Pulling Drinking Water from Desert Air",
+      "subtitle": "You should spend about 20 minutes on Questions 1–13, which are based on Reading Passage 1 below.",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "More than two billion people worldwide live in regions experiencing acute freshwater scarcity, where rivers are seasonal and underground aquifers are steadily shrinking. Yet Earth's atmosphere holds an estimated thirteen trillion litres of water vapour at any given moment—far more than flows through all the planet's rivers combined. Even above arid deserts, the air contains measurable moisture. For decades, engineers relied on conventional refrigeration dehumidifiers to condense atmospheric vapour, cooling ambient air below its dew point with electric compressors. However, such machines fail almost completely when relative humidity drops below forty per cent and consume prohibitive amounts of grid electricity."
+        },
+        {
+          "label": "B",
+          "text": "Nature long ago solved the problem of harvesting scarce moisture without external power. Along the rainless coast of the Namib Desert, the darkling beetle climbs windswept sand dunes at dawn and tilts its body into incoming coastal fog. Its wing covers combine microscopic hydrophilic bumps that attract water droplets with waxy troughs that channel the coalesced moisture directly toward its mouth. Inspired by such biological surfaces, early passive fog-catching nets erected on Chilean mountainsides successfully trapped hundreds of litres daily from passing mist, though these mesh collectors remain useless in inland deserts where dense fog rarely forms."
+        },
+        {
+          "label": "C",
+          "text": "A decisive breakthrough arrived with the development of metal-organic frameworks, or MOFs—crystalline powders engineered at the molecular level to possess extraordinary internal porosity. A single gram of certain zirconium-based MOFs contains an internal surface area comparable to a football pitch. When exposed to cool night air in the Mojave Desert, these sponge-like crystals selectively bind stray water molecules even at relative humidity levels as low as ten per cent. Once morning sunlight warms the sealed glass enclosure, the trapped vapour releases from the pores and condenses on a shaded collector plate as pure liquid water."
+        },
+        {
+          "label": "D",
+          "text": "Because MOF-based harvesters rely solely on ambient sunlight to drive desorption, prototype units have operated entirely off-grid in Arizona and Jordan without batteries or electrical wiring. More recently, materials scientists have also formulated salt-infused hydrogels—soft, gelatinous polymers impregnated with lithium chloride—that absorb several times their own dry weight in nocturnal moisture. Unlike brittle crystalline powders, hydrogels can be cast into flexible sheets at a fraction of the manufacturing cost, making them particularly attractive for low-income rural households that lack piped municipal infrastructure."
+        },
+        {
+          "label": "E",
+          "text": "Despite encouraging field demonstrations, atmospheric water harvesting faces stubborn thermodynamic and economic constraints. Condensing water vapour into liquid releases substantial latent heat, which must be dissipated efficiently or the collector surface warms up and halts condensation. Furthermore, passive solar prototypes typically yield only one to three litres per kilogram of sorbent each day—sufficient for emergency drinking supplies, yet far too modest for irrigated farming or industrial cooling. Critics also point out that rare metals such as zirconium drive up material expenses, while repeated thermal cycling can gradually degrade less stable hydrogel membranes."
+        },
+        {
+          "label": "F",
+          "text": "To bridge the gap between laboratory curiosity and commercial utility, engineers are now designing multi-cycle solar devices that run rapid adsorption and release loops every hour rather than once per night. Paired with affordable aluminium-based frameworks and phase-change heat sinks, next-generation rooftop units aim to supply an entire family's daily drinking needs for less than a few cents per litre. While atmospheric harvesters will never replace desalination plants or watershed conservation at metropolitan scale, hydrologists increasingly view them as an indispensable lifeline for remote clinics, disaster zones, and arid settlements beyond the reach of pipelines."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p1-g1",
+          "rangeLabel": "Questions 1–6",
+          "instruction": "Do the following statements agree with the information given in Reading Passage 1? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+          "type": "tfng",
+          "questions": [
+            {
+              "number": 1,
+              "type": "tfng",
+              "prompt": "Earth's atmosphere contains a greater volume of water than all of the world's rivers put together.",
+              "answer": "TRUE",
+              "explanation": "Paragraph A states that Earth's atmosphere holds an estimated thirteen trillion litres of water vapour—'far more than flows through all the planet's rivers combined.' (প্যারাগ্রাফ A অনুযায়ী, বায়ুমণ্ডলে পৃথিবীর সব নদীর মিলিত পানির চেয়েও বেশি জলীয় বাষ্প রয়েছে।)"
+            },
+            {
+              "number": 2,
+              "type": "tfng",
+              "prompt": "Conventional electric dehumidifiers work efficiently even when relative humidity falls below forty per cent.",
+              "answer": "FALSE",
+              "explanation": "Paragraph A explicitly says such machines 'fail almost completely when relative humidity drops below forty per cent.' (আপেক্ষিক আর্দ্রতা ৪০%-এর নিচে নামলে প্রচলিত ডিহিউমিডিফায়ার প্রায় অকার্যকর হয়ে পড়ে।)"
+            },
+            {
+              "number": 3,
+              "type": "tfng",
+              "prompt": "Chilean mountain fog nets have been successfully adapted for use in dry inland deserts.",
+              "answer": "FALSE",
+              "explanation": "Paragraph B notes that 'these mesh collectors remain useless in inland deserts where dense fog rarely forms.' (ঘন কুয়াশা না থাকায় অভ্যন্তরীণ মরুভূমিতে ফগ-ক্যাচিং জাল অকেজো।)"
+            },
+            {
+              "number": 4,
+              "type": "tfng",
+              "prompt": "The Mojave Desert field trial of MOF harvesters lasted longer than the trial conducted in Jordan.",
+              "answer": "NOT GIVEN",
+              "explanation": "Paragraphs C and D mention Mojave Desert, Arizona, and Jordan, but never compare the duration of the trials. (প্যাসেজে পরীক্ষাগুলোর সময়কালের তুলনা করা হয়নি।)"
+            },
+            {
+              "number": 5,
+              "type": "tfng",
+              "prompt": "Salt-infused hydrogels are generally less expensive to manufacture than crystalline MOF powders.",
+              "answer": "TRUE",
+              "explanation": "Paragraph D states that hydrogels 'can be cast into flexible sheets at a fraction of the manufacturing cost' compared with brittle crystalline powders. (হাইড্রোজেল তৈরি করতে ক্রিস্টালিন পাউডারের তুলনায় অনেক কম খরচ হয়।)"
+            },
+            {
+              "number": 6,
+              "type": "tfng",
+              "prompt": "Hydrologists expect atmospheric water harvesters to replace coastal desalination plants in major cities.",
+              "answer": "FALSE",
+              "explanation": "Paragraph F explicitly states that 'atmospheric harvesters will never replace desalination plants or watershed conservation at metropolitan scale.' (বড় শহরের ডিস্যালিনেশন প্ল্যান্টের বিকল্প এটি কখনোই হবে না।)"
+            }
+          ]
+        },
+        {
+          "id": "p1-g2",
+          "rangeLabel": "Questions 7–13",
+          "instruction": "Complete the notes below. Choose ONE WORD ONLY from the passage for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 7,
+              "type": "fill",
+              "prompt": "The Namib Desert darkling beetle uses waxy ___ on its wing covers to direct water droplets toward its mouth.",
+              "answer": "troughs",
+              "explanation": "Paragraph B: 'waxy troughs that channel the coalesced moisture directly toward its mouth.' (সঠিক শব্দ: troughs।)"
+            },
+            {
+              "number": 8,
+              "type": "fill",
+              "prompt": "A single gram of zirconium-based MOF has an internal surface area roughly equal to a football ___.",
+              "answer": "pitch",
+              "explanation": "Paragraph C: 'contains an internal surface area comparable to a football pitch.' (সঠিক শব্দ: pitch।)"
+            },
+            {
+              "number": 9,
+              "type": "fill",
+              "prompt": "During the day, solar heat releases trapped vapour from MOF crystals so it condenses on a shaded ___ plate.",
+              "answer": "collector",
+              "explanation": "Paragraph C: 'the trapped vapour releases from the pores and condenses on a shaded collector plate as pure liquid water.' (সঠিক শব্দ: collector।)"
+            },
+            {
+              "number": 10,
+              "type": "fill",
+              "prompt": "Soft polymers infused with lithium chloride are known as ___ and can absorb multiple times their dry weight.",
+              "answer": "hydrogels",
+              "explanation": "Paragraph D: 'formulated salt-infused hydrogels—soft, gelatinous polymers impregnated with lithium chloride—that absorb several times their own dry weight.' (সঠিক শব্দ: hydrogels।)"
+            },
+            {
+              "number": 11,
+              "type": "fill",
+              "prompt": "Condensing vapour produces latent ___, which must be removed to keep condensation going.",
+              "answer": "heat",
+              "explanation": "Paragraph E: 'Condensing water vapour into liquid releases substantial latent heat, which must be dissipated efficiently.' (সঠিক শব্দ: heat।)"
+            },
+            {
+              "number": 12,
+              "type": "fill",
+              "prompt": "Repeated heating and cooling cycles can slowly weaken less durable hydrogel ___.",
+              "answer": "membranes",
+              "explanation": "Paragraph E: 'repeated thermal cycling can gradually degrade less stable hydrogel membranes.' (সঠিক শব্দ: membranes।)"
+            },
+            {
+              "number": 13,
+              "type": "fill",
+              "prompt": "New rooftop harvesters combine affordable ___ frameworks with phase-change heat sinks to run hourly cycles.",
+              "answer": "aluminium",
+              "explanation": "Paragraph F: 'Paired with affordable aluminium-based frameworks and phase-change heat sinks, next-generation rooftop units...' (সঠিক শব্দ: aluminium।)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "title": "Phoenician Purple Dye: The Chemistry and Commerce of Antiquity",
+      "subtitle": "You should spend about 20 minutes on Questions 14–26, which are based on Reading Passage 2 below.",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Long before synthetic aniline pigments transformed the modern textile industry, a single colour stood above all others as the ultimate emblem of wealth, prestige, and imperial authority across the ancient Mediterranean: Tyrian purple. Produced chiefly in the bustling Phoenician coastal cities of Tyre and Sidon from at least 1500 BCE, this deep reddish-violet hue did not come from crushed berries, cultivated roots, or mineral ores, but from the tiny hypobranchial glands of predatory sea snails belonging to the Muricidae family. Remarkably, unlike ordinary botanical dyes that faded rapidly after repeated washing, Tyrian purple grew richer and more luminous with prolonged exposure to sunlight and sea air."
+        },
+        {
+          "label": "B",
+          "text": "Extracting the prized pigment was an extraordinarily labour-intensive and foul-smelling enterprise that demanded vast coastal workforces. Coastal fishermen baited wicker baskets with rotting fish to lure thousands of spiny murex snails from rocky seabeds and shallow reefs. Workers then cracked each hard shell individually to excise the minuscule gland, yielding only a single drop of clear mucus per creature. Modern experimental archaeologists estimate that approximately ten thousand snails were required to produce a single gram of pure dye—barely enough to colour the decorative hem of one woollen tunic. Because decomposing shellfish generated an overpowering stench, ancient dye works were deliberately situated downwind of residential quarters along rocky shorelines."
+        },
+        {
+          "label": "C",
+          "text": "For centuries, the biochemical transformation behind the dye puzzled observers, since fresh snail mucus appears pale yellow or colourless. Today, organic chemists understand that the gland secretes colourless brominated precursors alongside an enzyme called purpurase. Once exposed to oxygen and ultraviolet sunlight, enzymatic hydrolysis converts these compounds into 6,6'-dibromoindigo, the stable purple molecule responsible for the famed hue. Skilled Phoenician dyers empirically mastered this chemistry without modern instruments: by simmering the glands in lead or tin vats with alkaline wood ash and controlling sunlight exposure, they shifted the final shade from crimson-violet to deep blue-purple."
+        },
+        {
+          "label": "D",
+          "text": "The extreme scarcity and visual brilliance of Tyrian purple turned it into a cornerstone of Mediterranean maritime commerce. Phoenician merchants established dyeing stations and trading colonies from Cyprus and Crete to Carthage and southern Spain, exchanging purple-dyed wool for silver, tin, and grain. By the height of the Roman Empire, a single pound of double-dyed purple wool commanded a price equivalent to three times its weight in gold. Roman emperors eventually enacted strict sumptuary laws reserving full purple garments exclusively for the imperial household, while senators were permitted only a narrow purple stripe along their white togas."
+        },
+        {
+          "label": "E",
+          "text": "Such relentless demand carried a steep ecological toll that archaeological excavations continue to uncover. Massive heaps of crushed murex shells—some several metres deep—still line the ancient harbours of Tyre, Sidon, and Meninx in modern Tunisia. Marine zoologists analysing shell dimensions across successive strata have noted a progressive decline in average snail size during peak Roman production, a classic signature of severe overharvesting. When local beds became depleted, dye workshops had to import live snails in perforated seawater tanks or relocate operations entirely to untouched rocky inlets further west."
+        },
+        {
+          "label": "F",
+          "text": "The ancient industry survived in reduced form under Byzantine patronage until the fall of Constantinople in 1453 severed imperial workshops from their Levantine supply networks, causing the intricate vat-fermentation recipes to vanish from European memory. Only in the nineteenth century did French zoologist Henri de Lacaze-Duthiers rediscover the photochemical process by observing fishermen painting garments with snail fluid on a Spanish beach. Today, chemical analysis of microscopic dye traces on ancient textiles helps historians reconstruct Bronze Age trade routes, while conservationists protect vulnerable Mediterranean murex populations from modern commercial exploitation."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p2-g1",
+          "rangeLabel": "Questions 14–18",
+          "instruction": "Reading Passage 2 has six paragraphs, A–F. Which paragraph contains the following information? Choose the correct letter, A–F, for each question.",
+          "type": "match",
+          "sharedOptions": ["A", "B", "C", "D", "E", "F"],
+          "questions": [
+            {
+              "number": 14,
+              "type": "match",
+              "prompt": "Legal restrictions dictating who was permitted to wear fully purple clothing.",
+              "answer": "D",
+              "explanation": "Paragraph D describes Roman sumptuary laws reserving full purple garments exclusively for the imperial household, while senators wore only a narrow stripe. (প্যারাগ্রাফ D-তে রোমান সম্রাটদের বেগুনি পোশাক পরার আইনি বিধিনিষেধের কথা আছে।)"
+            },
+            {
+              "number": 15,
+              "type": "match",
+              "prompt": "Physical evidence from excavation layers showing that snail populations were overexploited.",
+              "answer": "E",
+              "explanation": "Paragraph E explains that analysing shell dimensions across successive strata revealed a progressive decline in average snail size—a signature of severe overharvesting. (প্যারাগ্রাফ E-তে খননকৃত স্তরে শামুকের আকার ছোট হয়ে যাওয়ার প্রমাণ আছে।)"
+            },
+            {
+              "number": 16,
+              "type": "match",
+              "prompt": "Why ancient dyeing workshops were built away from inhabited city neighbourhoods.",
+              "answer": "B",
+              "explanation": "Paragraph B states that because decomposing shellfish generated an overpowering stench, ancient dye works were deliberately situated downwind of residential quarters. (প্যারাগ্রাফ B-তে দুর্গন্ধের কারণে আবাসিক এলাকার বাইরে কারখানা তৈরির কথা বলা হয়েছে।)"
+            },
+            {
+              "number": 17,
+              "type": "match",
+              "prompt": "The historical event that brought an end to the traditional Byzantine dye recipes.",
+              "answer": "F",
+              "explanation": "Paragraph F notes that the fall of Constantinople in 1453 severed imperial workshops from Levantine supply networks, causing the recipes to vanish. (প্যারাগ্রাফ F-তে ১৪৫৩ সালে কনস্টান্টিনোপলের পতনের কথা উল্লেখ আছে।)"
+            },
+            {
+              "number": 18,
+              "type": "match",
+              "prompt": "An explanation of how light and oxygen convert pale snail secretion into a lasting purple pigment.",
+              "answer": "C",
+              "explanation": "Paragraph C details how exposure to oxygen and ultraviolet sunlight triggers enzymatic hydrolysis via purpurase to form 6,6'-dibromoindigo. (প্যারাগ্রাফ C-তে আলো ও অক্সিজেনের রাসায়নিক বিক্রিয়ার ব্যাখ্যা আছে।)"
+            }
+          ]
+        },
+        {
+          "id": "p2-g2",
+          "rangeLabel": "Questions 19–22",
+          "instruction": "Choose the correct letter, A, B, C or D.",
+          "type": "mcq",
+          "questions": [
+            {
+              "number": 19,
+              "type": "mcq",
+              "prompt": "What distinguished Tyrian purple from standard plant-based dyes in antiquity?",
+              "options": [
+                "A. It could be extracted quickly from abundant coastal berries.",
+                "B. It became deeper and brighter rather than fading in sunlight.",
+                "C. It required no heating or chemical preparation before use.",
+                "D. It adhered only to linen rather than woollen fabrics."
+              ],
+              "answer": "B. It became deeper and brighter rather than fading in sunlight.",
+              "explanation": "Paragraph A states that unlike ordinary botanical dyes that faded, Tyrian purple 'grew richer and more luminous with prolonged exposure to sunlight and sea air.' (সাধারণ উদ্ভিজ্জ রঙের মতো বিবর্ণ না হয়ে রোদে এটি আরও উজ্জ্বল হতো।)"
+            },
+            {
+              "number": 20,
+              "type": "mcq",
+              "prompt": "According to Paragraph C, how did Phoenician dyers vary the shade of their purple cloth?",
+              "options": [
+                "A. By mixing crushed mineral ores into the boiling vats.",
+                "B. By using freshwater snails instead of marine species.",
+                "C. By adjusting alkaline ash, metal vats, and exposure to sunlight.",
+                "D. By freezing the mucus glands before enzymatic hydrolysis began."
+              ],
+              "answer": "C. By adjusting alkaline ash, metal vats, and exposure to sunlight.",
+              "explanation": "Paragraph C explains that by simmering glands in lead or tin vats with alkaline wood ash and controlling sunlight exposure, dyers shifted the shade from crimson-violet to deep blue-purple. (ক্ষারীয় ছাই, ধাতব পাত্র ও সূর্যের আলো নিয়ন্ত্রণ করে রঙের শেড বদলানো হতো।)"
+            },
+            {
+              "number": 21,
+              "type": "mcq",
+              "prompt": "What did dye workshops do when nearby murex snail beds ran low?",
+              "options": [
+                "A. They switched permanently to cheaper synthetic aniline dyes.",
+                "B. They farmed murex snails inside inland freshwater ponds.",
+                "C. They shipped live snails in seawater tanks or moved to new inlets.",
+                "D. They boiled discarded shells a second time to recover leftover pigment."
+              ],
+              "answer": "C. They shipped live snails in seawater tanks or moved to new inlets.",
+              "explanation": "Paragraph E states that when local beds became depleted, workshops 'had to import live snails in perforated seawater tanks or relocate operations entirely to untouched rocky inlets further west.' (স্থানীয় শামুক কমে গেলে সমুদ্রের পানির ট্যাংকে জীবন্ত শামুক আনা হতো বা নতুন জায়গায় কারখানা সরানো হতো।)"
+            },
+            {
+              "number": 22,
+              "type": "mcq",
+              "prompt": "How did Henri de Lacaze-Duthiers rediscover the dye's photochemical reaction in the nineteenth century?",
+              "options": [
+                "A. By translating a lost Byzantine manual found in Constantinople.",
+                "B. By watching Spanish fishermen mark clothing with snail fluid.",
+                "C. By excavating sealed bronze vats beneath the harbour of Tyre.",
+                "D. By synthesising brominated compounds in a Paris laboratory."
+              ],
+              "answer": "B. By watching Spanish fishermen mark clothing with snail fluid.",
+              "explanation": "Paragraph F notes that he rediscovered the photochemical process 'by observing fishermen painting garments with snail fluid on a Spanish beach.' (স্পেনের সৈকতে জেলেদের শামুকের রস দিয়ে কাপড়ে দাগ দিতে দেখে তিনি এটি পুনরাবিষ্কার করেন।)"
+            }
+          ]
+        },
+        {
+          "id": "p2-g3",
+          "rangeLabel": "Questions 23–26",
+          "instruction": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 23,
+              "type": "fill",
+              "prompt": "Fishermen trapped murex snails using wicker ___ baited with rotting fish.",
+              "answer": "baskets",
+              "explanation": "Paragraph B: 'Coastal fishermen baited wicker baskets with rotting fish to lure thousands of spiny murex snails.' (সঠিক শব্দ: baskets।)"
+            },
+            {
+              "number": 24,
+              "type": "fill",
+              "prompt": "An enzyme known as ___ triggers the chemical conversion of colourless precursors into purple pigment.",
+              "answer": "purpurase",
+              "explanation": "Paragraph C: 'the gland secretes colourless brominated precursors alongside an enzyme called purpurase.' (সঠিক শব্দ: purpurase।)"
+            },
+            {
+              "number": 25,
+              "type": "fill",
+              "prompt": "Phoenician traders exchanged purple wool for commodities such as silver, ___, and grain.",
+              "answer": "tin",
+              "explanation": "Paragraph D: 'exchanging purple-dyed wool for silver, tin, and grain.' (সঠিক শব্দ: tin।)"
+            },
+            {
+              "number": 26,
+              "type": "fill",
+              "prompt": "Roman senators were restricted to wearing a narrow purple ___ on their white togas.",
+              "answer": "stripe",
+              "explanation": "Paragraph D: 'senators were permitted only a narrow purple stripe along their white togas.' (সঠিক শব্দ: stripe।)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "title": "Human Echolocation and Auditory Spatial Mapping",
+      "subtitle": "You should spend about 20 minutes on Questions 27–40, which are based on Reading Passage 3 below.",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "When most people think of echolocation, they picture bats darting effortlessly through midnight caves or dolphins scanning murky ocean depths with high-frequency ultrasonic clicks. Yet human beings also possess a remarkable latent capacity to perceive physical space through reflected sound. A small number of blind individuals have honed this ability to an astonishing level of precision, producing sharp, rapid clicks with the tip of the tongue against the palate and listening carefully to the returning acoustic waves. From subtle shifts in echo timing, loudness, and pitch, expert echolocators can identify open doorways, judge the distance of parked cars, and even distinguish a dense brick wall from a leafy hedge while walking or cycling."
+        },
+        {
+          "label": "B",
+          "text": "For much of the twentieth century, mainstream psychology attributed confident blind navigation to a vague, poorly understood phenomenon dubbed 'facial vision', under the mistaken impression that sensitive skin receptors on the cheeks detected minute air-pressure changes near solid obstacles. Controlled laboratory experiments in the 1940s overturned that long-standing assumption conclusively: when blindfolded participants wore tightly fitted earplugs, their obstacle-avoidance accuracy collapsed immediately, whereas covering their faces with thick cloth hoods while leaving their ears completely unobstructed had virtually no effect. The sense was purely auditory, powered by unconscious or deliberate interpretation of ambient echoes bouncing off surrounding geometry."
+        },
+        {
+          "label": "C",
+          "text": "Modern neuroimaging has revealed something even more remarkable about how the human brain constructs an echo-based map of the world. In landmark functional MRI studies led by neuroscientist Lore Thaler, blind expert echolocators listened to recorded tongue clicks and their faint reflections inside a brain scanner. Rather than activating only the auditory cortex, the returning echoes sparked robust activity in the primary visual cortex—the very region at the back of the brain normally dedicated to processing signals from the eyes. Crucially, echoes returning from objects on the left stimulated the right visual hemisphere and vice versa, mirroring the spatial layout of ordinary sight."
+        },
+        {
+          "label": "D",
+          "text": "This striking cross-modal recruitment directly challenges the traditional textbook view that sensory regions of the cerebral cortex are rigidly hardwired from birth for a single sense. Instead, cognitive neuroscientists increasingly propose a flexible 'metamodal' model of brain organisation, in which cortical areas are specialised for specific computational tasks—such as mapping three-dimensional spatial layout—regardless of whether the raw input arrives via photons on the retina or sound waves on the eardrum. Because visual regions naturally excel at fine-grained spatial computation, a brain deprived of ocular input readily repurposes that neural real estate to decode directional echoes."
+        },
+        {
+          "label": "E",
+          "text": "Equally surprising is recent evidence showing that human echolocation is not an exclusive gift restricted to people blind from infancy. In a ten-week training programme conducted at Durham University, both blind adults and sighted volunteers wearing blindfolds learned to produce consistent palatal clicks and navigate unfamiliar indoor mazes. By the end of the course, sighted novices performed almost as accurately as blind trainees on size-discrimination and corridor-alignment tasks, and brain scans showed emerging echo-related responses in their visual cortices as well. Age also proved far less of a barrier than previously assumed, with participants in their seventies acquiring reliable spatial skills."
+        },
+        {
+          "label": "F",
+          "text": "Despite these encouraging findings, rehabilitation specialists caution against treating echolocation as a universal substitute for traditional mobility aids. Busy urban intersections filled with traffic roar, sirens, and rain can easily mask faint tongue-click reflections, making a white cane or guide dog indispensable for detecting drop-offs and silent electric vehicles. Furthermore, some newly blinded learners hesitate to click aloud in public out of fear of social stigma. Nevertheless, integrating structured echolocation instruction alongside conventional mobility training offers a powerful, low-cost tool that deepens spatial independence and underscores the extraordinary adaptability of the human brain."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p3-g1",
+          "rangeLabel": "Questions 27–31",
+          "instruction": "Do the following statements agree with the claims of the writer in Reading Passage 3? Choose YES if the statement agrees with the claims of the writer, NO if the statement contradicts the claims of the writer, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+          "type": "ynng",
+          "questions": [
+            {
+              "number": 27,
+              "type": "ynng",
+              "prompt": "Experienced human echolocators can tell the difference between solid structures and foliage using sound reflections.",
+              "answer": "YES",
+              "explanation": "Paragraph A states that expert echolocators can 'even distinguish a dense brick wall from a leafy hedge while walking or cycling.' (দক্ষ ইকোলোকেটররা ইটের দেয়াল ও পাতাময় ঝোপের পার্থক্য বুঝতে পারে।)"
+            },
+            {
+              "number": 28,
+              "type": "ynng",
+              "prompt": "Experiments in the 1940s confirmed that skin receptors on the cheeks play a vital role in obstacle detection.",
+              "answer": "NO",
+              "explanation": "Paragraph B says 1940s experiments 'overturned that assumption conclusively'—covering the face had virtually no effect, whereas earplugs destroyed accuracy. (১৯৪০-এর দশকের পরীক্ষা প্রমাণ করে যে এটি ত্বক নয়, পুরোপুরি শ্রবণশক্তিনির্ভর।)"
+            },
+            {
+              "number": 29,
+              "type": "ynng",
+              "prompt": "Lore Thaler's MRI research demonstrated that echoes activate the same left-right spatial pattern in the visual cortex as normal vision.",
+              "answer": "YES",
+              "explanation": "Paragraph C explains that echoes from objects on the left stimulated the right visual hemisphere and vice versa, 'mirroring the spatial layout of ordinary sight.' (প্রতিধ্বনি সাধারণ দৃষ্টির মতোই বিপরীত ভিজ্যুয়াল হেমিস্ফিয়ারকে সক্রিয় করে।)"
+            },
+            {
+              "number": 30,
+              "type": "ynng",
+              "prompt": "Guide dogs are generally more expensive to train over a lifetime than structured echolocation programmes.",
+              "answer": "NOT GIVEN",
+              "explanation": "Paragraph F calls echolocation a low-cost tool and mentions guide dogs as indispensable in noisy traffic, but never compares their lifetime training costs. (গাইড ডগের আজীবন প্রশিক্ষণ খরচের সাথে তুলনা করা হয়নি।)"
+            },
+            {
+              "number": 31,
+              "type": "ynng",
+              "prompt": "Rehabilitation experts believe echolocation can completely replace white canes in noisy city streets.",
+              "answer": "NO",
+              "explanation": "Paragraph F explicitly cautions against treating echolocation as a universal substitute, noting that white canes or guide dogs remain indispensable in busy urban intersections. (ব্যস্ত শহরে সাদা ছড়ির বিকল্প হিসেবে ইকোলোকেশনকে দেখা উচিত নয়।)"
+            }
+          ]
+        },
+        {
+          "id": "p3-g2",
+          "rangeLabel": "Questions 32–36",
+          "instruction": "Choose the correct letter, A, B, C or D.",
+          "type": "mcq",
+          "questions": [
+            {
+              "number": 32,
+              "type": "mcq",
+              "prompt": "What did the 1940s cloth-hood and earplug experiments prove about 'facial vision'?",
+              "options": [
+                "A. It depended on subtle airflow sensed across the forehead.",
+                "B. It functioned only in completely silent outdoor environments.",
+                "C. It relied on hearing reflected sound rather than facial skin sensation.",
+                "D. It was an innate reflex present exclusively in children."
+              ],
+              "answer": "C. It relied on hearing reflected sound rather than facial skin sensation.",
+              "explanation": "Paragraph B shows that earplugs caused accuracy to collapse immediately while covering the face with cloth hoods had virtually no effect, proving the sense was purely auditory. (কান বন্ধ করলে দক্ষতা নষ্ট হয় কিন্তু মুখ ঢাকলে কোনো প্রভাব পড়ে না—এতে প্রমাণ হয় এটি শ্রবণনির্ভর।)"
+            },
+            {
+              "number": 33,
+              "type": "mcq",
+              "prompt": "According to the 'metamodal' model described in Paragraph D, how are cortical brain regions organised?",
+              "options": [
+                "A. Each region is permanently restricted to a single sensory organ.",
+                "B. Regions specialise in computational tasks rather than one fixed sense.",
+                "C. Auditory areas shrink whenever visual pathways become active.",
+                "D. Spatial mapping occurs exclusively inside the auditory cortex."
+              ],
+              "answer": "B. Regions specialise in computational tasks rather than one fixed sense.",
+              "explanation": "Paragraph D defines the metamodal model as one where 'cortical areas are specialised for specific computational tasks—such as mapping three-dimensional spatial layout—regardless of whether the input arrives via photons on the retina or sound waves on the eardrum.' (কর্টিক্যাল অঞ্চল নির্দিষ্ট ইন্দ্রিয়ের বদলে নির্দিষ্ট গণনামূলক কাজের জন্য বিশেষায়িত।)"
+            },
+            {
+              "number": 34,
+              "type": "mcq",
+              "prompt": "What was a key finding of the ten-week Durham University training programme?",
+              "options": [
+                "A. Only participants blind since birth could master palatal clicking.",
+                "B. Sighted adults and older learners could also acquire accurate echolocation skills.",
+                "C. Sighted volunteers outperformed blind trainees by a wide margin.",
+                "D. Participants over seventy were unable to align themselves in corridors."
+              ],
+              "answer": "B. Sighted adults and older learners could also acquire accurate echolocation skills.",
+              "explanation": "Paragraph E reports that sighted novices performed almost as accurately as blind trainees and that participants in their seventies also acquired reliable spatial skills. (দৃষ্টিসম্পন্ন প্রাপ্তবয়স্ক ও সত্তরোর্ধ্ব ব্যক্তিরাও সফলভাবে ইকোলোকেশন শিখতে পেরেছেন।)"
+            },
+            {
+              "number": 35,
+              "type": "mcq",
+              "prompt": "Why does Paragraph F mention rain and silent electric vehicles?",
+              "options": [
+                "A. To illustrate environmental conditions where echolocation has practical limits.",
+                "B. To argue that outdoor echolocation should be banned on public roads.",
+                "C. To explain why bats struggle to hunt during urban thunderstorms.",
+                "D. To prove that guide dogs cannot navigate wet pavements safely."
+              ],
+              "answer": "A. To illustrate environmental conditions where echolocation has practical limits.",
+              "explanation": "Paragraph F uses traffic roar, sirens, rain, drop-offs, and silent electric vehicles to show why echolocation cannot universally replace white canes or guide dogs. (বৃষ্টি ও শব্দহীন বৈদ্যুতিক গাড়ি ইকোলোকেশনের বাস্তব সীমাবদ্ধতা বোঝাতে ব্যবহৃত হয়েছে।)"
+            },
+            {
+              "number": 36,
+              "type": "mcq",
+              "prompt": "What overall conclusion does the writer reach in the final paragraph?",
+              "options": [
+                "A. Social stigma will prevent echolocation from ever gaining popularity.",
+                "B. Echolocation works best when combined with traditional mobility aids.",
+                "C. Neuroimaging studies have overstated the brain's cross-modal plasticity.",
+                "D. Formal training programmes are unnecessary for blind navigators."
+              ],
+              "answer": "B. Echolocation works best when combined with traditional mobility aids.",
+              "explanation": "Paragraph F concludes that 'integrating structured echolocation instruction alongside conventional mobility training offers a powerful, low-cost tool.' (প্রচলিত চলাচল প্রশিক্ষণের সাথে ইকোলোকেশন যুক্ত করাই সবচেয়ে কার্যকর।)"
+            }
+          ]
+        },
+        {
+          "id": "p3-g3",
+          "rangeLabel": "Questions 37–40",
+          "instruction": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 37,
+              "type": "fill",
+              "prompt": "Skilled human echolocators generate crisp clicks by snapping the tip of the tongue against the ___.",
+              "answer": "palate",
+              "explanation": "Paragraph A: 'producing sharp, rapid clicks with the tip of the tongue against the palate.' (সঠিক শব্দ: palate।)"
+            },
+            {
+              "number": 38,
+              "type": "fill",
+              "prompt": "In Lore Thaler's brain-scanning research, reflected clicks triggered strong activity in the primary ___ cortex.",
+              "answer": "visual",
+              "explanation": "Paragraph C: 'the returning echoes sparked robust activity in the primary visual cortex.' (সঠিক শব্দ: visual।)"
+            },
+            {
+              "number": 39,
+              "type": "fill",
+              "prompt": "At Durham University, blindfolded sighted trainees learned to navigate unfamiliar indoor ___.",
+              "answer": "mazes",
+              "explanation": "Paragraph E: 'learned to produce consistent palatal clicks and navigate unfamiliar indoor mazes.' (সঠিক শব্দ: mazes।)"
+            },
+            {
+              "number": 40,
+              "type": "fill",
+              "prompt": "Some newly blinded learners feel reluctant to click in public because they worry about social ___.",
+              "answer": "stigma",
+              "explanation": "Paragraph F: 'some newly blinded learners hesitate to click aloud in public out of fear of social stigma.' (সঠিক শব্দ: stigma।)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

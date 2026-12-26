@@ -1,0 +1,673 @@
+{
+  "testId": "test-13",
+  "title": "Academic Mock Test 13",
+  "durationMinutes": 32,
+  "parts": [
+    {
+      "part": 1,
+      "title": "Annual Tech Conference Delegate Registration",
+      "context": "You will hear an American software architect phoning a conference registration desk in Britain to book his delegate pass.",
+      "audioFile": "audio/ielts/test_13/part_1.mp3",
+      "transcript": [
+        {
+          "speaker": "Coordinator",
+          "voice": "gb-female",
+          "text": "Good morning, Meridian Annual Tech Conference registration desk. How may I assist you?"
+        },
+        {
+          "speaker": "Daniel",
+          "voice": "us-male",
+          "text": "Hi, I'm calling from Seattle to register as a delegate for next month's summit in Bristol."
+        },
+        {
+          "speaker": "Coordinator",
+          "voice": "gb-female",
+          "text": "Delighted to help. Could I take your full name and company affiliation first?"
+        },
+        {
+          "speaker": "Daniel",
+          "voice": "us-male",
+          "text": "Sure, it's Daniel Whitmore — that's W-H-I-T-M-O-R-E. I'm a systems architect with Northstar Robotics."
+        },
+        {
+          "speaker": "Coordinator",
+          "voice": "gb-female",
+          "text": "Thank you, Daniel. Are you booking the standard two-day pass, or the full three-day executive pass including the Thursday workshops?"
+        },
+        {
+          "speaker": "Daniel",
+          "voice": "us-male",
+          "text": "I originally planned on the two-day pass, but I really want the robotics workshop, so let's make it the executive pass. My colleague gave me discount code MT 6418."
+        },
+        {
+          "speaker": "Coordinator",
+          "voice": "gb-female",
+          "text": "That code works nicely! Normally the executive pass is 490 pounds, and with your partner discount it drops to 415 pounds. Which afternoon breakout track would you prefer — Cloud Security, Quantum Computing, or Sustainable Hardware?"
+        },
+        {
+          "speaker": "Daniel",
+          "voice": "us-male",
+          "text": "Put me down for Sustainable Hardware. Also, do I need to note dietary requirements for the gala dinner?"
+        },
+        {
+          "speaker": "Coordinator",
+          "voice": "gb-female",
+          "text": "Yes please, especially allergies. The dinner is on 18 October at the Harbourside Pavilion, though badge collection opens earlier on 16 October."
+        },
+        {
+          "speaker": "Daniel",
+          "voice": "us-male",
+          "text": "I'm vegetarian, no nut allergies. And is there a shuttle bus from Bristol Temple Meads station?"
+        },
+        {
+          "speaker": "Coordinator",
+          "voice": "gb-female",
+          "text": "Yes, electric shuttles depart every fifteen minutes from the north courtyard — just show your digital QR code when boarding."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p1-g1",
+          "rangeLabel": "Questions 1–10",
+          "instruction": "Complete the registration form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 1,
+              "type": "fill",
+              "prompt": "Delegate surname: Daniel ___",
+              "answer": "Whitmore",
+              "acceptedAnswers": ["Whitmore", "whitmore"],
+              "explanation": "Daniel spells his surname clearly: W-H-I-T-M-O-R-E. (ড্যানিয়েল তার পদবি বানান করে বলেন: Whitmore।)"
+            },
+            {
+              "number": 2,
+              "type": "fill",
+              "prompt": "Company name: ___ Robotics",
+              "answer": "Northstar",
+              "acceptedAnswers": ["Northstar", "northstar"],
+              "explanation": "Daniel says: 'I'm a systems architect with Northstar Robotics.' (তার কোম্পানির নাম Northstar Robotics।)"
+            },
+            {
+              "number": 3,
+              "type": "fill",
+              "prompt": "Selected pass type: three-day ___ pass",
+              "answer": "executive",
+              "acceptedAnswers": ["executive", "Executive"],
+              "explanation": "He initially considered the two-day pass (distractor), then chooses the three-day 'executive' pass. (তিনি তিন দিনের executive পাস বেছে নেন।)"
+            },
+            {
+              "number": 4,
+              "type": "fill",
+              "prompt": "Partner discount code: MT ___",
+              "answer": "6418",
+              "acceptedAnswers": ["6418"],
+              "explanation": "Daniel provides the discount code MT 6418. (ডিসকাউন্ট কোডটি হলো MT 6418।)"
+            },
+            {
+              "number": 5,
+              "type": "fill",
+              "prompt": "Discounted registration fee: £___",
+              "answer": "415",
+              "acceptedAnswers": ["415", "£415"],
+              "explanation": "£490 is the normal price; with the partner discount it drops to £415. (ছাড়ের পর ফি £415।)"
+            },
+            {
+              "number": 6,
+              "type": "fill",
+              "prompt": "Chosen breakout track: ___ Hardware",
+              "answer": "Sustainable",
+              "acceptedAnswers": ["Sustainable", "sustainable"],
+              "explanation": "Daniel selects 'Sustainable Hardware' from the three afternoon tracks. (তিনি Sustainable Hardware ট্র্যাক বেছে নেন।)"
+            },
+            {
+              "number": 7,
+              "type": "fill",
+              "prompt": "Gala dinner date: ___ October",
+              "answer": "18",
+              "acceptedAnswers": ["18", "18th", "eighteen"],
+              "explanation": "Badge collection opens on 16 October, whereas the gala dinner is on 18 October. (গালা ডিনার ১৮ অক্টোবর অনুষ্ঠিত হবে।)"
+            },
+            {
+              "number": 8,
+              "type": "fill",
+              "prompt": "Gala dinner venue: Harbourside ___",
+              "answer": "Pavilion",
+              "acceptedAnswers": ["Pavilion", "pavilion"],
+              "explanation": "The coordinator states the dinner is at the 'Harbourside Pavilion'. (ডিনারের স্থান Harbourside Pavilion।)"
+            },
+            {
+              "number": 9,
+              "type": "fill",
+              "prompt": "Dietary requirement: ___",
+              "answer": "vegetarian",
+              "acceptedAnswers": ["vegetarian", "Vegetarian"],
+              "explanation": "Daniel says: 'I'm vegetarian, no nut allergies.' (তার খাবারের চাহিদা vegetarian।)"
+            },
+            {
+              "number": 10,
+              "type": "fill",
+              "prompt": "Shuttle bus pick-up point: north ___",
+              "answer": "courtyard",
+              "acceptedAnswers": ["courtyard", "Courtyard"],
+              "explanation": "Electric shuttles depart every fifteen minutes from the 'north courtyard'. (শাটল বাস north courtyard থেকে ছাড়ে।)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "title": "National Maritime Museum Gallery Tour",
+      "context": "You will hear a senior curator introducing a group of visitors to the newly renovated galleries at the National Maritime Museum.",
+      "audioFile": "audio/ielts/test_13/part_2.mp3",
+      "transcript": [
+        {
+          "speaker": "Curator",
+          "voice": "gb-male",
+          "text": "Welcome everyone to the National Maritime Museum. Before we head into the galleries, let me share a few practical updates."
+        },
+        {
+          "speaker": "Curator",
+          "voice": "gb-male",
+          "text": "This sandstone naval warehouse dates back to 1792, though it only became a public museum in 1937, and our glass atrium was added in 2014."
+        },
+        {
+          "speaker": "Curator",
+          "voice": "gb-male",
+          "text": "Please note that our usual noon cannon-firing demonstration in the courtyard is postponed today—not because of rain, nor staff training, but because stonemasons are repointing the courtyard parapet."
+        },
+        {
+          "speaker": "Curator",
+          "voice": "gb-male",
+          "text": "Inside the Polar Exploration Wing, please switch off camera flashes to protect fragile Victorian silk flags. Touchscreens are open to all, and no extra ticket is needed."
+        },
+        {
+          "speaker": "Curator",
+          "voice": "gb-male",
+          "text": "If you stop by the Crow's Nest Café, alongside traditional fish pies and scones, our chef has introduced a smoked mackerel flatbread special for autumn. When finishing your audio tour, place headsets in the blue bin beside the East Archway, rather than the gift shop."
+        },
+        {
+          "speaker": "Curator",
+          "voice": "gb-male",
+          "text": "Now let's preview five flagship galleries you won't want to miss. First, the Navigation Hall displays John Harrison's gleaming brass marine chronometer."
+        },
+        {
+          "speaker": "Curator",
+          "voice": "gb-male",
+          "text": "Moving left, the Shipwrights' Vault houses a hand-carved oak figurehead rescued from an eighteenth-century frigate. Upstairs, the Cartography Room preserves a hand-tinted vellum sea atlas of the Indian Ocean."
+        },
+        {
+          "speaker": "Curator",
+          "voice": "gb-male",
+          "text": "Across the walkway, the Deep-Sea Lab showcases an aluminium submersible capsule used to survey Atlantic trenches. Finally, the Trade Winds Gallery features an intact porcelain tea cargo recovered from a sunken merchant clipper."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p2-g1",
+          "rangeLabel": "Questions 11–15",
+          "instruction": "Choose the correct letter, A, B or C.",
+          "type": "mcq",
+          "questions": [
+            {
+              "number": 11,
+              "type": "mcq",
+              "prompt": "In which year did the building first open as a public maritime museum?",
+              "options": [
+                "A. 1792",
+                "B. 1937",
+                "C. 2014"
+              ],
+              "answer": "B",
+              "acceptedAnswers": ["B", "1937"],
+              "explanation": "The warehouse was built in 1792 and the atrium added in 2014, but it became a public museum in 1937. (১৭৯২ সালে ভবনটি তৈরি হলেও ১৯৩৭ সালে পাবলিক জাদুঘর হিসেবে খোলে।)"
+            },
+            {
+              "number": 12,
+              "type": "mcq",
+              "prompt": "Why has the noon cannon-firing demonstration been postponed today?",
+              "options": [
+                "A. Heavy rain is forecast for the courtyard.",
+                "B. Museum guides are attending safety training.",
+                "C. Stonemasons are carrying out repair work on the parapet."
+              ],
+              "answer": "C",
+              "acceptedAnswers": ["C"],
+              "explanation": "The curator rules out rain and staff training, explaining that stonemasons are repointing the courtyard parapet. (প্যারাপেট মেরামতের কাজ চলায় প্রদর্শনী স্থগিত করা হয়েছে।)"
+            },
+            {
+              "number": 13,
+              "type": "mcq",
+              "prompt": "What are visitors asked to do inside the Polar Exploration Wing?",
+              "options": [
+                "A. Turn off camera flashes.",
+                "B. Purchase a supplementary entry ticket.",
+                "C. Avoid using the interactive touchscreens."
+              ],
+              "answer": "A",
+              "acceptedAnswers": ["A"],
+              "explanation": "Visitors must switch off camera flashes to protect fragile Victorian silk flags. (ভিক্টোরিয়ান সিল্কের পতাকা রক্ষার জন্য ক্যামেরার ফ্ল্যাশ বন্ধ রাখতে বলা হয়েছে।)"
+            },
+            {
+              "number": 14,
+              "type": "mcq",
+              "prompt": "Which menu item is new for autumn at the Crow's Nest Café?",
+              "options": [
+                "A. Traditional fish pies",
+                "B. Freshly baked scones",
+                "C. Smoked mackerel flatbread"
+              ],
+              "answer": "C",
+              "acceptedAnswers": ["C"],
+              "explanation": "Fish pies and scones are traditional regulars; smoked mackerel flatbread is the new autumn special. (শরতের নতুন স্পেশাল হলো স্মোকড ম্যাকারেল ফ্ল্যাটব্রেড।)"
+            },
+            {
+              "number": 15,
+              "type": "mcq",
+              "prompt": "Where should visitors return their audio-tour headsets?",
+              "options": [
+                "A. The museum gift shop",
+                "B. The blue bin near the East Archway",
+                "C. The Crow's Nest Café counter"
+              ],
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "Headsets should be placed in 'the blue bin beside the East Archway, rather than the gift shop'. (ইস্ট আর্চওয়ের পাশের নীল বিনে হেডসেট জমা দিতে হবে।)"
+            }
+          ]
+        },
+        {
+          "id": "p2-g2",
+          "rangeLabel": "Questions 16–20",
+          "instruction": "Which highlight exhibit is displayed in each gallery? Choose FIVE answers from the box and write the correct letter, A–G, next to Questions 16–20.",
+          "type": "match",
+          "sharedOptions": [
+            "A. A brass marine chronometer",
+            "B. A Viking clinker-built longboat",
+            "C. A porcelain tea cargo from a sunken clipper",
+            "D. An aluminium deep-sea submersible capsule",
+            "E. A hand-carved oak ship figurehead",
+            "F. A nineteenth-century lighthouse lens",
+            "G. A hand-tinted vellum sea atlas"
+          ],
+          "questions": [
+            {
+              "number": 16,
+              "type": "match",
+              "prompt": "Navigation Hall",
+              "answer": "A",
+              "acceptedAnswers": ["A"],
+              "explanation": "The Navigation Hall displays John Harrison's brass marine chronometer. (Navigation Hall-এ পিতলের মেরিন ক্রোনোমিটার প্রদর্শিত হয়।)"
+            },
+            {
+              "number": 17,
+              "type": "match",
+              "prompt": "Shipwrights' Vault",
+              "answer": "E",
+              "acceptedAnswers": ["E"],
+              "explanation": "The Shipwrights' Vault houses a hand-carved oak figurehead from an eighteenth-century frigate. (Shipwrights' Vault-এ ওক কাঠের খোদাই করা ফিগারহেড রয়েছে।)"
+            },
+            {
+              "number": 18,
+              "type": "match",
+              "prompt": "Cartography Room",
+              "answer": "G",
+              "acceptedAnswers": ["G"],
+              "explanation": "The Cartography Room preserves a hand-tinted vellum sea atlas of the Indian Ocean. (Cartography Room-এ হাতে আঁকা সমুদ্রের মানচিত্র বা অ্যাটলাস আছে।)"
+            },
+            {
+              "number": 19,
+              "type": "match",
+              "prompt": "Deep-Sea Lab",
+              "answer": "D",
+              "acceptedAnswers": ["D"],
+              "explanation": "The Deep-Sea Lab showcases an aluminium submersible capsule used to survey Atlantic trenches. (Deep-Sea Lab-এ অ্যালুমিনিয়ামের ডিপ-সি সাবমার্সিবল ক্যাপসুল রয়েছে।)"
+            },
+            {
+              "number": 20,
+              "type": "match",
+              "prompt": "Trade Winds Gallery",
+              "answer": "C",
+              "acceptedAnswers": ["C"],
+              "explanation": "The Trade Winds Gallery features an intact porcelain tea cargo from a sunken merchant clipper. (Trade Winds Gallery-তে ডুবে যাওয়া জাহাজের চীনামাটির চায়ের চালান প্রদর্শিত হয়।)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "title": "Urban Rooftop Farming Economics Seminar",
+      "context": "You will hear two economics students, Toby and Sam, discussing their research project on commercial urban rooftop farming with their tutor, Dr Patel.",
+      "audioFile": "audio/ielts/test_13/part_3.mp3",
+      "transcript": [
+        {
+          "speaker": "Dr Patel",
+          "voice": "gb-female",
+          "text": "Good afternoon, Toby and Sam. Let's review your draft on commercial urban rooftop farming. How did you choose which cities to compare?"
+        },
+        {
+          "speaker": "Toby",
+          "voice": "au-male",
+          "text": "We initially wanted to survey ten European capitals, but financial accounts weren't publicly comparable. So we narrowed it to three commercial rooftop greenhouses in Montreal, Rotterdam, and Singapore."
+        },
+        {
+          "speaker": "Sam",
+          "voice": "gb-male",
+          "text": "What genuinely surprised me wasn't the cost of hydroponic pumps—it was structural reinforcement. Older office roofs rarely support saturated soil beds without expensive steel beams."
+        },
+        {
+          "speaker": "Dr Patel",
+          "voice": "gb-female",
+          "text": "That's a crucial insight. What about energy use? Critics often claim rooftop greenhouses burn too much winter heating."
+        },
+        {
+          "speaker": "Toby",
+          "voice": "au-male",
+          "text": "Actually, when sited atop supermarkets or data centres, they capture waste building heat rising through ventilation shafts, cutting winter heating bills by nearly forty per cent."
+        },
+        {
+          "speaker": "Sam",
+          "voice": "gb-male",
+          "text": "Still, they can't compete on staple crops like potatoes or wheat. Every profitable operator we interviewed focuses on fast-growing leafy greens and culinary herbs sold directly to local restaurants."
+        },
+        {
+          "speaker": "Dr Patel",
+          "voice": "gb-female",
+          "text": "Good—make sure your conclusion explains that niche clearly. Before next Friday's seminar, let's check what still needs revising across the five sections of your draft."
+        },
+        {
+          "speaker": "Toby",
+          "voice": "au-male",
+          "text": "For the Literature Review, I'll add two recent papers on municipal zoning rules. In the Cost Breakdown table, we should convert all figures into euros."
+        },
+        {
+          "speaker": "Sam",
+          "voice": "gb-male",
+          "text": "For the Energy Analysis, I'll replace the dense paragraph with a clear bar chart comparing heating demand. In the Interviews section, we must anonymise the names of the farm managers."
+        },
+        {
+          "speaker": "Dr Patel",
+          "voice": "gb-female",
+          "text": "And in the Policy Recommendations, trim the length down to three prioritised bullet points so the committee can digest them quickly."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p3-g1",
+          "rangeLabel": "Questions 21–25",
+          "instruction": "Choose the correct letter, A, B or C.",
+          "type": "mcq",
+          "questions": [
+            {
+              "number": 21,
+              "type": "mcq",
+              "prompt": "Why did Toby and Sam abandon their original plan to survey ten European capitals?",
+              "options": [
+                "A. Most European cities had banned commercial rooftop greenhouses.",
+                "B. Comparable financial records were not publicly available.",
+                "C. Their tutor advised them to study Asian cities exclusively."
+              ],
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "Toby explains that 'financial accounts weren't publicly comparable', so they narrowed to Montreal, Rotterdam, and Singapore. (তুলনা করার মতো আর্থিক তথ্য প্রকাশ্যে না থাকায় তারা ১০টি শহরের পরিকল্পনা বাদ দেয়।)"
+            },
+            {
+              "number": 22,
+              "type": "mcq",
+              "prompt": "What aspect of rooftop farming costs surprised Sam the most?",
+              "options": [
+                "A. Buying automated hydroponic water pumps.",
+                "B. Paying for structural steel reinforcement of older roofs.",
+                "C. Securing insurance for glass greenhouse panels."
+              ],
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "Sam says what surprised him wasn't hydroponic pumps, 'it was structural reinforcement' with expensive steel beams. (পুরোনো ছাদ শক্তিশালী করতে স্টিল বিমের খরচ স্যামকে সবচেয়ে বেশি অবাক করেছে।)"
+            },
+            {
+              "number": 23,
+              "type": "mcq",
+              "prompt": "How do rooftop greenhouses above supermarkets or data centres lower winter heating bills?",
+              "options": [
+                "A. By capturing rising waste heat from the building below.",
+                "B. By installing geothermal boreholes beneath the car park.",
+                "C. By closing production entirely during freezing months."
+              ],
+              "answer": "A",
+              "acceptedAnswers": ["A"],
+              "explanation": "Toby notes they 'capture waste building heat rising through ventilation shafts, cutting winter heating bills by nearly forty per cent.' (নিচের ভবনের অপচয় হওয়া তাপ ব্যবহার করে শীতকালীন হিটিং খরচ কমানো হয়।)"
+            },
+            {
+              "number": 24,
+              "type": "mcq",
+              "prompt": "Which crops allow commercial rooftop operators to remain profitable?",
+              "options": [
+                "A. Bulk staple crops such as potatoes and wheat.",
+                "B. Orchard fruits shipped to national supermarkets.",
+                "C. Fast-growing leafy greens and herbs sold to local restaurants."
+              ],
+              "answer": "C",
+              "acceptedAnswers": ["C"],
+              "explanation": "Sam states profitable operators focus on 'fast-growing leafy greens and culinary herbs sold directly to local restaurants.' (স্থানীয় রেস্তোরাঁয় বিক্রি করা দ্রুত বর্ধনশীল শাকসবজি ও হার্বস থেকে লাভ হয়।)"
+            },
+            {
+              "number": 25,
+              "type": "mcq",
+              "prompt": "What does Dr Patel emphasise should be clearly explained in the paper's conclusion?",
+              "options": [
+                "A. The specific market niche where rooftop farms are economically viable.",
+                "B. The architectural history of Dutch glasshouses.",
+                "C. The nutritional superiority of hydroponic tomatoes."
+              ],
+              "answer": "A",
+              "acceptedAnswers": ["A"],
+              "explanation": "Dr Patel tells them: 'make sure your conclusion explains that niche clearly.' (ড. প্যাটেল উপসংহারে এই নির্দিষ্ট বাজার বা নিশ স্পষ্টভাবে ব্যাখ্যা করতে বলেন।)"
+            }
+          ]
+        },
+        {
+          "id": "p3-g2",
+          "rangeLabel": "Questions 26–30",
+          "instruction": "What revision is planned for each section of the draft paper? Choose FIVE answers from the box and write the correct letter, A–G, next to Questions 26–30.",
+          "type": "match",
+          "sharedOptions": [
+            "A. Convert all financial figures into a single currency",
+            "B. Add a map of rooftop locations in Montreal",
+            "C. Shorten the section into three prioritised bullet points",
+            "D. Anonymise the names of interviewed managers",
+            "E. Insert recent studies on municipal zoning rules",
+            "F. Remove references to data centres",
+            "G. Replace a dense text paragraph with a bar chart"
+          ],
+          "questions": [
+            {
+              "number": 26,
+              "type": "match",
+              "prompt": "Literature Review",
+              "answer": "E",
+              "acceptedAnswers": ["E"],
+              "explanation": "Toby plans to add two recent papers on municipal zoning rules to the Literature Review. (Literature Review-তে মিউনিসিপ্যাল জোনিং সংক্রান্ত নতুন গবেষণা যোগ করা হবে।)"
+            },
+            {
+              "number": 27,
+              "type": "match",
+              "prompt": "Cost Breakdown",
+              "answer": "A",
+              "acceptedAnswers": ["A"],
+              "explanation": "In the Cost Breakdown table, they will convert all figures into euros. (Cost Breakdown-এ সব মুদ্রাকে ইউরোতে রূপান্তর করা হবে।)"
+            },
+            {
+              "number": 28,
+              "type": "match",
+              "prompt": "Energy Analysis",
+              "answer": "G",
+              "acceptedAnswers": ["G"],
+              "explanation": "Sam will replace the dense paragraph in Energy Analysis with a clear bar chart. (Energy Analysis-এ বড় অনুচ্ছেদের বদলে একটি বার চার্ট দেওয়া হবে।)"
+            },
+            {
+              "number": 29,
+              "type": "match",
+              "prompt": "Interviews",
+              "answer": "D",
+              "acceptedAnswers": ["D"],
+              "explanation": "In the Interviews section, they must anonymise the names of the farm managers. (Interviews অংশে ফার্ম ম্যানেজারদের নাম গোপন রাখা হবে।)"
+            },
+            {
+              "number": 30,
+              "type": "match",
+              "prompt": "Policy Recommendations",
+              "answer": "C",
+              "acceptedAnswers": ["C"],
+              "explanation": "Dr Patel advises trimming Policy Recommendations to three prioritised bullet points. (Policy Recommendations ছোট করে তিনটি প্রধান বুলেট পয়েন্টে নামানো হবে।)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 4,
+      "title": "Lecture: Aerodynamics and Physics of Offshore Wind Turbines",
+      "context": "You will hear an engineering professor giving a lecture on the aerodynamic principles and structural physics of modern offshore wind turbines.",
+      "audioFile": "audio/ielts/test_13/part_4.mp3",
+      "transcript": [
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "Today we're examining the aerodynamics and physics that enable offshore wind turbines to generate vast amounts of clean electricity."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "First, why move turbines far out to sea? Over open oceans, the absence of hills and buildings means wind speeds are stronger and far less turbulent than on land."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "Crucially, wind power increases with the cube of wind velocity and directly with rotor swept area—which is why blades now exceed a hundred metres."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "Many people assume wind simply pushes turbine blades like paddles. In reality, each blade is shaped like an aircraft aerofoil, generating aerodynamic lift as air flows faster over its curved upper surface."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "Still, no turbine can capture all kinetic energy, or airflow would stop. German physicist Albert Betz proved the maximum theoretical efficiency is roughly fifty-nine per cent."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "To keep giant blades lightweight yet stiff, manufacturers mould them from fibreglass reinforced with carbon fibre spars. Even so, blades face relentless fatigue from gravity and salty spray."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "Inside the nacelle atop the tower, automated sensors adjust blade pitch angles continuously. During severe storms, blades feather parallel to the wind to prevent structural overload."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "Underneath the waterline, foundation design depends on depth. In shallow seas, steel monopiles are driven directly into the seabed, whereas deeper waters require floating platforms anchored by heavy mooring chains."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "Finally, farm planners must account for wake turbulence: air leaving a front turbine loses speed and swirls chaotically, reducing output from downwind machines unless rows are spaced carefully."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p4-g1",
+          "rangeLabel": "Questions 31–40",
+          "instruction": "Complete the lecture notes below. Write ONE WORD ONLY for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 31,
+              "type": "fill",
+              "prompt": "Without hills or buildings over open oceans, offshore winds are stronger and less ___.",
+              "answer": "turbulent",
+              "acceptedAnswers": ["turbulent"],
+              "explanation": "The professor states offshore winds are 'stronger and far less turbulent than on land.' (সঠিক শব্দ: turbulent।)"
+            },
+            {
+              "number": 32,
+              "type": "fill",
+              "prompt": "Available wind power grows with the ___ of wind velocity and the swept rotor area.",
+              "answer": "cube",
+              "acceptedAnswers": ["cube"],
+              "explanation": "The lecture notes: 'the power available in wind increases with the cube of wind velocity'. (সঠিক শব্দ: cube।)"
+            },
+            {
+              "number": 33,
+              "type": "fill",
+              "prompt": "Shaped like an aircraft aerofoil, each blade produces aerodynamic ___ rather than merely being pushed.",
+              "answer": "lift",
+              "acceptedAnswers": ["lift"],
+              "explanation": "Each blade is shaped like an aircraft aerofoil, 'generating aerodynamic lift as air flows faster over its curved upper surface.' (সঠিক শব্দ: lift।)"
+            },
+            {
+              "number": 34,
+              "type": "fill",
+              "prompt": "Albert Betz demonstrated that the theoretical limit for wind energy extraction is about ___ per cent.",
+              "answer": "fifty-nine",
+              "acceptedAnswers": ["fifty-nine", "59", "fifty nine"],
+              "explanation": "The professor says: 'German physicist Albert Betz proved the theoretical maximum efficiency is roughly fifty-nine per cent.' (সঠিক উত্তর: fifty-nine / 59।)"
+            },
+            {
+              "number": 35,
+              "type": "fill",
+              "prompt": "To combine low weight with stiffness, giant blades are moulded from ___ strengthened with carbon fibre spars.",
+              "answer": "fibreglass",
+              "acceptedAnswers": ["fibreglass", "fiberglass"],
+              "explanation": "Manufacturers 'mould them from fibreglass reinforced with carbon fibre spars.' (সঠিক শব্দ: fibreglass।)"
+            },
+            {
+              "number": 36,
+              "type": "fill",
+              "prompt": "Despite strong materials, blades endure constant ___ caused by gravity and salt spray.",
+              "answer": "fatigue",
+              "acceptedAnswers": ["fatigue"],
+              "explanation": "The lecture notes: 'blades face relentless fatigue from gravity and salty spray.' (সঠিক শব্দ: fatigue।)"
+            },
+            {
+              "number": 37,
+              "type": "fill",
+              "prompt": "Sensors inside the nacelle continuously control blade ___ angles to regulate performance.",
+              "answer": "pitch",
+              "acceptedAnswers": ["pitch"],
+              "explanation": "The professor says: 'automated sensors adjust blade pitch angles continuously.' (সঠিক শব্দ: pitch।)"
+            },
+            {
+              "number": 38,
+              "type": "fill",
+              "prompt": "In extreme storms, blades turn parallel to the wind to avoid structural ___.",
+              "answer": "overload",
+              "acceptedAnswers": ["overload"],
+              "explanation": "During severe storms, 'blades feather parallel to the wind to prevent structural overload.' (সঠিক শব্দ: overload।)"
+            },
+            {
+              "number": 39,
+              "type": "fill",
+              "prompt": "In shallow waters, steel ___ are driven straight into the ocean floor.",
+              "answer": "monopiles",
+              "acceptedAnswers": ["monopiles"],
+              "explanation": "In shallow seas, 'steel monopiles are driven directly into the seabed'. (সঠিক শব্দ: monopiles।)"
+            },
+            {
+              "number": 40,
+              "type": "fill",
+              "prompt": "Turbine rows must be spaced carefully to limit energy losses from ___ turbulence.",
+              "answer": "wake",
+              "acceptedAnswers": ["wake"],
+              "explanation": "Farm planners must account for 'wake turbulence', where air leaving a front turbine slows and swirls. (সঠিক শব্দ: wake।)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

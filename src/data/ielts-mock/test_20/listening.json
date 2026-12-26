@@ -1,0 +1,673 @@
+{
+  "testId": "test-20",
+  "title": "Academic Mock Test 20",
+  "durationMinutes": 32,
+  "parts": [
+    {
+      "part": 1,
+      "title": "Youth Robotics Summer Camp Enrollment",
+      "context": "You will hear an American father phoning a British summer camp coordinator to enroll his teenage daughter in a youth robotics camp.",
+      "audioFile": "audio/ielts/test_20/part_1.mp3",
+      "transcript": [
+        {
+          "speaker": "Coordinator",
+          "voice": "gb-female",
+          "text": "Good afternoon, BrightSpark Youth Robotics Camp. Fiona speaking. How can I help you today?"
+        },
+        {
+          "speaker": "David",
+          "voice": "us-male",
+          "text": "Hi Fiona, I'd like to enroll my fourteen-year-old daughter in your July summer camp. We just moved to Oxford for the summer."
+        },
+        {
+          "speaker": "Coordinator",
+          "voice": "gb-female",
+          "text": "Wonderful! Let me open a registration form. Could I take your daughter's full name and your local street address?"
+        },
+        {
+          "speaker": "David",
+          "voice": "us-male",
+          "text": "Sure, her name is Maya Kowalski — spelled K-O-W-A-L-S-K-I. We're staying at 18 Sycamore Road."
+        },
+        {
+          "speaker": "Coordinator",
+          "voice": "gb-female",
+          "text": "Lovely. Now, we run two skill tracks for ages thirteen to sixteen: Beginner Coding and Autonomous Drones. Which track suits Maya?"
+        },
+        {
+          "speaker": "David",
+          "voice": "us-male",
+          "text": "She already built a line-following robot at school, so Beginner Coding might be too easy. Let's put her in Autonomous Drones."
+        },
+        {
+          "speaker": "Coordinator",
+          "voice": "gb-female",
+          "text": "Great choice! The full weekly tuition was 210 pounds last year, though this summer it is 245 pounds, which covers all circuit kits and a protective lab apron."
+        },
+        {
+          "speaker": "David",
+          "voice": "us-male",
+          "text": "That sounds very reasonable. Do you need to know about any allergies for the cafeteria lunches, and which week starts next?"
+        },
+        {
+          "speaker": "Coordinator",
+          "voice": "gb-female",
+          "text": "Yes, please let me know any dietary notes. Our next session runs from Monday 15 July to Friday 19 July at the Innovation Centre beside the science library."
+        },
+        {
+          "speaker": "David",
+          "voice": "us-male",
+          "text": "She has a mild allergy to peanuts, so please note that. What time should I drop her off on Monday morning?"
+        },
+        {
+          "speaker": "Coordinator",
+          "voice": "gb-female",
+          "text": "Check-in opens at 8:45 a.m. in the main atrium, and daily workshops begin at nine sharp. Don't forget to pack a reusable water bottle."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p1-g1",
+          "rangeLabel": "Questions 1–10",
+          "instruction": "Complete the enrollment form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 1,
+              "type": "fill",
+              "prompt": "Student's surname: Maya ___",
+              "answer": "Kowalski",
+              "acceptedAnswers": ["Kowalski", "kowalski"],
+              "explanation": "David spells his daughter's surname clearly: K-O-W-A-L-S-K-I. (ডেভিড তার মেয়ের পদবি বানান করে বলেন: Kowalski।)"
+            },
+            {
+              "number": 2,
+              "type": "fill",
+              "prompt": "Local address: 18 ___ Road",
+              "answer": "Sycamore",
+              "acceptedAnswers": ["Sycamore", "sycamore"],
+              "explanation": "David states they are staying at '18 Sycamore Road'. (তাদের ঠিকানা 18 Sycamore Road।)"
+            },
+            {
+              "number": 3,
+              "type": "fill",
+              "prompt": "Selected camp track: Autonomous ___",
+              "answer": "Drones",
+              "acceptedAnswers": ["Drones", "drones"],
+              "explanation": "Beginner Coding is rejected as too easy; David chooses 'Autonomous Drones'. (তিনি Autonomous Drones ট্র্যাকটি বেছে নেন।)"
+            },
+            {
+              "number": 4,
+              "type": "fill",
+              "prompt": "Current weekly tuition fee: £___",
+              "answer": "245",
+              "acceptedAnswers": ["245", "£245"],
+              "explanation": "Fiona says tuition was £210 last year, 'though this summer it is 245 pounds'. (গত বছর ২১০ পাউন্ড ছিল, এবারের ফি ২৪৫ পাউন্ড।)"
+            },
+            {
+              "number": 5,
+              "type": "fill",
+              "prompt": "Tuition includes circuit kits and a lab ___",
+              "answer": "apron",
+              "acceptedAnswers": ["apron"],
+              "explanation": "Fiona explains the fee covers 'all circuit kits and a protective lab apron'. (ফি-এর মধ্যে সার্কিট কিট ও ল্যাব অ্যাপ্রন অন্তর্ভুক্ত।)"
+            },
+            {
+              "number": 6,
+              "type": "fill",
+              "prompt": "Session start date: Monday ___ July",
+              "answer": "15",
+              "acceptedAnswers": ["15", "15th", "fifteenth"],
+              "explanation": "Fiona confirms the next session runs from 'Monday 15 July to Friday 19 July'. (সেশন শুরু হবে সোমবার ১৫ জুলাই।)"
+            },
+            {
+              "number": 7,
+              "type": "fill",
+              "prompt": "Camp venue: the ___ Centre",
+              "answer": "Innovation",
+              "acceptedAnswers": ["Innovation", "innovation"],
+              "explanation": "The camp is held 'at the Innovation Centre beside the science library'. (ক্যাম্পটি Innovation Centre-এ অনুষ্ঠিত হবে।)"
+            },
+            {
+              "number": 8,
+              "type": "fill",
+              "prompt": "Dietary / allergy note: allergic to ___",
+              "answer": "peanuts",
+              "acceptedAnswers": ["peanuts", "peanut"],
+              "explanation": "David mentions: 'She has a mild allergy to peanuts'. (তার চিনাবাদাম বা peanuts-এ অ্যালার্জি আছে।)"
+            },
+            {
+              "number": 9,
+              "type": "fill",
+              "prompt": "Monday check-in opens at: ___ a.m.",
+              "answer": "8:45",
+              "acceptedAnswers": ["8:45", "8.45", "eight forty-five", "eight forty five"],
+              "explanation": "Fiona states: 'Check-in opens at 8:45 a.m. in the main atrium' (workshops begin at 9:00 is a distractor). (চেক-ইন শুরু সকাল ৮:৪৫-এ।)"
+            },
+            {
+              "number": 10,
+              "type": "fill",
+              "prompt": "Item to bring from home: a reusable water ___",
+              "answer": "bottle",
+              "acceptedAnswers": ["bottle"],
+              "explanation": "Fiona reminds David: 'Don't forget to pack a reusable water bottle.' (পুনর্ব্যবহারযোগ্য পানির বোতল সাথে আনতে বলা হয়েছে।)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "title": "City Planetarium Evening Sky Show Guide",
+      "context": "You will hear an Australian planetarium guide briefing evening visitors before a stargazing show at the City Planetarium.",
+      "audioFile": "audio/ielts/test_20/part_2.mp3",
+      "transcript": [
+        {
+          "speaker": "Guide",
+          "voice": "au-male",
+          "text": "Good evening everyone, and welcome to the City Planetarium. Although our brick dome was originally built in 1898 as a maritime observatory, it opened as a public planetarium in 1964 and gained our laser projector in 2021."
+        },
+        {
+          "speaker": "Guide",
+          "voice": "au-male",
+          "text": "Before entering, please note one schedule change. Tonight's rooftop telescope viewing is not cancelled due to cloud cover or equipment failure, but delayed thirty minutes while engineers recalibrate the dome's automated shutter."
+        },
+        {
+          "speaker": "Guide",
+          "voice": "au-male",
+          "text": "Inside the Star Theatre, please switch mobile phones completely off rather than leaving them on silent. Even a dim screen glow disrupts your night vision, which takes twenty minutes to recover in the dark."
+        },
+        {
+          "speaker": "Guide",
+          "voice": "au-male",
+          "text": "During the interval, the Nebula Café downstairs serves hot chocolate and pastries all year, while for tonight's winter solstice special we are offering spiced apple cider on the viewing terrace."
+        },
+        {
+          "speaker": "Guide",
+          "voice": "au-male",
+          "text": "If you borrowed an audio description headset, please drop it in the blue return bin beside the main exit doors rather than on your seat or at the cloakroom."
+        },
+        {
+          "speaker": "Guide",
+          "voice": "au-male",
+          "text": "Let me also highlight five permanent exhibits you can explore after the show. First, the Meteorite Hall features a genuine four-billion-year-old iron fragment discovered in the Australian outback."
+        },
+        {
+          "speaker": "Guide",
+          "voice": "au-male",
+          "text": "Just opposite, the Galileo Gallery displays an original seventeenth-century brass telescope crafted by Italian lensmakers."
+        },
+        {
+          "speaker": "Guide",
+          "voice": "au-male",
+          "text": "Upstairs, the Lunar Vault houses a sealed glass cylinder containing grey volcanic soil brought back by Apollo astronauts."
+        },
+        {
+          "speaker": "Guide",
+          "voice": "au-male",
+          "text": "Finally, the Gravity Lab lets visitors weigh themselves on digital scales calibrated for Mars and Jupiter, while the Aurora Room projects live geomagnetic light displays recorded above Iceland."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p2-g1",
+          "rangeLabel": "Questions 11–15",
+          "instruction": "Choose the correct letter, A, B or C.",
+          "type": "mcq",
+          "questions": [
+            {
+              "number": 11,
+              "type": "mcq",
+              "prompt": "When did the historic building officially open as a public planetarium?",
+              "options": [
+                "A. In 1898",
+                "B. In 1964",
+                "C. In 2021"
+              ],
+              "answer": "B",
+              "acceptedAnswers": ["B", "1964"],
+              "explanation": "1898 was when the maritime observatory was erected and 2021 was the laser projector upgrade; it became a public planetarium in 1964. (১৯৬৪ সালে এটি পাবলিক প্ল্যানেটোরিয়ামে রূপান্তরিত হয়।)"
+            },
+            {
+              "number": 12,
+              "type": "mcq",
+              "prompt": "Why has tonight's rooftop telescope viewing been delayed?",
+              "options": [
+                "A. Thick clouds have moved over the city.",
+                "B. One of the rooftop telescopes has broken down.",
+                "C. Engineers are recalibrating the dome shutter."
+              ],
+              "answer": "C",
+              "acceptedAnswers": ["C"],
+              "explanation": "The guide rules out cloud cover and equipment failure, stating engineers are recalibrating the automated shutter. (ডোমের স্বয়ংক্রিয় শাটার রিক্যালিব্রেট করার কারণে দেরি হচ্ছে।)"
+            },
+            {
+              "number": 13,
+              "type": "mcq",
+              "prompt": "Why must visitors turn their mobile phones completely off inside the Star Theatre?",
+              "options": [
+                "A. Phone signals interfere with the laser projector.",
+                "B. Screen light ruins visitors' dark-adapted vision.",
+                "C. Ringing alerts disturb the live narration."
+              ],
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "The guide explains that 'Even a dim screen glow disrupts your night vision, which takes twenty minutes to recover'. (ফোনের স্ক্রিনের আলো রাতের দৃষ্টিশক্তি নষ্ট করে।)"
+            },
+            {
+              "number": 14,
+              "type": "mcq",
+              "prompt": "What refreshment is available exclusively for tonight's winter solstice event?",
+              "options": [
+                "A. Hot chocolate",
+                "B. Fresh pastries",
+                "C. Spiced apple cider"
+              ],
+              "answer": "C",
+              "acceptedAnswers": ["C"],
+              "explanation": "Hot chocolate and pastries are served all year, while spiced apple cider is offered for tonight's winter solstice special. (স্পাইসড অ্যাপল সাইডার শুধু আজ রাতের বিশেষ আয়োজন।)"
+            },
+            {
+              "number": 15,
+              "type": "mcq",
+              "prompt": "Where should visitors return borrowed audio description headsets?",
+              "options": [
+                "A. In the blue bin near the main exit",
+                "B. On their theatre seats",
+                "C. At the downstairs cloakroom"
+              ],
+              "answer": "A",
+              "acceptedAnswers": ["A"],
+              "explanation": "Visitors are asked to drop headsets 'into the blue return bin beside the main exit doors rather than leaving it on your seat or at the cloakroom.' (প্রধান প্রস্থান দরজার পাশের নীল ঝুড়িতে জমা দিতে হবে।)"
+            }
+          ]
+        },
+        {
+          "id": "p2-g2",
+          "rangeLabel": "Questions 16–20",
+          "instruction": "What highlight can visitors experience in each gallery? Choose FIVE answers from the box and write the correct letter, A–G, next to Questions 16–20.",
+          "type": "match",
+          "sharedOptions": [
+            "A. Live geomagnetic light projections from Iceland",
+            "B. A seventeenth-century Italian brass telescope",
+            "C. A four-billion-year-old outback iron meteorite",
+            "D. A full-scale replica of the Mars rover",
+            "E. Planetary weight scales for Mars and Jupiter",
+            "F. Sealed volcanic lunar soil from Apollo missions",
+            "G. Antique celestial navigation charts"
+          ],
+          "questions": [
+            {
+              "number": 16,
+              "type": "match",
+              "prompt": "Meteorite Hall",
+              "answer": "C",
+              "acceptedAnswers": ["C"],
+              "explanation": "The Meteorite Hall features a genuine four-billion-year-old iron fragment from the Australian outback. (Meteorite Hall-এ অস্ট্রেলিয়ায় পাওয়া ৪ বিলিয়ন বছরের পুরোনো লোহার উল্কাপিণ্ড আছে।)"
+            },
+            {
+              "number": 17,
+              "type": "match",
+              "prompt": "Galileo Gallery",
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "The Galileo Gallery displays an original seventeenth-century brass telescope crafted by Italian lensmakers. (Galileo Gallery-তে ১৭শ শতাব্দীর ইতালীয় পিতলের টেলিস্কোপ আছে।)"
+            },
+            {
+              "number": 18,
+              "type": "match",
+              "prompt": "Lunar Vault",
+              "answer": "F",
+              "acceptedAnswers": ["F"],
+              "explanation": "The Lunar Vault houses a sealed glass cylinder containing grey volcanic soil brought back by Apollo astronauts. (Lunar Vault-এ অ্যাপোলো মিশনের চাঁদের মাটি সংরক্ষিত আছে।)"
+            },
+            {
+              "number": 19,
+              "type": "match",
+              "prompt": "Gravity Lab",
+              "answer": "E",
+              "acceptedAnswers": ["E"],
+              "explanation": "The Gravity Lab lets visitors weigh themselves on digital scales calibrated for Mars and Jupiter. (Gravity Lab-এ মঙ্গল ও বৃহস্পতির মাধ্যাকর্ষণ অনুযায়ী ওজন মাপার স্কেল রয়েছে।)"
+            },
+            {
+              "number": 20,
+              "type": "match",
+              "prompt": "Aurora Room",
+              "answer": "A",
+              "acceptedAnswers": ["A"],
+              "explanation": "The Aurora Room projects live geomagnetic light displays recorded above Iceland. (Aurora Room-এ আইসল্যান্ডের আকাশে ধারণকৃত অরোরা প্রদর্শিত হয়।)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "title": "Coastal Seagrass Blue-Carbon Sink Research",
+      "context": "You will hear a British environmental science tutor discussing a coastal seagrass research project with two postgraduate students, Zoe and Amira.",
+      "audioFile": "audio/ielts/test_20/part_3.mp3",
+      "transcript": [
+        {
+          "speaker": "Dr. Graham",
+          "voice": "gb-male",
+          "text": "Good morning, Zoe and Amira. How is your joint dissertation on coastal seagrass meadows as blue-carbon sinks coming along?"
+        },
+        {
+          "speaker": "Zoe",
+          "voice": "au-female",
+          "text": "Pretty well, Dr. Graham! We expected tropical rainforests to store carbon faster per hectare, yet our sediment cores amazed us—seagrass beds bury organic carbon thirty-five times faster because oxygen-poor mud prevents decay."
+        },
+        {
+          "speaker": "Amira",
+          "voice": "gb-female",
+          "text": "We hit a snag last week, though. Not bad weather or broken sonar—boat propeller scars tore up the test plots we marked near the marina."
+        },
+        {
+          "speaker": "Dr. Graham",
+          "voice": "gb-male",
+          "text": "That's a classic coastal threat. Which sampling technique gave you the most reliable carbon readings across different tidal zones?"
+        },
+        {
+          "speaker": "Zoe",
+          "voice": "au-female",
+          "text": "Satellite imagery missed submerged patches in cloudy estuaries, and grab scoops disturbed the top layers. Taking deep piston-core tubes gave us clean, undisturbed stratigraphy."
+        },
+        {
+          "speaker": "Amira",
+          "voice": "gb-female",
+          "text": "We're also analysing why two estuaries lost forty percent of their meadows since 2005. Industrial oil spills played a minor role—agricultural fertiliser runoff triggered algal blooms that blocked sunlight."
+        },
+        {
+          "speaker": "Dr. Graham",
+          "voice": "gb-male",
+          "text": "Excellent insight. For next week's seminar draft, don't bother expanding the historical background or adding more global maps—focus on calculating the restoration cost per tonne of carbon stored."
+        },
+        {
+          "speaker": "Zoe",
+          "voice": "au-female",
+          "text": "Got it. Let's quickly confirm the five sections of our final report before we leave. First, the Abstract will summarise our carbon-burial rate comparison against terrestrial forests."
+        },
+        {
+          "speaker": "Amira",
+          "voice": "gb-female",
+          "text": "In the Methodology, I'll detail our piston-core extraction protocol across three tidal depths, while the Results section will present graphs of sediment carbon density by meadow age."
+        },
+        {
+          "speaker": "Zoe",
+          "voice": "au-female",
+          "text": "Then our Discussion will evaluate eco-friendly mooring buoys that stop anchor chains from scraping the seabed, and the Policy Brief will recommend nutrient-runoff limits for coastal farms."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p3-g1",
+          "rangeLabel": "Questions 21–25",
+          "instruction": "Choose the correct letter, A, B or C.",
+          "type": "mcq",
+          "questions": [
+            {
+              "number": 21,
+              "type": "mcq",
+              "prompt": "What surprised Zoe most about coastal seagrass meadows?",
+              "options": [
+                "A. They grow faster in cold Arctic waters than in tropical seas.",
+                "B. They bury organic carbon far more rapidly per hectare than rainforests.",
+                "C. They release stored carbon immediately when tides recede."
+              ],
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "Zoe says their sediment cores amazed them because 'seagrass beds bury organic carbon up to thirty-five times faster' than tropical rainforests. (সিগ্রাস রেইনফরেস্টের চেয়ে ৩৫ গুণ দ্রুত কার্বন জমা করতে পারে দেখে জোয়ি অবাক হন।)"
+            },
+            {
+              "number": 22,
+              "type": "mcq",
+              "prompt": "What caused the main problem during the students' fieldwork last week?",
+              "options": [
+                "A. Severe coastal storms",
+                "B. Malfunctioning sonar equipment",
+                "C. Boat propellers damaging their marked plots"
+              ],
+              "answer": "C",
+              "acceptedAnswers": ["C"],
+              "explanation": "Amira rules out bad weather and broken sonar, explaining that 'boat propeller scars tearing up the test plots' was their biggest headache. (নৌকার প্রপেলারের আঘাতে তাদের চিহ্নিত প্লটগুলো নষ্ট হয়ে গিয়েছিল।)"
+            },
+            {
+              "number": 23,
+              "type": "mcq",
+              "prompt": "Which sampling method provided the most reliable carbon data?",
+              "options": [
+                "A. Deep piston-core tubes",
+                "B. Overhead satellite imagery",
+                "C. Surface grab scoops"
+              ],
+              "answer": "A",
+              "acceptedAnswers": ["A"],
+              "explanation": "Zoe explains that satellite imagery missed cloudy patches and grab scoops disturbed top layers, whereas 'Taking deep piston-core tubes gave us clean, undisturbed stratigraphy.' (পিস্টন-কোর টিউব সবচেয়ে নির্ভরযোগ্য তথ্য দিয়েছে।)"
+            },
+            {
+              "number": 24,
+              "type": "mcq",
+              "prompt": "According to Amira, what was the primary driver of seagrass loss in the two estuaries since 2005?",
+              "options": [
+                "A. Repeated industrial oil spills",
+                "B. Algal blooms fuelled by agricultural fertiliser runoff",
+                "C. Rising salinity from desalination plants"
+              ],
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "Amira notes oil spills played a minor role; 'agricultural fertiliser runoff triggered algal blooms that blocked sunlight'. (কৃষি সারের বর্জ্য থেকে সৃষ্ট শৈবাল সূর্যালোক আটকে দেওয়াই প্রধান কারণ।)"
+            },
+            {
+              "number": 25,
+              "type": "mcq",
+              "prompt": "What does Dr. Graham advise the students to prioritise for next week's draft?",
+              "options": [
+                "A. Expanding the historical literature review",
+                "B. Adding more global seagrass distribution maps",
+                "C. Calculating the restoration cost per tonne of stored carbon"
+              ],
+              "answer": "C",
+              "acceptedAnswers": ["C"],
+              "explanation": "Dr. Graham tells them not to expand history or add maps, and instead 'focus on calculating the restoration cost per tonne of carbon stored.' (প্রতি টন কার্বন সংরক্ষণের পুনরুদ্ধার খরচ হিসাব করার পরামর্শ দেন।)"
+            }
+          ]
+        },
+        {
+          "id": "p3-g2",
+          "rangeLabel": "Questions 26–30",
+          "instruction": "What content will the students include in each section of their final report? Choose FIVE answers from the box and write the correct letter, A–G, next to Questions 26–30.",
+          "type": "match",
+          "sharedOptions": [
+            "A. Sediment carbon density graphs by meadow age",
+            "B. Interviews with commercial harbour pilots",
+            "C. Recommended nutrient-runoff limits for coastal farms",
+            "D. Carbon-burial rate comparison against land forests",
+            "E. Evaluation of eco-friendly mooring buoys",
+            "F. Piston-core extraction steps across three tidal depths",
+            "G. Underwater photography of juvenile fish species"
+          ],
+          "questions": [
+            {
+              "number": 26,
+              "type": "match",
+              "prompt": "Abstract",
+              "answer": "D",
+              "acceptedAnswers": ["D"],
+              "explanation": "Zoe states the Abstract will summarise their carbon-burial rate comparison against terrestrial forests. (Abstract-এ স্থলজ বনের সাথে কার্বন সংরক্ষণ হারের তুলনা থাকবে।)"
+            },
+            {
+              "number": 27,
+              "type": "match",
+              "prompt": "Methodology",
+              "answer": "F",
+              "acceptedAnswers": ["F"],
+              "explanation": "Amira will detail their piston-core extraction protocol across three tidal depths in the Methodology. (Methodology-তে তিনটি জোয়ারের গভীরতায় পিস্টন-কোর সংগ্রহের পদ্ধতি থাকবে।)"
+            },
+            {
+              "number": 28,
+              "type": "match",
+              "prompt": "Results",
+              "answer": "A",
+              "acceptedAnswers": ["A"],
+              "explanation": "The Results section will present graphs of sediment carbon density by meadow age. (Results-এ তৃণভূমির বয়স অনুযায়ী কার্বন ঘনত্বের গ্রাফ থাকবে।)"
+            },
+            {
+              "number": 29,
+              "type": "match",
+              "prompt": "Discussion",
+              "answer": "E",
+              "acceptedAnswers": ["E"],
+              "explanation": "Zoe notes the Discussion will evaluate eco-friendly mooring buoys that protect the seabed from anchor chains. (Discussion-এ পরিবেশবান্ধব মুরিং বয়া মূল্যায়ন করা হবে।)"
+            },
+            {
+              "number": 30,
+              "type": "match",
+              "prompt": "Policy Brief",
+              "answer": "C",
+              "acceptedAnswers": ["C"],
+              "explanation": "The Policy Brief will recommend nutrient-runoff limits for coastal farms. (Policy Brief-এ উপকূলীয় খামারের জন্য সার প্রবাহ সীমিত করার সুপারিশ থাকবে।)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 4,
+      "title": "Lecture: Structural Geometry in the Architecture of Historic Domes",
+      "context": "You will hear part of an architecture lecture about the structural geometry and engineering of historic domes.",
+      "audioFile": "audio/ielts/test_20/part_4.mp3",
+      "transcript": [
+        {
+          "speaker": "Professor",
+          "voice": "gb-female",
+          "text": "Good morning. Today we examine one of engineering's finest achievements: the masonry dome. Unlike flat roofs, a dome transfers weight downward in compression while generating an outward horizontal force called thrust."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-female",
+          "text": "First is the Roman Pantheon, completed around 125 CE. Spanning forty-three metres without columns, it remains the largest unreinforced concrete dome. Builders reduced weight using dense basalt below and porous volcanic pumice at the top."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-female",
+          "text": "At the summit, a circular oculus admits daylight and removes heavy central stonework, acting as a compression ring locking the concrete ribs together."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-female",
+          "text": "Four centuries later in Constantinople, Byzantine architects needed to rest a circular dome over a square hall. In the Hagia Sophia, curved triangular pendentives funnel weight onto four massive corner piers."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-female",
+          "text": "Around Hagia Sophia's base, forty closely spaced windows let light pour in, creating the illusion that the golden canopy hangs from heaven."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-female",
+          "text": "In Renaissance Florence, Filippo Brunelleschi faced an octagonal span too wide for wooden scaffolding. He built a double-shell brick dome in a self-supporting herringbone pattern, bound by hidden stone and iron chains."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-female",
+          "text": "At London's St Paul's Cathedral, Sir Christopher Wren concealed a steep brick cone between the inner ceiling and outer roof to support the heavy stone lantern above."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-female",
+          "text": "Finally, Buckminster Fuller popularised the lightweight geodesic dome, built from interlocking triangles enclosing maximum volume with minimum material—still inspiring botanical conservatories and polar research stations."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p4-g1",
+          "rangeLabel": "Questions 31–40",
+          "instruction": "Complete the lecture notes below. Write ONE WORD ONLY for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 31,
+              "type": "fill",
+              "prompt": "A masonry dome pushes weight downward in compression while creating an outward horizontal force known as ___.",
+              "answer": "thrust",
+              "acceptedAnswers": ["thrust"],
+              "explanation": "The professor says a dome generates 'an outward horizontal force called thrust.' (সঠিক শব্দ: thrust।)"
+            },
+            {
+              "number": 32,
+              "type": "fill",
+              "prompt": "To lighten the upper section of the Roman Pantheon, builders used porous volcanic ___ near the crown.",
+              "answer": "pumice",
+              "acceptedAnswers": ["pumice"],
+              "explanation": "Roman builders graded aggregates, 'using dense basalt at the base and porous volcanic pumice at the top.' (সঠিক শব্দ: pumice।)"
+            },
+            {
+              "number": 33,
+              "type": "fill",
+              "prompt": "The Pantheon's circular ___ lets in daylight and acts as a compression ring at the summit.",
+              "answer": "oculus",
+              "acceptedAnswers": ["oculus"],
+              "explanation": "The lecture states: 'an open circular oculus admits natural daylight... functioning as a compression ring'. (সঠিক শব্দ: oculus।)"
+            },
+            {
+              "number": 34,
+              "type": "fill",
+              "prompt": "Byzantine engineers used curved triangular segments called pendentives to channel Hagia Sophia's weight onto four corner ___.",
+              "answer": "piers",
+              "acceptedAnswers": ["piers"],
+              "explanation": "The pendentives 'funnel weight smoothly onto four massive corner piers.' (সঠিক শব্দ: piers।)"
+            },
+            {
+              "number": 35,
+              "type": "fill",
+              "prompt": "Forty closely spaced ___ around the base of Hagia Sophia's dome make the canopy appear suspended.",
+              "answer": "windows",
+              "acceptedAnswers": ["windows"],
+              "explanation": "The professor mentions 'forty closely spaced windows let light pour inward, creating the famous illusion'. (সঠিক শব্দ: windows।)"
+            },
+            {
+              "number": 36,
+              "type": "fill",
+              "prompt": "In Florence, Brunelleschi built a self-supporting brick dome without wooden ___.",
+              "answer": "scaffolding",
+              "acceptedAnswers": ["scaffolding"],
+              "explanation": "Brunelleschi 'confronted an octagonal cathedral span too wide for wooden scaffolding.' (সঠিক শব্দ: scaffolding।)"
+            },
+            {
+              "number": 37,
+              "type": "fill",
+              "prompt": "Brunelleschi's double-shell dome used a brick ___ pattern reinforced with hidden stone and iron chains.",
+              "answer": "herringbone",
+              "acceptedAnswers": ["herringbone"],
+              "explanation": "He devised a double-shell brick dome 'laid in a self-supporting herringbone pattern'. (সঠিক শব্দ: herringbone।)"
+            },
+            {
+              "number": 38,
+              "type": "fill",
+              "prompt": "At St Paul's Cathedral, Wren hid a steep brick ___ between the inner ceiling and outer roof to support the lantern.",
+              "answer": "cone",
+              "acceptedAnswers": ["cone"],
+              "explanation": "Wren 'concealed a steep brick cone that actually carries the immense weight of the heavy stone lantern above.' (সঠিক শব্দ: cone।)"
+            },
+            {
+              "number": 39,
+              "type": "fill",
+              "prompt": "Buckminster Fuller's geodesic dome relies on interlocking ___ to enclose maximum space with minimal material.",
+              "answer": "triangles",
+              "acceptedAnswers": ["triangles"],
+              "explanation": "The geodesic dome is 'composed of interlocking triangles that enclose the maximum interior volume'. (সঠিক শব্দ: triangles।)"
+            },
+            {
+              "number": 40,
+              "type": "fill",
+              "prompt": "Geodesic dome principles continue to inspire botanical conservatories and ___ research stations.",
+              "answer": "polar",
+              "acceptedAnswers": ["polar"],
+              "explanation": "The professor concludes: 'still inspiring modern botanical conservatories and polar research stations.' (সঠিক শব্দ: polar।)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

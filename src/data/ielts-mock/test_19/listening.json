@@ -1,0 +1,688 @@
+{
+  "testId": "test-19",
+  "title": "Academic Mock Test 19",
+  "durationMinutes": 32,
+  "parts": [
+    {
+      "part": 1,
+      "title": "Central Hub Co-Working Space Membership Inquiry",
+      "context": "You will hear an Australian freelance designer phoning a British membership manager at Central Hub Co-Working Space to ask about joining.",
+      "audioFile": "audio/ielts/test_19/part_1.mp3",
+      "transcript": [
+        {
+          "speaker": "Manager",
+          "voice": "gb-male",
+          "text": "Good morning, Central Hub Co-Working Space, Alistair speaking. How can I help you today?"
+        },
+        {
+          "speaker": "Hannah",
+          "voice": "au-female",
+          "text": "Hi Alistair, I've just moved over from Melbourne as a graphic designer, and I'm looking for a desk membership starting next month."
+        },
+        {
+          "speaker": "Manager",
+          "voice": "gb-male",
+          "text": "Welcome to the city! I can set up your profile right away. Could I take your full name and current postcode or street?"
+        },
+        {
+          "speaker": "Hannah",
+          "voice": "au-female",
+          "text": "Sure, it's Hannah Callaghan — that's C-A-L-L-A-G-H-A-N. I'm staying at 18 Sycamore Terrace."
+        },
+        {
+          "speaker": "Manager",
+          "voice": "gb-male",
+          "text": "Lovely. We have two main plans: a hot-desk pass for 185 pounds a month, or a dedicated desk with a lockable drawer for 240 pounds."
+        },
+        {
+          "speaker": "Hannah",
+          "voice": "au-female",
+          "text": "I was tempted by the hot-desk option, but since I use a large external monitor, I'll take the dedicated desk instead."
+        },
+        {
+          "speaker": "Manager",
+          "voice": "gb-male",
+          "text": "Great choice. That plan includes 4 hours of free meeting room booking each week, high-speed fibre, and complimentary barista coffee in the kitchen."
+        },
+        {
+          "speaker": "Hannah",
+          "voice": "au-female",
+          "text": "Fantastic! Do you have secure storage for my bicycle, and what are the access hours?"
+        },
+        {
+          "speaker": "Manager",
+          "voice": "gb-male",
+          "text": "Yes, there's an indoor bicycle rack in the basement courtyard. Dedicated members get 24-hour keycard access, though reception is only staffed from 8:30 a.m. to 6:00 p.m."
+        },
+        {
+          "speaker": "Hannah",
+          "voice": "au-female",
+          "text": "Perfect. Can I come in for my induction tour on Thursday 12 November and start my membership on the Monday?"
+        },
+        {
+          "speaker": "Manager",
+          "voice": "gb-male",
+          "text": "Thursday 12 November at 10:15 a.m. is wide open. Just bring a utility bill or passport for ID, and we'll issue your keycard on the spot."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p1-g1",
+          "rangeLabel": "Questions 1–10",
+          "instruction": "Complete the membership inquiry form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 1,
+              "type": "fill",
+              "prompt": "Applicant's surname: Hannah ___",
+              "answer": "Callaghan",
+              "acceptedAnswers": ["Callaghan", "callaghan"],
+              "explanation": "Hannah spells her surname clearly: C-A-L-L-A-G-H-A-N. (হ্যানা তার পদবি বানান করে বলেন: Callaghan।)"
+            },
+            {
+              "number": 2,
+              "type": "fill",
+              "prompt": "Local address: 18 ___ Terrace",
+              "answer": "Sycamore",
+              "acceptedAnswers": ["Sycamore", "sycamore"],
+              "explanation": "Hannah states she is staying at '18 Sycamore Terrace'. (তার ঠিকানা 18 Sycamore Terrace।)"
+            },
+            {
+              "number": 3,
+              "type": "fill",
+              "prompt": "Selected membership plan: ___ desk",
+              "answer": "dedicated",
+              "acceptedAnswers": ["dedicated", "Dedicated"],
+              "explanation": "Although tempted by the hot-desk option, she chooses 'the dedicated desk instead' because she uses a large external monitor. (বড় মনিটর ব্যবহারের কারণে তিনি dedicated desk বেছে নেন।)"
+            },
+            {
+              "number": 4,
+              "type": "fill",
+              "prompt": "Monthly membership fee: £___",
+              "answer": "240",
+              "acceptedAnswers": ["240", "£240"],
+              "explanation": "Alistair says the dedicated desk with a lockable drawer costs '240 pounds' a month (£185 is the hot-desk distractor). (ডেডিকেটেড ডেস্কের মাসিক ফি ২৪০ পাউন্ড।)"
+            },
+            {
+              "number": 5,
+              "type": "fill",
+              "prompt": "Dedicated desk comes with a lockable ___",
+              "answer": "drawer",
+              "acceptedAnswers": ["drawer"],
+              "explanation": "Alistair mentions 'a dedicated desk with a lockable drawer'. (এই প্ল্যানে একটি তালাবদ্ধ drawer থাকে।)"
+            },
+            {
+              "number": 6,
+              "type": "fill",
+              "prompt": "Free meeting room allowance: ___ hours per week",
+              "answer": "4",
+              "acceptedAnswers": ["4", "four"],
+              "explanation": "The plan includes 'four hours of free meeting room booking each week'. (সপ্তাহে ৪ ঘণ্টা ফ্রি মিটিং রুম বুকিং পাওয়া যায়।)"
+            },
+            {
+              "number": 7,
+              "type": "fill",
+              "prompt": "Indoor bicycle rack location: the ___ courtyard",
+              "answer": "basement",
+              "acceptedAnswers": ["basement", "Basement"],
+              "explanation": "Alistair says there is 'an indoor bicycle rack in the basement courtyard'. (সাইকেল র‍্যাকটি basement courtyard-এ অবস্থিত।)"
+            },
+            {
+              "number": 8,
+              "type": "fill",
+              "prompt": "Reception desk opens at ___ a.m.",
+              "answer": "8:30",
+              "acceptedAnswers": ["8:30", "8.30", "eight thirty"],
+              "explanation": "Alistair explains that 'reception is only staffed from 8:30 a.m. to 6:00 p.m.' (রিসেপশন সকাল ৮:৩০ মিনিটে খোলে।)"
+            },
+            {
+              "number": 9,
+              "type": "fill",
+              "prompt": "Induction tour date: Thursday ___ November",
+              "answer": "12",
+              "acceptedAnswers": ["12", "12th", "twelfth"],
+              "explanation": "Both confirm the induction tour for 'Thursday 12 November'. (ইন্ডাকশন ট্যুরের তারিখ বৃহস্পতিবার ১২ নভেম্বর।)"
+            },
+            {
+              "number": 10,
+              "type": "fill",
+              "prompt": "Document accepted as ID: utility bill or ___",
+              "answer": "passport",
+              "acceptedAnswers": ["passport", "Passport"],
+              "explanation": "Alistair asks her to 'bring a utility bill or passport for ID'. (পরিচয়পত্র হিসেবে ইউটিলিটি বিল বা passport আনতে বলা হয়েছে।)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "title": "Riverside Outdoor Sculpture Park Audio Guide",
+      "context": "You will hear an audio guide introducing visitors to the Riverside Outdoor Sculpture Park and its main outdoor installations.",
+      "audioFile": "audio/ielts/test_19/part_2.mp3",
+      "transcript": [
+        {
+          "speaker": "Audio Guide",
+          "voice": "gb-female",
+          "text": "Welcome to Riverside Outdoor Sculpture Park. Founded on a former shipyard in 1998—though its Victorian stone quay dates from 1875—the park displays forty artworks along two kilometres of meadowland."
+        },
+        {
+          "speaker": "Audio Guide",
+          "voice": "gb-female",
+          "text": "Please note that the West Island footbridge is closed today—not for high tides or nesting birds, as in spring, but while engineers repaint the steel handrails."
+        },
+        {
+          "speaker": "Audio Guide",
+          "voice": "gb-female",
+          "text": "You are welcome to touch the bronze and granite pieces, as weathering is part of each artist's design, though climbing onto plinths is strictly forbidden."
+        },
+        {
+          "speaker": "Audio Guide",
+          "voice": "gb-female",
+          "text": "For refreshments, the Glasshouse Café serves hot lunches all year, and for this autumn only we have added a weekend wild-mushroom soup kiosk beside the lily pond."
+        },
+        {
+          "speaker": "Audio Guide",
+          "voice": "gb-female",
+          "text": "After your walk, drop your handset into the green chute outside the Visitor Lodge rather than at the car park gate or café counter."
+        },
+        {
+          "speaker": "Audio Guide",
+          "voice": "gb-female",
+          "text": "Now let's preview five signature sculptures along the main loop. Starting at the Meadow Terrace, you will encounter Sun Dial Arch, a curved titanium frame that casts coloured shadows onto the grass."
+        },
+        {
+          "speaker": "Audio Guide",
+          "voice": "gb-female",
+          "text": "Continuing down to the Birch Grove, look up to spot Wind Harp, a cluster of suspended aluminium tubes that hum softly whenever river breezes blow through the trees."
+        },
+        {
+          "speaker": "Audio Guide",
+          "voice": "gb-female",
+          "text": "Next, at the Old Drydock, sits Tide Memory—an enormous mosaic boat hull assembled entirely from recycled blue ceramic tiles."
+        },
+        {
+          "speaker": "Audio Guide",
+          "voice": "gb-female",
+          "text": "On the Willow Slope, you will find Granite Wave, a polished black stone ribbon carved to mirror the river's currents, while the Orchard Pavilion features Copper Seed, a hollow bronze-and-copper sphere lit from within at dusk."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p2-g1",
+          "rangeLabel": "Questions 11–15",
+          "instruction": "Choose the correct letter, A, B or C.",
+          "type": "mcq",
+          "questions": [
+            {
+              "number": 11,
+              "type": "mcq",
+              "prompt": "When was Riverside Outdoor Sculpture Park officially established?",
+              "options": [
+                "A. 1875",
+                "B. 1998",
+                "C. 2008"
+              ],
+              "answer": "B",
+              "acceptedAnswers": ["B", "1998"],
+              "explanation": "1875 is the date of the Victorian stone quay; the park itself was established on the former shipyard in 1998. (১৮৭৫ সালে ঘাটটি নির্মিত হয়েছিল, আর পার্কটি প্রতিষ্ঠিত হয় ১৯৯৮ সালে।)"
+            },
+            {
+              "number": 12,
+              "type": "mcq",
+              "prompt": "Why is the footbridge to West Island closed today?",
+              "options": [
+                "A. High river tides have flooded the walkway.",
+                "B. Protected birds are currently nesting nearby.",
+                "C. Workers are repainting the metal handrails."
+              ],
+              "answer": "C",
+              "acceptedAnswers": ["C"],
+              "explanation": "The guide rules out high tides and nesting birds, stating it is closed 'while engineers repaint the steel handrails'. (স্টিলের রেলিংয়ে রঙ করার কাজের জন্য সেতুটি আজ বন্ধ রয়েছে।)"
+            },
+            {
+              "number": 13,
+              "type": "mcq",
+              "prompt": "What is the park's policy regarding physical contact with the sculptures?",
+              "options": [
+                "A. Visitors may touch the bronze and granite works.",
+                "B. Visitors are forbidden from touching any artwork.",
+                "C. Children are allowed to climb onto low stone plinths."
+              ],
+              "answer": "A",
+              "acceptedAnswers": ["A"],
+              "explanation": "The guide says visitors are 'warmly invited to touch the bronze and granite pieces', though climbing onto plinths is forbidden. (দর্শনার্থীরা ব্রোঞ্জ ও গ্রানাইটের ভাস্কর্য স্পর্শ করতে পারবেন, তবে বেদিতে ওঠা নিষেধ।)"
+            },
+            {
+              "number": 14,
+              "type": "mcq",
+              "prompt": "What temporary food option is available only during this autumn?",
+              "options": [
+                "A. Hot lunches at the Glasshouse Café",
+                "B. A weekend wild-mushroom soup kiosk",
+                "C. A summer ice-cream van by the quay"
+              ],
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "The café serves hot lunches all year, whereas 'for this autumn only we have added a weekend wild-mushroom soup kiosk'. (শুধুমাত্র এই শরতের জন্য সাপ্তাহিক ছুটির দিনে মাশরুম স্যুপের কিয়স্ক যোগ করা হয়েছে।)"
+            },
+            {
+              "number": 15,
+              "type": "mcq",
+              "prompt": "Where should visitors return their audio handsets after the tour?",
+              "options": [
+                "A. At the car park gate",
+                "B. At the café counter",
+                "C. Outside the Visitor Lodge"
+              ],
+              "answer": "C",
+              "acceptedAnswers": ["C"],
+              "explanation": "Visitors should drop handsets 'into the green recycling chute outside the Visitor Lodge rather than at the car park gate or café counter.' (ভিজিটর লজের বাইরের সবুজ চ্যুটে হ্যান্ডসেট ফেরত দিতে হবে।)"
+            }
+          ]
+        },
+        {
+          "id": "p2-g2",
+          "rangeLabel": "Questions 16–20",
+          "instruction": "What feature characterises the sculpture in each area of the park? Choose FIVE answers from the box and write the correct letter, A–G, next to Questions 16–20.",
+          "type": "match",
+          "sharedOptions": [
+            "A. A hollow sphere illuminated from inside at dusk",
+            "B. A wooden windmill driven by river water",
+            "C. Suspended aluminium tubes that hum in the wind",
+            "D. A curved titanium arch casting coloured shadows",
+            "E. A polished black stone ribbon mirroring river currents",
+            "F. A giant boat hull made of recycled blue ceramic tiles",
+            "G. A stainless-steel fountain shaped like a heron"
+          ],
+          "questions": [
+            {
+              "number": 16,
+              "type": "match",
+              "prompt": "Meadow Terrace",
+              "answer": "D",
+              "acceptedAnswers": ["D"],
+              "explanation": "At the Meadow Terrace stands Sun Dial Arch, 'a curved titanium frame that casts coloured shadows onto the grass.' (Meadow Terrace-এ রঙিন ছায়া ফেলা বাঁকানো টাইটানিয়াম আর্চ রয়েছে।)"
+            },
+            {
+              "number": 17,
+              "type": "match",
+              "prompt": "Birch Grove",
+              "answer": "C",
+              "acceptedAnswers": ["C"],
+              "explanation": "In the Birch Grove is Wind Harp, 'a cluster of suspended aluminium tubes that hum softly whenever river breezes blow'. (Birch Grove-এ বাতাসে গুনগুন করা ঝুলন্ত অ্যালুমিনিয়াম নল রয়েছে।)"
+            },
+            {
+              "number": 18,
+              "type": "match",
+              "prompt": "Old Drydock",
+              "answer": "F",
+              "acceptedAnswers": ["F"],
+              "explanation": "At the Old Drydock sits Tide Memory, 'an enormous mosaic boat hull assembled entirely from recycled blue ceramic tiles.' (Old Drydock-এ রিসাইকেল করা নীল সিরামিক টাইলসের নৌকার কাঠামো রয়েছে।)"
+            },
+            {
+              "number": 19,
+              "type": "match",
+              "prompt": "Willow Slope",
+              "answer": "E",
+              "acceptedAnswers": ["E"],
+              "explanation": "On the Willow Slope is Granite Wave, 'a polished black stone ribbon carved to mirror the river's currents.' (Willow Slope-এ নদীর স্রোতের মতো খোদাই করা মসৃণ কালো পাথরের ফিতা রয়েছে।)"
+            },
+            {
+              "number": 20,
+              "type": "match",
+              "prompt": "Orchard Pavilion",
+              "answer": "A",
+              "acceptedAnswers": ["A"],
+              "explanation": "The Orchard Pavilion features Copper Seed, 'a hollow bronze-and-copper sphere lit from within at dusk.' (Orchard Pavilion-এ সন্ধ্যায় ভেতর থেকে আলোকিত হওয়া ফাঁপা গোলক রয়েছে।)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "title": "Urban Noise Pollution and Birdsong Study",
+      "context": "You will hear two ecology students, Daniel and Liam, discussing their urban birdsong dissertation with their university tutor, Dr Evans.",
+      "audioFile": "audio/ielts/test_19/part_3.mp3",
+      "transcript": [
+        {
+          "speaker": "Dr Evans",
+          "voice": "gb-female",
+          "text": "Come in, Daniel and Liam. How is the fieldwork going on your urban noise pollution and birdsong project?"
+        },
+        {
+          "speaker": "Daniel",
+          "voice": "gb-male",
+          "text": "Really encouraging, Dr Evans. We planned twelve parks, considered six, and finally settled on eight sites spanning quiet suburbs to busy ring roads."
+        },
+        {
+          "speaker": "Liam",
+          "voice": "au-male",
+          "text": "The trickiest part wasn't placing the microphones—it was filtering out low-frequency bus engines from our recordings, which drowned out dawn chorus notes."
+        },
+        {
+          "speaker": "Dr Evans",
+          "voice": "gb-female",
+          "text": "Classic acoustic masking. Did your data confirm that city songbirds actually sing at a higher pitch than rural populations?"
+        },
+        {
+          "speaker": "Daniel",
+          "voice": "gb-male",
+          "text": "Yes, especially great tits and blackbirds. What surprised us most wasn't just the pitch shift, though—it was that birds near main roads started singing nearly forty minutes earlier before rush hour."
+        },
+        {
+          "speaker": "Liam",
+          "voice": "au-male",
+          "text": "Wait—I thought they also sang louder all afternoon, but our afternoon decibel logs showed no significant difference once traffic peaked."
+        },
+        {
+          "speaker": "Dr Evans",
+          "voice": "gb-female",
+          "text": "Good catch! Before you submit your draft, let's check what you'll highlight from each of the five background papers in your literature review."
+        },
+        {
+          "speaker": "Daniel",
+          "voice": "gb-male",
+          "text": "Right: Slabbekoorn's study gives strong evidence of pitch adaptation in European cities, while Brumm's paper measures the extra metabolic energy birds burn when singing louder."
+        },
+        {
+          "speaker": "Liam",
+          "voice": "au-male",
+          "text": "Then Halfwerk's research warns that higher-pitched songs can actually make male birds less attractive to potential mates, and Nemeth's work documents how birds shift their vocal timing to avoid peak commuter traffic."
+        },
+        {
+          "speaker": "Daniel",
+          "voice": "gb-male",
+          "text": "And finally, Francis shows how acoustic barriers and dense hedges along highways sharply lower decibels in neighbouring woodland."
+        },
+        {
+          "speaker": "Dr Evans",
+          "voice": "gb-female",
+          "text": "Excellent synthesis. Just add a clear spectrogram comparison to your results chapter before next Friday's tutorial."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p3-g1",
+          "rangeLabel": "Questions 21–25",
+          "instruction": "Choose the correct letter, A, B or C.",
+          "type": "mcq",
+          "questions": [
+            {
+              "number": 21,
+              "type": "mcq",
+              "prompt": "How many study sites did Daniel and Liam finally include in their fieldwork?",
+              "options": [
+                "A. Six",
+                "B. Eight",
+                "C. Twelve"
+              ],
+              "answer": "B",
+              "acceptedAnswers": ["B", "8"],
+              "explanation": "They initially planned twelve, considered six, and 'eventually settled on eight sites'. (শুরুতে ১২ ও ৬ নিয়ে ভাবলেও শেষ পর্যন্ত তারা ৮টি স্থান চূড়ান্ত করে।)"
+            },
+            {
+              "number": 22,
+              "type": "mcq",
+              "prompt": "What did Liam find to be the most difficult technical challenge during data collection?",
+              "options": [
+                "A. Positioning microphones high in park trees",
+                "B. Separating low-frequency bus engine noise from birdsong",
+                "C. Keeping recording batteries charged in cold weather"
+              ],
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "Liam says 'The trickiest part wasn't placing the microphones—it was filtering out low-frequency bus engines from our recordings.' (রেকর্ডিং থেকে বাসের ইঞ্জিনের নিম্ন-কম্পাঙ্কের শব্দ আলাদা করাই সবচেয়ে কঠিন ছিল।)"
+            },
+            {
+              "number": 23,
+              "type": "mcq",
+              "prompt": "What finding surprised Daniel most about birds living near busy main roads?",
+              "options": [
+                "A. They sang roughly forty minutes earlier before peak traffic.",
+                "B. They stopped singing completely during the morning.",
+                "C. They imitated the sound of car horns."
+              ],
+              "answer": "A",
+              "acceptedAnswers": ["A"],
+              "explanation": "Daniel says what surprised them most 'was that birds near main roads started singing nearly forty minutes earlier before rush hour.' (ব্যস্ত রাস্তার পাশের পাখিরা রাশ আওয়ারের প্রায় ৪০ মিনিট আগেই ডাকতে শুরু করে—এটি তাকে সবচেয়ে বেশি অবাক করেছে।)"
+            },
+            {
+              "number": 24,
+              "type": "mcq",
+              "prompt": "What did Liam's afternoon decibel logs reveal about urban birdsong volume?",
+              "options": [
+                "A. Birds sang twice as loudly throughout the afternoon.",
+                "B. There was no meaningful increase once afternoon traffic peaked.",
+                "C. Rural birds sang much louder than city birds in the afternoon."
+              ],
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "Liam notes that 'our afternoon decibel logs showed no significant difference once traffic peaked.' (বিকেলের ট্রাফিক সর্বোচ্চ পর্যায়ে পৌঁছালে পাখির শব্দের মাত্রায় উল্লেখযোগ্য পার্থক্য দেখা যায়নি।)"
+            },
+            {
+              "number": 25,
+              "type": "mcq",
+              "prompt": "What does Dr Evans advise the students to include in their results chapter before next Friday?",
+              "options": [
+                "A. Additional interviews with local park rangers",
+                "B. A clear comparison of audio spectrograms",
+                "C. A budget breakdown for new microphones"
+              ],
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "Dr Evans tells them: 'Just add a clear spectrogram comparison to your results chapter before next Friday's tutorial.' (আগামী শুক্রবারের আগে ফলাফল অধ্যায়ে একটি স্পষ্ট স্পেকট্রোগ্রাম তুলনা যোগ করতে বলা হয়েছে।)"
+            }
+          ]
+        },
+        {
+          "id": "p3-g2",
+          "rangeLabel": "Questions 26–30",
+          "instruction": "What main finding is associated with each researcher in the students' literature review? Choose FIVE answers from the box and write the correct letter, A–G, next to Questions 26–30.",
+          "type": "match",
+          "sharedOptions": [
+            "A. Acoustic barriers and dense hedges reduce highway noise in woods",
+            "B. Singing louder increases a bird's metabolic energy cost",
+            "C. City birds migrate earlier in winter due to streetlamps",
+            "D. Higher-pitched songs can reduce male attractiveness to mates",
+            "E. European urban songbirds adapt by raising their song pitch",
+            "F. Birds alter the timing of singing to avoid rush-hour noise",
+            "G. Marine sonar disrupts coastal seabird navigation"
+          ],
+          "questions": [
+            {
+              "number": 26,
+              "type": "match",
+              "prompt": "Slabbekoorn",
+              "answer": "E",
+              "acceptedAnswers": ["E"],
+              "explanation": "Daniel notes Slabbekoorn's study 'gives strong evidence of pitch adaptation in European cities.' (Slabbekoorn-এর গবেষণায় ইউরোপীয় শহরের পাখিদের সুরের পিচ পরিবর্তনের প্রমাণ আছে।)"
+            },
+            {
+              "number": 27,
+              "type": "match",
+              "prompt": "Brumm",
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "Brumm's paper 'measures the extra metabolic energy birds burn when singing louder.' (Brumm-এর গবেষণায় জোরে ডাকলে পাখির অতিরিক্ত শক্তি খরচের হিসাব রয়েছে।)"
+            },
+            {
+              "number": 28,
+              "type": "match",
+              "prompt": "Halfwerk",
+              "answer": "D",
+              "acceptedAnswers": ["D"],
+              "explanation": "Halfwerk's research warns that 'higher-pitched songs can actually make male birds less attractive to potential mates.' (Halfwerk দেখিয়েছেন উচ্চ পিচের ডাক পুরুষ পাখির আকর্ষণ কমিয়ে দিতে পারে।)"
+            },
+            {
+              "number": 29,
+              "type": "match",
+              "prompt": "Nemeth",
+              "answer": "F",
+              "acceptedAnswers": ["F"],
+              "explanation": "Nemeth's work documents 'how birds shift their vocal timing to avoid peak commuter traffic.' (Nemeth-এর গবেষণায় ট্রাফিক এড়াতে পাখির ডাকার সময় পরিবর্তনের কথা বলা হয়েছে।)"
+            },
+            {
+              "number": 30,
+              "type": "match",
+              "prompt": "Francis",
+              "answer": "A",
+              "acceptedAnswers": ["A"],
+              "explanation": "Francis's paper shows how 'acoustic barriers and dense hedges along highways can dramatically lower decibel levels in neighbouring woodland.' (Francis-এর গবেষণায় শব্দ প্রতিরোধক ও ঘন ঝোপের মাধ্যমে বনে শব্দ কমানোর কথা আছে।)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 4,
+      "title": "Lecture: The Biochemistry and Ecology of Marine Bioluminescence",
+      "context": "You will hear a marine biology professor delivering a lecture on the chemistry, ecological functions, and scientific applications of marine bioluminescence.",
+      "audioFile": "audio/ielts/test_19/part_4.mp3",
+      "transcript": [
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "Good afternoon. Today we examine marine bioluminescence—the ability of ocean organisms to produce visible light through internal chemical reactions."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "Unlike sunlight-driven photosynthesis, bioluminescence dominates the vast mesopelagic or twilight zone, extending roughly from two hundred to one thousand metres deep, where over seventy-five percent of animals glow."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "Biochemically, the glow occurs when a light-emitting molecule called luciferin reacts with dissolved oxygen in the presence of a catalytic enzyme known as luciferase."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "What makes this reaction extraordinary is its efficiency: nearly ninety-eight percent of energy becomes cold light, wasting virtually no heat."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "Nearly all open-ocean bioluminescence falls within the blue-green spectrum, because shorter blue wavelengths penetrate seawater much farther than red or yellow light."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "Ecologically, glowing serves astonishingly varied purposes. Deep-sea anglerfish dangle a luminous lure packed with symbiotic bacteria to attract unwary prey directly toward their jaws."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "Conversely, many midwater squid and hatchetfish use ventral light organs for camouflage—a strategy called counter-illumination—matching the faint downwelling sunlight so predators below cannot spot their dark silhouette."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "When startled by a hunter, certain tiny crustaceans release a dazzling cloud of glowing mucus, acting like a liquid smoke screen that buys precious seconds for escape."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "Even microscopic dinoflagellates flash blue waves when disturbed by swimming fish, functioning as a burglar alarm that summons larger predators to attack the grazing fish."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "Finally, marine bioluminescence has revolutionised modern biotechnology: luminescent proteins isolated from crystal jellyfish now allow medical researchers to track tumour growth and gene expression inside living cells in real time."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p4-g1",
+          "rangeLabel": "Questions 31–40",
+          "instruction": "Complete the lecture notes below. Write ONE WORD ONLY for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 31,
+              "type": "fill",
+              "prompt": "Bioluminescence is most widespread in the ocean's ___ zone (200 to 1,000 metres deep).",
+              "answer": "twilight",
+              "acceptedAnswers": ["twilight", "mesopelagic"],
+              "explanation": "The professor states it dominates 'the vast mesopelagic or twilight zone, extending roughly from two hundred to one thousand metres deep.' (সঠিক শব্দ: twilight বা mesopelagic।)"
+            },
+            {
+              "number": 32,
+              "type": "fill",
+              "prompt": "Light is produced when luciferin combines with dissolved ___ via the enzyme luciferase.",
+              "answer": "oxygen",
+              "acceptedAnswers": ["oxygen"],
+              "explanation": "The lecture explains luciferin 'reacts with dissolved oxygen in the presence of a catalytic enzyme known as luciferase.' (সঠিক শব্দ: oxygen।)"
+            },
+            {
+              "number": 33,
+              "type": "fill",
+              "prompt": "Because the reaction converts nearly 98% of energy into cold light, almost no ___ is wasted.",
+              "answer": "heat",
+              "acceptedAnswers": ["heat"],
+              "explanation": "The professor notes it produces 'cold light, wasting virtually no heat'. (সঠিক শব্দ: heat।)"
+            },
+            {
+              "number": 34,
+              "type": "fill",
+              "prompt": "Most marine organisms emit blue-green light because blue wavelengths ___ seawater more effectively.",
+              "answer": "penetrate",
+              "acceptedAnswers": ["penetrate"],
+              "explanation": "The lecture states 'shorter blue wavelengths penetrate seawater much farther than red or yellow light.' (সঠিক শব্দ: penetrate।)"
+            },
+            {
+              "number": 35,
+              "type": "fill",
+              "prompt": "Deep-sea anglerfish attract prey using a glowing ___ filled with symbiotic bacteria.",
+              "answer": "lure",
+              "acceptedAnswers": ["lure"],
+              "explanation": "The professor explains that anglerfish 'dangle a luminous lure packed with symbiotic bacteria to attract unwary prey'. (সঠিক শব্দ: lure।)"
+            },
+            {
+              "number": 36,
+              "type": "fill",
+              "prompt": "Midwater squid and hatchetfish match overhead light with belly organs to hide their dark ___ from predators below.",
+              "answer": "silhouette",
+              "acceptedAnswers": ["silhouette"],
+              "explanation": "Counter-illumination hides them 'so predators below cannot spot their dark silhouette.' (সঠিক শব্দ: silhouette।)"
+            },
+            {
+              "number": 37,
+              "type": "fill",
+              "prompt": "Startled crustaceans eject a bright cloud of ___ to distract hunters while fleeing.",
+              "answer": "mucus",
+              "acceptedAnswers": ["mucus"],
+              "explanation": "The lecture notes that certain tiny crustaceans 'release a dazzling cloud of glowing mucus'. (সঠিক শব্দ: mucus।)"
+            },
+            {
+              "number": 38,
+              "type": "fill",
+              "prompt": "Microscopic dinoflagellates flash light as a burglar ___ to draw bigger predators toward grazing fish.",
+              "answer": "alarm",
+              "acceptedAnswers": ["alarm"],
+              "explanation": "Dinoflagellates flash blue waves 'functioning as a burglar alarm that summons larger predators'. (সঠিক শব্দ: alarm।)"
+            },
+            {
+              "number": 39,
+              "type": "fill",
+              "prompt": "Bioluminescent proteins taken from crystal ___ are widely used in modern biotechnology.",
+              "answer": "jellyfish",
+              "acceptedAnswers": ["jellyfish"],
+              "explanation": "The professor mentions 'luminescent proteins isolated from crystal jellyfish'. (সঠিক শব্দ: jellyfish।)"
+            },
+            {
+              "number": 40,
+              "type": "fill",
+              "prompt": "Medical scientists use these glowing proteins to monitor gene expression and ___ growth inside living cells.",
+              "answer": "tumour",
+              "acceptedAnswers": ["tumour", "tumor"],
+              "explanation": "They 'allow medical researchers to track tumour growth and gene expression inside living cells in real time.' (সঠিক শব্দ: tumour।)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

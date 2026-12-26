@@ -1,0 +1,506 @@
+{
+  "testId": "test-15",
+  "title": "Academic Mock Test 15",
+  "durationMinutes": 60,
+  "passages": [
+    {
+      "part": 1,
+      "title": "Passive Cooling Architecture in Desert Climates",
+      "subtitle": "You should spend about 20 minutes on Questions 1–13, which are based on Reading Passage 1 below.",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Long before mechanical air conditioning transformed modern skylines, builders across the arid belt stretching from North Africa to Central Asia mastered the art of keeping indoor spaces comfortable without a single watt of electricity. In regions where daytime temperatures routinely exceed 45 degrees Celsius and summer droughts last for months, survival depended on exploiting subtle differences in air pressure, thermal mass, and nocturnal radiation. Rather than fighting the harsh desert climate with energy-intensive machinery, vernacular architects designed residential and civic structures that worked in quiet partnership with sun, wind, and earth—techniques collectively known today as passive cooling."
+        },
+        {
+          "label": "B",
+          "text": "Perhaps the most iconic emblem of desert passive cooling is the Persian windcatcher, or badgir, still visible above the mudbrick rooftops of Yazd in central Iran. Rising several metres above the roofline, these rectangular chimneys are divided internally by vertical shafts that catch prevailing breezes from multiple directions. When warm air enters the top vents, it is channelled downward into the dwelling, passing over shallow indoor basins or subterranean water channels known as qanats. Through evaporative cooling, the descending breeze loses heat and gains gentle humidity before circulating through basement living quarters, lowering indoor temperatures by as much as 12 degrees Celsius."
+        },
+        {
+          "label": "C",
+          "text": "Equally vital to traditional arid design is the strategic use of thermal mass. Thick walls constructed from adobe, rammed earth, or sun-dried mudbrick absorb solar radiation slowly throughout the scorching afternoon, preventing heat from penetrating the interior during peak daylight hours. Once the desert sun sets and outside air cools dramatically, those same dense walls gradually release their stored warmth back into the night sky. By dawn, the building fabric is cool once again, ready to repeat the thermal flywheel cycle without mechanical intervention."
+        },
+        {
+          "label": "D",
+          "text": "Urban layout reinforced the performance of individual houses. Historic desert towns such as Ghadames in Libya and Shibam in Yemen were organised around narrow, winding alleys flanked by tall buildings that cast deep shade across pedestrian paths for most of the day. Houses turned mostly blank, windowless facades toward the harsh exterior sun while opening inward onto planted courtyards. At night, cool, dense air settled into these enclosed gardens and remained trapped beneath the warmer air above, acting as a natural reservoir of coolness that ventilated surrounding rooms throughout the following morning."
+        },
+        {
+          "label": "E",
+          "text": "Window treatments also reflected sophisticated environmental engineering. Across the Middle East and North Africa, projecting wooden lattice screens called mashrabiya filtered glaring sunlight while permitting constant cross-ventilation. Artisans carved the timber latticework with smaller openings at eye level to preserve domestic privacy and reduce glare, and larger apertures higher up to admit diffused daylight deep into the ceiling plane. In many residences, porous clay jars filled with drinking water were placed directly behind the screens so incoming air cooled even further as it brushed past the damp earthenware."
+        },
+        {
+          "label": "F",
+          "text": "Today, as global warming intensifies urban heatwaves and air-conditioning grids strain under peak summer demand, contemporary architects are rediscovering these ancestral principles. In Abu Dhabi's Masdar City, modern wind towers fitted with misting nozzles cool public plazas, while perforated concrete facades reinterpret the classic mashrabiya using computer-modelled solar geometry. Researchers caution that passive strategies alone cannot always maintain strict modern comfort standards during extreme humid heatwaves; nevertheless, integrating vernacular mass, shading, and natural ventilation into new buildings can slash cooling electricity consumption by over half, proving that ancient desert wisdom remains indispensable for sustainable cities."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p1-g1",
+          "rangeLabel": "Questions 1–6",
+          "instruction": "Do the following statements agree with the information given in Reading Passage 1? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+          "type": "tfng",
+          "questions": [
+            {
+              "number": 1,
+              "type": "tfng",
+              "prompt": "Vernacular desert builders relied on small mechanical fans to move cool air through underground rooms.",
+              "answer": "FALSE",
+              "explanation": "Paragraph A states that builders kept indoor spaces comfortable 'without a single watt of electricity' and worked without energy-intensive machinery. (প্যারাগ্রাফ A অনুযায়ী, প্রাচীন মরুভূমির স্থপতিরা বিদ্যুৎ বা যন্ত্র ছাড়াই ঘর ঠান্ডা রাখতেন।)"
+            },
+            {
+              "number": 2,
+              "type": "tfng",
+              "prompt": "Persian windcatchers can capture breezes coming from more than one direction.",
+              "answer": "TRUE",
+              "explanation": "Paragraph B explains that badgirs are divided by vertical shafts 'that catch prevailing breezes from multiple directions.' (প্যারাগ্রাফ B অনুযায়ী, বাদগির একাধিক দিক থেকে বাতাস ধরতে পারে।)"
+            },
+            {
+              "number": 3,
+              "type": "tfng",
+              "prompt": "Yazd currently has stricter heritage laws protecting windcatchers than other Iranian cities.",
+              "answer": "NOT GIVEN",
+              "explanation": "Paragraph B mentions that windcatchers are still visible above the rooftops of Yazd, but says nothing about heritage laws or comparisons with other Iranian cities. (ইয়াজদের ঐতিহ্য সংরক্ষণ আইন সম্পর্কে প্যাসেজে কোনো তথ্য নেই।)"
+            },
+            {
+              "number": 4,
+              "type": "tfng",
+              "prompt": "Thick mudbrick walls prevent daytime solar heat from quickly reaching the inside of a house.",
+              "answer": "TRUE",
+              "explanation": "Paragraph C states that thick adobe, rammed earth, or mudbrick walls 'absorb solar radiation slowly throughout the scorching afternoon, preventing heat from penetrating the interior during peak daylight hours.' (পুরু মাটির দেয়াল দিনের তীব্র তাপ দ্রুত ভেতরে ঢুকতে বাধা দেয়।)"
+            },
+            {
+              "number": 5,
+              "type": "tfng",
+              "prompt": "Traditional houses in historic desert towns featured large street-facing windows to maximise air circulation.",
+              "answer": "FALSE",
+              "explanation": "Paragraph D states that houses 'turned mostly blank, windowless facades toward the harsh exterior sun while opening inward onto planted courtyards.' (রাস্তার দিকে বড় জানালা নয়, বরং প্রায় জানালাবিহীন দেয়াল থাকত এবং ভেতরের উঠোনের দিকে খোলা থাকত।)"
+            },
+            {
+              "number": 6,
+              "type": "tfng",
+              "prompt": "Architects in Masdar City have entirely eliminated mechanical air conditioning from all residential apartments.",
+              "answer": "NOT GIVEN",
+              "explanation": "Paragraph F notes that Masdar City uses modern wind towers to cool public plazas and perforated facades, and mentions passive strategies can cut electricity use by over half, but never claims air conditioning was completely eliminated from all apartments. (মাসদার সিটির সব অ্যাপার্টমেন্টে এসি পুরোপুরি বাদ দেওয়া হয়েছে কিনা তা প্যাসেজে নেই।)"
+            }
+          ]
+        },
+        {
+          "id": "p1-g2",
+          "rangeLabel": "Questions 7–13",
+          "instruction": "Complete the notes below. Choose ONE WORD ONLY from the passage for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 7,
+              "type": "fill",
+              "prompt": "Warm air entering a Persian windcatcher is directed downward past indoor water basins or underground channels called ___.",
+              "answer": "qanats",
+              "explanation": "Paragraph B: 'passing over shallow indoor basins or subterranean water channels known as qanats.' (সঠিক শব্দ: qanats।)"
+            },
+            {
+              "number": 8,
+              "type": "fill",
+              "prompt": "Once night falls, dense earth walls release accumulated heat back into the ___.",
+              "answer": "sky",
+              "explanation": "Paragraph C: 'those same dense walls gradually release their stored warmth back into the night sky.' (সঠিক শব্দ: sky।)"
+            },
+            {
+              "number": 9,
+              "type": "fill",
+              "prompt": "In ancient towns like Ghadames and Shibam, narrow winding ___ were kept shaded by tall neighbouring buildings.",
+              "answer": "alleys",
+              "explanation": "Paragraph D: 'organised around narrow, winding alleys flanked by tall buildings that cast deep shade across pedestrian paths'. (সঠিক শব্দ: alleys।)"
+            },
+            {
+              "number": 10,
+              "type": "fill",
+              "prompt": "Enclosed planted courtyards trapped dense cool night air, functioning as a natural ___ for adjoining rooms.",
+              "answer": "reservoir",
+              "explanation": "Paragraph D: 'acting as a natural reservoir of coolness that ventilated surrounding rooms throughout the following morning.' (সঠিক শব্দ: reservoir।)"
+            },
+            {
+              "number": 11,
+              "type": "fill",
+              "prompt": "Projecting wooden screens known as mashrabiya had smaller eye-level gaps to reduce glare and protect household ___.",
+              "answer": "privacy",
+              "explanation": "Paragraph E: 'smaller openings at eye level to preserve domestic privacy and reduce glare'. (সঠিক শব্দ: privacy।)"
+            },
+            {
+              "number": 12,
+              "type": "fill",
+              "prompt": "Porous clay ___ filled with water were sometimes set behind lattice screens to cool incoming breezes further.",
+              "answer": "jars",
+              "explanation": "Paragraph E: 'porous clay jars filled with drinking water were placed directly behind the screens so incoming air cooled even further'. (সঠিক শব্দ: jars।)"
+            },
+            {
+              "number": 13,
+              "type": "fill",
+              "prompt": "In Masdar City, contemporary wind towers equipped with misting ___ are used to lower temperatures in public squares.",
+              "answer": "nozzles",
+              "explanation": "Paragraph F: 'modern wind towers fitted with misting nozzles cool public plazas'. (সঠিক শব্দ: nozzles।)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "title": "Urban Drainage and Water Engineering of the Indus Valley",
+      "subtitle": "You should spend about 20 minutes on Questions 14–26, which are based on Reading Passage 2 below.",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "When archaeologists excavated the Bronze Age metropolises of Mohenjo-daro and Harappa in the 1920s, they expected to uncover palaces, temples, and monumental royal tombs comparable to those of pharaonic Egypt or Mesopotamia. Instead, they encountered something far more unexpected: an intricate, city-wide network of baked-brick sewers, private bathing platforms, and public wells dating back more than 4,500 years. Spanning fertile river plains across what is today Pakistan and northwestern India, the Indus Valley—or Harappan—civilisation achieved a standard of municipal sanitation and urban hygiene that would not be rivalled in Europe until the nineteenth century."
+        },
+        {
+          "label": "B",
+          "text": "Water management began inside individual dwellings. Almost every house in Mohenjo-daro contained a dedicated bathing room paved with tightly fitted kiln-fired bricks angled slightly toward a corner outlet. To prevent seepage, masons sealed the brickwork joints with gypsum mortar and occasionally lined drains with bitumen, a naturally occurring waterproof tar. Wastewater flowed from each bathroom through terracotta pipes or brick chutes into a small brick-lined sump jar buried outside the doorway. Solid debris settled to the bottom of this sedimentation pit, while cleaner liquid overflowed into the covered street drains running beneath the main thoroughfares."
+        },
+        {
+          "label": "C",
+          "text": "The street-level drainage grid reveals remarkable municipal planning and technical standardisation. Main channels were constructed with uniform rectangular bricks adhering to a strict 1:2:4 height-to-width-to-length ratio, a proportion found consistently across settlements hundreds of kilometres apart. Drains were laid along carefully calculated gradients so gravity carried effluent smoothly away from residential quarters toward outlying agricultural fields or river channels. Removable limestone or brick slabs covered the conduits, allowing maintenance workers to lift sections at regular intervals and clear accumulated silt before blockages could trigger urban flooding during the intense monsoon rains."
+        },
+        {
+          "label": "D",
+          "text": "Supplying clean drinking water was treated with equal rigour. Archaeologists estimate that Mohenjo-daro alone contained more than 700 cylindrical wells lined with wedge-shaped bricks engineered to resist the inward pressure of surrounding soil. Many wells sat inside private courtyards, yet others opened onto public lanes so passers-by and poorer households could draw water freely. In the arid coastal outpost of Dholavira in modern Gujarat, where perennial rivers were absent, Harappan engineers built an extraordinary cascade of 16 stone-cut reservoirs connected by sluice gates and check dams to capture seasonal monsoon runoff from two ephemeral streams."
+        },
+        {
+          "label": "E",
+          "text": "At the architectural heart of Mohenjo-daro's raised citadel stood the Great Bath, a sunken rectangular basin measuring roughly twelve metres long, seven metres wide, and over two metres deep. Constructed from finely trimmed bricks laid edge-to-edge and waterproofed with a thick layer of bitumen sandwiched between inner and outer walls, the tank featured broad staircases descending at both ends and a corbelled brick drain capable of emptying the entire pool. Because no military monuments or grand royal residences have been positively identified nearby, most scholars interpret the Great Bath not as a recreational pool, but as a focal point for collective ritual purification."
+        },
+        {
+          "label": "F",
+          "text": "Perhaps the most intriguing puzzle of Indus hydraulic engineering is how such coordinated infrastructure was financed and maintained without obvious evidence of centralised monarchs or coercive armies. Unlike Mesopotamia, Harappan cities left behind no boastful royal inscriptions claiming credit for canals or aqueducts. Some archaeologists propose that neighbourhood guilds or merchant councils enforced building codes and funded routine drain cleaning. Yet the system's very sophistication may also highlight its vulnerability: during the late Harappan period around 1900 BCE, shifting river courses and prolonged droughts weakened agricultural surpluses, and excavations show neglected, clogged drains in the final occupation layers—silent testimony to the gradual unravelling of civic order."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p2-g1",
+          "rangeLabel": "Questions 14–18",
+          "instruction": "Reading Passage 2 has six paragraphs, A–F. Which paragraph contains the following information? Choose the correct letter, A–F, for each question.",
+          "type": "match",
+          "sharedOptions": ["A", "B", "C", "D", "E", "F"],
+          "questions": [
+            {
+              "number": 14,
+              "type": "match",
+              "prompt": "A description of how Harappan cities adapted water-storage methods in a dry area lacking year-round rivers.",
+              "answer": "D",
+              "explanation": "Paragraph D describes Dholavira in Gujarat, where engineers built 16 stone-cut reservoirs with sluice gates and check dams to capture seasonal monsoon runoff. (প্যারাগ্রাফ D-তে শুষ্ক ধোলাভিরায় ১৬টি জলাধার নির্মাণের বিবরণ আছে।)"
+            },
+            {
+              "number": 15,
+              "type": "match",
+              "prompt": "Evidence suggesting that civic administration declined during the final stages of Harappan urban life.",
+              "answer": "F",
+              "explanation": "Paragraph F notes that during the late Harappan period around 1900 BCE, excavations show 'neglected, clogged drains in the final occupation layers—silent testimony to the gradual unravelling of civic order.' (প্যারাগ্রাফ F-তে শেষ পর্যায়ে বন্ধ ও অবহেলিত ড্রেনের প্রমাণ উল্লেখ আছে।)"
+            },
+            {
+              "number": 16,
+              "type": "match",
+              "prompt": "An explanation of how solid waste was separated from liquid before wastewater entered public street conduits.",
+              "answer": "B",
+              "explanation": "Paragraph B explains that household wastewater flowed into a brick-lined sump jar where solid debris settled to the bottom while cleaner liquid overflowed into street drains. (প্যারাগ্রাফ B-তে সাম্প জারে কঠিন ময়লা থিতিয়ে পড়ে তরল আলাদা হওয়ার প্রক্রিয়া বর্ণিত আছে।)"
+            },
+            {
+              "number": 17,
+              "type": "match",
+              "prompt": "The contrast between what 1920s excavators anticipated discovering and what they actually found.",
+              "answer": "A",
+              "explanation": "Paragraph A states that 1920s archaeologists expected palaces and royal tombs like Egypt or Mesopotamia, but instead uncovered baked-brick sewers, bathing platforms, and wells. (প্যারাগ্রাফ A-তে প্রত্নতাত্ত্বিকদের প্রত্যাশা ও বাস্তব আবিষ্কারের পার্থক্য তুলে ধরা হয়েছে।)"
+            },
+            {
+              "number": 18,
+              "type": "match",
+              "prompt": "Details of how street channels were designed so workers could inspect and unclog them easily.",
+              "answer": "C",
+              "explanation": "Paragraph C notes that removable limestone or brick slabs covered the conduits so maintenance workers could lift sections and clear silt before monsoon floods. (প্যারাগ্রাফ C-তে অপসারণযোগ্য পাথর বা ইটের স্ল্যাব দিয়ে ড্রেন পরিষ্কারের সুবিধার কথা আছে।)"
+            }
+          ]
+        },
+        {
+          "id": "p2-g2",
+          "rangeLabel": "Questions 19–22",
+          "instruction": "Choose the correct letter, A, B, C or D.",
+          "type": "mcq",
+          "questions": [
+            {
+              "number": 19,
+              "type": "mcq",
+              "prompt": "Why were the bricks used inside Mohenjo-daro's cylindrical wells specifically wedge-shaped?",
+              "options": [
+                "A. To filter sand particles out of groundwater automatically.",
+                "B. To withstand the inward force exerted by the surrounding earth.",
+                "C. To reduce the total amount of clay required during firing.",
+                "D. To allow buckets to glide smoothly along the inner shaft."
+              ],
+              "answer": "B. To withstand the inward force exerted by the surrounding earth.",
+              "explanation": "Paragraph D states that the wells were lined with 'wedge-shaped bricks engineered to resist the inward pressure of surrounding soil.' (চারপাশের মাটির ভেতরের দিকের চাপ প্রতিরোধ করতেই কীলকাকৃতি ইট ব্যবহার করা হতো।)"
+            },
+            {
+              "number": 20,
+              "type": "mcq",
+              "prompt": "What does the uniform 1:2:4 brick ratio across distant Harappan towns indicate?",
+              "options": [
+                "A. A single quarry supplied building materials to the entire valley.",
+                "B. Local masons copied Egyptian pyramid masonry techniques.",
+                "C. Widespread technical standardisation existed across the civilisation.",
+                "D. Only wealthy citadel residents were permitted to use rectangular bricks."
+              ],
+              "answer": "C. Widespread technical standardisation existed across the civilisation.",
+              "explanation": "Paragraph C cites the strict 1:2:4 brick proportion found across settlements hundreds of kilometres apart as evidence of 'remarkable municipal planning and technical standardisation.' (শত শত কিলোমিটার দূরেও একই অনুপাতের ইট প্রযুক্তিগত মানদণ্ডের প্রমাণ দেয়।)"
+            },
+            {
+              "number": 21,
+              "type": "mcq",
+              "prompt": "Why do most researchers think the Great Bath at Mohenjo-daro served a ritual purpose?",
+              "options": [
+                "A. Written tablets discovered on its staircases describe religious ceremonies.",
+                "B. Its water was heated by underground furnaces used exclusively by priests.",
+                "C. It stood on the citadel without nearby royal palaces or military monuments.",
+                "D. It was too shallow for swimming or everyday domestic bathing."
+              ],
+              "answer": "C. It stood on the citadel without nearby royal palaces or military monuments.",
+              "explanation": "Paragraph E explains that because 'no military monuments or grand royal residences have been positively identified nearby,' most scholars view the Great Bath as a site for collective ritual purification. (পাশে কোনো রাজপ্রাসাদ বা সামরিক স্থাপনা না থাকায় গবেষকেরা এটিকে ধর্মীয় পবিত্রতার স্থান মনে করেন।)"
+            },
+            {
+              "number": 22,
+              "type": "mcq",
+              "prompt": "What makes the maintenance of Indus drainage systems puzzling to modern archaeologists?",
+              "options": [
+                "A. The lack of clear evidence for powerful kings or armies enforcing civic works.",
+                "B. The complete absence of monsoon rainfall in ancient Pakistan.",
+                "C. The discovery that citizens abandoned indoor bathrooms after 2500 BCE.",
+                "D. The inability of terracotta pipes to withstand gravity-fed drainage."
+              ],
+              "answer": "A. The lack of clear evidence for powerful kings or armies enforcing civic works.",
+              "explanation": "Paragraph F states that the most intriguing puzzle is how coordinated infrastructure was financed and maintained 'without obvious evidence of centralised monarchs or coercive armies.' (কেন্দ্রীয় রাজা বা সেনাবাহিনীর প্রমাণ ছাড়াই এত সুসংগঠিত ব্যবস্থা কীভাবে চলত তা গবেষকদের অবাক করে।)"
+            }
+          ]
+        },
+        {
+          "id": "p2-g3",
+          "rangeLabel": "Questions 23–26",
+          "instruction": "Complete the summary below. Choose ONE WORD AND/OR A NUMBER from the passage for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 23,
+              "type": "fill",
+              "prompt": "Harappan builders prevented bathroom leaks by sealing brickwork joints with ___ mortar and occasionally coating drains with bitumen.",
+              "answer": "gypsum",
+              "explanation": "Paragraph B: 'masons sealed the brickwork joints with gypsum mortar and occasionally lined drains with bitumen'. (সঠিক শব্দ: gypsum।)"
+            },
+            {
+              "number": 24,
+              "type": "fill",
+              "prompt": "Street drains were sloped along precise ___ so wastewater moved naturally under gravity.",
+              "answer": "gradients",
+              "explanation": "Paragraph C: 'Drains were laid along carefully calculated gradients so gravity carried effluent smoothly away'. (সঠিক শব্দ: gradients।)"
+            },
+            {
+              "number": 25,
+              "type": "fill",
+              "prompt": "Excavations indicate that Mohenjo-daro contained over ___ cylindrical brick-lined wells.",
+              "answer": "700",
+              "acceptedAnswers": ["700", "seven hundred"],
+              "explanation": "Paragraph D: 'Archaeologists estimate that Mohenjo-daro alone contained more than 700 cylindrical wells'. (সঠিক উত্তর: 700।)"
+            },
+            {
+              "number": 26,
+              "type": "fill",
+              "prompt": "Some scholars suggest that neighbourhood ___ or merchant councils may have overseen building standards and drain maintenance.",
+              "answer": "guilds",
+              "explanation": "Paragraph F: 'Some archaeologists propose that neighbourhood guilds or merchant councils enforced building codes and funded routine drain cleaning.' (সঠিক শব্দ: guilds।)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "title": "Social Contagion Theory and Collective Behaviour",
+      "subtitle": "You should spend about 20 minutes on Questions 27–40, which are based on Reading Passage 3 below.",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "When a financial panic sweeps through a stock exchange, a fashion trend overtakes secondary schools overnight, or a peaceful demonstration abruptly turns chaotic, observers frequently reach for an epidemiological metaphor: the behaviour 'went viral.' Social contagion theory formalises this intuition, proposing that emotions, beliefs, and actions can spread across human networks much like infectious pathogens. Yet while the disease analogy is vivid and accessible, sociologists and network scientists have spent decades debating how accurately biological transmission models capture the subtleties of human decision-making."
+        },
+        {
+          "label": "B",
+          "text": "Early crowd theorists of the late nineteenth century, most notably the French writer Gustave Le Bon, viewed collective contagion with deep suspicion. Le Bon argued that once individuals merge into a dense physical crowd, rational judgement dissolves, replaced by an irrational 'group mind' in which panic or aggression spreads automatically through unconscious mimicry. Although Le Bon's dramatic prose shaped popular stereotypes of unruly mobs for generations, modern empirical sociologists have largely dismantled his thesis. Careful field studies of emergency evacuations and public protests reveal that people rarely lose their moral compass in crowds; instead, they actively scan those around them for cues about emerging norms and practical safety."
+        },
+        {
+          "label": "C",
+          "text": "A pivotal shift arrived in the late twentieth century with the rise of quantitative network science. In 2007 and 2008, physician-sociologist Nicholas Christakis and political scientist James Fowler analysed three decades of longitudinal health records from the Framingham Heart Study. They reported that lifestyle shifts such as smoking cessation, weight gain, and even self-reported happiness clustered across social ties up to three degrees of separation—meaning an individual's habits appeared to correlate not only with close friends, but with friends of friends of friends. While critics promptly noted how difficult it is to disentangle true causal contagion from homophily—the tendency of similar people to befriend one another in the first place—the study ignited a wave of rigorous experimental research."
+        },
+        {
+          "label": "D",
+          "text": "One of the most illuminating refinements to emerge from this research is sociologist Damon Centola's distinction between 'simple' and 'complex' contagion. Simple contagion mirrors measles or viral memes: a single exposure from one casual acquaintance is often enough to trigger transmission, so weak ties bridging distant communities accelerate spread dramatically. Complex contagion, by contrast, governs costly, unfamiliar, or socially risky behaviours—such as adopting a new medical technology, joining a political movement, or switching to solar panels. Here, a single contact rarely suffices; individuals require social reinforcement from multiple trusted peers before committing. Paradoxically, tightly clustered local networks, which slow down epidemics, often prove far superior at propagating complex behavioural change."
+        },
+        {
+          "label": "E",
+          "text": "Digital platforms have complicated this landscape even further. Social media algorithms are engineered to maximise user engagement, disproportionately amplifying content that triggers high-arousal emotions such as moral outrage or awe. Experimental studies show that emotional contagion can occur purely through text feeds without face-to-face contact or vocal cues. However, researchers caution against attributing every online cascade solely to algorithmic manipulation. Viral rumours rarely take root in a vacuum; they flourish when they resonate with pre-existing group identities and unresolved public anxieties, turning ordinary users into willing amplifiers rather than passive hosts."
+        },
+        {
+          "label": "F",
+          "text": "Understanding the mechanics of social contagion carries profound implications for public policy. Health agencies attempting to boost vaccination rates or curb energy waste increasingly recognise that broadcasting dry statistics from central authorities is rarely sufficient on its own. Instead, behavioural interventions now target 'social proof'—highlighting observable peer adoption within local neighbourhoods—and recruit respected community hubs rather than distant celebrities. Viewing collective behaviour not as mindless herd instinct, but as a structured, socially calibrated response to uncertainty, equips societies both to harness beneficial tipping points and to build resilience against destructive misinformation."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p3-g1",
+          "rangeLabel": "Questions 27–31",
+          "instruction": "Do the following statements agree with the views of the writer in Reading Passage 3? Choose YES if the statement agrees with the claims of the writer, NO if the statement contradicts the claims of the writer, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+          "type": "ynng",
+          "questions": [
+            {
+              "number": 27,
+              "type": "ynng",
+              "prompt": "Biological disease models capture every nuance of how humans adopt behaviours from one another.",
+              "answer": "NO",
+              "explanation": "Paragraph A states that sociologists and network scientists have spent decades debating 'how accurately biological transmission models capture the subtleties of human decision-making,' and Paragraph D shows complex human behaviours differ fundamentally from simple pathogens. (জৈবিক সংক্রমণ মডেল মানুষের সিদ্ধান্ত গ্রহণের সব সূক্ষ্ম দিক পুরোপুরি ধরতে পারে না।)"
+            },
+            {
+              "number": 28,
+              "type": "ynng",
+              "prompt": "Modern sociological evidence supports Gustave Le Bon's claim that people lose their moral judgement inside crowds.",
+              "answer": "NO",
+              "explanation": "Paragraph B states that modern empirical sociologists have 'largely dismantled his thesis' and field studies show people 'rarely lose their moral compass in crowds.' (আধুনিক সমাজতাত্ত্বিক গবেষণা লে বনের তত্ত্ব খণ্ডন করেছে।)"
+            },
+            {
+              "number": 29,
+              "type": "ynng",
+              "prompt": "The Framingham Heart Study was originally designed to investigate online social media behaviour.",
+              "answer": "NOT GIVEN",
+              "explanation": "Paragraph C mentions three decades of longitudinal health records from the Framingham Heart Study, but does not state what the study was originally designed to investigate regarding social media. (ফ্রেমিংহাম হার্ট স্টাডির মূল উদ্দেশ্য সম্পর্কে প্যাসেজে এই তথ্য নেই।)"
+            },
+            {
+              "number": 30,
+              "type": "ynng",
+              "prompt": "Social media algorithms are the sole reason false rumours spread rapidly online.",
+              "answer": "NO",
+              "explanation": "Paragraph E explicitly cautions 'against attributing every online cascade solely to algorithmic manipulation,' noting that rumours flourish when they resonate with pre-existing identities and anxieties. (শুধুমাত্র অ্যালগরিদমই গুজব ছড়ানোর একমাত্র কারণ নয়।)"
+            },
+            {
+              "number": 31,
+              "type": "ynng",
+              "prompt": "Public health campaigns are more effective when they combine peer visibility with trusted local figures rather than relying only on official statistics.",
+              "answer": "YES",
+              "explanation": "Paragraph F notes that broadcasting dry statistics alone is rarely sufficient, so interventions target 'social proof' in local neighbourhoods and recruit respected community hubs. (শুধু সরকারি পরিসংখ্যানের বদলে স্থানীয় সহকর্মী ও বিশ্বস্ত ব্যক্তিত্বদের যুক্ত করা বেশি কার্যকর।)"
+            }
+          ]
+        },
+        {
+          "id": "p3-g2",
+          "rangeLabel": "Questions 32–36",
+          "instruction": "Choose the correct letter, A, B, C or D.",
+          "type": "mcq",
+          "questions": [
+            {
+              "number": 32,
+              "type": "mcq",
+              "prompt": "According to Paragraph B, how do people actually behave during emergency evacuations and public protests?",
+              "options": [
+                "A. They imitate the loudest individual without assessing risk.",
+                "B. They look to nearby people for signals regarding safety and social norms.",
+                "C. They immediately separate from family members to move faster.",
+                "D. They ignore surrounding cues and follow pre-memorised drills."
+              ],
+              "answer": "B. They look to nearby people for signals regarding safety and social norms.",
+              "explanation": "Paragraph B says field studies reveal people 'actively scan those around them for cues about emerging norms and practical safety.' (জরুরি অবস্থায় মানুষ চারপাশের লোকদের কাছ থেকে নিরাপত্তা ও আচরণের সংকেত খোঁজে।)"
+            },
+            {
+              "number": 33,
+              "type": "mcq",
+              "prompt": "What methodological challenge did critics raise regarding Christakis and Fowler's Framingham research?",
+              "options": [
+                "A. The sample size was too small to track smoking habits over time.",
+                "B. Participants intentionally misreported their happiness levels.",
+                "C. It is hard to separate genuine social influence from people befriending similar peers.",
+                "D. Health records excluded individuals with fewer than three close friends."
+              ],
+              "answer": "C. It is hard to separate genuine social influence from people befriending similar peers.",
+              "explanation": "Paragraph C explains that critics noted how difficult it is 'to disentangle true causal contagion from homophily—the tendency of similar people to befriend one another in the first place.' (সমমনাদের বন্ধুত্ব বা হোমোফিলি থেকে প্রকৃত সামাজিক প্রভাব আলাদা করা কঠিন।)"
+            },
+            {
+              "number": 34,
+              "type": "mcq",
+              "prompt": "In Damon Centola's framework, why do tightly clustered local networks often outperform broad weak-tie networks for complex contagion?",
+              "options": [
+                "A. Tightly clustered networks provide repeated reinforcement from multiple trusted peers.",
+                "B. Weak ties are legally restricted from sharing medical or political information.",
+                "C. People in dense networks are less concerned about financial or social risk.",
+                "D. Local clusters always contain more internet users than distant communities."
+              ],
+              "answer": "A. Tightly clustered networks provide repeated reinforcement from multiple trusted peers.",
+              "explanation": "Paragraph D explains that complex contagion requires 'social reinforcement from multiple trusted peers before committing,' which tightly clustered networks supply effectively. (জটিল আচরণ গ্রহণে একাধিক বিশ্বস্ত মানুষের সমর্থন প্রয়োজন, যা ঘন স্থানীয় নেটওয়ার্কে পাওয়া যায়।)"
+            },
+            {
+              "number": 35,
+              "type": "mcq",
+              "prompt": "What does experimental research mentioned in Paragraph E demonstrate about online emotional contagion?",
+              "options": [
+                "A. It requires live video calls to influence a viewer's mood.",
+                "B. It can happen solely through written social media feeds.",
+                "C. It only affects adolescents who use platforms for over four hours daily.",
+                "D. It disappears completely when high-arousal words are removed."
+              ],
+              "answer": "B. It can happen solely through written social media feeds.",
+              "explanation": "Paragraph E states that experimental studies show emotional contagion 'can occur purely through text feeds without face-to-face contact or vocal cues.' (সরাসরি যোগাযোগ ছাড়াই কেবল টেক্সট ফিডের মাধ্যমে আবেগের সংক্রমণ ঘটতে পারে।)"
+            },
+            {
+              "number": 36,
+              "type": "mcq",
+              "prompt": "What is the writer's overall conclusion about collective behaviour in Paragraph F?",
+              "options": [
+                "A. Governments should restrict public gatherings to prevent destructive tipping points.",
+                "B. Celebrity endorsements remain the quickest way to counter misinformation.",
+                "C. Treating collective behaviour as a structured social response helps guide positive change.",
+                "D. Social contagion cannot be influenced once a rumour enters digital networks."
+              ],
+              "answer": "C. Treating collective behaviour as a structured social response helps guide positive change.",
+              "explanation": "Paragraph F concludes that viewing collective behaviour as 'a structured, socially calibrated response to uncertainty' helps societies harness beneficial tipping points and resist misinformation. (সম্মিলিত আচরণকে সুসংগঠিত সামাজিক প্রতিক্রিয়া হিসেবে দেখলে ইতিবাচক পরিবর্তন আনা সহজ হয়।)"
+            }
+          ]
+        },
+        {
+          "id": "p3-g3",
+          "rangeLabel": "Questions 37–40",
+          "instruction": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 37,
+              "type": "fill",
+              "prompt": "Gustave Le Bon claimed that crowds trigger unconscious ___ that overrides individual reasoning.",
+              "answer": "mimicry",
+              "explanation": "Paragraph B: 'in which panic or aggression spreads automatically through unconscious mimicry.' (সঠিক শব্দ: mimicry।)"
+            },
+            {
+              "number": 38,
+              "type": "fill",
+              "prompt": "Critics of early network studies warned that clustering might reflect ___, where like-minded people choose to become friends.",
+              "answer": "homophily",
+              "explanation": "Paragraph C: 'disentangle true causal contagion from homophily—the tendency of similar people to befriend one another in the first place'. (সঠিক শব্দ: homophily।)"
+            },
+            {
+              "number": 39,
+              "type": "fill",
+              "prompt": "Unlike viral jokes, adopting a costly innovation such as solar panels demands social ___ from several peers.",
+              "answer": "reinforcement",
+              "explanation": "Paragraph D: 'individuals require social reinforcement from multiple trusted peers before committing.' (সঠিক শব্দ: reinforcement।)"
+            },
+            {
+              "number": 40,
+              "type": "fill",
+              "prompt": "Engagement-driven algorithms disproportionately boost posts evoking intense emotions like awe or moral ___.",
+              "answer": "outrage",
+              "explanation": "Paragraph E: 'disproportionately amplifying content that triggers high-arousal emotions such as moral outrage or awe.' (সঠিক শব্দ: outrage।)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

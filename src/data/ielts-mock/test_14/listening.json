@@ -1,0 +1,673 @@
+{
+  "testId": "test-14",
+  "title": "Academic Mock Test 14",
+  "durationMinutes": 32,
+  "parts": [
+    {
+      "part": 1,
+      "title": "Conservatory Evening Music School Inquiry",
+      "context": "You will hear a man phoning a music conservatory to inquire about enrolling in an evening instrument course.",
+      "audioFile": "audio/ielts/test_14/part_1.mp3",
+      "transcript": [
+        {
+          "speaker": "Receptionist",
+          "voice": "gb-female",
+          "text": "Good afternoon, Alderbrook Conservatory Evening School. How may I assist you?"
+        },
+        {
+          "speaker": "Caller",
+          "voice": "gb-male",
+          "text": "Hello, I'd like to sign up for an adult evening music course starting next term."
+        },
+        {
+          "speaker": "Receptionist",
+          "voice": "gb-female",
+          "text": "Certainly. May I take your full name and postcode for our enquiry register?"
+        },
+        {
+          "speaker": "Caller",
+          "voice": "gb-male",
+          "text": "Yes, it's David Bramwell — spelled B-R-A-M-W-E-L-L. My postcode is CB4 7NT."
+        },
+        {
+          "speaker": "Receptionist",
+          "voice": "gb-female",
+          "text": "Lovely, David. Which instrument are you hoping to study, and what is your current playing level?"
+        },
+        {
+          "speaker": "Caller",
+          "voice": "gb-male",
+          "text": "I played guitar at university, though I've always wanted to learn the cello properly. I'd say I'm a complete beginner on that."
+        },
+        {
+          "speaker": "Receptionist",
+          "voice": "gb-female",
+          "text": "Our adult beginner cello group meets on Thursday evenings—Tuesday is for violin—starting at 7.15 pm in Studio 4."
+        },
+        {
+          "speaker": "Caller",
+          "voice": "gb-male",
+          "text": "Thursdays suit me well. How much is the ten-week term fee, and can I hire an instrument from the school?"
+        },
+        {
+          "speaker": "Receptionist",
+          "voice": "gb-female",
+          "text": "Tuition was 210 pounds last term, but it's 225 pounds this autumn, plus a 40-pound refundable deposit if you hire a conservatory cello."
+        },
+        {
+          "speaker": "Caller",
+          "voice": "gb-male",
+          "text": "That's very reasonable. When is the orientation evening, and do I need to bring anything besides a notebook?"
+        },
+        {
+          "speaker": "Receptionist",
+          "voice": "gb-female",
+          "text": "Orientation is on 18 September. We supply sheet music, so just bring a folding stand and a soft cloth for wiping the strings."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p1-g1",
+          "rangeLabel": "Questions 1–10",
+          "instruction": "Complete the form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 1,
+              "type": "fill",
+              "prompt": "Applicant's surname: David ___",
+              "answer": "Bramwell",
+              "acceptedAnswers": ["Bramwell", "bramwell"],
+              "explanation": "David spells his surname clearly: B-R-A-M-W-E-L-L. (ডেভিড তার পদবি বানান করে বলেন: Bramwell।)"
+            },
+            {
+              "number": 2,
+              "type": "fill",
+              "prompt": "Postcode: CB4 ___",
+              "answer": "7NT",
+              "acceptedAnswers": ["7NT", "7nt"],
+              "explanation": "David states his postcode is CB4 7NT. (তার পোস্টকোড হলো CB4 7NT।)"
+            },
+            {
+              "number": 3,
+              "type": "fill",
+              "prompt": "Chosen instrument: ___",
+              "answer": "cello",
+              "acceptedAnswers": ["cello", "Cello"],
+              "explanation": "Guitar is a distractor from his university days; he wants to learn the 'cello'. (গিটার আগে বাজালেও এখন তিনি cello শিখতে চান।)"
+            },
+            {
+              "number": 4,
+              "type": "fill",
+              "prompt": "Current skill level: complete ___",
+              "answer": "beginner",
+              "acceptedAnswers": ["beginner", "Beginner"],
+              "explanation": "David says: 'I'd say I'm a complete beginner on that.' (তিনি এই যন্ত্রে একদমই নতুন বা beginner।)"
+            },
+            {
+              "number": 5,
+              "type": "fill",
+              "prompt": "Class evening: ___",
+              "answer": "Thursday",
+              "acceptedAnswers": ["Thursday", "thursday", "Thursdays"],
+              "explanation": "Tuesday is for violin; the adult beginner cello group meets on Thursday evenings. (ভায়োলিন মঙ্গলবার, আর চেলো ক্লাস Thursday সন্ধ্যায়।)"
+            },
+            {
+              "number": 6,
+              "type": "fill",
+              "prompt": "Lesson location: Studio ___",
+              "answer": "4",
+              "acceptedAnswers": ["4", "four"],
+              "explanation": "The receptionist says the class meets 'starting at 7.15 pm in Studio 4.' (ক্লাসটি Studio 4-এ হবে।)"
+            },
+            {
+              "number": 7,
+              "type": "fill",
+              "prompt": "Current autumn term fee: £___",
+              "answer": "225",
+              "acceptedAnswers": ["225", "£225"],
+              "explanation": "£210 was last term's fee; this autumn's tuition is £225. (গত টার্মে £210 ছিল, এ টার্মে ফি £225।)"
+            },
+            {
+              "number": 8,
+              "type": "fill",
+              "prompt": "Refundable instrument hire deposit: £___",
+              "answer": "40",
+              "acceptedAnswers": ["40", "£40"],
+              "explanation": "Hiring a conservatory cello requires 'a 40-pound refundable deposit'. (বাদ্যযন্ত্র ভাড়ার ফেরতযোগ্য জামানত ৪০ পাউন্ড।)"
+            },
+            {
+              "number": 9,
+              "type": "fill",
+              "prompt": "Orientation date: ___ September",
+              "answer": "18",
+              "acceptedAnswers": ["18", "18th", "eighteen"],
+              "explanation": "The receptionist states: 'Orientation is on 18 September.' (ওরিয়েন্টেশন ১৮ সেপ্টেম্বর।)"
+            },
+            {
+              "number": 10,
+              "type": "fill",
+              "prompt": "Item to bring for wiping strings: a soft ___",
+              "answer": "cloth",
+              "acceptedAnswers": ["cloth", "Cloth"],
+              "explanation": "She advises him to bring a folding stand and 'a soft cloth for wiping the strings.' (তার মোছার জন্য একটি নরম cloth আনতে বলা হয়েছে।)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "title": "Alpine Mountain National Park Visitor Briefing",
+      "context": "You will hear an Australian park ranger giving a morning safety and trail briefing to visitors at an Alpine Mountain National Park.",
+      "audioFile": "audio/ielts/test_14/part_2.mp3",
+      "transcript": [
+        {
+          "speaker": "Ranger",
+          "voice": "au-female",
+          "text": "Good morning everyone, and welcome to Highcrest Alpine National Park. Before you lace up your boots, here are today's essential updates."
+        },
+        {
+          "speaker": "Ranger",
+          "voice": "au-female",
+          "text": "First, a quick note on park history: while timber cutters first surveyed this ridge in 1922, the area wasn't officially gazetted as a national park until 1954, with this visitor centre added in 2008."
+        },
+        {
+          "speaker": "Ranger",
+          "voice": "au-female",
+          "text": "Please note that the Summit Gondola is closed until noon—not because of high winds or an electrical outage, but because engineers are inspecting the main haulage cables."
+        },
+        {
+          "speaker": "Ranger",
+          "voice": "au-female",
+          "text": "If you're hiking above the treeline, pack a waterproof shell even under clear skies, as alpine squalls roll in within minutes. Drinking water is available at every shelter."
+        },
+        {
+          "speaker": "Ranger",
+          "voice": "au-female",
+          "text": "At the Base Lodge Café, alongside our usual pies and coffee, we've started baking hot sourdough pretzels this week. After your hike, please brush mud off your boots at the scrubbing station beside the East Gate to stop invasive weeds spreading."
+        },
+        {
+          "speaker": "Ranger",
+          "voice": "au-female",
+          "text": "Now let's review five marked trails departing from the lodge. The Tarn Loop is an easy boardwalk circling a glacial lake dotted with wild lilies."
+        },
+        {
+          "speaker": "Ranger",
+          "voice": "au-female",
+          "text": "Eagle Crag Trail climbs steadily to a cantilevered glass lookout overlooking the valley. Further north, the Cedar Gorge Path crosses a historic timber suspension bridge."
+        },
+        {
+          "speaker": "Ranger",
+          "voice": "au-female",
+          "text": "Meanwhile, the Meadow Ridge Track is famous in spring for rare blue alpine orchids. Finally, the Old Miner's Route passes a restored nineteenth-century stone refuge hut."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p2-g1",
+          "rangeLabel": "Questions 11–15",
+          "instruction": "Choose the correct letter, A, B or C.",
+          "type": "mcq",
+          "questions": [
+            {
+              "number": 11,
+              "type": "mcq",
+              "prompt": "In what year was Highcrest officially declared a national park?",
+              "options": [
+                "A. 1922",
+                "B. 1954",
+                "C. 2008"
+              ],
+              "answer": "B",
+              "acceptedAnswers": ["B", "1954"],
+              "explanation": "Timber cutters surveyed it in 1922 and the visitor centre was added in 2008, but it was officially gazetted as a national park in 1954. (১৯৫৪ সালে এটি আনুষ্ঠানিকভাবে জাতীয় উদ্যান হিসেবে ঘোষিত হয়।)"
+            },
+            {
+              "number": 12,
+              "type": "mcq",
+              "prompt": "Why is the Summit Gondola closed until noon today?",
+              "options": [
+                "A. Strong ridge winds make operation unsafe.",
+                "B. A morning power outage affected the summit station.",
+                "C. Engineers are carrying out cable inspections."
+              ],
+              "answer": "C",
+              "acceptedAnswers": ["C"],
+              "explanation": "The ranger rules out winds and power outages, explaining that 'engineers are inspecting the main haulage cables.' (মূল কেবল পরিদর্শনের কারণে গন্ডোলা দুপুর পর্যন্ত বন্ধ।)"
+            },
+            {
+              "number": 13,
+              "type": "mcq",
+              "prompt": "What does the ranger specifically advise hikers above the treeline to pack?",
+              "options": [
+                "A. A waterproof outer jacket",
+                "B. Extra bottled drinking water",
+                "C. A printed topographic map"
+              ],
+              "answer": "A",
+              "acceptedAnswers": ["A"],
+              "explanation": "She advises hikers to 'pack a waterproof shell even under clear skies, as alpine squalls roll in within minutes.' (হঠাৎ ঝড়ের আশঙ্কায় ওয়াটারপ্রুফ জ্যাকেট নিতে বলা হয়েছে।)"
+            },
+            {
+              "number": 14,
+              "type": "mcq",
+              "prompt": "Which food item is newly available at the Base Lodge Café this week?",
+              "options": [
+                "A. Meat pies",
+                "B. Hot sourdough pretzels",
+                "C. Alpine berry muffins"
+              ],
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "Pies and coffee are usual items; they 'started baking hot sourdough pretzels this week.' (এ সপ্তাহে নতুন করে হট সাওয়ারডো প্রেটজেল চালু হয়েছে।)"
+            },
+            {
+              "number": 15,
+              "type": "mcq",
+              "prompt": "Why are hikers asked to clean their boots at the East Gate station?",
+              "options": [
+                "A. To keep the lodge carpets clean",
+                "B. To prevent the spread of invasive weeds",
+                "C. To protect wooden boardwalks from mud"
+              ],
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "She asks visitors to brush mud off their boots 'to stop invasive weeds spreading.' (ক্ষতিকর আগাছা ছড়ানো রোধ করতে জুতা পরিষ্কার করতে বলা হয়েছে।)"
+            }
+          ]
+        },
+        {
+          "id": "p2-g2",
+          "rangeLabel": "Questions 16–20",
+          "instruction": "What main feature is associated with each trail? Choose FIVE answers from the box and write the correct letter, A–G, next to Questions 16–20.",
+          "type": "match",
+          "sharedOptions": [
+            "A. A historic timber suspension bridge",
+            "B. A restored nineteenth-century stone refuge hut",
+            "C. A natural geothermal hot spring",
+            "D. A glacial lake with wild lilies",
+            "E. A cantilevered glass lookout",
+            "F. Rare blue alpine orchids",
+            "G. A cascading waterfall viewing deck"
+          ],
+          "questions": [
+            {
+              "number": 16,
+              "type": "match",
+              "prompt": "Tarn Loop",
+              "answer": "D",
+              "acceptedAnswers": ["D"],
+              "explanation": "The Tarn Loop circles 'a glacial lake dotted with wild lilies'. (Tarn Loop-এ বন্য লিলিসহ একটি হিমবাহ হ্রদ রয়েছে।)"
+            },
+            {
+              "number": 17,
+              "type": "match",
+              "prompt": "Eagle Crag Trail",
+              "answer": "E",
+              "acceptedAnswers": ["E"],
+              "explanation": "Eagle Crag Trail climbs to 'a cantilevered glass lookout overlooking the valley'. (Eagle Crag Trail-এ কাঁচের লুকআউট আছে।)"
+            },
+            {
+              "number": 18,
+              "type": "match",
+              "prompt": "Cedar Gorge Path",
+              "answer": "A",
+              "acceptedAnswers": ["A"],
+              "explanation": "The Cedar Gorge Path crosses 'a historic timber suspension bridge'. (Cedar Gorge Path-এ ঐতিহাসিক কাঠের ঝুলন্ত সেতু আছে।)"
+            },
+            {
+              "number": 19,
+              "type": "match",
+              "prompt": "Meadow Ridge Track",
+              "answer": "F",
+              "acceptedAnswers": ["F"],
+              "explanation": "Meadow Ridge Track is famous in spring for 'rare blue alpine orchids'. (Meadow Ridge Track-এ দুর্লভ নীল আল্পাইন অর্কিড দেখা যায়।)"
+            },
+            {
+              "number": 20,
+              "type": "match",
+              "prompt": "Old Miner's Route",
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "The Old Miner's Route passes 'a restored nineteenth-century stone refuge hut'. (Old Miner's Route-এ উনিশ শতকের সংস্কারকৃত পাথরের আশ্রয়কুটির রয়েছে।)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "title": "Plastic-Eating Enzymes Biotechnology Project",
+      "context": "You will hear two biotechnology students, Chloe and Nathan, discussing their research project on plastic-degrading enzymes with their tutor.",
+      "audioFile": "audio/ielts/test_14/part_3.mp3",
+      "transcript": [
+        {
+          "speaker": "Tutor",
+          "voice": "gb-male",
+          "text": "Come in, Chloe and Nathan. How is your biotechnology project on PET-degrading enzymes progressing?"
+        },
+        {
+          "speaker": "Chloe",
+          "voice": "gb-female",
+          "text": "Pretty well, Dr Patel. We started with the wild bacterium Ideonella sakaiensis, though we shifted to an engineered mutant variant because it tolerates industrial reactor temperatures around 65 degrees."
+        },
+        {
+          "speaker": "Nathan",
+          "voice": "us-male",
+          "text": "Yeah, the wild strain broke down thin film, but it denatured too fast when we warmed the solution to soften thicker bottle plastic."
+        },
+        {
+          "speaker": "Tutor",
+          "voice": "gb-male",
+          "text": "Smart pivot. What surprised you most during your lab assays this week?"
+        },
+        {
+          "speaker": "Chloe",
+          "voice": "gb-female",
+          "text": "We assumed clear bottle flakes would degrade fastest, yet coloured food trays broke down almost equally quickly once pre-shredded—the real bottleneck was how tightly packed the plastic crystals were, not the dye."
+        },
+        {
+          "speaker": "Tutor",
+          "voice": "gb-male",
+          "text": "That's a valuable finding. How will you present the economic viability section in your seminar?"
+        },
+        {
+          "speaker": "Nathan",
+          "voice": "us-male",
+          "text": "Rather than claiming enzymatic recycling beats virgin oil on price today, we'll compare its lower energy footprint against chemical depolymerisation."
+        },
+        {
+          "speaker": "Tutor",
+          "voice": "gb-male",
+          "text": "Good judgement. Now, let's check what you've decided for each of the five remaining project stages before Friday's submission."
+        },
+        {
+          "speaker": "Chloe",
+          "voice": "gb-female",
+          "text": "For the literature review, we're going to cut the outdated 2016 citations. On the spectroscopy charts, we'll re-run them to fix a calibration drift. As for the bioreactor cost table, we've decided to leave it as it is since the supplier quotes are solid."
+        },
+        {
+          "speaker": "Nathan",
+          "voice": "us-male",
+          "text": "For the safety appendix, we'll ask the lab technician to check our waste-disposal steps. And for the poster layout, we're simplifying the colour scheme so the reaction pathway is easier to read from across the room."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p3-g1",
+          "rangeLabel": "Questions 21–25",
+          "instruction": "Choose the correct letter, A, B or C.",
+          "type": "mcq",
+          "questions": [
+            {
+              "number": 21,
+              "type": "mcq",
+              "prompt": "Why did Chloe and Nathan switch from the wild bacterial strain to an engineered mutant?",
+              "options": [
+                "A. The wild strain was too expensive to order.",
+                "B. The engineered variant remains stable at higher reactor temperatures.",
+                "C. The wild strain could not digest thin plastic film."
+              ],
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "Chloe says the engineered variant tolerates reactor temperatures around 65 degrees, whereas Nathan notes the wild strain denatured too fast when heated. (ইঞ্জিনিয়ার্ড এনজাইম ৬৫ ডিগ্রি তাপমাত্রায় স্থিতিশীল থাকে, কিন্তু প্রাকৃতিক স্ট্রেইন দ্রুত নষ্ট হয়ে যায়।)"
+            },
+            {
+              "number": 22,
+              "type": "mcq",
+              "prompt": "What surprised the students most during their laboratory assays?",
+              "options": [
+                "A. Dye colour had far less impact on breakdown speed than plastic crystallinity.",
+                "B. Clear plastic bottles failed to degrade at all.",
+                "C. Shredding the plastic slowed the enzymatic reaction."
+              ],
+              "answer": "A",
+              "acceptedAnswers": ["A"],
+              "explanation": "Chloe explains that coloured trays broke down almost as quickly as clear flakes, and 'the real bottleneck was how tightly packed the plastic crystals were, not the dye.' (রঙের চেয়ে প্লাস্টিকের ক্রিস্টালের ঘনত্বই আসল বাধা ছিল।)"
+            },
+            {
+              "number": 23,
+              "type": "mcq",
+              "prompt": "How do the students plan to frame the economic viability section in their seminar?",
+              "options": [
+                "A. By arguing that enzymes are already cheaper than crude oil",
+                "B. By contrasting its lower energy use with chemical depolymerisation",
+                "C. By omitting cost comparisons until pilot plants open"
+              ],
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "Nathan says they will 'compare its lower energy footprint against chemical depolymerisation' instead of claiming it beats virgin oil on price today. (রাসায়নিক ডিপলিমারাইজেশনের তুলনায় এর কম শক্তি খরচের দিকটি তারা তুলে ধরবেন।)"
+            },
+            {
+              "number": 24,
+              "type": "mcq",
+              "prompt": "What is Dr Patel's reaction to the students' approach to the economic section?",
+              "options": [
+                "A. He thinks it shows sensible judgement.",
+                "B. He worries it will sound overly pessimistic.",
+                "C. He asks them to include crude oil forecasts."
+              ],
+              "answer": "A",
+              "acceptedAnswers": ["A"],
+              "explanation": "Dr Patel responds immediately with 'Good judgement.' (ড. প্যাটেল তাদের এই সিদ্ধান্তকে ভালো বিবেচনা বলে প্রশংসা করেন।)"
+            },
+            {
+              "number": 25,
+              "type": "mcq",
+              "prompt": "Why did the students need to re-run their spectroscopy charts?",
+              "options": [
+                "A. The original data files were accidentally deleted.",
+                "B. The tutor requested a different wavelength scale.",
+                "C. A calibration drift affected the earlier readings."
+              ],
+              "answer": "C",
+              "acceptedAnswers": ["C"],
+              "explanation": "Chloe says: 'On the spectroscopy charts, we'll re-run them to fix a calibration drift.' (ক্যালিব্রেশন ড্রিফট ঠিক করতে স্পেকট্রোস্কোপি চার্ট পুনরায় চালাতে হবে।)"
+            }
+          ]
+        },
+        {
+          "id": "p3-g2",
+          "rangeLabel": "Questions 26–30",
+          "instruction": "What decision have the students made about each of the following project sections? Choose FIVE answers from the box and write the correct letter, A–G, next to Questions 26–30.",
+          "type": "match",
+          "sharedOptions": [
+            "A. Keep it unchanged",
+            "B. Simplify the visual design",
+            "C. Remove outdated references",
+            "D. Have a technician verify it",
+            "E. Repeat the measurements",
+            "F. Translate it into a summary handout",
+            "G. Expand the statistical error bars"
+          ],
+          "questions": [
+            {
+              "number": 26,
+              "type": "match",
+              "prompt": "Literature review",
+              "answer": "C",
+              "acceptedAnswers": ["C"],
+              "explanation": "Chloe says they will 'cut the outdated 2016 citations' from the literature review. (লিটারেচার রিভিউ থেকে পুরনো ২০১৬ সালের রেফারেন্স বাদ দেওয়া হবে।)"
+            },
+            {
+              "number": 27,
+              "type": "match",
+              "prompt": "Spectroscopy charts",
+              "answer": "E",
+              "acceptedAnswers": ["E"],
+              "explanation": "They will 're-run them to fix a calibration drift.' (ক্যালিব্রেশন ত্রুটি সারাতে পরিমাপ পুনরায় করা হবে।)"
+            },
+            {
+              "number": 28,
+              "type": "match",
+              "prompt": "Bioreactor cost table",
+              "answer": "A",
+              "acceptedAnswers": ["A"],
+              "explanation": "Chloe says they decided 'to leave it as it is since the supplier quotes are solid.' (সরবরাহকারীর দাম সঠিক থাকায় এটি অপরিবর্তিত রাখা হবে।)"
+            },
+            {
+              "number": 29,
+              "type": "match",
+              "prompt": "Safety appendix",
+              "answer": "D",
+              "acceptedAnswers": ["D"],
+              "explanation": "Nathan says they will 'ask the lab technician to check our waste-disposal steps.' (ল্যাব টেকনিশিয়ানকে দিয়ে বর্জ্য নিষ্কাশন ধাপগুলো যাচাই করানো হবে।)"
+            },
+            {
+              "number": 30,
+              "type": "match",
+              "prompt": "Poster layout",
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "Nathan says they are 'simplifying the colour scheme so the reaction pathway is easier to read.' (পোস্টারের রঙ ও ডিজাইন আরও সহজ করা হচ্ছে।)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 4,
+      "title": "Lecture: From Clay Tablets to Satellites: The Evolution of Maps",
+      "context": "You will hear part of a geography lecture about the historical development of cartography, from ancient clay tablets to modern satellite mapping.",
+      "audioFile": "audio/ielts/test_14/part_4.mp3",
+      "transcript": [
+        {
+          "speaker": "Professor",
+          "voice": "gb-female",
+          "text": "Good morning. Today's lecture traces how cartography evolved from symbolic clay engravings into real-time planetary surveillance."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-female",
+          "text": "One of the oldest surviving world maps is the Babylonian Imago Mundi, carved around 600 BCE onto a small clay tablet showing Babylon encircled by a cosmic river."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-female",
+          "text": "Six centuries later, the Greco-Egyptian scholar Ptolemy transformed mapmaking by introducing a systematic grid of latitude and longitude, allowing distant cities to be plotted mathematically."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-female",
+          "text": "During the medieval era, Mediterranean sailors relied less on world maps than on portolan charts—hand-drawn on animal parchment and crisscrossed with radiating compass lines linking major harbours."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-female",
+          "text": "As European ships crossed the open oceans, Flemish geographer Gerardus Mercator unveiled his famous 1569 projection. It kept compass bearings straight for navigators, though it dramatically inflated landmass sizes near each pole."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-female",
+          "text": "Still, accurate ocean mapping remained incomplete until the eighteenth century, when clockmaker John Harrison built a marine chronometer capable of holding steady time at sea despite rough waves."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-female",
+          "text": "In the nineteenth century, national governments funded meticulous overland surveys using a geometric method called triangulation, measuring angles between hilltop beacons to chart entire kingdoms."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-female",
+          "text": "Cartography leaped skyward in the twentieth century with aerial photography, followed by Earth-observation satellites equipped with radar sensors that penetrate dense tropical clouds and map terrain elevation."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-female",
+          "text": "Today, geographic information systems layer live traffic, soil moisture, and wildfire perimeters onto dynamic digital globes—turning maps from static snapshots into living decision tools."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p4-g1",
+          "rangeLabel": "Questions 31–40",
+          "instruction": "Complete the lecture notes below. Write ONE WORD ONLY for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 31,
+              "type": "fill",
+              "prompt": "The Babylonian Imago Mundi was etched onto a clay ___ around 600 BCE.",
+              "answer": "tablet",
+              "acceptedAnswers": ["tablet", "Tablet"],
+              "explanation": "The professor notes it was 'carved around 600 BCE onto a small clay tablet'. (সঠিক শব্দ: tablet।)"
+            },
+            {
+              "number": 32,
+              "type": "fill",
+              "prompt": "Ptolemy enabled mathematical plotting of cities by creating a grid of latitude and ___.",
+              "answer": "longitude",
+              "acceptedAnswers": ["longitude", "Longitude"],
+              "explanation": "She states Ptolemy introduced 'a systematic grid of latitude and longitude'. (সঠিক শব্দ: longitude।)"
+            },
+            {
+              "number": 33,
+              "type": "fill",
+              "prompt": "Medieval Mediterranean portolan charts were drawn on animal ___.",
+              "answer": "parchment",
+              "acceptedAnswers": ["parchment", "Parchment"],
+              "explanation": "The lecture explains portolan charts were 'hand-drawn on animal parchment'. (সঠিক শব্দ: parchment।)"
+            },
+            {
+              "number": 34,
+              "type": "fill",
+              "prompt": "Portolan charts used radiating compass lines to connect major ___.",
+              "answer": "harbours",
+              "acceptedAnswers": ["harbours", "harbors"],
+              "explanation": "They were 'crisscrossed with radiating compass lines linking major harbours.' (সঠিক শব্দ: harbours।)"
+            },
+            {
+              "number": 35,
+              "type": "fill",
+              "prompt": "Mercator's 1569 projection helped navigators keep straight bearings, but exaggerated land sizes near each ___.",
+              "answer": "pole",
+              "acceptedAnswers": ["pole", "Pole"],
+              "explanation": "She notes it 'dramatically inflated landmass sizes near each pole.' (সঠিক শব্দ: pole।)"
+            },
+            {
+              "number": 36,
+              "type": "fill",
+              "prompt": "John Harrison solved ocean longitude measurement by inventing a marine ___.",
+              "answer": "chronometer",
+              "acceptedAnswers": ["chronometer", "Chronometer"],
+              "explanation": "Harrison 'built a marine chronometer capable of holding steady time at sea'. (সঠিক শব্দ: chronometer।)"
+            },
+            {
+              "number": 37,
+              "type": "fill",
+              "prompt": "Nineteenth-century national overland surveys relied on a geometric technique known as ___.",
+              "answer": "triangulation",
+              "acceptedAnswers": ["triangulation", "Triangulation"],
+              "explanation": "Governments funded overland surveys 'using a geometric method called triangulation'. (সঠিক শব্দ: triangulation।)"
+            },
+            {
+              "number": 38,
+              "type": "fill",
+              "prompt": "Surveyors measured angles between hilltop ___ to map whole countries.",
+              "answer": "beacons",
+              "acceptedAnswers": ["beacons", "Beacons"],
+              "explanation": "They did this by 'measuring angles between hilltop beacons to chart entire kingdoms.' (সঠিক শব্দ: beacons।)"
+            },
+            {
+              "number": 39,
+              "type": "fill",
+              "prompt": "Modern Earth-observation satellites use ___ sensors that can see through tropical clouds.",
+              "answer": "radar",
+              "acceptedAnswers": ["radar", "Radar"],
+              "explanation": "Satellites are 'equipped with radar sensors that penetrate dense tropical clouds'. (সঠিক শব্দ: radar।)"
+            },
+            {
+              "number": 40,
+              "type": "fill",
+              "prompt": "Contemporary geographic information systems map real-time traffic, soil moisture, and ___ perimeters.",
+              "answer": "wildfire",
+              "acceptedAnswers": ["wildfire", "Wildfire"],
+              "explanation": "She concludes that GIS layers 'live traffic, soil moisture, and wildfire perimeters onto dynamic digital globes'. (সঠিক শব্দ: wildfire।)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

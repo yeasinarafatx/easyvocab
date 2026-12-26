@@ -1,0 +1,506 @@
+{
+  "testId": "test-10",
+  "title": "Academic Mock Test 10",
+  "durationMinutes": 60,
+  "passages": [
+    {
+      "part": 1,
+      "title": "Kelp Forest Farming: Regenerative Ocean Agriculture",
+      "subtitle": "You should spend about 20 minutes on Questions 1–13, which are based on Reading Passage 1 below.",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "As terrestrial agriculture faces mounting pressure from soil erosion, freshwater scarcity, and synthetic fertiliser runoff, marine agronomists are increasingly looking offshore for sustainable food and biomass production. Among the most promising candidates is kelp—a group of fast-growing brown macroalgae that thrives in cold, nutrient-rich coastal waters. Unlike land crops, farmed kelp requires zero arable land, no irrigation, and no chemical pesticides or fertilisers. Suspended from horizontal longlines anchored to the seabed a few metres below the surface, kelp fronds absorb dissolved sunlight and minerals directly from passing currents, reaching harvestable lengths of three metres or more within a single winter growing season."
+        },
+        {
+          "label": "B",
+          "text": "While East Asian nations such as China, Japan, and South Korea have cultivated edible seaweeds on an industrial scale for over half a century, regenerative ocean farming has only recently gained momentum across North America and Northern Europe. Pioneering cooperatives in Maine, Alaska, and Norway have adopted a vertical polyculture model known as integrated multi-trophic aquaculture. In this system, curtains of sugar kelp grow alongside mesh cages of filter-feeding bivalves such as mussels, oysters, and scallops. Because shellfish consume microscopic plankton while kelp extracts excess nitrogen and phosphorus, the two organisms mutually purify surrounding coastal waters without requiring external feed."
+        },
+        {
+          "label": "C",
+          "text": "Beyond producing nutritious food rich in iodine, fibre, and trace minerals, commercial kelp farms deliver measurable ecological services. As kelp photosynthesises rapidly, it draws dissolved carbon dioxide out of seawater, creating localised halos of lower acidity that help nearby shellfish build stronger calcium carbonate shells. Dense underwater canopies also dampen incoming storm waves, reducing shoreline erosion along vulnerable coastlines. Moreover, juvenile fish and crustaceans frequently shelter among the hanging fronds, turning formerly bare sandy seafloors into seasonal nurseries that bolster surrounding wild fisheries."
+        },
+        {
+          "label": "D",
+          "text": "The commercial versatility of harvested kelp extends far beyond culinary salads and soups. Food scientists extract alginates from kelp cell walls to serve as natural thickeners in dairy products, sauces, and pharmaceuticals. Packaging engineers have begun converting kelp polymers into compostable films capable of replacing single-use plastic sachets. Perhaps most strikingly, livestock trials conducted in Australia and California demonstrated that adding tiny quantities of dried marine macroalgae to cattle rations can slash methane emissions from bovine digestion by more than half, offering a pragmatic tool for curbing agricultural greenhouse gases."
+        },
+        {
+          "label": "E",
+          "text": "Despite these ecological and commercial attractions, scaling kelp farming into a major global industry confronts significant practical bottlenecks. Freshly harvested kelp contains nearly 90 per cent water and spoils rapidly unless dried, blanched, or frozen within hours of landing. In remote coastal communities, the energy costs of mechanical drying ovens often erode already narrow profit margins. Permitting presents another hurdle: securing marine leases frequently requires years of environmental reviews to ensure anchored ropes do not entangle migrating whales or obstruct commercial shipping lanes and recreational boaters."
+        },
+        {
+          "label": "F",
+          "text": "Scientists also urge caution regarding overly optimistic claims about kelp as a permanent carbon sink. Although kelp absorbs carbon quickly during growth, most of that carbon returns to the atmosphere once the harvest is eaten or degraded as compost. Long-term sequestration occurs only if detached kelp fragments sink into deep ocean sediments or are intentionally converted into durable materials such as biochar. Even so, marine economists argue that kelp farming does not need to solve climate change single-handedly; by revitalising struggling fishing towns and supplying low-impact protein and biomaterials, it already represents a vital pillar of the emerging blue economy."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p1-g1",
+          "rangeLabel": "Questions 1–6",
+          "instruction": "Do the following statements agree with the information given in Reading Passage 1? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+          "type": "tfng",
+          "questions": [
+            {
+              "number": 1,
+              "type": "tfng",
+              "prompt": "Farmed kelp depends on regular applications of chemical fertiliser to grow quickly in winter.",
+              "answer": "FALSE",
+              "explanation": "Paragraph A explicitly states that 'farmed kelp requires zero arable land, no irrigation, and no chemical pesticides or fertilisers.' (প্যারাগ্রাফ A অনুযায়ী, কেল্প চাষে কোনো রাসায়নিক সার বা কীটনাশক লাগে না।)"
+            },
+            {
+              "number": 2,
+              "type": "tfng",
+              "prompt": "Industrial seaweed farming began in North America before spreading to East Asian countries.",
+              "answer": "FALSE",
+              "explanation": "Paragraph B states that East Asian nations have cultivated seaweeds on an industrial scale for over half a century, whereas North America and Northern Europe only recently gained momentum. (পূর্ব এশিয়ায় অর্ধশতাব্দীর বেশি সময় ধরে এটি চলছে, উত্তর আমেরিকায় সম্প্রতি জনপ্রিয় হয়েছে।)"
+            },
+            {
+              "number": 3,
+              "type": "tfng",
+              "prompt": "In integrated multi-trophic aquaculture, shellfish and kelp help clean coastal waters without needing added feed.",
+              "answer": "TRUE",
+              "explanation": "Paragraph B explains that shellfish consume plankton while kelp extracts excess nitrogen and phosphorus, so 'the two organisms mutually purify surrounding coastal waters without requiring external feed.' (শেলফিশ ও কেল্প বাইরের খাবার ছাড়াই পরস্পর পানি পরিষ্কার করে।)"
+            },
+            {
+              "number": 4,
+              "type": "tfng",
+              "prompt": "Norway currently produces a larger annual tonnage of sugar kelp than Maine and Alaska combined.",
+              "answer": "NOT GIVEN",
+              "explanation": "Paragraph B mentions pioneering cooperatives in Maine, Alaska, and Norway, but never compares their annual production tonnage. (প্যারাগ্রাফ B-তে নরওয়ে, মেইন ও আলাস্কার উৎপাদনের পরিমাণ তুলনা করা হয়নি।)"
+            },
+            {
+              "number": 5,
+              "type": "tfng",
+              "prompt": "Adding small amounts of dried marine macroalgae to cattle feed has been shown to cut methane emissions substantially.",
+              "answer": "TRUE",
+              "explanation": "Paragraph D states that livestock trials in Australia and California showed adding tiny quantities of dried marine macroalgae to cattle rations 'can slash methane emissions from bovine digestion by more than half.' (গরুর খাদ্যে সামান্য সামুদ্রিক শৈবাল যোগ করলে মিথেন নির্গমন অর্ধেকের বেশি কমে।)"
+            },
+            {
+              "number": 6,
+              "type": "tfng",
+              "prompt": "Most international governments have agreed to subsidise mechanical drying ovens for coastal kelp farmers.",
+              "answer": "NOT GIVEN",
+              "explanation": "Paragraph E notes that the energy costs of mechanical drying ovens erode profit margins, but says nothing about governments subsidising them. (সরকারি ভর্তুকির কোনো তথ্য প্যাসেজে নেই।)"
+            }
+          ]
+        },
+        {
+          "id": "p1-g2",
+          "rangeLabel": "Questions 7–13",
+          "instruction": "Complete the notes below. Choose ONE WORD ONLY from the passage for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 7,
+              "type": "fill",
+              "prompt": "Kelp is grown on horizontal ___ anchored to the ocean floor just below the surface.",
+              "answer": "longlines",
+              "explanation": "Paragraph A: 'Suspended from horizontal longlines anchored to the seabed a few metres below the surface.' (সঠিক শব্দ: longlines।)"
+            },
+            {
+              "number": 8,
+              "type": "fill",
+              "prompt": "By removing dissolved carbon dioxide, kelp reduces local water acidity and helps shellfish form stronger ___.",
+              "answer": "shells",
+              "explanation": "Paragraph C: 'creating localised halos of lower acidity that help nearby shellfish build stronger calcium carbonate shells.' (সঠিক শব্দ: shells।)"
+            },
+            {
+              "number": 9,
+              "type": "fill",
+              "prompt": "Thick underwater kelp canopies soften storm waves and limit shoreline ___.",
+              "answer": "erosion",
+              "explanation": "Paragraph C: 'Dense underwater canopies also dampen incoming storm waves, reducing shoreline erosion along vulnerable coastlines.' (সঠিক শব্দ: erosion।)"
+            },
+            {
+              "number": 10,
+              "type": "fill",
+              "prompt": "Food manufacturers use ___ extracted from kelp cell walls as natural thickeners.",
+              "answer": "alginates",
+              "explanation": "Paragraph D: 'Food scientists extract alginates from kelp cell walls to serve as natural thickeners in dairy products, sauces, and pharmaceuticals.' (সঠিক শব্দ: alginates।)"
+            },
+            {
+              "number": 11,
+              "type": "fill",
+              "prompt": "Kelp polymers are being turned into compostable ___ to replace disposable plastic sachets.",
+              "answer": "films",
+              "explanation": "Paragraph D: 'converting kelp polymers into compostable films capable of replacing single-use plastic sachets.' (সঠিক শব্দ: films।)"
+            },
+            {
+              "number": 12,
+              "type": "fill",
+              "prompt": "Environmental reviews for marine leases check that anchored ropes will not entangle migrating ___.",
+              "answer": "whales",
+              "explanation": "Paragraph E: 'ensure anchored ropes do not entangle migrating whales or obstruct commercial shipping lanes.' (সঠিক শব্দ: whales।)"
+            },
+            {
+              "number": 13,
+              "type": "fill",
+              "prompt": "Durable carbon storage happens only if kelp sinks into deep ocean sediments or is transformed into materials like ___.",
+              "answer": "biochar",
+              "explanation": "Paragraph F: 'sink into deep ocean sediments or are intentionally converted into durable materials such as biochar.' (সঠিক শব্দ: biochar।)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "title": "The History of Refrigeration and Global Food Supply",
+      "subtitle": "You should spend about 20 minutes on Questions 14–26, which are based on Reading Passage 2 below.",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "For millennia, human diets were strictly dictated by geography and the rhythm of the seasons. Fresh meat, milk, and orchard fruit spoiled within days of harvest unless salted, smoked, dried, or fermented. Wealthy elites in ancient Persia, China, and Rome occasionally enjoyed chilled delicacies by storing winter mountain snow in insulated underground pits known as icehouses, yet cold remained a seasonal luxury unavailable to ordinary households. Everything began to change in the early nineteenth century when a Boston entrepreneur named Frederic Tudor conceived the seemingly eccentric idea of harvesting frozen lake ice in New England, packing it in insulating pine sawdust, and shipping it by schooner to tropical ports in the Caribbean and India."
+        },
+        {
+          "label": "B",
+          "text": "Tudor's natural ice trade grew into a vast commercial network, demonstrating that urban populations would gladly pay for reliable year-round cooling. However, natural ice was vulnerable to mild winters, industrial river pollution, and high melting losses during long voyages. Inventors therefore turned to artificial refrigeration, building upon eighteenth-century discoveries in thermodynamics showing that evaporating volatile liquids absorbs heat from their surroundings. In 1834, American expatriate Jacob Perkins patented the first working vapour-compression machine in London, using ethyl ether cycled through a closed pipe loop. Two decades later, Scottish-Australian journalist James Harrison refined the design for commercial breweries and meatpackers in Geelong, proving mechanical ice could be manufactured continuously regardless of climate."
+        },
+        {
+          "label": "C",
+          "text": "The true economic revolution arrived when engineers installed vapour-compression machinery aboard ocean-going vessels and railway cars. In 1877, the French steamship Frigorifique successfully carried chilled beef across the equator from Buenos Aires to Rouen, and five years later the sailing ship Dunedin transported nearly 5,000 frozen lamb carcasses from New Zealand to London with virtually no spoilage. Almost overnight, distant pasturelands in the Southern Hemisphere became the butcher shops of industrialised Europe. Simultaneously, in the United States, meatpacker Gustavus Swift pioneered insulated railway boxcars cooled by ice bunkers, allowing Chicago slaughterhouses to ship dressed beef nationwide rather than transporting live cattle thousands of kilometres."
+        },
+        {
+          "label": "D",
+          "text": "Despite transforming wholesale logistics, early mechanical refrigerators remained too bulky, noisy, and dangerous for domestic kitchens. They relied on toxic or flammable refrigerants such as ammonia, sulphur dioxide, and methyl chloride; a single pipe leak in an apartment building could prove fatal. In 1928, chemists Thomas Midgley Jr. and Albert Henne synthesised chlorofluorocarbons—marketed under the trade name Freon—which were non-toxic, non-flammable, and thermodynamically efficient. Combined with compact electric compressors and hermetically sealed steel cabinets, safe household refrigerators swept through Western homes after 1930, replacing wooden iceboxes and freeing families from daily grocery shopping."
+        },
+        {
+          "label": "E",
+          "text": "The downstream effects of this 'cold chain' reshaped modern agriculture and nutrition in profound, sometimes paradoxical ways. By slowing bacterial decay and enzymatic ripening, continuous refrigeration slashed post-harvest food waste in industrialised countries and enabled year-round access to nutrient-dense dairy, fish, and leafy greens, contributing to measurable increases in average human height and life expectancy. At the same time, long-distance cold logistics encouraged agricultural monocultures: growers bred tomatoes, strawberries, and apples primarily for firm skins and extended shelf life rather than delicate flavour, while consumers grew accustomed to eating imported produce out of season with little awareness of its ecological footprint."
+        },
+        {
+          "label": "F",
+          "text": "By the late twentieth century, an unforeseen environmental crisis forced refrigeration engineers back to the drawing board. Atmospheric scientists discovered that escaped chlorofluorocarbons drifted into the stratosphere, where ultraviolet light broke them apart and released chlorine atoms that destroyed Earth's protective ozone layer. Following the landmark 1987 Montreal Protocol, nations phased out ozone-depleting gases, only to find that many replacement hydrofluorocarbons acted as potent greenhouse gases thousands of times stronger than carbon dioxide. Today, as global temperatures rise and demand for cold storage surges across developing tropical economies, engineers are turning back to natural refrigerants like carbon dioxide and propane alongside solar-powered off-grid cold rooms to keep the world fed without overheating the planet."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p2-g1",
+          "rangeLabel": "Questions 14–18",
+          "instruction": "Reading Passage 2 has six paragraphs, A–F. Which paragraph contains the following information? Choose the correct letter, A–F, for each question.",
+          "type": "match",
+          "sharedOptions": ["A", "B", "C", "D", "E", "F"],
+          "questions": [
+            {
+              "number": 14,
+              "type": "match",
+              "prompt": "Why early mechanical cooling units were considered too hazardous for ordinary homes.",
+              "answer": "D",
+              "explanation": "Paragraph D explains that early refrigerators relied on toxic or flammable refrigerants (ammonia, sulphur dioxide, methyl chloride) where a single leak could be fatal. (প্যারাগ্রাফ D-তে বিষাক্ত ও দাহ্য রেফ্রিজারেন্টের ঝুঁকির কথা বলা হয়েছে।)"
+            },
+            {
+              "number": 15,
+              "type": "match",
+              "prompt": "An account of how frozen lake ice was first transported commercially to warm regions.",
+              "answer": "A",
+              "explanation": "Paragraph A describes Frederic Tudor harvesting New England lake ice, packing it in pine sawdust, and shipping it to the Caribbean and India. (প্যারাগ্রাফ A-তে ফ্রেডেরিক টিউডরের প্রাকৃতিক বরফ রপ্তানির বিবরণ আছে।)"
+            },
+            {
+              "number": 16,
+              "type": "match",
+              "prompt": "An unintended ecological consequence of a widely adopted synthetic refrigerant.",
+              "answer": "F",
+              "explanation": "Paragraph F details how escaped chlorofluorocarbons destroyed the stratospheric ozone layer, and how replacement HFCs acted as potent greenhouse gases. (প্যারাগ্রাফ F-তে সিএফসি ও এইচএফসি-র পরিবেশগত ক্ষতির বিবরণ আছে।)"
+            },
+            {
+              "number": 17,
+              "type": "match",
+              "prompt": "A trade-off between a crop's durability during transit and its taste.",
+              "answer": "E",
+              "explanation": "Paragraph E notes that growers bred tomatoes, strawberries, and apples 'primarily for firm skins and extended shelf life rather than delicate flavour'. (প্যারাগ্রাফ E-তে স্থায়িত্বের জন্য ফসলের স্বাদ কমে যাওয়ার বিষয়টি বলা হয়েছে।)"
+            },
+            {
+              "number": 18,
+              "type": "match",
+              "prompt": "The first successful intercontinental shipments of chilled and frozen meat by sea.",
+              "answer": "C",
+              "explanation": "Paragraph C describes the 1877 voyage of Frigorifique carrying chilled beef from Buenos Aires to Rouen and the 1882 voyage of Dunedin carrying frozen lamb from New Zealand to London. (প্যারাগ্রাফ C-তে সমুদ্রপথে হিমায়িত মাংস পরিবহনের প্রথম সাফল্যের কথা আছে।)"
+            }
+          ]
+        },
+        {
+          "id": "p2-g2",
+          "rangeLabel": "Questions 19–22",
+          "instruction": "Choose the correct letter, A, B, C or D.",
+          "type": "mcq",
+          "questions": [
+            {
+              "number": 19,
+              "type": "mcq",
+              "prompt": "What limitation of the natural ice trade motivated inventors to develop artificial refrigeration?",
+              "options": [
+                "A. Tropical ports refused to buy lake ice due to high tariffs.",
+                "B. Natural ice supplies were unreliable and suffered heavy melting losses.",
+                "C. Sawdust insulation contaminated the ice during sea voyages.",
+                "D. Icehouses could only be constructed in mountainous countries."
+              ],
+              "answer": "B. Natural ice supplies were unreliable and suffered heavy melting losses.",
+              "explanation": "Paragraph B states that natural ice was 'vulnerable to mild winters, industrial river pollution, and high melting losses during long voyages.' (প্যারাগ্রাফ B অনুযায়ী, প্রাকৃতিক বরফ আবহাওয়ার ওপর নির্ভরশীল ছিল এবং গলে যাওয়ার ক্ষতি বেশি হতো।)"
+            },
+            {
+              "number": 20,
+              "type": "mcq",
+              "prompt": "How did Gustavus Swift's insulated railway boxcars change the American meat industry?",
+              "options": [
+                "A. They eliminated the need for slaughterhouses in Chicago.",
+                "B. They allowed live cattle to travel comfortably in winter.",
+                "C. They enabled processed beef to be transported nationwide instead of live animals.",
+                "D. They replaced electric compressors with ammonia cooling loops."
+              ],
+              "answer": "C. They enabled processed beef to be transported nationwide instead of live animals.",
+              "explanation": "Paragraph C notes Swift's boxcars allowed 'Chicago slaughterhouses to ship dressed beef nationwide rather than transporting live cattle thousands of kilometres.' (জীবিত গরু পরিবহনের বদলে প্রক্রিয়াজাত মাংস সারা দেশে পাঠানো সম্ভব হয়েছিল।)"
+            },
+            {
+              "number": 21,
+              "type": "mcq",
+              "prompt": "According to Paragraph D, what key factor enabled refrigerators to become widespread in ordinary homes after 1930?",
+              "options": [
+                "A. The discovery of safe synthetic refrigerants paired with compact compressors.",
+                "B. Government bans on wooden iceboxes in European cities.",
+                "C. The invention of solar-powered cooling cabinets.",
+                "D. A sharp drop in the cost of sulphur dioxide."
+              ],
+              "answer": "A. The discovery of safe synthetic refrigerants paired with compact compressors.",
+              "explanation": "Paragraph D explains that non-toxic, non-flammable Freon combined with compact electric compressors and sealed steel cabinets enabled household refrigerators to sweep through Western homes. (নিরাপদ ফ্রিয়ন গ্যাস ও ছোট বৈদ্যুতিক কম্প্রেসার ঘরোয়া ফ্রিজ জনপ্রিয় করে।)"
+            },
+            {
+              "number": 22,
+              "type": "mcq",
+              "prompt": "Why are modern engineers reconsidering natural refrigerants such as carbon dioxide and propane?",
+              "options": [
+                "A. They are easier to extract from frozen lakes than synthetic gases.",
+                "B. Many hydrofluorocarbon replacements turned out to be powerful greenhouse gases.",
+                "C. The 1987 Montreal Protocol required all countries to use propane exclusively.",
+                "D. Natural refrigerants do not require any electricity to compress."
+              ],
+              "answer": "B. Many hydrofluorocarbon replacements turned out to be powerful greenhouse gases.",
+              "explanation": "Paragraph F explains that after phasing out CFCs, replacement hydrofluorocarbons proved to be 'potent greenhouse gases thousands of times stronger than carbon dioxide', prompting a shift back to natural refrigerants. (এইচএফসি শক্তিশালী গ্রিনহাউস গ্যাস হওয়ায় প্রাকৃতিক রেফ্রিজারেন্টে ফিরে যাওয়া হচ্ছে।)"
+            }
+          ]
+        },
+        {
+          "id": "p2-g3",
+          "rangeLabel": "Questions 23–26",
+          "instruction": "Complete the summary below. Choose ONE WORD AND/OR A NUMBER from the passage for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 23,
+              "type": "fill",
+              "prompt": "Frederic Tudor insulated harvested New England lake ice using pine ___ for tropical voyages.",
+              "answer": "sawdust",
+              "explanation": "Paragraph A: 'packing it in insulating pine sawdust, and shipping it by schooner to tropical ports'. (সঠিক শব্দ: sawdust।)"
+            },
+            {
+              "number": 24,
+              "type": "fill",
+              "prompt": "In 1834, Jacob Perkins obtained a patent in London for a vapour-compression machine that circulated ethyl ___.",
+              "answer": "ether",
+              "explanation": "Paragraph B: 'Jacob Perkins patented the first working vapour-compression machine in London, using ethyl ether cycled through a closed pipe loop.' (সঠিক শব্দ: ether।)"
+            },
+            {
+              "number": 25,
+              "type": "fill",
+              "prompt": "In 1882, the ship Dunedin delivered almost ___ frozen lamb carcasses from New Zealand to London.",
+              "answer": "5,000",
+              "acceptedAnswers": ["5000"],
+              "explanation": "Paragraph C: 'the sailing ship Dunedin transported nearly 5,000 frozen lamb carcasses from New Zealand to London'. (সঠিক উত্তর: 5,000।)"
+            },
+            {
+              "number": 26,
+              "type": "fill",
+              "prompt": "Continuous refrigeration improved public health by slowing enzymatic ripening and bacterial ___.",
+              "answer": "decay",
+              "explanation": "Paragraph E: 'By slowing bacterial decay and enzymatic ripening, continuous refrigeration slashed post-harvest food waste'. (সঠিক শব্দ: decay।)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "title": "The Paradox of Choice in Consumer Decision Making",
+      "subtitle": "You should spend about 20 minutes on Questions 27–40, which are based on Reading Passage 3 below.",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Standard neoclassical economics rests on a straightforward assumption: more choice is invariably better. If a consumer is rational and knows their own preferences, expanding the menu of available options can never make them worse off—at worst, they can ignore the extra alternatives, and at best, they will discover a product that matches their desires more closely. For decades, retailers and digital platforms built entire business models around this maxim, stocking supermarket aisles with dozens of nearly identical olive oils and filling streaming catalogues with tens of thousands of titles. Yet over the past twenty-five years, behavioural economists and psychologists have accumulated compelling evidence that beyond a certain threshold, abundant choice ceases to liberate consumers and begins to paralyse and dissatisfy them."
+        },
+        {
+          "label": "B",
+          "text": "The most famous empirical demonstration of this 'choice overload' effect was conducted in 2000 by psychologists Sheena Iyengar and Mark Lepper at an upscale Californian grocery store. On alternate days, shoppers encountered a tasting booth displaying either six flavours of gourmet jam or twenty-four flavours. As expected, the larger display attracted more passers-by: 60 per cent stopped to sample from the extensive array, compared with only 40 per cent at the modest table. Purchasing behaviour, however, told the opposite story. Thirty per cent of shoppers who visited the six-jam display bought a jar, whereas a mere 3 per cent of those confronted with twenty-four jams made a purchase. Facing too many appealing options appeared to trigger mental gridlock, leading buyers to walk away empty-handed."
+        },
+        {
+          "label": "C",
+          "text": "In his influential 2004 book The Paradox of Choice, psychologist Barry Schwartz articulated the cognitive mechanisms behind this discomfort. First, large assortments inflate opportunity costs: even after selecting a genuinely good laptop or holiday destination, a buyer remains acutely aware of the attractive features sacrificed in the twenty unchosen alternatives. Second, expansive menus escalate expectations. When only three pairs of jeans exist in a shop, a consumer accepts a slight imperfection in fit as inevitable; when fifty styles are available, any minor flaw feels like a personal failure of research. Consequently, buyers experience heightened anticipated regret before deciding and lingering post-purchase doubt afterwards, diminishing enjoyment of the item they actually bought."
+        },
+        {
+          "label": "D",
+          "text": "Schwartz further observed that individuals do not respond identically to abundance. He distinguished between 'maximisers'—people who compulsively compare every available option in pursuit of the objectively best outcome—and 'satisficers', who establish clear personal criteria and stop searching as soon as an option meets their standard. Longitudinal surveys indicate that although maximisers occasionally secure slightly higher starting salaries or better technical bargains, they report consistently lower life satisfaction, greater anxiety, and stronger regret than satisficers. Crucially, the psychological toll falls heaviest when decisions carry high stakes and irreversibility, such as selecting a pension fund, a university degree, or a medical treatment."
+        },
+        {
+          "label": "E",
+          "text": "Nevertheless, the paradox of choice has not escaped scholarly scrutiny. A comprehensive 2010 meta-analysis by Benjamin Scheibehenne, Rainer Greifeneder, and Peter Todd reviewed fifty published experiments and concluded that the average overall effect of choice overload was close to zero. In several contexts—such as consumers shopping for familiar hobbies or possessing strong prior preferences—larger assortments genuinely boosted satisfaction and sales. Later synthesis by Alexander Chernev and colleagues reconciled these conflicting findings by identifying four key moderators: choice overload emerges reliably only when options are difficult to compare, when decision tasks are complex, when consumers lack clear preferences beforehand, and when buyers feel pressured to justify an optimal choice."
+        },
+        {
+          "label": "F",
+          "text": "Rather than advocating a return to austerity or artificially restricting consumer freedom, contemporary behavioural designers argue for thoughtful curation. Progressive retailers and digital services now structure large inventories into clear, staged filters, highlight a handful of expert-vetted recommendations, and provide sensible default settings for complex financial products like retirement plans. In doing so, they preserve the underlying diversity of modern markets while shielding human attention from unnecessary friction. Ultimately, true autonomy may lie not in facing an endless wall of undifferentiated alternatives, but in possessing the clarity and confidence to choose well without regret."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p3-g1",
+          "rangeLabel": "Questions 27–31",
+          "instruction": "Do the following statements agree with the views of the writer in Reading Passage 3? Choose YES if the statement agrees with the views of the writer, NO if the statement contradicts the views of the writer, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+          "type": "ynng",
+          "questions": [
+            {
+              "number": 27,
+              "type": "ynng",
+              "prompt": "Traditional neoclassical economics predicts that offering extra product options can never harm a rational consumer.",
+              "answer": "YES",
+              "explanation": "Paragraph A states that neoclassical economics assumes 'expanding the menu of available options can never make them worse off'. (প্যারাগ্রাফ A অনুযায়ী, প্রচলিত অর্থনীতি মনে করে বেশি অপশন কখনোই যৌক্তিক ভোক্তার ক্ষতি করে না।)"
+            },
+            {
+              "number": 28,
+              "type": "ynng",
+              "prompt": "In Iyengar and Lepper's jam experiment, the larger display both attracted more tasters and generated a higher percentage of purchases.",
+              "answer": "NO",
+              "explanation": "Paragraph B shows the 24-jam display attracted more tasters (60% vs 40%), but generated a far lower purchase rate (3% vs 30%). (বড় ডিসপ্লেতে বেশি মানুষ থামলেও কেনার হার অনেক কম ছিল—মাত্র ৩%।)"
+            },
+            {
+              "number": 29,
+              "type": "ynng",
+              "prompt": "Maximisers generally enjoy greater long-term happiness than satisficers because they secure better bargains.",
+              "answer": "NO",
+              "explanation": "Paragraph D states that although maximisers occasionally get slightly better salaries or bargains, 'they report consistently lower life satisfaction, greater anxiety, and stronger regret than satisficers.' (ম্যাক্সিমাইজারদের জীবন-সন্তুষ্টি কম এবং অনুশোচনা বেশি থাকে।)"
+            },
+            {
+              "number": 30,
+              "type": "ynng",
+              "prompt": "Older consumers are significantly more susceptible to choice overload than younger shoppers.",
+              "answer": "NOT GIVEN",
+              "explanation": "The passage discusses maximisers vs satisficers and prior preferences, but never compares older and younger consumers. (বয়সভেদে চয়েস ওভারলোডের পার্থক্যের কোনো কথা প্যাসেজে নেই।)"
+            },
+            {
+              "number": 31,
+              "type": "ynng",
+              "prompt": "The writer believes modern markets should deliberately reduce the total variety of goods they produce.",
+              "answer": "NO",
+              "explanation": "Paragraph F states: 'Rather than advocating a return to austerity or artificially restricting consumer freedom, contemporary behavioural designers argue for thoughtful curation... preserve the underlying diversity of modern markets'. (লেখক বৈচিত্র্য কমানোর বদলে সুচিন্তিত কিউরেশনের পক্ষে মত দিয়েছেন।)"
+            }
+          ]
+        },
+        {
+          "id": "p3-g2",
+          "rangeLabel": "Questions 32–36",
+          "instruction": "Choose the correct letter, A, B, C or D.",
+          "type": "mcq",
+          "questions": [
+            {
+              "number": 32,
+              "type": "mcq",
+              "prompt": "According to Barry Schwartz in Paragraph C, how does having fifty styles of jeans affect a shopper's expectations?",
+              "options": [
+                "A. It lowers their willingness to pay a premium price.",
+                "B. It makes any small flaw feel like a personal mistake in choosing.",
+                "C. It encourages them to buy multiple pairs simultaneously.",
+                "D. It eliminates opportunity costs once a purchase is completed."
+              ],
+              "answer": "B. It makes any small flaw feel like a personal mistake in choosing.",
+              "explanation": "Paragraph C explains that when fifty styles exist, 'any minor flaw feels like a personal failure of research.' (৫০টি অপশন থাকলে সামান্য খুঁতও নিজের ভুল সিদ্ধান্ত মনে হয়।)"
+            },
+            {
+              "number": 33,
+              "type": "mcq",
+              "prompt": "How is a 'satisficer' best characterised in Paragraph D?",
+              "options": [
+                "A. Someone who avoids buying high-stakes financial products.",
+                "B. Someone who picks the cheapest item available in any category.",
+                "C. Someone who stops searching once an option meets their personal criteria.",
+                "D. Someone who relies exclusively on recommendations from friends."
+              ],
+              "answer": "C. Someone who stops searching once an option meets their personal criteria.",
+              "explanation": "Paragraph D defines satisficers as people 'who establish clear personal criteria and stop searching as soon as an option meets their standard.' (নিজস্ব মানদণ্ড পূরণ হলেই যারা খোঁজা বন্ধ করেন, তারাই স্যাটিসফাইসার।)"
+            },
+            {
+              "number": 34,
+              "type": "mcq",
+              "prompt": "What did the 2010 meta-analysis by Scheibehenne, Greifeneder, and Todd reveal?",
+              "options": [
+                "A. Choice overload occurs uniformly across every retail category.",
+                "B. Across fifty studies, the average overall choice overload effect was near zero.",
+                "C. Jam experiments could not be replicated outside California.",
+                "D. Shoppers with strong prior preferences suffer the most from large assortments."
+              ],
+              "answer": "B. Across fifty studies, the average overall choice overload effect was near zero.",
+              "explanation": "Paragraph E notes that their meta-analysis of fifty published experiments 'concluded that the average overall effect of choice overload was close to zero.' (৫০টি গবেষণার মেটা-অ্যানালাইসিসে গড় প্রভাব প্রায় শূন্য পাওয়া যায়।)"
+            },
+            {
+              "number": 35,
+              "type": "mcq",
+              "prompt": "According to Chernev and colleagues, under which condition is choice overload MOST likely to appear?",
+              "options": [
+                "A. When consumers already know exactly what features they want.",
+                "B. When options are simple and easy to compare side by side.",
+                "C. When consumers lack clear prior preferences and face complex comparisons.",
+                "D. When products are inexpensive everyday essentials."
+              ],
+              "answer": "C. When consumers lack clear prior preferences and face complex comparisons.",
+              "explanation": "Paragraph E lists four moderators: difficult comparison, complex tasks, lack of clear preferences beforehand, and pressure to justify an optimal choice. (আগে থেকে স্পষ্ট পছন্দ না থাকলে ও তুলনা জটিল হলে চয়েস ওভারলোড দেখা দেয়।)"
+            },
+            {
+              "number": 36,
+              "type": "mcq",
+              "prompt": "What practical approach does Paragraph F recommend for handling large product inventories?",
+              "options": [
+                "A. Removing default settings from retirement and pension schemes.",
+                "B. Using staged filters, curated recommendations, and sensible defaults.",
+                "C. Limiting online catalogues to a maximum of six items per category.",
+                "D. Requiring consumers to complete preference surveys before shopping."
+              ],
+              "answer": "B. Using staged filters, curated recommendations, and sensible defaults.",
+              "explanation": "Paragraph F recommends 'clear, staged filters, highlight a handful of expert-vetted recommendations, and provide sensible default settings'. (ধাপে ধাপে ফিল্টার, বাছাইকৃত সুপারিশ ও যুক্তিসঙ্গত ডিফল্ট সেটিংস ব্যবহারের পরামর্শ দেওয়া হয়েছে।)"
+            }
+          ]
+        },
+        {
+          "id": "p3-g3",
+          "rangeLabel": "Questions 37–40",
+          "instruction": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 37,
+              "type": "fill",
+              "prompt": "In the 2000 grocery study, shoppers confronted with twenty-four jam flavours experienced mental ___ and rarely bought a jar.",
+              "answer": "gridlock",
+              "explanation": "Paragraph B: 'Facing too many appealing options appeared to trigger mental gridlock, leading buyers to walk away empty-handed.' (সঠিক শব্দ: gridlock।)"
+            },
+            {
+              "number": 38,
+              "type": "fill",
+              "prompt": "Large product ranges raise opportunity costs and create heightened anticipated ___ even before a selection is finalised.",
+              "answer": "regret",
+              "explanation": "Paragraph C: 'buyers experience heightened anticipated regret before deciding and lingering post-purchase doubt afterwards'. (সঠিক শব্দ: regret।)"
+            },
+            {
+              "number": 39,
+              "type": "fill",
+              "prompt": "The emotional burden of abundant choice is sharpest when decisions involve high stakes and ___, such as medical treatments.",
+              "answer": "irreversibility",
+              "explanation": "Paragraph D: 'the psychological toll falls heaviest when decisions carry high stakes and irreversibility, such as selecting a pension fund, a university degree, or a medical treatment.' (সঠিক শব্দ: irreversibility।)"
+            },
+            {
+              "number": 40,
+              "type": "fill",
+              "prompt": "Behavioural designers favour thoughtful ___ so that market variety is preserved without overwhelming human attention.",
+              "answer": "curation",
+              "explanation": "Paragraph F: 'contemporary behavioural designers argue for thoughtful curation... preserve the underlying diversity of modern markets'. (সঠিক শব্দ: curation।)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,506 @@
+{
+  "testId": "test-9",
+  "title": "Academic Mock Test 09",
+  "durationMinutes": 60,
+  "passages": [
+    {
+      "part": 1,
+      "title": "3D-Printed Earth Homes: Sustainable Low-Carbon Housing",
+      "subtitle": "You should spend about 20 minutes on Questions 1–13, which are based on Reading Passage 1 below.",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Conventional residential construction relies heavily on Portland cement, fired clay bricks, and kiln-dried timber—materials whose manufacture and long-distance transport account for nearly 11 per cent of global energy-related carbon emissions. Faced with both an acute housing shortage and tightening climate targets, architects and materials engineers have turned back to one of humanity's oldest building substances: raw earth. By pairing locally excavated soil with giant robotic extrusion arms, a new generation of 3D-printed earth homes promises shelter with a fraction of the carbon footprint of standard masonry."
+        },
+        {
+          "label": "B",
+          "text": "One of the most widely studied prototypes is TECLA, completed in 2021 in Massa Lombarda, northern Italy, through a collaboration between Mario Cucinella Architects and the 3D-printing firm WASP. Rather than shipping bagged mortar from a factory, the team mixed clay-rich soil dug directly from the building site with water, rice husks, and a small amount of natural lime binder. Two synchronised crane printers deposited 350 stacked layers of this wet paste over 200 printing hours, forming twin domed shells inspired by the mud nests of potter wasps. Because the curved walls curve inward seamlessly to form the roof, the structure required no separate steel rafters or temporary wooden formwork."
+        },
+        {
+          "label": "C",
+          "text": "Beyond cutting embodied carbon, 3D printing unlocks intricate internal wall geometries that would be prohibitively expensive to build by hand. Inside TECLA's 60-square-metre footprint, the robotic nozzle traced a continuous sinusoidal lattice, creating hollow vertical cavities within the 40-centimetre-thick walls. In hot Mediterranean summers, this high thermal mass absorbs daytime heat slowly and releases it at night, keeping interior rooms comfortable without mechanical air conditioning. In cooler climates, builders can fill those same cavities with natural insulation such as hemp fibres or shredded cork, tailoring each dwelling's thermal performance to local weather patterns."
+        },
+        {
+          "label": "D",
+          "text": "Speed and waste reduction provide further compelling advantages. Traditional housebuilding generates substantial offcuts of plasterboard, timber, and concrete blocks that end up in landfill. Additive manufacturing deposits material strictly where structural calculations dictate, trimming site waste to near zero. Because the robotic gantry operates continuously with a crew of only two or three technicians, the entire structural shell of a single-storey earth home can be extruded in roughly a week. Moreover, should a building ever reach the end of its useful life, unstabilised earth walls can be crushed, re-moistened, and returned harmlessly to the ground."
+        },
+        {
+          "label": "E",
+          "text": "Despite these breakthroughs, significant technical and regulatory hurdles still prevent 3D-printed earth dwellings from entering mainstream housing markets. Raw soil varies dramatically from one plot to another in clay content, sand grain size, and moisture retention; an overly wet mixture slumps under its own weight, whereas an overly dry paste clogs the extrusion nozzle or cracks as it cures. Structural engineers must therefore test every batch on site before printing begins. In addition, national building codes in most industrialised countries were drafted around concrete and timber frames, meaning printed earthen structures often face lengthy, expensive certification procedures—especially in earthquake-prone regions where unreinforced walls are tightly restricted."
+        },
+        {
+          "label": "F",
+          "text": "Climate durability poses another practical constraint. Heavy wind-driven rain can gradually erode exposed earthen surfaces unless walls are protected by deep overhanging eaves, breathable lime plasters, or waterproof plinth foundations that block rising groundwater. Even so, pilot projects in Colombia, Morocco, and rural Texas are demonstrating that hybrid approaches—combining printed earth walls with conventional timber roofs and stone footings—can satisfy modern safety standards while keeping costs accessible. If soil-testing protocols become standardised and municipal codes adapt, robotic earth construction could evolve from an architectural showcase into a cornerstone of low-carbon housing."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p1-g1",
+          "rangeLabel": "Questions 1–6",
+          "instruction": "Do the following statements agree with the information given in Reading Passage 1? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+          "type": "tfng",
+          "questions": [
+            {
+              "number": 1,
+              "type": "tfng",
+              "prompt": "The production and transport of conventional housing materials contribute to almost 11 per cent of global energy-related carbon emissions.",
+              "answer": "TRUE",
+              "explanation": "Paragraph A states that Portland cement, fired clay bricks, and kiln-dried timber 'account for nearly 11 per cent of global energy-related carbon emissions.' (প্যারাগ্রাফ A অনুযায়ী, প্রচলিত নির্মাণ সামগ্রীর উৎপাদন ও পরিবহন বৈশ্বিক জ্বালানি-সম্পর্কিত কার্বন নিঃসরণের প্রায় ১১ শতাংশের জন্য দায়ী।)"
+            },
+            {
+              "number": 2,
+              "type": "tfng",
+              "prompt": "The builders of the TECLA prototype imported specialised clay from outside northern Italy to strengthen the dome.",
+              "answer": "FALSE",
+              "explanation": "Paragraph B states that the team mixed 'clay-rich soil dug directly from the building site' rather than shipping factory mortar. (প্যারাগ্রাফ B অনুযায়ী, নির্মাণ সাইট থেকেই সরাসরি কাদামাটি খনন করে ব্যবহার করা হয়েছিল, বাইরে থেকে আমদানি করা হয়নি।)"
+            },
+            {
+              "number": 3,
+              "type": "tfng",
+              "prompt": "The TECLA prototype cost less to construct than a similarly sized brick house in Massa Lombarda.",
+              "answer": "NOT GIVEN",
+              "explanation": "Paragraph B and C describe TECLA's materials, printing time, and thermal performance, but never compare its construction cost with a brick house in Massa Lombarda. (প্যাসেজে TECLA-র নির্মাণ খরচের সাথে ইটের বাড়ির খরচের কোনো তুলনা করা হয়নি।)"
+            },
+            {
+              "number": 4,
+              "type": "tfng",
+              "prompt": "Because of its curved domed design, TECLA did not need steel rafters to support the roof.",
+              "answer": "TRUE",
+              "explanation": "Paragraph B states that 'Because the curved walls curve inward seamlessly to form the roof, the structure required no separate steel rafters or temporary wooden formwork.' (বাঁকানো দেয়ালই ছাদ তৈরি করায় আলাদা স্টিল র‍্যাফটারের প্রয়োজন হয়নি।)"
+            },
+            {
+              "number": 5,
+              "type": "tfng",
+              "prompt": "Unstabilised 3D-printed earth walls must be disposed of in specialised industrial landfills when demolished.",
+              "answer": "FALSE",
+              "explanation": "Paragraph D states that 'unstabilised earth walls can be crushed, re-moistened, and returned harmlessly to the ground.' (ধ্বংস করার পর এগুলো গুঁড়ো করে নিরাপদে মাটিতে মিশিয়ে দেওয়া যায়, ল্যান্ডফিলে ফেলার দরকার হয় না।)"
+            },
+            {
+              "number": 6,
+              "type": "tfng",
+              "prompt": "Architects in Colombia have already updated their national building code specifically for 3D-printed earth houses.",
+              "answer": "NOT GIVEN",
+              "explanation": "Paragraph F mentions pilot projects in Colombia, Morocco, and rural Texas, but does not state that Colombia has updated its national building code. (কলম্বিয়ায় পাইলট প্রজেক্টের কথা আছে, কিন্তু জাতীয় বিল্ডিং কোড হালনাগাদ করার কোনো তথ্য নেই।)"
+            }
+          ]
+        },
+        {
+          "id": "p1-g2",
+          "rangeLabel": "Questions 7–13",
+          "instruction": "Complete the notes below. Choose ONE WORD ONLY from the passage for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 7,
+              "type": "fill",
+              "prompt": "To prepare the printing paste for TECLA, engineers combined local soil with water, lime binder, and rice ___.",
+              "answer": "husks",
+              "explanation": "Paragraph B: 'mixed clay-rich soil dug directly from the building site with water, rice husks, and a small amount of natural lime binder.' (সঠিক শব্দ: husks।)"
+            },
+            {
+              "number": 8,
+              "type": "fill",
+              "prompt": "The shape of TECLA's twin domed shells took inspiration from the mud nests built by potter ___.",
+              "answer": "wasps",
+              "explanation": "Paragraph B: 'forming twin domed shells inspired by the mud nests of potter wasps.' (সঠিক শব্দ: wasps।)"
+            },
+            {
+              "number": 9,
+              "type": "fill",
+              "prompt": "In colder regions, hollow cavities inside printed walls can be packed with shredded ___ or hemp fibres for insulation.",
+              "answer": "cork",
+              "explanation": "Paragraph C: 'fill those same cavities with natural insulation such as hemp fibres or shredded cork.' (সঠিক শব্দ: cork।)"
+            },
+            {
+              "number": 10,
+              "type": "fill",
+              "prompt": "A robotic gantry operated by just two or three ___ can extrude a single-storey structural shell in about a week.",
+              "answer": "technicians",
+              "explanation": "Paragraph D: 'the robotic gantry operates continuously with a crew of only two or three technicians.' (সঠিক শব্দ: technicians।)"
+            },
+            {
+              "number": 11,
+              "type": "fill",
+              "prompt": "If the soil paste is too dry during printing, it may crack while curing or block the extrusion ___.",
+              "answer": "nozzle",
+              "explanation": "Paragraph E: 'whereas an overly dry paste clogs the extrusion nozzle or cracks as it cures.' (সঠিক শব্দ: nozzle।)"
+            },
+            {
+              "number": 12,
+              "type": "fill",
+              "prompt": "In most industrialised nations, printed earth buildings face lengthy and costly ___ procedures under existing building codes.",
+              "answer": "certification",
+              "explanation": "Paragraph E: 'meaning printed earthen structures often face lengthy, expensive certification procedures.' (সঠিক শব্দ: certification।)"
+            },
+            {
+              "number": 13,
+              "type": "fill",
+              "prompt": "Waterproof ___ foundations are used to stop rising groundwater from damaging earthen walls.",
+              "answer": "plinth",
+              "explanation": "Paragraph F: 'or waterproof plinth foundations that block rising groundwater.' (সঠিক শব্দ: plinth।)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "title": "Ancient Roman Marine Concrete: Secrets of Two-Millennia Durability",
+      "subtitle": "You should spend about 20 minutes on Questions 14–26, which are based on Reading Passage 2 below.",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Modern Portland-cement concrete structures exposed to seawater—such as piers, seawalls, and bridge pilings—typically begin to deteriorate within fifty to eighty years. Saltwater seeps through microscopic pores, corroding the internal steel reinforcing bars, which expand as they rust and fracture the surrounding masonry. Yet scattered across the Mediterranean coastline stand ancient Roman harbours, breakwaters, and fishponds built over two thousand years ago that remain remarkably intact despite relentless pounding by waves. For decades, materials scientists have sought to uncover how Roman builders achieved a level of marine longevity that contemporary engineering still struggles to match."
+        },
+        {
+          "label": "B",
+          "text": "Written clues survived in the first-century BCE architectural treatise De Architectura by Marcus Vitruvius Pollio, as well as the natural history volumes of Pliny the Elder. Both authors emphasized that maritime concrete required a specific blend of slaked lime, seawater, chunks of volcanic tuff, and fine volcanic ash quarried around the Bay of Naples—a region near the town of Puteoli, from which the material's modern name, pozzolana, derives. Pliny observed with astonishment that once submerged in the sea, this mortar did not weaken; instead, it hardened into 'a single stone mass, impregnable to the waves and every day stronger'."
+        },
+        {
+          "label": "C",
+          "text": "Modern laboratory analyses using synchrotron X-ray diffraction have confirmed that Pliny's poetic claim had a genuine geochemical basis. When researchers led by geologist Marie Jackson at the University of Utah examined core samples drilled from ancient piers at Portus Cosa and Pozzuoli, they discovered that seawater percolating through the concrete triggered ongoing chemical reactions with the volcanic ash and lime. Over centuries, these reactions grew interlocking crystals of a rare mineral called aluminium tobermorite alongside phillipsite. Unlike modern concrete, which is chemically inert once cured and degrades upon contact with saltwater, Roman marine concrete continuously reinforced its own internal microstructure as seawater flowed through it."
+        },
+        {
+          "label": "D",
+          "text": "A second breakthrough emerged in 2023 when a team at the Massachusetts Institute of Technology investigated tiny white millimetre-scale mineral specks—known as lime clasts—long dismissed by archaeologists as evidence of sloppy mixing or poor-quality raw ingredients. Using high-resolution spectroscopy, the researchers found that the Romans had practised 'hot mixing', combining dry quicklime directly with volcanic ash and water rather than pre-slaking the lime first. The resulting exothermic reaction generated intense heat, accelerating curing times and leaving behind reactive calcium-rich clasts embedded throughout the mortar. Whenever rainwater or seawater opened a hairline crack, the water dissolved these clasts and precipitated fresh calcium carbonate, automatically sealing the fissure before it could spread."
+        },
+        {
+          "label": "E",
+          "text": "Beyond its extraordinary durability, Roman-inspired concrete offers an appealing environmental dividend. Manufacturing modern Portland cement requires heating limestone and clay in rotary kilns to roughly 1,450 degrees Celsius, an energy-intensive process responsible for approximately eight per cent of global carbon dioxide emissions. Roman lime kilns operated at significantly lower temperatures—around 900 degrees Celsius—and substituted abundant volcanic ash for much of the processed clinker. Replacing even a portion of today's marine cement with pozzolanic mixtures and hot-mixed quicklime could substantially cut industrial emissions while extending the service life of coastal infrastructure."
+        },
+        {
+          "label": "F",
+          "text": "Nevertheless, engineers caution against treating ancient Roman recipes as a drop-in replacement for modern structural concrete. Roman marine concrete gained compressive strength far more slowly than contemporary Portland cement, making it unsuitable for fast-paced urban high-rises or slender, tension-bearing bridge decks that depend on steel rebar. Moreover, high-grade volcanic ash deposits are geographically concentrated in volcanic regions, meaning global adoption would require local alternatives such as calcined clays or industrial fly ash. Even with these limitations, translating Rome's self-healing chemistry into twenty-first-century coastal defences—such as tidal barriers designed to withstand rising sea levels—represents one of the most promising frontiers in sustainable civil engineering."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p2-g1",
+          "rangeLabel": "Questions 14–18",
+          "instruction": "Reading Passage 2 has six paragraphs, A–F. Which paragraph contains the following information? Choose the correct letter, A–F, for each question.",
+          "type": "match",
+          "sharedOptions": ["A", "B", "C", "D", "E", "F"],
+          "questions": [
+            {
+              "number": 14,
+              "type": "match",
+              "prompt": "A comparison between the kiln temperatures required to produce modern cement and ancient Roman lime.",
+              "answer": "E",
+              "explanation": "Paragraph E contrasts modern rotary kilns operating at 1,450 degrees Celsius with Roman lime kilns operating at around 900 degrees Celsius. (প্যারাগ্রাফ E-তে আধুনিক সিমেন্ট ও রোমান চুনের ভাটির তাপমাত্রার তুলনা করা হয়েছে।)"
+            },
+            {
+              "number": 15,
+              "type": "match",
+              "prompt": "An explanation of why contemporary steel-reinforced marine concrete breaks apart within decades.",
+              "answer": "A",
+              "explanation": "Paragraph A explains that saltwater corrodes internal steel bars, which expand as they rust and fracture the masonry within 50 to 80 years. (প্যারাগ্রাফ A-তে আধুনিক স্টিল-যুক্ত কংক্রিট নষ্ট হওয়ার কারণ ব্যাখ্যা করা হয়েছে।)"
+            },
+            {
+              "number": 16,
+              "type": "match",
+              "prompt": "Evidence that a feature previously regarded as a manufacturing flaw actually served a self-repairing function.",
+              "answer": "D",
+              "explanation": "Paragraph D describes how white lime clasts, 'long dismissed by archaeologists as evidence of sloppy mixing', actually dissolve to seal hairline cracks. (প্যারাগ্রাফ D-তে লাইম ক্লাস্টের স্বয়ংক্রিয় ফাটল মেরামতের ভূমিকা বলা হয়েছে।)"
+            },
+            {
+              "number": 17,
+              "type": "match",
+              "prompt": "Reasons why Roman concrete formulas cannot simply replace modern concrete in every type of construction project.",
+              "answer": "F",
+              "explanation": "Paragraph F notes that Roman concrete gains strength too slowly for fast-paced high-rises or slender tension-bearing bridge decks, and volcanic ash is geographically limited. (প্যারাগ্রাফ F-তে আধুনিক সব নির্মাণে রোমান কংক্রিট ব্যবহারের সীমাবদ্ধতা উল্লেখ আছে।)"
+            },
+            {
+              "number": 18,
+              "type": "match",
+              "prompt": "Historical accounts identifying the specific volcanic ingredients used by Roman harbour builders.",
+              "answer": "B",
+              "explanation": "Paragraph B cites Vitruvius and Pliny the Elder describing the blend of slaked lime, seawater, volcanic tuff, and pozzolana ash from near Puteoli. (প্যারাগ্রাফ B-তে ভিট্রুভিয়াস ও প্লিনির ঐতিহাসিক বিবরণ রয়েছে।)"
+            }
+          ]
+        },
+        {
+          "id": "p2-g2",
+          "rangeLabel": "Questions 19–22",
+          "instruction": "Choose the correct letter, A, B, C or D.",
+          "type": "mcq",
+          "questions": [
+            {
+              "number": 19,
+              "type": "mcq",
+              "prompt": "What did Marie Jackson's team at the University of Utah discover about seawater entering Roman piers?",
+              "options": [
+                "A. It washed away volcanic ash and gradually hollowed out the mortar.",
+                "B. It prevented chemical reactions from occurring after the concrete cured.",
+                "C. It stimulated the growth of interlocking minerals that strengthened the concrete.",
+                "D. It corroded hidden iron bars inside the harbour walls."
+              ],
+              "answer": "C. It stimulated the growth of interlocking minerals that strengthened the concrete.",
+              "explanation": "Paragraph C explains that percolating seawater triggered chemical reactions that grew interlocking crystals of aluminium tobermorite and phillipsite, reinforcing the microstructure. (সমুদ্রের পানি প্রবেশ করে খনিজ স্ফটিক তৈরি করে কংক্রিটকে আরও মজবুত করেছিল।)"
+            },
+            {
+              "number": 20,
+              "type": "mcq",
+              "prompt": "According to the 2023 MIT study, what was a key advantage of 'hot mixing' dry quicklime?",
+              "options": [
+                "A. It eliminated the need for volcanic ash in coastal walls.",
+                "B. It sped up curing and left reactive clasts capable of sealing cracks.",
+                "C. It kept the mortar completely cool during underwater pouring.",
+                "D. It allowed builders to recycle broken marble statues into cement."
+              ],
+              "answer": "B. It sped up curing and left reactive clasts capable of sealing cracks.",
+              "explanation": "Paragraph D states that the exothermic reaction 'generated intense heat, accelerating curing times and leaving behind reactive calcium-rich clasts' that automatically seal hairline cracks. (হট মিক্সিং দ্রুত জমাট বাঁধতে সাহায্য করত এবং ফাটল মেরামতকারী ক্লাস্ট তৈরি করত।)"
+            },
+            {
+              "number": 21,
+              "type": "mcq",
+              "prompt": "Why does the writer mention calcined clays and industrial fly ash in Paragraph F?",
+              "options": [
+                "A. As regional substitutes where natural volcanic ash is unavailable.",
+                "B. As ancient additives recorded in Pliny the Elder's volumes.",
+                "C. As pollutants that accelerate the rusting of steel rebar.",
+                "D. As materials that require higher kiln temperatures than Portland cement."
+              ],
+              "answer": "A. As regional substitutes where natural volcanic ash is unavailable.",
+              "explanation": "Paragraph F notes that because high-grade volcanic ash is geographically concentrated, global adoption would require local alternatives such as calcined clays or industrial fly ash. (আগ্নেয়গিরির ছাইয়ের স্থানীয় বিকল্প হিসেবে এগুলোর উল্লেখ করা হয়েছে।)"
+            },
+            {
+              "number": 22,
+              "type": "mcq",
+              "prompt": "Which modern engineering application is highlighted as especially suited to Roman-inspired self-healing concrete?",
+              "options": [
+                "A. Fast-track urban skyscrapers",
+                "B. Long-span steel suspension bridges",
+                "C. Coastal tidal barriers protecting against rising seas",
+                "D. Underground high-speed railway tunnels"
+              ],
+              "answer": "C. Coastal tidal barriers protecting against rising seas",
+              "explanation": "Paragraph F highlights 'twenty-first-century coastal defences—such as tidal barriers designed to withstand rising sea levels'. (সমুদ্রপৃষ্ঠের উচ্চতা বৃদ্ধি মোকাবিলায় উপকূলীয় টাইডাল ব্যারিয়ার নির্মাণে এটি বিশেষ উপযোগী।)"
+            }
+          ]
+        },
+        {
+          "id": "p2-g3",
+          "rangeLabel": "Questions 23–26",
+          "instruction": "Complete the summary below. Choose ONE WORD AND/OR A NUMBER from the passage for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 23,
+              "type": "fill",
+              "prompt": "Fine volcanic ash quarried near the town of Puteoli gave Roman marine mortar its modern name, ___.",
+              "answer": "pozzolana",
+              "explanation": "Paragraph B: 'a region near the town of Puteoli, from which the material's modern name, pozzolana, derives.' (সঠিক শব্দ: pozzolana।)"
+            },
+            {
+              "number": 24,
+              "type": "fill",
+              "prompt": "Synchrotron X-ray analysis revealed crystals of phillipsite and aluminium ___ growing inside ancient pier cores.",
+              "answer": "tobermorite",
+              "explanation": "Paragraph C: 'grew interlocking crystals of a rare mineral called aluminium tobermorite alongside phillipsite.' (সঠিক শব্দ: tobermorite।)"
+            },
+            {
+              "number": 25,
+              "type": "fill",
+              "prompt": "When water enters a hairline crack in hot-mixed mortar, dissolved lime clasts form fresh calcium ___ to close the gap.",
+              "answer": "carbonate",
+              "explanation": "Paragraph D: 'the water dissolved these clasts and precipitated fresh calcium carbonate, automatically sealing the fissure.' (সঠিক শব্দ: carbonate।)"
+            },
+            {
+              "number": 26,
+              "type": "fill",
+              "prompt": "Modern Portland cement production accounts for around ___ per cent of worldwide carbon dioxide emissions.",
+              "answer": "eight",
+              "acceptedAnswers": ["8", "eight"],
+              "explanation": "Paragraph E: 'responsible for approximately eight per cent of global carbon dioxide emissions.' (সঠিক উত্তর: eight বা 8।)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "title": "The Psychology of Nostalgia as an Emotional Resource",
+      "subtitle": "You should spend about 20 minutes on Questions 27–40, which are based on Reading Passage 3 below.",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "When Swiss physician Johannes Hofer coined the term 'nostalgia' in 1688—combining the Greek words nostos (return home) and algos (pain)—he was not describing a pleasant daydream. He was diagnosing a debilitating medical affliction observed among Swiss mercenaries stationed far from their Alpine villages, who suffered from insomnia, loss of appetite, persistent fever, and bouts of weeping. Military commanders even banned traditional folk songs for fear of triggering outbreaks among deployed troops. For nearly three centuries afterward, clinicians and psychiatrists continued to classify nostalgia as a neurological disorder or a regressive psychological trap, viewing longing for the past as an unhealthy refusal to engage with the demands of the present."
+        },
+        {
+          "label": "B",
+          "text": "That bleak clinical verdict began to unravel in the late 1990s and early 2000s through systematic experimental work led by social psychologists Constantine Sedikides, Tim Wildschut, and their colleagues at the University of Southampton. By analysing thousands of autobiographical narratives and conducting controlled laboratory studies across diverse cultures, they demonstrated that everyday nostalgia is far more bittersweet than morbid. Although nostalgic memories frequently contain a gentle ache of loss, they are predominantly warm, self-affirming, and peopled by close family members, friends, and meaningful milestones. Crucially, the narrator almost always occupies a central, valued role in the recalled scene, reinforcing a sense of personal significance."
+        },
+        {
+          "label": "C",
+          "text": "Rather than merely being a passive by-product of sadness, nostalgia appears to function as an active homeostatic defence mechanism—a psychological thermostat that switches on when emotional equilibrium is threatened. Experimental studies reveal that loneliness, boredom, existential anxiety, and even physical coldness reliably trigger nostalgic reflection. In one widely cited experiment, participants placed in a chilly room recalled more nostalgic memories than those in a comfortably heated room, and those who subsequently engaged in nostalgic reminiscence reported feeling physically warmer and tolerated holding their hands in icy water for longer. In this sense, nostalgia acts as a restorative buffer that counteracts distress rather than amplifying it."
+        },
+        {
+          "label": "D",
+          "text": "Perhaps the most counter-intuitive finding of contemporary nostalgia research is its orientation toward the future. Far from trapping individuals in a static museum of yesteryear, brief bouts of nostalgic reflection consistently elevate optimism, creativity, and willingness to pursue ambitious goals. In controlled writing exercises, students asked to recount a cherished memory subsequently expressed greater enthusiasm for taking calculated social and academic risks than peers who wrote about ordinary daily routines. Researchers attribute this forward-looking boost to 'self-continuity'—the reassuring perception that one's past, present, and future selves form a coherent, unbroken narrative. During major life transitions such as emigrating to a new country, changing careers, or retiring, recalling past moments of belonging and competence anchors identity, giving people the confidence to navigate unfamiliar terrain."
+        },
+        {
+          "label": "E",
+          "text": "Nevertheless, psychologists are careful to distinguish adaptive personal nostalgia from two less benign forms. The first is ruminative longing among individuals experiencing clinical depression or unresolved grief, for whom revisiting happier eras can sharpen the painful contrast with present emptiness rather than provide comfort. The second is collective or political nostalgia—an idealised, selective myth of a national 'golden age' that never truly existed. Sociologists warn that while personal nostalgia fosters empathy and prosocial generosity toward strangers, weaponised collective nostalgia can harden group boundaries, fuel resentment toward newcomers, and resist necessary social reform."
+        },
+        {
+          "label": "F",
+          "text": "As rapid technological disruption and geographic mobility reshape twenty-first-century life, understanding how to harness nostalgia constructively has gained practical relevance far beyond academic psychology. Gerontologists are incorporating sensory nostalgia—vintage music, familiar scents, and neighbourhood photographs—into reminiscence therapy for older adults with mild cognitive impairment, observing measurable gains in mood, autobiographical recall, and conversational fluency. Community planners and museum curators are similarly designing intergenerational storytelling workshops to strengthen civic trust in rapidly changing cities. At the same time, cultural critics caution consumers against commercialised 'retro-marketing', which monetises manufactured sentimentality without supplying the authentic social bonds that make genuine nostalgia healing. Ultimately, nostalgia is neither a disease to be cured nor an escape hatch from reality; used reflectively, it is a vital emotional resource that turns cherished memories into fuel for resilience."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p3-g1",
+          "rangeLabel": "Questions 27–31",
+          "instruction": "Do the following statements agree with the views of the writer in Reading Passage 3? Choose YES if the statement agrees with the views of the writer, NO if the statement contradicts the views of the writer, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+          "type": "ynng",
+          "questions": [
+            {
+              "number": 27,
+              "type": "ynng",
+              "prompt": "Johannes Hofer originally regarded nostalgia as a harmless form of sentimental daydreaming.",
+              "answer": "NO",
+              "explanation": "Paragraph A states that Hofer 'was not describing a pleasant daydream' but 'diagnosing a debilitating medical affliction' among Swiss mercenaries. (প্যারাগ্রাফ A অনুযায়ী, হোফার নস্টালজিয়াকে নিরীহ দিবা স্বপ্ন নয়, বরং একটি দুর্বলকারী রোগ হিসেবে চিহ্নিত করেছিলেন।)"
+            },
+            {
+              "number": 28,
+              "type": "ynng",
+              "prompt": "Modern experimental psychology has overturned the long-standing view that nostalgia is primarily a harmful disorder.",
+              "answer": "YES",
+              "explanation": "Paragraph B states that 'That bleak clinical verdict began to unravel' through studies showing nostalgia is 'predominantly warm, self-affirming' and reinforces personal significance. (আধুনিক গবেষণায় নস্টালজিয়াকে ক্ষতিকর ব্যাধি বলার পুরোনো ধারণা ভুল প্রমাণিত হয়েছে।)"
+            },
+            {
+              "number": 29,
+              "type": "ynng",
+              "prompt": "Older adults experience nostalgic memories more frequently each week than university-aged students.",
+              "answer": "NOT GIVEN",
+              "explanation": "Paragraph F mentions reminiscence therapy for older adults, but the passage never compares how frequently older adults and university students experience nostalgia. (বয়স্ক ও বিশ্ববিদ্যালয় শিক্ষার্থীদের মধ্যে নস্টালজিয়ার হার তুলনা করা হয়নি।)"
+            },
+            {
+              "number": 30,
+              "type": "ynng",
+              "prompt": "Recalling nostalgic memories generally makes people less motivated to plan for their future.",
+              "answer": "NO",
+              "explanation": "Paragraph D explicitly contradicts this, stating that 'brief bouts of nostalgic reflection consistently elevate optimism, creativity, and willingness to pursue ambitious goals.' (বরং নস্টালজিয়া ভবিষ্যতের প্রতি আশাবাদ ও লক্ষ্য অর্জনের আগ্রহ বাড়ায়।)"
+            },
+            {
+              "number": 31,
+              "type": "ynng",
+              "prompt": "Commercial retro-marketing provides the same genuine psychological healing as personal nostalgic memories.",
+              "answer": "NO",
+              "explanation": "Paragraph F notes that retro-marketing 'monetises manufactured sentimentality without supplying the authentic social bonds that make genuine nostalgia healing.' (বাণিজ্যিক রেট্রো-মার্কেটিং প্রকৃত সামাজিক বন্ধন ও মানসিক প্রশান্তি দেয় না।)"
+            }
+          ]
+        },
+        {
+          "id": "p3-g2",
+          "rangeLabel": "Questions 32–36",
+          "instruction": "Choose the correct letter, A, B, C or D.",
+          "type": "mcq",
+          "questions": [
+            {
+              "number": 32,
+              "type": "mcq",
+              "prompt": "According to Paragraph B, what is a common characteristic of everyday nostalgic memories across cultures?",
+              "options": [
+                "A. They focus mainly on solitary achievements rather than social events.",
+                "B. They place the person recalling them in a central, meaningful role.",
+                "C. They contain no trace of sadness or sense of loss.",
+                "D. They are restricted to childhood experiences before age ten."
+              ],
+              "answer": "B. They place the person recalling them in a central, meaningful role.",
+              "explanation": "Paragraph B states: 'Crucially, the narrator almost always occupies a central, valued role in the recalled scene, reinforcing a sense of personal significance.' (স্মৃতিচারণকারী নিজেই স্মৃতির কেন্দ্রে গুরুত্বপূর্ণ ভূমিকায় থাকেন।)"
+            },
+            {
+              "number": 33,
+              "type": "mcq",
+              "prompt": "Why does the writer describe the cold-room experiment in Paragraph C?",
+              "options": [
+                "A. To prove that Swiss mercenaries suffered from hypothermia.",
+                "B. To show that nostalgia can be triggered by physical discomfort and act as a protective buffer.",
+                "C. To argue that nostalgic memories weaken people's pain tolerance.",
+                "D. To demonstrate that boredom is a stronger trigger than loneliness."
+              ],
+              "answer": "B. To show that nostalgia can be triggered by physical discomfort and act as a protective buffer.",
+              "explanation": "Paragraph C explains that physical coldness triggered nostalgic reflection, which made participants feel warmer and endure icy water longer—showing nostalgia acts as a restorative buffer. (শারীরিক অস্বস্তিতে নস্টালজিয়া কীভাবে মানসিক ও শারীরিক সুরক্ষা দেয় তা বোঝাতে এই পরীক্ষাটির উল্লেখ করা হয়েছে।)"
+            },
+            {
+              "number": 34,
+              "type": "mcq",
+              "prompt": "How does 'self-continuity' help individuals during major life transitions, according to Paragraph D?",
+              "options": [
+                "A. By encouraging them to avoid unfamiliar environments altogether.",
+                "B. By erasing painful memories of earlier career failures.",
+                "C. By connecting past identity with present and future life stages to build confidence.",
+                "D. By persuading them to return permanently to their hometowns."
+              ],
+              "answer": "C. By connecting past identity with present and future life stages to build confidence.",
+              "explanation": "Paragraph D defines self-continuity as perceiving past, present, and future selves as a coherent narrative, which anchors identity and gives confidence in unfamiliar terrain. (অতীত, বর্তমান ও ভবিষ্যতের ধারাবাহিকতা নতুন পরিস্থিতিতে আত্মবিশ্বাস জোগায়।)"
+            },
+            {
+              "number": 35,
+              "type": "mcq",
+              "prompt": "How does collective or political nostalgia differ from personal nostalgia in Paragraph E?",
+              "options": [
+                "A. Collective nostalgia relies on an idealised past that can intensify division against outsiders.",
+                "B. Collective nostalgia consistently promotes generosity toward newcomers.",
+                "C. Personal nostalgia is more likely to block necessary social reform.",
+                "D. Collective nostalgia occurs only among individuals with clinical depression."
+              ],
+              "answer": "A. Collective nostalgia relies on an idealised past that can intensify division against outsiders.",
+              "explanation": "Paragraph E contrasts empathetic personal nostalgia with collective nostalgia—'an idealised, selective myth of a national golden age' that can 'harden group boundaries, fuel resentment toward newcomers, and resist necessary social reform.' (রাজনৈতিক নস্টালজিয়া বিভাজন ও বহিরাগতদের প্রতি বিদ্বেষ বাড়াতে পারে।)"
+            },
+            {
+              "number": 36,
+              "type": "mcq",
+              "prompt": "What benefit has sensory nostalgia shown in clinical work with older adults?",
+              "options": [
+                "A. Complete reversal of severe memory loss",
+                "B. Noticeable improvements in mood and conversational fluency",
+                "C. Reduced dependence on family caregivers",
+                "D. Increased interest in purchasing vintage consumer goods"
+              ],
+              "answer": "B. Noticeable improvements in mood and conversational fluency",
+              "explanation": "Paragraph F states that gerontologists using vintage music, scents, and photos observe 'measurable gains in mood and conversational fluency.' (বয়স্কদের মেজাজ ও কথোপকথনের সাবলীলতায় উল্লেখযোগ্য উন্নতি দেখা গেছে।)"
+            }
+          ]
+        },
+        {
+          "id": "p3-g3",
+          "rangeLabel": "Questions 37–40",
+          "instruction": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 37,
+              "type": "fill",
+              "prompt": "Johannes Hofer first coined the term nostalgia in 1688 while treating homesick Swiss ___ stationed away from home.",
+              "answer": "mercenaries",
+              "explanation": "Paragraph A: 'observed among Swiss mercenaries stationed far from their Alpine villages.' (সঠিক শব্দ: mercenaries।)"
+            },
+            {
+              "number": 38,
+              "type": "fill",
+              "prompt": "Researchers compare nostalgia to a psychological ___ that activates automatically when emotional balance is disrupted.",
+              "answer": "thermostat",
+              "explanation": "Paragraph C: 'a psychological thermostat that switches on when emotional equilibrium is threatened.' (সঠিক শব্দ: thermostat।)"
+            },
+            {
+              "number": 39,
+              "type": "fill",
+              "prompt": "For people experiencing unresolved ___ or clinical depression, dwelling on happier past times can intensify present pain.",
+              "answer": "grief",
+              "explanation": "Paragraph E: 'among individuals experiencing clinical depression or unresolved grief.' (সঠিক শব্দ: grief।)"
+            },
+            {
+              "number": 40,
+              "type": "fill",
+              "prompt": "When used thoughtfully, nostalgia transforms treasured memories into a source of emotional ___.",
+              "answer": "resilience",
+              "explanation": "Paragraph F: 'it is a vital emotional resource that turns cherished memories into fuel for resilience.' (সঠিক শব্দ: resilience।)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
