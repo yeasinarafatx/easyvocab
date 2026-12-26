@@ -1,0 +1,505 @@
+{
+  "testId": "test-4",
+  "title": "Academic Mock Test 04",
+  "durationMinutes": 60,
+  "passages": [
+    {
+      "part": 1,
+      "title": "Bio-Luminescent Street Lighting: Living Lamps of the Future",
+      "subtitle": "How marine microbiology and synthetic biology are inspiring zero-electricity urban illumination",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Conventional street lighting accounts for a substantial share of municipal electricity budgets worldwide and contributes heavily to urban light pollution. In response, a growing cohort of bio-designers and microbiologists has turned to bioluminescence—the biochemical emission of light by living organisms—for a sustainable alternative. Rather than drawing power from fossil-fuel grids, living lamps harness marine bacteria such as Aliivibrio fischeri, which naturally inhabit the light organs of Hawaiian bobtail squid, helping the nocturnal predators camouflage their silhouettes against starlight. Inside these single-celled organisms, an enzyme called luciferase oxidises a light-emitting molecule known as luciferin, releasing a cool, steady blue-green radiance without generating waste heat."
+        },
+        {
+          "label": "B",
+          "text": "Translating this oceanic phenomenon into functional street furniture requires housing the bacteria inside sealed, transparent vessels known as bioreactors. In 2022, the French biotechnology start-up Glowee installed a pilot series of bioluminescent street lamps in the town of Rambouillet, south-west of Paris. Each vertical glass cylinder contained a sterile saltwater solution enriched with sugars and trace minerals. A miniature solar-powered air pump gently circulated oxygen through the liquid, keeping the bacterial colony buoyant and metabolically active. When bacterial density reached a critical threshold, a chemical signalling process termed quorum sensing automatically triggered collective illumination across the entire tube."
+        },
+        {
+          "label": "C",
+          "text": "Supporters argue that living lamps offer ecological advantages far beyond lower carbon emissions. Standard white light-emitting diodes (LEDs) emit intense short-wavelength blue glare that disrupts nocturnal pollinators, disorients migrating birds, and suppresses melatonin production in humans. By contrast, bacterial bioluminescence produces a soft, diffused cyan glow that closely resembles moonlight. Field trials in European parks demonstrated that pathways lit by bioreactors attracted noticeably fewer moths and beetles than adjacent LED-lit walkways, while still allowing pedestrians to distinguish kerbs, benches, and oncoming cyclists with reasonable clarity."
+        },
+        {
+          "label": "D",
+          "text": "Despite these encouraging observations, significant engineering hurdles prevent bioluminescent fixtures from replacing high-intensity highway lamps anytime soon. Even at peak metabolic output, current bacterial cultures emit only a fraction of the lumens produced by commercial street lights, making them unsuitable for fast-moving vehicular roads. Temperature presents a further constraint: marine bacteria thrive between twelve and twenty-five degrees Celsius, meaning winter frosts can rapidly extinguish a colony unless the glass housing incorporates thermal insulation. Moreover, the nutrient broth gradually depletes and accumulates metabolic by-products, requiring municipal technicians to flush and refill each lamp approximately every three weeks."
+        },
+        {
+          "label": "E",
+          "text": "To overcome maintenance bottlenecks, parallel research teams are exploring self-sustaining glowing plants. In 2020, scientists in Moscow and Vienna successfully inserted four genes from the bioluminescent mushroom Neonothopanus nambi into tobacco plants, enabling the foliage to convert caffeic acid—a compound already abundant in plant cell walls—into visible green light throughout its life cycle. Unlike bacterial tubes, genetically engineered trees would draw energy directly from sunlight via photosynthesis and absorb carbon dioxide from the atmosphere. However, regulatory frameworks governing the outdoor release of transgenic organisms remain strict in most jurisdictions, delaying large-scale urban planting."
+        },
+        {
+          "label": "F",
+          "text": "Urban planners therefore envision a hybrid lighting landscape rather than an abrupt replacement of electrical grids. In this model, high-output LEDs would remain essential along arterial roads and busy intersections, while living lamps illuminate quieter civic spaces such as botanical gardens, waterfront promenades, bus shelters, and cycle paths. Municipal trials are also exploring passive architectural panels lined with bacterial cultures to softly highlight pedestrian signage and courtyard benches after dusk. As synthetic biology refines bacterial resilience and extends culture longevity, bioluminescent installations may transform city nights from harsh, energy-intensive expanses into gentler environments that coexist harmoniously with urban wildlife."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p1-tfng",
+          "rangeLabel": "Questions 1–6",
+          "instruction": "Do the following statements agree with the information given in Reading Passage 1? Choose TRUE, FALSE, or NOT GIVEN.",
+          "type": "tfng",
+          "questions": [
+            {
+              "number": 1,
+              "type": "tfng",
+              "prompt": "The chemical reaction inside Aliivibrio fischeri produces light while releasing very little thermal energy.",
+              "answer": "TRUE",
+              "explanation": "Paragraph A states that luciferase oxidises luciferin, 'releasing a cool, steady blue-green radiance without generating waste heat.' (প্যারাগ্রাফ A-তে বলা হয়েছে এটি কোনো বর্জ্য তাপ তৈরি না করেই ঠান্ডা আলো ছড়ায়।)"
+            },
+            {
+              "number": 2,
+              "type": "tfng",
+              "prompt": "The bioluminescent lamps tested in Rambouillet were connected to the town's underground electrical grid.",
+              "answer": "FALSE",
+              "explanation": "Paragraph B explains that a 'miniature solar-powered air pump' circulated oxygen inside each cylinder, rather than drawing power from an electrical grid (Paragraph A also contrasts living lamps with grid power). (প্যারাগ্রাফ B অনুযায়ী পাম্পটি ছিল সৌরশক্তিচালিত, শহরের বৈদ্যুতিক গ্রিডের সাথে যুক্ত নয়।)"
+            },
+            {
+              "number": 3,
+              "type": "tfng",
+              "prompt": "Residents of Rambouillet voted overwhelmingly to expand the bioluminescent lamp trial across the entire town.",
+              "answer": "NOT GIVEN",
+              "explanation": "Paragraph B mentions the 2022 pilot series in Rambouillet, but says nothing about a residents' vote or plans to expand it town-wide. (প্যাসেজে রামবুইয়ের বাসিন্দাদের ভোট বা পুরো শহরে প্রকল্পটি বাড়ানোর কোনো তথ্য নেই।)"
+            },
+            {
+              "number": 4,
+              "type": "tfng",
+              "prompt": "Bioluminescent park lights were found to interfere less with nocturnal insects than nearby LED lights.",
+              "answer": "TRUE",
+              "explanation": "Paragraph C reports that field trials showed bioreactor-lit pathways 'attracted noticeably fewer moths and beetles than adjacent LED-lit walkways.' (প্যারাগ্রাফ C অনুযায়ী বায়োরিয়্যাক্টর বাতিতে এলইডি বাতির তুলনায় অনেক কম নিশাচর পোকামাকড় আকৃষ্ট হয়।)"
+            },
+            {
+              "number": 5,
+              "type": "tfng",
+              "prompt": "Current bacterial street lamps are bright enough to be installed safely on high-speed motorways.",
+              "answer": "FALSE",
+              "explanation": "Paragraph D explicitly states that bacterial cultures emit only a fraction of commercial lumens, 'making them unsuitable for fast-moving vehicular roads.' (প্যারাগ্রাফ D-তে স্পষ্ট বলা হয়েছে দ্রুতগতির যানবাহনের রাস্তার জন্য এগুলো উপযুক্ত নয়।)"
+            },
+            {
+              "number": 6,
+              "type": "tfng",
+              "prompt": "Glowing tobacco plants engineered with fungal genes have already been approved for public parks in Vienna.",
+              "answer": "NOT GIVEN",
+              "explanation": "Paragraph E states that scientists in Moscow and Vienna engineered glowing tobacco plants, and notes strict regulations delay outdoor release, without mentioning approval in Vienna's parks. (প্যারাগ্রাফ E-তে ভিয়েনার পাবলিক পার্কে অনুমোদনের কোনো কথা বলা হয়নি।)"
+            }
+          ]
+        },
+        {
+          "id": "p1-fill",
+          "rangeLabel": "Questions 7–13",
+          "instruction": "Complete the notes below. Choose ONE WORD ONLY from the passage for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 7,
+              "type": "fill",
+              "prompt": "In nature, Aliivibrio fischeri lives inside the light organs of Hawaiian bobtail ___.",
+              "answer": "squid",
+              "explanation": "Paragraph A: 'naturally inhabit the light organs of Hawaiian bobtail squid.' (প্যারাগ্রাফ A-তে সরাসরি 'squid' শব্দটি আছে।)"
+            },
+            {
+              "number": 8,
+              "type": "fill",
+              "prompt": "Bacterial street lamps store marine microbes inside sealed glass vessels called ___.",
+              "answer": "bioreactors",
+              "explanation": "Paragraph B: 'housing the bacteria inside sealed, transparent vessels known as bioreactors.' (প্যারাগ্রাফ B-তে কাঁচের পাত্রগুলোকে 'bioreactors' বলা হয়েছে।)"
+            },
+            {
+              "number": 9,
+              "type": "fill",
+              "prompt": "A small pump circulates ___ through the saltwater liquid to keep the microbes active.",
+              "answer": "oxygen",
+              "explanation": "Paragraph B: 'A miniature solar-powered air pump gently circulated oxygen through the liquid.' (প্যারাগ্রাফ B অনুযায়ী পাম্পটি তরলের ভেতর 'oxygen' সঞ্চালন করে।)"
+            },
+            {
+              "number": 10,
+              "type": "fill",
+              "prompt": "White LED glare can reduce human ___ levels, whereas bioluminescence produces a gentler glow.",
+              "answer": "melatonin",
+              "explanation": "Paragraph C: 'Standard white light-emitting diodes (LEDs) ... suppresses melatonin production in humans.' (প্যারাগ্রাফ C অনুযায়ী এলইডি আলো মানুষের 'melatonin' উৎপাদন কমিয়ে দেয়।)"
+            },
+            {
+              "number": 11,
+              "type": "fill",
+              "prompt": "Cold weather can kill a bacterial colony unless the glass housing has thermal ___.",
+              "answer": "insulation",
+              "explanation": "Paragraph D: 'winter frosts can rapidly extinguish a colony unless the glass housing incorporates thermal insulation.' (প্যারাগ্রাফ D-তে 'thermal insulation' উল্লেখ আছে।)"
+            },
+            {
+              "number": 12,
+              "type": "fill",
+              "prompt": "Workers must flush and replenish the nutrient ___ roughly every three weeks.",
+              "answer": "broth",
+              "explanation": "Paragraph D: 'the nutrient broth gradually depletes ... requiring municipal technicians to flush and refill each lamp approximately every three weeks.' (প্যারাগ্রাফ D-তে 'nutrient broth' উল্লেখ আছে।)"
+            },
+            {
+              "number": 13,
+              "type": "fill",
+              "prompt": "Genetically modified plants use fungal genes to turn caffeic ___ into continuous green light.",
+              "answer": "acid",
+              "explanation": "Paragraph E: 'enabling the foliage to convert caffeic acid ... into visible green light.' (প্যারাগ্রাফ E অনুযায়ী উদ্ভিদ 'caffeic acid'-কে সবুজ আলোতে রূপান্তরিত করে।)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "title": "From Lead to Pixels: The History of Typography",
+      "subtitle": "How mechanical metal type, phototypesetting, and digital rendering reshaped human reading",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Long before printing reached Europe, East Asian artisans had mastered woodblock printing, and in eleventh-century China the inventor Bi Sheng devised movable characters baked from ceramic clay, while Korean craftsmen later cast bronze type for royal texts. Yet it was Johannes Gutenberg's workshop in fifteenth-century Mainz that combined three decisive innovations: an oil-based ink that clung evenly to metal, an adapted screw press borrowed from winemaking, and a hand mould capable of casting identical metal letters rapidly. Gutenberg's type alloy—a precise blend of lead, tin, and antimony—melted at a low temperature and expanded slightly as it cooled, reproducing razor-sharp edges that withstood thousands of impressions."
+        },
+        {
+          "label": "B",
+          "text": "Gutenberg's earliest Bibles imitated the dense, angular blackletter calligraphy favoured by German scribes, which occupied considerable page space. Within decades, however, Italian Renaissance printers championed cleaner roman letterforms inspired by ancient imperial inscriptions and humanist manuscripts. Around 1501, the Venetian publisher Aldus Manutius commissioned punchcutter Francesco Griffo to create the first italic typeface. Because italic characters sloped gently and sat closer together, Manutius could fit classical texts into compact, pocket-sized octavo volumes. Alongside French designer Claude Garamond's balanced roman fonts, these refinements transformed books from chained monastic treasures into portable objects for scholars and merchants."
+        },
+        {
+          "label": "C",
+          "text": "For nearly four centuries, compositors still assembled pages painstakingly by hand, picking individual lead sorts from compartmentalised wooden cases and spacing each line with thin metal shims. The nineteenth-century Industrial Revolution shattered that rhythm. Steam-powered rotary presses multiplied printing speeds, while booming urban commerce demanded bold, eye-catching lettering for billboards, shopfronts, and playbills—spurring the invention of heavy slab-serif and streamlined sans-serif display faces. In 1886, German-American inventor Ottmar Mergenthaler unveiled the Linotype machine, which allowed a seated operator to type on a keyboard and automatically cast an entire solid line of molten metal type, revolutionising daily newspaper production and slashing the cost of mass-circulation periodicals."
+        },
+        {
+          "label": "D",
+          "text": "By the mid-twentieth century, hot-metal typesetting faced displacement by phototypesetting. Pioneered by machines such as the French Lumitype (marketed as the Photon), phototypesetting eliminated tonnes of heavy lead altogether. Instead, rapid flashes of light projected letter silhouettes from spinning glass discs or film strips directly onto photosensitive paper. Freed from the rigid rectangular metal blocks that had historically enforced fixed spacing, graphic designers could suddenly overlap letters, tighten tracking dramatically, and scale headlines effortlessly. Although early critics lamented a slight softening of letter edges compared with inked lead pressed into damp paper, the cost and speed advantages proved irresistible."
+        },
+        {
+          "label": "E",
+          "text": "The arrival of personal computers in the 1980s ushered in desktop publishing and digital font formats, democratising typographic layout for offices and independent studios alike. Rather than storing bitmaps for every single point size, Adobe's PostScript language described each glyph mathematically using smooth Bézier curves, enabling lossless scaling from tiny footnotes to towering banners. Early cathode-ray monitors, however, possessed coarse pixel grids that distorted delicate serifs and diagonal strokes. Type engineers responded with intricate software instructions called hinting, which nudged mathematical outlines onto available pixel boundaries, and later with sub-pixel anti-aliasing to trick the human eye into perceiving crisp curves on screen."
+        },
+        {
+          "label": "F",
+          "text": "Today, ultra-high-density displays have largely rendered coarse pixel grids obsolete, opening an era of responsive, data-driven typography. OpenType variable fonts pack an entire family of weights, widths, and optical sizes into a single lightweight file, allowing web pages to load faster while adapting seamlessly to phone screens or wall-sized monitors. Equally significant is the shift toward inclusivity: contemporary foundries increasingly collaborate with neuroscientists and regional calligraphers to craft expansive multi-script families—harmonising Latin, Arabic, Devanagari, and Bengali characters—as well as legibility-focused typefaces engineered to reduce visual crowding for readers with low vision or dyslexia."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p2-match",
+          "rangeLabel": "Questions 14–18",
+          "instruction": "Reading Passage 2 has six paragraphs, A–F. Which paragraph contains the following information? Choose the correct letter, A–F.",
+          "type": "match",
+          "sharedOptions": ["A", "B", "C", "D", "E", "F"],
+          "questions": [
+            {
+              "number": 14,
+              "type": "match",
+              "prompt": "an explanation of why a particular metal mixture produced exceptionally clear printed edges",
+              "answer": "A",
+              "explanation": "Paragraph A explains that Gutenberg's alloy of lead, tin, and antimony expanded slightly as it cooled, 'reproducing razor-sharp edges.' (প্যারাগ্রাফ A-তে সীসা, টিন ও অ্যান্টিমনির সংকর ধাতু কেন ধারালো প্রান্ত তৈরি করত তা ব্যাখ্যা করা হয়েছে।)"
+            },
+            {
+              "number": 15,
+              "type": "match",
+              "prompt": "a complaint from traditionalists about the visual sharpness of a newer printing method",
+              "answer": "D",
+              "explanation": "Paragraph D mentions that 'early critics lamented a slight softening of letter edges compared with inked lead pressed into damp paper.' (প্যারাগ্রাফ D-তে সমালোচকদের অক্ষরের প্রান্ত কিছুটা নরম হয়ে যাওয়ার অভিযোগের কথা আছে।)"
+            },
+            {
+              "number": 16,
+              "type": "match",
+              "prompt": "a description of how digital software compensated for low-resolution display screens",
+              "answer": "E",
+              "explanation": "Paragraph E details 'hinting' and 'sub-pixel anti-aliasing' used to render clear letterforms on coarse cathode-ray monitors. (প্যারাগ্রাফ E-তে লো-রেজোলিউশন মনিটরে অক্ষর স্পষ্ট করার সফটওয়্যার কৌশল বর্ণিত হয়েছে।)"
+            },
+            {
+              "number": 17,
+              "type": "match",
+              "prompt": "an example of how a new letter style helped make books smaller and easier to carry",
+              "answer": "B",
+              "explanation": "Paragraph B describes how Aldus Manutius's italic typeface allowed him to fit texts into 'compact, pocket-sized octavo volumes.' (প্যারাগ্রাফ B অনুযায়ী ইটালিক ফন্টের কারণে পকেটে বহনযোগ্য ছোট বই তৈরি সম্ভব হয়।)"
+            },
+            {
+              "number": 18,
+              "type": "match",
+              "prompt": "efforts to design modern fonts that support multiple writing systems and diverse visual needs",
+              "answer": "F",
+              "explanation": "Paragraph F discusses harmonising Latin, Arabic, Devanagari, and Bengali scripts and creating typefaces for readers with low vision or dyslexia. (প্যারাগ্রাফ F-তে বহুভাষিক ও দৃষ্টিপ্রতিবন্ধী পাঠকদের উপযোগী ফন্টের কথা বলা হয়েছে।)"
+            }
+          ]
+        },
+        {
+          "id": "p2-mcq",
+          "rangeLabel": "Questions 19–22",
+          "instruction": "Choose the correct letter, A, B, C or D.",
+          "type": "mcq",
+          "questions": [
+            {
+              "number": 19,
+              "type": "mcq",
+              "prompt": "According to Paragraph A, what made Gutenberg's printing system especially effective?",
+              "options": [
+                "A. It was the first technique in history to use movable characters.",
+                "B. It integrated specialised ink, a press, and a rapid letter-casting mould.",
+                "C. It replaced expensive metal blocks with baked ceramic clay.",
+                "D. It relied on water-based pigments borrowed from scribes."
+              ],
+              "answer": "B. It integrated specialised ink, a press, and a rapid letter-casting mould.",
+              "explanation": "Paragraph A credits Gutenberg with combining 'an oil-based ink', 'an adapted screw press', and 'a hand mould capable of casting identical metal letters rapidly.' (প্যারাগ্রাফ A অনুযায়ী গুটেনবার্গ বিশেষ তেল-ভিত্তিক কালি, স্ক্রু প্রেস এবং দ্রুত অক্ষর ঢালাইয়ের ছাঁচ একত্রিত করেছিলেন।)"
+            },
+            {
+              "number": 20,
+              "type": "mcq",
+              "prompt": "Why did nineteenth-century printers develop bold sans-serif and slab-serif typefaces?",
+              "options": [
+                "A. To conserve space in pocket-sized classical literature",
+                "B. To meet the visual demands of urban advertising and posters",
+                "C. To simplify manual sorting in wooden type cases",
+                "D. To comply with new regulations for daily newspapers"
+              ],
+              "answer": "B. To meet the visual demands of urban advertising and posters",
+              "explanation": "Paragraph C notes that 'booming urban commerce demanded bold, eye-catching lettering for billboards and playbills—spurring the invention of heavy slab-serif and streamlined sans-serif display faces.' (প্যারাগ্রাফ C অনুযায়ী শহরের বিজ্ঞাপন ও পোস্টারের চাহিদার কারণেই এগুলো উদ্ভাবিত হয়।)"
+            },
+            {
+              "number": 21,
+              "type": "mcq",
+              "prompt": "What creative freedom did phototypesetting give graphic designers?",
+              "options": [
+                "A. The ability to overlap characters and adjust letter spacing freely",
+                "B. The option to cast full lines of molten metal from a keyboard",
+                "C. The capacity to store every letter as a mathematical Bézier curve",
+                "D. The power to emboss deep impressions into damp paper"
+              ],
+              "answer": "A. The ability to overlap characters and adjust letter spacing freely",
+              "explanation": "Paragraph D states that freed from metal blocks, 'graphic designers could suddenly overlap letters, tighten tracking dramatically, and scale headlines effortlessly.' (প্যারাগ্রাফ D অনুযায়ী ফটোটাইপসেটিং ডিজাইনারদের অক্ষর ওভারল্যাপ ও স্পেসিং নিয়ন্ত্রণের স্বাধীনতা দেয়।)"
+            },
+            {
+              "number": 22,
+              "type": "mcq",
+              "prompt": "What is a major practical benefit of OpenType variable fonts mentioned in Paragraph F?",
+              "options": [
+                "A. They automatically translate text between Latin and Bengali scripts.",
+                "B. They eliminate the need for high-density smartphone displays.",
+                "C. They combine multiple font styles into one compact file for faster web loading.",
+                "D. They mimic the irregular ink bleed of fifteenth-century lead type."
+              ],
+              "answer": "C. They combine multiple font styles into one compact file for faster web loading.",
+              "explanation": "Paragraph F explains that variable fonts 'pack an entire family of weights, widths, and optical sizes into a single lightweight file, allowing web pages to load faster.' (প্যারাগ্রাফ F অনুযায়ী ভ্যারিয়েবল ফন্ট একটি হালকা ফাইলে সব স্টাইল ধারণ করে এবং ওয়েব পেজ দ্রুত লোড হতে সাহায্য করে।)"
+            }
+          ]
+        },
+        {
+          "id": "p2-fill",
+          "rangeLabel": "Questions 23–26",
+          "instruction": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 23,
+              "type": "fill",
+              "prompt": "In 1886, Ottmar Mergenthaler introduced the Linotype machine, which dramatically accelerated ___ production.",
+              "answer": "newspaper",
+              "explanation": "Paragraph C: 'revolutionising daily newspaper production.' (প্যারাগ্রাফ C-তে 'newspaper' শব্দটি সরাসরি আছে।)"
+            },
+            {
+              "number": 24,
+              "type": "fill",
+              "prompt": "Phototypesetting projected light through spinning glass discs or film strips onto photosensitive ___.",
+              "answer": "paper",
+              "explanation": "Paragraph D: 'projected letter silhouettes from spinning glass discs or film strips directly onto photosensitive paper.' (প্যারাগ্রাফ D-তে 'photosensitive paper' উল্লেখ আছে।)"
+            },
+            {
+              "number": 25,
+              "type": "fill",
+              "prompt": "Adobe's PostScript format defined digital letters mathematically using smooth Bézier ___.",
+              "answer": "curves",
+              "explanation": "Paragraph E: 'described each glyph mathematically using smooth Bézier curves.' (প্যারাগ্রাফ E-তে 'Bézier curves' উল্লেখ আছে।)"
+            },
+            {
+              "number": 26,
+              "type": "fill",
+              "prompt": "To keep digital letters legible on low-resolution monitors, engineers developed software adjustments called ___.",
+              "answer": "hinting",
+              "explanation": "Paragraph E: 'Type engineers responded with intricate software instructions called hinting.' (প্যারাগ্রাফ E-তে এই সফটওয়্যার নির্দেশনাকে 'hinting' বলা হয়েছে।)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "title": "Sleep Architecture and Long-Term Memory Consolidation",
+      "subtitle": "Unravelling how distinct nocturnal brainwave stages stabilize, integrate, and edit human memories",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "For much of the nineteenth century, physiologists regarded sleep as a uniform state of cerebral shutdown during which the brain merely rested from waking exertion. That assumption collapsed in the mid-twentieth century when electroencephalography (EEG) revealed that the sleeping brain cycles roughly every ninety minutes through highly structured electrical regimes. Researchers divide this nocturnal architecture into non-rapid eye movement (NREM) sleep—progressing from light drowsiness (N1) through intermediate sleep (N2) to deep slow-wave sleep (N3)—and rapid eye movement (REM) sleep, characterised by vivid dreaming and heightened cortical activity. Crucially, the proportion of these stages shifts across the night: deep slow-wave sleep dominates the first half, whereas REM episodes lengthen considerably toward dawn."
+        },
+        {
+          "label": "B",
+          "text": "Modern cognitive neuroscience views this choreography not as passive recovery, but as an active engine for memory consolidation—the process by which fragile, freshly encoded experiences become durable long-term knowledge. According to the widely endorsed active systems consolidation model, newly acquired facts are initially stored in the hippocampus, a seahorse-shaped structure with fast learning capacity but limited storage space. During deep N3 sleep, the brain orchestrates a finely timed dialogue between the hippocampus and the vast neocortex. Three nested electrical rhythms drive this transfer: slow neocortical oscillations set a broad tempo, thalamocortical sleep spindles open brief windows of synaptic plasticity, and high-frequency hippocampal sharp-wave ripples replay daytime firing sequences at up to twenty times their original speed."
+        },
+        {
+          "label": "C",
+          "text": "Different sleep stages appear to specialise in distinct categories of memory, though neuroscientists caution against overly rigid boundaries. Experimental studies consistently link deep slow-wave sleep to the stabilisation of declarative memories—such as vocabulary lists, historical dates, and spatial routes. REM sleep, by contrast, seems more closely aligned with procedural motor refinement, emotional recalibration, and creative insight. During REM, the brain's prefrontal executive circuits quieten while limbic emotional centres and associative networks become intensely active, accompanied by a sharp drop in the stress neurotransmitter noradrenaline. This unique neurochemical cocktail allows the sleeper to strip painful emotional charge from distressing events while forging unexpected links between previously unrelated concepts."
+        },
+        {
+          "label": "D",
+          "text": "Yet consolidation is not solely about strengthening neural pathways; forgetting and pruning are equally essential. Neuroscientists Giulio Tononi and Chiara Cirelli proposed the synaptic homeostasis hypothesis, arguing that waking learning relentlessly builds new synaptic connections until brain circuits approach metabolic saturation and lose signal clarity. During slow-wave sleep, they contend, the brain globally downscales synaptic strength across the cortex. Weak, incidental daytime traces—such as where one parked a bicycle three days ago—fall below the threshold of recall and are erased, whereas strongly activated, meaningful memories survive with an improved signal-to-noise ratio. Rather than competing with active systems consolidation, many researchers now view synaptic downscaling as its complementary partner."
+        },
+        {
+          "label": "E",
+          "text": "Intriguingly, laboratory teams have begun testing whether nocturnal memory processing can be selectively nudged from the outside. In a technique known as targeted memory reactivation (TMR), participants learn word-location pairs while exposed to a subtle odour or specific sound; re-presenting that same sensory cue quietly during slow-wave sleep reliably boosts next-day recall for the cued items without waking the sleeper. Other groups have used closed-loop acoustic stimulation—soft pink-noise pulses timed precisely to the upward phase of slow oscillations—to amplify deep sleep waves and enhance retention in older adults. Even so, leading sleep scientists warn that commercial consumer headbands promising effortless overnight learning vastly outpace peer-reviewed evidence and risk disturbing natural sleep continuity if miscalibrated."
+        },
+        {
+          "label": "F",
+          "text": "These discoveries carry profound implications for education, shift-work policy, and healthy ageing. Chronic sleep fragmentation—whether caused by rotating hospital rosters, untreated sleep apnoea, or late-night screen exposure—can curtail deep slow-wave sleep and late-night REM even when total hours in bed appear superficially adequate. Furthermore, slow-wave amplitude declines naturally after midlife, mirroring gradual reductions in episodic memory performance. While no pharmacological agent yet replicates the intricate symphony of natural sleep rhythms, longitudinal studies increasingly indicate that safeguarding regular, uninterrupted sleep architecture is among the most potent, accessible strategies for preserving cognitive resilience across the human lifespan."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p3-ynng",
+          "rangeLabel": "Questions 27–31",
+          "instruction": "Do the following statements agree with the claims of the writer in Reading Passage 3? Choose YES, NO, or NOT GIVEN.",
+          "type": "ynng",
+          "questions": [
+            {
+              "number": 27,
+              "type": "ynng",
+              "prompt": "Nineteenth-century physiologists accurately understood the cyclical nature of nocturnal brainwaves.",
+              "answer": "NO",
+              "explanation": "Paragraph A states they 'regarded sleep as a uniform state of cerebral shutdown', an assumption that collapsed only in the mid-twentieth century with EEG. (প্যারাগ্রাফ A অনুযায়ী উনিশ শতকের বিজ্ঞানীরা ঘুমকে কেবল মস্তিষ্কের নিষ্ক্রিয় অবস্থা মনে করতেন, চক্রাকার তরঙ্গ সম্পর্কে জানতেন না।)"
+            },
+            {
+              "number": 28,
+              "type": "ynng",
+              "prompt": "Deep slow-wave sleep accounts for a larger proportion of the early part of the night than the hours just before waking.",
+              "answer": "YES",
+              "explanation": "Paragraph A: 'deep slow-wave sleep dominates the first half, whereas REM episodes lengthen considerably toward dawn.' (প্যারাগ্রাফ A-তে স্পষ্ট বলা হয়েছে গভীর স্লো-ওয়েভ ঘুম রাতের প্রথমার্ধে প্রাধান্য পায়।)"
+            },
+            {
+              "number": 29,
+              "type": "ynng",
+              "prompt": "Most neuroscientists today reject the synaptic homeostasis hypothesis as incompatible with active systems consolidation.",
+              "answer": "NO",
+              "explanation": "Paragraph D states: 'Rather than competing with active systems consolidation, many researchers now view synaptic downscaling as its complementary partner.' (প্যারাগ্রাফ D অনুযায়ী অনেক গবেষক এটিকে বিপরীত নয় বরং পরিপূরক হিসেবে দেখেন।)"
+            },
+            {
+              "number": 30,
+              "type": "ynng",
+              "prompt": "Targeted memory reactivation works more effectively with musical tones than with olfactory scents.",
+              "answer": "NOT GIVEN",
+              "explanation": "Paragraph E mentions using either a subtle odour or a specific sound in TMR, but never compares their relative effectiveness. (প্যারাগ্রাফ E-তে গন্ধ ও শব্দের কার্যকারিতার কোনো তুলনা করা হয়নি।)"
+            },
+            {
+              "number": 31,
+              "type": "ynng",
+              "prompt": "Commercial sleep headbands currently on the market make claims that go beyond solid scientific proof.",
+              "answer": "YES",
+              "explanation": "Paragraph E notes that leading sleep scientists warn commercial headbands 'vastly outpace peer-reviewed evidence.' (প্যারাগ্রাফ E অনুযায়ী বাণিজ্যিক হেডব্যান্ডগুলোর দাবি বৈজ্ঞানিক প্রমাণের চেয়ে অনেক বাড়াবাড়ি।)"
+            }
+          ]
+        },
+        {
+          "id": "p3-mcq",
+          "rangeLabel": "Questions 32–36",
+          "instruction": "Choose the correct letter, A, B, C or D.",
+          "type": "mcq",
+          "questions": [
+            {
+              "number": 32,
+              "type": "mcq",
+              "prompt": "In the active systems consolidation model (Paragraph B), what is the primary limitation of the hippocampus?",
+              "options": [
+                "A. It cannot process information quickly during waking hours.",
+                "B. It has a restricted amount of storage capacity.",
+                "C. It shuts down completely during deep N3 sleep.",
+                "D. It is unable to communicate with the neocortex."
+              ],
+              "answer": "B. It has a restricted amount of storage capacity.",
+              "explanation": "Paragraph B describes the hippocampus as having 'fast learning capacity but limited storage space.' (প্যারাগ্রাফ B অনুযায়ী হিপোক্যাম্পাসের দ্রুত শেখার ক্ষমতা থাকলেও এর সংরক্ষণ ক্ষমতা সীমিত।)"
+            },
+            {
+              "number": 33,
+              "type": "mcq",
+              "prompt": "How does REM sleep help people process upsetting experiences, according to Paragraph C?",
+              "options": [
+                "A. By increasing noradrenaline levels to sharpen alertness",
+                "B. By erasing all factual details of the distressing event",
+                "C. By lowering stress chemicals while emotional brain regions remain active",
+                "D. By preventing the limbic system from forming new associations"
+              ],
+              "answer": "C. By lowering stress chemicals while emotional brain regions remain active",
+              "explanation": "Paragraph C explains that during REM, limbic emotional centres are active while noradrenaline drops sharply, helping 'strip painful emotional charge from distressing events.' (প্যারাগ্রাফ C অনুযায়ী আরইএম ঘুমে স্ট্রেস হরমোন নরঅ্যাড্রেনালিন কমে যায় এবং আবেগের কেন্দ্র সক্রিয় থাকায় মানসিক চাপ প্রশমিত হয়।)"
+            },
+            {
+              "number": 34,
+              "type": "mcq",
+              "prompt": "Why does the writer mention parking a bicycle three days ago in Paragraph D?",
+              "options": [
+                "A. To illustrate a trivial memory that is usefully cleared during sleep",
+                "B. To show how procedural motor skills are refined during REM sleep",
+                "C. To prove that spatial routes are never stored in the neocortex",
+                "D. To demonstrate the damaging effects of chronic sleep fragmentation"
+              ],
+              "answer": "A. To illustrate a trivial memory that is usefully cleared during sleep",
+              "explanation": "Paragraph D uses it as an example of 'Weak, incidental daytime traces' that fall below recall threshold during synaptic downscaling. (প্যারাগ্রাফ D-তে অপ্রয়োজনীয় স্মৃতি মুছে যাওয়ার উদাহরণ হিসেবে সাইকেল পার্ক করার কথা বলা হয়েছে।)"
+            },
+            {
+              "number": 35,
+              "type": "mcq",
+              "prompt": "What risk do sleep scientists associate with poorly calibrated consumer sleep devices?",
+              "options": [
+                "A. Permanent loss of declarative vocabulary learned in childhood",
+                "B. Disruption to the uninterrupted flow of natural sleep",
+                "C. Excessive production of sharp-wave ripples during waking hours",
+                "D. Accelerated decline of slow-wave amplitude in teenagers"
+              ],
+              "answer": "B. Disruption to the uninterrupted flow of natural sleep",
+              "explanation": "Paragraph E warns that commercial headbands 'risk disturbing natural sleep continuity if miscalibrated.' (প্যারাগ্রাফ E অনুযায়ী ভুলভাবে সেট করা যন্ত্র স্বাভাবিক ঘুমের ধারাবাহিকতা ব্যাহত করতে পারে।)"
+            },
+            {
+              "number": 36,
+              "type": "mcq",
+              "prompt": "What main conclusion does the writer draw in Paragraph F?",
+              "options": [
+                "A. New sleep medications will soon replace natural slow-wave cycles.",
+                "B. Total hours spent in bed is the only reliable measure of sleep quality.",
+                "C. Protecting consistent, unbroken sleep patterns is vital for long-term brain health.",
+                "D. Memory decline after midlife is entirely unrelated to changes in sleep waves."
+              ],
+              "answer": "C. Protecting consistent, unbroken sleep patterns is vital for long-term brain health.",
+              "explanation": "Paragraph F concludes that 'safeguarding regular, uninterrupted sleep architecture is among the most potent, accessible strategies for preserving cognitive resilience.' (প্যারাগ্রাফ F অনুযায়ী নিয়মিত ও নিরবচ্ছিন্ন ঘুম বজায় রাখা দীর্ঘমেয়াদি স্মৃতিশক্তি ও মস্তিষ্কের সুস্থতার জন্য অত্যন্ত জরুরি।)"
+            }
+          ]
+        },
+        {
+          "id": "p3-fill",
+          "rangeLabel": "Questions 37–40",
+          "instruction": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 37,
+              "type": "fill",
+              "prompt": "During deep sleep, high-frequency sharp-wave ___ replay daytime neural patterns at greatly accelerated speed.",
+              "answer": "ripples",
+              "explanation": "Paragraph B: 'high-frequency hippocampal sharp-wave ripples replay daytime firing sequences at up to twenty times their original speed.' (প্যারাগ্রাফ B-তে 'sharp-wave ripples' উল্লেখ আছে।)"
+            },
+            {
+              "number": 38,
+              "type": "fill",
+              "prompt": "Deep slow-wave sleep mainly strengthens ___ memories such as vocabulary and spatial layouts.",
+              "answer": "declarative",
+              "explanation": "Paragraph C: 'consistently link deep slow-wave sleep to the stabilisation of declarative memories—such as vocabulary lists, historical dates, and spatial routes.' (প্যারাগ্রাফ C-তে 'declarative' শব্দটি সরাসরি আছে।)"
+            },
+            {
+              "number": 39,
+              "type": "fill",
+              "prompt": "According to Tononi and Cirelli, waking learning pushes neural circuits close to metabolic ___.",
+              "answer": "saturation",
+              "explanation": "Paragraph D: 'waking learning relentlessly builds new synaptic connections until brain circuits approach metabolic saturation.' (প্যারাগ্রাফ D-তে 'metabolic saturation' উল্লেখ আছে।)"
+            },
+            {
+              "number": 40,
+              "type": "fill",
+              "prompt": "Closed-loop acoustic stimulation delivers timed pulses of pink ___ to boost deep sleep oscillations in older adults.",
+              "answer": "noise",
+              "explanation": "Paragraph E: 'closed-loop acoustic stimulation—soft pink-noise pulses timed precisely to the upward phase of slow oscillations.' (প্যারাগ্রাফ E-তে 'pink-noise' থেকে 'noise' শব্দটি এসেছে।)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

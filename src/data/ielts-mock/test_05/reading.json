@@ -1,0 +1,545 @@
+{
+  "testId": "test-5",
+  "title": "Academic Mock Test 05",
+  "durationMinutes": 60,
+  "passages": [
+    {
+      "part": 1,
+      "title": "Autonomous Cargo Ships and the Future of Maritime Trade",
+      "subtitle": "How sensor-guided, uncrewed vessels are reshaping global shipping lanes, port logistics, and maritime law.",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Roughly eighty percent of the world's traded goods travel across the oceans by ship, yet the fundamental layout of a commercial freighter has changed remarkably little over the past half-century. Today, however, naval architects and marine engineers are testing a radically different vessel: the Maritime Autonomous Surface Ship (MASS). Rather than relying on a bridge crew stationed aboard for weeks at a time, these vessels combine high-definition radar, infrared cameras, satellite positioning, and machine-learning algorithms to chart courses, monitor weather fronts, and avoid collisions. In 2022, Norway's Yara Birkeland—a compact, all-electric container ship—began commercial voyages between a fertiliser factory in Porsgrunn and the port of Brevik, replacing an estimated 40,000 diesel lorry journeys each year."
+        },
+        {
+          "label": "B",
+          "text": "Proponents argue that removing living quarters from cargo vessels yields far more than savings on crew wages. Without cabins, galleys, ventilation shafts, or lifeboats, engineers can lower a ship's wind resistance and increase its usable cargo capacity by up to fifteen percent. Eliminating human fatigue is another major incentive. According to maritime insurance reviews, more than seventy percent of collisions and groundings at sea involve some form of human error, often triggered by watchkeeping exhaustion during monotonous night passages. Automated navigation suites do not tire, and they can process data from dozens of surrounding vessels simultaneously, calculating safe passing distances in milliseconds."
+        },
+        {
+          "label": "C",
+          "text": "Even so, completely uncrewed ocean-going megaships remain a distant prospect. Deep-sea voyages expose machinery to relentless saltwater corrosion, violent storms, and mechanical wear that software alone cannot mend. On a conventional freighter, onboard technicians perform daily maintenance on fuel injectors, pumps, and cooling valves to keep engines running reliably. For an autonomous vessel to cross the Pacific without a mechanic aboard, its propulsion system must either rely on vastly simpler electric batteries—currently viable only for short coastal routes—or incorporate expensive redundancy, such as duplicate engines and self-diagnosing sensors that can isolate a fault before it cascades."
+        },
+        {
+          "label": "D",
+          "text": "Rather than full independence, most commercial operators are adopting a hybrid model known as remote supervision. Under this arrangement, a shore-based control centre staffed by licensed master mariners oversees a fleet of several semi-autonomous vessels at once. During routine open-water transit, onboard software handles steering and speed adjustments. Whenever a vessel enters congested coastal straits, encounters dense fog, or approaches a narrow harbour berth, a remote captain assumes direct control via high-bandwidth satellite links. Critics note that satellite latency—even a delay of two seconds—can complicate delicate docking manoeuvres, while cybersecurity specialists warn that spoofed GPS signals could divert a ship off course."
+        },
+        {
+          "label": "E",
+          "text": "Legal frameworks pose an equally stubborn hurdle. The International Maritime Organization (IMO) governs global shipping through treaties drafted decades ago, such as the 1972 Collision Regulations, which explicitly require every vessel to maintain a proper lookout by sight and hearing. Whether an array of optical sensors and microphones legally satisfies that requirement is still being debated. Liability in the event of an accident is similarly murky: if an autonomous freighter strikes a reef, responsibility might be divided among the shipowner, the software developer, the sensor manufacturer, and the remote operator on shore. The IMO is currently drafting a binding MASS Code, though full enforcement is not expected before 2032."
+        },
+        {
+          "label": "F",
+          "text": "Labour unions have also voiced concern about the fate of the world's 1.9 million seafarers, many of whom come from developing maritime nations such as the Philippines and India. Industry analysts, however, predict a gradual transformation rather than sudden mass unemployment. While traditional deckhand roles may shrink on short-sea routes, demand is rising for shore-based fleet supervisors, marine robotics technicians, and cybersecurity auditors. In the near term, autonomous shipping is likely to flourish first in predictable domestic corridors—ferrying timber, grain, or industrial containers along fixed coastal lanes—long before uncrewed giants routinely cross the open ocean."
+        }
+      ],
+      "groups": [
+        {
+          "id": "t5-r-p1-g1",
+          "rangeLabel": "Questions 1–6",
+          "instruction": "Do the following statements agree with the information given in Reading Passage 1? Choose TRUE, FALSE, or NOT GIVEN.",
+          "type": "tfng",
+          "questions": [
+            {
+              "number": 1,
+              "type": "tfng",
+              "prompt": "The basic physical design of commercial cargo ships has undergone dramatic changes over the last fifty years.",
+              "answer": "FALSE",
+              "acceptedAnswers": ["F"],
+              "explanation": "Paragraph A states that 'the fundamental layout of a commercial freighter has changed remarkably little over the past half-century' — যা প্রশ্নের বক্তব্যের বিপরীত।"
+            },
+            {
+              "number": 2,
+              "type": "tfng",
+              "prompt": "The Yara Birkeland was built in a Norwegian shipyard using recycled steel.",
+              "answer": "NOT GIVEN",
+              "acceptedAnswers": ["NG"],
+              "explanation": "Paragraph A mentions Norway's Yara Birkeland and its route, but says nothing about where it was built or whether recycled steel was used (তথ্যটি প্যাসেজে নেই)।"
+            },
+            {
+              "number": 3,
+              "type": "tfng",
+              "prompt": "Removing crew accommodation spaces can allow a cargo vessel to carry more freight.",
+              "answer": "TRUE",
+              "acceptedAnswers": ["T"],
+              "explanation": "Paragraph B confirms that without cabins, galleys, etc., engineers can 'increase its usable cargo capacity by up to fifteen percent'।"
+            },
+            {
+              "number": 4,
+              "type": "tfng",
+              "prompt": "Human error plays a role in the majority of maritime collisions and groundings.",
+              "answer": "TRUE",
+              "acceptedAnswers": ["T"],
+              "explanation": "Paragraph B notes that 'more than seventy percent of collisions and groundings at sea involve some form of human error'।"
+            },
+            {
+              "number": 5,
+              "type": "tfng",
+              "prompt": "Electric battery propulsion is already practical for autonomous ships crossing the Pacific Ocean.",
+              "answer": "FALSE",
+              "acceptedAnswers": ["F"],
+              "explanation": "Paragraph C explicitly states that electric batteries are 'currently viable only for short coastal routes', not for crossing the Pacific।"
+            },
+            {
+              "number": 6,
+              "type": "tfng",
+              "prompt": "The International Maritime Organization plans to enforce its binding MASS Code before 2030.",
+              "answer": "FALSE",
+              "acceptedAnswers": ["F"],
+              "explanation": "Paragraph E states that 'full enforcement is not expected before 2032', which contradicts 'before 2030'।"
+            }
+          ]
+        },
+        {
+          "id": "t5-r-p1-g2",
+          "rangeLabel": "Questions 7–13",
+          "instruction": "Complete the notes below. Choose ONE WORD ONLY from the passage for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 7,
+              "type": "fill",
+              "prompt": "In Norway, the electric ship Yara Birkeland transports cargo from a ___ factory to the port of Brevik.",
+              "answer": "fertiliser",
+              "acceptedAnswers": ["fertilizer"],
+              "explanation": "Paragraph A: 'between a fertiliser factory in Porsgrunn and the port of Brevik'।"
+            },
+            {
+              "number": 8,
+              "type": "fill",
+              "prompt": "Removing onboard living quarters reduces ___ resistance as well as freeing up space.",
+              "answer": "wind",
+              "acceptedAnswers": [],
+              "explanation": "Paragraph B: 'engineers can lower a ship's wind resistance and increase its usable cargo capacity'।"
+            },
+            {
+              "number": 9,
+              "type": "fill",
+              "prompt": "On long ocean voyages, saltwater ___ and mechanical wear make uncrewed operation difficult.",
+              "answer": "corrosion",
+              "acceptedAnswers": [],
+              "explanation": "Paragraph C: 'expose machinery to relentless saltwater corrosion, violent storms, and mechanical wear'।"
+            },
+            {
+              "number": 10,
+              "type": "fill",
+              "prompt": "To prevent failures on uncrewed long-haul ships, builders may install duplicate engines and other costly ___.",
+              "answer": "redundancy",
+              "acceptedAnswers": [],
+              "explanation": "Paragraph C: 'incorporate expensive redundancy, such as duplicate engines and self-diagnosing sensors'।"
+            },
+            {
+              "number": 11,
+              "type": "fill",
+              "prompt": "Under remote supervision, satellite ___ can make precise docking manoeuvres harder.",
+              "answer": "latency",
+              "acceptedAnswers": [],
+              "explanation": "Paragraph D: 'Critics note that satellite latency—even a delay of two seconds—can complicate delicate docking manoeuvres'।"
+            },
+            {
+              "number": 12,
+              "type": "fill",
+              "prompt": "The 1972 Collision Regulations specify that ships must keep a lookout using both sight and ___.",
+              "answer": "hearing",
+              "acceptedAnswers": [],
+              "explanation": "Paragraph E: 'explicitly require every vessel to maintain a proper lookout by sight and hearing'।"
+            },
+            {
+              "number": 13,
+              "type": "fill",
+              "prompt": "Autonomous vessels are expected to expand earliest in predictable coastal routes carrying grain, containers, or ___.",
+              "answer": "timber",
+              "acceptedAnswers": [],
+              "explanation": "Paragraph F: 'ferrying timber, grain, or industrial containers along fixed coastal lanes'।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "title": "LiDAR and the Lost Pre-Columbian Cities of the Amazon",
+      "subtitle": "Airborne laser mapping is overturning the long-held view that the Amazon basin was an untouched wilderness prior to European arrival.",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "For much of the twentieth century, archaeologists regarded the Amazon rainforest as a 'counterfeit paradise'—a lush ecosystem whose acidic, nutrient-poor soils could support only small, mobile bands of hunter-gatherers and shifting cultivators. Because dense canopy foliage conceals the forest floor and tropical humidity rapidly decays timber and thatch, monumental stone ruins comparable to those of the Maya or Inca were absent. Yet over the past decade, an airborne remote-sensing technique called LiDAR (Light Detection and Ranging) has shattered that consensus, revealing vast networks of earthen mounds, causeways, and planned urban centres hidden beneath the trees."
+        },
+        {
+          "label": "B",
+          "text": "LiDAR works by mounting a rapid-fire laser scanner to the underside of a light aircraft or helicopter. As the aircraft sweeps methodically back and forth over the canopy, the instrument emits hundreds of thousands of near-infrared pulses every second. While most pulses bounce off upper leaves and branches, a small fraction slips through microscopic gaps in the foliage, strikes the forest floor, and reflects back to the airborne sensor. By measuring the exact round-trip travel time of each returning pulse and combining it with satellite positioning data, computer algorithms digitally strip away the vegetation layer, producing a three-dimensional bare-earth topographic map accurate to within a few centimetres."
+        },
+        {
+          "label": "C",
+          "text": "One of the most striking discoveries emerged in 2022 from the Llanos de Mojos savannah-forest region of northern Bolivia. Using helicopter-borne LiDAR, an international team led by Heiko Prümers mapped settlements belonging to the Casarabe culture, which flourished between 500 and 1400 CE. Rather than isolated villages, the scans uncovered a four-tier hierarchy of settlements anchored by two major civic-ceremonial centres, Cotoca and Landívar, each spanning more than a hundred hectares. These hubs featured stepped earthen platforms, conical pyramids rising twenty-two metres high, U-shaped ritual enclosures, and straight radial causeways linking them to outlying agricultural towns."
+        },
+        {
+          "label": "D",
+          "text": "Even older urbanism came to light in 2024 in Ecuador's Upano Valley, nestled in the eastern foothills of the Andes. There, archaeologist Stéphen Rostain and colleagues documented a sprawling cluster of interconnected settlements constructed as early as 500 BCE—roughly contemporary with classical Athens. Covering more than 300 square kilometres, the Upano sites contained over six thousand rectangular earthen platforms arranged around central plazas, surrounded by drained agricultural fields and linked by sunken roads up to ten metres wide. Rostain described the landscape as 'garden urbanism', where residential compounds blended seamlessly with cultivated terraces rather than forming walled stone citadels."
+        },
+        {
+          "label": "E",
+          "text": "Crucially, these societies thrived not in spite of poor Amazonian soils, but because they actively engineered them over many generations. Excavations at numerous LiDAR-mapped sites have revealed deep pockets of terra preta—dark, extraordinarily fertile soil created over centuries by mixing charcoal, bone, pottery shards, and organic compost into native clay. Unlike ordinary rainforest soils that lose nutrients rapidly under heavy tropical rainfall, terra preta retains carbon, phosphorus, and essential minerals for millennia. Alongside carefully managed orchards of Brazil nuts, palms, and cacao, these engineered soils sustained dense, settled populations that some researchers now estimate reached eight to ten million across the basin before 1492."
+        },
+        {
+          "label": "F",
+          "text": "The implications extend well beyond archaeology. Recognising that Indigenous peoples shaped and enriched large swathes of the Amazon for millennia undermines the colonial myth of an empty, pristine wilderness awaiting exploitation. At the same time, ecologists point out that ancient forest management fostered high biodiversity rather than destroying it—offering lessons for modern agroforestry. Still, researchers caution that LiDAR is no substitute for fieldwork: laser scans can locate an earthen ridge in minutes, but only patient excavation, radiocarbon dating, and collaboration with descendant Indigenous communities can reveal who lived there and how their cities ultimately declined."
+        }
+      ],
+      "groups": [
+        {
+          "id": "t5-r-p2-g1",
+          "rangeLabel": "Questions 14–18",
+          "instruction": "Reading Passage 2 has six paragraphs, A–F. Which paragraph contains the following information? Choose the correct letter, A–F.",
+          "type": "match",
+          "sharedOptions": ["A", "B", "C", "D", "E", "F"],
+          "questions": [
+            {
+              "number": 14,
+              "type": "match",
+              "prompt": "A technical explanation of how airborne lasers generate a map of the ground beneath dense forest.",
+              "answer": "B",
+              "acceptedAnswers": [],
+              "explanation": "Paragraph B explains how LiDAR emits near-infrared pulses from an aircraft and strips away vegetation digitally to make a bare-earth map।"
+            },
+            {
+              "number": 15,
+              "type": "match",
+              "prompt": "A warning that remote sensing must still be combined with physical digging and local partnerships.",
+              "answer": "F",
+              "acceptedAnswers": [],
+              "explanation": "Paragraph F cautions that 'LiDAR is no substitute for fieldwork' and calls for excavation, radiocarbon dating, and collaboration with Indigenous communities।"
+            },
+            {
+              "number": 16,
+              "type": "match",
+              "prompt": "Evidence of a deliberately manufactured soil type that remains fertile for thousands of years.",
+              "answer": "E",
+              "acceptedAnswers": [],
+              "explanation": "Paragraph E describes terra preta, created from charcoal, bone, pottery shards, and compost, which retains carbon and minerals for millennia।"
+            },
+            {
+              "number": 17,
+              "type": "match",
+              "prompt": "Reasons why earlier researchers doubted that large civilisations had existed in the Amazon.",
+              "answer": "A",
+              "acceptedAnswers": [],
+              "explanation": "Paragraph A cites acidic, nutrient-poor soils, dense canopy, rapid decay of timber/thatch, and the lack of stone ruins।"
+            },
+            {
+              "number": 18,
+              "type": "match",
+              "prompt": "A description of a Bolivian settlement network that included twenty-two-metre pyramids.",
+              "answer": "C",
+              "acceptedAnswers": [],
+              "explanation": "Paragraph C details the Casarabe culture in northern Bolivia, including conical pyramids rising twenty-two metres high।"
+            }
+          ]
+        },
+        {
+          "id": "t5-r-p2-g2",
+          "rangeLabel": "Questions 19–22",
+          "instruction": "Choose the correct letter, A, B, C, or D.",
+          "type": "mcq",
+          "questions": [
+            {
+              "number": 19,
+              "type": "mcq",
+              "prompt": "According to Paragraph B, what allows LiDAR to map the forest floor despite thick canopy cover?",
+              "options": [
+                "A. The aircraft flies beneath the treetops at very low altitude.",
+                "B. A small percentage of laser pulses pass through tiny openings in the leaves.",
+                "C. Infrared heat from buried ruins melts away moisture in the canopy.",
+                "D. Ground teams clear narrow strips of vegetation before each flight."
+              ],
+              "answer": "B",
+              "acceptedAnswers": [],
+              "explanation": "Paragraph B states that 'a small fraction slips through microscopic gaps in the foliage, strikes the ground, and reflects back to the sensor'।"
+            },
+            {
+              "number": 20,
+              "type": "mcq",
+              "prompt": "Why does the writer mention classical Athens in Paragraph D?",
+              "options": [
+                "A. To suggest that Mediterranean traders reached the Andes by 500 BCE",
+                "B. To contrast Greek stone architecture with Ecuadorian timber temples",
+                "C. To help readers appreciate the age of the Upano Valley settlements",
+                "D. To argue that the Upano population was larger than that of ancient Greece"
+              ],
+              "answer": "C",
+              "acceptedAnswers": [],
+              "explanation": "Paragraph D mentions 'constructed as early as 500 BCE—roughly contemporary with classical Athens' purely as a chronological benchmark (সময়কাল বোঝাতে)।"
+            },
+            {
+              "number": 21,
+              "type": "mcq",
+              "prompt": "What does Stéphen Rostain mean by calling the Upano Valley sites 'garden urbanism'?",
+              "options": [
+                "A. Residents lived inside fortified stone walls that enclosed small parks.",
+                "B. Housing areas were closely integrated with farmed land rather than walled cities.",
+                "C. The settlements were abandoned whenever local orchards stopped producing fruit.",
+                "D. Only ornamental flowers were grown around the central plazas."
+              ],
+              "answer": "B",
+              "acceptedAnswers": [],
+              "explanation": "Paragraph D explains: 'where residential compounds blended seamlessly with cultivated terraces rather than forming walled stone citadels'।"
+            },
+            {
+              "number": 22,
+              "type": "mcq",
+              "prompt": "What point do ecologists make in Paragraph F about ancient Indigenous land management?",
+              "options": [
+                "A. It caused permanent deforestation across the western Amazon.",
+                "B. It relied exclusively on annual burning of native clay.",
+                "C. It enhanced biodiversity and holds insights for sustainable farming today.",
+                "D. It cannot be replicated because modern rainfall patterns have shifted."
+              ],
+              "answer": "C",
+              "acceptedAnswers": [],
+              "explanation": "Paragraph F notes that 'ancient forest management fostered high biodiversity rather than destroying it—offering lessons for modern agroforestry'।"
+            }
+          ]
+        },
+        {
+          "id": "t5-r-p2-g3",
+          "rangeLabel": "Questions 23–26",
+          "instruction": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 23,
+              "type": "fill",
+              "prompt": "In northern Bolivia, the Casarabe centres of Cotoca and Landívar were connected to smaller farming towns by straight ___.",
+              "answer": "causeways",
+              "acceptedAnswers": [],
+              "explanation": "Paragraph C: 'straight radial causeways linking them to outlying agricultural towns'।"
+            },
+            {
+              "number": 24,
+              "type": "fill",
+              "prompt": "In Ecuador's Upano Valley, more than six thousand earthen platforms were grouped around central ___.",
+              "answer": "plazas",
+              "acceptedAnswers": [],
+              "explanation": "Paragraph D: 'over six thousand rectangular earthen platforms arranged around central plazas'।"
+            },
+            {
+              "number": 25,
+              "type": "fill",
+              "prompt": "Ancient inhabitants improved native clay by adding bone, pottery fragments, organic compost, and ___.",
+              "answer": "charcoal",
+              "acceptedAnswers": [],
+              "explanation": "Paragraph E: 'mixing charcoal, bone, pottery shards, and organic compost into native clay'।"
+            },
+            {
+              "number": 26,
+              "type": "fill",
+              "prompt": "To determine when sites were occupied and why they declined, archaeologists still depend on excavation and radiocarbon ___.",
+              "answer": "dating",
+              "acceptedAnswers": [],
+              "explanation": "Paragraph F: 'only patient excavation, radiocarbon dating, and collaboration with descendant Indigenous communities'।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "title": "The Economics of Attention in the Digital Age",
+      "subtitle": "When information becomes infinitely abundant, human focus becomes the scarcest—and most fiercely contested—resource in the global economy.",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "In 1971, long before smartphones or social media existed, the Nobel Prize-winning economist and cognitive scientist Herbert Simon offered a remarkably prescient observation: 'a wealth of information creates a poverty of attention.' Simon recognised that human cognitive bandwidth is biologically bounded. While printing presses, radio, and later the internet could multiply the volume of available messages almost without limit, the hours in a person's day and the capacity of working memory remain stubbornly fixed. In an era of information scarcity, economic value lay in producing and distributing content; in an era of information abundance, value shifts decisively to capturing and directing human attention."
+        },
+        {
+          "label": "B",
+          "text": "Modern digital platforms have turned Simon's insight into one of the most lucrative business models in economic history. Because search engines, video portals, and social networks typically charge users no direct monetary fee, they monetise the time and behavioural data users expend on screen. Advertisers bid in automated, real-time auctions for split-second access to finely targeted demographic segments, rewarding platforms that maximise 'time on site' and daily engagement metrics. Consequently, recommendation algorithms are rarely optimised for user satisfaction, factual balance, or long-term well-being; instead, they are trained relentlessly to minimise the probability that a user will close the app."
+        },
+        {
+          "label": "C",
+          "text": "Psychologists who study human-computer interaction compare these interfaces to variable-ratio reward schedules first documented in behavioural laboratories. Infinite scrolling eliminates natural stopping cues—such as the end of a newspaper page or the credits of a television programme—while pull-to-refresh gestures mimic the suspense of a slot machine. Notifications exploit an evolved vigilance for social approval or urgent threats, interrupting deep concentration even when a phone simply buzzes face-down on a desk. Research by Gloria Mark at the University of California, Irvine, found that knowledge workers switch tasks on their screens roughly every forty-seven seconds on average, and that returning to a complex problem after an interruption imposes a measurable cognitive 'switching cost'."
+        },
+        {
+          "label": "D",
+          "text": "The macro-level consequences of fragmented attention extend far beyond individual workplace productivity. Political scientists have observed across multiple democracies that outrage, moral indignation, and sensational novelty generate far higher click-through rates than nuanced policy analysis. When ranking algorithms prioritise engagement above accuracy, polarising headlines travel faster and wider than sober corrections, steadily eroding shared civic trust. Similarly, cultural critics warn that shortened attention spans reshape artistic production itself: contemporary pop songs increasingly place their chorus within the first fifteen seconds to prevent listeners from skipping on streaming services, while documentary films and investigative journalism face relentless commercial pressure to compress complex narratives into bite-sized clips."
+        },
+        {
+          "label": "E",
+          "text": "Not every scholar, however, accepts this bleak narrative uncritically. Media historians point out that every major communication technology—from inexpensive novels in the eighteenth century to telegraphy and television—triggered moral panics about ruined concentration and shallow thinking. Some cognitive researchers argue that younger generations are not losing the capacity to focus, but rather developing a different mode of 'hyper-attention' suited to rapidly scanning parallel information streams. Moreover, digital abundance has democratised access to lectures, scientific archives, and niche communities that were once restricted to elite institutions, generating genuine intellectual gains alongside its distractions."
+        },
+        {
+          "label": "F",
+          "text": "Addressing the pathologies of the attention economy therefore requires far more than telling individuals to exercise willpower—a strategy that mistakenly treats a structural market incentive as a personal failing. Policy scholars propose a combination of regulatory and commercial approaches: requiring platforms to disclose how ranking algorithms weigh engagement against societal harm, restricting targeted advertising to minors, and supporting subscription-funded or public-interest media whose revenue does not depend on maximising screen time. Equally promising are humane design standards that deliberately restore friction—chronological feeds, default notification quiet hours, and clear end-of-content markers. Ultimately, just as industrial societies had to invent environmental regulations to protect shared air and water, digital societies may need durable cognitive safeguards to protect the commons of human focus."
+        }
+      ],
+      "groups": [
+        {
+          "id": "t5-r-p3-g1",
+          "rangeLabel": "Questions 27–31",
+          "instruction": "Do the following statements agree with the views of the writer in Reading Passage 3? Choose YES, NO, or NOT GIVEN.",
+          "type": "ynng",
+          "questions": [
+            {
+              "number": 27,
+              "type": "ynng",
+              "prompt": "Herbert Simon accurately anticipated a central challenge of the modern digital era decades before smartphones appeared.",
+              "answer": "YES",
+              "acceptedAnswers": ["Y"],
+              "explanation": "Paragraph A calls Simon's 1971 observation 'remarkably prescient' long before smartphones or social media existed।"
+            },
+            {
+              "number": 28,
+              "type": "ynng",
+              "prompt": "Most free digital platforms design their recommendation systems primarily to improve users' long-term happiness.",
+              "answer": "NO",
+              "acceptedAnswers": ["N"],
+              "explanation": "Paragraph B states that algorithms are 'rarely optimised for user satisfaction or long-term well-being; instead, they are trained to minimise the probability that a user will close the app'।"
+            },
+            {
+              "number": 29,
+              "type": "ynng",
+              "prompt": "Gloria Mark's research proved that remote workers experience fewer screen interruptions than office-based staff.",
+              "answer": "NOT GIVEN",
+              "acceptedAnswers": ["NG"],
+              "explanation": "Paragraph C cites Gloria Mark's finding on knowledge workers switching tasks every 47 seconds, কিন্তু রিমোট বনাম অফিস কর্মীদের কোনো তুলনা প্যাসেজে নেই।"
+            },
+            {
+              "number": 30,
+              "type": "ynng",
+              "prompt": "Relying solely on personal self-control is an insufficient response to the problems created by the attention economy.",
+              "answer": "YES",
+              "acceptedAnswers": ["Y"],
+              "explanation": "Paragraph F explicitly says addressing these issues 'requires more than telling individuals to exercise willpower—a strategy that treats a structural market incentive as a personal failing'।"
+            },
+            {
+              "number": 31,
+              "type": "ynng",
+              "prompt": "Public-interest media organisations are already more profitable than advertising-funded social networks.",
+              "answer": "NO",
+              "acceptedAnswers": ["N"],
+              "explanation": "Paragraph B calls ad-driven platforms 'one of the most lucrative business models in history', whereas Paragraph F notes public-interest media needs support — profitability বেশি এমন দাবি মিথ্যা/বিপরীত।"
+            }
+          ]
+        },
+        {
+          "id": "t5-r-p3-g2",
+          "rangeLabel": "Questions 32–36",
+          "instruction": "Choose the correct letter, A, B, C, or D.",
+          "type": "mcq",
+          "questions": [
+            {
+              "number": 32,
+              "type": "mcq",
+              "prompt": "According to Paragraph C, what is the main psychological effect of infinite scrolling?",
+              "options": [
+                "A. It removes natural signals that tell a user to pause or stop.",
+                "B. It trains users to read long-form journalism more thoroughly.",
+                "C. It reduces the number of notifications a device sends per hour.",
+                "D. It makes users less sensitive to social approval from peers."
+              ],
+              "answer": "A",
+              "acceptedAnswers": [],
+              "explanation": "Paragraph C states that 'Infinite scrolling eliminates natural stopping cues—such as the end of a newspaper page or the credits of a television programme'।"
+            },
+            {
+              "number": 33,
+              "type": "mcq",
+              "prompt": "Why does the writer refer to modern pop songs in Paragraph D?",
+              "options": [
+                "A. To argue that streaming platforms pay musicians unfairly",
+                "B. To illustrate how shortened attention spans are altering creative formats",
+                "C. To show that young audiences prefer music to political news",
+                "D. To explain how audio algorithms detect copyright violations"
+              ],
+              "answer": "B",
+              "acceptedAnswers": [],
+              "explanation": "Paragraph D uses pop songs placing their chorus in the first 15 seconds as an example of how 'shortened attention spans reshape artistic production itself'।"
+            },
+            {
+              "number": 34,
+              "type": "mcq",
+              "prompt": "What counter-argument do media historians raise in Paragraph E?",
+              "options": [
+                "A. Print novels were actually more addictive than modern smartphones.",
+                "B. Earlier communication inventions also provoked fears about declining focus.",
+                "C. Television had no measurable effect on household reading habits.",
+                "D. Digital platforms have largely eliminated niche online communities."
+              ],
+              "answer": "B",
+              "acceptedAnswers": [],
+              "explanation": "Paragraph E notes that 'every major communication technology—from inexpensive novels in the eighteenth century to telegraphy and television—triggered moral panics about ruined concentration'।"
+            },
+            {
+              "number": 35,
+              "type": "mcq",
+              "prompt": "Which of the following is mentioned in Paragraph F as a way to 'restore friction' in digital design?",
+              "options": [
+                "A. Banning smartphones inside university lecture halls",
+                "B. Charging users a small fee for every search query",
+                "C. Returning to chronological feeds and clear end-of-content markers",
+                "D. Replacing human editors with fully automated newsrooms"
+              ],
+              "answer": "C",
+              "acceptedAnswers": [],
+              "explanation": "Paragraph F lists 'chronological feeds, default notification quiet hours, and clear end-of-content markers' as design standards that restore friction।"
+            },
+            {
+              "number": 36,
+              "type": "mcq",
+              "prompt": "In the final sentence of the passage, the writer compares protecting human focus to:",
+              "options": [
+                "A. Building national railway networks",
+                "B. Regulating environmental pollution to safeguard shared resources",
+                "C. Teaching traditional literacy in primary schools",
+                "D. Standardising international maritime treaties"
+              ],
+              "answer": "B",
+              "acceptedAnswers": [],
+              "explanation": "Paragraph F compares cognitive safeguards to 'environmental regulations to protect shared air and water'।"
+            }
+          ]
+        },
+        {
+          "id": "t5-r-p3-g3",
+          "rangeLabel": "Questions 37–40",
+          "instruction": "Complete each sentence with the correct word. Choose ONE WORD ONLY from the passage for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 37,
+              "type": "fill",
+              "prompt": "Because free platforms do not charge money, they make revenue from users' time and behavioural ___.",
+              "answer": "data",
+              "acceptedAnswers": [],
+              "explanation": "Paragraph B: 'they monetise the time and behavioural data users expend on screen'।"
+            },
+            {
+              "number": 38,
+              "type": "fill",
+              "prompt": "Returning to a demanding task after a digital interruption creates a cognitive switching ___.",
+              "answer": "cost",
+              "acceptedAnswers": [],
+              "explanation": "Paragraph C: 'returning to a complex problem after an interruption imposes a measurable cognitive \"switching cost\"'।"
+            },
+            {
+              "number": 39,
+              "type": "fill",
+              "prompt": "When algorithms reward engagement over accuracy, polarising stories spread rapidly and weaken civic ___.",
+              "answer": "trust",
+              "acceptedAnswers": [],
+              "explanation": "Paragraph D: 'polarising headlines travel faster and wider than corrections, eroding shared civic trust'।"
+            },
+            {
+              "number": 40,
+              "type": "fill",
+              "prompt": "Some policy experts recommend banning or limiting targeted advertising aimed at ___.",
+              "answer": "minors",
+              "acceptedAnswers": [],
+              "explanation": "Paragraph F: 'restricting targeted advertising to minors'।"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

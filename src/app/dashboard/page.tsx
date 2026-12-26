@@ -1034,6 +1034,32 @@ export default function DashboardPage() {
             </Link>
           </div>
 
+          {/* IELTS Computer-Delivered Mock Test Center Card */}
+          <Link
+            href="/ielts-mock"
+            className="group mt-4 flex flex-col justify-between gap-3.5 rounded-2xl border border-cyan-300/35 bg-gradient-to-r from-cyan-400/14 via-slate-900/90 to-emerald-400/14 p-4 shadow-xl shadow-black/25 transition hover:border-cyan-200/70 sm:mt-5 sm:flex-row sm:items-center sm:p-5"
+          >
+            <div className="min-w-0">
+              <div className="flex flex-wrap items-center gap-2">
+                <span className="rounded-full border border-emerald-300/45 bg-emerald-400/20 px-2.5 py-0.5 text-[10.5px] font-extrabold uppercase tracking-wider text-emerald-200">
+                  NEW · COMPUTER-DELIVERED
+                </span>
+                <span className="text-[11px] font-bold text-cyan-200">
+                  🎧 Listening &amp; 📖 Reading · Band Score
+                </span>
+              </div>
+              <h2 className="mt-1.5 text-lg font-extrabold text-white sm:text-xl">
+                🎓 IELTS Mock Test Center (5 Full Academic Tests)
+              </h2>
+              <p className="mt-0.5 text-xs font-medium text-slate-300 sm:text-sm">
+                Test 01 ফ্রি ডেমো · প্রিমিয়াম ইউজারদের জন্য লাইফটাইম ফ্রি কম্পিউটার-বেসড মক টেস্ট।
+              </p>
+            </div>
+            <div className="shrink-0 rounded-xl bg-gradient-to-r from-cyan-300 to-emerald-300 px-4 py-2.5 text-center text-xs font-extrabold text-[#0f0f1a] shadow-md transition group-hover:brightness-110 sm:px-5 sm:text-sm">
+              মক টেস্ট দিন →
+            </div>
+          </Link>
+
           <div className="mt-8 border-t border-white/10 pt-8">
             <div className="mb-4 flex items-center justify-between">
               <h3 className="text-lg font-semibold text-slate-100">📚 Resources</h3>

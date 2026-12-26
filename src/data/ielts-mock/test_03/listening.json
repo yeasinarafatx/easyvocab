@@ -1,0 +1,690 @@
+{
+  "testId": "test-3",
+  "title": "Academic Mock Test 03",
+  "durationMinutes": 32,
+  "parts": [
+    {
+      "part": 1,
+      "title": "Oakwood Apartment Rental Inquiry",
+      "context": "You will hear a prospective tenant phoning a letting agent about a one-bedroom flat in the Oakwood area.",
+      "audioFile": "audio/ielts/test_03/part_1.mp3",
+      "transcript": [
+        {
+          "speaker": "Agent",
+          "voice": "gb-male",
+          "text": "Good morning, Maple Leaf Lettings, Daniel speaking. How can I help?"
+        },
+        {
+          "speaker": "Tenant",
+          "voice": "gb-female",
+          "text": "Hi Daniel. I'm calling about the one-bedroom flat in Oakwood. Is it still available?"
+        },
+        {
+          "speaker": "Agent",
+          "voice": "gb-male",
+          "text": "Yes, Flat 4B at 28 Alderney Road—that's A-L-D-E-R-N-E-Y Road, postcode OW4 7LP."
+        },
+        {
+          "speaker": "Tenant",
+          "voice": "gb-female",
+          "text": "Thanks. Could you confirm the monthly rent? I saw two different figures online."
+        },
+        {
+          "speaker": "Agent",
+          "voice": "gb-male",
+          "text": "It was 1,250 pounds last month, but the landlord reduced it to 1,180 pounds per month. The refundable security deposit is 1,350 pounds."
+        },
+        {
+          "speaker": "Tenant",
+          "voice": "gb-female",
+          "text": "Great. Are any utility bills included in the rent?"
+        },
+        {
+          "speaker": "Agent",
+          "voice": "gb-male",
+          "text": "Electricity and council tax are separate, though water is included. Broadband is connected too, and there's a shared courtyard garden."
+        },
+        {
+          "speaker": "Tenant",
+          "voice": "gb-female",
+          "text": "Lovely. Is it furnished, and is there any parking?"
+        },
+        {
+          "speaker": "Agent",
+          "voice": "gb-male",
+          "text": "It's part-furnished with appliances, a sofa, and a bed frame. There's a dedicated bicycle shed, though no private car parking."
+        },
+        {
+          "speaker": "Tenant",
+          "voice": "gb-female",
+          "text": "I cycle anyway. What's the earliest move-in date and minimum lease?"
+        },
+        {
+          "speaker": "Agent",
+          "voice": "gb-male",
+          "text": "The current tenant leaves on the tenth, so you can move in from the fourteenth of September. The minimum lease is twelve months, and pets aren't permitted."
+        },
+        {
+          "speaker": "Tenant",
+          "voice": "gb-female",
+          "text": "No problem. Could I view it Tuesday afternoon?"
+        },
+        {
+          "speaker": "Agent",
+          "voice": "gb-male",
+          "text": "Tuesday is full, I'm afraid. How about Thursday at 4:30 p.m.? Bring photo ID and a recent employer reference if you want to reserve it."
+        },
+        {
+          "speaker": "Tenant",
+          "voice": "gb-female",
+          "text": "Thursday at 4:30 is perfect. I'm Clara Bennett—see you then."
+        }
+      ],
+      "groups": [
+        {
+          "id": "t3-l1-g1",
+          "rangeLabel": "Questions 1–10",
+          "instruction": "Complete the rental inquiry notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 1,
+              "type": "fill",
+              "prompt": "Property address: Flat 4B, 28 ___ Road, Oakwood",
+              "answer": "Alderney",
+              "explanation": "The agent spells out the street name: 'A-L-D-E-R-N-E-Y Road'. এজেন্ট রাস্তার বানান বলেছেন Alderney Road।"
+            },
+            {
+              "number": 2,
+              "type": "fill",
+              "prompt": "Postcode: ___",
+              "answer": "OW4 7LP",
+              "acceptedAnswers": ["OW47LP"],
+              "explanation": "The agent gives the postcode as 'OW4 7LP'. এজেন্ট পোস্টকোড বলেছেন OW4 7LP।"
+            },
+            {
+              "number": 3,
+              "type": "fill",
+              "prompt": "Current monthly rent: £___",
+              "answer": "1180",
+              "acceptedAnswers": ["1,180", "£1180", "£1,180"],
+              "explanation": "The rent was £1,250 last month, but the landlord reduced it to £1,180. ভাড়া কমিয়ে £1,180 করা হয়েছে।"
+            },
+            {
+              "number": 4,
+              "type": "fill",
+              "prompt": "Refundable security deposit: £___",
+              "answer": "1350",
+              "acceptedAnswers": ["1,350", "£1350", "£1,350"],
+              "explanation": "The agent states 'The refundable security deposit is 1,350 pounds'. সিকিউরিটি ডিপোজিট £1,350।"
+            },
+            {
+              "number": 5,
+              "type": "fill",
+              "prompt": "Utility included in monthly rent: ___",
+              "answer": "water",
+              "explanation": "Electricity and council tax are separate, 'though water is included in the monthly rent'. মাসিক ভাড়ায় পানির বিল (water) অন্তর্ভুক্ত।"
+            },
+            {
+              "number": 6,
+              "type": "fill",
+              "prompt": "Storage available for tenants: dedicated ___ shed",
+              "answer": "bicycle",
+              "explanation": "The agent mentions 'a dedicated bicycle shed, though there is no private car parking space'. বাইসাইকেল রাখার শেড আছে।"
+            },
+            {
+              "number": 7,
+              "type": "fill",
+              "prompt": "Earliest move-in date: ___ September",
+              "answer": "14",
+              "acceptedAnswers": ["14th", "fourteenth"],
+              "explanation": "The current tenant leaves on the 10th, and move-in is available 'from the fourteenth of September'. ১৪ সেপ্টেম্বর থেকে ওঠা যাবে।"
+            },
+            {
+              "number": 8,
+              "type": "fill",
+              "prompt": "Minimum lease duration: ___ months",
+              "answer": "12",
+              "acceptedAnswers": ["twelve"],
+              "explanation": "The landlord asks for 'a minimum twelve-month lease'. ন্যূনতম চুক্তি ১২ মাসের।"
+            },
+            {
+              "number": 9,
+              "type": "fill",
+              "prompt": "Viewing appointment day: ___ at 4:30 p.m.",
+              "answer": "Thursday",
+              "explanation": "Tuesday is fully booked, so they agree on 'Thursday at 4:30 p.m.'. মঙ্গলবার খালি না থাকায় বৃহস্পতিবার ঠিক হয়।"
+            },
+            {
+              "number": 10,
+              "type": "fill",
+              "prompt": "Documents to bring: photo ID and an employer ___",
+              "answer": "reference",
+              "explanation": "The agent asks her to bring 'a photo ID and a recent employer reference'. ফটো আইডি ও এমপ্লয়ার রেফারেন্স আনতে বলা হয়েছে।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "title": "City History Museum Audio Guide",
+      "context": "You will hear an audio guide welcoming visitors to the newly renovated City History Museum.",
+      "audioFile": "audio/ielts/test_03/part_2.mp3",
+      "transcript": [
+        {
+          "speaker": "Guide",
+          "voice": "gb-female",
+          "text": "Welcome to the City History Museum audio guide. Here are a few practical tips before you explore our galleries."
+        },
+        {
+          "speaker": "Guide",
+          "voice": "gb-female",
+          "text": "Our roof renovation is complete, though the East Wing café remains closed for kitchen upgrades until Friday. Drinks and sandwiches are served at the temporary kiosk in the central courtyard instead."
+        },
+        {
+          "speaker": "Guide",
+          "voice": "gb-female",
+          "text": "Please store large rucksacks or umbrellas in the free lockers on the lower ground floor. Non-flash photography is welcome throughout the permanent galleries, except inside the Textile Vault where light-sensitive fabrics are displayed."
+        },
+        {
+          "speaker": "Guide",
+          "voice": "gb-female",
+          "text": "Every hour on the half-hour, volunteer curators lead a twenty-minute spotlight talk starting at the brass compass in the foyer floor. No booking is needed—simply gather there when the chime sounds."
+        },
+        {
+          "speaker": "Guide",
+          "voice": "gb-female",
+          "text": "Families can collect a free Detective Trail booklet at the information desk; solving all six clues earns a souvenir postcard at the exit shop."
+        },
+        {
+          "speaker": "Guide",
+          "voice": "gb-female",
+          "text": "Upstairs, five signature galleries await. Begin in the Roman Port Gallery, where an interactive floor projection shows ancient cargo ships docking along the riverfront."
+        },
+        {
+          "speaker": "Guide",
+          "voice": "gb-female",
+          "text": "Next is the Medieval Guild Hall, displaying original carved oak benches and rare silver weights donated by local merchant families."
+        },
+        {
+          "speaker": "Guide",
+          "voice": "gb-female",
+          "text": "Beyond it, the Victorian Foundry Room features a miniature steam engine running live demonstrations at eleven and two o'clock daily."
+        },
+        {
+          "speaker": "Guide",
+          "voice": "gb-female",
+          "text": "Across the landing, the Wartime Listening Booths let visitors sit in 1940s armchairs and hear oral-history recordings from citizens who lived through the harbour blitz."
+        },
+        {
+          "speaker": "Guide",
+          "voice": "gb-female",
+          "text": "Finally, the Modern Architecture Atrium showcases post-war urban plans with tactile scale models designed for visitors with visual impairments. Enjoy your visit!"
+        }
+      ],
+      "groups": [
+        {
+          "id": "t3-l2-g1",
+          "rangeLabel": "Questions 11–15",
+          "instruction": "Choose the correct letter, A, B, or C.",
+          "type": "mcq",
+          "questions": [
+            {
+              "number": 11,
+              "type": "mcq",
+              "prompt": "Where can visitors currently buy refreshments at the museum?",
+              "options": [
+                "A. The East Wing café",
+                "B. A temporary kiosk in the courtyard",
+                "C. The lower ground floor lounge"
+              ],
+              "answer": "B",
+              "explanation": "The East Wing café is closed for kitchen upgrades, so drinks and sandwiches are served 'at the temporary kiosk in the central courtyard'. ইস্ট উইং ক্যাফে বন্ধ থাকায় কোর্টইয়ার্ডের অস্থায়ী কিয়স্কে খাবার পাওয়া যাচ্ছে।"
+            },
+            {
+              "number": 12,
+              "type": "mcq",
+              "prompt": "What is the museum's rule regarding photography?",
+              "options": [
+                "A. Cameras are banned in all permanent galleries.",
+                "B. Flash photography is allowed only in the main foyer.",
+                "C. Non-flash photos are permitted everywhere except the Textile Vault."
+              ],
+              "answer": "C",
+              "explanation": "The guide states 'Photography without flash is warmly encouraged throughout the permanent galleries, except inside the Textile Vault'. টেক্সটাইল ভল্ট ছাড়া সর্বত্র ফ্ল্যাশ ছাড়া ছবি তোলা যাবে।"
+            },
+            {
+              "number": 13,
+              "type": "mcq",
+              "prompt": "How should visitors join one of the curator spotlight talks?",
+              "options": [
+                "A. Reserve a timed ticket at the information desk.",
+                "B. Wait by the brass compass in the foyer when the chime sounds.",
+                "C. Register online twenty minutes before the hour."
+              ],
+              "answer": "B",
+              "explanation": "There is no need to book; visitors 'simply gather by the compass when you hear the chime'. বুকিং ছাড়াই ঘণ্টা বাজলে ফয়ারের পিতলের কম্পাসের পাশে দাঁড়াতে হবে।"
+            },
+            {
+              "number": 14,
+              "type": "mcq",
+              "prompt": "Where should visitors store large bags or umbrellas?",
+              "options": [
+                "A. Free lockers on the lower ground floor",
+                "B. The paid cloakroom beside the exit shop",
+                "C. Storage racks behind the information desk"
+              ],
+              "answer": "A",
+              "explanation": "Visitors are asked to leave large items 'in the free self-service lockers on the lower ground floor'. লোয়ার গ্রাউন্ড ফ্লোরের ফ্রি লকারে ব্যাগ রাখতে হবে।"
+            },
+            {
+              "number": 15,
+              "type": "mcq",
+              "prompt": "What reward do children receive for finishing the Detective Trail?",
+              "options": [
+                "A. A free audio guide",
+                "B. A souvenir postcard",
+                "C. A miniature brass compass"
+              ],
+              "answer": "B",
+              "explanation": "Completing the six clues 'earns a souvenir postcard at the exit shop'. ছয়টি ক্লু সমাধান করলে একটি স্যুভেনির পোস্টকার্ড পাওয়া যায়।"
+            }
+          ]
+        },
+        {
+          "id": "t3-l2-g2",
+          "rangeLabel": "Questions 16–20",
+          "instruction": "What special feature is highlighted in each of the following galleries? Choose FIVE answers from the box and write the correct letter, A–G, next to Questions 16–20.",
+          "type": "match",
+          "sharedOptions": [
+            "A. Live machinery demonstrations at scheduled times",
+            "B. Recorded personal accounts from local residents",
+            "C. Touch-friendly architectural models for blind visitors",
+            "D. An interactive floor display showing ancient ships",
+            "E. Recently donated silver weights and carved benches",
+            "F. Original hand-painted railway timetables",
+            "G. A rooftop viewing terrace overlooking the harbour"
+          ],
+          "questions": [
+            {
+              "number": 16,
+              "type": "match",
+              "prompt": "Roman Port Gallery",
+              "options": ["A", "B", "C", "D", "E", "F", "G"],
+              "answer": "D",
+              "explanation": "It features 'an interactive floor projection' showing ancient cargo ships docking. এখানে প্রাচীন জাহাজ দেখানো ইন্টারেক্টিভ ফ্লোর প্রজেকশন আছে।"
+            },
+            {
+              "number": 17,
+              "type": "match",
+              "prompt": "Medieval Guild Hall",
+              "options": ["A", "B", "C", "D", "E", "F", "G"],
+              "answer": "E",
+              "explanation": "It displays 'original carved oak benches and a rare collection of silver weights donated by local merchant families'. এখানে খোদাই করা বেঞ্চ ও দান করা রূপার বাটখারা আছে।"
+            },
+            {
+              "number": 18,
+              "type": "match",
+              "prompt": "Victorian Foundry Room",
+              "options": ["A", "B", "C", "D", "E", "F", "G"],
+              "answer": "A",
+              "explanation": "It has a working miniature steam engine with 'live demonstrations at eleven o'clock and two o'clock daily'. এখানে নির্দিষ্ট সময়ে স্টিম ইঞ্জিনের লাইভ ডেমো হয়।"
+            },
+            {
+              "number": 19,
+              "type": "match",
+              "prompt": "Wartime Listening Booths",
+              "options": ["A", "B", "C", "D", "E", "F", "G"],
+              "answer": "B",
+              "explanation": "Visitors hear 'oral-history recordings from citizens who lived through the harbour blitz'. এখানে স্থানীয় বাসিন্দাদের রেকর্ডকৃত অভিজ্ঞতা শোনা যায়।"
+            },
+            {
+              "number": 20,
+              "type": "match",
+              "prompt": "Modern Architecture Atrium",
+              "options": ["A", "B", "C", "D", "E", "F", "G"],
+              "answer": "C",
+              "explanation": "It includes 'tactile scale models designed especially for visitors with visual impairments'. এখানে দৃষ্টিপ্রতিবন্ধীদের জন্য স্পর্শযোগ্য মডেল রয়েছে।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "title": "Urban Heat Island Research Project",
+      "context": "You will hear two environmental science students, Hannah and Liam, discussing their urban heat island fieldwork project with their tutor, Dr. Patel.",
+      "audioFile": "audio/ielts/test_03/part_3.mp3",
+      "transcript": [
+        {
+          "speaker": "Tutor",
+          "voice": "au-male",
+          "text": "Come in, Hannah and Liam. Your urban heat island proposal is promising, though the geographic scope is still too ambitious for six weeks of fieldwork."
+        },
+        {
+          "speaker": "Hannah",
+          "voice": "gb-female",
+          "text": "We thought so, Dr. Patel. We originally planned ten neighbourhoods, but realized we don't have enough portable temperature loggers."
+        },
+        {
+          "speaker": "Liam",
+          "voice": "gb-male",
+          "text": "So we narrowed it to three contrasting districts: the commercial centre, a leafy suburb, and the riverside industrial estate."
+        },
+        {
+          "speaker": "Tutor",
+          "voice": "au-male",
+          "text": "Much better. Make sure you mount the sensors inside radiation shields—otherwise direct sunlight will artificially inflate your daytime readings."
+        },
+        {
+          "speaker": "Hannah",
+          "voice": "gb-female",
+          "text": "Good point. Should we only log midday peak temperatures, when heat feels worst?"
+        },
+        {
+          "speaker": "Tutor",
+          "voice": "au-male",
+          "text": "No, the heat island effect peaks after sunset, when asphalt and concrete slowly release stored heat while rural areas cool quickly. Continuous overnight logging is essential."
+        },
+        {
+          "speaker": "Liam",
+          "voice": "gb-male",
+          "text": "Understood. We also checked the council's satellite thermal maps, but their resolution was too coarse to distinguish individual streets."
+        },
+        {
+          "speaker": "Hannah",
+          "voice": "gb-female",
+          "text": "So we'll pair ground sensors with a resident survey. How should we divide the preparation tasks?"
+        },
+        {
+          "speaker": "Tutor",
+          "voice": "au-male",
+          "text": "Liam, since you took the electronics module, please calibrate all twelve sensors in the lab."
+        },
+        {
+          "speaker": "Liam",
+          "voice": "gb-male",
+          "text": "Sure. Hannah, will you submit the survey ethics approval form since you drafted the questions?"
+        },
+        {
+          "speaker": "Hannah",
+          "voice": "gb-female",
+          "text": "Yes, I'll send that by Friday. Who's asking the city council for permission to use lampposts?"
+        },
+        {
+          "speaker": "Tutor",
+          "voice": "au-male",
+          "text": "I'll email the council's transport officer myself—they reply faster to faculty. Then both of you should attend Tuesday's GIS mapping workshop together."
+        },
+        {
+          "speaker": "Liam",
+          "voice": "gb-male",
+          "text": "Great. And I'll review the European roof-coating studies while Hannah builds the Python chart template—oh wait, sorry, we swapped those! I'll build the Python template, and Hannah takes the European roof-coating review."
+        }
+      ],
+      "groups": [
+        {
+          "id": "t3-l3-g1",
+          "rangeLabel": "Questions 21–25",
+          "instruction": "Choose the correct letter, A, B, or C.",
+          "type": "mcq",
+          "questions": [
+            {
+              "number": 21,
+              "type": "mcq",
+              "prompt": "What is Dr. Patel's main criticism of the students' initial proposal?",
+              "options": [
+                "A. The statistical method is outdated.",
+                "B. The study area is too large for the time available.",
+                "C. The research question lacks originality."
+              ],
+              "answer": "B",
+              "explanation": "Dr. Patel says 'your geographic scope is still too ambitious for a six-week fieldwork window'. ড. প্যাটেলের মতে ৬ সপ্তাহের জন্য গবেষণার এলাকা অনেক বড়।"
+            },
+            {
+              "number": 22,
+              "type": "mcq",
+              "prompt": "Why did Hannah and Liam decide to reduce the number of neighbourhoods from ten to three?",
+              "options": [
+                "A. They did not have enough portable temperature loggers.",
+                "B. Several neighbourhoods refused to participate in the survey.",
+                "C. Travel costs between districts were too expensive."
+              ],
+              "answer": "A",
+              "explanation": "Hannah notes 'we realized we wouldn't have enough portable temperature loggers'. পর্যাপ্ত পোর্টেবল টেম্পারেচার লগার না থাকায় এলাকা কমানো হয়েছে।"
+            },
+            {
+              "number": 23,
+              "type": "mcq",
+              "prompt": "Why does Dr. Patel advise placing sensors inside radiation shields?",
+              "options": [
+                "A. To protect them from heavy rainstorms",
+                "B. To stop direct sunlight from skewing daytime measurements",
+                "C. To prevent vandalism on public streets"
+              ],
+              "answer": "B",
+              "explanation": "He warns that 'otherwise direct sunlight will artificially inflate your daytime readings'. সরাসরি সূর্যের আলো যেন দিনের রিডিং বাড়িয়ে না দেয় সেজন্য শিল্ড ব্যবহার করতে হবে।"
+            },
+            {
+              "number": 24,
+              "type": "mcq",
+              "prompt": "Why is overnight temperature logging essential for this study?",
+              "options": [
+                "A. Wind speeds are more consistent at night.",
+                "B. Urban surfaces release stored heat after sunset, widening the rural-urban gap.",
+                "C. Residents only use air conditioning after dark."
+              ],
+              "answer": "B",
+              "explanation": "Dr. Patel explains the effect is 'most pronounced after sunset, when asphalt and concrete slowly release stored heat'. সূর্যাস্তের পর শহরের কংক্রিট তাপ ছাড়ে বলে রাতের ডেটা জরুরি।"
+            },
+            {
+              "number": 25,
+              "type": "mcq",
+              "prompt": "What limitation did the students find in the city council's satellite thermal maps?",
+              "options": [
+                "A. They were more than five years old.",
+                "B. They lacked sufficient detail to separate individual streets.",
+                "C. They required expensive commercial software to open."
+              ],
+              "answer": "B",
+              "explanation": "Liam notes 'the resolution was too coarse to distinguish individual streets'. স্যাটেলাইট ম্যাপের রেজোলিউশন আলাদা রাস্তা বোঝার জন্য যথেষ্ট স্পষ্ট ছিল না।"
+            }
+          ]
+        },
+        {
+          "id": "t3-l3-g2",
+          "rangeLabel": "Questions 26–30",
+          "instruction": "Who is responsible for each of the following project tasks? Choose FIVE answers from the box and write the correct letter, A–D, next to Questions 26–30.",
+          "type": "match",
+          "sharedOptions": [
+            "A. Liam",
+            "B. Hannah",
+            "C. Dr. Patel",
+            "D. Both Hannah and Liam"
+          ],
+          "questions": [
+            {
+              "number": 26,
+              "type": "match",
+              "prompt": "Calibrating the twelve temperature sensors",
+              "options": ["A", "B", "C", "D"],
+              "answer": "A",
+              "explanation": "Dr. Patel assigns sensor calibration to Liam because he completed the electronics module. ইলেকট্রনিক্স মডিউল করার কারণে লিয়াম সেন্সর ক্যালিব্রেট করবে।"
+            },
+            {
+              "number": 27,
+              "type": "match",
+              "prompt": "Submitting the survey ethics approval form",
+              "options": ["A", "B", "C", "D"],
+              "answer": "B",
+              "explanation": "Hannah agrees to submit the ethics approval form by Friday. হান্না শুক্রবারের মধ্যে এথিকস অ্যাপ্রুভাল ফর্ম জমা দেবে।"
+            },
+            {
+              "number": 28,
+              "type": "match",
+              "prompt": "Requesting council permission to use lampposts",
+              "options": ["A", "B", "C", "D"],
+              "answer": "C",
+              "explanation": "Dr. Patel says 'I'll email the council's transport officer myself'. ড. প্যাটেল নিজেই কাউন্সিলের অনুমতি চাইবেন।"
+            },
+            {
+              "number": 29,
+              "type": "match",
+              "prompt": "Attending the GIS mapping workshop",
+              "options": ["A", "B", "C", "D"],
+              "answer": "D",
+              "explanation": "Dr. Patel says 'both of you should attend Tuesday's GIS mapping workshop together'. হান্না ও লিয়াম দুজনেই GIS ওয়ার্কশপে যাবে।"
+            },
+            {
+              "number": 30,
+              "type": "match",
+              "prompt": "Reviewing European studies on reflective roof coatings",
+              "options": ["A", "B", "C", "D"],
+              "answer": "B",
+              "explanation": "Liam corrects himself at the end: 'I'll build the Python chart template, and you [Hannah] take the roof-coating literature review'. শেষে লিয়াম সংশোধন করে জানায় হান্না রুফ-কোটিং স্টাডি রিভিউ করবে।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 4,
+      "title": "Lecture: The Evolution of Roman and Venetian Glassmaking",
+      "context": "You will hear part of a history of technology lecture on the development of glassmaking from the Roman Empire to Renaissance Venice.",
+      "audioFile": "audio/ielts/test_03/part_4.mp3",
+      "transcript": [
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "Good afternoon. Today we're tracing how glass became an everyday material across two pivotal eras: Imperial Rome and Renaissance Venice."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "For fifteen centuries after glass emerged in Mesopotamia, artisans shaped vessels slowly by winding molten glass around a clay core. That changed in the first century BCE with the invention of the hollow iron blowpipe."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "Roman workshops rapidly scaled up glassblowing using hinged moulds, turning out uniform bottles and cups in minutes. Glass soon grew cheap enough to replace pottery in ordinary Roman kitchens."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "Roman makers combined coastal sand with Egyptian natron to lower the melting point. Adding small traces of manganese removed the greenish tint caused by iron impurities, yielding clear windowpanes for public baths."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "After Rome's collapse, Mediterranean trade preserved glassmaking skills in Byzantium, and by the thirteenth century Venice had become Europe's leading centre."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "In 1291, Venice ordered all glass furnaces relocated to the lagoon island of Murano. Officially, this reduced the constant threat of fire among timber buildings; unofficially, it helped authorities guard trade secrets."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "Murano's master glassblowers earned rare privileges—such as marrying into noble families—but faced severe penalties if they emigrated to share recipes abroad."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "Their crowning fifteenth-century achievement was cristallo, a featherlight, colourless glass perfected by Angelo Barovier using purified soda ash from burned coastal plants imported from Syria."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "Cristallo's optical clarity enabled lens makers to craft sharper spectacles, and later supplied precision glass for seventeenth-century telescopes and barometers."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "Eventually, rival workshops in Bohemia and England developed heavier lead crystal that broke Venice's monopoly, yet Murano's influence endures in modern optics."
+        }
+      ],
+      "groups": [
+        {
+          "id": "t3-l4-g1",
+          "rangeLabel": "Questions 31–40",
+          "instruction": "Complete the lecture notes below. Write ONE WORD ONLY for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 31,
+              "type": "fill",
+              "prompt": "Early artisans formed vessels by wrapping molten glass around a ___ core.",
+              "answer": "clay",
+              "explanation": "The professor states artisans shaped vessels 'by winding molten glass around a clay core'. প্রাচীন কারিগররা মাটির (clay) কোরের চারপাশে গলিত কাচ পেঁচাতেন।"
+            },
+            {
+              "number": 32,
+              "type": "fill",
+              "prompt": "In the first century BCE, the hollow iron ___ revolutionized production speed.",
+              "answer": "blowpipe",
+              "explanation": "The lecture highlights 'the invention of the hollow iron blowpipe'. ফাঁপা লোহার blowpipe উৎপাদন গতি আমূল বদলে দেয়।"
+            },
+            {
+              "number": 33,
+              "type": "fill",
+              "prompt": "Mass-produced Roman glassware became cheap enough to replace ___ in everyday kitchens.",
+              "answer": "pottery",
+              "explanation": "The professor notes glass became 'affordable enough to replace pottery in ordinary Roman kitchens'. সাধারণ রোমান রান্নাঘরে মৃৎপাত্রের (pottery) জায়গা নেয় কাচ।"
+            },
+            {
+              "number": 34,
+              "type": "fill",
+              "prompt": "Roman makers used Egyptian ___ to reduce the temperature required to melt coastal sand.",
+              "answer": "natron",
+              "explanation": "They relied on 'a mineral salt called natron—harvested from dry lake beds in Egypt—to lower the melting temperature'. গলনাঙ্ক কমাতে মিশরীয় natron ব্যবহার করা হতো।"
+            },
+            {
+              "number": 35,
+              "type": "fill",
+              "prompt": "Traces of ___ were added to remove the greenish tint produced by iron impurities.",
+              "answer": "manganese",
+              "explanation": "The lecture states 'Adding small traces of manganese removed the natural greenish tint'. সবুজ আভা দূর করতে manganese যোগ করা হতো।"
+            },
+            {
+              "number": 36,
+              "type": "fill",
+              "prompt": "In 1291, Venice moved all glass furnaces to Murano officially to lower the risk of ___ in the city.",
+              "answer": "fire",
+              "explanation": "Officially, the relocation 'aimed to reduce the constant threat of fire among timber buildings'. কাঠের বাড়িতে অগ্নিকাণ্ডের (fire) ঝুঁকি কমাতে চুল্লি সরানো হয়।"
+            },
+            {
+              "number": 37,
+              "type": "fill",
+              "prompt": "Master glassblowers on Murano were allowed to marry into ___ families but forbidden to emigrate.",
+              "answer": "noble",
+              "explanation": "They enjoyed privileges 'including the right to marry into noble families'. মুরানোর কারিগররা সম্ভ্রান্ত (noble) পরিবারে বিয়ে করার অধিকার পেতেন।"
+            },
+            {
+              "number": 38,
+              "type": "fill",
+              "prompt": "Venetian cristallo used purified soda ___ made from burned coastal plants imported from Syria.",
+              "answer": "ash",
+              "explanation": "Venetians 'purified soda ash obtained from burned coastal plants imported from Syria'. সিরিয়া থেকে আনা উদ্ভিদের সোডা অ্যাশ (ash) ব্যবহার করা হতো।"
+            },
+            {
+              "number": 39,
+              "type": "fill",
+              "prompt": "The clarity of cristallo helped early lens makers produce better ___ and later scientific instruments.",
+              "answer": "spectacles",
+              "explanation": "Its optical clarity 'enabled early lens grinders to craft more accurate spectacles'. এর স্বচ্ছতা উন্নত চশমা (spectacles) তৈরিতে সাহায্য করে।"
+            },
+            {
+              "number": 40,
+              "type": "fill",
+              "prompt": "Venice eventually lost its monopoly when competitors in Bohemia and England developed heavier ___ crystal.",
+              "answer": "lead",
+              "explanation": "Rival workshops 'developed heavier lead-based crystal that undercut Venice's monopoly'. বোহেমিয়া ও ইংল্যান্ড ভারী সিসা-ভিত্তিক (lead) ক্রিস্টাল তৈরি করে।"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

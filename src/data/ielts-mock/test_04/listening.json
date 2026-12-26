@@ -1,0 +1,669 @@
+{
+  "testId": "test-4",
+  "title": "Academic Mock Test 04",
+  "durationMinutes": 32,
+  "parts": [
+    {
+      "part": 1,
+      "title": "Greenway Community Cycling Event Registration",
+      "context": "You will hear a telephone conversation between an event organizer and a local resident registering for a community cycling event.",
+      "audioFile": "audio/ielts/test_04/part_1.mp3",
+      "transcript": [
+        {
+          "speaker": "Organizer",
+          "voice": "au-female",
+          "text": "Good morning, Greenway Community Cycling Event office, Claire speaking. How can I help?"
+        },
+        {
+          "speaker": "Rider",
+          "voice": "gb-male",
+          "text": "Hi Claire, I'd like to register for next month's charity bike ride. Is it still on Sunday the fourteenth of October?"
+        },
+        {
+          "speaker": "Organizer",
+          "voice": "au-female",
+          "text": "We actually moved it back a week due to river roadworks, so it's now Sunday the twenty-first of October. Does that work?"
+        },
+        {
+          "speaker": "Rider",
+          "voice": "gb-male",
+          "text": "Yes, fine! My name is Martin Bramwell—spelled B-R-A-M-W-E-L-L."
+        },
+        {
+          "speaker": "Organizer",
+          "voice": "au-female",
+          "text": "Thanks, Martin. Which route would you like? We have the fifteen-kilometre family loop, the forty-kilometre riverside circuit, or the seventy-five-kilometre ridge challenge."
+        },
+        {
+          "speaker": "Rider",
+          "voice": "gb-male",
+          "text": "I rode the fifteen-kilometre loop last year, so I'll step up to the forty-kilometre riverside circuit."
+        },
+        {
+          "speaker": "Organizer",
+          "voice": "au-female",
+          "text": "Great choice. The standard fee is thirty-two dollars, but since you're booking before October, you get the early-bird rate of twenty-five dollars."
+        },
+        {
+          "speaker": "Rider",
+          "voice": "gb-male",
+          "text": "Brilliant! Where do riders check in on the morning?"
+        },
+        {
+          "speaker": "Organizer",
+          "voice": "au-female",
+          "text": "At seven-thirty near the North Pavilion in Elmwood Park. Also, we supply a free event jersey—do you need medium, large, or extra-large?"
+        },
+        {
+          "speaker": "Rider",
+          "voice": "gb-male",
+          "text": "Large, please. And could you note I'm allergic to peanuts for the finish-line snacks?"
+        },
+        {
+          "speaker": "Organizer",
+          "voice": "au-female",
+          "text": "Noted. Finally, I just need an emergency contact name and your postcode for the rider pack."
+        },
+        {
+          "speaker": "Rider",
+          "voice": "gb-male",
+          "text": "My sister Hannah—H-A-N-N-A-H—and my postcode is 4068. Can I also join Saturday's free bike-check workshop?"
+        },
+        {
+          "speaker": "Organizer",
+          "voice": "au-female",
+          "text": "Certainly! You're booked into the ten o'clock morning session. See you then!"
+        }
+      ],
+      "groups": [
+        {
+          "id": "l1-fill",
+          "rangeLabel": "Questions 1–10",
+          "instruction": "Complete the registration form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 1,
+              "type": "fill",
+              "prompt": "Revised Event Date: Sunday, ___ October",
+              "answer": "21",
+              "acceptedAnswers": ["21st", "twenty-first", "twenty first"],
+              "explanation": "The organizer corrects 14th October to 'Sunday the twenty-first of October.' (সংগঠক ১৪ অক্টোবর পরিবর্তন করে ২১ অক্টোবর নতুন তারিখ জানান।)"
+            },
+            {
+              "number": 2,
+              "type": "fill",
+              "prompt": "Participant Surname: Martin ___",
+              "answer": "Bramwell",
+              "explanation": "The rider spells his surname clearly: 'B-R-A-M-W-E-L-L.' (রাইডার তার পদবি 'Bramwell' বানান করে বলেন।)"
+            },
+            {
+              "number": 3,
+              "type": "fill",
+              "prompt": "Selected Route: ___ km riverside circuit",
+              "answer": "40",
+              "acceptedAnswers": ["forty"],
+              "explanation": "He says he did 15 km last year and chooses 'the forty-kilometre riverside circuit this time.' (তিনি এবার ৪০ কিলোমিটার রিভারসাইড সার্কিট বেছে নেন।)"
+            },
+            {
+              "number": 4,
+              "type": "fill",
+              "prompt": "Entry Fee Payable: $___",
+              "answer": "25",
+              "acceptedAnswers": ["twenty-five", "twenty five"],
+              "explanation": "Standard fee is $32, but because he registers early he pays the early-bird rate of 'twenty-five dollars.' (আগে রেজিস্ট্রেশন করায় ফি ৩২ ডলারের বদলে ২৫ ডলার।)"
+            },
+            {
+              "number": 5,
+              "type": "fill",
+              "prompt": "Check-in Location: North ___ in Elmwood Park",
+              "answer": "Pavilion",
+              "explanation": "The organizer says check-in opens at 7:30 'near the North Pavilion in Elmwood Park.' (চেক-ইন হবে এলমউড পার্কের নর্থ প্যাভিলিয়নের কাছে।)"
+            },
+            {
+              "number": 6,
+              "type": "fill",
+              "prompt": "Complimentary Jersey Size: ___",
+              "answer": "Large",
+              "acceptedAnswers": ["L"],
+              "explanation": "Martin replies: 'I usually take a large, please.' (মার্টিন জানান তার জার্সির সাইজ 'Large'।)"
+            },
+            {
+              "number": 7,
+              "type": "fill",
+              "prompt": "Dietary Note: Allergic to ___",
+              "answer": "peanuts",
+              "acceptedAnswers": ["peanut"],
+              "explanation": "Martin mentions: 'I'm allergic to peanuts.' (মার্টিন জানান তার বাদাম বা 'peanuts'-এ অ্যালার্জি আছে।)"
+            },
+            {
+              "number": 8,
+              "type": "fill",
+              "prompt": "Emergency Contact Name: ___ (sister)",
+              "answer": "Hannah",
+              "explanation": "He gives his sister's name and spells it: 'H-A-N-N-A-H.' (জরুরি যোগাযোগের জন্য তিনি তার বোন 'Hannah'-এর নাম বলেন।)"
+            },
+            {
+              "number": 9,
+              "type": "fill",
+              "prompt": "Postcode for Rider Pack: ___",
+              "answer": "4068",
+              "explanation": "Martin states: 'my postcode is 4068.' (তিনি তার পোস্টকোড '4068' বলে জানান।)"
+            },
+            {
+              "number": 10,
+              "type": "fill",
+              "prompt": "Saturday Bike-Check Workshop Time: ___ a.m.",
+              "answer": "10",
+              "acceptedAnswers": ["10:00", "ten"],
+              "explanation": "Claire books him into 'the ten o'clock morning session at the community workshop.' (শনিবার সকাল ১০টার সেশনে তার বুকিং নিশ্চিত করা হয়।)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "title": "Highland Heritage Steam Railway Tour",
+      "context": "You will hear a tour guide speaking to a group of visitors about a heritage steam railway excursion in the Scottish Highlands.",
+      "audioFile": "audio/ielts/test_04/part_2.mp3",
+      "transcript": [
+        {
+          "speaker": "Guide",
+          "voice": "gb-male",
+          "text": "Welcome aboard the Caledonian Pine Express! I'm Alistair, and before we leave Glenfinnan Station, here are key highlights and tips for today's heritage steam excursion."
+        },
+        {
+          "speaker": "Guide",
+          "voice": "gb-male",
+          "text": "This line opened in 1898—not for tourists, but to transport fresh herring from western fishing ports to Glasgow's urban markets. Sightseeing only took over after road freight expanded in the 1960s."
+        },
+        {
+          "speaker": "Guide",
+          "voice": "gb-male",
+          "text": "Our 1947 locomotive, The Moorland Stag, had a major boiler overhaul last winter. Unlike oil-fired heritage engines, we still burn traditional coal for that authentic steam cloud."
+        },
+        {
+          "speaker": "Guide",
+          "voice": "gb-male",
+          "text": "For safety, you may open corridor windows for photographs, but never lean your head or camera outside—the stone ridge tunnels have very narrow clearances."
+        },
+        {
+          "speaker": "Guide",
+          "voice": "gb-male",
+          "text": "Hot drinks and shortbread are served in Carriage C. Because card readers often lose signal in the mountain valleys, carrying some cash is wise."
+        },
+        {
+          "speaker": "Guide",
+          "voice": "gb-male",
+          "text": "With your day rover ticket, you can explore five stops. First, Inverlochy Halt sits beside a restored nineteenth-century timber sawmill with water-powered blades."
+        },
+        {
+          "speaker": "Guide",
+          "voice": "gb-male",
+          "text": "Next, Corrie Bridge features a red-squirrel wildlife hide right outside the platform. At Lochside Crossing, a short electric ferry crosses the loch to a ruined clan castle."
+        },
+        {
+          "speaker": "Guide",
+          "voice": "gb-male",
+          "text": "Craigmore Junction houses our original Victorian signal box, now an interactive museum with working brass levers. Finally, Port Arisaig offers a covered harbour craft market selling woollen scarves and smoked trout."
+        },
+        {
+          "speaker": "Guide",
+          "voice": "gb-male",
+          "text": "Remember, the last return steam train leaves Port Arisaig at four-fifteen sharp—the local bus takes nearly twice as long. Enjoy the ride!"
+        }
+      ],
+      "groups": [
+        {
+          "id": "l2-mcq",
+          "rangeLabel": "Questions 11–15",
+          "instruction": "Choose the correct letter, A, B or C.",
+          "type": "mcq",
+          "questions": [
+            {
+              "number": 11,
+              "type": "mcq",
+              "prompt": "Why was the Highland railway line originally constructed in 1898?",
+              "options": [
+                "A. To carry holidaymakers to mountain resorts",
+                "B. To move fish catches from coastal ports to city markets",
+                "C. To deliver timber to shipyards in Glasgow"
+              ],
+              "answer": "B. To move fish catches from coastal ports to city markets",
+              "explanation": "The guide says it was opened 'to transport fresh herring from the western fishing ports to urban markets in Glasgow.' (গাইড জানান, এটি মূলত উপকূলীয় বন্দর থেকে গ্লাসগোর বাজারে তাজা মাছ পরিবহনের জন্য তৈরি হয়েছিল।)"
+            },
+            {
+              "number": 12,
+              "type": "mcq",
+              "prompt": "What does the guide say about the locomotive 'The Moorland Stag'?",
+              "options": [
+                "A. It has been converted to run on cleaner oil fuel.",
+                "B. It was newly built in the 1960s for sightseeing.",
+                "C. It had its boiler refurbished during the previous winter."
+              ],
+              "answer": "C. It had its boiler refurbished during the previous winter.",
+              "explanation": "He notes it 'underwent a major boiler overhaul just last winter' and still burns traditional coal. (গত শীতেই লোকোমোটিভটির বয়লার মেরামত করা হয়েছে এবং এটি এখনো কয়লায় চলে।)"
+            },
+            {
+              "number": 13,
+              "type": "mcq",
+              "prompt": "Why are passengers warned not to lean out of the carriage windows?",
+              "options": [
+                "A. Smoke from the engine can damage camera lenses.",
+                "B. The stone tunnels along the line have very tight space.",
+                "C. Sudden gusts of wind frequently slam windows shut."
+              ],
+              "answer": "B. The stone tunnels along the line have very tight space.",
+              "explanation": "The guide explains: 'The stone tunnels along the ridge have very narrow clearances.' (পাহাড়ের পাথরের টানেলগুলোর পাশে খুব কম জায়গা থাকায় বাইরে ঝুঁকতে নিষেধ করা হয়েছে।)"
+            },
+            {
+              "number": 14,
+              "type": "mcq",
+              "prompt": "What advice does the guide give about buying refreshments in Carriage C?",
+              "options": [
+                "A. Bring some cash in case card machines lose signal.",
+                "B. Pre-order hot meals before leaving Glenfinnan Station.",
+                "C. Wait until the return journey when queues are shorter."
+              ],
+              "answer": "A. Bring some cash in case card machines lose signal.",
+              "explanation": "He advises that 'card readers occasionally lose reception in the mountain valleys, so carrying a little cash is wise.' (পাহাড়ি উপত্যকায় কার্ড মেশিনের নেটওয়ার্ক চলে যেতে পারে, তাই নগদ টাকা রাখার পরামর্শ দেওয়া হয়েছে।)"
+            },
+            {
+              "number": 15,
+              "type": "mcq",
+              "prompt": "What happens if visitors miss the 4:15 p.m. return train from Port Arisaig?",
+              "options": [
+                "A. They will have to stay overnight near the harbour.",
+                "B. They can take a local bus that has a much longer journey time.",
+                "C. A supplementary diesel train departs one hour later."
+              ],
+              "answer": "B. They can take a local bus that has a much longer journey time.",
+              "explanation": "He warns: 'If you miss it, the local bus takes nearly twice as long!' (ট্রেন মিস করলে স্থানীয় বাসে ফিরতে প্রায় দ্বিগুণ সময় লাগে।)"
+            }
+          ]
+        },
+        {
+          "id": "l2-match",
+          "rangeLabel": "Questions 16–20",
+          "instruction": "What special attraction is located at each station stop on the route? Choose FIVE answers from the box and write the correct letter, A–G, next to Questions 16–20.",
+          "type": "match",
+          "sharedOptions": [
+            "A. A working historic sawmill",
+            "B. A sheltered market for local crafts and food",
+            "C. A hands-on Victorian signal box museum",
+            "D. A botanical garden of Highland wildflowers",
+            "E. A wildlife viewing hide for red squirrels",
+            "F. An electric ferry crossing to a ruined castle",
+            "G. A restored steam locomotive repair shed"
+          ],
+          "questions": [
+            {
+              "number": 16,
+              "type": "match",
+              "prompt": "Inverlochy Halt",
+              "answer": "A. A working historic sawmill",
+              "explanation": "Inverlochy Halt is beside 'a restored nineteenth-century timber sawmill where volunteers demonstrate water-powered blades.' (ইনভারলখি হল্টে একটি ঐতিহাসিক সচল করাতকল রয়েছে।)"
+            },
+            {
+              "number": 17,
+              "type": "match",
+              "prompt": "Corrie Bridge",
+              "answer": "E. A wildlife viewing hide for red squirrels",
+              "explanation": "At Corrie Bridge, the main draw right outside the platform is 'a red-squirrel wildlife hide.' (করি ব্রিজের মূল আকর্ষণ হলো লাল কাঠবিড়ালি দেখার ওয়াইল্ডলাইফ হাইড।)"
+            },
+            {
+              "number": 18,
+              "type": "match",
+              "prompt": "Lochside Crossing",
+              "answer": "F. An electric ferry crossing to a ruined castle",
+              "explanation": "At Lochside Crossing, visitors can board 'a short electric ferry across the narrow loch to a ruined clan castle.' (লখসাইড ক্রসিং থেকে ইলেকট্রিক ফেরিতে করে পুরোনো দুর্গে যাওয়া যায়।)"
+            },
+            {
+              "number": 19,
+              "type": "match",
+              "prompt": "Craigmore Junction",
+              "answer": "C. A hands-on Victorian signal box museum",
+              "explanation": "Craigmore Junction houses the 'original Victorian signal box; it's been converted into an interactive museum.' (ক্রেগমোর জংশনে ভিক্টোরিয়ান সিগন্যাল বক্স মিউজিয়াম রয়েছে।)"
+            },
+            {
+              "number": 20,
+              "type": "match",
+              "prompt": "Port Arisaig",
+              "answer": "B. A sheltered market for local crafts and food",
+              "explanation": "Port Arisaig features 'a covered harbour craft market selling hand-woven woollen scarves and local smoked trout.' (পোর্ট অ্যারিসাইগে স্থানীয় হস্তশিল্প ও খাবারের ঢাকা বাজার রয়েছে।)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "title": "Micro-Finance Impact Case Study Seminar",
+      "context": "You will hear two economics students, Liam and Maya, discussing their micro-finance impact case study with their university tutor.",
+      "audioFile": "audio/ielts/test_04/part_3.mp3",
+      "transcript": [
+        {
+          "speaker": "Tutor",
+          "voice": "gb-female",
+          "text": "Let's review your draft case study on rural micro-finance cooperatives in northern Kenya. I noticed you changed your research focus midway."
+        },
+        {
+          "speaker": "Maya",
+          "voice": "us-female",
+          "text": "Yes, Dr Patel. We first planned to track five-year household income, but the cooperative's older ledgers had too many missing entries, so we examined drought repayment resilience instead."
+        },
+        {
+          "speaker": "Liam",
+          "voice": "au-male",
+          "text": "What surprised me most wasn't the ninety-four percent repayment rate, but that borrowers buying solar irrigation pumps earned steadier profits than retail stall owners."
+        },
+        {
+          "speaker": "Tutor",
+          "voice": "gb-female",
+          "text": "Good observation. How did you control for selection bias?"
+        },
+        {
+          "speaker": "Maya",
+          "voice": "us-female",
+          "text": "We compared new borrowers against approved applicants still on the cooperative's waiting list who hadn't received funds yet."
+        },
+        {
+          "speaker": "Liam",
+          "voice": "au-male",
+          "text": "I'm still uneasy about our phone interviews, though—I worry respondents gave answers they thought aid workers wanted to hear."
+        },
+        {
+          "speaker": "Tutor",
+          "voice": "gb-female",
+          "text": "Classic social desirability bias. Don't discard the interviews—just acknowledge that limitation clearly in your discussion."
+        },
+        {
+          "speaker": "Maya",
+          "voice": "us-female",
+          "text": "Will do. For our report revisions: in the Literature Review, we'll replace the Latin American papers with recent East African studies."
+        },
+        {
+          "speaker": "Liam",
+          "voice": "au-male",
+          "text": "In Methodology, I'll add a flowchart clarifying how the waiting-list comparison group was screened."
+        },
+        {
+          "speaker": "Maya",
+          "voice": "us-female",
+          "text": "Our Data Analysis regression tables look solid, so we'll leave that section untouched."
+        },
+        {
+          "speaker": "Liam",
+          "voice": "au-male",
+          "text": "For Interview Findings, we'll insert direct quotations from borrowers illustrating peer support."
+        },
+        {
+          "speaker": "Maya",
+          "voice": "us-female",
+          "text": "And we'll narrow our overly broad Policy Recommendations down to three specific proposals, like flexible agricultural grace periods."
+        },
+        {
+          "speaker": "Tutor",
+          "voice": "gb-female",
+          "text": "Excellent plan. Email me the revised draft by Friday."
+        }
+      ],
+      "groups": [
+        {
+          "id": "l3-mcq",
+          "rangeLabel": "Questions 21–25",
+          "instruction": "Choose the correct letter, A, B or C.",
+          "type": "mcq",
+          "questions": [
+            {
+              "number": 21,
+              "type": "mcq",
+              "prompt": "Why did Liam and Maya change the original focus of their case study?",
+              "options": [
+                "A. Their tutor felt five-year income studies were too common.",
+                "B. Earlier financial records from the cooperative were incomplete.",
+                "C. Local borrowers refused to share their household income figures."
+              ],
+              "answer": "B. Earlier financial records from the cooperative were incomplete.",
+              "explanation": "Maya explains that 'the cooperative's older ledgers had too many missing entries.' (মায়া জানান যে সমবায়টির পুরোনো হিসাবের খাতায় অনেক তথ্য অনুপস্থিত ছিল।)"
+            },
+            {
+              "number": 22,
+              "type": "mcq",
+              "prompt": "What aspect of the findings surprised Liam the most?",
+              "options": [
+                "A. The unexpectedly high overall loan repayment rate",
+                "B. The steady profits achieved by borrowers who bought solar irrigation pumps",
+                "C. The rapid growth of small retail stalls during drought periods"
+              ],
+              "answer": "B. The steady profits achieved by borrowers who bought solar irrigation pumps",
+              "explanation": "Liam says what surprised him most wasn't the 94% repayment rate, 'but that borrowers who took loans for solar irrigation pumps saw steadier earnings than those who invested in retail stalls.' (লিয়াম সবচেয়ে অবাক হয়েছেন সোলার ইরিগেশন পাম্পে বিনিয়োগকারীদের স্থিতিশীল আয় দেখে।)"
+            },
+            {
+              "number": 23,
+              "type": "mcq",
+              "prompt": "How did the students reduce selection bias in their comparison?",
+              "options": [
+                "A. By comparing borrowers with approved applicants still waiting for loans",
+                "B. By randomly excluding wealthier farmers from the sample",
+                "C. By surveying villagers from a neighbouring district without cooperatives"
+              ],
+              "answer": "A. By comparing borrowers with approved applicants still waiting for loans",
+              "explanation": "Maya notes they compared new borrowers 'against villagers on the cooperative's waiting list who had passed the same eligibility checks.' (তারা নতুন ঋণগ্রহীতাদের অপেক্ষমাণ তালিকায় থাকা যোগ্য গ্রামবাসীদের সাথে তুলনা করেন।)"
+            },
+            {
+              "number": 24,
+              "type": "mcq",
+              "prompt": "What does Liam worry about regarding the telephone interviews?",
+              "options": [
+                "A. Poor mobile reception cut off several important calls.",
+                "B. Respondents may have given answers designed to please the interviewers.",
+                "C. Too few female borrowers agreed to participate by phone."
+              ],
+              "answer": "B. Respondents may have given answers designed to please the interviewers.",
+              "explanation": "Liam says: 'I worry they told us what they thought aid workers wanted to hear'—which Dr Patel identifies as social desirability bias. (লিয়ামের আশঙ্কা উত্তরদাতারা হয়তো গবেষকদের খুশি করার মতো উত্তর দিয়েছেন।)"
+            },
+            {
+              "number": 25,
+              "type": "mcq",
+              "prompt": "What does Dr Patel advise the students to do about the phone interview issue?",
+              "options": [
+                "A. Repeat the interviews in person before the Friday deadline",
+                "B. Remove the interview responses from the final dataset",
+                "C. Keep the data but clearly state the limitation in their discussion"
+              ],
+              "answer": "C. Keep the data but clearly state the limitation in their discussion",
+              "explanation": "Dr Patel says: 'You don't need to discard the interviews, just acknowledge that limitation explicitly in your discussion.' (ড. প্যাটেল ইন্টারভিউগুলো বাদ না দিয়ে আলোচনায় সীমাবদ্ধতাটি স্পষ্টভাবে উল্লেখ করতে বলেন।)"
+            }
+          ]
+        },
+        {
+          "id": "l3-match",
+          "rangeLabel": "Questions 26–30",
+          "instruction": "What decision do the students make about each section of their report? Choose FIVE answers from the box and write the correct letter, A–G, next to Questions 26–30.",
+          "type": "match",
+          "sharedOptions": [
+            "A. Add a visual diagram to clarify a complex process",
+            "B. Replace geographically irrelevant sources with regional ones",
+            "C. Keep the current content without making changes",
+            "D. Include direct quotes from study participants",
+            "E. Narrow the scope to a few specific proposals",
+            "F. Translate technical terms into simpler language",
+            "G. Expand the sample size using census statistics"
+          ],
+          "questions": [
+            {
+              "number": 26,
+              "type": "match",
+              "prompt": "Literature Review",
+              "answer": "B. Replace geographically irrelevant sources with regional ones",
+              "explanation": "Maya says they will cut papers from Latin America 'and add recent East African studies instead.' (লাতিন আমেরিকার গবেষণা বাদ দিয়ে পূর্ব আফ্রিকার সাম্প্রতিক গবেষণা যোগ করা হবে।)"
+            },
+            {
+              "number": 27,
+              "type": "match",
+              "prompt": "Methodology",
+              "answer": "A. Add a visual diagram to clarify a complex process",
+              "explanation": "Liam plans to 'insert a clear flowchart showing how the waiting-list comparison group was screened.' (প্রক্রিয়াটি সহজ করতে একটি ফ্লোচার্ট যোগ করা হবে।)"
+            },
+            {
+              "number": 28,
+              "type": "match",
+              "prompt": "Data Analysis",
+              "answer": "C. Keep the current content without making changes",
+              "explanation": "Maya states: 'our regression tables look fine, so we've decided to leave them exactly as they are.' (ডেটা অ্যানালাইসিসের টেবিলগুলো অপরিবর্তিত রাখা হবে।)"
+            },
+            {
+              "number": 29,
+              "type": "match",
+              "prompt": "Interview Findings",
+              "answer": "D. Include direct quotes from study participants",
+              "explanation": "Liam suggests bringing in 'two or three direct quotations from borrowers.' (ঋণগ্রহীতাদের সরাসরি উদ্ধৃতি যোগ করার সিদ্ধান্ত নেওয়া হয়।)"
+            },
+            {
+              "number": 30,
+              "type": "match",
+              "prompt": "Policy Recommendations",
+              "answer": "E. Narrow the scope to a few specific proposals",
+              "explanation": "Maya says they are too broad and 'we'll narrow them down to three concrete suggestions.' (বিস্তৃত সুপারিশগুলো কমিয়ে তিনটি সুনির্দিষ্ট প্রস্তাবে আনা হবে।)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 4,
+      "title": "Lecture: Arctic Permafrost Thaw and Carbon Feedback",
+      "context": "You will hear part of an environmental science lecture on Arctic permafrost thaw and its role in global carbon feedback loops.",
+      "audioFile": "audio/ielts/test_04/part_4.mp3",
+      "transcript": [
+        {
+          "speaker": "Professor",
+          "voice": "au-male",
+          "text": "Good afternoon. Today we're examining Arctic permafrost thaw and the global carbon feedback loop it triggers."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "au-male",
+          "text": "Permafrost is ground—soil, sediment, or bedrock—that stays completely frozen for at least two consecutive years. It underlies nearly a quarter of the Northern Hemisphere's exposed land across Siberia, Alaska, and northern Canada."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "au-male",
+          "text": "Over millennia, dead plants and organic remains accumulated without decomposing. Northern permafrost holds roughly double the organic carbon currently in Earth's atmosphere."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "au-male",
+          "text": "Because the Arctic is warming nearly four times faster than the global average, the seasonal active layer thaws deeper each summer, awakening dormant soil microbes that digest this organic matter."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "au-male",
+          "text": "In well-drained soils, decomposition emits carbon dioxide. In waterlogged basins where oxygen is scarce, however, anaerobic microbes release methane, a far more potent heat-trapping gas."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "au-male",
+          "text": "Unlike gradual top-down thawing, abrupt thaw happens when buried wedges of solid ice melt rapidly, collapsing the ground into craters that expose deep carbon within a decade."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "au-male",
+          "text": "Locally, melting ground acts like failing cement—destabilising buildings, buckling highways, and fracturing oil pipelines. Along coasts, rapid shoreline erosion is forcing villages to consider relocating."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "au-male",
+          "text": "To monitor these remote regions, researchers pair automated gas flux towers with satellite radar that measures millimetre-scale ground subsidence from orbit."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "au-male",
+          "text": "Warmer summers allow taller shrubs to spread northward and absorb some carbon, yet this offsets only a fraction of thaw emissions. Limiting global fossil-fuel combustion remains our most effective safeguard."
+        }
+      ],
+      "groups": [
+        {
+          "id": "l4-fill",
+          "rangeLabel": "Questions 31–40",
+          "instruction": "Complete the lecture notes below. Write ONE WORD ONLY for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 31,
+              "type": "fill",
+              "prompt": "Permafrost is ground that stays frozen for a minimum of two consecutive ___.",
+              "answer": "years",
+              "explanation": "The professor defines permafrost as ground frozen 'for at least two consecutive years.' (লেকচার অনুযায়ী পারমাফ্রস্ট কমপক্ষে দুই বছর টানা জমাট বাঁধা থাকে।)"
+            },
+            {
+              "number": 32,
+              "type": "fill",
+              "prompt": "Northern permafrost stores approximately double the organic carbon currently in the ___.",
+              "answer": "atmosphere",
+              "explanation": "He states it holds 'roughly double the amount of organic carbon currently present in Earth's atmosphere.' (এতে বায়ুমণ্ডলের বর্তমান কার্বনের প্রায় দ্বিগুণ জৈব কার্বন সঞ্চিত আছে।)"
+            },
+            {
+              "number": 33,
+              "type": "fill",
+              "prompt": "As the seasonal active layer melts deeper, dormant soil ___ wake up and break down organic matter.",
+              "answer": "microbes",
+              "explanation": "He explains: 'dormant soil microbes awaken and begin digesting it.' (মাটি গলে গেলে সুপ্ত 'microbes' জেগে উঠে জৈব পদার্থ ভাঙতে শুরু করে।)"
+            },
+            {
+              "number": 34,
+              "type": "fill",
+              "prompt": "In waterlogged areas with little oxygen, decomposition releases ___, a potent greenhouse gas.",
+              "answer": "methane",
+              "explanation": "He says: 'in waterlogged basins and thaw lakes where oxygen is scarce, anaerobic microbes generate methane.' (অক্সিজেনহীন জলাবদ্ধ স্থানে 'methane' গ্যাস নির্গত হয়।)"
+            },
+            {
+              "number": 35,
+              "type": "fill",
+              "prompt": "Abrupt thaw occurs when buried wedges of solid ___ melt quickly, causing the ground to collapse.",
+              "answer": "ice",
+              "explanation": "He describes abrupt thaw as sudden collapse 'when underground wedges of solid ice melt rapidly.' (মাটির নিচের জমাট 'ice' দ্রুত গলে গেলে হঠাৎ ধস নামে।)"
+            },
+            {
+              "number": 36,
+              "type": "fill",
+              "prompt": "Melting ground acts like failing cement, damaging buildings, highways, and oil ___.",
+              "answer": "pipelines",
+              "explanation": "He notes melting ground 'destabilises buildings, buckles paved highways, and fractures oil pipelines.' (জমাট মাটি গলে ভবন, মহাসড়ক এবং তেলের 'pipelines' ক্ষতিগ্রস্ত হয়।)"
+            },
+            {
+              "number": 37,
+              "type": "fill",
+              "prompt": "Rapid shoreline ___ is forcing some coastal Arctic villages to consider relocating.",
+              "answer": "erosion",
+              "explanation": "He explains that loss of sea ice and thawing bluffs 'accelerates shoreline erosion, forcing entire communities to contemplate relocation.' (উপকূলীয় 'erosion' বা ভাঙনের ফলে গ্রামগুলো স্থানান্তরের ঝুঁকিতে আছে।)"
+            },
+            {
+              "number": 38,
+              "type": "fill",
+              "prompt": "To track sinking ground from space, scientists rely on satellite ___.",
+              "answer": "radar",
+              "explanation": "He mentions combining flux towers 'with satellite radar capable of detecting millimetre-scale ground subsidence.' (মহাকাশ থেকে ভূমি দেবে যাওয়া পর্যবেক্ষণে স্যাটেলাইট 'radar' ব্যবহৃত হয়।)"
+            },
+            {
+              "number": 39,
+              "type": "fill",
+              "prompt": "Warmer summers enable taller ___ to spread northward and absorb a small share of carbon.",
+              "answer": "shrubs",
+              "explanation": "He states: 'warmer Arctic summers allow taller shrubs to expand northward, absorbing some additional carbon.' (উষ্ণ গ্রীষ্মে লম্বা গুল্ম বা 'shrubs' উত্তরের দিকে ছড়িয়ে পড়ে।)"
+            },
+            {
+              "number": 40,
+              "type": "fill",
+              "prompt": "Reducing global fossil-fuel ___ is still the most effective way to prevent permafrost carbon release.",
+              "answer": "combustion",
+              "explanation": "He concludes: 'limiting global fossil-fuel combustion remains the single most effective lever.' (জীবাশ্ম জ্বালানি দহন বা 'combustion' কমানোই সবচেয়ে কার্যকর উপায়।)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

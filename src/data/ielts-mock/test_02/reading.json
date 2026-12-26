@@ -1,0 +1,510 @@
+{
+  "testId": "test-2",
+  "title": "Academic Mock Test 02",
+  "durationMinutes": 60,
+  "passages": [
+    {
+      "part": 1,
+      "title": "Vertical Farming: Reimagining Urban Food Production",
+      "subtitle": "How stacked indoor agriculture is reshaping city supply chains and resource efficiency",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "As global urban populations expand at an unprecedented rate, conventional agriculture faces mounting strain from soil degradation, erratic rainfall, and long-distance freight emissions. Vertical farming—the practice of cultivating crops in vertically stacked layers inside climate-controlled buildings—has emerged as a compelling supplement to field-based food production. First popularised as a modern architectural concept by Columbia University ecologist Dickson Despommier in 1999, the approach transforms disused warehouses, shipping containers, and purpose-built towers into year-round harvest facilities located mere kilometres from urban consumers. By bringing food cultivation inside metropolitan boundaries, planners hope to shorten fragile supply chains and cut spoilage during refrigerated transit."
+        },
+        {
+          "label": "B",
+          "text": "Rather than relying on fertile topsoil, most commercial vertical farms employ hydroponic or aeroponic cultivation systems. In hydroponics, plant roots are suspended in shallow trays of mineral-enriched water that is continuously filtered and recirculated. Aeroponics goes a step further by dangling roots in enclosed chambers and misting them at precise intervals with a nutrient aerosol, which exposes the root hairs to abundant oxygen and accelerates uptake. Because evaporation and agricultural runoff are virtually eliminated, these closed-loop systems consume up to ninety-five percent less water than open-field irrigation while eliminating the need for synthetic chemical pesticides."
+        },
+        {
+          "label": "C",
+          "text": "Controlling the indoor microclimate allows growers to manipulate light spectra, humidity, and carbon dioxide levels with remarkable precision. Banks of energy-efficient light-emitting diodes (LEDs) emit tailored wavelengths—primarily red and blue light—that accelerate photosynthesis without generating the excessive heat associated with older fluorescent lamps. Agronomists can even adjust spectral recipes during the final days before harvest to intensify flavour compounds or boost vitamin C concentration. By shortening crop cycles, some urban farms harvest leafy greens such as basil, kale, and butterhead lettuce up to fifteen times per year, completely insulated from frost, drought, or seasonal pests."
+        },
+        {
+          "label": "D",
+          "text": "Despite these impressive yields, electricity demand remains the primary economic obstacle confronting the industry. Replacing free sunlight with artificial illumination and operating continuous ventilation and dehumidification systems requires substantial power. Industry audits indicate that lighting and climate regulation frequently account for more than half of a facility's operating budget, leaving narrow profit margins even when retail prices are set at a premium. When wholesale electricity prices surged across Europe in 2022, several high-profile vertical farming startups were forced to suspend operations or restructure their business models, underscoring the sector's acute vulnerability to volatile energy markets."
+        },
+        {
+          "label": "E",
+          "text": "Crop diversity presents a second structural limitation. High-margin, fast-growing herbs and salad leaves thrive in compact shelving units, yet staple calorie crops such as wheat, maize, and rice demand vastly more photosynthetic energy and floor space than indoor facilities can economically supply. Root vegetables and orchard fruits likewise pose formidable botanical and mechanical hurdles under artificial canopies. Consequently, agricultural economists emphasise that vertical farming cannot replace broad-acre arable farming. Instead, its greatest promise lies in supplying perishable produce to densely populated metropolitan hubs and arid regions where freshwater scarcity makes traditional horticulture impractical."
+        },
+        {
+          "label": "F",
+          "text": "Recent engineering advances are nevertheless narrowing the cost gap. Next-generation facilities increasingly co-locate alongside geothermal plants or industrial data centres so that waste heat can be captured for temperature control, while dynamic software dims LED arrays whenever grid electricity prices spike. Meanwhile, automated optical sensors monitor individual leaves for subtle colour shifts that signal nutrient deficiencies days before human eyes could detect them. Paired with targeted breeding programmes that develop dwarf tomato and strawberry cultivars suited to low ceilings, vertical farming is steadily maturing from an experimental novelty into a resilient pillar of urban food security."
+        }
+      ],
+      "groups": [
+        {
+          "id": "r-p1-g1",
+          "rangeLabel": "Questions 1–6",
+          "instruction": "Do the following statements agree with the information given in Reading Passage 1? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+          "type": "tfng",
+          "questions": [
+            {
+              "number": 1,
+              "type": "tfng",
+              "prompt": "Dickson Despommier built the first profitable commercial vertical farm in New York in 1999.",
+              "answer": "NOT GIVEN",
+              "explanation": "প্যারাগ্রাফ A-তে বলা হয়েছে যে ১৯৯৯ সালে Dickson Despommier এটি একটি আধুনিক স্থাপত্য ধারণা হিসেবে জনপ্রিয় করেছিলেন, কিন্তু তিনি নিউ ইয়র্কে প্রথম লাভজনক খামার নির্মাণ করেছিলেন কি না তা উল্লেখ নেই। (Paragraph A says Despommier popularised the concept in 1999, but does not mention whether he built a commercial farm in New York.)"
+            },
+            {
+              "number": 2,
+              "type": "tfng",
+              "prompt": "Aeroponic systems deliver nutrients to hanging plant roots in the form of a fine mist.",
+              "answer": "TRUE",
+              "explanation": "প্যারাগ্রাফ B-তে স্পষ্টভাবে বলা হয়েছে: 'dangling roots in enclosed chambers and misting them at precise intervals with a nutrient aerosol.' (Paragraph B directly confirms that aeroponics mists suspended roots with a nutrient aerosol.)"
+            },
+            {
+              "number": 3,
+              "type": "tfng",
+              "prompt": "Modern LED fixtures produce more heat than the older fluorescent lamps previously used indoors.",
+              "answer": "FALSE",
+              "explanation": "প্যারাগ্রাফ C অনুযায়ী LED বাতিগুলো পুরোনো ফ্লুরোসেন্ট ল্যাম্পের মতো অতিরিক্ত তাপ উৎপন্ন করে না ('without generating the excessive heat associated with older fluorescent lamps')। (Paragraph C states LEDs avoid the excessive heat of older fluorescent lamps.)"
+            },
+            {
+              "number": 4,
+              "type": "tfng",
+              "prompt": "Rising electricity costs in Europe in 2022 led some vertical farming companies to halt operations.",
+              "answer": "TRUE",
+              "explanation": "প্যারাগ্রাফ D-তে বলা হয়েছে ২০২২ সালে ইউরোপে বিদ্যুতের দাম বেড়ে যাওয়ায় কয়েকটি ভার্টিক্যাল ফার্মিং স্টার্টআপ কার্যক্রম স্থগিত করতে বাধ্য হয়েছিল। (Paragraph D explicitly notes that surging European electricity prices in 2022 forced several startups to suspend operations.)"
+            },
+            {
+              "number": 5,
+              "type": "tfng",
+              "prompt": "Agricultural economists believe vertical farming will eventually replace traditional grain farming worldwide.",
+              "answer": "FALSE",
+              "explanation": "প্যারাগ্রাফ E-তে অর্থনীতিবিদরা জোর দিয়ে বলেছেন যে ভার্টিক্যাল ফার্মিং প্রচলিত বিশাল ক্ষেতের চাষাবাদকে প্রতিস্থাপন করতে পারবে না ('cannot replace broad-acre arable farming')। (Paragraph E contradicts this: economists emphasise it cannot replace broad-acre arable farming.)"
+            },
+            {
+              "number": 6,
+              "type": "tfng",
+              "prompt": "Urban consumers are generally willing to pay higher retail prices for vertically farmed strawberries than for field-grown ones.",
+              "answer": "NOT GIVEN",
+              "explanation": "প্যারাগ্রাফ F-এ বামন স্ট্রবেরি জাতের উল্লেখ আছে, তবে ভোক্তারা বেশি দাম দিতে রাজি কি না সে বিষয়ে কোনো তথ্য নেই। (Paragraph F mentions dwarf strawberry cultivars, but gives no information about consumer willingness to pay higher prices.)"
+            }
+          ]
+        },
+        {
+          "id": "r-p1-g2",
+          "rangeLabel": "Questions 7–13",
+          "instruction": "Complete the notes below. Choose ONE WORD ONLY from the passage for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 7,
+              "type": "fill",
+              "prompt": "Vertical farms can repurpose empty ___ and shipping containers close to city consumers.",
+              "answer": "warehouses",
+              "explanation": "প্যারাগ্রাফ A-তে বলা হয়েছে এটি 'disused warehouses, shipping containers, and purpose-built towers'-কে রূপান্তর করে। (Paragraph A states the approach transforms disused warehouses and shipping containers.)"
+            },
+            {
+              "number": 8,
+              "type": "fill",
+              "prompt": "Closed-loop water recycling removes the need to apply synthetic ___ to indoor crops.",
+              "answer": "pesticides",
+              "explanation": "প্যারাগ্রাফ B অনুযায়ী এই সিস্টেম 'eliminating the need for synthetic chemical pesticides'। (Paragraph B states these systems eliminate the need for synthetic chemical pesticides.)"
+            },
+            {
+              "number": 9,
+              "type": "fill",
+              "prompt": "Carefully chosen red and blue wavelengths from LEDs speed up ___ inside the growing rooms.",
+              "answer": "photosynthesis",
+              "explanation": "প্যারাগ্রাফ C-তে আছে লাল ও নীল তরঙ্গদৈর্ঘ্য 'accelerate photosynthesis'। (Paragraph C explains that red and blue wavelengths accelerate photosynthesis.)"
+            },
+            {
+              "number": 10,
+              "type": "fill",
+              "prompt": "Lighting and climate control often make up over half of a vertical farm's operating ___.",
+              "answer": "budget",
+              "explanation": "প্যারাগ্রাফ D অনুযায়ী 'account for more than half of a facility's operating budget'। (Paragraph D states lighting and climate regulation frequently account for over half of the operating budget.)"
+            },
+            {
+              "number": 11,
+              "type": "fill",
+              "prompt": "Indoor farming is particularly valuable in dry regions affected by freshwater ___.",
+              "answer": "scarcity",
+              "explanation": "প্যারাগ্রাফ E-তে শুষ্ক অঞ্চলে 'freshwater scarcity'-র কথা বলা হয়েছে। (Paragraph E highlights arid regions where freshwater scarcity makes traditional horticulture impractical.)"
+            },
+            {
+              "number": 12,
+              "type": "fill",
+              "prompt": "Newer farms are built near industrial data centres to reuse their waste ___.",
+              "answer": "heat",
+              "explanation": "প্যারাগ্রাফ F অনুযায়ী 'so that waste heat can be captured for temperature control'। (Paragraph F explains facilities co-locate with data centres to capture waste heat.)"
+            },
+            {
+              "number": 13,
+              "type": "fill",
+              "prompt": "Automated optical ___ detect early leaf discolouration caused by missing nutrients.",
+              "answer": "sensors",
+              "explanation": "প্যারাগ্রাফ F-এ বলা হয়েছে 'automated optical sensors monitor individual leaves for subtle colour shifts'। (Paragraph F states automated optical sensors monitor leaves for subtle colour shifts.)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "title": "Silk Road Cartography: Mapping the Ancient Trade Networks",
+      "subtitle": "How merchants, astronomers, and imperial courts charted Eurasia across a millennium of exchange",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "When nineteenth-century German geographer Ferdinand von Richthofen coined the term 'Silk Road', he envisioned not a single paved highway but an intricate web of caravan trails linking Chang'an in China with the Mediterranean basin. Navigating these shifting corridors across deserts, mountain passes, and oases required reliable spatial knowledge, especially where windblown sand obliterated tracks overnight. Yet for centuries, most travellers did not carry folded parchment maps in their saddlebags. Instead, practical navigation depended on written itineraries—sequential lists of watering holes, customs posts, and distances measured in days of camel travel—memorised or copied onto silk scrolls by seasoned guides."
+        },
+        {
+          "label": "B",
+          "text": "Systematic graphic cartography flourished where imperial administration met astronomical scholarship. During China's Han and later Tang dynasties, court officials compiled regional gazetteers accompanied by grid-based maps whose uniform squares allowed bureaucrats to estimate overland distances and taxation boundaries across newly annexed frontier prefectures. The third-century cartographer Pei Xiu articulated six foundational principles of mapmaking, including proportional scale, directional alignment, and adjustments for mountainous elevation, establishing a rigorous geometric tradition that persisted in East Asian statecraft for more than a thousand years. Surviving stone stelae carved during the Song dynasty still testify to the astonishing precision of this square-grid system."
+        },
+        {
+          "label": "C",
+          "text": "Farther west, Islamic scholars in Baghdad, Samarkand, and Palermo synthesised Greek mathematical geography with eyewitness reports collected from Persian and Arab merchants. Working under the patronage of King Roger II of Sicily in 1154, the geographer Muhammad al-Idrisi produced the Tabula Rogeriana, a monumental seventy-sheet atlas inscribed on silver and parchment. Rather than relying solely on classical texts by Ptolemy, al-Idrisi cross-examined returning traders in Sicilian ports, reconciling conflicting accounts of Central Asian river crossings, mountain passes, and caravan towns into a remarkably cohesive representation of Eurasia that remained unmatched in Europe for three centuries."
+        },
+        {
+          "label": "D",
+          "text": "Cartographic exchange accelerated dramatically under the Mongol Empire in the thirteenth and fourteenth centuries, when unified political rule briefly opened direct diplomatic channels between Persia and China. At the court of Kublai Khan, Persian astronomer Jamal al-Din presented terrestrial globes and surveying instruments that introduced Islamic longitude measurements to Chinese mapmakers, enabling far more accurate calculations of east-west expanse. Conversely, Chinese woodblock printing techniques and coastal charts travelled westward along postal relay routes, contributing to hybrid world maps such as the Korean Kangnido of 1402, which depicted the Mediterranean coastline and southern Africa with astonishing accuracy for its era."
+        },
+        {
+          "label": "E",
+          "text": "Surviving Silk Road maps are nonetheless far rarer than surviving literary manuscripts, and historians must interpret them with caution. Because parchment and mulberry paper were expensive, outdated maps were frequently scraped clean for reuse or destroyed during dynastic upheavals, floods, and palace fires. Moreover, ancient maps were rarely neutral scientific diagrams; rulers commissioned them to project territorial legitimacy, exaggerate the size of tributary states, or place their own capital at the symbolic centre of the cosmos. Reading a medieval map therefore demands equal attention to empirical geography, artisanal conventions, and the political ideology of its patron."
+        },
+        {
+          "label": "F",
+          "text": "Modern multispectral imaging and satellite archaeology are now transforming how scholars study these fragile artefacts. By illuminating faded ink layers with ultraviolet and infrared light, researchers have uncovered erased marginal annotations showing seasonal tolls and bandit warnings once jotted down by caravan leaders in Persian and Sogdian script. Meanwhile, overlaying historical place names from al-Idrisi's tables onto high-resolution satellite elevation models has helped archaeologists pinpoint buried caravanserais—fortified roadside inns—along long-abandoned desert tracks in Uzbekistan and western China, breathing tangible life into ink lines drawn nearly a millennium ago."
+        }
+      ],
+      "groups": [
+        {
+          "id": "r-p2-g1",
+          "rangeLabel": "Questions 14–18",
+          "instruction": "Reading Passage 2 has six paragraphs, A–F. Which paragraph contains the following information? Choose the correct letter, A–F.",
+          "type": "match",
+          "sharedOptions": ["A", "B", "C", "D", "E", "F"],
+          "questions": [
+            {
+              "number": 14,
+              "type": "match",
+              "prompt": "an example of a mapmaker interviewing travellers to verify conflicting geographical details",
+              "options": ["A", "B", "C", "D", "E", "F"],
+              "answer": "C",
+              "explanation": "প্যারাগ্রাফ C-তে বলা হয়েছে al-Idrisi সিসিলির বন্দরে ফিরে আসা বণিকদের জিজ্ঞাসাবাদ করে পরস্পরবিরোধী তথ্য যাচাই করেছিলেন। (Paragraph C describes al-Idrisi cross-examining returning traders in Sicilian ports to reconcile conflicting accounts.)"
+            },
+            {
+              "number": 15,
+              "type": "match",
+              "prompt": "reasons why relatively few original Silk Road maps have survived to the present day",
+              "options": ["A", "B", "C", "D", "E", "F"],
+              "answer": "E",
+              "explanation": "প্যারাগ্রাফ E-তে ব্যাখ্যা করা হয়েছে যে চর্মপত্র ও কাগজ ব্যয়বহুল হওয়ায় পুরোনো মানচিত্র মুছে পুনরায় ব্যবহার করা হতো বা রাজবংশীয় অস্থিরতায় ধ্বংস হয়ে যেত। (Paragraph E explains that costly materials led to maps being scraped clean for reuse or destroyed during upheavals.)"
+            },
+            {
+              "number": 16,
+              "type": "match",
+              "prompt": "a reference to how modern light-based technology reveals hidden notes written by merchants",
+              "options": ["A", "B", "C", "D", "E", "F"],
+              "answer": "F",
+              "explanation": "প্যারাগ্রাফ F-এ অতিবেগুনি ও ইনফ্রারেড আলো দিয়ে মুছে যাওয়া টোল এবং দস্যুদের সতর্কবার্তা উদ্ধারের কথা বলা হয়েছে। (Paragraph F explains how ultraviolet and infrared light uncover erased marginal notes about tolls and bandits.)"
+            },
+            {
+              "number": 17,
+              "type": "match",
+              "prompt": "a description of how ordinary caravan travellers navigated without visual maps",
+              "options": ["A", "B", "C", "D", "E", "F"],
+              "answer": "A",
+              "explanation": "প্যারাগ্রাফ A-তে বলা হয়েছে সাধারণ ভ্রমণকারীরা মানচিত্রের বদলে লিখিত itineraries (পানির উৎস, শুল্ক ফাঁড়ি ও দিনের দূরত্বের তালিকা) ব্যবহার করতেন। (Paragraph A explains that travellers relied on written itineraries listing watering holes and travel days rather than folded maps.)"
+            },
+            {
+              "number": 18,
+              "type": "match",
+              "prompt": "evidence of scientific instruments being exchanged between Persian and Chinese scholars",
+              "options": ["A", "B", "C", "D", "E", "F"],
+              "answer": "D",
+              "explanation": "প্যারাগ্রাফ D-তে পারস্যের জ্যোতির্বিজ্ঞানী Jamal al-Din কুবলাই খানের দরবারে গ্লোব ও জরিপ যন্ত্র উপহার দেওয়ার কথা বলা হয়েছে। (Paragraph D describes Persian astronomer Jamal al-Din presenting terrestrial globes and surveying instruments at Kublai Khan's court.)"
+            }
+          ]
+        },
+        {
+          "id": "r-p2-g2",
+          "rangeLabel": "Questions 19–22",
+          "instruction": "Choose the correct letter, A, B, C or D.",
+          "type": "mcq",
+          "questions": [
+            {
+              "number": 19,
+              "type": "mcq",
+              "prompt": "Why does the writer mention Pei Xiu in Paragraph B?",
+              "options": [
+                "A. to show that Chinese maps were originally drawn for military generals",
+                "B. to illustrate the early establishment of mathematical standards in Chinese cartography",
+                "C. to argue that Han dynasty maps were more accurate than European ones",
+                "D. to explain why silk scrolls replaced paper gazetteers"
+              ],
+              "answer": "B",
+              "explanation": "প্যারাগ্রাফ B অনুযায়ী Pei Xiu আনুপাতিক স্কেল ও দিকনির্দেশনাসহ মানচিত্র অঙ্কনের ৬টি মূলনীতি প্রণয়ন করে একটি কঠোর জ্যামিতিক ঐতিহ্য প্রতিষ্ঠা করেন। (Paragraph B cites Pei Xiu's six principles—scale and alignment—to show the early geometric rigour of Chinese cartography.)"
+            },
+            {
+              "number": 20,
+              "type": "mcq",
+              "prompt": "What distinguished al-Idrisi's Tabula Rogeriana from earlier European geographical works?",
+              "options": [
+                "A. It was printed in large quantities using wooden blocks.",
+                "B. It rejected all classical Greek astronomical theories.",
+                "C. It combined classical learning with first-hand testimony from contemporary merchants.",
+                "D. It focused exclusively on maritime trade routes around Sicily."
+              ],
+              "answer": "C",
+              "explanation": "প্যারাগ্রাফ C অনুযায়ী al-Idrisi শুধু টলেমির প্রাচীন গ্রন্থের ওপর নির্ভর না করে সমসাময়িক বণিকদের প্রত্যক্ষ বিবরণের সাথে গ্রিক গণিতের সমন্বয় ঘটিয়েছিলেন। (Paragraph C notes he synthesised Greek mathematical geography with eyewitness merchant reports rather than relying solely on Ptolemy.)"
+            },
+            {
+              "number": 21,
+              "type": "mcq",
+              "prompt": "According to Paragraph D, what made the Korean Kangnido map of 1402 remarkable?",
+              "options": [
+                "A. It was the earliest map to use colour coding for mountain ranges.",
+                "B. It accurately showed distant regions such as the Mediterranean and southern Africa.",
+                "C. It was created jointly by Mongol soldiers and Italian sailors.",
+                "D. It was the first atlas to include longitude grids."
+              ],
+              "answer": "B",
+              "explanation": "প্যারাগ্রাফ D-তে বলা হয়েছে Kangnido মানচিত্রে ভূমধ্যসাগরীয় উপকূলরেখা ও দক্ষিণ আফ্রিকা বিস্ময়কর নির্ভুলতার সাথে আঁকা হয়েছিল। (Paragraph D highlights that the 1402 Kangnido depicted the Mediterranean coastline and southern Africa with astonishing accuracy.)"
+            },
+            {
+              "number": 22,
+              "type": "mcq",
+              "prompt": "What warning does the writer give historians about interpreting medieval maps in Paragraph E?",
+              "options": [
+                "A. Many surviving copies are nineteenth-century forgeries.",
+                "B. Their inscriptions are usually written in extinct dialects.",
+                "C. They often reflect rulers' political ambitions alongside physical geography.",
+                "D. They deliberately omitted oasis towns to confuse rival armies."
+              ],
+              "answer": "C",
+              "explanation": "প্যারাগ্রাফ E অনুযায়ী প্রাচীন মানচিত্রগুলো নিছক নিরপেক্ষ বৈজ্ঞানিক চিত্র ছিল না, বরং শাসকদের রাজনৈতিক বৈধতা ও আদর্শ তুলে ধরত। (Paragraph E warns that medieval maps were commissioned to project territorial legitimacy and reflect political ideology alongside empirical geography.)"
+            }
+          ]
+        },
+        {
+          "id": "r-p2-g3",
+          "rangeLabel": "Questions 23–26",
+          "instruction": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 23,
+              "type": "fill",
+              "prompt": "In ancient China, court officials used grid-based maps to calculate overland distances and ___ boundaries.",
+              "answer": "taxation",
+              "explanation": "প্যারাগ্রাফ B-তে আছে 'estimate overland distances and taxation boundaries'। (Paragraph B states uniform squares allowed bureaucrats to estimate overland distances and taxation boundaries.)"
+            },
+            {
+              "number": 24,
+              "type": "fill",
+              "prompt": "Under Mongol rule, Persian scholars introduced Islamic ___ measurements to Chinese mapmakers.",
+              "answer": "longitude",
+              "explanation": "প্যারাগ্রাফ D অনুযায়ী 'introduced Islamic longitude measurements to Chinese mapmakers'। (Paragraph D states Jamal al-Din introduced Islamic longitude measurements to Chinese mapmakers.)"
+            },
+            {
+              "number": 25,
+              "type": "fill",
+              "prompt": "Using multispectral imaging, scholars have revealed faded notes containing seasonal ___ and warnings about bandits.",
+              "answer": "tolls",
+              "explanation": "প্যারাগ্রাফ F-এ বলা হয়েছে 'showing seasonal tolls and bandit warnings'। (Paragraph F states researchers uncovered erased annotations showing seasonal tolls and bandit warnings.)"
+            },
+            {
+              "number": 26,
+              "type": "fill",
+              "prompt": "Comparing al-Idrisi's place names with satellite elevation models has enabled archaeologists to locate buried ___ in the desert.",
+              "answer": "caravanserais",
+              "explanation": "প্যারাগ্রাফ F অনুযায়ী এটি প্রত্নতাত্ত্বিকদের 'pinpoint buried caravanserais' করতে সাহায্য করেছে। (Paragraph F states this approach helped archaeologists pinpoint buried caravanserais.)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "title": "Bilingual Brain Plasticity and Cognitive Reserve",
+      "subtitle": "Evaluating the neurological legacy of managing two linguistic systems across the human lifespan",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "For much of the twentieth century, educational psychologists viewed childhood bilingualism with suspicion, warning that acquiring two languages simultaneously might induce 'mental confusion', divide finite cognitive capacity, and delay academic literacy. That verdict has been thoroughly overturned by modern neuroimaging. Functional magnetic resonance imaging (fMRI) and electroencephalography studies demonstrate that in a bilingual brain, both languages remain perpetually active, even when the speaker is conversing exclusively in one of them. Consequently, every utterance requires subtle neural choreography to select the intended lexical item while suppressing phonological and grammatical interference from the non-target tongue."
+        },
+        {
+          "label": "B",
+          "text": "This lifelong mental juggling appears to remodel brain structure in measurable ways—a phenomenon known as experience-dependent neuroplasticity. Longitudinal scans reveal increased grey-matter density in the left inferior parietal cortex, a region heavily implicated in vocabulary storage, alongside enhanced white-matter integrity in fibre tracts connecting frontal control networks with posterior language areas. Intriguingly, these anatomical adaptations are not confined to individuals raised bilingual from birth; adults who achieve high fluency in a second language through intensive immersion also exhibit detectable cortical thickening, albeit to a slightly more modest degree. Even more remarkably, subcortical hubs such as the basal ganglia show denser synaptic wiring among habitual interpreters."
+        },
+        {
+          "label": "C",
+          "text": "The most intensely debated question in contemporary psycholinguistics is whether this constant linguistic inhibition translates into a broader 'bilingual advantage' on non-verbal executive-function tasks, such as switching rapidly between sorting rules or ignoring distracting visual cues. Early laboratory experiments led by Ellen Bialystok reported that bilingual children and older adults consistently outperformed monolingual peers on such attention-control paradigms, sparking widespread enthusiasm among parents and policymakers alike. However, over the past decade, several large-scale replication attempts and meta-analyses encompassing thousands of participants have found either negligible differences or effects restricted to specific socio-economic subgroups."
+        },
+        {
+          "label": "D",
+          "text": "Critics such as Kenneth Paap argue that publication bias—the tendency of academic journals to favour statistically significant positive findings over null results—artificially inflated the perceived robustness of the bilingual executive advantage, while small laboratory cohorts left early studies vulnerable to random statistical noise. Defenders counter that treating 'bilingualism' as a simple binary category masks crucial behavioural variation. A person who uses two languages in strictly segregated environments—say, Bengali at home and English at work—exercises very different attentional circuits from a dense code-switcher who alternates languages within the same conversation several times a minute, continually recalibrating linguistic cues."
+        },
+        {
+          "label": "E",
+          "text": "Where scientific consensus is markedly stronger is in clinical epidemiology concerning healthy ageing. Hospital chart reviews across Canada, India, and Belgium—spanning both highly educated professionals and illiterate rural residents—indicate that lifelong bilinguals diagnosed with Alzheimer's disease or vascular dementia tend to manifest clinical symptoms four to five years later than comparable monolingual patients, even when controlling for formal education and occupational status. Crucially, post-mortem and positron-emission scans show that bilingualism does not prevent the physical accumulation of amyloid plaques or tau tangles in brain tissue; rather, it bolsters 'cognitive reserve', enabling neural networks to compensate for structural pathology far longer before behavioural decline becomes apparent."
+        },
+        {
+          "label": "F",
+          "text": "Moving forward, researchers are replacing crude monolingual-versus-bilingual comparisons with continuous models that quantify age of acquisition, daily usage entropy, and interactional context, alongside wearable audio recorders that sample natural speech outside artificial laboratory walls. While early claims that speaking two languages acts as a universal cognitive panacea were undoubtedly overstated, dismissing bilingual neuroplasticity altogether would be equally misguided. Understanding how everyday communicative habits sculpt resilient neural pathways offers valuable insights not only for language education policy, but also for public-health strategies aimed at preserving mental autonomy in rapidly ageing societies."
+        }
+      ],
+      "groups": [
+        {
+          "id": "r-p3-g1",
+          "rangeLabel": "Questions 27–31",
+          "instruction": "Do the following statements agree with the views of the writer in Reading Passage 3? Write YES if the statement agrees with the views of the writer, NO if the statement contradicts the views of the writer, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+          "type": "ynng",
+          "questions": [
+            {
+              "number": 27,
+              "type": "ynng",
+              "prompt": "Modern neuroimaging has completely disproved twentieth-century fears that bilingualism causes mental confusion.",
+              "answer": "YES",
+              "explanation": "প্যারাগ্রাফ A-তে লেখক স্পষ্ট বলেছেন: 'That verdict has been thoroughly overturned by modern neuroimaging.' (Paragraph A states that twentieth-century suspicions have been thoroughly overturned by modern neuroimaging.)"
+            },
+            {
+              "number": 28,
+              "type": "ynng",
+              "prompt": "Adults who learn a second language later in life cannot experience any measurable structural changes in the brain.",
+              "answer": "NO",
+              "explanation": "প্যারাগ্রাফ B অনুযায়ী যে প্রাপ্তবয়স্করা নিবিড় অনুশীলনের মাধ্যমে দ্বিতীয় ভাষায় দক্ষতা অর্জন করেন, তাদের মস্তিষ্কেও শনাক্তযোগ্য কর্টিকাল পুরুত্ব বৃদ্ধি দেখা যায়। (Paragraph B directly contradicts this: adults who achieve high fluency also exhibit detectable cortical thickening.)"
+            },
+            {
+              "number": 29,
+              "type": "ynng",
+              "prompt": "Academic journals should be legally required to publish all studies that produce null results.",
+              "answer": "NOT GIVEN",
+              "explanation": "প্যারাগ্রাফ D-তে publication bias-এর উল্লেখ আছে, কিন্তু জার্নালগুলোকে আইনিভাবে বাধ্য করা উচিত কি না সে বিষয়ে লেখকের কোনো মতামত নেই। (Paragraph D mentions publication bias, but the writer expresses no view on whether journals should be legally required to publish null results.)"
+            },
+            {
+              "number": 30,
+              "type": "ynng",
+              "prompt": "Early assertions that bilingualism provides a universal cognitive cure-all exaggerated the available evidence.",
+              "answer": "YES",
+              "explanation": "প্যারাগ্রাফ F-এ লেখক বলেছেন: 'early claims that speaking two languages acts as a universal cognitive panacea were undoubtedly overstated.' (Paragraph F explicitly agrees that early claims of a universal cognitive panacea were overstated.)"
+            },
+            {
+              "number": 31,
+              "type": "ynng",
+              "prompt": "Because recent replications failed to confirm every executive-function benefit, researchers should abandon the study of bilingual neuroplasticity.",
+              "answer": "NO",
+              "explanation": "প্যারাগ্রাফ F অনুযায়ী দ্বিভাষিক নিউরোপ্লাস্টিসিটিকে পুরোপুরি নাকচ করে দেওয়া সমানভাবে ভ্রান্ত হবে ('dismissing bilingual neuroplasticity altogether would be equally misguided')। (Paragraph F states dismissing bilingual neuroplasticity altogether would be equally misguided.)"
+            }
+          ]
+        },
+        {
+          "id": "r-p3-g2",
+          "rangeLabel": "Questions 32–36",
+          "instruction": "Choose the correct letter, A, B, C or D.",
+          "type": "mcq",
+          "questions": [
+            {
+              "number": 32,
+              "type": "mcq",
+              "prompt": "What do fMRI studies reveal about how a bilingual person processes speech?",
+              "options": [
+                "A. The unused language temporarily shuts down during focused conversation.",
+                "B. Both languages remain active simultaneously, requiring ongoing selection and suppression.",
+                "C. Bilinguals store each language in completely separate hemispheres of the brain.",
+                "D. Speaking a second language relies primarily on visual rather than auditory memory."
+              ],
+              "answer": "B",
+              "explanation": "প্যারাগ্রাফ A অনুযায়ী একটি ভাষায় কথা বলার সময়ও দুটি ভাষাই সক্রিয় থাকে এবং সঠিক শব্দ বাছাই ও অন্য ভাষার হস্তক্ষেপ দমন করতে হয়। (Paragraph A states both languages remain perpetually active, requiring selection of the intended item and suppression of interference.)"
+            },
+            {
+              "number": 33,
+              "type": "mcq",
+              "prompt": "Why do defenders of the bilingual advantage criticise studies that treat bilingualism as a binary category?",
+              "options": [
+                "A. Because bilinguals vary widely in how frequently and in what contexts they switch languages",
+                "B. Because most monolinguals secretly understand at least one regional dialect",
+                "C. Because brain scans are too expensive to run on large sample sizes",
+                "D. Because children and adults cannot be tested with the same sorting tasks"
+              ],
+              "answer": "A",
+              "explanation": "প্যারাগ্রাফ D-তে বলা হয়েছে বাইনারি শ্রেণিবিভাগ করলে ভিন্ন পরিবেশে ভাষা ব্যবহার বনাম ঘনঘন কোড-সুইচিংয়ের গুরুত্বপূর্ণ আচরণগত পার্থক্য ঢাকা পড়ে যায়। (Paragraph D explains that binary labels mask crucial behavioural variation, such as segregated language use versus dense code-switching.)"
+            },
+            {
+              "number": 34,
+              "type": "mcq",
+              "prompt": "What does clinical evidence from Canada, India, and Belgium suggest about lifelong bilingualism and dementia?",
+              "options": [
+                "A. It stops amyloid plaques from forming inside ageing brain cells.",
+                "B. It only benefits patients who hold university degrees.",
+                "C. It delays the outward appearance of clinical symptoms by several years.",
+                "D. It reverses vascular damage once symptoms have been diagnosed."
+              ],
+              "answer": "C",
+              "explanation": "প্যারাগ্রাফ E অনুযায়ী আজীবন দ্বিভাষিক রোগীদের মধ্যে ডিমেনশিয়ার ক্লিনিক্যাল উপসর্গ ৪ থেকে ৫ বছর পরে প্রকাশ পায়। (Paragraph E reports that lifelong bilinguals tend to manifest clinical symptoms four to five years later than comparable monolinguals.)"
+            },
+            {
+              "number": 35,
+              "type": "mcq",
+              "prompt": "How does the writer explain the protective mechanism known as 'cognitive reserve'?",
+              "options": [
+                "A. It eliminates tau tangles through increased blood flow to the parietal cortex.",
+                "B. It allows neural networks to work around physical brain damage for a longer period.",
+                "C. It replaces damaged neurons with newly generated cells from white-matter tracts.",
+                "D. It prevents age-related hearing loss from isolating older adults socially."
+              ],
+              "answer": "B",
+              "explanation": "প্যারাগ্রাফ E অনুযায়ী cognitive reserve মস্তিষ্কের নিউরাল নেটওয়ার্কগুলোকে কাঠামোগত ক্ষতির পরেও দীর্ঘ সময় ধরে তা সামাল দিতে সাহায্য করে। (Paragraph E states cognitive reserve enables neural networks to compensate for structural pathology far longer before decline appears.)"
+            },
+            {
+              "number": 36,
+              "type": "mcq",
+              "prompt": "What methodological shift does Paragraph F describe in current bilingualism research?",
+              "options": [
+                "A. Moving away from brain imaging towards paper-based vocabulary quizzes",
+                "B. Focusing exclusively on infants under two years of age",
+                "C. Adopting continuous metrics that capture acquisition age and daily interaction patterns",
+                "D. Eliminating socio-economic variables from epidemiological hospital reviews"
+              ],
+              "answer": "C",
+              "explanation": "প্যারাগ্রাফ F অনুযায়ী গবেষকরা এখন বয়স, দৈনিক ব্যবহারের বৈচিত্র্য ও যোগাযোগের প্রেক্ষাপট পরিমাপকারী continuous models ব্যবহার করছেন। (Paragraph F notes researchers are replacing binary comparisons with continuous models quantifying age of acquisition, daily usage entropy, and interactional context.)"
+            }
+          ]
+        },
+        {
+          "id": "r-p3-g3",
+          "rangeLabel": "Questions 37–40",
+          "instruction": "Complete the sentences below. Choose ONE WORD ONLY from the passage for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 37,
+              "type": "fill",
+              "prompt": "Longitudinal scans show higher grey-matter density in the left inferior parietal cortex, an area linked to ___ storage.",
+              "answer": "vocabulary",
+              "explanation": "প্যারাগ্রাফ B-তে আছে 'a region heavily implicated in vocabulary storage'। (Paragraph B states the left inferior parietal cortex is heavily implicated in vocabulary storage.)"
+            },
+            {
+              "number": 38,
+              "type": "fill",
+              "prompt": "Kenneth Paap attributes the exaggerated strength of earlier executive-function claims to publication ___.",
+              "answer": "bias",
+              "explanation": "প্যারাগ্রাফ D অনুযায়ী 'Critics such as Kenneth Paap argue that publication bias... artificially inflated' । (Paragraph D states Kenneth Paap argues publication bias artificially inflated the perceived robustness of the advantage.)"
+            },
+            {
+              "number": 39,
+              "type": "fill",
+              "prompt": "Lifelong bilingualism does not stop the physical build-up of amyloid ___ in brain tissue.",
+              "answer": "plaques",
+              "explanation": "প্যারাগ্রাফ E-তে বলা হয়েছে 'does not prevent the physical accumulation of amyloid plaques or tau tangles'। (Paragraph E states bilingualism does not prevent the physical accumulation of amyloid plaques.)"
+            },
+            {
+              "number": 40,
+              "type": "fill",
+              "prompt": "Insights from bilingual neuroplasticity may inform public-health strategies to maintain mental ___ in ageing populations.",
+              "answer": "autonomy",
+              "explanation": "প্যারাগ্রাফ F অনুযায়ী 'public-health strategies aimed at preserving mental autonomy in rapidly ageing societies'। (Paragraph F concludes that such insights aid strategies aimed at preserving mental autonomy.)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

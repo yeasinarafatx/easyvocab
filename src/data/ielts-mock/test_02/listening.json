@@ -1,0 +1,688 @@
+{
+  "testId": "test-2",
+  "title": "Academic Mock Test 02",
+  "durationMinutes": 32,
+  "parts": [
+    {
+      "part": 1,
+      "title": "Riverside Sports Club Registration",
+      "context": "You will hear a man phoning a local sports club receptionist to inquire about joining the club and signing up for classes.",
+      "audioFile": "audio/ielts/test_02/part_1.mp3",
+      "transcript": [
+        {
+          "speaker": "Receptionist",
+          "voice": "gb-female",
+          "text": "Good morning, Riverside Sports Club, Hannah speaking. How can I help?"
+        },
+        {
+          "speaker": "Callum",
+          "voice": "au-male",
+          "text": "Hi Hannah. I've just moved nearby and I'd like to join. My name's Callum Hargreaves—that's H-A-R-G-R-E-A-V-E-S."
+        },
+        {
+          "speaker": "Receptionist",
+          "voice": "gb-female",
+          "text": "Welcome, Callum! Could I take your current home address?"
+        },
+        {
+          "speaker": "Callum",
+          "voice": "au-male",
+          "text": "It's 48 Elmwood Avenue. Oh, sorry—that was my old flat! My new place is 62 Elmwood Avenue."
+        },
+        {
+          "speaker": "Receptionist",
+          "voice": "gb-female",
+          "text": "Got it, 62 Elmwood Avenue. Our Peak plan is sixty-five pounds a month, and our Off-Peak plan—access before four p.m.—is forty-two pounds."
+        },
+        {
+          "speaker": "Callum",
+          "voice": "au-male",
+          "text": "I work flexible shifts, so the Off-Peak option is ideal. Does it include the pool?"
+        },
+        {
+          "speaker": "Receptionist",
+          "voice": "gb-female",
+          "text": "Yes, both gym and pool. There's a one-off induction fee of fifteen pounds unless you pay annually. Paying monthly?"
+        },
+        {
+          "speaker": "Callum",
+          "voice": "au-male",
+          "text": "Yes, monthly please. Also, do you run weekly badminton or squash sessions?"
+        },
+        {
+          "speaker": "Receptionist",
+          "voice": "gb-female",
+          "text": "Squash is full until November, I'm afraid, but we have spaces in beginners' badminton every Thursday evening, and rowing on Saturdays."
+        },
+        {
+          "speaker": "Callum",
+          "voice": "au-male",
+          "text": "Thursday badminton sounds great! Can I book my gym induction next Tuesday?"
+        },
+        {
+          "speaker": "Receptionist",
+          "voice": "gb-female",
+          "text": "Tuesday the fourteenth is booked out—how about Wednesday the fifteenth of October at ten-thirty?"
+        },
+        {
+          "speaker": "Callum",
+          "voice": "au-male",
+          "text": "Ten-thirty on the fifteenth works. Anything I should bring besides trainers and a towel?"
+        },
+        {
+          "speaker": "Receptionist",
+          "voice": "gb-female",
+          "text": "Just a padlock for the changing-room lockers and photo ID. Your trainer will be Marcus, and you get two hours' free parking in the north car park."
+        }
+      ],
+      "groups": [
+        {
+          "id": "l-p1-g1",
+          "rangeLabel": "Questions 1–10",
+          "instruction": "Complete the form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 1,
+              "type": "fill",
+              "prompt": "Applicant surname: Callum ___",
+              "answer": "Hargreaves",
+              "explanation": "আবেদনকারী বানান করে বলেছেন: 'H-A-R-G-R-E-A-V-E-S'।"
+            },
+            {
+              "number": 2,
+              "type": "fill",
+              "prompt": "Current address: ___ Elmwood Avenue",
+              "answer": "62",
+              "acceptedAnswers": ["62", "sixty-two", "sixty two"],
+              "explanation": "তিনি প্রথমে ৪৮ বললেও পরে নিজেকে সংশোধন করে নতুন ঠিকানা ৬২ বলেছেন ('My new place is 62 Elmwood Avenue')।"
+            },
+            {
+              "number": 3,
+              "type": "fill",
+              "prompt": "Chosen membership plan: ___",
+              "answer": "Off-Peak",
+              "acceptedAnswers": ["Off-Peak", "off peak", "offpeak"],
+              "explanation": "Callum বলেছেন: 'the Off-Peak option sounds ideal'।"
+            },
+            {
+              "number": 4,
+              "type": "fill",
+              "prompt": "Monthly membership cost: £___",
+              "answer": "42",
+              "acceptedAnswers": ["42", "forty-two", "forty two"],
+              "explanation": "রিসেপশনিস্ট জানিয়েছেন Off-Peak প্ল্যানের মাসিক ফি ৪২ পাউন্ড ('is forty-two pounds')।"
+            },
+            {
+              "number": 5,
+              "type": "fill",
+              "prompt": "One-off induction fee: £___",
+              "answer": "15",
+              "acceptedAnswers": ["15", "fifteen"],
+              "explanation": "মাসিক পরিশোধ করলে এককালীন ইন্ডাকশন ফি ১৫ পাউন্ড ('a one-off induction fee of fifteen pounds')।"
+            },
+            {
+              "number": 6,
+              "type": "fill",
+              "prompt": "Weekly group class selected: ___ (Thursdays)",
+              "answer": "badminton",
+              "explanation": "স্কোয়াশ পূর্ণ থাকায় Callum বৃহস্পতিবারের badminton ক্লাস বেছে নিয়েছেন।"
+            },
+            {
+              "number": 7,
+              "type": "fill",
+              "prompt": "Gym induction date: ___ October",
+              "answer": "15",
+              "acceptedAnswers": ["15", "15th", "fifteenth"],
+              "explanation": "১৪ অক্টোবর পূর্ণ থাকায় ইন্ডাকশন বুধবার ১৫ অক্টোবর ('Wednesday the fifteenth of October') নির্ধারিত হয়েছে।"
+            },
+            {
+              "number": 8,
+              "type": "fill",
+              "prompt": "Item to bring for changing-room lockers: a ___",
+              "answer": "padlock",
+              "explanation": "রিসেপশনিস্ট বলেছেন লকারের জন্য একটি তালা আনতে হবে ('Just a padlock for the changing-room lockers')।"
+            },
+            {
+              "number": 9,
+              "type": "fill",
+              "prompt": "Assigned fitness trainer: ___",
+              "answer": "Marcus",
+              "explanation": "রিসেপশনিস্ট বলেছেন: 'Your trainer will be Marcus'।"
+            },
+            {
+              "number": 10,
+              "type": "fill",
+              "prompt": "Free parking available in the ___ car park (2 hours)",
+              "answer": "north",
+              "explanation": "উত্তর দিকের কার পার্কে ২ ঘণ্টা ফ্রি পার্কিং পাওয়া যায় ('in the north car park')।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "title": "Coastal Wildlife Reserve Visitor Briefing",
+      "context": "You will hear a park ranger giving a welcome briefing to visitors arriving at the Pelorus Coastal Wildlife Reserve.",
+      "audioFile": "audio/ielts/test_02/part_2.mp3",
+      "transcript": [
+        {
+          "speaker": "Ranger",
+          "voice": "au-female",
+          "text": "Welcome to Pelorus Coastal Wildlife Reserve. I'm Claire, senior ranger, with a few quick updates before you explore."
+        },
+        {
+          "speaker": "Ranger",
+          "voice": "au-female",
+          "text": "We opened in 1984 to protect little penguins, though our biggest conservation milestone over the past decade has been the recovery of offshore native seagrass meadows, which shelter juvenile fish."
+        },
+        {
+          "speaker": "Ranger",
+          "voice": "au-female",
+          "text": "Please note the southern cliff footpath is closed this week—not for nesting birds as in spring, but because winter swells eroded a section of the timber steps."
+        },
+        {
+          "speaker": "Ranger",
+          "voice": "au-female",
+          "text": "Our guided coastal walk leaves at eleven-fifteen. No extra ticket is needed, but please sign the clipboard inside so we can cap the group at eighteen people."
+        },
+        {
+          "speaker": "Ranger",
+          "voice": "au-female",
+          "text": "Drones are strictly banned because seabirds mistake them for birds of prey. Hand-held cameras are welcome, provided you keep flash switched off near the dunes."
+        },
+        {
+          "speaker": "Ranger",
+          "voice": "au-female",
+          "text": "Now for the five trail highlights on your map. Heron Lagoon features a new wooden hide with viewing slits for watching wading birds without startling them."
+        },
+        {
+          "speaker": "Ranger",
+          "voice": "au-female",
+          "text": "At Granite Point, low tide reveals sheltered rock pools teeming with starfish, crabs, and sea anemones."
+        },
+        {
+          "speaker": "Ranger",
+          "voice": "au-female",
+          "text": "Along Saltmarsh Boardwalk, QR audio plaques explain how indigenous coastal communities harvested medicinal plants here."
+        },
+        {
+          "speaker": "Ranger",
+          "voice": "au-female",
+          "text": "At the Old Lighthouse, the lantern room is closed for repairs, but the adjacent stone cottage hosts a free exhibition of nineteenth-century shipwreck artefacts."
+        },
+        {
+          "speaker": "Ranger",
+          "voice": "au-female",
+          "text": "Finally, Dune Ridge has picnic tables and a solar-powered drinking-water refill station—please carry all wrappers back out."
+        }
+      ],
+      "groups": [
+        {
+          "id": "l-p2-g1",
+          "rangeLabel": "Questions 11–15",
+          "instruction": "Choose the correct letter, A, B or C.",
+          "type": "mcq",
+          "questions": [
+            {
+              "number": 11,
+              "type": "mcq",
+              "prompt": "What does the ranger describe as the reserve's greatest conservation success over the past ten years?",
+              "options": [
+                "A. doubling the population of little penguins",
+                "B. restoring offshore seagrass meadows",
+                "C. removing invasive rats from the dunes"
+              ],
+              "answer": "B",
+              "explanation": "রেঞ্জার বলেছেন গত দশকের সবচেয়ে বড় সাফল্য হলো উপকূলীয় সামুদ্রিক ঘাসের (seagrass meadows) পুনরুদ্ধার। (The ranger identifies the recovery of native seagrass meadows offshore as the biggest milestone.)"
+            },
+            {
+              "number": 12,
+              "type": "mcq",
+              "prompt": "Why is the southern cliff footpath closed this week?",
+              "options": [
+                "A. Rare seabirds are currently nesting beside the trail.",
+                "B. Wave erosion damaged part of the wooden staircase.",
+                "C. A landslide blocked the main coastal tunnel."
+              ],
+              "answer": "B",
+              "explanation": "তিনি স্পষ্ট করেছেন পাখির বাসার কারণে নয়, বরং শীতকালীন ঢেউয়ের ক্ষয়ে কাঠের সিঁড়ি ক্ষতিগ্রস্ত হয়েছে ('heavy winter swells eroded a section of the timber steps')।"
+            },
+            {
+              "number": 13,
+              "type": "mcq",
+              "prompt": "What must visitors do if they wish to join the 11:15 guided walk?",
+              "options": [
+                "A. purchase an additional pass at the reception desk",
+                "B. write their name on a sign-up sheet inside the centre",
+                "C. bring their own binoculars and waterproof boots"
+              ],
+              "answer": "B",
+              "explanation": "আলাদা টিকিটের দরকার নেই, তবে দল ১৮ জনে সীমিত রাখতে ভেতরের ক্লিপবোর্ডে নাম লিখতে হবে ('sign the clipboard inside')।"
+            },
+            {
+              "number": 14,
+              "type": "mcq",
+              "prompt": "Why are drones banned inside the wildlife reserve?",
+              "options": [
+                "A. They interfere with the lighthouse radio signals.",
+                "B. They frequently crash into the cliffs during strong winds.",
+                "C. Seabirds perceive them as predatory birds."
+              ],
+              "answer": "C",
+              "explanation": "রেঞ্জার বলেছেন সামুদ্রিক পাখিরা ড্রোনকে শিকারি পাখি মনে করে ভয় পায় ('seabirds mistake them for birds of prey')।"
+            },
+            {
+              "number": 15,
+              "type": "mcq",
+              "prompt": "What rule applies to visitors using hand-held cameras near the dunes?",
+              "options": [
+                "A. They must not use camera flash.",
+                "B. They must stay inside designated photography booths.",
+                "C. They may only take photos after midday."
+              ],
+              "answer": "A",
+              "explanation": "তিনি বলেছেন বালিয়াড়ির কাছে ফ্ল্যাশ বন্ধ রাখতে হবে ('provided you keep flash switched off near the dunes')।"
+            }
+          ]
+        },
+        {
+          "id": "l-p2-g2",
+          "rangeLabel": "Questions 16–20",
+          "instruction": "What special feature is associated with each area of the Coastal Wildlife Reserve? Choose FIVE answers from the box and write the correct letter, A–G, next to Questions 16–20.",
+          "type": "match",
+          "sharedOptions": [
+            "A. a display of historical maritime objects",
+            "B. a sheltered structure for discreet birdwatching",
+            "C. an interactive audio trail on traditional plant uses",
+            "D. a cafe serving locally caught seafood",
+            "E. tidal pools rich in small marine creatures",
+            "F. a boat jetty for dolphin-spotting cruises",
+            "G. picnic seating with a water refill point"
+          ],
+          "questions": [
+            {
+              "number": 16,
+              "type": "match",
+              "prompt": "Heron Lagoon",
+              "options": ["A", "B", "C", "D", "E", "F", "G"],
+              "answer": "B",
+              "explanation": "Heron Lagoon-এ কাঠের তৈরি hide রয়েছে যেখান থেকে পাখিদের বিরক্ত না করে দেখা যায় (B)।"
+            },
+            {
+              "number": 17,
+              "type": "match",
+              "prompt": "Granite Point",
+              "options": ["A", "B", "C", "D", "E", "F", "G"],
+              "answer": "E",
+              "explanation": "Granite Point-এ ভাটার সময় রক পুলে স্টারফিশ, কাঁকড়া ও সি অ্যানিমোন দেখা যায় (E)।"
+            },
+            {
+              "number": 18,
+              "type": "match",
+              "prompt": "Saltmarsh Boardwalk",
+              "options": ["A", "B", "C", "D", "E", "F", "G"],
+              "answer": "C",
+              "explanation": "Saltmarsh Boardwalk-এ QR অডিও প্লেক রয়েছে যেখানে আদিবাসীদের ভেষজ উদ্ভিদ ব্যবহারের ইতিহাস বলা আছে (C)।"
+            },
+            {
+              "number": 19,
+              "type": "match",
+              "prompt": "Old Lighthouse",
+              "options": ["A", "B", "C", "D", "E", "F", "G"],
+              "answer": "A",
+              "explanation": "Old Lighthouse-এর পাশের কটেজে ১৯ শতকের জাহাজডুবির নিদর্শনের প্রদর্শনী রয়েছে (A)।"
+            },
+            {
+              "number": 20,
+              "type": "match",
+              "prompt": "Dune Ridge",
+              "options": ["A", "B", "C", "D", "E", "F", "G"],
+              "answer": "G",
+              "explanation": "Dune Ridge-এ পিকনিক টেবিল এবং সোলার-চালিত পানি রিফিল স্টেশন রয়েছে (G)।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "title": "University Seminar: Renewable Power Grid Storage",
+      "context": "You will hear two engineering students, Nadia and Devon, discussing their joint seminar paper on grid-scale renewable energy storage with their tutor, Dr. Hollis.",
+      "audioFile": "audio/ielts/test_02/part_3.mp3",
+      "transcript": [
+        {
+          "speaker": "Dr. Hollis",
+          "voice": "gb-male",
+          "text": "Come in, Nadia and Devon. Your outline on renewable grid storage looks sharp—why did you focus on island grids?"
+        },
+        {
+          "speaker": "Nadia",
+          "voice": "gb-female",
+          "text": "Continental cross-border data was too tangled. Island networks like Orkney and Tasmania let us measure storage without external backup distorting the numbers."
+        },
+        {
+          "speaker": "Dr. Hollis",
+          "voice": "gb-male",
+          "text": "Smart choice. Devon, how was sourcing the generation datasets?"
+        },
+        {
+          "speaker": "Devon",
+          "voice": "us-male",
+          "text": "Utilities shared spreadsheets freely, but two operators used different time intervals—fifteen-minute blocks versus hourly averages—so standardising them took a whole weekend."
+        },
+        {
+          "speaker": "Dr. Hollis",
+          "voice": "gb-male",
+          "text": "Document that in your appendix. Are you keeping the section on public opposition?"
+        },
+        {
+          "speaker": "Nadia",
+          "voice": "gb-female",
+          "text": "Devon wanted to cut it to stay purely technical, but after reading Scottish planning reports, he agreed to keep a short subsection on noise and visual concerns."
+        },
+        {
+          "speaker": "Devon",
+          "voice": "us-male",
+          "text": "Yes, local objections really mattered. Should we walk through every financial equation during our live seminar?"
+        },
+        {
+          "speaker": "Dr. Hollis",
+          "voice": "gb-male",
+          "text": "Definitely not. Put the equations in your printed handout and use slides to compare technologies."
+        },
+        {
+          "speaker": "Nadia",
+          "voice": "gb-female",
+          "text": "For lithium-ion batteries, they respond in milliseconds, but costs rise sharply beyond four to six hours of storage."
+        },
+        {
+          "speaker": "Devon",
+          "voice": "us-male",
+          "text": "Pumped-hydro reservoirs last decades, yet you're constrained by local topography—you need two reservoirs at different elevations."
+        },
+        {
+          "speaker": "Nadia",
+          "voice": "gb-female",
+          "text": "Green hydrogen suits seasonal storage, but converting electricity to gas and back wastes over half the original energy."
+        },
+        {
+          "speaker": "Devon",
+          "voice": "us-male",
+          "text": "Compressed-air storage in salt caverns is cheap at scale, yet many pilot plants burn natural gas to reheat the expanding air."
+        },
+        {
+          "speaker": "Nadia",
+          "voice": "gb-female",
+          "text": "Vanadium flow batteries barely degrade over thousands of cycles, though their upfront capital price is still too steep for small rural utilities."
+        },
+        {
+          "speaker": "Dr. Hollis",
+          "voice": "gb-male",
+          "text": "Excellent. Conclude by pairing fast-response batteries with long-duration storage."
+        }
+      ],
+      "groups": [
+        {
+          "id": "l-p3-g1",
+          "rangeLabel": "Questions 21–25",
+          "instruction": "Choose the correct letter, A, B or C.",
+          "type": "mcq",
+          "questions": [
+            {
+              "number": 21,
+              "type": "mcq",
+              "prompt": "Why did Nadia and Devon decide to focus their paper on island power grids?",
+              "options": [
+                "A. Continental grid operators refused to share their statistics.",
+                "B. Island grids allow storage to be measured without outside grid interference.",
+                "C. Both students had previously completed fieldwork in Tasmania."
+              ],
+              "answer": "B",
+              "explanation": "Nadia বলেছেন দ্বীপ গ্রিডগুলোতে বাইরের ব্যাকআপের প্রভাব ছাড়াই স্টোরেজের কার্যকারিতা সঠিকভাবে পরিমাপ করা যায়। (Nadia explains island networks let them measure storage without external backup distorting the numbers.)"
+            },
+            {
+              "number": 22,
+              "type": "mcq",
+              "prompt": "What was the main difficulty Devon encountered with the utility datasets?",
+              "options": [
+                "A. Reconciling incompatible time intervals across different operators",
+                "B. Paying subscription fees to download historical spreadsheets",
+                "C. Missing records during winter storm blackouts"
+              ],
+              "answer": "A",
+              "explanation": "Devon বলেছেন দুটি অপারেটর ভিন্ন সময়ের ব্যবধানে (১৫ মিনিট বনাম ১ ঘণ্টা) ডেটা রেকর্ড করেছিল, যা একীভূত করতে পুরো সাপ্তাহিক ছুটি লেগে যায়।"
+            },
+            {
+              "number": 23,
+              "type": "mcq",
+              "prompt": "What did the two students eventually agree regarding public opposition to storage projects?",
+              "options": [
+                "A. To remove the topic entirely so the paper stays purely technical",
+                "B. To include a brief section addressing local noise and visual objections",
+                "C. To conduct their own survey of Scottish residents"
+              ],
+              "answer": "B",
+              "explanation": "স্কটিশ পরিকল্পনা প্রতিবেদন পড়ার পর Devon রাজি হয়েছেন শব্দ ও দৃশ্যগত আপত্তি নিয়ে একটি সংক্ষিপ্ত উপ-অনুচ্ছেদ রাখতে ('keep a short subsection on noise and visual concerns')।"
+            },
+            {
+              "number": 24,
+              "type": "mcq",
+              "prompt": "What advice does Dr. Hollis give about the financial equations during the live seminar?",
+              "options": [
+                "A. Explain each step slowly on the whiteboard.",
+                "B. Leave them out of the project altogether.",
+                "C. Place them in the printed handout instead of the slides."
+              ],
+              "answer": "C",
+              "explanation": "Dr. Hollis পরামর্শ দিয়েছেন সমীকরণগুলো হ্যান্ডআউটে দিতে এবং স্লাইডে প্রযুক্তির তুলনা দেখাতে ('Put the equations in your handout')।"
+            },
+            {
+              "number": 25,
+              "type": "mcq",
+              "prompt": "What final recommendation does Dr. Hollis suggest for their conclusion?",
+              "options": [
+                "A. Combining rapid-response batteries with long-duration storage systems",
+                "B. Relying solely on government subsidies to lower battery prices",
+                "C. Expanding nuclear power rather than investing in grid storage"
+              ],
+              "answer": "A",
+              "explanation": "Dr. Hollis উপসংহারে দ্রুত-প্রতিক্রিয়াশীল ব্যাটারির সাথে দীর্ঘমেয়াদি স্টোরেজ সমন্বয়ের কথা বলতে বলেছেন ('pairing fast-response batteries with long-duration storage')।"
+            }
+          ]
+        },
+        {
+          "id": "l-p3-g2",
+          "rangeLabel": "Questions 26–30",
+          "instruction": "What main drawback or limitation do the students identify for each energy storage technology? Choose FIVE answers from the box and write the correct letter, A–G, next to Questions 26–30.",
+          "type": "match",
+          "sharedOptions": [
+            "A. It suffers major energy losses during round-trip conversion.",
+            "B. It requires very specific geographical elevation features.",
+            "C. It poses severe fire hazards in densely populated suburbs.",
+            "D. It becomes uneconomical for storage lasting beyond several hours.",
+            "E. It often still depends on fossil fuel during the discharge phase.",
+            "F. Its initial installation cost is prohibitive for smaller utilities.",
+            "G. Its storage tanks corrode rapidly in coastal climates."
+          ],
+          "questions": [
+            {
+              "number": 26,
+              "type": "match",
+              "prompt": "Lithium-ion batteries",
+              "options": ["A", "B", "C", "D", "E", "F", "G"],
+              "answer": "D",
+              "explanation": "৪ থেকে ৬ ঘণ্টার বেশি শক্তি সংরক্ষণের চেষ্টা করলে এর খরচ দ্রুত বেড়ে যায় (D)।"
+            },
+            {
+              "number": 27,
+              "type": "match",
+              "prompt": "Pumped-hydro reservoirs",
+              "options": ["A", "B", "C", "D", "E", "F", "G"],
+              "answer": "B",
+              "explanation": "এটি স্থানীয় ভূপ্রকৃতির (topography) ওপর নির্ভরশীল—ভিন্ন উচ্চতায় দুটি জলাধার লাগে (B)।"
+            },
+            {
+              "number": 28,
+              "type": "match",
+              "prompt": "Green hydrogen",
+              "options": ["A", "B", "C", "D", "E", "F", "G"],
+              "answer": "A",
+              "explanation": "বিদ্যুৎ থেকে গ্যাস ও আবার বিদ্যুতে রূপান্তরে অর্ধেকের বেশি শক্তি নষ্ট হয় (A)।"
+            },
+            {
+              "number": 29,
+              "type": "match",
+              "prompt": "Compressed-air storage",
+              "options": ["A", "B", "C", "D", "E", "F", "G"],
+              "answer": "E",
+              "explanation": "বাতাস গরম করতে অনেক পাইলট প্ল্যান্ট এখনো প্রাকৃতিক গ্যাস (জীবাশ্ম জ্বালানি) পোড়ায় (E)।"
+            },
+            {
+              "number": 30,
+              "type": "match",
+              "prompt": "Vanadium flow batteries",
+              "options": ["A", "B", "C", "D", "E", "F", "G"],
+              "answer": "F",
+              "explanation": "এর প্রাথমিক মূলধন ব্যয় (upfront capital price) ছোট গ্রামীণ ইউটিলিটির জন্য এখনো খুব বেশি (F)।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 4,
+      "title": "Lecture: The Architecture of Concert Hall Acoustics",
+      "context": "You will hear an architecture professor giving a lecture on how the physical design of concert halls shapes musical sound.",
+      "audioFile": "audio/ielts/test_02/part_4.mp3",
+      "transcript": [
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "Good afternoon. Today we're examining how concert halls are engineered to deliver rich orchestral sound without electronic amplification."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "Room acoustics began in 1895, when Harvard physicist Wallace Clement Sabine fixed a terrible echo in a university lecture theatre. Using organ pipes and seat cushions, he linked room volume and absorption to reverberation time."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "For symphonies, designers target roughly two seconds of decay. If it's much shorter, violins sound dry and brittle; if too long, fast passages blur together."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "Hall geometry is equally vital. Celebrated venues like Vienna's Musikverein use a rectangular 'shoebox' plan: closely spaced side walls bounce sound rapidly to both ears, creating a sensation of envelopment."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "Later, Hans Scharoun pioneered the 'vineyard' layout at the Berlin Philharmonie, seating listeners in terraces around the orchestra with angled wooden panels reflecting sound sideways."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "Surface texture also matters. Flat plaster causes harsh glare, whereas balconies, statues, and sculpted timber fins scatter high-frequency waves evenly—a property called diffusion."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "Audiences pose another challenge: human bodies and heavy coats absorb sound, making empty rehearsals sound livelier. Modern concert seats therefore use perforated undersides with special fabric matching a seated listener's absorption."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "Before construction begins, engineers test a one-to-ten scale physical model with ultrasonic pulses alongside computer simulations."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "Finally, multipurpose venues install motorised banners and adjustable ceiling canopies so technicians can retune acoustics in minutes for jazz or drama."
+        }
+      ],
+      "groups": [
+        {
+          "id": "l-p4-g1",
+          "rangeLabel": "Questions 31–40",
+          "instruction": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 31,
+              "type": "fill",
+              "prompt": "In 1895, Wallace Clement Sabine was asked to correct an echo problem in a university ___ theatre.",
+              "answer": "lecture",
+              "explanation": "অধ্যাপক বলেছেন Sabine-কে একটি নতুন 'lecture theatre'-এর প্রতিধ্বনি সমস্যা ঠিক করতে বলা হয়েছিল।"
+            },
+            {
+              "number": 32,
+              "type": "fill",
+              "prompt": "Sabine conducted early acoustic tests using organ pipes and seat ___.",
+              "answer": "cushions",
+              "explanation": "অডিওতে বলা হয়েছে: 'experiments using organ pipes and seat cushions'।"
+            },
+            {
+              "number": 33,
+              "type": "fill",
+              "prompt": "If reverberation time is too short, string instruments such as ___ sound dry.",
+              "answer": "violins",
+              "explanation": "অধ্যাপক বলেছেন: 'If the decay is much shorter, violins sound dry and brittle'।"
+            },
+            {
+              "number": 34,
+              "type": "fill",
+              "prompt": "In a rectangular 'shoebox' hall, sound bouncing off the side walls creates a strong sense of ___.",
+              "answer": "envelopment",
+              "explanation": "অডিও অনুযায়ী পাশের দেয়ালের প্রতিফলন 'a thrilling sensation of envelopment' তৈরি করে।"
+            },
+            {
+              "number": 35,
+              "type": "fill",
+              "prompt": "In 'vineyard' halls like the Berlin Philharmonie, angled wooden ___ reflect sound sideways between terraces.",
+              "answer": "panels",
+              "explanation": "অডিওতে বলা হয়েছে: 'designers position angled wooden panels between each terrace'।"
+            },
+            {
+              "number": 36,
+              "type": "fill",
+              "prompt": "Sculpted surfaces scatter high-frequency sound evenly—a process called ___.",
+              "answer": "diffusion",
+              "explanation": "অধ্যাপক বলেছেন: 'a property known as diffusion'।"
+            },
+            {
+              "number": 37,
+              "type": "fill",
+              "prompt": "Because audiences and heavy ___ absorb sound, empty halls sound livelier during rehearsals.",
+              "answer": "coats",
+              "explanation": "অডিও অনুযায়ী: 'Human bodies and winter coats absorb substantial acoustic energy'।"
+            },
+            {
+              "number": 38,
+              "type": "fill",
+              "prompt": "Modern concert seats use specially chosen ___ to mimic the sound absorption of a seated person.",
+              "answer": "fabric",
+              "explanation": "অডিওতে বলা হয়েছে: 'whose fabric absorbs nearly the same sound energy as a seated listener'।"
+            },
+            {
+              "number": 39,
+              "type": "fill",
+              "prompt": "Engineers test a scale physical ___ with ultrasonic pulses before construction begins.",
+              "answer": "model",
+              "explanation": "অধ্যাপক বলেছেন: 'build a one-to-ten scale physical model and test it with ultrasonic pulses'।"
+            },
+            {
+              "number": 40,
+              "type": "fill",
+              "prompt": "Multipurpose halls use motorised banners and movable ceiling ___ to adjust acoustics rapidly.",
+              "answer": "canopies",
+              "explanation": "অডিও অনুযায়ী: 'incorporate motorised banners and adjustable ceiling canopies'।"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

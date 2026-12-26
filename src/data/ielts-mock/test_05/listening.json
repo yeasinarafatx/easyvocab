@@ -1,0 +1,703 @@
+{
+  "testId": "test-5",
+  "title": "Academic Mock Test 05",
+  "durationMinutes": 32,
+  "parts": [
+    {
+      "part": 1,
+      "title": "Harbour Conservation Volunteer Orientation",
+      "context": "You will hear a telephone conversation between a harbour conservation coordinator and a new volunteer signing up for an orientation weekend.",
+      "audioFile": "audio/ielts/test_05/part_1.mp3",
+      "transcript": [
+        {
+          "speaker": "Coordinator",
+          "voice": "gb-female",
+          "text": "Good morning, Portway Harbour Conservation Trust, Hannah speaking. How can I help you?"
+        },
+        {
+          "speaker": "Volunteer",
+          "voice": "us-male",
+          "text": "Hi Hannah! I'm calling to register for the weekend volunteer orientation. My name is Daniel Brooks—that's B-R-O-O-K-S."
+        },
+        {
+          "speaker": "Coordinator",
+          "voice": "gb-female",
+          "text": "Lovely, Daniel. Let me take a few details. Which district do you live in? We group carpools by area."
+        },
+        {
+          "speaker": "Volunteer",
+          "voice": "us-male",
+          "text": "I'm staying near the east quay, on 42 Marina Terrace—just ten minutes from the ferry pier."
+        },
+        {
+          "speaker": "Coordinator",
+          "voice": "gb-female",
+          "text": "Great, 42 Marina Terrace. And what's the best mobile number to reach you if the tide timetable changes?"
+        },
+        {
+          "speaker": "Volunteer",
+          "voice": "us-male",
+          "text": "Sure, it's 07842 619 305. Also, I'm a marine biology postgraduate, so I'd love to help with the seagrass survey if there's space."
+        },
+        {
+          "speaker": "Coordinator",
+          "voice": "gb-female",
+          "text": "That's ideal! We have two orientation shifts this Saturday. The morning slot is full, so I'll put you down for the 1:30 afternoon induction at the Boathouse."
+        },
+        {
+          "speaker": "Volunteer",
+          "voice": "us-male",
+          "text": "One-thirty at the Boathouse works fine. Do I need to bring my own waterproof boots or safety vest?"
+        },
+        {
+          "speaker": "Coordinator",
+          "voice": "gb-female",
+          "text": "We lend out high-visibility vests and thick rubber gloves, but please bring sturdy waterproof boots and a refillable bottle of water."
+        },
+        {
+          "speaker": "Volunteer",
+          "voice": "us-male",
+          "text": "Got it. Is there a deposit for the equipment locker or anything like that?"
+        },
+        {
+          "speaker": "Coordinator",
+          "voice": "gb-female",
+          "text": "Just a refundable deposit of 15 pounds—paid by card only, no cash. Once you finish your training, you'll receive a digital pass and a free ferry discount."
+        },
+        {
+          "speaker": "Volunteer",
+          "voice": "us-male",
+          "text": "Sounds great! One last question—if I have a peanut allergy, should I mention that for the tea break?"
+        },
+        {
+          "speaker": "Coordinator",
+          "voice": "gb-female",
+          "text": "Definitely, I'll note 'peanuts' under medical allergies right now. See you on Saturday at the Boathouse, Daniel!"
+        }
+      ],
+      "groups": [
+        {
+          "id": "t5-l-p1-g1",
+          "rangeLabel": "Questions 1–10",
+          "instruction": "Complete the registration form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 1,
+              "type": "fill",
+              "prompt": "Volunteer Surname: Daniel ___",
+              "answer": "Brooks",
+              "acceptedAnswers": [],
+              "explanation": "Volunteer নিজের নাম বানান করে বলেন: 'Daniel Brooks—that's B-R-O-O-K-S'।"
+            },
+            {
+              "number": 2,
+              "type": "fill",
+              "prompt": "Street Address: 42 ___ Terrace",
+              "answer": "Marina",
+              "acceptedAnswers": [],
+              "explanation": "Volunteer ঠিকানা বলেন: '42 Marina Terrace'।"
+            },
+            {
+              "number": 3,
+              "type": "fill",
+              "prompt": "Contact Mobile Number: ___",
+              "answer": "07842 619 305",
+              "acceptedAnswers": ["07842619305"],
+              "explanation": "Volunteer মোবাইল নম্বর দেন: '07842 619 305'।"
+            },
+            {
+              "number": 4,
+              "type": "fill",
+              "prompt": "Preferred Project: ___ survey",
+              "answer": "seagrass",
+              "acceptedAnswers": [],
+              "explanation": "Volunteer বলেন: 'I'd love to help with the seagrass survey'।"
+            },
+            {
+              "number": 5,
+              "type": "fill",
+              "prompt": "Orientation Start Time (Saturday): ___ p.m.",
+              "answer": "1:30",
+              "acceptedAnswers": ["1.30", "one thirty"],
+              "explanation": "Coordinator বলেন: 'I'll put you down for the 1:30 afternoon induction'।"
+            },
+            {
+              "number": 6,
+              "type": "fill",
+              "prompt": "Meeting Location: The ___",
+              "answer": "Boathouse",
+              "acceptedAnswers": [],
+              "explanation": "Coordinator বলেন: 'afternoon induction at the Boathouse'।"
+            },
+            {
+              "number": 7,
+              "type": "fill",
+              "prompt": "Items provided by Trust: safety vests and rubber ___",
+              "answer": "gloves",
+              "acceptedAnswers": [],
+              "explanation": "Coordinator বলেন: 'We lend out high-visibility vests and thick rubber gloves'।"
+            },
+            {
+              "number": 8,
+              "type": "fill",
+              "prompt": "Items volunteer must bring: waterproof ___ and a water bottle",
+              "answer": "boots",
+              "acceptedAnswers": [],
+              "explanation": "Coordinator বলেন: 'please bring sturdy waterproof boots and a refillable bottle of water'।"
+            },
+            {
+              "number": 9,
+              "type": "fill",
+              "prompt": "Refundable Locker Deposit: £___ (card only)",
+              "answer": "15",
+              "acceptedAnswers": ["fifteen"],
+              "explanation": "Coordinator বলেন: 'a refundable deposit of 15 pounds—paid by card only'।"
+            },
+            {
+              "number": 10,
+              "type": "fill",
+              "prompt": "Medical / Dietary Note: allergic to ___",
+              "answer": "peanuts",
+              "acceptedAnswers": ["peanut"],
+              "explanation": "Coordinator বলেন: 'I'll note \"peanuts\" under medical allergies right now'।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "title": "National Astronomical Observatory Visitor Guide",
+      "context": "You will hear a visitor guide introducing the facilities and evening programme at the National Astronomical Observatory.",
+      "audioFile": "audio/ielts/test_05/part_2.mp3",
+      "transcript": [
+        {
+          "speaker": "Guide",
+          "voice": "gb-male",
+          "text": "Welcome to the National Astronomical Observatory on Beacon Hill. Here is a brief orientation before we visit the domes."
+        },
+        {
+          "speaker": "Guide",
+          "voice": "gb-male",
+          "text": "People often assume we built up here to escape city traffic noise, but the real reason was to rise above the low coastal mist blanketing the valley."
+        },
+        {
+          "speaker": "Guide",
+          "voice": "gb-male",
+          "text": "Because telescopes need dark-adapted eyes, white-light torches and phone screens are strictly banned outdoors. You may borrow a free red-light lantern at reception."
+        },
+        {
+          "speaker": "Guide",
+          "voice": "gb-male",
+          "text": "Stargazing starts at 8:30. If clouds roll in, we never cancel; instead, everyone moves into the digital planetarium for a live forty-minute simulation."
+        },
+        {
+          "speaker": "Guide",
+          "voice": "gb-male",
+          "text": "For transport, the last shuttle minibus to the railway station leaves at 10:15 sharp from the north gate, since private taxis rarely come up the hill at night."
+        },
+        {
+          "speaker": "Guide",
+          "voice": "gb-male",
+          "text": "Now for our five main buildings tonight. First, the Meridian Dome houses our restored 1898 brass refractor—our oldest working telescope."
+        },
+        {
+          "speaker": "Guide",
+          "voice": "gb-male",
+          "text": "Next door, the Solar Pavilion currently hosts a hands-on meteorite display where you can touch an iron space rock."
+        },
+        {
+          "speaker": "Guide",
+          "voice": "gb-male",
+          "text": "Across the courtyard in the Herschel Wing, Dr. Patel is running an astrophotography workshop for visitors with cameras."
+        },
+        {
+          "speaker": "Guide",
+          "voice": "gb-male",
+          "text": "Along the ridge, the Radio Dish Terrace is closed this month while engineers upgrade its tracking motors."
+        },
+        {
+          "speaker": "Guide",
+          "voice": "gb-male",
+          "text": "Finally, the Kepler Annex stays open until 10:00, serving hot chocolate and snacks, and selling star charts. Enjoy your evening!"
+        }
+      ],
+      "groups": [
+        {
+          "id": "t5-l-p2-g1",
+          "rangeLabel": "Questions 11–15",
+          "instruction": "Choose the correct letter, A, B, or C.",
+          "type": "mcq",
+          "questions": [
+            {
+              "number": 11,
+              "type": "mcq",
+              "prompt": "Why was the observatory originally built on Beacon Hill?",
+              "options": [
+                "A. To avoid noise from city traffic",
+                "B. To sit above the low mist in the valley",
+                "C. To be close to the regional railway line"
+              ],
+              "answer": "B",
+              "acceptedAnswers": [],
+              "explanation": "Guide বলেন: 'the real reason was to rise above the low coastal mist that frequently blankets the valley below'।"
+            },
+            {
+              "number": 12,
+              "type": "mcq",
+              "prompt": "What lighting rule must visitors follow outdoors?",
+              "options": [
+                "A. Use only red-light lanterns borrowed from reception",
+                "B. Keep phone screens turned down to minimum brightness",
+                "C. Bring their own white-light torches for the footpaths"
+              ],
+              "answer": "A",
+              "acceptedAnswers": [],
+              "explanation": "Guide বলেন white-light torches ও phone screens নিষিদ্ধ; reception থেকে 'dim red-light lantern' ধার নেওয়া যায়।"
+            },
+            {
+              "number": 13,
+              "type": "mcq",
+              "prompt": "What happens if the sky becomes too cloudy for stargazing?",
+              "options": [
+                "A. Visitors receive a refund for another night.",
+                "B. The session is delayed until midnight.",
+                "C. Guests attend a live show inside the planetarium."
+              ],
+              "answer": "C",
+              "acceptedAnswers": [],
+              "explanation": "Guide বলেন: 'we never cancel the evening; instead, we move everyone into the digital planetarium for a live forty-minute simulation'।"
+            },
+            {
+              "number": 14,
+              "type": "mcq",
+              "prompt": "When does the final shuttle bus depart for the railway station?",
+              "options": [
+                "A. 10:00 p.m.",
+                "B. 10:10 p.m.",
+                "C. 10:15 p.m."
+              ],
+              "answer": "C",
+              "acceptedAnswers": [],
+              "explanation": "Guide বলেন: 'the last shuttle minibus back down to the railway station leaves at 10:15 sharp'।"
+            },
+            {
+              "number": 15,
+              "type": "mcq",
+              "prompt": "Why should visitors avoid relying on private taxis after the event?",
+              "options": [
+                "A. Taxis are not permitted inside the north gate.",
+                "B. Drivers seldom travel up the hill at night.",
+                "C. Fares double after 10:00 p.m."
+              ],
+              "answer": "B",
+              "acceptedAnswers": [],
+              "explanation": "Guide বলেন: 'private taxis rarely come up the hill at night'।"
+            }
+          ]
+        },
+        {
+          "id": "t5-l-p2-g2",
+          "rangeLabel": "Questions 16–20",
+          "instruction": "What feature or status applies to each observatory building tonight? Choose FIVE answers from the box and select the correct letter, A–G.",
+          "type": "match",
+          "sharedOptions": [
+            "A. Temporarily closed for engineering upgrades",
+            "B. Offers refreshments and star charts",
+            "C. Houses a nineteenth-century telescope",
+            "D. Hosts a hands-on meteorite exhibition",
+            "E. Requires advance online ticket booking",
+            "F. Runs a camera astrophotography workshop",
+            "G. Reserved exclusively for school groups"
+          ],
+          "questions": [
+            {
+              "number": 16,
+              "type": "match",
+              "prompt": "Meridian Dome",
+              "answer": "C",
+              "acceptedAnswers": [],
+              "explanation": "Guide বলেন Meridian Dome-এ রয়েছে 'our restored 1898 brass refractor, which is our oldest working telescope' (C)।"
+            },
+            {
+              "number": 17,
+              "type": "match",
+              "prompt": "Solar Pavilion",
+              "answer": "D",
+              "acceptedAnswers": [],
+              "explanation": "Guide বলেন Solar Pavilion-এ রয়েছে 'a hands-on meteorite display where you can actually touch an iron space rock' (D)।"
+            },
+            {
+              "number": 18,
+              "type": "match",
+              "prompt": "Herschel Wing",
+              "answer": "F",
+              "acceptedAnswers": [],
+              "explanation": "Guide বলেন Herschel Wing-এ Dr. Patel 'will run a short astrophotography workshop there for visitors who brought their own cameras' (F)।"
+            },
+            {
+              "number": 19,
+              "type": "match",
+              "prompt": "Radio Dish Terrace",
+              "answer": "A",
+              "acceptedAnswers": [],
+              "explanation": "Guide বলেন Radio Dish Terrace 'is closed to the public this month while engineers upgrade its tracking motors' (A)।"
+            },
+            {
+              "number": 20,
+              "type": "match",
+              "prompt": "Kepler Annex",
+              "answer": "B",
+              "acceptedAnswers": [],
+              "explanation": "Guide বলেন Kepler Annex-এ 'serving hot chocolate and snacks, and selling star charts' পাওয়া যায় (B)।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "title": "Coral Reef Restoration Literature Review",
+      "context": "You will hear two marine science students, Liam and Priya, discussing their coral reef restoration literature review with their tutor, Dr. Evans.",
+      "audioFile": "audio/ielts/test_05/part_3.mp3",
+      "transcript": [
+        {
+          "speaker": "Dr. Evans",
+          "voice": "au-female",
+          "text": "Come in, Liam and Priya. How is your literature review on coral reef restoration coming along?"
+        },
+        {
+          "speaker": "Liam",
+          "voice": "gb-male",
+          "text": "Pretty well overall, Dr. Evans, though we're finding that many published trials only monitor transplanted corals for six to twelve months. That makes it hard to judge whether the reefs actually survive major heatwaves."
+        },
+        {
+          "speaker": "Priya",
+          "voice": "gb-female",
+          "text": "Exactly. Initially I thought lack of funding was the main gap in the papers, but the real weakness is inconsistent reporting—half the studies don't even specify the water depth or baseline bleaching rate."
+        },
+        {
+          "speaker": "Dr. Evans",
+          "voice": "au-female",
+          "text": "That's a sharp methodological critique. Make sure you highlight that in your introduction. What about the section comparing restoration costs?"
+        },
+        {
+          "speaker": "Liam",
+          "voice": "gb-male",
+          "text": "We were surprised there. Labour and boat charter fees take up far more of the budget than the nursery materials themselves."
+        },
+        {
+          "speaker": "Priya",
+          "voice": "gb-female",
+          "text": "Yes, and Dr. Evans, should we include the Maldives resort case study we mentioned last week?"
+        },
+        {
+          "speaker": "Dr. Evans",
+          "voice": "au-female",
+          "text": "I'd leave that one out—it wasn't peer-reviewed, so it could weaken your academic rigour. Stick to journal articles from the last ten years."
+        },
+        {
+          "speaker": "Liam",
+          "voice": "gb-male",
+          "text": "Fair point. For our main body, we've grouped five restoration techniques by their key advantage or limitation. First, coral micro-fragmentation—cutting massive corals into tiny pieces speeds up their growth dramatically."
+        },
+        {
+          "speaker": "Priya",
+          "voice": "gb-female",
+          "text": "Second, larval seeding—collecting spawn during mass events and releasing it over degraded reefs. It covers huge areas cheaply, though survival rates in the first month remain quite low."
+        },
+        {
+          "speaker": "Liam",
+          "voice": "gb-male",
+          "text": "Third is 3D-printed artificial reefs. They mimic natural crevices well, but transporting heavy concrete modules underwater is logistically difficult."
+        },
+        {
+          "speaker": "Priya",
+          "voice": "gb-female",
+          "text": "Fourth, selective breeding of heat-tolerant strains—that looks promising for warming oceans, yet ecologists worry it might narrow genetic diversity."
+        },
+        {
+          "speaker": "Dr. Evans",
+          "voice": "au-female",
+          "text": "And your fifth technique—acoustic enrichment, playing recordings of healthy reefs underwater? That's fascinating because it attracts juvenile fish and coral larvae back to damaged sites. Write that up cleanly and send me the draft by Friday."
+        }
+      ],
+      "groups": [
+        {
+          "id": "t5-l-p3-g1",
+          "rangeLabel": "Questions 21–25",
+          "instruction": "Choose the correct letter, A, B, or C.",
+          "type": "mcq",
+          "questions": [
+            {
+              "number": 21,
+              "type": "mcq",
+              "prompt": "What concern does Liam raise about existing coral restoration trials?",
+              "options": [
+                "A. They rarely include tropical species.",
+                "B. Their monitoring periods are too short to assess heatwave survival.",
+                "C. They rely too heavily on laboratory tanks."
+              ],
+              "answer": "B",
+              "acceptedAnswers": [],
+              "explanation": "Liam বলেন trials কেবল ৬–১২ মাস মনিটর করে, ফলে 'hard to judge whether the reefs actually survive major heatwaves'।"
+            },
+            {
+              "number": 22,
+              "type": "mcq",
+              "prompt": "What does Priya now consider the biggest weakness in the published papers?",
+              "options": [
+                "A. Insufficient government funding",
+                "B. Overly small sample sizes",
+                "C. Inconsistent reporting of basic site conditions"
+              ],
+              "answer": "C",
+              "acceptedAnswers": [],
+              "explanation": "Priya বলেন: 'the real weakness is inconsistent reporting—half the studies don't even specify the water depth or baseline bleaching rate'।"
+            },
+            {
+              "number": 23,
+              "type": "mcq",
+              "prompt": "What surprised the students about the cost of coral restoration?",
+              "options": [
+                "A. Staff and boat hire cost more than nursery supplies.",
+                "B. Nursery frames are the single largest expense.",
+                "C. Equipment prices have doubled over the past decade."
+              ],
+              "answer": "A",
+              "acceptedAnswers": [],
+              "explanation": "Liam বলেন: 'Labour and boat charter fees take up far more of the budget than the nursery materials themselves'।"
+            },
+            {
+              "number": 24,
+              "type": "mcq",
+              "prompt": "Why does Dr. Evans advise omitting the Maldives resort case study?",
+              "options": [
+                "A. It is more than ten years old.",
+                "B. It lacks peer-reviewed academic verification.",
+                "C. It focuses on mangroves rather than corals."
+              ],
+              "answer": "B",
+              "acceptedAnswers": [],
+              "explanation": "Dr. Evans বলেন: 'it wasn't peer-reviewed, so it could weaken your academic rigour'।"
+            },
+            {
+              "number": 25,
+              "type": "mcq",
+              "prompt": "When does Dr. Evans want to receive the students' written draft?",
+              "options": [
+                "A. By Friday",
+                "B. Next Monday",
+                "C. At the end of the month"
+              ],
+              "answer": "A",
+              "acceptedAnswers": [],
+              "explanation": "Dr. Evans শেষে বলেন: 'Write that up cleanly and send me the draft by Friday'।"
+            }
+          ]
+        },
+        {
+          "id": "t5-l-p3-g2",
+          "rangeLabel": "Questions 26–30",
+          "instruction": "What key characteristic is associated with each coral restoration technique? Choose FIVE answers from the box and select the correct letter, A–G.",
+          "type": "match",
+          "sharedOptions": [
+            "A. Uses underwater sound to lure young marine life",
+            "B. Risk of reducing genetic variety in reef populations",
+            "C. Difficult to transport heavy structures underwater",
+            "D. Significantly accelerates coral growth rates",
+            "E. Requires expensive chemical fertilisers",
+            "F. Covers large zones cheaply but has low early survival",
+            "G. Only effective in cold temperate waters"
+          ],
+          "questions": [
+            {
+              "number": 26,
+              "type": "match",
+              "prompt": "Coral micro-fragmentation",
+              "answer": "D",
+              "acceptedAnswers": [],
+              "explanation": "Liam বলেন micro-fragmentation 'speeds up their growth dramatically' (D)।"
+            },
+            {
+              "number": 27,
+              "type": "match",
+              "prompt": "Larval seeding",
+              "answer": "F",
+              "acceptedAnswers": [],
+              "explanation": "Priya বলেন larval seeding 'covers huge areas cheaply, though survival rates in the first month remain quite low' (F)।"
+            },
+            {
+              "number": 28,
+              "type": "match",
+              "prompt": "3D-printed artificial reefs",
+              "answer": "C",
+              "acceptedAnswers": [],
+              "explanation": "Liam বলেন 'transporting heavy concrete modules underwater is logistically difficult' (C)।"
+            },
+            {
+              "number": 29,
+              "type": "match",
+              "prompt": "Selective breeding",
+              "answer": "B",
+              "acceptedAnswers": [],
+              "explanation": "Priya বলেন ecologists worry 'it might narrow genetic diversity' (B)।"
+            },
+            {
+              "number": 30,
+              "type": "match",
+              "prompt": "Acoustic enrichment",
+              "answer": "A",
+              "acceptedAnswers": [],
+              "explanation": "Dr. Evans বলেন playing recordings of healthy reefs 'attracts juvenile fish and coral larvae back to damaged sites' (A)।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 4,
+      "title": "Lecture: The Microbiology of Food Fermentation",
+      "context": "You will hear part of a food science lecture on the history, microbiology, and modern applications of food fermentation.",
+      "audioFile": "audio/ielts/test_05/part_4.mp3",
+      "transcript": [
+        {
+          "speaker": "Professor",
+          "voice": "gb-female",
+          "text": "Today we're examining food fermentation—one of humanity's oldest biotechnologies, practised for nine thousand years across agricultural cultures."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-female",
+          "text": "Fermentation is a metabolic process where bacteria, yeasts, or moulds break down carbohydrates in the absence of oxygen. Before refrigeration, it served primarily for preservation, stopping harvests from spoiling."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-female",
+          "text": "In lactic acid fermentation—used for yoghurt, sauerkraut, and kimchi—bacteria convert sugars into acid. That sharp drop in pH inhibits harmful pathogens and creates a tangy flavour."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-female",
+          "text": "In alcoholic fermentation, yeasts transform sugars into ethanol and carbon dioxide. In breadmaking, those trapped gas bubbles give the dough a light, airy texture before baking drives off the alcohol."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-female",
+          "text": "A third tradition uses filamentous moulds, notably Aspergillus oryzae, known as koji. Grown on rice or soybeans, koji secretes enzymes that break proteins into savoury amino acids for miso and soy sauce."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-female",
+          "text": "Fermentation also boosts nutrition. By breaking down tough plant fibres and phytic acid, microbes make minerals like iron and zinc far easier for the gut to absorb."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-female",
+          "text": "In the twentieth century, industrial processors replaced wild microbes with standardized starter cultures. This ensured safety and consistency, though it reduced the flavour complexity of artisanal cheeses and sourdoughs."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-female",
+          "text": "Today, precision fermentation is attracting major investment. Scientists programme engineered microbes inside stainless-steel bioreactors to produce dairy casein or egg albumin without raising livestock."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-female",
+          "text": "As costs fall, precision fermentation could shrink the land and water footprint of global protein production, linking an ancient microbial partnership to modern climate policy."
+        }
+      ],
+      "groups": [
+        {
+          "id": "t5-l-p4-g1",
+          "rangeLabel": "Questions 31–40",
+          "instruction": "Complete the lecture notes below. Write ONE WORD ONLY for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 31,
+              "type": "fill",
+              "prompt": "Microorganisms ferment carbohydrates without the presence of ___.",
+              "answer": "oxygen",
+              "acceptedAnswers": [],
+              "explanation": "Professor বলেন: 'break down carbohydrates in the absence of oxygen'।"
+            },
+            {
+              "number": 32,
+              "type": "fill",
+              "prompt": "Historically, fermentation was valued mainly for food ___ before refrigeration was invented.",
+              "answer": "preservation",
+              "acceptedAnswers": [],
+              "explanation": "Professor বলেন: 'served primarily as a method of preservation, preventing seasonal harvests from spoiling'।"
+            },
+            {
+              "number": 33,
+              "type": "fill",
+              "prompt": "In lactic acid fermentation, lower pH stops dangerous ___ from growing.",
+              "answer": "pathogens",
+              "acceptedAnswers": [],
+              "explanation": "Professor বলেন: 'That sharp drop in pH inhibits harmful pathogens'।"
+            },
+            {
+              "number": 34,
+              "type": "fill",
+              "prompt": "During breadmaking, carbon dioxide bubbles give the dough a lighter ___.",
+              "answer": "texture",
+              "acceptedAnswers": [],
+              "explanation": "Professor বলেন: 'those trapped gas bubbles create a light, airy texture in the dough'।"
+            },
+            {
+              "number": 35,
+              "type": "fill",
+              "prompt": "The mould known as koji produces ___ that break down proteins in rice and soybeans.",
+              "answer": "enzymes",
+              "acceptedAnswers": [],
+              "explanation": "Professor বলেন: 'koji secretes powerful enzymes that break proteins down into savoury amino acids'।"
+            },
+            {
+              "number": 36,
+              "type": "fill",
+              "prompt": "Fermentation improves nutrient absorption by breaking down plant fibres and phytic ___.",
+              "answer": "acid",
+              "acceptedAnswers": [],
+              "explanation": "Professor বলেন: 'breaking down tough plant fibres and anti-nutrients such as phytic acid'।"
+            },
+            {
+              "number": 37,
+              "type": "fill",
+              "prompt": "Minerals including zinc and ___ become easier for the digestive system to absorb.",
+              "answer": "iron",
+              "acceptedAnswers": [],
+              "explanation": "Professor বলেন: 'make minerals like iron and zinc far easier for the human gut to absorb'।"
+            },
+            {
+              "number": 38,
+              "type": "fill",
+              "prompt": "Industrial food makers adopted standardized ___ cultures for consistent safety.",
+              "answer": "starter",
+              "acceptedAnswers": [],
+              "explanation": "Professor বলেন: 'replaced wild, unpredictable microbial communities with standardized starter cultures'।"
+            },
+            {
+              "number": 39,
+              "type": "fill",
+              "prompt": "In precision fermentation, engineered microbes are grown inside stainless-steel ___.",
+              "answer": "bioreactors",
+              "acceptedAnswers": [],
+              "explanation": "Professor বলেন: 'programme engineered microbes inside stainless-steel bioreactors to produce specific proteins'।"
+            },
+            {
+              "number": 40,
+              "type": "fill",
+              "prompt": "Precision fermentation can make dairy or egg proteins without needing ___.",
+              "answer": "livestock",
+              "acceptedAnswers": [],
+              "explanation": "Professor বলেন: 'produce specific proteins—such as dairy casein or egg albumin—without raising livestock'।"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

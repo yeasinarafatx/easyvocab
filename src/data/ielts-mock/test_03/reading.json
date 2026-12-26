@@ -1,0 +1,528 @@
+{
+  "testId": "test-3",
+  "title": "Academic Mock Test 03",
+  "durationMinutes": 60,
+  "passages": [
+    {
+      "part": 1,
+      "title": "Mycelium Biomaterials: Growing Sustainable Packaging",
+      "subtitle": "How fungal root networks are emerging as a biodegradable replacement for petroleum-based foams",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Expanded polystyrene, widely known as Styrofoam, has dominated protective packaging since the mid-twentieth century because it is lightweight, inexpensive, and effective at absorbing impact. Yet its environmental cost is severe: derived from petroleum, polystyrene can persist in landfills and marine ecosystems for centuries without fully decomposing. Over the past decade, materials scientists and industrial designers have turned to an unexpected biological alternative—mycelium, the branching subterranean root network of fungi. Rather than synthesizing plastics in high-temperature petrochemical refineries, manufacturers can now grow custom-shaped packaging blocks inside climate-controlled warehouses in less than a week."
+        },
+        {
+          "label": "B",
+          "text": "Production begins by combining agricultural byproducts that would otherwise be discarded or burned, such as hemp hurds, corn stalks, sawdust, or rice husks. This lignocellulosic feedstock is first pasteurized with steam to eliminate competing bacteria and wild moulds, then inoculated with spores of a fast-growing saprophytic fungus, most commonly Ganoderma lucidum. The mixture is packed loosely into reusable thermoformed moulds shaped to fit specific electronics, glassware, or furniture corners. Inside warm, humid incubation chambers, microscopic fungal threads called hyphae spread rapidly through the substrate, secreting enzymes that partially digest the plant fibres and bind the loose particles into a cohesive, spongy matrix."
+        },
+        {
+          "label": "C",
+          "text": "After five to seven days of growth, the colonized composite is removed from its mould and placed in a low-temperature convection oven. Baking dehydrates the block and permanently deactivates the organism, ensuring that the finished packaging will neither sprout mushrooms during shipping nor release allergenic spores into customers' homes. The resulting material exhibits a remarkable density-to-strength ratio, resisting compression nearly as effectively as conventional polystyrene foam while offering natural flame retardancy and acoustic insulation. Crucially, once discarded in soil or home compost, the untreated mycelium composite breaks down completely within thirty to forty-five days, returning nitrogen and organic carbon to the earth."
+        },
+        {
+          "label": "D",
+          "text": "Commercial adoption was initially slow because early prototypes varied considerably in thickness and surface finish, making them difficult to handle on automated warehouse conveyor belts. However, major retailers began trialling mycelium cushions after improvements in strain selection and humidity control standardized the density of each batch. In 2019, a prominent European furniture chain announced plans to transition its protective corner inserts to fungal composites, while several computer hardware manufacturers adopted mycelium cradles for shipping servers and laptops. Although unit costs remain roughly fifteen to twenty percent higher than virgin polystyrene, companies facing strict European extended-producer-responsibility fees increasingly view the premium as an acceptable compliance investment."
+        },
+        {
+          "label": "E",
+          "text": "Despite its promise, scaling mycelium manufacturing to replace even a modest fraction of the global foam market presents formidable logistical hurdles. Unlike petrochemical resin pellets, which can be stockpiled indefinitely and melted on demand, agricultural waste varies seasonally in moisture content and chemical composition. A sudden drought or regional harvest failure can disrupt feedstock supply chains and force growers to recalibrate sterilization times. Furthermore, incubation facilities require substantial floor space because every moulded unit must sit undisturbed for several days while the fungus colonizes the tray, limiting throughput compared with injection-moulding presses that eject plastic parts every few seconds."
+        },
+        {
+          "label": "F",
+          "text": "To overcome these bottlenecks, biotech startups are designing vertical multi-tier growth racks and experimenting with genetically characterized fungal strains that colonize substrates up to thirty percent faster. Researchers are also exploring post-growth treatments—such as pressing the damp mycelium under heated rollers—to create dense, leather-like sheets for footwear and acoustic wall panels for architecture. Whether fungal biomaterials ultimately displace petroleum foams across mass-market retail will depend not only on laboratory breakthroughs, but also on municipal composting infrastructure and stricter taxes on single-use plastics that level the economic playing field."
+        }
+      ],
+      "groups": [
+        {
+          "id": "t3-r1-g1",
+          "rangeLabel": "Questions 1–6",
+          "instruction": "Do the following statements agree with the information given in Reading Passage 1? Write TRUE, FALSE, or NOT GIVEN.",
+          "type": "tfng",
+          "questions": [
+            {
+              "number": 1,
+              "type": "tfng",
+              "prompt": "Expanded polystyrene has remained popular partly because it is cheap and protects goods from shocks.",
+              "answer": "TRUE",
+              "acceptedAnswers": ["T"],
+              "explanation": "Paragraph A states that polystyrene has dominated packaging because it is 'lightweight, inexpensive, and effective at absorbing impact'. প্যারাগ্রাফ A-তে বলা হয়েছে পলিস্টাইরিন সস্তা এবং আঘাত সহ্য করতে কার্যকর।"
+            },
+            {
+              "number": 2,
+              "type": "tfng",
+              "prompt": "Mycelium packaging requires higher processing temperatures than conventional petrochemical plastics.",
+              "answer": "FALSE",
+              "acceptedAnswers": ["F"],
+              "explanation": "Paragraph A contrasts growing mycelium in climate-controlled warehouses with synthesizing plastics in 'high-temperature petrochemical refineries', and Paragraph C notes only a 'low-temperature convection oven' is used. প্যারাগ্রাফ A ও C অনুযায়ী মাইসেলিয়াম কম তাপমাত্রায় তৈরি হয়।"
+            },
+            {
+              "number": 3,
+              "type": "tfng",
+              "prompt": "Steam pasteurization is used to stop unwanted microorganisms from competing with the chosen fungus.",
+              "answer": "TRUE",
+              "acceptedAnswers": ["T"],
+              "explanation": "Paragraph B explains that the feedstock is 'pasteurized with steam to eliminate competing bacteria and wild moulds'. প্যারাগ্রাফ B-তে বলা হয়েছে বাষ্প দিয়ে অবাঞ্ছিত ব্যাকটেরিয়া ও ছত্রাক দূর করা হয়।"
+            },
+            {
+              "number": 4,
+              "type": "tfng",
+              "prompt": "Ganoderma lucidum is the only fungal species legally approved for commercial packaging in Europe.",
+              "answer": "NOT GIVEN",
+              "acceptedAnswers": ["NG"],
+              "explanation": "Paragraph B says Ganoderma lucidum is 'most commonly' used, but there is no mention of legal approval in Europe. ইউরোপে আইনগত অনুমোদনের কোনো তথ্য প্যাসেজে নেই।"
+            },
+            {
+              "number": 5,
+              "type": "tfng",
+              "prompt": "Heating the grown composite prevents it from producing mushrooms while goods are in transit.",
+              "answer": "TRUE",
+              "acceptedAnswers": ["T"],
+              "explanation": "Paragraph C says baking deactivates the organism, 'ensuring that the finished packaging will neither sprout mushrooms during shipping nor release allergenic spores'. প্যারাগ্রাফ C অনুযায়ী বেকিং করলে পরিবহনের সময় মাশরুম গজায় না।"
+            },
+            {
+              "number": 6,
+              "type": "tfng",
+              "prompt": "Mycelium packaging is currently cheaper per unit to manufacture than newly produced polystyrene.",
+              "answer": "FALSE",
+              "acceptedAnswers": ["F"],
+              "explanation": "Paragraph D states that 'unit costs remain roughly fifteen to twenty percent higher than virgin polystyrene'. প্যারাগ্রাফ D অনুযায়ী মাইসেলিয়ামের উৎপাদন খরচ এখনো পলিস্টাইরিনের চেয়ে ১৫–২০% বেশি।"
+            }
+          ]
+        },
+        {
+          "id": "t3-r1-g2",
+          "rangeLabel": "Questions 7–13",
+          "instruction": "Complete the notes below. Choose ONE WORD ONLY from the passage for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 7,
+              "type": "fill",
+              "prompt": "Agricultural waste such as hemp hurds and ___ husks provides the base feedstock.",
+              "answer": "rice",
+              "explanation": "Paragraph B lists 'hemp hurds, corn stalks, sawdust, or rice husks'. প্যারাগ্রাফ B-তে 'rice husks' উল্লেখ আছে।"
+            },
+            {
+              "number": 8,
+              "type": "fill",
+              "prompt": "Tiny fungal threads known as ___ release enzymes that bind the loose plant fibres together.",
+              "answer": "hyphae",
+              "explanation": "Paragraph B states 'microscopic fungal threads called hyphae spread rapidly through the substrate, secreting enzymes'. প্যারাগ্রাফ B অনুযায়ী সূক্ষ্ম ছত্রাক-সূত্রকে hyphae বলে।"
+            },
+            {
+              "number": 9,
+              "type": "fill",
+              "prompt": "In addition to shock absorption, baked mycelium provides natural acoustic insulation and flame ___.",
+              "answer": "retardancy",
+              "explanation": "Paragraph C mentions 'offering natural flame retardancy and acoustic insulation'. প্যারাগ্রাফ C-তে 'flame retardancy' বলা হয়েছে।"
+            },
+            {
+              "number": 10,
+              "type": "fill",
+              "prompt": "When disposed of in home compost, the material decomposes completely and returns organic carbon and ___ to the soil.",
+              "answer": "nitrogen",
+              "explanation": "Paragraph C states it breaks down completely, 'returning nitrogen and organic carbon to the earth'. প্যারাগ্রাফ C-তে মাটিতে 'nitrogen' ফিরে যাওয়ার কথা আছে।"
+            },
+            {
+              "number": 11,
+              "type": "fill",
+              "prompt": "Early prototypes were hard to move on automated warehouse ___ belts due to uneven thickness.",
+              "answer": "conveyor",
+              "explanation": "Paragraph D says early prototypes were 'difficult to handle on automated warehouse conveyor belts'. প্যারাগ্রাফ D-তে 'conveyor belts' উল্লেখ আছে।"
+            },
+            {
+              "number": 12,
+              "type": "fill",
+              "prompt": "Weather events like a sudden ___ can interrupt the supply of agricultural feedstock.",
+              "answer": "drought",
+              "explanation": "Paragraph E warns that 'A sudden drought or regional harvest failure can disrupt feedstock supply chains'. প্যারাগ্রাফ E-তে হঠাৎ খরা (drought)-র কথা বলা হয়েছে।"
+            },
+            {
+              "number": 13,
+              "type": "fill",
+              "prompt": "Startups are introducing vertical growth ___ to reduce the large amount of floor space needed during incubation.",
+              "answer": "racks",
+              "explanation": "Paragraph F notes that startups are 'designing vertical multi-tier growth racks'. প্যারাগ্রাফ F-তে 'growth racks' উল্লেখ আছে।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "title": "Ancient Polynesian Wayfinding Across the Pacific",
+      "subtitle": "Reconstructing the non-instrument navigation science that settled the world's largest ocean",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Long before European mariners ventured out of sight of land with magnetic compasses and sextants, Polynesian voyagers systematically explored and settled a vast oceanic triangle stretching from Hawai'i in the north to Aotearoa (New Zealand) in the southwest and Rapa Nui (Easter Island) in the east. Covering roughly sixteen million square kilometres of open water, this migration represents one of humanity's greatest navigational achievements. Yet for much of the twentieth century, several Western historians doubted that such crossings were deliberate, proposing instead that islands had been populated by accidental drift voyages driven off course by storms."
+        },
+        {
+          "label": "B",
+          "text": "The accidental-drift hypothesis suffered a decisive blow in the 1970s through a combination of computer simulations and experimental archaeology. Geographer Gerard Ward and colleagues modelled prevailing Pacific winds and currents, demonstrating that random drifting was statistically incapable of explaining the deliberate eastward settlement against dominant trade winds. More dramatically, in 1976 the Polynesian Voyaging Society constructed Hokule'a, a nineteen-metre double-hulled canoe modelled on traditional designs. Guided solely by Micronesian master navigator Mau Piailug without a single modern instrument, Hokule'a sailed more than four thousand kilometres from Hawai'i to Tahiti, proving beyond doubt that intentional two-way voyaging was entirely feasible."
+        },
+        {
+          "label": "C",
+          "text": "At the core of traditional wayfinding lies a mental framework known as the star compass. Because stars rise and set at consistent points along the horizon at a given latitude, apprentices memorized the rising and setting azimuths of more than two hundred celestial bodies. Once a rising star climbed too high to serve as an accurate directional cue, the navigator shifted focus to the next star emerging along the same path. During overcast nights or daylight hours, wayfinders relied on the sun's arc and, crucially, on ocean swells—long-wavelength energy waves generated by distant weather systems that maintain a steady direction even when local surface winds shift unpredictably."
+        },
+        {
+          "label": "D",
+          "text": "Reading ocean swells required extraordinary bodily sensitivity. Rather than merely watching the water's surface, skilled navigators sat quietly inside the hull to feel the subtle pitch and roll produced when intersecting swell trains struck the canoe's twin hulls. As a vessel approached an unseen island up to fifty kilometres away, the landmass reflected and refracted incoming swells, creating distinctive interference patterns that signalled both the direction and approximate distance of land. In the Marshall Islands, elders historically taught these wave dynamics using intricate lattice maps woven from coconut palm midribs and cowrie shells, though these charts were consulted on shore for training rather than carried at sea."
+        },
+        {
+          "label": "E",
+          "text": "When closing in on an archipelago, wayfinders expanded their target by reading biological and atmospheric clues. Certain seabirds, notably white terns and brown noddies, roost on land overnight and forage up to thirty to fifty kilometres offshore by day; observing their flight path at dusk reliably pointed homeward. Similarly, stationary cumulus clouds often form over volcanic peaks or warm lagoons even when surrounding skies remain clear, while the pale turquoise reflection of a shallow coral atoll can cast a faint greenish tint—known as lagoon glare—onto the underside of low-hanging clouds well before the island itself rises above the horizon."
+        },
+        {
+          "label": "F",
+          "text": "Today, traditional wayfinding has experienced a remarkable cultural revival across the Pacific. Modern voyaging societies train a new generation of navigators who combine ancestral environmental literacy with contemporary ocean conservation advocacy. Between 2014 and 2017, Hokule'a completed a worldwide voyage spanning sixty thousand nautical miles, calling at more than one hundred and fifty ports to highlight indigenous ecological stewardship. Far from being a static relic of the past, Polynesian navigation demonstrates how systematic observation, oral memory, and empirical testing can function as a rigorous scientific tradition without written formulas or mechanical hardware."
+        }
+      ],
+      "groups": [
+        {
+          "id": "t3-r2-g1",
+          "rangeLabel": "Questions 14–18",
+          "instruction": "Reading Passage 2 has six paragraphs, A–F. Which paragraph contains the following information? Write the correct letter, A–F. You may use any letter more than once.",
+          "type": "match",
+          "sharedOptions": [
+            "A. Paragraph A",
+            "B. Paragraph B",
+            "C. Paragraph C",
+            "D. Paragraph D",
+            "E. Paragraph E",
+            "F. Paragraph F"
+          ],
+          "questions": [
+            {
+              "number": 14,
+              "type": "match",
+              "prompt": "A description of how shallow coral formations alter the colour of clouds above them.",
+              "options": ["A", "B", "C", "D", "E", "F"],
+              "answer": "E",
+              "explanation": "Paragraph E describes 'lagoon glare', where a shallow coral atoll casts a faint greenish tint onto low-hanging clouds. প্যারাগ্রাফ E-তে প্রবাল অ্যাটলের আলোয় মেঘের রঙ পরিবর্তনের (lagoon glare) কথা বলা হয়েছে।"
+            },
+            {
+              "number": 15,
+              "type": "match",
+              "prompt": "Evidence from computer modelling that challenged an older European theory of Pacific settlement.",
+              "options": ["A", "B", "C", "D", "E", "F"],
+              "answer": "B",
+              "explanation": "Paragraph B details how Gerard Ward's computer simulations modelled winds and currents to refute the accidental-drift hypothesis. প্যারাগ্রাফ B-তে কম্পিউটার সিমুলেশনের মাধ্যমে পুরোনো তত্ত্ব খণ্ডনের কথা আছে।"
+            },
+            {
+              "number": 16,
+              "type": "match",
+              "prompt": "An explanation of a physical training aid crafted from plant fibres and shells.",
+              "options": ["A", "B", "C", "D", "E", "F"],
+              "answer": "D",
+              "explanation": "Paragraph D describes Marshall Islands lattice maps 'woven from coconut palm midribs and cowrie shells' used on shore for training. প্যারাগ্রাফ D-তে নারকেল পাতা ও কড়ি দিয়ে তৈরি প্রশিক্ষণ মানচিত্রের বিবরণ আছে।"
+            },
+            {
+              "number": 17,
+              "type": "match",
+              "prompt": "An account of how navigators compensated when a reference star moved too high in the sky.",
+              "options": ["A", "B", "C", "D", "E", "F"],
+              "answer": "C",
+              "explanation": "Paragraph C explains that once a rising star climbed too high, 'the navigator shifted focus to the next star emerging along the same path'. প্যারাগ্রাফ C-তে তারাটি বেশি উপরে উঠে গেলে পরবর্তী তারায় দৃষ্টি সরানোর কথা আছে।"
+            },
+            {
+              "number": 18,
+              "type": "match",
+              "prompt": "A recent global journey undertaken to promote environmental awareness.",
+              "options": ["A", "B", "C", "D", "E", "F"],
+              "answer": "F",
+              "explanation": "Paragraph F notes that between 2014 and 2017, Hokule'a completed a worldwide voyage to 'highlight indigenous ecological stewardship'. প্যারাগ্রাফ F-তে ২০১৪–২০১৭ সালের বিশ্বভ্রমণের মাধ্যমে পরিবেশ সচেতনতার কথা আছে।"
+            }
+          ]
+        },
+        {
+          "id": "t3-r2-g2",
+          "rangeLabel": "Questions 19–22",
+          "instruction": "Choose the correct letter, A, B, C, or D.",
+          "type": "mcq",
+          "questions": [
+            {
+              "number": 19,
+              "type": "mcq",
+              "prompt": "What did the 1976 voyage of Hokule'a primarily establish?",
+              "options": [
+                "A. Double-hulled canoes were faster than European sailing ships.",
+                "B. Planned long-distance ocean travel was possible without modern instruments.",
+                "C. Micronesian navigators originally settled Hawai'i before Polynesians.",
+                "D. Trade winds in the central Pacific had shifted since ancient times."
+              ],
+              "answer": "B",
+              "explanation": "Paragraph B states that sailing over 4,000 km without modern instruments proved 'that intentional two-way voyaging was entirely feasible'. প্যারাগ্রাফ B অনুযায়ী আধুনিক যন্ত্র ছাড়াই পরিকল্পিত দীর্ঘ সমুদ্রযাত্রা সম্ভব বলে প্রমাণিত হয়।"
+            },
+            {
+              "number": 20,
+              "type": "mcq",
+              "prompt": "Why were ocean swells more dependable than local surface winds for maintaining a course?",
+              "options": [
+                "A. Swells always travel directly toward the nearest island.",
+                "B. Swells are easier to see during moonless nights.",
+                "C. Swells hold a consistent direction despite abrupt local wind changes.",
+                "D. Swells only occur during calm summer months."
+              ],
+              "answer": "C",
+              "explanation": "Paragraph C explains that ocean swells 'maintain a steady direction even when local surface winds shift unpredictably'. প্যারাগ্রাফ C অনুযায়ী স্থানীয় বাতাস বদলালেও সামুদ্রিক সোয়েল দিক স্থির রাখে।"
+            },
+            {
+              "number": 21,
+              "type": "mcq",
+              "prompt": "How did Marshall Islands elders use their woven lattice charts?",
+              "options": [
+                "A. Navigators fastened them to the canoe mast during storms.",
+                "B. They served as onshore educational tools before voyages began.",
+                "C. They were traded with neighbouring archipelagos as currency.",
+                "D. They recorded the exact latitude of every coral atoll."
+              ],
+              "answer": "B",
+              "explanation": "Paragraph D notes that 'these charts were consulted on shore for training rather than carried at sea'. প্যারাগ্রাফ D-তে বলা হয়েছে এগুলো সমুদ্রে না নিয়ে তীরে প্রশিক্ষণের কাজে ব্যবহার করা হতো।"
+            },
+            {
+              "number": 22,
+              "type": "mcq",
+              "prompt": "What point does the writer make in Paragraph F about traditional Polynesian navigation?",
+              "options": [
+                "A. It relies heavily on written astronomical tables preserved by elders.",
+                "B. It has largely been replaced by satellite GPS among young sailors.",
+                "C. It qualifies as a disciplined scientific system despite lacking written equations.",
+                "D. It is primarily preserved today for tourist demonstrations."
+              ],
+              "answer": "C",
+              "explanation": "Paragraph F concludes that it functions 'as a rigorous scientific tradition without written formulas or mechanical hardware'. প্যারাগ্রাফ F অনুযায়ী লিখিত সূত্র ছাড়াই এটি একটি সুশৃঙ্খল বৈজ্ঞানিক ঐতিহ্য।"
+            }
+          ]
+        },
+        {
+          "id": "t3-r2-g3",
+          "rangeLabel": "Questions 23–26",
+          "instruction": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 23,
+              "type": "fill",
+              "prompt": "Before the 1970s, some Western historians argued that Pacific islands were settled through accidental ___ caused by storms.",
+              "answer": "drift",
+              "explanation": "Paragraph A refers to 'accidental drift voyages driven off course by storms'. প্যারাগ্রাফ A-তে 'accidental drift' উল্লেখ আছে।"
+            },
+            {
+              "number": 24,
+              "type": "fill",
+              "prompt": "To detect wave interference near land, experienced navigators sat quietly inside the ___ to sense the canoe's movement.",
+              "answer": "hull",
+              "explanation": "Paragraph D states that navigators 'sat quietly inside the hull to feel the subtle pitch and roll'. প্যারাগ্রাফ D-তে 'hull'-এর ভেতরে বসার কথা আছে।"
+            },
+            {
+              "number": 25,
+              "type": "fill",
+              "prompt": "At ___, watching the flight direction of seabirds such as white terns helped voyagers locate nearby islands.",
+              "answer": "dusk",
+              "explanation": "Paragraph E notes that 'observing their flight path at dusk reliably pointed homeward'. প্যারাগ্রাফ E-তে গোধূলিতে (dusk) পাখির উড়ার দিক দেখার কথা বলা হয়েছে।"
+            },
+            {
+              "number": 26,
+              "type": "fill",
+              "prompt": "Stationary cumulus ___ hovering over volcanic peaks also indicated land beneath the horizon.",
+              "answer": "clouds",
+              "explanation": "Paragraph E states 'stationary cumulus clouds often form over volcanic peaks or warm lagoons'. প্যারাগ্রাফ E-তে 'cumulus clouds' উল্লেখ আছে।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "title": "Algorithmic Bias in Automated Hiring Systems",
+      "subtitle": "Why delegating recruitment to machine-learning models can entrench rather than eliminate workplace inequity",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Faced with thousands of online applications for every advertised vacancy, major corporations have rapidly adopted automated hiring tools powered by machine learning. Vendors market these platforms—which range from résumé-ranking algorithms and gamified cognitive assessments to video-interview analyzers—as objective antidotes to human prejudice. The intuitive appeal is clear: unlike fatigued recruiters who may subconsciously favour applicants sharing their own alma mater, hobbies, or conversational style, software applies uniform mathematical weights to every candidate at any hour of the day. Yet a growing body of empirical audits by computer scientists and labour economists suggests that automated screening rarely delivers neutrality; instead, it frequently codifies historical discrimination at unprecedented speed and scale."
+        },
+        {
+          "label": "B",
+          "text": "The primary source of algorithmic bias lies not in malicious programming, but in the historical training data used to build predictive models. Supervised machine-learning systems learn what a 'successful' employee looks like by analyzing patterns among past hires who received high performance ratings or rapid promotions. If a technology firm's leadership and senior engineering ranks have historically been overwhelmingly male, the algorithm inevitably associates masculine linguistic markers, career trajectories, or extracurricular activities with competence. In a widely cited internal experiment in 2018, a major e-commerce company abandoned an experimental résumé screener after discovering that it systematically penalized applications containing the word 'women's'—as in 'women's chess club captain'—and downgraded graduates of two all-female colleges."
+        },
+        {
+          "label": "C",
+          "text": "Simply deleting protected demographic attributes such as gender, age, or ethnicity from the input dataset fails to resolve the problem because machine-learning models excel at detecting proxy variables. Postal codes frequently correlate closely with socioeconomic status and race; gaps in employment history disproportionately reflect maternity leave or caregiving responsibilities; and even subtle differences in vocabulary or vocal cadence can reveal a speaker's regional or cultural background. Consequently, a model instructed to ignore explicit demographic fields can still reconstruct those very categories indirectly through dozens of correlated features, producing discriminatory outcomes that appear superficially blind."
+        },
+        {
+          "label": "D",
+          "text": "More contentious still are asynchronous video-interview platforms that claim to infer personality traits and emotional intelligence from facial micro-expressions, eye contact, and speech prosody. Organizational psychologists have sharply criticized these tools, noting that commercial facial-analysis datasets have historically under-represented darker-skinned individuals and people with neurological or speech differences, resulting in higher error rates for those groups. Furthermore, there is scant peer-reviewed evidence that fleeting facial movements recorded in front of a webcam reliably predict on-the-job effectiveness across diverse roles. Critics argue that packaging unvalidated physiognomic assumptions inside proprietary software lends a misleading veneer of scientific authority to arbitrary exclusion."
+        },
+        {
+          "label": "E",
+          "text": "In response to mounting public scrutiny and high-profile civil-rights complaints, lawmakers have begun imposing transparency and auditing obligations on automated employment decision tools. New York City's Local Law 144, enforced from 2023, requires employers using such software to commission annual independent bias audits and publish summary statistics comparing selection rates across sex and race categories, alongside notifying candidates before automated evaluation occurs. Similarly, the European Union's Artificial Intelligence Act classifies recruitment algorithms as 'high-risk' systems, mandating rigorous data governance, human oversight, and explainability before deployment. While legal scholars welcome these frameworks as necessary first steps toward accountability, many caution that self-selected auditing standards, voluntary metric thresholds, and narrow definitions of 'automated decision' still leave significant loopholes for employers."
+        },
+        {
+          "label": "F",
+          "text": "Eliminating automation altogether is neither realistic nor necessarily desirable, given that unstructured human interviews are themselves notoriously inconsistent and prone to affinity bias. A more constructive path, according to socio-technical researchers, is to redesign hiring pipelines around structured, job-relevant work samples, standardized scoring rubrics, and transparent criteria before introducing any software assistance. Where algorithms are used to manage high application volume, organizations should test models against counterfactual scenarios, involve affected worker groups and independent ethicists in governance, and treat algorithmic scores strictly as advisory inputs rather than automatic rejection switches. Ultimately, fairness in recruitment is not a technical bug to be patched once, but an ongoing institutional responsibility that demands continuous human judgement."
+        }
+      ],
+      "groups": [
+        {
+          "id": "t3-r3-g1",
+          "rangeLabel": "Questions 27–31",
+          "instruction": "Do the following statements agree with the views of the writer in Reading Passage 3? Write YES, NO, or NOT GIVEN.",
+          "type": "ynng",
+          "questions": [
+            {
+              "number": 27,
+              "type": "ynng",
+              "prompt": "Software developers intentionally write discriminatory rules into most automated hiring tools.",
+              "answer": "NO",
+              "acceptedAnswers": ["N"],
+              "explanation": "Paragraph B states that 'The primary source of algorithmic bias lies not in malicious programming, but in the historical training data'. প্যারাগ্রাফ B অনুযায়ী পক্ষপাতিত্বের মূল কারণ ইচ্ছাকৃত প্রোগ্রামিং নয়, বরং পুরোনো ডেটা।"
+            },
+            {
+              "number": 28,
+              "type": "ynng",
+              "prompt": "Removing demographic fields like gender and ethnicity is insufficient to guarantee unbiased algorithmic screening.",
+              "answer": "YES",
+              "acceptedAnswers": ["Y"],
+              "explanation": "Paragraph C explains that deleting demographic attributes 'fails to resolve the problem because machine-learning models excel at detecting proxy variables'. প্যারাগ্রাফ C অনুযায়ী লিঙ্গ বা জাতিগত তথ্য বাদ দিলেও প্রক্সি ভ্যারিয়েবলের কারণে পক্ষপাতিত্ব থেকে যায়।"
+            },
+            {
+              "number": 29,
+              "type": "ynng",
+              "prompt": "Webcam-based facial-expression analysis has been proven by peer-reviewed studies to predict workplace performance accurately.",
+              "answer": "NO",
+              "acceptedAnswers": ["N"],
+              "explanation": "Paragraph D states 'there is scant peer-reviewed evidence that fleeting facial movements recorded in front of a webcam reliably predict on-the-job effectiveness'. প্যারাগ্রাফ D অনুযায়ী এর পক্ষে পর্যাপ্ত পিয়ার-রিভিউড প্রমাণ নেই।"
+            },
+            {
+              "number": 30,
+              "type": "ynng",
+              "prompt": "Most European technology companies have publicly opposed the European Union's Artificial Intelligence Act.",
+              "answer": "NOT GIVEN",
+              "acceptedAnswers": ["NG"],
+              "explanation": "Paragraph E mentions the EU AI Act's requirements and legal scholars' views, but never states how European tech companies reacted to it. ইউরোপীয় প্রযুক্তি কোম্পানিগুলোর বিরোধিতার কোনো উল্লেখ প্যাসেজে নেই।"
+            },
+            {
+              "number": 31,
+              "type": "ynng",
+              "prompt": "Returning exclusively to unstructured human interviews would solve the problem of unfairness in recruitment.",
+              "answer": "NO",
+              "acceptedAnswers": ["N"],
+              "explanation": "Paragraph F notes that eliminating automation is 'neither realistic nor necessarily desirable, given that unstructured human interviews are themselves notoriously inconsistent and prone to affinity bias'. প্যারাগ্রাফ F অনুযায়ী মানুষের অগঠিত ইন্টারভিউও পক্ষপাতদুষ্ট।"
+            }
+          ]
+        },
+        {
+          "id": "t3-r3-g2",
+          "rangeLabel": "Questions 32–36",
+          "instruction": "Choose the correct letter, A, B, C, or D.",
+          "type": "mcq",
+          "questions": [
+            {
+              "number": 32,
+              "type": "mcq",
+              "prompt": "Why did the e-commerce company mentioned in Paragraph B discontinue its experimental résumé screener?",
+              "options": [
+                "A. It took longer to process applications than human recruiters.",
+                "B. It systematically downgraded résumés associated with women.",
+                "C. It failed to recognize technical degrees from foreign universities.",
+                "D. It violated New York City's Local Law 144."
+              ],
+              "answer": "B",
+              "explanation": "Paragraph B explains that the screener 'systematically penalized applications containing the word \"women's\"... and downgraded graduates of two all-female colleges'. প্যারাগ্রাফ B অনুযায়ী এটি নারীদের সাথে সম্পর্কিত সিভিগুলোকে কম নম্বর দিচ্ছিল।"
+            },
+            {
+              "number": 33,
+              "type": "mcq",
+              "prompt": "In Paragraph C, why does the writer mention postal codes and employment gaps?",
+              "options": [
+                "A. To illustrate indirect signals that algorithms use to infer protected traits.",
+                "B. To argue that employers should stop asking candidates for their addresses.",
+                "C. To show which factors best predict long-term employee retention.",
+                "D. To demonstrate how candidates deliberately manipulate hiring software."
+              ],
+              "answer": "A",
+              "explanation": "Paragraph C cites postal codes and employment gaps as examples of 'proxy variables' through which models reconstruct demographic categories indirectly. প্যারাগ্রাফ C-তে এগুলোকে প্রক্সি ভ্যারিয়েবলের উদাহরণ হিসেবে দেখানো হয়েছে।"
+            },
+            {
+              "number": 34,
+              "type": "mcq",
+              "prompt": "According to Paragraph D, what is a major flaw in commercial facial-analysis datasets?",
+              "options": [
+                "A. They are too expensive for small businesses to license.",
+                "B. They lack sufficient representation of certain racial and neurological groups.",
+                "C. They cannot operate accurately in low-bandwidth internet environments.",
+                "D. They rely exclusively on audio transcripts rather than visual cues."
+              ],
+              "answer": "B",
+              "explanation": "Paragraph D notes that commercial datasets 'have historically under-represented darker-skinned individuals and people with neurological or speech differences'. প্যারাগ্রাফ D অনুযায়ী এসব ডেটাসেটে নির্দিষ্ট কিছু গোষ্ঠীর প্রতিনিধিত্ব কম।"
+            },
+            {
+              "number": 35,
+              "type": "mcq",
+              "prompt": "What reservation do legal scholars express in Paragraph E about recent AI hiring regulations?",
+              "options": [
+                "A. The fines for non-compliance are too severe for startups.",
+                "B. They ban all use of machine learning in human resources.",
+                "C. Narrow definitions and inconsistent audit standards still permit loopholes.",
+                "D. Employers are required to disclose proprietary source code to competitors."
+              ],
+              "answer": "C",
+              "explanation": "Paragraph E says legal scholars caution that 'self-selected auditing standards and narrow definitions of \"automated decision\" still leave significant loopholes'. প্যারাগ্রাফ E অনুযায়ী সংকীর্ণ সংজ্ঞা ও অডিট মানদণ্ডে এখনো ফাঁকফোকর রয়ে গেছে।"
+            },
+            {
+              "number": 36,
+              "type": "mcq",
+              "prompt": "What role does Paragraph F recommend for algorithmic scores in a redesigned hiring process?",
+              "options": [
+                "A. Replacing human recruiters entirely during final interviews.",
+                "B. Serving solely as advisory information rather than automatic rejection triggers.",
+                "C. Determining starting salaries after candidates accept an offer.",
+                "D. Ranking applicants exclusively by their academic institution."
+              ],
+              "answer": "B",
+              "explanation": "Paragraph F advises organizations to 'treat algorithmic scores strictly as advisory inputs rather than automatic rejection switches'. প্যারাগ্রাফ F অনুযায়ী অ্যালগরিদমিক স্কোরকে কেবল পরামর্শমূলক তথ্য হিসেবে ব্যবহার করা উচিত।"
+            }
+          ]
+        },
+        {
+          "id": "t3-r3-g3",
+          "rangeLabel": "Questions 37–40",
+          "instruction": "Complete the sentences below. Choose ONE WORD ONLY from the passage for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 37,
+              "type": "fill",
+              "prompt": "Vendors often promote automated recruitment software as an objective antidote to human ___.",
+              "answer": "prejudice",
+              "explanation": "Paragraph A states vendors market these platforms 'as objective antidotes to human prejudice'. প্যারাগ্রাফ A-তে 'human prejudice' উল্লেখ আছে।"
+            },
+            {
+              "number": 38,
+              "type": "fill",
+              "prompt": "Under New York City's Local Law 144, employers must arrange annual independent ___ audits of their hiring software.",
+              "answer": "bias",
+              "explanation": "Paragraph E notes employers must 'commission annual independent bias audits'. প্যারাগ্রাফ E-তে 'bias audits' বলা হয়েছে।"
+            },
+            {
+              "number": 39,
+              "type": "fill",
+              "prompt": "The European Union's AI Act requires data governance, explainability, and human ___ for recruitment algorithms.",
+              "answer": "oversight",
+              "explanation": "Paragraph E specifies 'mandating rigorous data governance, human oversight, and explainability'. প্যারাগ্রাফ E-তে 'human oversight' উল্লেখ আছে।"
+            },
+            {
+              "number": 40,
+              "type": "fill",
+              "prompt": "Socio-technical researchers recommend building recruitment pipelines around structured, job-relevant work ___ before adding software tools.",
+              "answer": "samples",
+              "explanation": "Paragraph F recommends redesigning pipelines 'around structured, job-relevant work samples'. প্যারাগ্রাফ F-তে 'work samples' বলা হয়েছে।"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

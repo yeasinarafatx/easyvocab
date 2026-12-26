@@ -1,0 +1,506 @@
+{
+  "testId": "test-1",
+  "title": "Academic Mock Test 01",
+  "durationMinutes": 60,
+  "passages": [
+    {
+      "part": 1,
+      "title": "Urban Rewilding: Bringing Nature Back to Concrete Cities",
+      "subtitle": "You should spend about 20 minutes on Questions 1–13, which are based on Reading Passage 1 below.",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "For much of the twentieth century, municipal planners treated nature inside cities as a decorative afterthought—neatly trimmed lawns, uniform rows of non-native trees, and concrete-lined canals designed primarily for rapid drainage. Over the past two decades, however, ecologists and urban architects have championed a strikingly different philosophy known as urban rewilding. Rather than imposing rigid horticultural order, rewilding seeks to restore self-sustaining ecosystems within densely populated metropolitan areas. By allowing native flora to regenerate naturally and reintroducing locally adapted wildlife, cities can transition from sterile concrete islands into resilient, biodiverse habitats that require minimal chemical maintenance."
+        },
+        {
+          "label": "B",
+          "text": "One of the earliest and most influential examples emerged in Singapore, where authorities transformed a 2.7-kilometre concrete drainage canal in Bishan-Ang Mo Kio Park into a meandering, naturalised river in 2012. Engineers replaced vertical concrete walls with gently sloping banks reinforced by living willow stakes and native wetland plants. During heavy tropical downpours, the widened floodplain absorbs excess stormwater safely, reducing the risk of flash flooding in adjacent residential estates. Within three years of completion, biodiversity surveys recorded a 30 per cent increase in local species, including the return of smooth-coated otters that had been absent from the area for decades."
+        },
+        {
+          "label": "C",
+          "text": "Across Europe, smaller-scale interventions have proved equally effective. In Rotterdam, the Netherlands, planners have converted hundreds of hectares of flat commercial rooftops into 'biodiverse roofs' layered with crushed brick, drought-tolerant sedums, and wildflower meadows. These elevated habitats act as stepping stones for solitary bees, hoverflies, and migrating birds navigating fragmented urban landscapes. Meanwhile, in Frankfurt, Germany, municipal authorities stopped mowing nearly half of the city's public verges and park meadows. Although some residents initially complained that the unmown grass looked untidy, educational signage explaining the value of pollinator corridors quickly shifted public perception."
+        },
+        {
+          "label": "D",
+          "text": "Beyond wildlife conservation, urban rewilding delivers measurable physiological and economic benefits to human inhabitants. Dense clusters of native trees and shrubs lower ambient summer temperatures by up to four degrees Celsius through shade and evapotranspiration, counteracting the urban heat island effect. Permeable soil and tangled root networks also filter heavy metals and oil residues out of street runoff before the water reaches municipal rivers. A 2021 study by economists at the University of Sheffield estimated that every pound invested in naturalising urban green spaces yielded more than three pounds in reduced flood damage, lower cooling energy demand, and decreased public healthcare costs."
+        },
+        {
+          "label": "E",
+          "text": "Nevertheless, rewilding crowded cities presents formidable social and logistical obstacles. Real estate developers frequently view vacant brownfield plots—often the richest sites for spontaneous wildflower colonisation—as prime land for lucrative housing or retail towers. Furthermore, green gentrification has emerged as an unintended consequence: when neglected neighbourhoods are upgraded with lush ecological parks, surrounding property values and rents often climb sharply, pricing out the long-term, lower-income residents who stood to benefit most from cleaner air and cooler streets. Urban sociologists argue that rewilding projects must therefore be paired with rent protections and community land trusts."
+        },
+        {
+          "label": "F",
+          "text": "Public attitudes also require careful negotiation. While many citizens welcome songbirds and butterflies, the return of larger mammals such as foxes, wild boars, or coyotes can spark anxiety about pet safety and property damage. Ecologists emphasize that successful urban rewilding is never about abandoning cities to chaos; instead, it relies on 'guided wildness'—strategic design that balances ecological autonomy with human safety. As global urban populations approach 70 per cent by 2050, integrating self-regulating natural systems into the fabric of cities may shift from an idealistic experiment to an essential survival strategy."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p1-g1",
+          "rangeLabel": "Questions 1–6",
+          "instruction": "Do the following statements agree with the information given in Reading Passage 1? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+          "type": "tfng",
+          "questions": [
+            {
+              "number": 1,
+              "type": "tfng",
+              "prompt": "Urban rewilding aims to create city ecosystems that can maintain themselves with very little chemical intervention.",
+              "answer": "TRUE",
+              "explanation": "Paragraph A states that rewilding seeks to restore 'self-sustaining ecosystems' that 'require minimal chemical maintenance'. (প্যারাগ্রাফ A অনুযায়ী, আরবান রিওয়াইল্ডিং স্বনির্ভর বাস্তুতন্ত্র তৈরি করে যেখানে রাসায়নিক পরিচর্যা খুব কম লাগে।)"
+            },
+            {
+              "number": 2,
+              "type": "tfng",
+              "prompt": "The naturalised river project in Singapore's Bishan-Ang Mo Kio Park cost more to build than repairing the original concrete canal.",
+              "answer": "NOT GIVEN",
+              "explanation": "Paragraph B describes the 2012 conversion and its ecological/flood benefits, but it never compares its construction cost with repairing the old concrete canal. (প্যারাগ্রাফ B-তে খরচ তুলনার কোনো তথ্য দেওয়া নেই।)"
+            },
+            {
+              "number": 3,
+              "type": "tfng",
+              "prompt": "Smooth-coated otters were deliberately released into Bishan-Ang Mo Kio Park by Singaporean authorities.",
+              "answer": "FALSE",
+              "explanation": "Paragraph B states that surveys recorded 'the return of smooth-coated otters that had been absent from the area for decades', indicating they returned naturally rather than being deliberately released. (তারা নিজেরাই ফিরে এসেছিল; কর্তৃপক্ষ ইচ্ছাকৃতভাবে ছাড়েনি।)"
+            },
+            {
+              "number": 4,
+              "type": "tfng",
+              "prompt": "Residents in Frankfurt immediately supported the city's decision to stop mowing many public grass areas.",
+              "answer": "FALSE",
+              "explanation": "Paragraph C notes that 'some residents initially complained that the unmown grass looked untidy' before educational signage changed public perception. (শুরুতে কিছু বাসিন্দা অভিযোগ করেছিল, তাই তাৎক্ষণিক সমর্থন পাওয়া যায়নি।)"
+            },
+            {
+              "number": 5,
+              "type": "tfng",
+              "prompt": "According to a 2021 University of Sheffield study, the financial returns of urban rewilding outweigh the initial investment.",
+              "answer": "TRUE",
+              "explanation": "Paragraph D states that 'every pound invested in naturalising urban green spaces yielded more than three pounds' in savings and benefits. (প্রতি ১ পাউন্ড বিনিয়োগে ৩ পাউন্ডের বেশি অর্থনৈতিক সুফল পাওয়া গেছে।)"
+            },
+            {
+              "number": 6,
+              "type": "tfng",
+              "prompt": "Most European cities now legally require real estate developers to include biodiverse rooftops on new commercial buildings.",
+              "answer": "NOT GIVEN",
+              "explanation": "Paragraph C mentions Rotterdam's biodiverse rooftops and Paragraph E mentions developers' interest in brownfield plots, but there is no mention of a Europe-wide legal requirement for developers. (ইউরোপের বেশিরভাগ শহরে এমন আইনি বাধ্যবাধকতার কথা প্যাসেজে নেই।)"
+            }
+          ]
+        },
+        {
+          "id": "p1-g2",
+          "rangeLabel": "Questions 7–13",
+          "instruction": "Complete the notes below. Choose ONE WORD ONLY from the passage for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 7,
+              "type": "fill",
+              "prompt": "In Singapore, concrete canal walls were replaced with sloping banks strengthened by wetland plants and living ___ stakes.",
+              "answer": "willow",
+              "explanation": "Paragraph B: 'gently sloping banks reinforced by living willow stakes and native wetland plants.' (সঠিক শব্দ: willow।)"
+            },
+            {
+              "number": 8,
+              "type": "fill",
+              "prompt": "In Rotterdam, biodiverse commercial rooftops use sedums, wildflowers, and crushed ___ to support insects and birds.",
+              "answer": "brick",
+              "explanation": "Paragraph C: 'layered with crushed brick, drought-tolerant sedums, and wildflower meadows.' (সঠিক শব্দ: brick।)"
+            },
+            {
+              "number": 9,
+              "type": "fill",
+              "prompt": "In Frankfurt, public complaints decreased after authorities installed educational ___ about pollinator corridors.",
+              "answer": "signage",
+              "explanation": "Paragraph C: 'educational signage explaining the value of pollinator corridors quickly shifted public perception.' (সঠিক শব্দ: signage।)"
+            },
+            {
+              "number": 10,
+              "type": "fill",
+              "prompt": "Native vegetation helps cool cities during summer via shade and ___.",
+              "answer": "evapotranspiration",
+              "explanation": "Paragraph D: 'lower ambient summer temperatures by up to four degrees Celsius through shade and evapotranspiration.' (সঠিক শব্দ: evapotranspiration।)"
+            },
+            {
+              "number": 11,
+              "type": "fill",
+              "prompt": "Before rainwater enters city rivers, tangled roots and permeable soil remove oil residues and heavy ___.",
+              "answer": "metals",
+              "explanation": "Paragraph D: 'filter heavy metals and oil residues out of street runoff before the water reaches municipal rivers.' (সঠিক শব্দ: metals।)"
+            },
+            {
+              "number": 12,
+              "type": "fill",
+              "prompt": "Developers often target vacant ___ plots for profitable construction, even though they support rich wildflower growth.",
+              "answer": "brownfield",
+              "explanation": "Paragraph E: 'vacant brownfield plots—often the richest sites for spontaneous wildflower colonisation—as prime land for lucrative housing or retail towers.' (সঠিক শব্দ: brownfield।)"
+            },
+            {
+              "number": 13,
+              "type": "fill",
+              "prompt": "To prevent green gentrification from displacing lower-income citizens, sociologists recommend combining rewilding with community land trusts and ___ protections.",
+              "answer": "rent",
+              "explanation": "Paragraph E: 'rewilding projects must therefore be paired with rent protections and community land trusts.' (সঠিক শব্দ: rent।)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "title": "Deep-Sea Hydrothermal Vents and the Origins of Life",
+      "subtitle": "You should spend about 20 minutes on Questions 14–26, which are based on Reading Passage 2 below.",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Until the late 1970s, marine biologists widely assumed that all complex life on Earth depended ultimately on sunlight and photosynthesis. The abyssal ocean floor, lying thousands of metres beneath the waves in pitch darkness and near-freezing temperatures, was thought to be a barren desert sustained only by a sparse drizzle of organic debris sinking from sunlit surface waters. That assumption collapsed in February 1977, when geologists aboard the submersible Alvin explored the Galapagos Rift in the eastern Pacific. At a depth of 2,500 metres, their floodlights illuminated towering mineral chimneys belching superheated, mineral-rich plumes—and surrounding them, dense oases of giant tube worms, blind shrimp, and pale clams thriving without a single photon of sunlight."
+        },
+        {
+          "label": "B",
+          "text": "These underwater geysers, known as hydrothermal vents, form along tectonic plate boundaries where cold seawater seeps kilometres down through cracks in the oceanic crust. Heated by underlying magma chambers to temperatures exceeding 350 degrees Celsius, the water dissolves iron, copper, zinc, and hydrogen sulphide from surrounding basalt rock before surging back upward. Upon colliding with frigid two-degree-Celsius bottom water, the dissolved metallic sulphides precipitate instantaneously, building dark chimney structures often called 'black smokers'. Despite extreme hydrostatic pressure that would crush an unprotected human in an instant, the superheated fluid remains liquid rather than boiling."
+        },
+        {
+          "label": "C",
+          "text": "The ecological engine powering vent communities is chemosynthesis—a biochemical process in which specialised bacteria and archaea extract energy by oxidising inorganic compounds such as hydrogen sulphide or methane, rather than capturing solar radiation. Remarkably, many vent animals have abandoned conventional digestion altogether. The giant tube worm Riftia pachyptila, which can grow to more than two metres in length, possesses neither a mouth nor a gut. Instead, its bright red plume absorbs dissolved oxygen and hydrogen sulphide from the water and delivers them through specialised haemoglobin to billions of symbiotic bacteria housed inside an internal organ called the trophosome, which synthesise sugars to feed their host."
+        },
+        {
+          "label": "D",
+          "text": "The discovery of chemosynthetic ecosystems ignited a profound shift in origin-of-life research. For decades, scientists had favoured Charles Darwin's famous 'warm little pond' hypothesis, which envisioned early organic molecules assembling in sunlit, shallow terrestrial pools. However, the early Earth around four billion years ago was bombarded by sterilising asteroids and bathed in intense ultraviolet radiation due to the lack of an ozone layer. A deep ocean floor shielded from surface cataclysms suddenly offered a far more stable cradle. In 2000, the discovery of a second, cooler class of alkaline vents—exemplified by the 'Lost City' hydrothermal field in the Mid-Atlantic—strengthened this case dramatically."
+        },
+        {
+          "label": "E",
+          "text": "Unlike violent, acidic black smokers, Lost City vents emit alkaline fluids at moderate temperatures of 40 to 90 degrees Celsius through porous carbonate chimneys honeycombed with microscopic mineral pores. Biochemist Nick Lane and geologist Michael Russell have proposed that these tiny mineral compartments acted as natural proto-cells. Because the alkaline vent fluid was rich in dissolved hydrogen while the ancient ocean was mildly acidic and rich in carbon dioxide, a natural proton gradient formed across the thin iron-sulphur mineral walls. Remarkably, every living cell on Earth today still harvests energy using proton gradients across membranes—a striking molecular fossil pointing directly toward alkaline vents."
+        },
+        {
+          "label": "F",
+          "text": "Nevertheless, the hydrothermal vent hypothesis is not without critics. Skeptics argue that key condensation reactions required to link amino acids into proteins or nucleotides into RNA actually release water molecules, meaning they are thermodynamically unfavourable when fully submerged in the ocean. Proponents of terrestrial hot springs contend that repeated wet-dry evaporation cycles on land are essential to drive polymerisation. Even so, hydrothermal vents have revolutionised astrobiology: because Jupiter's moon Europa and Saturn's moon Enceladus harbour vast liquid oceans beneath icy crusts warmed by tidal friction, deep-sea vents may represent the most plausible habitats for extraterrestrial life in our solar system."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p2-g1",
+          "rangeLabel": "Questions 14–18",
+          "instruction": "Reading Passage 2 has six paragraphs, A–F. Which paragraph contains the following information? Choose the correct letter, A–F, for each question.",
+          "type": "match",
+          "sharedOptions": ["A", "B", "C", "D", "E", "F"],
+          "questions": [
+            {
+              "number": 14,
+              "type": "match",
+              "prompt": "A description of how an animal survives without eating food in the usual way.",
+              "answer": "C",
+              "explanation": "Paragraph C explains how the giant tube worm Riftia pachyptila has neither a mouth nor a gut and relies on symbiotic bacteria in its trophosome to produce sugars. (প্যারাগ্রাফ C-তে টিউব ওয়ার্মের মুখ ও পরিপাকতন্ত্র ছাড়া বেঁচে থাকার প্রক্রিয়া বর্ণনা করা হয়েছে।)"
+            },
+            {
+              "number": 15,
+              "type": "match",
+              "prompt": "Reasons why the Earth's surface was a hazardous environment for early life.",
+              "answer": "D",
+              "explanation": "Paragraph D mentions that four billion years ago the early Earth's surface was 'bombarded by sterilising asteroids and bathed in intense ultraviolet radiation due to the lack of an ozone layer'. (প্যারাগ্রাফ D-তে আদিম পৃথিবীর ভূপৃষ্ঠের বিপদের কারণ বলা হয়েছে।)"
+            },
+            {
+              "number": 16,
+              "type": "match",
+              "prompt": "A chemical objection to the idea that life began entirely underwater.",
+              "answer": "F",
+              "explanation": "Paragraph F outlines critics' argument that condensation reactions linking amino acids or nucleotides release water and are therefore thermodynamically unfavourable when fully submerged. (প্যারাগ্রাফ F-তে পানির নিচে জীবনের উৎপত্তি নিয়ে রাসায়নিক আপত্তি তুলে ধরা হয়েছে।)"
+            },
+            {
+              "number": 17,
+              "type": "match",
+              "prompt": "An explanation of why extremely hot vent water does not turn into steam on the ocean floor.",
+              "answer": "B",
+              "explanation": "Paragraph B explains that 'Despite extreme hydrostatic pressure... the superheated fluid remains liquid rather than boiling.' (প্যারাগ্রাফ B-তে অতিরিক্ত চাপের কারণে পানি না ফোটার ব্যাখ্যা আছে।)"
+            },
+            {
+              "number": 18,
+              "type": "match",
+              "prompt": "A comparison between a feature of ancient alkaline vents and how modern biological cells generate energy.",
+              "answer": "E",
+              "explanation": "Paragraph E compares the natural proton gradient across mineral walls in Lost City vents with the proton gradients used by every living cell on Earth today. (প্যারাগ্রাফ E-তে প্রোটন গ্রেডিয়েন্টের তুলনা করা হয়েছে।)"
+            }
+          ]
+        },
+        {
+          "id": "p2-g2",
+          "rangeLabel": "Questions 19–22",
+          "instruction": "Choose the correct letter, A, B, C or D.",
+          "type": "mcq",
+          "questions": [
+            {
+              "number": 19,
+              "type": "mcq",
+              "prompt": "What did the 1977 Alvin expedition reveal that surprised marine biologists?",
+              "options": [
+                "A. Ocean floor temperatures were warmer than previously recorded.",
+                "B. Abundant animal communities could flourish independently of sunlight.",
+                "C. Organic debris from surface waters reached depths of 2,500 metres.",
+                "D. Volcanic activity along the Galapagos Rift had recently ceased."
+              ],
+              "answer": "B. Abundant animal communities could flourish independently of sunlight.",
+              "explanation": "Paragraph A states that the assumption that all complex life depended on sunlight collapsed when Alvin found dense oases of tube worms, shrimp, and clams 'thriving without a single photon of sunlight'. (সূর্যালোক ছাড়াই গভীর সমুদ্রে সমৃদ্ধ প্রাণীজগতের অস্তিত্ব বিজ্ঞানীদের বিস্মিত করেছিল।)"
+            },
+            {
+              "number": 20,
+              "type": "mcq",
+              "prompt": "According to Paragraph C, what is the role of the trophosome inside Riftia pachyptila?",
+              "options": [
+                "A. It filters sinking organic particles from surrounding seawater.",
+                "B. It protects the worm from extreme water pressure.",
+                "C. It accommodates bacteria that manufacture nutrients for the worm.",
+                "D. It pumps superheated mineral fluid out of the worm's body."
+              ],
+              "answer": "C. It accommodates bacteria that manufacture nutrients for the worm.",
+              "explanation": "Paragraph C explains that the trophosome houses 'billions of symbiotic bacteria... which synthesise sugars to feed their host'. (ট্রফোসোম মিথোজীবী ব্যাকটেরিয়া ধারণ করে যারা শর্করা তৈরি করে।)"
+            },
+            {
+              "number": 21,
+              "type": "mcq",
+              "prompt": "How do Lost City vents differ from 'black smokers'?",
+              "options": [
+                "A. They release cooler, alkaline fluids rather than superheated acidic water.",
+                "B. They are found exclusively in the eastern Pacific Ocean.",
+                "C. They form metallic sulphide chimneys instead of carbonate structures.",
+                "D. They lack any chemical contrast with the surrounding ocean water."
+              ],
+              "answer": "A. They release cooler, alkaline fluids rather than superheated acidic water.",
+              "explanation": "Paragraph E contrasts Lost City vents with 'violent, acidic black smokers', stating that Lost City vents 'emit alkaline fluids at moderate temperatures of 40 to 90 degrees Celsius'. (লস্ট সিটি ভেন্ট তুলনামূলক শীতল ও ক্ষারীয় তরল নির্গত করে।)"
+            },
+            {
+              "number": 22,
+              "type": "mcq",
+              "prompt": "Why does the writer mention Europa and Enceladus in Paragraph F?",
+              "options": [
+                "A. To demonstrate that terrestrial hot springs are common across the solar system.",
+                "B. To argue that tidal friction prevents liquid water from freezing on Earth.",
+                "C. To illustrate why hydrothermal vents are significant in the search for alien life.",
+                "D. To prove that chemosynthetic bacteria have already been detected off Earth."
+              ],
+              "answer": "C. To illustrate why hydrothermal vents are significant in the search for alien life.",
+              "explanation": "Paragraph F notes that because Europa and Enceladus have subsurface liquid oceans warmed by tidal friction, 'deep-sea vents may represent the most plausible habitats for extraterrestrial life'. (বহির্জাগতিক প্রাণের অনুসন্ধানে হাইড্রোথার্মাল ভেন্টের গুরুত্ব বোঝাতে এদের উল্লেখ করা হয়েছে।)"
+            }
+          ]
+        },
+        {
+          "id": "p2-g3",
+          "rangeLabel": "Questions 23–26",
+          "instruction": "Complete the summary below. Choose ONE WORD AND/OR A NUMBER from the passage for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 23,
+              "type": "fill",
+              "prompt": "In 1977, geologists using the submersible Alvin discovered mineral chimneys at a depth of ___ metres along the Galapagos Rift.",
+              "answer": "2,500",
+              "acceptedAnswers": ["2500"],
+              "explanation": "Paragraph A: 'At a depth of 2,500 metres, their floodlights illuminated towering mineral chimneys...' (সঠিক উত্তর: 2,500।)"
+            },
+            {
+              "number": 24,
+              "type": "fill",
+              "prompt": "Seawater penetrates fissures in the ocean crust, gets heated by magma chambers, and dissolves metals and hydrogen sulphide from ___ rock.",
+              "answer": "basalt",
+              "explanation": "Paragraph B: 'the water dissolves iron, copper, zinc, and hydrogen sulphide from surrounding basalt rock'. (সঠিক শব্দ: basalt।)"
+            },
+            {
+              "number": 25,
+              "type": "fill",
+              "prompt": "At Lost City, porous ___ chimneys contain tiny mineral pores that may have functioned as natural proto-cells.",
+              "answer": "carbonate",
+              "explanation": "Paragraph E: 'through porous carbonate chimneys honeycombed with microscopic mineral pores.' (সঠিক শব্দ: carbonate।)"
+            },
+            {
+              "number": 26,
+              "type": "fill",
+              "prompt": "Critics who favour terrestrial hot springs argue that land-based wet-dry ___ cycles are necessary to build complex biological polymers.",
+              "answer": "evaporation",
+              "explanation": "Paragraph F: 'repeated wet-dry evaporation cycles on land are essential to drive polymerisation.' (সঠিক শব্দ: evaporation।)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "title": "The Psychology of Decision Fatigue in Modern Workplaces",
+      "subtitle": "You should spend about 20 minutes on Questions 27–40, which are based on Reading Passage 3 below.",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Every workday, the average knowledge worker makes hundreds of micro-decisions: whether to answer an urgent message immediately or defer it, how to phrase a sensitive email, which task to prioritise before noon, and whether to accept yet another video meeting. Unlike physical exhaustion, which signals its arrival unmistakably through aching muscles, the gradual erosion of judgement quality caused by repeated choosing operates largely below conscious awareness. Psychologists refer to this phenomenon as decision fatigue—a deteriorating ability to make deliberate, well-reasoned trade-offs after an extended sequence of choices. In an era of constant digital notifications and flattened corporate hierarchies, understanding how decision fatigue distorts workplace behaviour has become an urgent organisational challenge."
+        },
+        {
+          "label": "B",
+          "text": "The concept gained widespread attention following a landmark 2011 study by Jonathan Levav, Shai Danziger, and Liora Avnaim-Pesso, who analysed over 1,100 parole-board rulings made by experienced Israeli judges. They observed a startling pattern: prisoners whose hearings occurred at the start of the morning session or immediately after a scheduled food break were granted parole roughly 65 per cent of the time, whereas approval rates plunged to nearly zero just before each break. Although later statisticians pointed out that case scheduling—specifically, grouping unrepresented inmates later in sessions—explained part of the drop, subsequent laboratory and clinical studies have consistently confirmed that prolonged cognitive choice nudges human beings toward the safest, lowest-effort default option."
+        },
+        {
+          "label": "C",
+          "text": "When mentally depleted, decision-makers typically exhibit one of two seemingly opposite behavioural shortcuts. The first is status-quo bias, or decision avoidance: rather than weighing complex evidence to approve a novel proposal, a fatigued manager simply postpones the verdict or rejects change outright, because maintaining the current state requires no justification. The second shortcut is impulsive selection—hastily choosing an appealing, superficially easy option without scrutinising its long-term costs. Medical research illustrates both tendencies vividly. A 2014 study published in JAMA Internal Medicine found that primary-care physicians were significantly more likely to prescribe unnecessary antibiotics during late-afternoon appointments than during early-morning consultations, as declining with a thorough explanation required far more cognitive effort than simply writing a prescription."
+        },
+        {
+          "label": "D",
+          "text": "Early theoretical explanations linked decision fatigue directly to 'ego depletion', a model proposed by psychologist Roy Baumeister suggesting that self-control and decision-making draw upon a finite physiological reservoir of brain glucose. Over the past decade, however, large-scale replication failures have cast serious doubt on the literal glucose-fuel metaphor. Contemporary neuroscientists favour an opportunity-cost model instead: the brain does not physically run out of energy, but rather continuously weighs the effort of sustained deliberation against the allure of mental rest or reward. As hours of repetitive choosing accumulate, the prefrontal cortex—the region governing executive control—gradually increases its subjective perception of effort, prompting the mind to conserve resources through heuristics."
+        },
+        {
+          "label": "E",
+          "text": "In response, several high-profile executives have famously adopted austere personal routines—wearing identical outfits every day or eating the same breakfast—to preserve willpower for strategic judgements. Yet organisational psychologists caution that individual wardrobe minimalism barely scratches the surface of systemic workplace overload. Far more consequential are structural friction points: poorly defined role boundaries, perpetual inbox monitoring, and 'decision creep', in which routine operational approvals are needlessly escalated to senior staff. When companies expect employees to stay continuously responsive across multiple messaging platforms, they fracture deep focus and multiply trivial choices, ensuring that employees arrive at high-stakes afternoon discussions already cognitively drained."
+        },
+        {
+          "label": "F",
+          "text": "Addressing decision fatigue effectively therefore demands institutional redesign rather than mere personal discipline. Forward-thinking organisations are experimenting with 'choice architecture': delegating low-risk approvals downward through clear spending thresholds, batching routine communications into designated time windows, and scheduling complex strategic reviews exclusively in the morning. Equally important is embedding structured checklists and pre-committed decision criteria, which transform exhausting ad-hoc debates into swift, repeatable evaluations. Critics occasionally worry that standardising routine choices stifles managerial creativity, yet the evidence points in the opposite direction—by eliminating unnecessary cognitive clutter, structured systems liberate human judgement for the genuinely ambiguous problems where creativity matters most."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p3-g1",
+          "rangeLabel": "Questions 27–31",
+          "instruction": "Do the following statements agree with the views of the writer in Reading Passage 3? Choose YES if the statement agrees with the views of the writer, NO if the statement contradicts the views of the writer, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+          "type": "ynng",
+          "questions": [
+            {
+              "number": 27,
+              "type": "ynng",
+              "prompt": "People are generally less aware of decision fatigue developing than they are of physical tiredness.",
+              "answer": "YES",
+              "explanation": "Paragraph A contrasts physical exhaustion, which 'signals its arrival unmistakably', with decision fatigue, which 'operates largely below conscious awareness'. (শারীরিক ক্লান্তি সহজে বোঝা যায়, কিন্তু ডিসিশন ফ্যাটিগ অজান্তেই তৈরি হয়।)"
+            },
+            {
+              "number": 28,
+              "type": "ynng",
+              "prompt": "The 2011 parole-board study has been completely discredited by later statistical analyses.",
+              "answer": "NO",
+              "explanation": "Paragraph B states that case scheduling explained only 'part of the drop', and subsequent studies 'have consistently confirmed' the core finding about default options. (পরবর্তী বিশ্লেষণ আংশিক ব্যাখ্যা দিয়েছে, কিন্তু পুরো গবেষণাটি বাতিল হয়ে যায়নি।)"
+            },
+            {
+              "number": 29,
+              "type": "ynng",
+              "prompt": "Wearing the same clothes every day is an effective primary solution to workplace decision fatigue.",
+              "answer": "NO",
+              "explanation": "Paragraph E notes that organisational psychologists caution 'individual wardrobe minimalism barely scratches the surface of systemic workplace overload'. (একই পোশাক পরা কর্মক্ষেত্রের মূল সমস্যার খুব সামান্য অংশই স্পর্শ করে।)"
+            },
+            {
+              "number": 30,
+              "type": "ynng",
+              "prompt": "Employees working remotely experience higher levels of decision fatigue than those working in traditional offices.",
+              "answer": "NOT GIVEN",
+              "explanation": "Although Paragraph A and E mention digital notifications and messaging platforms, the passage never compares remote workers with traditional office workers. (রিমোট ওয়ার্কার ও অফিস ওয়ার্কারের মধ্যে কোনো তুলনা প্যাসেজে নেই।)"
+            },
+            {
+              "number": 31,
+              "type": "ynng",
+              "prompt": "Standardising routine workplace decisions actually helps preserve human creativity for harder problems.",
+              "answer": "YES",
+              "explanation": "Paragraph F explicitly states that 'by eliminating unnecessary cognitive clutter, structured systems liberate human judgement for the genuinely ambiguous problems where creativity matters most'. (রুটিন সিদ্ধান্ত স্ট্যান্ডার্ডাইজ করলে জটিল সমস্যার জন্য সৃজনশীলতা সংরক্ষিত থাকে।)"
+            }
+          ]
+        },
+        {
+          "id": "p3-g2",
+          "rangeLabel": "Questions 32–36",
+          "instruction": "Choose the correct letter, A, B, C or D.",
+          "type": "mcq",
+          "questions": [
+            {
+              "number": 32,
+              "type": "mcq",
+              "prompt": "In the 2014 JAMA Internal Medicine study, why did doctors prescribe more unnecessary antibiotics in the late afternoon?",
+              "options": [
+                "A. Patients arriving later in the day tended to have more severe infections.",
+                "B. Refusing a prescription with a detailed explanation was more mentally taxing.",
+                "C. Clinics ran out of diagnostic testing kits before afternoon appointments.",
+                "D. Doctors had less time per consultation in the afternoon than in the morning."
+              ],
+              "answer": "B. Refusing a prescription with a detailed explanation was more mentally taxing.",
+              "explanation": "Paragraph C explains that 'declining with a thorough explanation required far more cognitive effort than simply writing a prescription'. (ব্যাখ্যা দিয়ে অ্যান্টিবায়োটিক না দেওয়া মানসিকভাবে বেশি পরিশ্রমসাধ্য ছিল।)"
+            },
+            {
+              "number": 33,
+              "type": "mcq",
+              "prompt": "How do modern neuroscientists view Roy Baumeister's glucose-depletion theory?",
+              "options": [
+                "A. They confirm that brain glucose drops sharply after each difficult choice.",
+                "B. They question the physical fuel metaphor and favour an effort-versus-reward model.",
+                "C. They argue that glucose depletion affects only the prefrontal cortex.",
+                "D. They believe it applies to physical fatigue rather than cognitive tasks."
+              ],
+              "answer": "B. They question the physical fuel metaphor and favour an effort-versus-reward model.",
+              "explanation": "Paragraph D states that replication failures 'cast serious doubt on the literal glucose-fuel metaphor' and contemporary neuroscientists favour an 'opportunity-cost model' weighing effort against rest or reward. (আধুনিক নিউরোসায়েন্টিস্টরা গ্লুকোজ-ফুয়েল তত্ত্বের বদলে অপরচুনিটি-কস্ট মডেল সমর্থন করেন।)"
+            },
+            {
+              "number": 34,
+              "type": "mcq",
+              "prompt": "What does the writer mean by 'decision creep' in Paragraph E?",
+              "options": [
+                "A. Employees gradually taking longer to complete simple daily tasks.",
+                "B. Managers deliberately delaying strategic plans until the end of the week.",
+                "C. Everyday operational approvals being unnecessarily passed up to senior staff.",
+                "D. Workers ignoring company messaging platforms during busy periods."
+              ],
+              "answer": "C. Everyday operational approvals being unnecessarily passed up to senior staff.",
+              "explanation": "Paragraph E directly defines 'decision creep' as a situation 'in which routine operational approvals are needlessly escalated to senior staff'. (রুটিন অনুমোদন অপ্রয়োজনীয়ভাবে সিনিয়রদের কাছে পাঠিয়ে দেওয়াকে ডিসিশন ক্রিপ বলা হয়েছে।)"
+            },
+            {
+              "number": 35,
+              "type": "mcq",
+              "prompt": "Which of the following is recommended in Paragraph F as part of organisational 'choice architecture'?",
+              "options": [
+                "A. Requiring senior executives to review all departmental expenses.",
+                "B. Grouping routine messages into specific scheduled periods.",
+                "C. Replacing morning meetings with afternoon brainstorming sessions.",
+                "D. Removing written checklists so managers can rely on intuition."
+              ],
+              "answer": "B. Grouping routine messages into specific scheduled periods.",
+              "explanation": "Paragraph F lists 'batching routine communications into designated time windows' as a key element of choice architecture. (নির্দিষ্ট সময়ে রুটিন যোগাযোগ গুছিয়ে করা চয়েস আর্কিটেকচারের অংশ।)"
+            },
+            {
+              "number": 36,
+              "type": "mcq",
+              "prompt": "What is the writer's overall purpose in Reading Passage 3?",
+              "options": [
+                "A. To argue that modern technology should be banned from corporate workplaces.",
+                "B. To compare legal and medical professions in terms of working hours.",
+                "C. To explain the causes and effects of decision fatigue and advocate structural solutions.",
+                "D. To prove that individual self-discipline is the sole remedy for poor judgement."
+              ],
+              "answer": "C. To explain the causes and effects of decision fatigue and advocate structural solutions.",
+              "explanation": "Across Paragraphs A–F, the writer defines decision fatigue, reviews empirical evidence and neuroscience models, critiques purely individual habits, and argues for institutional redesign. (পুরো প্যাসেজটি ডিসিশন ফ্যাটিগের কারণ, প্রভাব এবং প্রাতিষ্ঠানিক সমাধান ব্যাখ্যা করে।)"
+            }
+          ]
+        },
+        {
+          "id": "p3-g3",
+          "rangeLabel": "Questions 37–40",
+          "instruction": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 37,
+              "type": "fill",
+              "prompt": "When cognitively fatigued, managers often display status-quo bias, avoiding change because keeping things the same demands no ___.",
+              "answer": "justification",
+              "explanation": "Paragraph C: 'maintaining the current state requires no justification.' (সঠিক শব্দ: justification।)"
+            },
+            {
+              "number": 38,
+              "type": "fill",
+              "prompt": "According to the opportunity-cost model, the prefrontal cortex gradually raises its perceived effort and pushes the brain to rely on ___.",
+              "answer": "heuristics",
+              "explanation": "Paragraph D: 'prompting the mind to conserve resources through heuristics.' (সঠিক শব্দ: heuristics।)"
+            },
+            {
+              "number": 39,
+              "type": "fill",
+              "prompt": "To reduce upward escalation of minor decisions, organisations can delegate low-risk approvals using clear spending ___.",
+              "answer": "thresholds",
+              "explanation": "Paragraph F: 'delegating low-risk approvals downward through clear spending thresholds'. (সঠিক শব্দ: thresholds।)"
+            },
+            {
+              "number": 40,
+              "type": "fill",
+              "prompt": "Using pre-committed criteria and structured ___ turns draining debates into quick, repeatable assessments.",
+              "answer": "checklists",
+              "explanation": "Paragraph F: 'embedding structured checklists and pre-committed decision criteria, which transform exhausting ad-hoc debates into swift, repeatable evaluations.' (সঠিক শব্দ: checklists।)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

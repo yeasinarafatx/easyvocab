@@ -1,0 +1,738 @@
+{
+  "testId": "test-1",
+  "title": "Academic Mock Test 01",
+  "durationMinutes": 32,
+  "parts": [
+    {
+      "part": 1,
+      "title": "Central City Library Membership Registration",
+      "context": "You will hear a man phoning a public library to register for a new membership card.",
+      "audioFile": "audio/ielts/test_01/part_1.mp3",
+      "transcript": [
+        {
+          "speaker": "Librarian",
+          "voice": "gb-female",
+          "text": "Good morning, Central City Library. How can I help you today?"
+        },
+        {
+          "speaker": "Daniel",
+          "voice": "gb-male",
+          "text": "Hello, I've just moved into the neighbourhood and I'd like to register for a library membership card."
+        },
+        {
+          "speaker": "Librarian",
+          "voice": "gb-female",
+          "text": "Lovely, I can set that up for you right now. Could I take your full name, please?"
+        },
+        {
+          "speaker": "Daniel",
+          "voice": "gb-male",
+          "text": "Sure, it's Daniel Aldridge. People often mix up the ending, so that's spelled A-L-D-R-I-D-G-E."
+        },
+        {
+          "speaker": "Librarian",
+          "voice": "gb-female",
+          "text": "Got it, thank you. And what is your current residential address?"
+        },
+        {
+          "speaker": "Daniel",
+          "voice": "gb-male",
+          "text": "I'm at 48 Maple Avenue — oh, Flat 12. Wait, sorry, that was my previous flat in the same building! We moved upstairs to Flat 14 last month."
+        },
+        {
+          "speaker": "Librarian",
+          "voice": "gb-female",
+          "text": "Flat 14, 48 Maple Avenue. And the postcode?"
+        },
+        {
+          "speaker": "Daniel",
+          "voice": "gb-male",
+          "text": "Let me check my letter... I keep thinking it's CB4, but no, it's CB2 6LP."
+        },
+        {
+          "speaker": "Librarian",
+          "voice": "gb-female",
+          "text": "CB2 6LP, perfect. Could I also have a mobile number in case a reserved book arrives?"
+        },
+        {
+          "speaker": "Daniel",
+          "voice": "gb-male",
+          "text": "Yes, it's 07700 948210."
+        },
+        {
+          "speaker": "Librarian",
+          "voice": "gb-female",
+          "text": "07700 948210. Now, we offer three membership tiers: the free Standard plan, our Digital Reader plan for e-books and academic journals, and the Premium plan. Which suits you best?"
+        },
+        {
+          "speaker": "Daniel",
+          "voice": "gb-male",
+          "text": "I did consider the Standard plan, but I do most of my reading on a tablet, so I'll go for the Digital Reader option. That costs thirty pounds a year, doesn't it?"
+        },
+        {
+          "speaker": "Librarian",
+          "voice": "gb-female",
+          "text": "It used to be thirty pounds last year, yes, though the city council reduced the annual fee to twenty-four pounds this April. Also, while Standard members borrow eight items at a time, your plan allows up to twelve items simultaneously."
+        },
+        {
+          "speaker": "Daniel",
+          "voice": "gb-male",
+          "text": "That's brilliant. What should I bring when I come to collect my card? Will my driving licence do for proof of address?"
+        },
+        {
+          "speaker": "Librarian",
+          "voice": "gb-female",
+          "text": "We actually need a recent utility document dated within three months, such as an electricity bill or council tax statement."
+        },
+        {
+          "speaker": "Daniel",
+          "voice": "gb-male",
+          "text": "No problem, I have an electricity bill right here. And I heard you run a short induction workshop for new members?"
+        },
+        {
+          "speaker": "Librarian",
+          "voice": "gb-female",
+          "text": "We do, on Tuesday and Thursday mornings at ten o'clock. Tuesday is already fully booked this week, so I'll reserve you a place for Thursday. When you arrive, skip the main reception and head up to the first floor to wait near the archives desk."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p1-g1",
+          "rangeLabel": "Questions 1–10",
+          "instruction": "Complete the form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 1,
+              "type": "fill",
+              "prompt": "Applicant's surname: Daniel ___",
+              "answer": "Aldridge",
+              "acceptedAnswers": ["Aldridge", "aldridge"],
+              "explanation": "Daniel spells his surname clearly: A-L-D-R-I-D-G-E. (ড্যানিয়েল তার পদবি বানান করে বলেন: A-L-D-R-I-D-G-E।)"
+            },
+            {
+              "number": 2,
+              "type": "fill",
+              "prompt": "Address: Flat ___, 48 Maple Avenue",
+              "answer": "14",
+              "acceptedAnswers": ["14", "fourteen"],
+              "explanation": "Daniel first mentions Flat 12 as a distractor, then corrects himself: 'We moved upstairs to Flat 14 last month.' (প্রথমে Flat 12 বললেও পরে সংশোধন করে Flat 14 বলেন।)"
+            },
+            {
+              "number": 3,
+              "type": "fill",
+              "prompt": "Postcode: ___ 6LP",
+              "answer": "CB2",
+              "acceptedAnswers": ["CB2", "cb2"],
+              "explanation": "He rejects CB4 and confirms the correct postcode is CB2 6LP. (CB4 নয়, চিঠি দেখে সঠিক পোস্টকোড CB2 6LP নিশ্চিত করেন।)"
+            },
+            {
+              "number": 4,
+              "type": "fill",
+              "prompt": "Contact telephone: 07700 ___",
+              "answer": "948210",
+              "acceptedAnswers": ["948210", "948 210"],
+              "explanation": "Both Daniel and the librarian confirm the number as 07700 948210. (ড্যানিয়েল ও লাইব্রেরিয়ান দুজনেই 07700 948210 নম্বরটি নিশ্চিত করেন।)"
+            },
+            {
+              "number": 5,
+              "type": "fill",
+              "prompt": "Preferred membership plan: ___ Reader",
+              "answer": "Digital",
+              "acceptedAnswers": ["Digital", "digital"],
+              "explanation": "He considered Standard, but chooses the 'Digital Reader' option for tablet reading. (ট্যাবলেটে পড়ার জন্য তিনি 'Digital Reader' প্ল্যানটি বেছে নেন।)"
+            },
+            {
+              "number": 6,
+              "type": "fill",
+              "prompt": "Annual fee for chosen plan: £___",
+              "answer": "24",
+              "acceptedAnswers": ["24", "twenty-four", "twenty four", "£24"],
+              "explanation": "£30 was last year's price; the council reduced it to £24 this April. (আগের বছরের £30 ফি কমিয়ে এ বছর £24 করা হয়েছে।)"
+            },
+            {
+              "number": 7,
+              "type": "fill",
+              "prompt": "Maximum items borrowed at one time: ___",
+              "answer": "12",
+              "acceptedAnswers": ["12", "twelve"],
+              "explanation": "Standard allows 8 items, whereas his Digital plan allows up to 12 items. (তার প্ল্যানে একবারে সর্বোচ্চ ১২টি আইটেম ধার নেওয়া যায়।)"
+            },
+            {
+              "number": 8,
+              "type": "fill",
+              "prompt": "Proof of address to bring: a recent ___ bill",
+              "answer": "electricity",
+              "acceptedAnswers": ["electricity", "Electricity"],
+              "explanation": "Driving licence is rejected; he confirms he will bring a recent electricity bill. (ড্রাইভিং লাইসেন্সের বদলে সাম্প্রতিক electricity bill আনতে হবে।)"
+            },
+            {
+              "number": 9,
+              "type": "fill",
+              "prompt": "Induction workshop day: ___ morning",
+              "answer": "Thursday",
+              "acceptedAnswers": ["Thursday", "thursday"],
+              "explanation": "Tuesday is fully booked, so the librarian books him for Thursday morning. (মঙ্গলবার পূর্ণ থাকায় বৃহস্পতিবার সকালের সেশন বুক করা হয়।)"
+            },
+            {
+              "number": 10,
+              "type": "fill",
+              "prompt": "Workshop meeting point: near the ___ desk",
+              "answer": "archives",
+              "acceptedAnswers": ["archives", "Archives"],
+              "explanation": "She tells him to skip main reception and wait near the archives desk on the first floor. (মূল রিসেপশন বাদ দিয়ে প্রথম তলার archives desk-এর কাছে অপেক্ষা করতে বলা হয়।)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "title": "Kew Heritage Botanical Garden Audio Tour",
+      "context": "You will hear an audio tour guide introducing visitors to the Kew Heritage Botanical Garden.",
+      "audioFile": "audio/ielts/test_01/part_2.mp3",
+      "transcript": [
+        {
+          "speaker": "Guide",
+          "voice": "au-female",
+          "text": "Welcome to the Kew Heritage Botanical Garden. Before you begin exploring our forty-hectare grounds, here are a few historical highlights and practical tips for your visit today."
+        },
+        {
+          "speaker": "Guide",
+          "voice": "au-female",
+          "text": "Although the royal family first acquired this riverside estate in 1842, it remained a private botanical collection for seventeen years until 1859, when the iron gates finally opened to the general public. The grand east wing was later added in 1874."
+        },
+        {
+          "speaker": "Guide",
+          "voice": "au-female",
+          "text": "Please note one temporary change to today's schedule: the Glasshouse Pavilion is closed until midday. It isn't booked for a school tour or orchid repotting this time — our maintenance engineers are replacing a faulty valve in the automated misting system."
+        },
+        {
+          "speaker": "Guide",
+          "voice": "au-female",
+          "text": "If you plan to hike the Alpine Trail, I strongly recommend downloading the offline audio notes while you still have Wi-Fi here at the entrance, as mobile reception drops behind the limestone ridge. Printed maps are optional, and the gravel path stays dry even after rain."
+        },
+        {
+          "speaker": "Guide",
+          "voice": "au-female",
+          "text": "When you're ready for a break, stop by the Lakeside Café. Alongside our usual locally roasted coffee and gluten-free sourdough pastries, we've introduced a brand-new menu of herbal teas grown right here in our medicinal beds this season."
+        },
+        {
+          "speaker": "Guide",
+          "voice": "au-female",
+          "text": "Finally, when your tour wraps up, please don't leave your audio headset at the gift shop counter or inside the Visitor Centre lockers — simply drop it into the return bin at the South Gate kiosk as you head out."
+        },
+        {
+          "speaker": "Guide",
+          "voice": "au-female",
+          "text": "Now let's preview five distinctive zones along the main loop. Starting at the Conservatory Pond, keep your camera ready for our giant floating water lilies, whose broad circular leaves can easily support the weight of a small child."
+        },
+        {
+          "speaker": "Guide",
+          "voice": "au-female",
+          "text": "Continuing into the Cedar Canopy, adventurous visitors can climb up to a suspended timber walkway that winds eighteen metres above the forest floor. Right beside it stands the Arid Dome, a climate-controlled sanctuary housing endangered desert succulents rescued from illegal trade."
+        },
+        {
+          "speaker": "Guide",
+          "voice": "au-female",
+          "text": "Further east lies the Orchard Meadow, well loved for its seasonal wildflower beehives that produce our autumn honey harvest. And to conclude your walk, pause at the East Terrace to admire a beautifully restored Victorian sundial cast in bronze back in 1888."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p2-g1",
+          "rangeLabel": "Questions 11–15",
+          "instruction": "Choose the correct letter, A, B or C.",
+          "type": "mcq",
+          "questions": [
+            {
+              "number": 11,
+              "type": "mcq",
+              "prompt": "When was the Heritage Botanical Garden first opened to the general public?",
+              "options": [
+                "A. 1842",
+                "B. 1859",
+                "C. 1874"
+              ],
+              "answer": "B",
+              "acceptedAnswers": ["B", "1859"],
+              "explanation": "1842 was when the estate was acquired privately; the gates opened to the general public in 1859. (১৮৪২ সালে ব্যক্তিগতভাবে কেনা হয়, আর ১৮৫৯ সালে সাধারণ দর্শনার্থীদের জন্য উন্মুক্ত করা হয়।)"
+            },
+            {
+              "number": 12,
+              "type": "mcq",
+              "prompt": "What is the main reason the Glasshouse Pavilion is closed until midday today?",
+              "options": [
+                "A. Rare orchids are being repotted.",
+                "B. The misting system is under repair.",
+                "C. A school tour has booked the space."
+              ],
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "The guide rules out school tours and repotting, stating engineers are fixing a faulty valve in the misting system. (মিস্টিং সিস্টেমের ত্রুটিপূর্ণ ভালভ মেরামতের কারণেই এটি দুপুর পর্যন্ত বন্ধ।)"
+            },
+            {
+              "number": 13,
+              "type": "mcq",
+              "prompt": "What does the guide recommend visitors do before entering the Alpine Trail?",
+              "options": [
+                "A. Collect a printed map from the gate.",
+                "B. Put on waterproof footwear.",
+                "C. Download the offline audio notes."
+              ],
+              "answer": "C",
+              "acceptedAnswers": ["C"],
+              "explanation": "She advises downloading the offline audio notes while Wi-Fi is available because signal drops on the trail. (ট্রেইলে মোবাইল নেটওয়ার্ক থাকে না বলে অফলাইন অডিও নোট ডাউনলোড করতে বলা হয়েছে।)"
+            },
+            {
+              "number": 14,
+              "type": "mcq",
+              "prompt": "Which refreshment option is newly available at the Lakeside Café this season?",
+              "options": [
+                "A. Locally roasted coffee",
+                "B. Herbal teas grown on site",
+                "C. Gluten-free sourdough pastries"
+              ],
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "Coffee and pastries are usual items; herbal teas grown on site are newly introduced this season. (কফি ও পেস্ট্রি আগে থেকেই ছিল; বাগানে উৎপাদিত হার্বাল টি এই সিজনে নতুন।)"
+            },
+            {
+              "number": 15,
+              "type": "mcq",
+              "prompt": "Where should visitors return their audio headsets at the end of the tour?",
+              "options": [
+                "A. The South Gate kiosk",
+                "B. The Visitor Centre locker",
+                "C. The gift shop counter"
+              ],
+              "answer": "A",
+              "acceptedAnswers": ["A"],
+              "explanation": "Visitors are asked not to use the gift shop or Visitor Centre, but to return headsets at the South Gate kiosk. (হেডসেট South Gate kiosk-এর রিটার্ন বিনে জমা দিতে বলা হয়েছে।)"
+            }
+          ]
+        },
+        {
+          "id": "p2-g2",
+          "rangeLabel": "Questions 16–20",
+          "instruction": "What special feature is each garden zone known for? Choose FIVE answers from the box and write the correct letter, A–G, next to Questions 16–20.",
+          "type": "match",
+          "sharedOptions": [
+            "A. A suspended timber walkway",
+            "B. Endangered desert succulents",
+            "C. A restored Victorian sundial",
+            "D. Nocturnal pollinator lighting",
+            "E. A sunken bamboo amphitheatre",
+            "F. Giant floating water lilies",
+            "G. Seasonal wildflower beehives"
+          ],
+          "questions": [
+            {
+              "number": 16,
+              "type": "match",
+              "prompt": "The Conservatory Pond",
+              "answer": "F",
+              "acceptedAnswers": ["F"],
+              "explanation": "The Conservatory Pond features giant floating water lilies. (Conservatory Pond-এ বিশাল ভাসমান শাপলা বা water lilies রয়েছে।)"
+            },
+            {
+              "number": 17,
+              "type": "match",
+              "prompt": "The Cedar Canopy",
+              "answer": "A",
+              "acceptedAnswers": ["A"],
+              "explanation": "The Cedar Canopy has a suspended timber walkway 18 metres above the ground. (Cedar Canopy-তে মাটির ১৮ মিটার উপরে ঝুলন্ত কাঠের হাঁটাপথ আছে।)"
+            },
+            {
+              "number": 18,
+              "type": "match",
+              "prompt": "The Arid Dome",
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "The Arid Dome houses endangered desert succulents rescued from illegal trade. (Arid Dome-এ বিপন্ন মরুভূমির সাকুলেন্ট উদ্ভিদ সংরক্ষিত আছে।)"
+            },
+            {
+              "number": 19,
+              "type": "match",
+              "prompt": "The Orchard Meadow",
+              "answer": "G",
+              "acceptedAnswers": ["G"],
+              "explanation": "The Orchard Meadow is known for its seasonal wildflower beehives. (Orchard Meadow তার মৌসুমি বুনোফুলের মৌচাকের জন্য পরিচিত।)"
+            },
+            {
+              "number": 20,
+              "type": "match",
+              "prompt": "The East Terrace",
+              "answer": "C",
+              "acceptedAnswers": ["C"],
+              "explanation": "The East Terrace displays a restored Victorian bronze sundial from 1888. (East Terrace-এ ১৮৮৮ সালের পুনরুদ্ধারকৃত ভিক্টোরিয়ান সানডায়াল রয়েছে।)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "title": "University Seminar: Marine Microplastic Research",
+      "context": "You will hear two marine biology students, Maya and Liam, discussing their microplastic sampling project with their tutor, Dr. Bennett.",
+      "audioFile": "audio/ielts/test_01/part_3.mp3",
+      "transcript": [
+        {
+          "speaker": "Dr. Bennett",
+          "voice": "gb-male",
+          "text": "Come in, Maya and Liam. Let's review how your marine microplastic study is shaping up. First, remind me why you opted for estuary sediments instead of open-ocean water."
+        },
+        {
+          "speaker": "Liam",
+          "voice": "au-male",
+          "text": "At first we worried boat hire would eat up our budget, though the faculty actually approved a vessel grant."
+        },
+        {
+          "speaker": "Maya",
+          "voice": "gb-female",
+          "text": "What really decided it was reading that synthetic fibres sink and accumulate much more densely in estuary mud than in surface seawater, giving us clearer measurements."
+        },
+        {
+          "speaker": "Dr. Bennett",
+          "voice": "gb-male",
+          "text": "A sensible choice. I noticed a footnote about a setback on your first field trip — did the high tide cut things short?"
+        },
+        {
+          "speaker": "Liam",
+          "voice": "au-male",
+          "text": "No, our tide timing was spot-on and the filtration mesh held up fine. The snag was that when we examined our control blanks back in the lab, we realised our own synthetic fleece jackets had shed fibres straight into the sample jars."
+        },
+        {
+          "speaker": "Dr. Bennett",
+          "voice": "gb-male",
+          "text": "Classic contamination trap — wear cotton next time! Looking at your lab procedure, you don't need extra sediment cores or lower oven temperatures. However, visual counting under a microscope misses transparent fragments, so I strongly advise switching to infrared spectroscopy to identify polymers reliably."
+        },
+        {
+          "speaker": "Maya",
+          "voice": "gb-female",
+          "text": "We'll definitely do that. Even in our preliminary counts, something really caught me off guard. I assumed food wrappers and bottle fragments would dominate near the docks, yet tyre-wear rubber particles outnumbered packaging fragments nearly three to one."
+        },
+        {
+          "speaker": "Dr. Bennett",
+          "voice": "gb-male",
+          "text": "Road runoff is often underestimated. Now, before you submit Friday's draft report, what still needs tightening up?"
+        },
+        {
+          "speaker": "Liam",
+          "voice": "au-male",
+          "text": "Honestly, I think our literature review is solid and the statistical charts read cleanly."
+        },
+        {
+          "speaker": "Maya",
+          "voice": "gb-female",
+          "text": "I agree, though the methodology diagram is far too cluttered — we ought to redraw it before submitting."
+        },
+        {
+          "speaker": "Liam",
+          "voice": "au-male",
+          "text": "Yes, let's fix that. Now, for our remaining tasks: who's re-running the control blank tests?"
+        },
+        {
+          "speaker": "Maya",
+          "voice": "gb-female",
+          "text": "I'm already booked into the clean room tomorrow, so I'll handle the control blank tests myself."
+        },
+        {
+          "speaker": "Liam",
+          "voice": "au-male",
+          "text": "Great, and since I know the harbour master from my summer placement, leave interviewing the local harbour authorities to me. What about testing heavy-metal toxicity on shellfish?"
+        },
+        {
+          "speaker": "Dr. Bennett",
+          "voice": "gb-male",
+          "text": "That's well outside your research scope — remove it from the final paper altogether. As for calibrating the spectrometer, since neither of you is certified yet, ask the chemistry lab technicians for assistance; they're always happy to help."
+        },
+        {
+          "speaker": "Maya",
+          "voice": "gb-female",
+          "text": "Will do. And Liam, for preparing the presentation slides, let's sit down and complete those together before next Wednesday's seminar."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p3-g1",
+          "rangeLabel": "Questions 21–25",
+          "instruction": "Choose the correct letter, A, B or C.",
+          "type": "mcq",
+          "questions": [
+            {
+              "number": 21,
+              "type": "mcq",
+              "prompt": "Why did Maya and Liam decide to focus on estuary sediments rather than open-ocean water?",
+              "options": [
+                "A. Boat hire costs were too high.",
+                "B. Plastic fibres accumulate more densely there.",
+                "C. Previous university data was already available."
+              ],
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "Boat costs were covered by a grant; Maya explains synthetic fibres accumulate much more densely in estuary mud. (নৌকার খরচ গ্রান্ট দিয়ে মেটানো যেত; মূল কারণ হলো মোহনার কাদায় প্লাস্টিক ফাইবার বেশি ঘনত্বে জমা হয়।)"
+            },
+            {
+              "number": 22,
+              "type": "mcq",
+              "prompt": "What problem did the students encounter during their first field trip?",
+              "options": [
+                "A. Their filtration mesh tore in rough waves.",
+                "B. Sample jars were contaminated by synthetic clothing.",
+                "C. High tide cut their collection window short."
+              ],
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "Tide and mesh were fine, but their own synthetic fleece jackets shed fibres into the sample jars. (তাদের নিজেদের সিন্থেটিক ফ্লিস জ্যাকেট থেকে ফাইবার পড়ে স্যাম্পল জার দূষিত হয়েছিল।)"
+            },
+            {
+              "number": 23,
+              "type": "mcq",
+              "prompt": "How does Dr. Bennett suggest they improve their laboratory analysis?",
+              "options": [
+                "A. By switching to infrared spectroscopy",
+                "B. By doubling the number of sediment cores",
+                "C. By drying samples at a lower temperature"
+              ],
+              "answer": "A",
+              "acceptedAnswers": ["A"],
+              "explanation": "Dr. Bennett rules out extra cores and oven changes, advising infrared spectroscopy to detect transparent polymers. (স্বচ্ছ পলিমার শনাক্ত করতে ড. বেনেট ইনফ্রারেড স্পেকট্রোস্কোপি ব্যবহারের পরামর্শ দেন।)"
+            },
+            {
+              "number": 24,
+              "type": "mcq",
+              "prompt": "What surprised Maya most about the preliminary results?",
+              "options": [
+                "A. Tyre-wear particles outnumbered packaging fragments.",
+                "B. Microplastics were absent from deeper mud layers.",
+                "C. Rural streams contained more plastic than urban docks."
+              ],
+              "answer": "A",
+              "acceptedAnswers": ["A"],
+              "explanation": "Maya was surprised that tyre-wear rubber particles outnumbered packaging fragments nearly three to one. (প্যাকেজিংয়ের চেয়ে টায়ারের রাবার কণা প্রায় তিন গুণ বেশি পাওয়া গিয়েছিল, যা মায়াকে অবাক করে।)"
+            },
+            {
+              "number": 25,
+              "type": "mcq",
+              "prompt": "What do both students agree to revise before submitting their draft report?",
+              "options": [
+                "A. The literature review section",
+                "B. The statistical charts",
+                "C. The methodology diagram"
+              ],
+              "answer": "C",
+              "acceptedAnswers": ["C"],
+              "explanation": "They agree the literature review and charts are good, but the methodology diagram is cluttered and must be redrawn. (তারা দুজনেই একমত হন যে মেথডোলজি ডায়াগ্রামটি অগোছালো এবং পুনরায় আঁকতে হবে।)"
+            }
+          ]
+        },
+        {
+          "id": "p3-g2",
+          "rangeLabel": "Questions 26–30",
+          "instruction": "Which action do the students and tutor decide to take for each remaining task? Choose FIVE answers from the box and write the correct letter, A–G, next to Questions 26–30.",
+          "type": "match",
+          "sharedOptions": [
+            "A. Ask the chemistry lab for assistance",
+            "B. Postpone until next semester",
+            "C. Assign solely to Maya",
+            "D. Assign solely to Liam",
+            "E. Remove from the final paper",
+            "F. Request extra funding from the faculty",
+            "G. Complete together before the seminar"
+          ],
+          "questions": [
+            {
+              "number": 26,
+              "type": "match",
+              "prompt": "Re-running the control blank tests",
+              "answer": "C",
+              "acceptedAnswers": ["C"],
+              "explanation": "Maya says she is already booked into the clean room and will handle them herself. (মায়া একাই কন্ট্রোল ব্ল্যাংক টেস্টগুলো পুনরায় করবেন।)"
+            },
+            {
+              "number": 27,
+              "type": "match",
+              "prompt": "Interviewing local harbour authorities",
+              "answer": "D",
+              "acceptedAnswers": ["D"],
+              "explanation": "Liam knows the harbour master and volunteers to do the interviews himself. (লিয়াম হারবার মাস্টারকে চেনেন বলে একাই ইন্টারভিউগুলো নেবেন।)"
+            },
+            {
+              "number": 28,
+              "type": "match",
+              "prompt": "Testing heavy-metal toxicity on shellfish",
+              "answer": "E",
+              "acceptedAnswers": ["E"],
+              "explanation": "Dr. Bennett says it is outside their scope and tells them to remove it from the final paper. (গবেষণার পরিধির বাইরে হওয়ায় এটি চূড়ান্ত পেপার থেকে বাদ দিতে বলা হয়।)"
+            },
+            {
+              "number": 29,
+              "type": "match",
+              "prompt": "Calibrating the spectrometer",
+              "answer": "A",
+              "acceptedAnswers": ["A"],
+              "explanation": "Because the students aren't certified, Dr. Bennett advises asking the chemistry lab technicians for assistance. (কেমিস্ট্রি ল্যাবের টেকনিশিয়ানদের সাহায্য নিতে বলা হয়েছে।)"
+            },
+            {
+              "number": 30,
+              "type": "match",
+              "prompt": "Preparing the presentation slides",
+              "answer": "G",
+              "acceptedAnswers": ["G"],
+              "explanation": "Maya proposes completing the slides together before next Wednesday's seminar. (সেমিনারের আগে তারা দুজনে মিলে স্লাইডগুলো তৈরি করবেন।)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 4,
+      "title": "Lecture: The History of Mechanical Timekeeping",
+      "context": "You will hear part of a history of science lecture on the evolution of mechanical timekeeping.",
+      "audioFile": "audio/ielts/test_01/part_4.mp3",
+      "transcript": [
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "Good afternoon, everyone. In today's lecture on the history of technology, we're tracing how humanity moved from tracking shadows and dripping water to measuring time with microscopic precision."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "For centuries, water clocks were the primary indoor timekeepers across Europe. However, they had a major environmental flaw: during harsh European winters, the water inside their brass vessels routinely froze solid, bringing timekeeping to a halt."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "The strongest pressure for a reliable all-weather alternative came from late thirteenth-century monasteries. Monks followed a strict canonical schedule and depended on punctual bells to regulate their daily prayers, even in the dead of night."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "The breakthrough arrived with the verge escapement — an ingenious toothed gear mechanism that controlled the gradual release of energy from a heavy falling weight, turning gravity into a steady tick."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "Interestingly, the earliest public turret clocks mounted on town halls had no dial and no hands at all. Instead, they communicated the passing hour solely through sound, striking a bronze bell that echoed across the marketplace."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "Accuracy leaped forward dramatically in 1656, when the Dutch scientist Christiaan Huygens constructed the first practical clock regulated by a swinging pendulum. Overnight, daily timing errors shrank from roughly fifteen minutes to fewer than fifteen seconds."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "Yet pendulum clocks failed miserably on ocean voyages. The rolling motion of a wooden ship, combined with constant shifts in temperature, caused metal parts to expand and contract, throwing off a navigator's clock within days."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "Solving this maritime crisis became the life's work of English carpenter John Harrison. Over four decades, he perfected a compact marine chronometer that allowed sailors to calculate longitude accurately and avoid deadly shipwrecks."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "By the nineteenth century, every town still kept its own local solar time, until rapidly expanding railway networks made conflicting local timetables dangerous and forced nations to adopt standardised time zones."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "Finally, the mechanical era gave way to electronics in 1927, when Bell Labs engineers demonstrated that electrically vibrating quartz crystals could replace mechanical gears entirely in precision laboratories — paving the way for modern wristwatches and atomic clocks."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p4-g1",
+          "rangeLabel": "Questions 31–40",
+          "instruction": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 31,
+              "type": "fill",
+              "prompt": "Early medieval water clocks often froze during harsh European ___.",
+              "answer": "winters",
+              "acceptedAnswers": ["winters", "Winters"],
+              "explanation": "The professor notes that water froze solid during harsh European winters. (ইউরোপের তীব্র শীতকালে বা winters-এ ওয়াটার ক্লকের পানি জমে যেত।)"
+            },
+            {
+              "number": 32,
+              "type": "fill",
+              "prompt": "In the late 13th century, monasteries needed reliable bells to regulate daily ___.",
+              "answer": "prayers",
+              "acceptedAnswers": ["prayers", "Prayers"],
+              "explanation": "Monks depended on punctual bells to regulate their daily prayers. (সন্ন্যাসীদের দৈনিক প্রার্থনা বা prayers নিয়ন্ত্রণের জন্য সঠিক সময়ে ঘণ্টা বাজানো জরুরি ছিল।)"
+            },
+            {
+              "number": 33,
+              "type": "fill",
+              "prompt": "The verge escapement controlled energy released by a falling ___.",
+              "answer": "weight",
+              "acceptedAnswers": ["weight", "Weight"],
+              "explanation": "The mechanism regulated energy released by a heavy falling weight. (ভারী falling weight থেকে নির্গত শক্তি নিয়ন্ত্রণ করত verge escapement।)"
+            },
+            {
+              "number": 34,
+              "type": "fill",
+              "prompt": "Early turret clocks had no hands and communicated the hour only through ___.",
+              "answer": "sound",
+              "acceptedAnswers": ["sound", "Sound"],
+              "explanation": "With no dial or hands, turret clocks communicated time solely through sound. (কাঁটা ছাড়া এই ঘড়িগুলো কেবল শব্দ বা sound-এর মাধ্যমে সময় জানাত।)"
+            },
+            {
+              "number": 35,
+              "type": "fill",
+              "prompt": "In 1656, Christiaan Huygens built the first accurate clock using a swinging ___.",
+              "answer": "pendulum",
+              "acceptedAnswers": ["pendulum", "Pendulum"],
+              "explanation": "Huygens built the first practical clock regulated by a swinging pendulum. (হাইগেনস দুলতে থাকা pendulum ব্যবহার করে প্রথম নির্ভুল ঘড়ি তৈরি করেন।)"
+            },
+            {
+              "number": 36,
+              "type": "fill",
+              "prompt": "Huygens's design reduced daily timing errors to fewer than fifteen ___.",
+              "answer": "seconds",
+              "acceptedAnswers": ["seconds", "Seconds"],
+              "explanation": "Daily errors shrank from around fifteen minutes to fewer than fifteen seconds. (দৈনিক সময়ের ত্রুটি কমে ১৫ সেকেন্ডের নিচে নেমে আসে।)"
+            },
+            {
+              "number": 37,
+              "type": "fill",
+              "prompt": "At sea, ship motion and shifts in ___ caused pendulum clocks to lose accuracy.",
+              "answer": "temperature",
+              "acceptedAnswers": ["temperature", "Temperature"],
+              "explanation": "Ship motion combined with shifts in temperature caused metal parts to expand and contract. (জাহাজের দুলুনি এবং তাপমাত্রার বা temperature-এর পরিবর্তনে ঘড়ি ভুল সময় দিত।)"
+            },
+            {
+              "number": 38,
+              "type": "fill",
+              "prompt": "John Harrison perfected a marine chronometer to help sailors calculate ___.",
+              "answer": "longitude",
+              "acceptedAnswers": ["longitude", "Longitude"],
+              "explanation": "Harrison's marine chronometer allowed sailors to calculate longitude accurately. (হ্যারিসনের মেরিন ক্রোনোমিটার নাবিকদের দ্রাঘিমাংশ বা longitude নির্ণয় করতে সাহায্য করত।)"
+            },
+            {
+              "number": 39,
+              "type": "fill",
+              "prompt": "In the 19th century, expanding ___ networks forced towns to adopt standardised time.",
+              "answer": "railway",
+              "acceptedAnswers": ["railway", "Railway", "railroad"],
+              "explanation": "Expanding railway networks made conflicting local timetables dangerous, driving standardisation. (রেলওয়ে নেটওয়ার্ক সম্প্রসারণের ফলে অভিন্ন সময় বা স্ট্যান্ডার্ড টাইম চালু করতে হয়।)"
+            },
+            {
+              "number": 40,
+              "type": "fill",
+              "prompt": "By 1927, vibrating ___ crystals replaced mechanical gears in precision laboratories.",
+              "answer": "quartz",
+              "acceptedAnswers": ["quartz", "Quartz"],
+              "explanation": "In 1927, Bell Labs showed that vibrating quartz crystals could replace mechanical gears. (১৯২৭ সালে কম্পনশীল quartz ক্রিস্টাল যান্ত্রিক গিয়ারের জায়গা নেয়।)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

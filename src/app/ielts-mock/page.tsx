@@ -1,0 +1,243 @@
+"use client";
+
+import Link from "next/link";
+import { useRouter } from "next/navigation";
+import { useEffect, useMemo, useState } from "react";
+import {
+  formatBand,
+  IELTS_MOCK_TESTS,
+} from "@/lib/ieltsMock";
+import {
+  getBestBandForTest,
+  getLocalIeltsAttemptsSync,
+  syncIeltsAttemptsWithCloud,
+  type IeltsMockAttempt,
+} from "@/lib/ieltsMockProgress";
+import { fetchPremiumSnapshot, getCachedPremiumSnapshotSync } from "@/lib/premium";
+import { trackMetaEvent } from "@/lib/metaPixel";
+
+export default function IeltsMockLobbyPage() {
+  const router = useRouter();
+  const initialPremium = getCachedPremiumSnapshotSync();
+  const [hasSession, setHasSession] = useState(() => Boolean(initialPremium?.hasSession));
+  const [isPremium, setIsPremium] = useState(() => Boolean(initialPremium?.isPremium));
+  const [premiumReady, setPremiumReady] = useState(() => Boolean(initialPremium?.hasSession));
+  const [attempts, setAttempts] = useState<IeltsMockAttempt[]>(() => getLocalIeltsAttemptsSync());
+
+  useEffect(() => {
+    let active = true;
+    void fetchPremiumSnapshot().then((snap) => {
+      if (!active) return;
+      if (!snap.hasSession) {
+        router.replace("/login?redirect=%2Fielts-mock");
+        return;
+      }
+      setHasSession(true);
+      setIsPremium(snap.isPremium);
+      setPremiumReady(true);
+    });
+
+    void syncIeltsAttemptsWithCloud().then((merged) => {
+      if (active) setAttempts(merged);
+    });
+
+    return () => {
+      active = false;
+    };
+  }, [router]);
+
+  const summary = useMemo(() => {
+    let bestListening: number | null = null;
+    let bestReading: number | null = null;
+    for (const a of attempts) {
+      if (a.module === "listening") {
+        bestListening = bestListening === null ? a.bandScore : Math.max(bestListening, a.bandScore);
+      } else {
+        bestReading = bestReading === null ? a.bandScore : Math.max(bestReading, a.bandScore);
+      }
+    }
+    return {
+      totalAttempts: attempts.length,
+      bestListening,
+      bestReading,
+    };
+  }, [attempts]);
+
+  if (!hasSession) {
+    return <div className="min-h-screen bg-[#0f0f1a]" />;
+  }
+
+  return (
+    <div className="relative min-h-[100dvh] overflow-x-hidden bg-[#0f0f1a] text-slate-100">
+      <div className="pointer-events-none absolute -left-20 top-10 h-72 w-72 rounded-full bg-cyan-400/20 blur-3xl" />
+      <div className="pointer-events-none absolute -right-24 bottom-0 h-80 w-80 rounded-full bg-emerald-300/15 blur-3xl" />
+
+      <main className="relative z-10 mx-auto w-full max-w-6xl px-2.5 py-4 sm:px-6 sm:py-8 lg:px-10">
+        <section className="rounded-2xl border border-cyan-200/20 bg-gradient-to-br from-slate-900/85 via-slate-900/75 to-[#122531]/75 p-4 shadow-2xl shadow-black/40 backdrop-blur-xl sm:rounded-3xl sm:p-8">
+          {/* Header */}
+          <div className="flex flex-wrap items-start justify-between gap-3 border-b border-white/10 pb-5">
+            <div className="min-w-0">
+              <p className="text-[11px] font-extrabold uppercase tracking-[0.2em] text-cyan-200">
+                Computer-Delivered IELTS (CDI)
+              </p>
+              <h1 className="mt-1 text-2xl font-black leading-tight text-white sm:text-4xl">
+                🎓 IELTS Mock Test Center
+              </h1>
+              <p className="mt-1.5 text-xs font-medium text-slate-300 sm:text-sm">
+                আসল কম্পিউটার-বেসড IELTS Listening & Reading পরীক্ষা দিন — ইনস্ট্যান্ট Band Score ও ব্যাখ্যা সহ।
+              </p>
+            </div>
+
+            <Link
+              href="/dashboard"
+              className="shrink-0 rounded-xl border border-white/20 bg-white/10 px-3.5 py-2 text-xs font-bold text-slate-100 transition hover:bg-white/20 sm:text-sm"
+            >
+              ← ড্যাশবোর্ড
+            </Link>
+          </div>
+
+          {/* Mobile Recommendation Banner */}
+          <div className="mt-4 rounded-xl border border-amber-300/30 bg-amber-400/[0.08] px-3.5 py-2.5 text-xs font-semibold text-amber-100 lg:hidden">
+            💻 আসল Computer-Delivered Split-Screen অভিজ্ঞতার জন্য ল্যাপটপ/পিসি রিকমেন্ডেড — তবে ফোনেও আরামে প্র্যাকটিস করতে পারবেন।
+          </div>
+
+          {/* User IELTS Stats Strip */}
+          <div className="mt-4 grid grid-cols-3 gap-2 sm:gap-3">
+            <div className="rounded-xl border border-white/12 bg-slate-950/55 p-3 text-center">
+              <p className="text-[10.5px] font-bold text-slate-400 sm:text-xs">মোট টেস্ট</p>
+              <p className="mt-1 text-lg font-black text-white sm:text-2xl">{summary.totalAttempts}</p>
+            </div>
+            <div className="rounded-xl border border-cyan-300/25 bg-cyan-400/[0.07] p-3 text-center">
+              <p className="text-[10.5px] font-bold text-cyan-200 sm:text-xs">সেরা Listening</p>
+              <p className="mt-1 text-lg font-black text-cyan-100 sm:text-2xl">
+                {summary.bestListening !== null ? `Band ${formatBand(summary.bestListening)}` : "—"}
+              </p>
+            </div>
+            <div className="rounded-xl border border-emerald-300/25 bg-emerald-400/[0.07] p-3 text-center">
+              <p className="text-[10.5px] font-bold text-emerald-200 sm:text-xs">সেরা Reading</p>
+              <p className="mt-1 text-lg font-black text-emerald-100 sm:text-2xl">
+                {summary.bestReading !== null ? `Band ${formatBand(summary.bestReading)}` : "—"}
+              </p>
+            </div>
+          </div>
+
+          {/* Free/Premium Notice */}
+          {premiumReady && !isPremium ? (
+            <div className="mt-4 flex flex-wrap items-center justify-between gap-2.5 rounded-xl border border-amber-300/35 bg-gradient-to-r from-amber-400/12 via-cyan-400/10 to-emerald-400/10 px-4 py-3">
+              <p className="text-xs font-bold text-amber-100 sm:text-sm">
+                🎁 Test 01 সবার জন্য ফ্রি! Test 02–05 সহ লাইফটাইম ফ্রি মক টেস্ট আনলক করতে প্রিমিয়াম নিন।
+              </p>
+              <Link
+                href="/payment"
+                onClick={() => trackMetaEvent("Lead", { content_name: "IELTS Mock Lobby Upgrade" })}
+                className="shrink-0 rounded-lg bg-gradient-to-r from-amber-300 to-emerald-300 px-3.5 py-1.5 text-xs font-extrabold text-[#0f0f1a] transition hover:brightness-105"
+              >
+                প্রিমিয়াম আনলক →
+              </Link>
+            </div>
+          ) : null}
+
+          {/* Mock Test Cards Grid */}
+          <div className="mt-5 grid grid-cols-1 gap-4 md:grid-cols-2">
+            {IELTS_MOCK_TESTS.map((test) => {
+              const locked = !test.isFree && (!premiumReady || !isPremium);
+              const bestL = getBestBandForTest(attempts, test.slug, "listening");
+              const bestR = getBestBandForTest(attempts, test.slug, "reading");
+
+              return (
+                <div
+                  key={test.slug}
+                  className={`flex flex-col justify-between rounded-2xl border p-4 shadow-lg shadow-black/25 transition sm:p-5 ${
+                    locked
+                      ? "border-amber-300/25 bg-gradient-to-br from-amber-400/[0.07] to-slate-900/85"
+                      : "border-cyan-200/30 bg-gradient-to-br from-cyan-400/[0.10] via-slate-900/85 to-[#122634]/90"
+                  }`}
+                >
+                  <div>
+                    <div className="flex items-center justify-between gap-2">
+                      <span
+                        className={`rounded-full border px-2.5 py-0.5 text-[10.5px] font-extrabold uppercase tracking-wider ${
+                          test.isFree
+                            ? "border-emerald-300/50 bg-emerald-400/20 text-emerald-200"
+                            : locked
+                              ? "border-amber-300/45 bg-amber-400/15 text-amber-200"
+                              : "border-cyan-300/45 bg-cyan-400/15 text-cyan-100"
+                        }`}
+                      >
+                        {test.isFree ? "FREE DEMO" : locked ? "👑 PREMIUM" : "UNLOCKED"}
+                      </span>
+
+                      <div className="flex items-center gap-1.5">
+                        {bestL !== null ? (
+                          <span className="rounded-md border border-cyan-300/35 bg-cyan-400/15 px-2 py-0.5 text-[10.5px] font-extrabold text-cyan-100">
+                            🎧 {formatBand(bestL)}
+                          </span>
+                        ) : null}
+                        {bestR !== null ? (
+                          <span className="rounded-md border border-emerald-300/35 bg-emerald-400/15 px-2 py-0.5 text-[10.5px] font-extrabold text-emerald-100">
+                            📖 {formatBand(bestR)}
+                          </span>
+                        ) : null}
+                      </div>
+                    </div>
+
+                    <h2 className="mt-2.5 text-lg font-extrabold text-white sm:text-xl">
+                      {test.title}
+                    </h2>
+                    <p className="mt-0.5 text-xs font-semibold text-emerald-300/95">
+                      {test.banglaSubtitle}
+                    </p>
+
+                    <div className="mt-3 space-y-1.5 rounded-xl border border-white/10 bg-slate-950/50 p-2.5 text-[11.5px] text-slate-300">
+                      <p className="leading-snug">
+                        <strong className="text-cyan-200">🎧 Listening (40 Q · 30m):</strong>{" "}
+                        {test.listeningTopics.join(" · ")}
+                      </p>
+                      <p className="leading-snug">
+                        <strong className="text-emerald-200">📖 Reading (40 Q · 60m):</strong>{" "}
+                        {test.readingTopics.join(" · ")}
+                      </p>
+                    </div>
+                  </div>
+
+                  {/* Action Buttons */}
+                  <div className="mt-4">
+                    {locked ? (
+                      <Link
+                        href="/payment"
+                        onClick={() =>
+                          trackMetaEvent("Lead", { content_name: `Locked IELTS ${test.slug}` })
+                        }
+                        className="flex w-full items-center justify-center gap-2 rounded-xl border border-amber-300/45 bg-amber-400/18 py-2.5 text-xs font-extrabold text-amber-100 transition hover:bg-amber-400/28 sm:text-sm"
+                      >
+                        <span>👑</span>
+                        <span>প্রিমিয়াম আনলক করে টেস্ট দিন →</span>
+                      </Link>
+                    ) : (
+                      <div className="grid grid-cols-2 gap-2.5">
+                        <Link
+                          href={`/ielts-mock/${test.slug}/listening`}
+                          className="flex items-center justify-center gap-1.5 rounded-xl border border-cyan-300/45 bg-cyan-400/18 px-3 py-2.5 text-xs font-extrabold text-cyan-100 transition hover:bg-cyan-400/28 sm:text-sm"
+                        >
+                          <span>🎧</span>
+                          <span>Listening দিন</span>
+                        </Link>
+                        <Link
+                          href={`/ielts-mock/${test.slug}/reading`}
+                          className="flex items-center justify-center gap-1.5 rounded-xl bg-gradient-to-r from-cyan-300 to-emerald-300 px-3 py-2.5 text-xs font-extrabold text-[#0f0f1a] shadow-sm transition hover:brightness-110 sm:text-sm"
+                        >
+                          <span>📖</span>
+                          <span>Reading দিন</span>
+                        </Link>
+                      </div>
+                    )}
+                  </div>
+                </div>
+              );
+            })}
+          </div>
+        </section>
+      </main>
+    </div>
+  );
+}
