@@ -1,6 +1,10 @@
 import { NextResponse } from "next/server";
-import { createSupabaseAdminClient } from "@/lib/supabaseServer";
-import { isWebPushConfigured, verifyAuthenticatedUser } from "@/lib/webPushServer";
+import {
+  extractBearerToken,
+  getServerDbClient,
+  isWebPushConfigured,
+  verifyAuthenticatedUser,
+} from "@/lib/webPushServer";
 
 export async function GET(request: Request) {
   try {
@@ -9,8 +13,8 @@ export async function GET(request: Request) {
       return NextResponse.json({ ok: false, error: "Unauthorized" }, { status: 401 });
     }
 
-    const admin = createSupabaseAdminClient();
-    const { count, error } = await admin
+    const db = getServerDbClient(extractBearerToken(request));
+    const { count, error } = await db
       .from("push_subscriptions")
       .select("id", { count: "exact", head: true })
       .eq("user_id", user.id)
@@ -56,8 +60,8 @@ export async function POST(request: Request) {
       );
     }
 
-    const admin = createSupabaseAdminClient();
-    const { error } = await admin.from("push_subscriptions").upsert(
+    const db = getServerDbClient(extractBearerToken(request));
+    const { error } = await db.from("push_subscriptions").upsert(
       {
         user_id: user.id,
         endpoint,
@@ -91,8 +95,8 @@ export async function DELETE(request: Request) {
     const body = (await request.json().catch(() => ({}))) as { endpoint?: string };
     const endpoint = (body.endpoint || "").trim();
 
-    const admin = createSupabaseAdminClient();
-    let query = admin
+    const db = getServerDbClient(extractBearerToken(request));
+    let query = db
       .from("push_subscriptions")
       .update({ is_active: false })
       .eq("user_id", user.id);

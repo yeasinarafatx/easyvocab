@@ -171,18 +171,22 @@ export async function POST(request: Request) {
       tag: `vocabspeak-broadcast-${Date.now()}`,
     });
 
-    await admin.from("push_notification_logs").insert({
-      user_id: null,
-      kind: "broadcast",
-      audience,
-      title,
-      body: message,
-      url: safeUrl,
-      sent_date: getDhakaDateKey(),
-      delivered_count: result.delivered,
-      failed_count: result.failed,
-      created_by: adminUser.id,
-    });
+    try {
+      await admin.from("push_notification_logs").insert({
+        user_id: null,
+        kind: "broadcast",
+        audience,
+        title,
+        body: message,
+        url: safeUrl,
+        sent_date: getDhakaDateKey(),
+        delivered_count: result.delivered,
+        failed_count: result.failed,
+        created_by: adminUser.id,
+      });
+    } catch {
+      // Log insert is optional when running without service-role key
+    }
 
     return NextResponse.json({
       ok: true,

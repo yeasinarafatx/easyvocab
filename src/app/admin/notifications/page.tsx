@@ -76,6 +76,7 @@ export default function AdminNotificationsPage() {
   const router = useRouter();
   const [loading, setLoading] = useState(true);
   const [isAdmin, setIsAdmin] = useState(false);
+  const [accessDenied, setAccessDenied] = useState(false);
   const [configured, setConfigured] = useState(false);
   const [stats, setStats] = useState<NotificationStats>({
     totalDevices: 0,
@@ -115,8 +116,9 @@ export default function AdminNotificationsPage() {
       headers: { Authorization: `Bearer ${token}` },
     });
 
-    if (res.status === 403) {
+    if (res.status === 403 || res.status === 401) {
       setIsAdmin(false);
+      setAccessDenied(true);
       setLoading(false);
       return;
     }
@@ -130,11 +132,13 @@ export default function AdminNotificationsPage() {
     };
 
     if (!res.ok || !payload.ok) {
+      setAccessDenied(false);
       setError(payload.error || "নোটিফিকেশন ডেটা লোড করা যায়নি।");
       setLoading(false);
       return;
     }
 
+    setAccessDenied(false);
     setIsAdmin(true);
     setConfigured(Boolean(payload.configured));
     if (payload.stats) setStats(payload.stats);
@@ -320,7 +324,7 @@ export default function AdminNotificationsPage() {
     );
   }
 
-  if (!isAdmin) {
+  if (accessDenied) {
     return (
       <div className="flex min-h-screen flex-col items-center justify-center bg-[#0f0f1a] px-4 text-center text-slate-100">
         <h1 className="text-xl font-extrabold text-rose-300">Admin Access Required</h1>
@@ -330,6 +334,35 @@ export default function AdminNotificationsPage() {
         >
           ← ড্যাশবোর্ডে ফিরুন
         </Link>
+      </div>
+    );
+  }
+
+  if (!isAdmin && error) {
+    return (
+      <div className="flex min-h-screen flex-col items-center justify-center bg-[#0f0f1a] px-4 text-center text-slate-100">
+        <h1 className="text-lg font-extrabold text-amber-200">নোটিফিকেশন সেন্টার লোড করা যায়নি</h1>
+        <p className="mt-2 max-w-md rounded-xl border border-rose-400/35 bg-rose-500/15 px-4 py-2.5 text-xs font-semibold text-rose-100">
+          {error}
+        </p>
+        <div className="mt-4 flex items-center gap-2.5">
+          <button
+            type="button"
+            onClick={() => {
+              setLoading(true);
+              void loadData();
+            }}
+            className="cursor-pointer rounded-xl bg-gradient-to-r from-cyan-300 to-emerald-300 px-4 py-2 text-sm font-extrabold text-[#0f0f1a]"
+          >
+            আবার চেষ্টা করুন
+          </button>
+          <Link
+            href="/dashboard"
+            className="rounded-xl border border-white/20 bg-white/10 px-4 py-2 text-sm font-bold"
+          >
+            ← ড্যাশবোর্ড
+          </Link>
+        </div>
       </div>
     );
   }

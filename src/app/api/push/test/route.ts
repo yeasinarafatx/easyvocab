@@ -1,7 +1,8 @@
 import { NextResponse } from "next/server";
-import { createSupabaseAdminClient } from "@/lib/supabaseServer";
 import {
+  extractBearerToken,
   getDhakaDateKey,
+  getServerDbClient,
   isWebPushConfigured,
   sendPushToSubscriptions,
   verifyAuthenticatedUser,
@@ -22,8 +23,8 @@ export async function POST(request: Request) {
       return NextResponse.json({ ok: false, error: "Unauthorized" }, { status: 401 });
     }
 
-    const admin = createSupabaseAdminClient();
-    const { data: subs, error } = await admin
+    const db = getServerDbClient(extractBearerToken(request));
+    const { data: subs, error } = await db
       .from("push_subscriptions")
       .select("id, user_id, endpoint, p256dh, auth, device_label, is_active")
       .eq("user_id", user.id)
@@ -43,25 +44,29 @@ export async function POST(request: Request) {
 
     const title = "🔔 Vocab Speak রিমাইন্ডার চালু হয়েছে!";
     const body = "দারুণ! এখন থেকে প্রতিদিন সময়মতো স্ট্রিক ও রিভিশন রিমাইন্ডার পাবেন।";
-    const result = await sendPushToSubscriptions(admin, activeSubs, {
+    const result = await sendPushToSubscriptions(db, activeSubs, {
       title,
       body,
       url: "/dashboard",
       tag: `vocabspeak-test-${Date.now()}`,
     });
 
-    await admin.from("push_notification_logs").insert({
-      user_id: user.id,
-      kind: "test",
-      audience: "single",
-      title,
-      body,
-      url: "/dashboard",
-      sent_date: getDhakaDateKey(),
-      delivered_count: result.delivered,
-      failed_count: result.failed,
-      created_by: user.id,
-    });
+    try {
+      await db.from("push_notification_logs").insert({
+        user_id: user.id,
+        kind: "test",
+        audience: "single",
+        title,
+        body,
+        url: "/dashboard",
+        sent_date: getDhakaDateKey(),
+        delivered_count: result.delivered,
+        failed_count: result.failed,
+        created_by: user.id,
+      });
+    } catch {
+      // Log insert is optional when running without service-role key
+    }
 
     return NextResponse.json({
       ok: result.delivered > 0,

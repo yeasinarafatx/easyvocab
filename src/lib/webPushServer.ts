@@ -64,9 +64,23 @@ export function getRelativeDhakaDateKey(daysOffset: number): string {
   return getDhakaDateKey(d);
 }
 
-export async function verifyAuthenticatedUser(request: Request) {
+export function getServerDbClient(userToken?: string): SupabaseClient {
+  if (process.env.SUPABASE_SERVICE_ROLE_KEY && process.env.NEXT_PUBLIC_SUPABASE_URL) {
+    return createSupabaseAdminClient();
+  }
+  if (userToken) {
+    return createSupabaseTokenClient(userToken);
+  }
+  return createSupabaseAdminClient();
+}
+
+export function extractBearerToken(request: Request): string {
   const authHeader = request.headers.get("authorization") || "";
-  const token = authHeader.replace(/^Bearer\s+/i, "").trim();
+  return authHeader.replace(/^Bearer\s+/i, "").trim();
+}
+
+export async function verifyAuthenticatedUser(request: Request) {
+  const token = extractBearerToken(request);
   if (!token) return null;
 
   const userClient = createSupabaseTokenClient(token);
@@ -80,10 +94,11 @@ export async function verifyAuthenticatedUser(request: Request) {
 }
 
 export async function verifyAdminFromRequest(request: Request) {
+  const token = extractBearerToken(request);
   const user = await verifyAuthenticatedUser(request);
   if (!user) return null;
 
-  const admin = createSupabaseAdminClient();
+  const admin = getServerDbClient(token);
   const { data: adminRow } = await admin
     .from("admin_users")
     .select("user_id")
