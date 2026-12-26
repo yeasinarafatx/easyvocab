@@ -67,22 +67,31 @@ async function existsInR2(key) {
 
 async function synthesizeSegment(voiceKey, text, outPath) {
   const voice = VOICE_MAP[voiceKey] || "en-GB-SoniaNeural";
-  await execFileAsync(
-    "python3",
-    [
-      "-m",
-      "edge_tts",
-      "--voice",
-      voice,
-      "--rate=-3%",
-      "--text",
-      text,
-      "--write-media",
-      outPath,
-    ],
-    { timeout: 60000 }
-  );
-  return fs.readFile(outPath);
+  let lastErr;
+  for (let attempt = 1; attempt <= 3; attempt += 1) {
+    try {
+      await execFileAsync(
+        "python3",
+        [
+          "-m",
+          "edge_tts",
+          "--voice",
+          voice,
+          "--rate=-3%",
+          "--text",
+          text,
+          "--write-media",
+          outPath,
+        ],
+        { timeout: 60000 }
+      );
+      return await fs.readFile(outPath);
+    } catch (err) {
+      lastErr = err;
+      await new Promise((r) => setTimeout(r, 1200 * attempt));
+    }
+  }
+  throw lastErr;
 }
 
 const entries = await fs.readdir(dataRoot);
@@ -91,10 +100,7 @@ const testDirs = entries
   .filter((name) => (!targetTest || targetTest.startsWith("--") ? true : name === targetTest))
   .sort();
 
-let uploaded = 0;
-let skipped = 0;
-let failed = 0;
-
+const tasks = [];
 for (const testDir of testDirs) {
   const listeningPath = path.join(dataRoot, testDir, "listening.json");
   let parsed;
@@ -103,11 +109,22 @@ for (const testDir of testDirs) {
   } catch {
     continue;
   }
-
   for (const partObj of parsed.parts || []) {
-    const key = `audio/ielts/${testDir}/part_${partObj.part}.mp3`;
+    tasks.push({ testDir, partObj, key: `audio/ielts/${testDir}/part_${partObj.part}.mp3` });
+  }
+}
+
+let uploaded = 0;
+let skipped = 0;
+let failed = 0;
+let nextIndex = 0;
+const CONCURRENCY = 4;
+
+async function worker() {
+  while (nextIndex < tasks.length) {
+    const idx = nextIndex++;
+    const { testDir, partObj, key } = tasks[idx];
     if (await existsInR2(key)) {
-      console.log(`SKIP (exists): ${key}`);
       skipped += 1;
       continue;
     }
@@ -115,8 +132,6 @@ for (const testDir of testDirs) {
     try {
       const buffers = [];
       const lines = partObj.transcript || [];
-      console.log(`Synthesizing ${key} (${lines.length} turns)...`);
-
       for (let i = 0; i < lines.length; i += 1) {
         const turn = lines[i];
         const segPath = path.join(tmpDir, `${testDir}_p${partObj.part}_t${i}.mp3`);
@@ -134,14 +149,16 @@ for (const testDir of testDirs) {
           CacheControl: "public, max-age=31536000, immutable",
         })
       );
-      console.log(`UPLOADED ${key} (${Math.round(combined.byteLength / 1024)} KB)`);
       uploaded += 1;
+      console.log(`[${uploaded + skipped + failed}/${tasks.length}] UPLOADED ${key} (${Math.round(combined.byteLength / 1024)} KB)`);
     } catch (err) {
-      console.error(`FAILED ${key}:`, err instanceof Error ? err.message : err);
       failed += 1;
+      console.error(`FAILED ${key}:`, err instanceof Error ? err.message : err);
     }
   }
 }
 
+console.log(`Processing ${tasks.length} IELTS Listening audio parts (concurrency=${CONCURRENCY})...`);
+await Promise.all(Array.from({ length: CONCURRENCY }, () => worker()));
 console.log(`Done! uploaded=${uploaded}, skipped=${skipped}, failed=${failed}`);
 if (failed > 0) process.exit(1);
