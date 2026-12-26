@@ -1,0 +1,142 @@
+[
+  {
+    "id": 1,
+    "partnerEn": "Hello! Thanks for reaching out to ShopFast Support. How can I help?",
+    "partnerBn": "হ্যালো! শপফাস্ট সাপোর্টে যোগাযোগ করার জন্য ধন্যবাদ। কীভাবে সাহায্য করতে পারি?",
+    "goalBn": "জানান আপনার দেরি হওয়া অর্ডারটার খোঁজ নিচ্ছেন",
+    "replyEn": "Checking my delayed order.",
+    "replyBn": "দেরি অর্ডারের খোঁজ।",
+    "phonetic": "/ˈtʃekɪŋ maɪ dɪˈleɪd ˈɔːrdər/",
+    "wrongOptions": [
+      { "en": "Need a rider job.", "bn": "রাইডারের চাকরি করতে চাই।" },
+      { "en": "Order arrived super early.", "bn": "অর্ডার অনেক আগেই এসেছে।" }
+    ],
+    "tipBn": "অর্ডারের আপডেট জানতে 'checking my delayed order' খুব প্রচলিত ও সহজ।"
+  },
+  {
+    "id": 2,
+    "partnerEn": "I'd be happy to check! Could you share your order number?",
+    "partnerBn": "অবশ্যই চেক করছি! আপনার অর্ডার নম্বরটা একটু দেবেন?",
+    "goalBn": "আপনার অর্ডার নম্বর ৪৮২১ বলুন",
+    "replyEn": "Order number is 4821.",
+    "replyBn": "অর্ডার নম্বর ৪৮২১।",
+    "phonetic": "/ˈɔːrdər ˈnʌmbər ɪz fɔːr eɪt tuː wʌn/",
+    "wrongOptions": [
+      { "en": "Deleted my confirmation email.", "bn": "কনফার্মেশন ইমেইল ডিলিট করেছি।" },
+      { "en": "Can you guess it?", "bn": "আপনি অনুমান করতে পারবেন?" }
+    ],
+    "tipBn": "সাপোর্টে নম্বর বলার সময় প্রতিটি ডিজিট আলাদা করে বললে ভুল হয় না।"
+  },
+  {
+    "id": 3,
+    "partnerEn": "Got it! It shows delivered an hour ago. Did you get it?",
+    "partnerBn": "পেয়েছি! এক ঘণ্টা আগে ডেলিভারড দেখাচ্ছে। আপনি কি পেয়েছেন?",
+    "goalBn": "বলুন আপনি ভুল প্রোডাক্ট পেয়েছেন",
+    "replyEn": "Wrong item sent.",
+    "replyBn": "ভুল প্রোডাক্ট এসেছে।",
+    "phonetic": "/rɒŋ ˈaɪtəm sent/",
+    "wrongOptions": [
+      { "en": "Everything looks totally perfect.", "bn": "সবকিছু একদম পারফেক্ট আছে।" },
+      { "en": "Canceled it last month.", "bn": "গত মাসেই ক্যানসেল করেছি।" }
+    ],
+    "tipBn": "ভুল পণ্য এলে ছোট করে 'Wrong item sent' বলুন—সাপোর্ট সাথে সাথে বুঝবে।"
+  },
+  {
+    "id": 4,
+    "partnerEn": "Oh, I'm so sorry about that! What's wrong with the item?",
+    "partnerBn": "ওহ, এর জন্য খুবই দুঃখিত! প্রোডাক্টটায় কী সমস্যা হয়েছে?",
+    "goalBn": "বলুন আপনি মিডিয়াম অর্ডার করেছিলেন, কিন্তু এক্সএল এসেছে",
+    "replyEn": "Ordered medium, got XL.",
+    "replyBn": "মিডিয়ামে এক্সএল এসেছে।",
+    "phonetic": "/ˈɔːrdərd ˈmiːdiəm ɡɒt eks-el/",
+    "wrongOptions": [
+      { "en": "It fits me great.", "bn": "এটা দারুণ ফিট হয়েছে।" },
+      { "en": "Forgot my usual size.", "bn": "আমার সাইজ ভুলে গেছি।" }
+    ],
+    "tipBn": "'Ordered X, got Y' হলো অনলাইন শপিংয়ের ভুল বোঝানোর সেরা ফর্মুলা।"
+  },
+  {
+    "id": 5,
+    "partnerEn": "That's clearly our mix-up. Could you verify it for our team?",
+    "partnerBn": "এটা স্পষ্টতই আমাদের ভুল। আমাদের টিমের জন্য একটু ভেরিফাই করতে পারবেন?",
+    "goalBn": "বলুন আপনি এখনই প্রোডাক্টের ছবি পাঠাচ্ছেন",
+    "replyEn": "Sending a photo now.",
+    "replyBn": "এখনই ছবি পাঠাচ্ছি।",
+    "phonetic": "/ˈsendɪŋ ə ˈfoʊtoʊ naʊ/",
+    "wrongOptions": [
+      { "en": "Threw the shirt away.", "bn": "শার্টটা ফেলে দিয়েছি।" },
+      { "en": "No proof from me.", "bn": "কোনো প্রমাণ দেখাব না।" }
+    ],
+    "tipBn": "অর্ডার ইস্যু দ্রুত মেটাতে ট্যাগের ছবি পাঠাতে রাজি হলে কাজ দ্রুত এগোয়।"
+  },
+  {
+    "id": 6,
+    "partnerEn": "Thanks, I see the tag clearly. How would you like to proceed?",
+    "partnerBn": "ধন্যবাদ, ট্যাগটা স্পষ্ট দেখা যাচ্ছে। আপনি এখন কী করতে চান?",
+    "goalBn": "জানতে চান এটা বদলে মিডিয়াম নেওয়া যাবে কিনা",
+    "replyEn": "Exchange for medium?",
+    "replyBn": "বদলে মিডিয়াম হবে?",
+    "phonetic": "/ɪksˈtʃeɪndʒ fɔːr ˈmiːdiəm/",
+    "wrongOptions": [
+      { "en": "Send another extra large.", "bn": "আরেকটা এক্সট্রা লার্জ পাঠান।" },
+      { "en": "Keep it, pay double.", "bn": "রাখব আর দ্বিগুণ টাকা দেব।" }
+    ],
+    "tipBn": "পণ্য বদলাতে ইংরেজিতে 'exchange for...' ব্যবহার করা সবচেয়ে সঠিক।"
+  },
+  {
+    "id": 7,
+    "partnerEn": "Let me check—sorry, medium is currently out of stock.",
+    "partnerBn": "চেক করছি—দুঃখিত, মিডিয়াম সাইজটা এখন স্টকে নেই।",
+    "goalBn": "স্টকে না থাকলে পুরো টাকা রিফান্ড চান",
+    "replyEn": "Full refund, please.",
+    "replyBn": "পুরো রিফান্ড চাই।",
+    "phonetic": "/fʊl ˈriːfʌnd pliːz/",
+    "wrongOptions": [
+      { "en": "Just keep my money.", "bn": "আমার টাকাটাই রেখে দিন।" },
+      { "en": "Send any random color.", "bn": "যেকোনো রঙ পাঠিয়ে দিন।" }
+    ],
+    "tipBn": "রিফান্ড চাইতে 'Full refund, please' ভদ্র অথচ দৃঢ় শোনায়।"
+  },
+  {
+    "id": 8,
+    "partnerEn": "Absolutely, I've approved your full refund right now.",
+    "partnerBn": "অবশ্যই, আমি এখনই আপনার পুরো রিফান্ড অনুমোদন করে দিয়েছি।",
+    "goalBn": "জানতে চান ভুল প্রোডাক্টটা কি কেউ এসে পিক-আপ করবে",
+    "replyEn": "Will you pick up?",
+    "replyBn": "কেউ পিক-আপ করবে?",
+    "phonetic": "/wɪl juː pɪk ʌp/",
+    "wrongOptions": [
+      { "en": "Deliver to your warehouse?", "bn": "গুদামে গিয়ে দিয়ে আসব?" },
+      { "en": "Wear it before returning?", "bn": "ফেরতের আগে একটু পরব?" }
+    ],
+    "tipBn": "কুরিয়ার বাসা থেকে পার্সেল তুলে নেওয়াকে 'pick up' বলা হয়।"
+  },
+  {
+    "id": 9,
+    "partnerEn": "Yes, a rider will pick it up free tomorrow morning.",
+    "partnerBn": "হ্যাঁ, কাল সকালে একজন রাইডার ফ্রিতে এটা নিয়ে যাবে।",
+    "goalBn": "জানুন রিফান্ডের টাকা আসতে কত দিন লাগবে",
+    "replyEn": "How long for refund?",
+    "replyBn": "রিফান্ডে কত দিন?",
+    "phonetic": "/haʊ lɒŋ fɔːr ˈriːfʌnd/",
+    "wrongOptions": [
+      { "en": "How much extra shipping?", "bn": "বাড়তি ডেলিভারি চার্জ কত?" },
+      { "en": "Where's this box from?", "bn": "বক্সটা কোথা থেকে কিনেছেন?" }
+    ],
+    "tipBn": "টাকা ফেরতের সময় জানতে 'How long for refund?' একদম সরাসরি প্রশ্ন।"
+  },
+  {
+    "id": 10,
+    "partnerEn": "Two to three business days to your bKash. Anything else?",
+    "partnerBn": "দুই থেকে তিন কর্মদিবসে আপনার বিকাশে চলে যাবে। আর কিছু লাগবে?",
+    "goalBn": "দ্রুত সমাধান করার জন্য ধন্যবাদ দিয়ে কথা শেষ করুন",
+    "replyEn": "Thanks for quick help!",
+    "replyBn": "দ্রুত সাহায্যে ধন্যবাদ!",
+    "phonetic": "/θæŋks fɔːr kwɪk help/",
+    "wrongOptions": [
+      { "en": "Leaving a bad review.", "bn": "আমি বাজে রিভিউ দেব।" },
+      { "en": "Call me every hour.", "bn": "প্রতি ঘণ্টায় কল দেবেন।" }
+    ],
+    "tipBn": "'Quick help' বললে কাস্টমার সাপোর্টের দ্রুত কাজের প্রশংসা করা হয়।"
+  }
+]

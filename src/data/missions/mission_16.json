@@ -1,0 +1,142 @@
+[
+  {
+    "id": 1,
+    "partnerEn": "Welcome to your first session! What's your main fitness goal?",
+    "partnerBn": "তোমার প্রথম সেশনে স্বাগতম! তোমার মূল ফিটনেস লক্ষ্য কী?",
+    "goalBn": "বলুন আপনি শক্তি আর স্ট্যামিনা বাড়াতে চান",
+    "replyEn": "Build strength and stamina.",
+    "replyBn": "শক্তি ও স্ট্যামিনা।",
+    "phonetic": "/bɪld streŋθ ænd ˈstæmɪnə/",
+    "wrongOptions": [
+      { "en": "Just taking gym selfies.", "bn": "শুধু জিম সেলফি তুলব।" },
+      { "en": "No lifting any weights.", "bn": "কোনো ওজন তুলব না।" }
+    ],
+    "tipBn": "ফিটনেস লক্ষ্য বলতে 'Build strength and stamina' খুব প্রচলিত ও স্পষ্ট।"
+  },
+  {
+    "id": 2,
+    "partnerEn": "Solid goal! Ready to get your heart rate up first?",
+    "partnerBn": "দারুণ লক্ষ্য! আগে একটু ওয়ার্ম-আপ করে শুরু করতে তৈরি তো?",
+    "goalBn": "দ্রুত একটা ওয়ার্ম-আপ দিয়ে শুরু করতে বলুন",
+    "replyEn": "Let's warm up first.",
+    "replyBn": "আগে ওয়ার্ম-আপ করি।",
+    "phonetic": "/lets wɔːrm ʌp fɜːrst/",
+    "wrongOptions": [
+      { "en": "Skip to heavy lifting.", "bn": "সরাসরি ভারী ওজন তুলি।" },
+      { "en": "I'm heading home now.", "bn": "আমি এখন বাসায় যাচ্ছি।" }
+    ],
+    "tipBn": "ওয়ার্ম-আপ শুরু করতে 'Let's warm up first' খুব স্বাভাবিক শোনায়।"
+  },
+  {
+    "id": 3,
+    "partnerEn": "Great warm-up! Now try a few bodyweight squats for me.",
+    "partnerBn": "দারুণ ওয়ার্ম-আপ! এবার আমার সামনে কয়েকটা স্কোয়াট করে দেখাও।",
+    "goalBn": "ট্রেইনারকে আপনার স্কোয়াটের ফর্ম চেক করতে বলুন",
+    "replyEn": "Check my squat form.",
+    "replyBn": "আমার ফর্মটা দেখুন।",
+    "phonetic": "/tʃek maɪ skwɒt fɔːrm/",
+    "wrongOptions": [
+      { "en": "Count my running shoes.", "bn": "আমার জুতাগুলো গুনে দিন।" },
+      { "en": "Don't watch me exercise.", "bn": "আমার ব্যায়াম দেখবেন না।" }
+    ],
+    "tipBn": "ব্যায়ামের সঠিক ভঙ্গি বা পজিশনকে জিমের ভাষায় 'form' বলে।"
+  },
+  {
+    "id": 4,
+    "partnerEn": "Keep your chest up—much better! Ready to add dumbbells?",
+    "partnerBn": "বুকটা উঁচু রাখো—অনেক ভালো হয়েছে! এবার ডাম্বেল নেবে?",
+    "goalBn": "জিজ্ঞেস করুন একটু হালকা ওজন নেবেন কিনা",
+    "replyEn": "Should I go lighter?",
+    "replyBn": "হালকা ওজন নেব?",
+    "phonetic": "/ʃʊd aɪ ɡoʊ ˈlaɪtər/",
+    "wrongOptions": [
+      { "en": "Drop them on floor?", "bn": "মেঝেতে ফেলে দেব?" },
+      { "en": "Take these weights home?", "bn": "ডাম্বেলগুলো বাসায় নেব?" }
+    ],
+    "tipBn": "কম ওজন নেওয়াকে জিমে 'go lighter' বলা হয়।"
+  },
+  {
+    "id": 5,
+    "partnerEn": "Yes, twelve clean reps with light weights. Feeling good?",
+    "partnerBn": "হ্যাঁ, হালকা ওজনে ১২টা নিখুঁত রেপস। কেমন লাগছে?",
+    "goalBn": "একটু পানি খাওয়ার বিরতি চান",
+    "replyEn": "Water break, please?",
+    "replyBn": "একটু পানি খাই?",
+    "phonetic": "/ˈwɔːtər breɪk pliːz/",
+    "wrongOptions": [
+      { "en": "I never drink water.", "bn": "আমি পানি খাই না।" },
+      { "en": "Let's order biryani here.", "bn": "চলুন বিরিয়ানি অর্ডার করি।" }
+    ],
+    "tipBn": "ছোট বিরতি নিতে 'Water break, please?' খুব ফ্রেন্ডলি ও ন্যাচারাল শোনায়।"
+  },
+  {
+    "id": 6,
+    "partnerEn": "Of course, stay hydrated! Next up, shoulder presses—sound okay?",
+    "partnerBn": "অবশ্যই, পানি খাও! এরপর শোল্ডার প্রেস করব—ঠিক আছে?",
+    "goalBn": "জানান আপনার কাঁধে এখনো ব্যথা আছে",
+    "replyEn": "My shoulders feel sore.",
+    "replyBn": "কাঁধে এখনো ব্যথা।",
+    "phonetic": "/maɪ ˈʃoʊldərz fiːl sɔːr/",
+    "wrongOptions": [
+      { "en": "My shoulders feel great.", "bn": "আজ কাঁধ দারুণ লাগছে।" },
+      { "en": "Forgot my gym bag.", "bn": "জিম ব্যাগ ভুলে গেছি।" }
+    ],
+    "tipBn": "ব্যায়ামের পর মাংসপেশির ব্যথাকে ইংরেজিতে 'sore' বলা সবচেয়ে সঠিক।"
+  },
+  {
+    "id": 7,
+    "partnerEn": "Good catch! We'll switch to core work instead. Any diet questions?",
+    "partnerBn": "ভালো বলেছ! তাহলে আমরা কোর এক্সারসাইজ করব। ডায়েট নিয়ে কোনো প্রশ্ন আছে?",
+    "goalBn": "ওয়ার্কআউটের পর কী খাওয়া উচিত জানতে চান",
+    "replyEn": "What to eat after?",
+    "replyBn": "পরে কী খাব?",
+    "phonetic": "/wɒt tuː iːt ˈæftər/",
+    "wrongOptions": [
+      { "en": "Where's a burger shop?", "bn": "বার্গারের দোকান কোথায়?" },
+      { "en": "Skip breakfast every day?", "bn": "রোজ নাস্তা বাদ দেব?" }
+    ],
+    "tipBn": "ব্যায়াম-পরবর্তী খাবারের পরামর্শ চাইতে 'What to eat after?' খুব স্বাভাবিক।"
+  },
+  {
+    "id": 8,
+    "partnerEn": "Go for lean protein like eggs or grilled chicken with rice.",
+    "partnerBn": "ডিম বা গ্রিলড চিকেনের মতো প্রোটিন আর অল্প ভাত খেতে পারো।",
+    "goalBn": "জিজ্ঞেস করুন প্রতিদিন কতটুকু পানি খাওয়া দরকার",
+    "replyEn": "How much water daily?",
+    "replyBn": "দৈনিক কতটুকু পানি?",
+    "phonetic": "/haʊ mʌtʃ ˈwɔːtər ˈdeɪli/",
+    "wrongOptions": [
+      { "en": "How many soft drinks?", "bn": "কয়টা সফট ড্রিংক খাব?" },
+      { "en": "Where's the coffee shop?", "bn": "কফি শপটা কোথায়?" }
+    ],
+    "tipBn": "পানির পরিমাণ জানতে 'How many' নয়, সবসময় 'How much water' বলতে হয়।"
+  },
+  {
+    "id": 9,
+    "partnerEn": "Aim for around three liters a day. Almost done for today!",
+    "partnerBn": "দিনে প্রায় তিন লিটার খাওয়ার চেষ্টা করো। আজকের সেশন প্রায় শেষ!",
+    "goalBn": "জিজ্ঞেস করুন এখন একটু স্ট্রেচিং করবেন কিনা",
+    "replyEn": "Should we stretch now?",
+    "replyBn": "এখন স্ট্রেচিং করব?",
+    "phonetic": "/ʃʊd wiː stretʃ naʊ/",
+    "wrongOptions": [
+      { "en": "Run five kilometers now?", "bn": "এখন পাঁচ কিমি দৌড়াব?" },
+      { "en": "Skip cooling down today?", "bn": "কুল-ডাউন বাদ দেব?" }
+    ],
+    "tipBn": "ব্যায়ামের শেষে শরীর হালকা করতে 'Should we stretch now?' জিজ্ঞেস করুন।"
+  },
+  {
+    "id": 10,
+    "partnerEn": "Yes, five minutes of stretching! You crushed it today.",
+    "partnerBn": "হ্যাঁ, পাঁচ মিনিট স্ট্রেচিং! আজ তুমি দারুণ করেছ।",
+    "goalBn": "সেশনের প্রশংসা করে বৃহস্পতিবার একই সময় কনফার্ম করুন",
+    "replyEn": "Same time Thursday?",
+    "replyBn": "বৃহস্পতিবার একই সময়ে?",
+    "phonetic": "/seɪm taɪm ˈθɜːrzdeɪ/",
+    "wrongOptions": [
+      { "en": "Cancel my gym membership.", "bn": "আমার মেম্বারশিপ বাতিল করুন।" },
+      { "en": "Don't train me again.", "bn": "আমাকে আর ট্রেইন করবেন না।" }
+    ],
+    "tipBn": "'Same time Thursday?' বলে খুব ঝটপট পরের অ্যাপয়েন্টমেন্ট ঠিক করা যায়।"
+  }
+]

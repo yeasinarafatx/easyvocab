@@ -40,8 +40,11 @@ const stages: StageConfig[] = [
   { name: "Intermediate", totalWords: 300, totalLevels: 15, unlockThreshold: 5, dependsOn: "Beginner" },
   { name: "Advanced", totalWords: 300, totalLevels: 15, unlockThreshold: 0, dependsOn: "Intermediate" },
   { name: "Exam", totalWords: 600, totalLevels: 30, unlockThreshold: 0, dependsOn: null },
-  { name: "Spoken", totalWords: 600, totalLevels: 30, unlockThreshold: 0, dependsOn: null },
+  { name: "Spoken", totalWords: 400, totalLevels: 40, unlockThreshold: 0, dependsOn: null },
 ];
+
+const ZERO_TO_SPOKEN_TOTAL_PACKS = 20;
+const REAL_LIFE_MISSIONS_TOTAL = 20;
 
 type DashboardCache = {
   userName: string;
@@ -268,15 +271,38 @@ export default function DashboardPage() {
       }
 
       const counts: Record<StageName, number> = { Beginner: 0, Intermediate: 0, Advanced: 0, Exam: 0, Spoken: 0 };
+      let patternsDone = 0;
       stages.forEach((stage) => {
+        if (stage.name === "Spoken") {
+          for (let i = 1; i <= REAL_LIFE_MISSIONS_TOTAL; i++) {
+            const mId = `mission-${i}`;
+            if (window.localStorage.getItem(`completed_${mId}`) === "true") {
+              counts.Spoken++;
+            }
+          }
+          return;
+        }
         for (let i = 1; i <= stage.totalLevels; i++) {
           const levelId = `${stage.name.toLowerCase()}-${i}`;
-          if (window.localStorage.getItem(`completed_${levelId}`) === "true") {
+          if (
+            window.localStorage.getItem(`completed_${levelId}`) === "true" ||
+            window.localStorage.getItem(`speak_completed_${levelId}`) === "true"
+          ) {
             counts[stage.name]++;
           }
         }
       });
+      for (let i = 1; i <= ZERO_TO_SPOKEN_TOTAL_PACKS; i++) {
+        const pId = `patterns-${i}`;
+        if (
+          window.localStorage.getItem(`completed_${pId}`) === "true" ||
+          window.localStorage.getItem(`speak_completed_${pId}`) === "true"
+        ) {
+          patternsDone++;
+        }
+      }
       setCompletedCount(counts);
+      setPatternsCompletedCount(patternsDone);
     };
 
     refreshFromLocal();
@@ -343,14 +369,40 @@ export default function DashboardPage() {
 
     const counts: Record<StageName, number> = { Beginner: 0, Intermediate: 0, Advanced: 0, Exam: 0, Spoken: 0 };
     stages.forEach((stage) => {
+      if (stage.name === "Spoken") {
+        for (let i = 1; i <= REAL_LIFE_MISSIONS_TOTAL; i++) {
+          if (window.localStorage.getItem(`completed_mission-${i}`) === "true") {
+            counts.Spoken++;
+          }
+        }
+        return;
+      }
       for (let i = 1; i <= stage.totalLevels; i++) {
         const levelId = `${stage.name.toLowerCase()}-${i}`;
-        if (window.localStorage.getItem(`completed_${levelId}`) === "true") {
+        if (
+          window.localStorage.getItem(`completed_${levelId}`) === "true" ||
+          window.localStorage.getItem(`speak_completed_${levelId}`) === "true"
+        ) {
           counts[stage.name]++;
         }
       }
     });
     return counts;
+  });
+
+  const [patternsCompletedCount, setPatternsCompletedCount] = useState<number>(() => {
+    if (typeof window === "undefined") return 0;
+    let done = 0;
+    for (let i = 1; i <= ZERO_TO_SPOKEN_TOTAL_PACKS; i++) {
+      const pId = `patterns-${i}`;
+      if (
+        window.localStorage.getItem(`completed_${pId}`) === "true" ||
+        window.localStorage.getItem(`speak_completed_${pId}`) === "true"
+      ) {
+        done++;
+      }
+    }
+    return done;
   });
 
   const stageStatus = useMemo(() => {
@@ -366,11 +418,17 @@ export default function DashboardPage() {
         }
       }
 
-      const progressPercent = (completedCount[stage.name] / stage.totalLevels) * 100;
+      const progressPercent =
+        stage.name === "Spoken"
+          ? ((completedCount.Spoken * 10 + patternsCompletedCount * 10) / stage.totalWords) * 100
+          : (completedCount[stage.name] / stage.totalLevels) * 100;
 
-      return { ...stage, isLocked, progressPercent, completedCount: completedCount[stage.name] };
+      const stageDoneCount =
+        stage.name === "Spoken" ? completedCount.Spoken + patternsCompletedCount : completedCount[stage.name];
+
+      return { ...stage, isLocked, progressPercent, completedCount: stageDoneCount };
     });
-  }, [completedCount]);
+  }, [completedCount, patternsCompletedCount]);
 
   const totalWordsLearned = useMemo(() => {
     return (
@@ -378,9 +436,10 @@ export default function DashboardPage() {
       completedCount.Intermediate * 20 +
       completedCount.Advanced * 20 +
       completedCount.Exam * 20 +
-      completedCount.Spoken * 20
+      completedCount.Spoken * 10 +
+      patternsCompletedCount * 10
     );
-  }, [completedCount]);
+  }, [completedCount, patternsCompletedCount]);
 
   const totalWordsTarget = useMemo(() => {
     return stages.reduce((sum, stage) => sum + stage.totalWords, 0);
@@ -833,84 +892,144 @@ export default function DashboardPage() {
           </div>
 
           <div className="mt-5 grid min-w-0 grid-cols-1 gap-3.5 sm:mt-6 sm:gap-4 lg:grid-cols-3">
-            <Link
-              href="/core"
-              className="min-w-0 rounded-2xl border border-cyan-200/35 bg-gradient-to-br from-cyan-300/18 via-[#2a3546]/90 to-[#1f2a38]/95 p-4 shadow-xl shadow-black/20 transition hover:border-cyan-100 hover:from-cyan-300/24 hover:to-[#24354a] sm:p-6"
-            >
-              <div className="flex items-start justify-between gap-2.5 sm:gap-4">
-                <div className="min-w-0">
-                  <h2 className="break-words text-lg font-extrabold sm:text-2xl">IELTS, SAT, ADMISSION</h2>
-                  <p className="mt-1 text-xs text-slate-100 sm:text-sm">Beginner, Intermediate, Advanced • 800 words</p>
-                </div>
-                <span className="shrink-0 rounded-full border border-white/25 bg-white/15 px-2.5 py-1 text-[11px] font-semibold text-slate-100 sm:px-3 sm:text-xs">
-                  Open
-                </span>
-              </div>
-
-              <div className="mt-4">
-                <div className="mb-2 flex items-center justify-between text-xs text-slate-100">
-                  <p>Progress</p>
-                  <p>{Math.round(coreProgressPercent)}%</p>
-                </div>
-                <div className="h-3 overflow-hidden rounded-full bg-slate-200/15">
-                  <div
-                    className="h-full rounded-full bg-gradient-to-r from-cyan-300 to-emerald-300 transition-all"
-                    style={{ width: `${coreProgressPercent}%` }}
-                  />
-                </div>
-              </div>
-              <div className="mt-5 rounded-xl border border-white/25 bg-white/15 px-4 py-2.5 text-center text-sm font-semibold text-cyan-100">
-                Open IELTS/SAT/ADMISSION
-              </div>
-            </Link>
-
-            <Link
-              href="/stage/exam"
-              className="rounded-2xl border border-amber-300/35 bg-gradient-to-br from-amber-300/18 via-[#3d382c]/90 to-[#252a2d]/95 p-5 shadow-xl shadow-black/20 transition hover:border-amber-200 hover:from-amber-300/24 hover:to-[#2a3236] sm:p-6"
-            >
-              <h2 className="text-2xl font-extrabold text-amber-200">GRE • BCS • ADMISSION</h2>
-              <p className="mt-1 text-sm text-slate-100">Competitive exam vocabulary track • 600 words</p>
-
-              <div className="mt-4">
-                <div className="mb-2 flex items-center justify-between text-xs text-slate-100">
-                  <p>Progress</p>
-                  <p>{Math.round(stageLookup.Exam?.progressPercent ?? 0)}%</p>
-                </div>
-                <div className="h-3 overflow-hidden rounded-full bg-slate-200/15">
-                  <div
-                    className="h-full rounded-full bg-gradient-to-r from-amber-300 to-emerald-300 transition-all"
-                    style={{ width: `${stageLookup.Exam?.progressPercent ?? 0}%` }}
-                  />
-                </div>
-              </div>
-
-              <div className="mt-5 rounded-xl border border-amber-300/45 bg-amber-300/15 px-4 py-2.5 text-center text-sm font-semibold text-amber-100">
-                শুরু করুন
-              </div>
-            </Link>
-
+            {/* 1. Basic Spoken English */}
             <Link
               href="/stage/spoken"
-              className="rounded-2xl border border-emerald-300/35 bg-gradient-to-br from-emerald-300/16 via-[#214044]/90 to-[#1f3837]/95 p-5 shadow-xl shadow-black/20 transition hover:border-emerald-200 hover:from-emerald-300/24 hover:to-[#214245] sm:p-6"
+              className="group flex min-w-0 flex-col justify-between rounded-2xl border border-emerald-300/35 bg-gradient-to-br from-emerald-300/16 via-[#214044]/90 to-[#1f3837]/95 p-5 shadow-xl shadow-black/20 transition hover:border-emerald-200 hover:from-emerald-300/24 hover:to-[#214245] sm:p-6"
             >
-              <h2 className="text-2xl font-extrabold text-emerald-100">Basic Spoken English</h2>
-              <p className="mt-1 text-sm text-slate-100">দৈনন্দিন জীবনে ব্যবহৃত 600 phrase</p>
+              <div>
+                <div className="mb-4 flex items-start justify-between gap-3">
+                  <div className="h-14 w-14 shrink-0 overflow-hidden rounded-2xl border border-emerald-300/40 bg-[#10262A] shadow-lg shadow-emerald-950/50 transition-transform duration-300 group-hover:scale-105 sm:h-16 sm:w-16">
+                    <img
+                      src="/icons/tracks/spoken-track.jpg?v=2"
+                      alt="Basic Spoken English"
+                      className="h-full w-full object-cover"
+                    />
+                  </div>
+                  <span className="shrink-0 rounded-full border border-emerald-300/35 bg-emerald-400/15 px-2.5 py-1 text-[11px] font-bold text-emerald-200">
+                    01 · Spoken
+                  </span>
+                </div>
 
-              <div className="mt-4">
-                <div className="mb-2 flex items-center justify-between text-xs text-slate-100">
-                  <p>Progress</p>
-                  <p>{Math.round(stageLookup.Spoken?.progressPercent ?? 0)}%</p>
-                </div>
-                <div className="h-3 overflow-hidden rounded-full bg-slate-200/15">
-                  <div
-                    className="h-full rounded-full bg-gradient-to-r from-emerald-300 to-cyan-300 transition-all"
-                    style={{ width: `${stageLookup.Spoken?.progressPercent ?? 0}%` }}
-                  />
-                </div>
+                <h2 className="break-words text-xl font-extrabold text-emerald-100 sm:text-2xl">
+                  Basic Spoken English
+                </h2>
+                <p className="mt-1.5 text-xs leading-relaxed text-slate-200 sm:text-sm">
+                  ২০টি প্যাটার্ন প্যাক ও ২০টি রিয়েল-লাইফ মিশন
+                </p>
               </div>
 
-              <div className="mt-5 rounded-xl border border-emerald-300/45 bg-emerald-300/15 px-4 py-2.5 text-center text-sm font-semibold text-emerald-100">
-                শুরু করুন
+              <div className="mt-5">
+                <div>
+                  <div className="mb-2 flex items-center justify-between text-xs text-slate-100">
+                    <p>Progress</p>
+                    <p>{Math.round(stageLookup.Spoken?.progressPercent ?? 0)}%</p>
+                  </div>
+                  <div className="h-3 overflow-hidden rounded-full bg-slate-200/15">
+                    <div
+                      className="h-full rounded-full bg-gradient-to-r from-emerald-300 to-cyan-300 transition-all"
+                      style={{ width: `${stageLookup.Spoken?.progressPercent ?? 0}%` }}
+                    />
+                  </div>
+                </div>
+
+                <div className="mt-5 rounded-xl border border-emerald-300/45 bg-emerald-300/15 px-4 py-2.5 text-center text-sm font-semibold text-emerald-100 transition group-hover:bg-emerald-300/25">
+                  শুরু করুন
+                </div>
+              </div>
+            </Link>
+
+            {/* 2. IELTS • ADMISSION • SAT */}
+            <Link
+              href="/core"
+              className="group flex min-w-0 flex-col justify-between rounded-2xl border border-cyan-200/35 bg-gradient-to-br from-cyan-300/18 via-[#2a3546]/90 to-[#1f2a38]/95 p-5 shadow-xl shadow-black/20 transition hover:border-cyan-100 hover:from-cyan-300/24 hover:to-[#24354a] sm:p-6"
+            >
+              <div>
+                <div className="mb-4 flex items-start justify-between gap-3">
+                  <div className="h-14 w-14 shrink-0 overflow-hidden rounded-2xl border border-cyan-300/40 bg-[#132232] shadow-lg shadow-cyan-950/50 transition-transform duration-300 group-hover:scale-105 sm:h-16 sm:w-16">
+                    <img
+                      src="/icons/tracks/academic-track.jpg"
+                      alt="IELTS Admission SAT"
+                      className="h-full w-full object-cover"
+                    />
+                  </div>
+                  <span className="shrink-0 rounded-full border border-cyan-300/35 bg-cyan-400/15 px-2.5 py-1 text-[11px] font-bold text-cyan-100">
+                    02 · Academic
+                  </span>
+                </div>
+
+                <h2 className="break-words text-xl font-extrabold text-white sm:text-2xl">
+                  IELTS • ADMISSION • SAT
+                </h2>
+                <p className="mt-1.5 text-xs leading-relaxed text-slate-200 sm:text-sm">
+                  Beginner, Intermediate, Advanced • 800 words
+                </p>
+              </div>
+
+              <div className="mt-5">
+                <div>
+                  <div className="mb-2 flex items-center justify-between text-xs text-slate-100">
+                    <p>Progress</p>
+                    <p>{Math.round(coreProgressPercent)}%</p>
+                  </div>
+                  <div className="h-3 overflow-hidden rounded-full bg-slate-200/15">
+                    <div
+                      className="h-full rounded-full bg-gradient-to-r from-cyan-300 to-emerald-300 transition-all"
+                      style={{ width: `${coreProgressPercent}%` }}
+                    />
+                  </div>
+                </div>
+
+                <div className="mt-5 rounded-xl border border-white/25 bg-white/15 px-4 py-2.5 text-center text-sm font-semibold text-cyan-100 transition group-hover:bg-white/22">
+                  শুরু করুন
+                </div>
+              </div>
+            </Link>
+
+            {/* 3. JOB • ADMISSION • GRE */}
+            <Link
+              href="/stage/exam"
+              className="group flex min-w-0 flex-col justify-between rounded-2xl border border-amber-300/35 bg-gradient-to-br from-amber-300/18 via-[#3d382c]/90 to-[#252a2d]/95 p-5 shadow-xl shadow-black/20 transition hover:border-amber-200 hover:from-amber-300/24 hover:to-[#2a3236] sm:p-6"
+            >
+              <div>
+                <div className="mb-4 flex items-start justify-between gap-3">
+                  <div className="h-14 w-14 shrink-0 overflow-hidden rounded-2xl border border-amber-300/40 bg-[#262119] shadow-lg shadow-amber-950/50 transition-transform duration-300 group-hover:scale-105 sm:h-16 sm:w-16">
+                    <img
+                      src="/icons/tracks/career-track.jpg?v=2"
+                      alt="Job Admission GRE"
+                      className="h-full w-full object-cover"
+                    />
+                  </div>
+                  <span className="shrink-0 rounded-full border border-amber-300/35 bg-amber-400/15 px-2.5 py-1 text-[11px] font-bold text-amber-200">
+                    03 · Career
+                  </span>
+                </div>
+
+                <h2 className="break-words text-xl font-extrabold text-amber-200 sm:text-2xl">
+                  JOB • ADMISSION • GRE
+                </h2>
+                <p className="mt-1.5 text-xs leading-relaxed text-slate-200 sm:text-sm">
+                  BCS, Job &amp; competitive exam track • 600 words
+                </p>
+              </div>
+
+              <div className="mt-5">
+                <div>
+                  <div className="mb-2 flex items-center justify-between text-xs text-slate-100">
+                    <p>Progress</p>
+                    <p>{Math.round(stageLookup.Exam?.progressPercent ?? 0)}%</p>
+                  </div>
+                  <div className="h-3 overflow-hidden rounded-full bg-slate-200/15">
+                    <div
+                      className="h-full rounded-full bg-gradient-to-r from-amber-300 to-emerald-300 transition-all"
+                      style={{ width: `${stageLookup.Exam?.progressPercent ?? 0}%` }}
+                    />
+                  </div>
+                </div>
+
+                <div className="mt-5 rounded-xl border border-amber-300/45 bg-amber-300/15 px-4 py-2.5 text-center text-sm font-semibold text-amber-100 transition group-hover:bg-amber-300/25">
+                  শুরু করুন
+                </div>
               </div>
             </Link>
           </div>

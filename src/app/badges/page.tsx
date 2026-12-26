@@ -6,12 +6,13 @@ import { useEffect, useMemo, useState } from "react";
 import { syncProgressWithCloud } from "@/lib/progressSync";
 import { supabase } from "@/lib/supabase";
 
-type StageKey = "beginner" | "intermediate" | "advanced" | "exam" | "spoken";
+type StageKey = "patterns" | "mission" | "beginner" | "intermediate" | "advanced" | "exam";
 
 type StageProgressConfig = {
   key: StageKey;
   label: string;
   totalLevels: number;
+  wordsPerLevel: number;
 };
 
 type BadgeConfig = {
@@ -21,11 +22,12 @@ type BadgeConfig = {
 };
 
 const stageConfig: StageProgressConfig[] = [
-  { key: "beginner", label: "Beginner", totalLevels: 10 },
-  { key: "intermediate", label: "Intermediate", totalLevels: 15 },
-  { key: "advanced", label: "Advanced", totalLevels: 15 },
-  { key: "exam", label: "Exam", totalLevels: 30 },
-  { key: "spoken", label: "Spoken", totalLevels: 30 },
+  { key: "patterns", label: "Zero to Spoken", totalLevels: 20, wordsPerLevel: 10 },
+  { key: "mission", label: "Real-Life Missions", totalLevels: 20, wordsPerLevel: 10 },
+  { key: "beginner", label: "Beginner", totalLevels: 10, wordsPerLevel: 20 },
+  { key: "intermediate", label: "Intermediate", totalLevels: 15, wordsPerLevel: 20 },
+  { key: "advanced", label: "Advanced", totalLevels: 15, wordsPerLevel: 20 },
+  { key: "exam", label: "Exam", totalLevels: 30, wordsPerLevel: 20 },
 ];
 
 const badgeNames = [
@@ -41,19 +43,19 @@ const badgeNames = [
   "Legend",
 ] as const;
 
-const WORDS_PER_LEVEL = 20;
-const TOTAL_WORD_TARGET = stageConfig.reduce((sum, stage) => sum + stage.totalLevels * WORDS_PER_LEVEL, 0);
+const TOTAL_WORD_TARGET = stageConfig.reduce((sum, stage) => sum + stage.totalLevels * stage.wordsPerLevel, 0);
 const WORDS_PER_BADGE = Math.ceil(TOTAL_WORD_TARGET / 10);
 
 export default function BadgesPage() {
   const router = useRouter();
   const [ready, setReady] = useState(false);
   const [completedByStage, setCompletedByStage] = useState<Record<StageKey, number>>({
+    patterns: 0,
+    mission: 0,
     beginner: 0,
     intermediate: 0,
     advanced: 0,
     exam: 0,
-    spoken: 0,
   });
 
   useEffect(() => {
@@ -74,17 +76,21 @@ export default function BadgesPage() {
 
       if (typeof window !== "undefined") {
         const counts: Record<StageKey, number> = {
+          patterns: 0,
+          mission: 0,
           beginner: 0,
           intermediate: 0,
           advanced: 0,
           exam: 0,
-          spoken: 0,
         };
 
         stageConfig.forEach((stage) => {
           for (let i = 1; i <= stage.totalLevels; i++) {
             const levelId = `${stage.key}-${i}`;
-            if (window.localStorage.getItem(`completed_${levelId}`) === "true") {
+            if (
+              window.localStorage.getItem(`completed_${levelId}`) === "true" ||
+              window.localStorage.getItem(`speak_completed_${levelId}`) === "true"
+            ) {
               counts[stage.key] += 1;
             }
           }
@@ -107,7 +113,9 @@ export default function BadgesPage() {
     return Object.values(completedByStage).reduce((sum, count) => sum + count, 0);
   }, [completedByStage]);
 
-  const learnedWords = completedLevels * WORDS_PER_LEVEL;
+  const learnedWords = useMemo(() => {
+    return stageConfig.reduce((sum, stage) => sum + completedByStage[stage.key] * stage.wordsPerLevel, 0);
+  }, [completedByStage]);
 
   const unlockedBadgeCount = useMemo(() => {
     return Math.min(10, Math.floor(learnedWords / WORDS_PER_BADGE));

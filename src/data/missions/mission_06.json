@@ -1,0 +1,202 @@
+[
+  {
+    "id": 1,
+    "partnerEn": "Hello! May I please speak with Rafi?",
+    "partnerBn": "হ্যালো! আমি কি রাফির সাথে কথা বলতে পারি?",
+    "goalBn": "বলবেন আপনিই বলছেন, কে ফোন করেছেন জানতে চাইবেন — কী বলবেন?",
+    "replyEn": "Speaking! Who's calling?",
+    "replyBn": "বলছি! কে বলছেন?",
+    "phonetic": "/ˈspiːkɪŋ huːz ˈkɔːlɪŋ/",
+    "wrongOptions": [
+      {
+        "en": "Unknown phone number.",
+        "bn": "নাম্বারটা চিনি না।"
+      },
+      {
+        "en": "Leave shoes outside.",
+        "bn": "জুতা বাইরে রাখুন।"
+      }
+    ],
+    "tipBn": "ফোনে নিজের নাম জানতে চাইলে 'I am Rafi' না বলে শুধু 'Speaking!' বললে স্মার্ট শোনায়।"
+  },
+  {
+    "id": 2,
+    "partnerEn": "Hey Rafi, it's Tanvir. Is this a good time?",
+    "partnerBn": "হাই রাফি, আমি তানভীর। এখন কি কথা বলা যাবে?",
+    "goalBn": "বলবেন হ্যাঁ, এখন কথা শুরু করতে পারেন — কী বলবেন?",
+    "replyEn": "Sure, go ahead.",
+    "replyBn": "হ্যাঁ, অবশ্যই বলো।",
+    "phonetic": "/ʃʊr ɡoʊ əˈhɛd/",
+    "wrongOptions": [
+      {
+        "en": "Wrong number, sorry.",
+        "bn": "ভুল নাম্বারে কল।"
+      },
+      {
+        "en": "Email sent yesterday.",
+        "bn": "কাল ইমেইল পাঠিয়েছি।"
+      }
+    ],
+    "tipBn": "ফোনে অন্যজনকে কথা শুরু করতে বলতে 'Go ahead' খুব স্বাভাবিক।"
+  },
+  {
+    "id": 3,
+    "partnerEn": "Great! So about tomorrow's plan, I wanted to ask...",
+    "partnerBn": "ভালো! তা কালকের প্ল্যান নিয়ে আমি জিজ্ঞেস করতে চাইছিলাম...",
+    "goalBn": "নেটওয়ার্কের কারণে কথা কেটে কেটে আসছে জানাবেন — কী বলবেন?",
+    "replyEn": "Line is breaking.",
+    "replyBn": "কথা কেটে আসছে।",
+    "phonetic": "/laɪn ɪz ˈbreɪkɪŋ/",
+    "wrongOptions": [
+      {
+        "en": "Bright phone screen.",
+        "bn": "স্ক্রিন বেশ উজ্জ্বল।"
+      },
+      {
+        "en": "Meet at airport.",
+        "bn": "এয়ারপোর্টে দেখা করি।"
+      }
+    ],
+    "tipBn": "ফোনে কথা আটকে গেলে বা কেটে এলে 'breaking' বা 'breaking up' বলুন, 'cutting' নয়।"
+  },
+  {
+    "id": 4,
+    "partnerEn": "Oh, let me step outside. Can you hear me now?",
+    "partnerBn": "ওহ, আমি একটু বাইরে আসছি। এখন কি শুনতে পাচ্ছো?",
+    "goalBn": "আরেকটু জোরে বলতে অনুরোধ করবেন — কী বলবেন?",
+    "replyEn": "Speak up, please.",
+    "replyBn": "আরেকটু জোরে বলো।",
+    "phonetic": "/spiːk ʌp pliːz/",
+    "wrongOptions": [
+      {
+        "en": "Forgot my charger.",
+        "bn": "চার্জার ভুলে এসেছি।"
+      },
+      {
+        "en": "Hang up now.",
+        "bn": "এখনই ফোন কাটো।"
+      }
+    ],
+    "tipBn": "আরেকটু জোরে বলতে অনুরোধ করলে 'Speak up, please' বলুন।"
+  },
+  {
+    "id": 5,
+    "partnerEn": "Okay! Can you check the venue address on your phone?",
+    "partnerBn": "ঠিক আছে! তোমার ফোনে কি ভেন্যুর ঠিকানাটা একটু দেখতে পারবে?",
+    "goalBn": "একটু অপেক্ষা করতে বলবেন, আপনি চেক করে দেখছেন — কী বলবেন?",
+    "replyEn": "Hold on, please.",
+    "replyBn": "একটু দাঁড়াও, দেখছি।",
+    "phonetic": "/hoʊld ɒn pliːz/",
+    "wrongOptions": [
+      {
+        "en": "No smartphone here.",
+        "bn": "আমার স্মার্টফোন নেই।"
+      },
+      {
+        "en": "Call next month.",
+        "bn": "পরের মাসে কল।"
+      }
+    ],
+    "tipBn": "ফোনে কাউকে একটু অপেক্ষা করতে বলার সবচেয়ে চালু কথা হলো 'Hold on'।"
+  },
+  {
+    "id": 6,
+    "partnerEn": "Actually, it's quite long to spell out over the phone.",
+    "partnerBn": "আসলে ফোনে বানান করে বলাটা বেশ ঝামেলার।",
+    "goalBn": "বলবেন ঠিকানাটা মেসেজ করে পাঠিয়ে দিতে — কী বলবেন?",
+    "replyEn": "Just text me.",
+    "replyBn": "মেসেজ করে দাও।",
+    "phonetic": "/dʒʌst tɛkst miː/",
+    "wrongOptions": [
+      {
+        "en": "Mail it instead.",
+        "bn": "ডাকযোগে পাঠিয়ে দাও।"
+      },
+      {
+        "en": "Already reached there.",
+        "bn": "আগেই পৌঁছে গেছি।"
+      }
+    ],
+    "tipBn": "মেসেজ পাঠাতে বলতে 'Send me SMS' এর বদলে 'Text me' বলা অনেক আধুনিক।"
+  },
+  {
+    "id": 7,
+    "partnerEn": "Sure! Also, should we call Nabil right now too?",
+    "partnerBn": "অবশ্যই! আর আমরা কি এখনই নাবিলকেও কল দেবো?",
+    "goalBn": "বলবেন একটু পরেই কল ব্যাক করবেন — কী বলবেন?",
+    "replyEn": "I'll call back.",
+    "replyBn": "পরে কল দিচ্ছি।",
+    "phonetic": "/aɪl kɔːl bæk/",
+    "wrongOptions": [
+      {
+        "en": "I'm sleeping now.",
+        "bn": "আমি এখন ঘুমাচ্ছি।"
+      },
+      {
+        "en": "Who is Nabil?",
+        "bn": "নাবিল আবার কে?"
+      }
+    ],
+    "tipBn": "ব্যস্ত থাকলে 'I'll call back' বলে ভদ্রভাবে কল শেষ করা যায়।"
+  },
+  {
+    "id": 8,
+    "partnerEn": "No problem! Let me know once you get home safely.",
+    "partnerBn": "সমস্যা নেই! বাসায় নিরাপদে পৌঁছে আমাকে জানিও।",
+    "goalBn": "বলবেন বাসায় পৌঁছেই মেসেজ দেবেন — কী বলবেন?",
+    "replyEn": "I'll text later.",
+    "replyBn": "পৌঁছেই মেসেজ দেবো।",
+    "phonetic": "/aɪl tɛkst ˈleɪtər/",
+    "wrongOptions": [
+      {
+        "en": "Lost house keys.",
+        "bn": "বাসার চাবি হারিয়েছি।"
+      },
+      {
+        "en": "Turn off Wi-Fi.",
+        "bn": "ওয়াই-ফাই বন্ধ করো।"
+      }
+    ],
+    "tipBn": "পরে মেসেজ দেওয়ার কথা জানাতে 'I'll text later' খুব সহজ ও ন্যাচারাল।"
+  },
+  {
+    "id": 9,
+    "partnerEn": "Wait, one quick thing about the timing tomorrow...",
+    "partnerBn": "দাঁড়াও, কালকের টাইমিং নিয়ে আরেকটা ছোট্ট কথা...",
+    "goalBn": "বলবেন আপনার ফোনের চার্জ প্রায় শেষ — কী বলবেন?",
+    "replyEn": "Battery is dying!",
+    "replyBn": "চার্জ প্রায় শেষ!",
+    "phonetic": "/ˈbætəri ɪz ˈdaɪɪŋ/",
+    "wrongOptions": [
+      {
+        "en": "Phone fully charged.",
+        "bn": "ফোন ফুল চার্জ।"
+      },
+      {
+        "en": "Talk two hours.",
+        "bn": "দুই ঘণ্টা গল্প।"
+      }
+    ],
+    "tipBn": "ফোনের চার্জ শেষ হয়ে গেলে 'My charge is finished' না বলে 'Battery is dying!' বলুন।"
+  },
+  {
+    "id": 10,
+    "partnerEn": "Oh no worries! We'll catch up on chat later. Bye!",
+    "partnerBn": "আরে কোনো ব্যাপার না! পরে চ্যাটে কথা হবে। বাই!",
+    "goalBn": "বলবেন পরে কথা হবে, বাই — কী বলবেন?",
+    "replyEn": "Talk later, bye!",
+    "replyBn": "পরে কথা, বাই!",
+    "phonetic": "/tɔːk ˈleɪtər baɪ/",
+    "wrongOptions": [
+      {
+        "en": "Who is speaking?",
+        "bn": "কে কথা বলছেন?"
+      },
+      {
+        "en": "Hold ten minutes.",
+        "bn": "দশ মিনিট থাকুন।"
+      }
+    ],
+    "tipBn": "কল শেষ করার আগে 'Talk later, bye!' বলা সবচেয়ে বন্ধুত্বপূর্ণ বিদায়।"
+  }
+]

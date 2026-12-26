@@ -1,0 +1,202 @@
+[
+  {
+    "id": 1,
+    "partnerEn": "Good morning! Thanks for coming in today. How are you?",
+    "partnerBn": "শুভ সকাল! আজ আসার জন্য ধন্যবাদ। আপনি কেমন আছেন?",
+    "goalBn": "বলবেন খুব ভালো আছেন, ধন্যবাদ — কী বলবেন?",
+    "replyEn": "Doing great, thanks.",
+    "replyBn": "ভালো আছি, ধন্যবাদ।",
+    "phonetic": "/ˈduːɪŋ ɡreɪt θæŋks/",
+    "wrongOptions": [
+      {
+        "en": "Very sleepy today.",
+        "bn": "খুব ঘুম পাচ্ছে।"
+      },
+      {
+        "en": "What's your salary?",
+        "bn": "আপনার বেতন কত?"
+      }
+    ],
+    "tipBn": "ইন্টারভিউয়ের শুরুতে 'I am fine' এর চেয়ে 'Doing great, thanks' অনেক আত্মবিশ্বাসী।"
+  },
+  {
+    "id": 2,
+    "partnerEn": "Please have a seat. Could you tell me about yourself?",
+    "partnerBn": "বসুন প্লিজ। আপনার সম্পর্কে একটু বলবেন?",
+    "goalBn": "সংক্ষেপে নিজের মার্কেটিং পড়াশোনার কথা বলবেন — কী বলবেন?",
+    "replyEn": "I studied marketing.",
+    "replyBn": "মার্কেটিংয়ে পড়াশোনা করেছি।",
+    "phonetic": "/aɪ ˈstʌdid ˈmɑːrkətɪŋ/",
+    "wrongOptions": [
+      {
+        "en": "I love cartoons.",
+        "bn": "কার্টুন দেখতে ভালোবাসি।"
+      },
+      {
+        "en": "Have three cats.",
+        "bn": "তিনটা বিড়াল আছে।"
+      }
+    ],
+    "tipBn": "'Tell me about yourself' প্রশ্নে ব্যক্তিগত গল্প নয়, পড়াশোনা ও স্কিল দিয়ে শুরু করুন।"
+  },
+  {
+    "id": 3,
+    "partnerEn": "Nice background! Why do you want to join our company?",
+    "partnerBn": "ভালো ব্যাকগ্রাউন্ড! আমাদের কোম্পানিতে যোগ দিতে চাচ্ছেন কেন?",
+    "goalBn": "বলবেন এখানে নিজের ক্যারিয়ার গ্রো করতে চান — কী বলবেন?",
+    "replyEn": "To grow here.",
+    "replyBn": "এখানে এগোতে চাই।",
+    "phonetic": "/tuː ɡroʊ hɪr/",
+    "wrongOptions": [
+      {
+        "en": "Near my house.",
+        "bn": "বাসার কাছেই অফিস।"
+      },
+      {
+        "en": "Need any job.",
+        "bn": "যেকোনো চাকরি চাই।"
+      }
+    ],
+    "tipBn": "কোম্পানিতে নিজের উন্নতির আগ্রহের কথা বললে এইচআর দারুণ ইমপ্রেস হয়।"
+  },
+  {
+    "id": 4,
+    "partnerEn": "That's great to hear. What is your biggest strength?",
+    "partnerBn": "শুনে ভালো লাগলো। আপনার সবচেয়ে বড় শক্তি কী?",
+    "goalBn": "বলবেন আপনি দ্রুত কাজ শিখতে পারেন — কী বলবেন?",
+    "replyEn": "I'm a fast learner.",
+    "replyBn": "দ্রুত শিখতে পারি।",
+    "phonetic": "/aɪm ə fæst ˈlɜːrnər/",
+    "wrongOptions": [
+      {
+        "en": "Lift heavy weights.",
+        "bn": "ভারী ওজন তুলি।"
+      },
+      {
+        "en": "Work alone always.",
+        "bn": "একা কাজ করি।"
+      }
+    ],
+    "tipBn": "'Fast learner' যেকোনো চাকরির ইন্টারভিউয়ের অন্যতম সেরা গোল্ডেন ফ্রেজ!"
+  },
+  {
+    "id": 5,
+    "partnerEn": "Good quality! What's one area you're working to improve?",
+    "partnerBn": "ভালো গুণ! কোন দিকটা আপনি আরও ভালো করার চেষ্টা করছেন?",
+    "goalBn": "বলবেন সময়টা আরও ভালোভাবে মেনে চলার চেষ্টা করছেন — কী বলবেন?",
+    "replyEn": "Better time management.",
+    "replyBn": "সময় মেনে চলা।",
+    "phonetic": "/ˈbɛtər taɪm ˈmænɪdʒmənt/",
+    "wrongOptions": [
+      {
+        "en": "Always late here.",
+        "bn": "সবসময় দেরি করি।"
+      },
+      {
+        "en": "Have zero weaknesses.",
+        "bn": "কোনো দুর্বলতা নেই।"
+      }
+    ],
+    "tipBn": "দুর্বলতার প্রশ্নে নিজের উন্নতির অভ্যাস (যেমন time management) তুলে ধরুন।"
+  },
+  {
+    "id": 6,
+    "partnerEn": "That's honest. How do you handle tight deadlines under pressure?",
+    "partnerBn": "সৎ উত্তর। কাজের চাপ আর টাইট ডেডলাইন কীভাবে সামলান?",
+    "goalBn": "বলবেন শান্ত থাকেন আর জরুরি কাজগুলো আগে করেন — কী বলবেন?",
+    "replyEn": "Stay calm, prioritize.",
+    "replyBn": "শান্ত হয়ে সামলাই।",
+    "phonetic": "/steɪ kɑːm praɪˈɒrətaɪz/",
+    "wrongOptions": [
+      {
+        "en": "Panic and hide.",
+        "bn": "ঘাবড়ে লুকিয়ে পড়ি।"
+      },
+      {
+        "en": "Skip tough tasks.",
+        "bn": "কঠিন কাজ বাদ।"
+      }
+    ],
+    "tipBn": "চাপের মুখে 'stay calm' আর 'prioritize' বললে কাজের দক্ষতা বোঝা যায়।"
+  },
+  {
+    "id": 7,
+    "partnerEn": "Can you share a project you're really proud of?",
+    "partnerBn": "এমন একটা প্রজেক্টের কথা বলুন যেটা নিয়ে আপনি গর্বিত।",
+    "goalBn": "বলবেন ক্যাম্পাসের ইভেন্ট লিড করেছিলেন — কী বলবেন?",
+    "replyEn": "Led campus events.",
+    "replyBn": "ইভেন্ট লিড করেছি।",
+    "phonetic": "/lɛd ˈkæmpəs ɪˈvɛnts/",
+    "wrongOptions": [
+      {
+        "en": "Never finished projects.",
+        "bn": "প্রজেক্ট শেষ করিনি।"
+      },
+      {
+        "en": "Forgot my resume.",
+        "bn": "সিভি ফেলে এসেছি।"
+      }
+    ],
+    "tipBn": "নিজের অর্জন বলতে 'Led...' (নেতৃত্ব দিয়েছি) ব্যবহার করলে লিডারশিপ ফুটে ওঠে।"
+  },
+  {
+    "id": 8,
+    "partnerEn": "Impressive! What are your salary expectations for this role?",
+    "partnerBn": "চমৎকার! এই পদের জন্য আপনার বেতনের প্রত্যাশা কেমন?",
+    "goalBn": "বলবেন ন্যায্য একটা অফারে আপনি রাজি — কী বলবেন?",
+    "replyEn": "Any fair offer.",
+    "replyBn": "ন্যায্য অফারে রাজি।",
+    "phonetic": "/ˈɛni fɛr ˈɒfər/",
+    "wrongOptions": [
+      {
+        "en": "Pay pocket change.",
+        "bn": "খুচরা টাকা দিন।"
+      },
+      {
+        "en": "Want ten millions.",
+        "bn": "কোটি টাকা চাই।"
+      }
+    ],
+    "tipBn": "ফ্রেশার হিসেবে বেতন নিয়ে 'Any fair offer' খুব বুদ্ধিমানের উত্তর।"
+  },
+  {
+    "id": 9,
+    "partnerEn": "Fair enough. Do you have any questions for us?",
+    "partnerBn": "বেশ ভালো। আমাদের কাছে আপনার কোনো প্রশ্ন আছে?",
+    "goalBn": "জানতে চাইবেন প্রথম মাসের মূল লক্ষ্য কী হবে — কী বলবেন?",
+    "replyEn": "First month goals?",
+    "replyBn": "প্রথম মাসের লক্ষ্য?",
+    "phonetic": "/fɜːrst mʌnθ ɡoʊlz/",
+    "wrongOptions": [
+      {
+        "en": "How many holidays?",
+        "bn": "কয়দিন ছুটি পাবো?"
+      },
+      {
+        "en": "Can I leave?",
+        "bn": "এখন যেতে পারি?"
+      }
+    ],
+    "tipBn": "ইন্টারভিউ শেষে কাজের লক্ষ্য নিয়ে প্রশ্ন করলে আপনার সিরিয়াসনেস প্রমাণ হয়।"
+  },
+  {
+    "id": 10,
+    "partnerEn": "Great question! We'll get back to you within a week.",
+    "partnerBn": "দারুণ প্রশ্ন! আমরা এক সপ্তাহের মধ্যে আপনাকে জানাবো।",
+    "goalBn": "সময় দেওয়ার জন্য আন্তরিকভাবে ধন্যবাদ জানাবেন — কী বলবেন?",
+    "replyEn": "Appreciate your time!",
+    "replyBn": "সময় দেওয়ায় ধন্যবাদ!",
+    "phonetic": "/əˈpriːʃieɪt jʊr taɪm/",
+    "wrongOptions": [
+      {
+        "en": "Hire me now!",
+        "bn": "এখনই চাকরি দিন!"
+      },
+      {
+        "en": "Skip this job.",
+        "bn": "চাকরিটা লাগবে না।"
+      }
+    ],
+    "tipBn": "'Appreciate your time!' ইন্টারভিউ শেষ করার সবচেয়ে প্রফেশনাল ও মার্জিত বাক্য।"
+  }
+]

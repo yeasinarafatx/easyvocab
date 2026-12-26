@@ -1,0 +1,202 @@
+[
+  {
+    "id": 1,
+    "partnerEn": "Hello! Welcome to our store. Looking for anything specific?",
+    "partnerBn": "হ্যালো! আমাদের দোকানে স্বাগতম। বিশেষ কিছু খুঁজছেন?",
+    "goalBn": "বলবেন এখন শুধু ঘুরে দেখছেন — কী বলবেন?",
+    "replyEn": "Just looking around.",
+    "replyBn": "এমনি ঘুরে দেখছি।",
+    "phonetic": "/dʒʌst ˈlʊkɪŋ əˈraʊnd/",
+    "wrongOptions": [
+      {
+        "en": "Pack these shoes.",
+        "bn": "জুতাগুলো প্যাক করুন।"
+      },
+      {
+        "en": "Card machine failed.",
+        "bn": "কার্ড মেশিন নষ্ট।"
+      }
+    ],
+    "tipBn": "দোকানে ঢুকে ফ্রি-ভাবে ঘুরতে চাইলে 'Just looking around' সেরা বাক্য।"
+  },
+  {
+    "id": 2,
+    "partnerEn": "Sure, take your time! Let me know if you need help.",
+    "partnerBn": "অবশ্যই, আরাম করে দেখুন! সাহায্য লাগলে জানাবেন।",
+    "goalBn": "বলবেন ক্যাজুয়াল শার্ট আছে কি না — কী বলবেন?",
+    "replyEn": "Any casual shirts?",
+    "replyBn": "ক্যাজুয়াল শার্ট আছে?",
+    "phonetic": "/ˈɛni ˈkæʒuəl ʃɜːrts/",
+    "wrongOptions": [
+      {
+        "en": "Return broken phone.",
+        "bn": "ভাঙা ফোন ফেরত।"
+      },
+      {
+        "en": "Mall closes soon.",
+        "bn": "মল বন্ধ হবে।"
+      }
+    ],
+    "tipBn": "কোনো পোশাক খুঁজতে 'Any [পোশাক]?' বললে বিক্রেতা চটজলদি দেখায়।"
+  },
+  {
+    "id": 3,
+    "partnerEn": "We have these cotton ones. What size do you wear?",
+    "partnerBn": "আমাদের কাছে এই কটন শার্টগুলো আছে। আপনার সাইজ কত?",
+    "goalBn": "বলবেন আপনি মিডিয়াম সাইজ পরেন — কী বলবেন?",
+    "replyEn": "I wear medium.",
+    "replyBn": "মিডিয়াম সাইজ পরি।",
+    "phonetic": "/aɪ wɛr ˈmiːdiəm/",
+    "wrongOptions": [
+      {
+        "en": "Use mobile banking.",
+        "bn": "মোবাইল ব্যাংকিংয়ে পে।"
+      },
+      {
+        "en": "Shop is far.",
+        "bn": "দোকানটা অনেক দূরে।"
+      }
+    ],
+    "tipBn": "কাপড়ের সাইজ বলতে 'My size is M' এর চেয়ে 'I wear medium' বেশি স্মার্ট।"
+  },
+  {
+    "id": 4,
+    "partnerEn": "Here is a medium in blue. What do you think?",
+    "partnerBn": "এই নিন নীল রঙের মিডিয়াম। কেমন লাগছে?",
+    "goalBn": "এটার কালো রঙ আছে কি না জানতে চাইবেন — কী বলবেন?",
+    "replyEn": "Got this in black?",
+    "replyBn": "কালো রঙ আছে?",
+    "phonetic": "/ɡɒt ðɪs ɪn blæk/",
+    "wrongOptions": [
+      {
+        "en": "Where's the exit?",
+        "bn": "বের হওয়ার দরজা?"
+      },
+      {
+        "en": "How long here?",
+        "bn": "কতদিন ধরে আছেন?"
+      }
+    ],
+    "tipBn": "অন্য রঙ বা সাইজ চাইতে 'Got this in [রঙ/সাইজ]?' খুব চটপটে স্পোকেন স্টাইল।"
+  },
+  {
+    "id": 5,
+    "partnerEn": "Yes, here's the black one! Would you like to check it?",
+    "partnerBn": "হ্যাঁ, এই যে কালোটা! একটু দেখে নেবেন?",
+    "goalBn": "এটা পরে দেখতে পারবেন কি না জিজ্ঞেস করবেন — কী বলবেন?",
+    "replyEn": "Try this on?",
+    "replyBn": "পরে দেখতে পারি?",
+    "phonetic": "/traɪ ðɪs ɒn/",
+    "wrongOptions": [
+      {
+        "en": "Wash it first.",
+        "bn": "আগে ধুয়ে দিন।"
+      },
+      {
+        "en": "Bought two jackets.",
+        "bn": "দুটো জ্যাকেট কিনেছি।"
+      }
+    ],
+    "tipBn": "পোশাক পরে দেখাকে ইংরেজিতে 'try on' বলে, শুধু 'try' নয়।"
+  },
+  {
+    "id": 6,
+    "partnerEn": "The fitting room is right over there. How does it fit?",
+    "partnerBn": "ট্রায়াল রুম ঠিক ওখানে। গায়ে কেমন ফিট হলো?",
+    "goalBn": "বলবেন দারুণ ফিট হয়েছে, দাম কত জানতে চাইবেন — কী বলবেন?",
+    "replyEn": "Fits great! How much?",
+    "replyBn": "দারুণ! দাম কত?",
+    "phonetic": "/fɪts ɡreɪt haʊ mʌtʃ/",
+    "wrongOptions": [
+      {
+        "en": "Room is dark.",
+        "bn": "ঘরটা খুব অন্ধকার।"
+      },
+      {
+        "en": "Skip winter shirts.",
+        "bn": "শীতে শার্ট পরি না।"
+      }
+    ],
+    "tipBn": "পোশাক সুন্দর মানালে 'Fits great!' বলুন, আর দাম জানতে 'How much?'।"
+  },
+  {
+    "id": 7,
+    "partnerEn": "This one is two thousand taka. It's pure cotton.",
+    "partnerBn": "এটার দাম দুই হাজার টাকা। একদম খাঁটি কটন।",
+    "goalBn": "বলবেন দামটা একটু বেশি হয়ে যাচ্ছে — কী বলবেন?",
+    "replyEn": "A bit pricey.",
+    "replyBn": "দামটা একটু বেশি।",
+    "phonetic": "/ə bɪt ˈpraɪsi/",
+    "wrongOptions": [
+      {
+        "en": "Give ten pieces.",
+        "bn": "আমাকে দশটা দিন।"
+      },
+      {
+        "en": "Color is bright.",
+        "bn": "রঙটা বেশি উজ্জ্বল।"
+      }
+    ],
+    "tipBn": "'Too costly' না বলে 'A bit pricey' বললে স্মার্টভাবে দাম কমানোর সুযোগ তৈরি হয়।"
+  },
+  {
+    "id": 8,
+    "partnerEn": "It's high quality, though. What price did you have in mind?",
+    "partnerBn": "কাপড়ের কোয়ালিটি কিন্তু দারুণ। আপনি কত দিতে চাচ্ছেন?",
+    "goalBn": "ভদ্রভাবে একটু ডিসকাউন্ট চাইবেন — কী বলবেন?",
+    "replyEn": "Any discount?",
+    "replyBn": "কোনো ডিসকাউন্ট হবে?",
+    "phonetic": "/ˈɛni ˈdɪskaʊnt/",
+    "wrongOptions": [
+      {
+        "en": "Sell any fruit?",
+        "bn": "ফল বিক্রি হয়?"
+      },
+      {
+        "en": "Friend loves blue.",
+        "bn": "বন্ধুর নীল পছন্দ।"
+      }
+    ],
+    "tipBn": "দামাদামির শুরুতে ভদ্রভাবে 'Any discount?' বলুন।"
+  },
+  {
+    "id": 9,
+    "partnerEn": "Okay, for you I can do eighteen hundred taka.",
+    "partnerBn": "আচ্ছা, আপনার জন্য আঠারোশ টাকা রাখতে পারি।",
+    "goalBn": "পনেরোশ টাকায় দেওয়া যাবে কি না জিজ্ঞেস করবেন — কী বলবেন?",
+    "replyEn": "Fifteen hundred okay?",
+    "replyBn": "পনেরোশ টাকায় হবে?",
+    "phonetic": "/ˌfɪfˈtiːn ˈhʌndrəd oʊˈkeɪ/",
+    "wrongOptions": [
+      {
+        "en": "Nice watch there.",
+        "bn": "ঘড়িটা বেশ দারুণ।"
+      },
+      {
+        "en": "Show green pants.",
+        "bn": "সবুজ প্যান্ট দেখান।"
+      }
+    ],
+    "tipBn": "নিজের বাজেট অফার করতে '[টাকা] okay?' দারুণ কার্যকর।"
+  },
+  {
+    "id": 10,
+    "partnerEn": "Alright, fifteen hundred is a deal! Ready to pay?",
+    "partnerBn": "ঠিক আছে, পনেরোশ টাকায় ফাইনাল! পেমেন্ট করবেন?",
+    "goalBn": "খুশি হয়ে বলবেন আপনি এটাই নিচ্ছেন — কী বলবেন?",
+    "replyEn": "I'll take it!",
+    "replyBn": "আমি এটাই নিচ্ছি!",
+    "phonetic": "/aɪl teɪk ɪt/",
+    "wrongOptions": [
+      {
+        "en": "Still just browsing.",
+        "bn": "এখনো ঘুরে দেখছি।"
+      },
+      {
+        "en": "Lower the AC.",
+        "bn": "এসির ঠান্ডা কমান।"
+      }
+    ],
+    "tipBn": "কেনা ফাইনাল হলে 'I will buy it' এর চেয়ে 'I'll take it!' বেশি ন্যাচারাল।"
+  }
+]

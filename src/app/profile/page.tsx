@@ -17,23 +17,47 @@ import { syncProgressWithCloud } from "@/lib/progressSync";
 import { supabase } from "@/lib/supabase";
 import { getActiveWeakWordsSync, syncWeakWordsWithCloud } from "@/lib/weakWords";
 
-type StageKey = "beginner" | "intermediate" | "advanced" | "exam" | "spoken";
+type StageKey = "patterns" | "mission" | "beginner" | "intermediate" | "advanced" | "exam";
 
 type StageMeta = {
   key: StageKey;
   title: string;
   subtitle: string;
   totalLevels: number;
+  wordsPerLevel: number;
+  href: string;
   accent: string;
   barClass: string;
 };
 
 const STAGES: StageMeta[] = [
   {
+    key: "patterns",
+    title: "Zero to Spoken",
+    subtitle: "২০টি মূল স্পোকেন প্যাটার্ন",
+    totalLevels: 20,
+    wordsPerLevel: 10,
+    href: "/stage/spoken",
+    accent: "text-emerald-200",
+    barClass: "from-emerald-400 to-cyan-400",
+  },
+  {
+    key: "mission",
+    title: "Real-Life Missions",
+    subtitle: "২০টি বাস্তব রোলপ্লে মিশন",
+    totalLevels: 20,
+    wordsPerLevel: 10,
+    href: "/stage/spoken",
+    accent: "text-teal-200",
+    barClass: "from-teal-400 to-emerald-400",
+  },
+  {
     key: "beginner",
     title: "Beginner",
     subtitle: "দৈনন্দিন মৌলিক শব্দ",
     totalLevels: 10,
+    wordsPerLevel: 20,
+    href: "/stage/beginner",
     accent: "text-cyan-200",
     barClass: "from-cyan-400 to-emerald-400",
   },
@@ -42,6 +66,8 @@ const STAGES: StageMeta[] = [
     title: "Intermediate",
     subtitle: "একাডেমিক ও ব্যবহারিক শব্দ",
     totalLevels: 15,
+    wordsPerLevel: 20,
+    href: "/stage/intermediate",
     accent: "text-sky-200",
     barClass: "from-sky-400 to-cyan-400",
   },
@@ -50,24 +76,20 @@ const STAGES: StageMeta[] = [
     title: "Advanced",
     subtitle: "উচ্চতর ভোকাবুলারি",
     totalLevels: 15,
+    wordsPerLevel: 20,
+    href: "/stage/advanced",
     accent: "text-indigo-200",
     barClass: "from-indigo-400 to-cyan-400",
   },
   {
     key: "exam",
-    title: "Exam Track",
-    subtitle: "IELTS · BCS · Admission · GRE",
+    title: "Job · BCS · GRE",
+    subtitle: "প্রতিযোগিতামূলক পরীক্ষার শব্দ",
     totalLevels: 30,
+    wordsPerLevel: 20,
+    href: "/stage/exam",
     accent: "text-amber-200",
     barClass: "from-amber-400 to-orange-400",
-  },
-  {
-    key: "spoken",
-    title: "Spoken English",
-    subtitle: "বাস্তব জীবনের কথোপকথন",
-    totalLevels: 30,
-    accent: "text-emerald-200",
-    barClass: "from-emerald-400 to-teal-400",
   },
 ];
 
@@ -122,11 +144,12 @@ export default function ProfilePage() {
   const [showEmail, setShowEmail] = useState(false);
 
   const [completedByStage, setCompletedByStage] = useState<Record<StageKey, number>>({
+    patterns: 0,
+    mission: 0,
     beginner: 0,
     intermediate: 0,
     advanced: 0,
     exam: 0,
-    spoken: 0,
   });
   const [speakCompletedLevels, setSpeakCompletedLevels] = useState(0);
   const [activeWeakCount, setActiveWeakCount] = useState(() => getActiveWeakWordsSync().length);
@@ -139,18 +162,22 @@ export default function ProfilePage() {
     if (typeof window === "undefined") return;
 
     const counts: Record<StageKey, number> = {
+      patterns: 0,
+      mission: 0,
       beginner: 0,
       intermediate: 0,
       advanced: 0,
       exam: 0,
-      spoken: 0,
     };
     let speakCount = 0;
 
     STAGES.forEach((stage) => {
       for (let i = 1; i <= stage.totalLevels; i++) {
         const lid = `${stage.key}-${i}`;
-        if (window.localStorage.getItem(`completed_${lid}`) === "true") {
+        const isDone =
+          window.localStorage.getItem(`completed_${lid}`) === "true" ||
+          window.localStorage.getItem(`speak_completed_${lid}`) === "true";
+        if (isDone) {
           counts[stage.key]++;
         }
         if (window.localStorage.getItem(`speak_completed_${lid}`) === "true") {
@@ -237,20 +264,18 @@ export default function ProfilePage() {
     };
   }, [router]);
 
-  const totalLevels = 100;
-  const totalWordsTarget = 2000;
+  const totalLevels = STAGES.reduce((sum, s) => sum + s.totalLevels, 0);
+  const totalWordsTarget = STAGES.reduce((sum, s) => sum + s.totalLevels * s.wordsPerLevel, 0);
 
   const completedLevels = useMemo(
-    () =>
-      completedByStage.beginner +
-      completedByStage.intermediate +
-      completedByStage.advanced +
-      completedByStage.exam +
-      completedByStage.spoken,
+    () => STAGES.reduce((sum, s) => sum + completedByStage[s.key], 0),
     [completedByStage]
   );
 
-  const learnedWords = completedLevels * 20;
+  const learnedWords = useMemo(
+    () => STAGES.reduce((sum, s) => sum + completedByStage[s.key] * s.wordsPerLevel, 0),
+    [completedByStage]
+  );
   const pendingWords = Math.max(0, totalWordsTarget - learnedWords);
   const pendingLevels = Math.max(0, totalLevels - completedLevels);
   const overallPercent = Math.min(100, Math.round((learnedWords / totalWordsTarget) * 100));
@@ -570,7 +595,7 @@ export default function ProfilePage() {
               return (
                 <Link
                   key={stage.key}
-                  href={`/stage/${stage.key}`}
+                  href={stage.href}
                   className="group rounded-2xl border border-white/12 bg-white/[0.04] p-4 transition hover:border-cyan-300/45 hover:bg-white/[0.07]"
                 >
                   <div className="flex items-center justify-between gap-2">
@@ -590,7 +615,7 @@ export default function ProfilePage() {
 
                   <div className="mt-2 flex items-center justify-between text-[11px] font-semibold text-slate-300">
                     <span>
-                      {done} / {stage.totalLevels} লেভেল ({done * 20} শব্দ)
+                      {done} / {stage.totalLevels} লেভেল ({done * stage.wordsPerLevel} শব্দ)
                     </span>
                     <span className="font-bold text-cyan-200 group-hover:translate-x-0.5 transition">
                       খুলুন →
@@ -616,12 +641,24 @@ export default function ProfilePage() {
               {recentHistory.map((item) => (
                 <Link
                   key={item.levelId}
-                  href={item.stage === "spoken" ? `/speak/${item.levelId}` : `/learn/${item.levelId}`}
+                  href={
+                    item.stage === "patterns"
+                      ? `/play/${item.levelId}`
+                      : item.stage === "mission"
+                        ? `/mission/${item.levelId}`
+                        : item.stage === "spoken"
+                          ? `/speak/${item.levelId}`
+                          : `/learn/${item.levelId}`
+                  }
                   className="flex items-center justify-between gap-3 rounded-xl border border-white/10 bg-white/[0.04] px-4 py-3 transition hover:border-cyan-300/40 hover:bg-white/[0.08]"
                 >
                   <div>
                     <p className="text-sm font-extrabold capitalize text-white">
-                      {item.stage} — Level {item.levelNumber}
+                      {item.stage === "patterns"
+                        ? `Zero to Spoken — Pack ${item.levelNumber}`
+                        : item.stage === "mission"
+                          ? `Real-Life Mission — #${item.levelNumber}`
+                          : `${item.stage} — Level ${item.levelNumber}`}
                     </p>
                     <p className="text-xs font-semibold text-slate-300">
                       {formatRelativeBn(item.timestamp)}

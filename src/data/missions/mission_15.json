@@ -1,0 +1,142 @@
+[
+  {
+    "id": 1,
+    "partnerEn": "Hello, Help Desk. You look worried—what's going on?",
+    "partnerBn": "হ্যালো, হেল্প ডেস্ক। আপনাকে চিন্তিত লাগছে—কী হয়েছে?",
+    "goalBn": "জানান আপনার এখনই সাহায্য দরকার",
+    "replyEn": "Need urgent help.",
+    "replyBn": "জরুরি সাহায্য দরকার।",
+    "phonetic": "/niːd ˈɜːrdʒənt help/",
+    "wrongOptions": [
+      { "en": "Just looking around here.", "bn": "এমনিই ঘুরে দেখছি।" },
+      { "en": "Where's the movie theater?", "bn": "মুভি থিয়েটারটা কোথায়?" }
+    ],
+    "tipBn": "জরুরি অবস্থায় মনোযোগ কাড়তে 'Need urgent help' সরাসরি ও কার্যকর।"
+  },
+  {
+    "id": 2,
+    "partnerEn": "Take a breath, I'm listening. What happened just now?",
+    "partnerBn": "শান্ত হোন, আমি শুনছি। এইমাত্র কী হলো?",
+    "goalBn": "বলুন আপনার ব্যাকপ্যাকটা এইমাত্র হারিয়ে গেছে",
+    "replyEn": "Lost my backpack.",
+    "replyBn": "ব্যাকপ্যাকটা হারিয়ে গেছে।",
+    "phonetic": "/lɒst maɪ ˈbækpæk/",
+    "wrongOptions": [
+      { "en": "I'll buy a backpack.", "bn": "নতুন ব্যাকপ্যাক কিনব।" },
+      { "en": "My friend gifted it.", "bn": "বন্ধু এটা গিফট দিয়েছে।" }
+    ],
+    "tipBn": "কিছু হারিয়ে গেলে 'Lost my backpack' বললে তৎক্ষণাৎ গুরুত্ব বোঝা যায়।"
+  },
+  {
+    "id": 3,
+    "partnerEn": "Let's find it fast. What does your backpack look like?",
+    "partnerBn": "চলুন দ্রুত খুঁজি। আপনার ব্যাকপ্যাকটা দেখতে কেমন?",
+    "goalBn": "বলুন কালো ব্যাগ, ভেতরে ল্যাপটপ আছে",
+    "replyEn": "Black bag, laptop inside.",
+    "replyBn": "কালো ব্যাগ, ল্যাপটপ।",
+    "phonetic": "/blæk bæɡ ˈlæptɒp ɪnˈsaɪd/",
+    "wrongOptions": [
+      { "en": "It's empty and old.", "bn": "এটা খালি আর পুরনো।" },
+      { "en": "I forgot its color.", "bn": "ব্যাগের রঙ ভুলে গেছি।" }
+    ],
+    "tipBn": "জিনিস হারিয়ে গেলে আগে রঙ আর ভেতরের মূল্যবান জিনিসের নাম বলুন।"
+  },
+  {
+    "id": 4,
+    "partnerEn": "Got it. Where did you last see your bag?",
+    "partnerBn": "বুঝলাম। ব্যাগটা শেষবার কোথায় দেখেছিলেন?",
+    "goalBn": "বলুন ফুড কোর্টের কাছে ফেলে এসেছেন",
+    "replyEn": "Near the food court.",
+    "replyBn": "ফুড কোর্টের কাছে।",
+    "phonetic": "/nɪər ðə fuːd kɔːrt/",
+    "wrongOptions": [
+      { "en": "Going to eat now.", "bn": "এখন খেতে যাচ্ছি।" },
+      { "en": "Never went inside today.", "bn": "আজ ভেতরে ঢুকিনি।" }
+    ],
+    "tipBn": "জরুরি অবস্থায় জায়গার নাম সংক্ষেপে 'Near the food court' বললে দ্রুত খোঁজা যায়।"
+  },
+  {
+    "id": 5,
+    "partnerEn": "Okay, I'm radioing our floor staff right now.",
+    "partnerBn": "ঠিক আছে, আমি এখনই ফ্লোর স্টাফদের ওয়াকিটকিতে জানাচ্ছি।",
+    "goalBn": "জানতে চান মাইকে একটা অ্যানাউন্সমেন্ট করা যাবে কিনা",
+    "replyEn": "Make an announcement?",
+    "replyBn": "অ্যানাউন্সমেন্ট করে দেবেন?",
+    "phonetic": "/meɪk æn əˈnaʊnsmənt/",
+    "wrongOptions": [
+      { "en": "Turn off the lights?", "bn": "সব লাইট বন্ধ করবেন?" },
+      { "en": "Play some loud music?", "bn": "একটু জোরে গান বাজাবেন?" }
+    ],
+    "tipBn": "মাইকে ঘোষণা দেওয়াকে ইংরেজিতে সবসময় 'make an announcement' বলে।"
+  },
+  {
+    "id": 6,
+    "partnerEn": "Sure, we'll announce it shortly. Anything else we should check?",
+    "partnerBn": "নিশ্চয়ই, একটু পরেই অ্যানাউন্স করছি। আর কিছু চেক করতে হবে?",
+    "goalBn": "সিকিউরিটিকে সিসিটিভি ক্যামেরা চেক করতে বলুন",
+    "replyEn": "Check the CCTV cameras?",
+    "replyBn": "সিসিটিভি চেক করবেন?",
+    "phonetic": "/tʃek ðə siː-siː-tiː-viː ˈkæmrəz/",
+    "wrongOptions": [
+      { "en": "Take a photo together?", "bn": "একসাথে ছবি তুলব?" },
+      { "en": "Delete the camera footage.", "bn": "ক্যামেরার ফুটেজ ডিলিট করুন।" }
+    ],
+    "tipBn": "জরুরি সাহায্য চাইতে 'Check the CCTV cameras?' একদম সরাসরি আর পরিষ্কার প্রশ্ন।"
+  },
+  {
+    "id": 7,
+    "partnerEn": "Yes, I've alerted CCTV control. Are there important documents inside?",
+    "partnerBn": "হ্যাঁ, সিসিটিভি কন্ট্রোলে জানিয়েছি। ভেতরে কি জরুরি কাগজপত্র আছে?",
+    "goalBn": "জানান ওটার ভেতরে আপনার পাসপোর্ট আছে",
+    "replyEn": "My passport is inside.",
+    "replyBn": "পাসপোর্ট ভেতরে আছে।",
+    "phonetic": "/maɪ ˈpæspɔːrt ɪz ɪnˈsaɪd/",
+    "wrongOptions": [
+      { "en": "Just an old umbrella.", "bn": "শুধু পুরনো ছাতা আছে।" },
+      { "en": "It's in my pocket.", "bn": "পাসপোর্ট আমার পকেটেই আছে।" }
+    ],
+    "tipBn": "জরুরি জিনিস বোঝাতে স্পষ্ট করে নাম বলুন—এতে স্টাফরা দ্রুত ব্যবস্থা নেয়।"
+  },
+  {
+    "id": 8,
+    "partnerEn": "Don't worry, we're prioritizing it. Do you have your phone?",
+    "partnerBn": "চিন্তা করবেন না, আমরা সর্বোচ্চ গুরুত্ব দিচ্ছি। আপনার ফোন কি সাথে আছে?",
+    "goalBn": "ওদের ফোনটা একটু ব্যবহার করার অনুমতি চান",
+    "replyEn": "Borrow your phone?",
+    "replyBn": "ফোনটা ব্যবহার করব?",
+    "phonetic": "/ˈbɒroʊ jʊər foʊn/",
+    "wrongOptions": [
+      { "en": "I'm watching a video.", "bn": "আমি ভিডিও দেখছি।" },
+      { "en": "I never call anyone.", "bn": "আমি কাউকে কল দিই না।" }
+    ],
+    "tipBn": "জরুরি অবস্থায় অন্যের ফোন ব্যবহার করতে চাইলে ভদ্রভাবে 'Borrow your phone?' বলুন।"
+  },
+  {
+    "id": 9,
+    "partnerEn": "Of course, go ahead. Good news—a cleaner just found a black bag!",
+    "partnerBn": "অবশ্যই, করুন। সুখবর—একজন ক্লিনার এইমাত্র একটা কালো ব্যাগ পেয়েছেন!",
+    "goalBn": "প্রয়োজনে যোগাযোগের জন্য আপনার ফোন নম্বর দিয়ে রাখুন",
+    "replyEn": "Here's my phone number.",
+    "replyBn": "আমার ফোন নম্বর।",
+    "phonetic": "/hɪərz maɪ foʊn ˈnʌmbər/",
+    "wrongOptions": [
+      { "en": "Throw that bag away.", "bn": "ওই ব্যাগটা ফেলে দিন।" },
+      { "en": "I don't want it.", "bn": "ব্যাগটা আর ফেরত চাই না।" }
+    ],
+    "tipBn": "জরুরি যোগাযোগের নম্বর দেওয়ার সময় 'Here's my phone number' বলুন।"
+  },
+  {
+    "id": 10,
+    "partnerEn": "He's bringing it right over now. Everything looks intact!",
+    "partnerBn": "উনি এখনই এটা নিয়ে আসছেন। সবকিছু ঠিকঠাকই মনে হচ্ছে!",
+    "goalBn": "স্বস্তি প্রকাশ করে আন্তরিক ধন্যবাদ জানান",
+    "replyEn": "What a relief!",
+    "replyBn": "যাক, বাঁচা গেল!",
+    "phonetic": "/wɒt ə rɪˈliːf/",
+    "wrongOptions": [
+      { "en": "You took too long.", "bn": "আপনি অনেক দেরি করেছেন।" },
+      { "en": "I'll complain to management.", "bn": "আমি ম্যানেজমেন্টে অভিযোগ করব।" }
+    ],
+    "tipBn": "বড় দুশ্চিন্তা কাটলে 'What a relief!' বললে মনের স্বস্তি দারুণভাবে প্রকাশ পায়।"
+  }
+]

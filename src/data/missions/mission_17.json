@@ -1,0 +1,142 @@
+[
+  {
+    "id": 1,
+    "partnerEn": "Hey! Thanks for hopping on this call. Ready to chat?",
+    "partnerBn": "হেই! কলে জয়েন করার জন্য ধন্যবাদ। কথা বলতে রেডি তো?",
+    "goalBn": "নিশ্চিত করুন ক্লায়েন্ট আপনার কথা পরিষ্কার শুনতে পাচ্ছেন কিনা",
+    "replyEn": "Can you hear me?",
+    "replyBn": "আমাকে শুনতে পাচ্ছেন?",
+    "phonetic": "/kæn juː hɪər miː/",
+    "wrongOptions": [
+      { "en": "Can't talk to clients.", "bn": "ক্লায়েন্টদের সাথে কথা বলব না।" },
+      { "en": "Why call so late?", "bn": "এত দেরিতে কল দিলেন কেন?" }
+    ],
+    "tipBn": "যেকোনো জুম বা অনলাইন মিটিংয়ের শুরুতে 'Can you hear me?' বলা খুব প্রফেশনাল।"
+  },
+  {
+    "id": 2,
+    "partnerEn": "Loud and clear! Did you check the brief I sent?",
+    "partnerBn": "একদম পরিষ্কার! আমি যে প্রজেক্ট ব্রিফটা পাঠিয়েছিলাম, দেখেছ?",
+    "goalBn": "প্রজেক্টের মূল স্কোপটা একসাথে কনফার্ম করতে বলুন",
+    "replyEn": "Let's confirm the scope.",
+    "replyBn": "প্রজেক্ট স্কোপটা দেখি।",
+    "phonetic": "/lets kənˈfɜːrm ðə skoʊp/",
+    "wrongOptions": [
+      { "en": "Haven't read your message.", "bn": "আপনার মেসেজ এখনো পড়িনি।" },
+      { "en": "Finished the whole project.", "bn": "পুরো প্রজেক্ট শেষ করে ফেলেছি।" }
+    ],
+    "tipBn": "ফ্রিল্যান্সিংয়ে কাজের সীমা বোঝাতে 'scope' শব্দটা খুব দরকারি।"
+  },
+  {
+    "id": 3,
+    "partnerEn": "Sure! I need a clean landing page redesign for my SaaS app.",
+    "partnerBn": "অবশ্যই! আমার সাস অ্যাপের জন্য একটা ক্লিন ল্যান্ডিং পেজ রিডিজাইন চাই।",
+    "goalBn": "জানতে চান মোট কয়টা পেজ লাগবে",
+    "replyEn": "How many pages total?",
+    "replyBn": "মোট কয়টা পেজ?",
+    "phonetic": "/haʊ ˈmeni ˈpeɪdʒɪz ˈtoʊtəl/",
+    "wrongOptions": [
+      { "en": "Write a whole book?", "bn": "আমাকে দিয়ে বই লেখাবেন?" },
+      { "en": "What's a landing page?", "bn": "ল্যান্ডিং পেজ কী জিনিস?" }
+    ],
+    "tipBn": "কাজ শুরুর আগেই সংখ্যা স্পষ্ট করে 'How many pages total?' জিজ্ঞেস করুন।"
+  },
+  {
+    "id": 4,
+    "partnerEn": "Just three key screens—home, pricing, and signup. How fast can you deliver?",
+    "partnerBn": "মাত্র তিনটা মূল স্ক্রিন—হোম, প্রাইসিং আর সাইনআপ। কত দ্রুত দিতে পারবে?",
+    "goalBn": "জানান শুক্রবারের মধ্যে প্রথম ড্রাফট পাঠাবেন",
+    "replyEn": "Send draft by Friday.",
+    "replyBn": "শুক্রবার ড্রাফট দেব।",
+    "phonetic": "/send dræft baɪ ˈfraɪdeɪ/",
+    "wrongOptions": [
+      { "en": "Maybe sometime next year.", "bn": "হয়তো পরের বছর শেষ করব।" },
+      { "en": "No deadline right now.", "bn": "এখন ডেডলাইন দিতে পারব না।" }
+    ],
+    "tipBn": "'Send a draft' বললে ক্লায়েন্ট বোঝে যে পরে ফিডব্যাক দিয়ে ফাইনাল করা যাবে।"
+  },
+  {
+    "id": 5,
+    "partnerEn": "Friday works well for me! What's your rate for this package?",
+    "partnerBn": "শুক্রবার আমার জন্য দারুণ! এই প্যাকেজের জন্য তোমার চার্জ কত?",
+    "goalBn": "চারশো ডলার বাজেটটা ঠিক আছে কিনা ভদ্রভাবে জানতে চান",
+    "replyEn": "Does four hundred work?",
+    "replyBn": "চারশো ডলার চলবে?",
+    "phonetic": "/dʌz fɔːr ˈhʌndrəd wɜːrk/",
+    "wrongOptions": [
+      { "en": "Pay whatever you want.", "bn": "যা ইচ্ছা তাই দেবেন।" },
+      { "en": "Pay ten thousand now.", "bn": "এখনই দশ হাজার ডলার দিন।" }
+    ],
+    "tipBn": "সরাসরি দাম না চাপিয়ে 'Does four hundred work?' বললে নেগোসিয়েশন সহজ হয়।"
+  },
+  {
+    "id": 6,
+    "partnerEn": "Yes, four hundred fits my budget. What about revisions if needed?",
+    "partnerBn": "হ্যাঁ, চারশো আমার বাজেটে ঠিক আছে। দরকার হলে রিভিশনের কী ব্যবস্থা?",
+    "goalBn": "বলুন এর সাথে দুইটা রিভিশন ফ্রি থাকবে",
+    "replyEn": "Two revisions are included.",
+    "replyBn": "দুইটা ফ্রি রিভিশন।",
+    "phonetic": "/tuː rɪˈvɪʒənz ɑːr ɪnˈkluːdɪd/",
+    "wrongOptions": [
+      { "en": "No changes allowed later.", "bn": "পরে কোনো পরিবর্তন করব না।" },
+      { "en": "Endless changes are free.", "bn": "আজীবন যত খুশি পরিবর্তন।" }
+    ],
+    "tipBn": "সীমা ঠিক রেখে 'Two revisions are included' বলা খুব স্মার্ট অভ্যাস।"
+  },
+  {
+    "id": 7,
+    "partnerEn": "That's super fair! How should we stay in touch during the week?",
+    "partnerBn": "এটা একদম ন্যায্য! পুরো সপ্তাহে আমরা কীভাবে যোগাযোগ রাখব?",
+    "goalBn": "জানান আপনি প্রতিদিন কাজের আপডেট পাঠাবেন",
+    "replyEn": "I'll send daily updates.",
+    "replyBn": "প্রতিদিন আপডেট দেব।",
+    "phonetic": "/aɪl send ˈdeɪli ˈʌpdeɪts/",
+    "wrongOptions": [
+      { "en": "Don't message until next month.", "bn": "পরের মাস অবধি মেসেজ দেবেন না।" },
+      { "en": "I'll disappear until done.", "bn": "শেষ না হলে যোগাযোগ করব না।" }
+    ],
+    "tipBn": "বিদেশি ক্লায়েন্টরা 'daily updates' শুনলে আপনার ওপর অনেক বেশি ভরসা পায়।"
+  },
+  {
+    "id": 8,
+    "partnerEn": "Love that! And how will you share the final design files?",
+    "partnerBn": "দারুণ! আর ফাইনাল ডিজাইন ফাইলগুলো কীভাবে শেয়ার করবে?",
+    "goalBn": "বলুন ফাইলগুলো ফিগমাতে শেয়ার করবেন",
+    "replyEn": "Sharing files on Figma.",
+    "replyBn": "ফাইল ফিগমাতে দেব।",
+    "phonetic": "/ˈʃeərɪŋ faɪlz ɒn ˈfɪɡmə/",
+    "wrongOptions": [
+      { "en": "I'll mail printed copies.", "bn": "প্রিন্ট করে ডাকযোগে পাঠাব।" },
+      { "en": "Only blurry phone screenshots.", "bn": "শুধু ঝাপসা স্ক্রিনশট পাঠাই।" }
+    ],
+    "tipBn": "ডেলিভারির ফরম্যাট স্পষ্ট করে 'Sharing files on [Tool]' বলুন।"
+  },
+  {
+    "id": 9,
+    "partnerEn": "Perfect! I'll fund the Upwork milestone right after this call.",
+    "partnerBn": "পারফেক্ট! কল শেষেই আমি আপওয়ার্কের মাইলস্টোন ফান্ড করে দেব।",
+    "goalBn": "কোনো ছোটখাটো বদল লাগলে জানাতে বলুন",
+    "replyEn": "Ask for any tweaks.",
+    "replyBn": "বদল লাগলে জানাবেন।",
+    "phonetic": "/ɑːsk fɔːr ˈeni twiːks/",
+    "wrongOptions": [
+      { "en": "Leave five stars first.", "bn": "আগে ফাইভ স্টার দিন।" },
+      { "en": "Never ask for tweaks.", "bn": "পরে কিছু বদলাতে বলবেন না।" }
+    ],
+    "tipBn": "'Tweaks' মানে ছোটখাটো ফাইন-টিউন বা অ্যাডজাস্ট—ক্লায়েন্ট কলে দারুণ শোনায়!"
+  },
+  {
+    "id": 10,
+    "partnerEn": "Will do! Looking forward to working together on this.",
+    "partnerBn": "অবশ্যই! একসাথে এই কাজটা করার জন্য মুখিয়ে আছি।",
+    "goalBn": "কাজ শুরু করার আগ্রহ দেখিয়ে কলটা শেষ করুন",
+    "replyEn": "Excited to get started!",
+    "replyBn": "শুরু করতে আগ্রহী!",
+    "phonetic": "/ɪkˈsaɪtɪd tuː ɡet ˈstɑːrtɪd/",
+    "wrongOptions": [
+      { "en": "Okay, hanging up now.", "bn": "আচ্ছা, কল কেটে দিচ্ছি।" },
+      { "en": "Hope it's not boring.", "bn": "আশা করি বোরিং হবে না।" }
+    ],
+    "tipBn": "কলের শেষে 'Excited to get started!' বললে দারুণ পজিটিভ এনার্জি তৈরি হয়।"
+  }
+]

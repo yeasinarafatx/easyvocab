@@ -1,0 +1,202 @@
+[
+  {
+    "id": 1,
+    "partnerEn": "Good evening! Welcome in. How many people tonight?",
+    "partnerBn": "শুভ সন্ধ্যা! স্বাগতম। আজ রাতে আপনারা কয়জন?",
+    "goalBn": "আপনি দুইজনের জন্য একটা টেবিল চাইবেন — কী বলবেন?",
+    "replyEn": "Table for two.",
+    "replyBn": "দুইজনের টেবিল দিন।",
+    "phonetic": "/ˈteɪbəl fɔːr tuː/",
+    "wrongOptions": [
+      {
+        "en": "Bring the bill.",
+        "bn": "বিলটা নিয়ে আসুন।"
+      },
+      {
+        "en": "Food was great.",
+        "bn": "খাবারটা দারুণ ছিল।"
+      }
+    ],
+    "tipBn": "রেস্টুরেন্টে ঢুকেই 'Table for [সংখ্যা]' বলা সবচেয়ে স্মার্ট নিয়ম।"
+  },
+  {
+    "id": 2,
+    "partnerEn": "Right this way! Can I get you anything first?",
+    "partnerBn": "এদিকে আসুন! প্রথমে কি আপনাদের কিছু এনে দেবো?",
+    "goalBn": "প্রথমে মেনুটা দেখতে চাইবেন — কী বলবেন?",
+    "replyEn": "Menu, please.",
+    "replyBn": "মেনুটা দিন, প্লিজ।",
+    "phonetic": "/ˈmɛnjuː pliːz/",
+    "wrongOptions": [
+      {
+        "en": "Pay in cash.",
+        "bn": "ক্যাশে পেমেন্ট করবো।"
+      },
+      {
+        "en": "Pack the leftovers.",
+        "bn": "বাকি খাবার প্যাক।"
+      }
+    ],
+    "tipBn": "ভদ্রভাবে মেনু চাইতে 'Menu, please' সংক্ষিপ্ত ও স্মার্ট।"
+  },
+  {
+    "id": 3,
+    "partnerEn": "Here are your menus. Would you like to order drinks?",
+    "partnerBn": "এই নিন আপনাদের মেনু। কোনো ড্রিঙ্কস অর্ডার করবেন?",
+    "goalBn": "একটা আইসড কফি অর্ডার করবেন — কী বলবেন?",
+    "replyEn": "One iced coffee.",
+    "replyBn": "একটা আইসড কফি।",
+    "phonetic": "/wʌn aɪst ˈkɒfi/",
+    "wrongOptions": [
+      {
+        "en": "Where's bus stop?",
+        "bn": "বাস স্টপ কোথায়?"
+      },
+      {
+        "en": "No reservation here.",
+        "bn": "আমার রিজার্ভেশন নেই।"
+      }
+    ],
+    "tipBn": "ড্রিঙ্কস অর্ডার করার সময় 'One [ড্রিঙ্ক]' বলা সবচেয়ে সহজ ও দ্রুত।"
+  },
+  {
+    "id": 4,
+    "partnerEn": "Got it! Are you ready to order your food now?",
+    "partnerBn": "বুঝেছি! আপনারা কি এখন খাবার অর্ডার করবেন?",
+    "goalBn": "এখানকার কোন খাবারটা সবচেয়ে ভালো, ওয়েটারের কাছে জানতে চাইবেন — কী বলবেন?",
+    "replyEn": "What's good here?",
+    "replyBn": "কোন খাবারটা ভালো?",
+    "phonetic": "/wʌts ɡʊd hɪr/",
+    "wrongOptions": [
+      {
+        "en": "Why closing early?",
+        "bn": "দোকান বন্ধ কেন?"
+      },
+      {
+        "en": "Fork fell down.",
+        "bn": "চামচ পড়ে গেছে।"
+      }
+    ],
+    "tipBn": "নতুন রেস্টুরেন্টে সেরা ডিশ জানতে 'What's good here?' খুব ন্যাচারাল।"
+  },
+  {
+    "id": 5,
+    "partnerEn": "Our grilled chicken and pasta are really popular tonight.",
+    "partnerBn": "আমাদের গ্রিল্ড চিকেন আর পাস্তা আজকে বেশ জনপ্রিয়।",
+    "goalBn": "আপনি গ্রিল্ড চিকেন অর্ডার করবেন — কী বলবেন?",
+    "replyEn": "Grilled chicken, please.",
+    "replyBn": "গ্রিল্ড চিকেন দিন।",
+    "phonetic": "/ɡrɪld ˈtʃɪkɪn pliːz/",
+    "wrongOptions": [
+      {
+        "en": "Any table outside?",
+        "bn": "বাইরে টেবিল আছে?"
+      },
+      {
+        "en": "No water, thanks.",
+        "bn": "পানি লাগবে না।"
+      }
+    ],
+    "tipBn": "খাবার অর্ডার করতে ডিশের নামের সাথে 'please' যোগ করলেই দারুণ শোনায়।"
+  },
+  {
+    "id": 6,
+    "partnerEn": "Great choice! How spicy would you like your chicken?",
+    "partnerBn": "দারুণ পছন্দ! চিকেনটা কতটা ঝাল হলে ভালো হয়?",
+    "goalBn": "বলবেন খুব বেশি ঝাল না হয় যেন — কী বলবেন?",
+    "replyEn": "Not too spicy.",
+    "replyBn": "বেশি ঝাল না।",
+    "phonetic": "/nɒt tuː ˈspaɪsi/",
+    "wrongOptions": [
+      {
+        "en": "Bring next hour.",
+        "bn": "এক ঘণ্টা পরে।"
+      },
+      {
+        "en": "Like window seats.",
+        "bn": "জানালার সিট পছন্দ।"
+      }
+    ],
+    "tipBn": "কম ঝাল বোঝাতে 'Not too spicy' বা 'Just mild' বলুন।"
+  },
+  {
+    "id": 7,
+    "partnerEn": "Here is your food! Enjoy your meal.",
+    "partnerBn": "এই নিন আপনার খাবার! উপভোগ করুন।",
+    "goalBn": "কিছু এক্সট্রা টিস্যু বা ন্যাপকিন চাইবেন — কী বলবেন?",
+    "replyEn": "Extra napkins, please.",
+    "replyBn": "বাড়তি টিস্যু দিন।",
+    "phonetic": "/ˈɛkstrə ˈnæpkɪnz pliːz/",
+    "wrongOptions": [
+      {
+        "en": "Not ordered yet.",
+        "bn": "এখনো অর্ডার করিনি।"
+      },
+      {
+        "en": "Open on Friday?",
+        "bn": "শুক্রবার খোলা থাকে?"
+      }
+    ],
+    "tipBn": "বাড়তি চামচ, সস বা টিস্যু চাইতে 'Extra [জিনিস], please' বলুন।"
+  },
+  {
+    "id": 8,
+    "partnerEn": "Sure thing! How is everything tasting so far?",
+    "partnerBn": "অবশ্যই! খাবারদাবার কেমন লাগছে?",
+    "goalBn": "বলবেন খাবারটা দারুণ মজার হয়েছে — কী বলবেন?",
+    "replyEn": "It tastes amazing!",
+    "replyBn": "দারুণ মজার হয়েছে!",
+    "phonetic": "/ɪt teɪsts əˈmeɪzɪŋ/",
+    "wrongOptions": [
+      {
+        "en": "Forgot my wallet.",
+        "bn": "মানিব্যাগ ফেলে এসেছি।"
+      },
+      {
+        "en": "Lower the music.",
+        "bn": "গানের সাউন্ড কমান।"
+      }
+    ],
+    "tipBn": "খাবারের প্রশংসায় শুধু 'Good' না বলে 'It tastes amazing!' বললে আন্তরিক শোনায়।"
+  },
+  {
+    "id": 9,
+    "partnerEn": "Glad you like it! Would you like any dessert?",
+    "partnerBn": "ভালো লেগেছে শুনে খুশি হলাম! কোনো ডেজার্ট নেবেন?",
+    "goalBn": "এখন বিলটা দিতে বলবেন — কী বলবেন?",
+    "replyEn": "Check, please.",
+    "replyBn": "বিলটা দিন, প্লিজ।",
+    "phonetic": "/tʃɛk pliːz/",
+    "wrongOptions": [
+      {
+        "en": "Two more menus.",
+        "bn": "আরও দুটো মেনু।"
+      },
+      {
+        "en": "Waiting for drinks.",
+        "bn": "ড্রিঙ্কসের অপেক্ষায় আছি।"
+      }
+    ],
+    "tipBn": "বিল চাইতে 'Check, please' বা 'Bill, please' সবচেয়ে প্রচলিত।"
+  },
+  {
+    "id": 10,
+    "partnerEn": "Here is your bill. Will that be cash or card?",
+    "partnerBn": "এই নিন আপনার বিল। ক্যাশ দেবেন নাকি কার্ড?",
+    "goalBn": "বলবেন আপনি কার্ডে পেমেন্ট করতে চান — কী বলবেন?",
+    "replyEn": "By card, please.",
+    "replyBn": "কার্ডে পেমেন্ট করবো।",
+    "phonetic": "/baɪ kɑːrd pliːz/",
+    "wrongOptions": [
+      {
+        "en": "Window seat, please.",
+        "bn": "জানালার সিট দিন।"
+      },
+      {
+        "en": "Want soup first.",
+        "bn": "আগে স্যুপ খাবো।"
+      }
+    ],
+    "tipBn": "কার্ডে পেমেন্ট বোঝাতে 'By card, please' আর নগদে হলে 'In cash, please' বলুন।"
+  }
+]

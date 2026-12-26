@@ -1,0 +1,142 @@
+[
+  {
+    "id": 1,
+    "partnerEn": "Next, please. Passport and boarding pass, sir.",
+    "partnerBn": "পরবর্তী জন আসুন। স্যার, পাসপোর্ট আর বোর্ডিং পাস দিন।",
+    "goalBn": "আপনার পাসপোর্ট অফিসারকে দিন",
+    "replyEn": "Here's my passport.",
+    "replyBn": "এই নিন পাসপোর্ট।",
+    "phonetic": "/hɪərz maɪ ˈpæspɔːrt/",
+    "wrongOptions": [
+      { "en": "I forgot my passport.", "bn": "আমি পাসপোর্ট ভুলে গেছি।" },
+      { "en": "Where's the perfume shop?", "bn": "পারফিউমের দোকান কোথায়?" }
+    ],
+    "tipBn": "ইমিগ্রেশন ডেস্কে আত্মবিশ্বাসের সাথে ছোট করে 'Here's my passport' বলুন।"
+  },
+  {
+    "id": 2,
+    "partnerEn": "Thank you. What is the purpose of your visit?",
+    "partnerBn": "ধন্যবাদ। আপনার এখানে আসার উদ্দেশ্য কী?",
+    "goalBn": "বলুন আপনি বিজনেস ট্রিপে এসেছেন",
+    "replyEn": "I'm here for business.",
+    "replyBn": "বিজনেস ট্রিপে এসেছি।",
+    "phonetic": "/aɪm hɪər fɔːr ˈbɪznəs/",
+    "wrongOptions": [
+      { "en": "I'll live here forever.", "bn": "এখানে চিরকাল থাকব।" },
+      { "en": "I'm not sure why.", "bn": "আমি নিজেও জানি না।" }
+    ],
+    "tipBn": "ইমিগ্রেশনে উদ্দেশ্য স্পষ্ট করে 'I'm here for...' দিয়ে বলুন, বাড়তি কথা বলবেন না।"
+  },
+  {
+    "id": 3,
+    "partnerEn": "I see. How long will you be staying here?",
+    "partnerBn": "বুঝলাম। আপনি এখানে কত দিন থাকবেন?",
+    "goalBn": "জানান আপনি পাঁচ দিন থাকবেন",
+    "replyEn": "I'm staying five days.",
+    "replyBn": "পাঁচ দিন থাকব।",
+    "phonetic": "/aɪm ˈsteɪɪŋ faɪv deɪz/",
+    "wrongOptions": [
+      { "en": "I came five days ago.", "bn": "পাঁচ দিন আগে এসেছি।" },
+      { "en": "Maybe a few months.", "bn": "হয়তো কয়েক মাস থাকব।" }
+    ],
+    "tipBn": "কত দিন থাকবেন বলতে 'I'm staying [number] days' সবচেয়ে পরিষ্কার উত্তর।"
+  },
+  {
+    "id": 4,
+    "partnerEn": "And where will you be staying during your trip?",
+    "partnerBn": "আর এই ট্রিপে আপনি কোথায় থাকবেন?",
+    "goalBn": "বলুন আপনি গ্র্যান্ড সিটি হোটেলে থাকবেন",
+    "replyEn": "At Grand City Hotel.",
+    "replyBn": "গ্র্যান্ড সিটি হোটেলে।",
+    "phonetic": "/æt ɡrænd ˈsɪti hoʊˈtel/",
+    "wrongOptions": [
+      { "en": "I'll find one tomorrow.", "bn": "কাল একটা হোটেল খুঁজব।" },
+      { "en": "Flying back to Dhaka.", "bn": "আজ রাতেই ঢাকায় ফিরছি।" }
+    ],
+    "tipBn": "হোটেলের নাম বলার আগে সবসময় 'At...' ব্যবহার করবেন।"
+  },
+  {
+    "id": 5,
+    "partnerEn": "Do you have a return ticket booked already?",
+    "partnerBn": "আপনার কি রিটার্ন টিকিট আগে থেকেই কাটা আছে?",
+    "goalBn": "রিটার্ন টিকিট দেখিয়ে নিশ্চিত করুন",
+    "replyEn": "Here's my return ticket.",
+    "replyBn": "রিটার্ন টিকিট নিন।",
+    "phonetic": "/hɪərz maɪ rɪˈtɜːrn ˈtɪkɪt/",
+    "wrongOptions": [
+      { "en": "Only a one-way ticket.", "bn": "শুধু ওয়ান-ওয়ে টিকিট আছে।" },
+      { "en": "Book one for me.", "bn": "আমাকে একটা টিকিট দিন।" }
+    ],
+    "tipBn": "ইমিগ্রেশনে কাগজ হাতে রেডি রাখুন আর সাথে সাথে 'Here's my...' বলে দেখান।"
+  },
+  {
+    "id": 6,
+    "partnerEn": "Great. What do you do for a living?",
+    "partnerBn": "ভালো। আপনি পেশায় কী করেন?",
+    "goalBn": "বলুন আপনি একজন সফটওয়্যার ইঞ্জিনিয়ার",
+    "replyEn": "I'm a software engineer.",
+    "replyBn": "আমি সফটওয়্যার ইঞ্জিনিয়ার।",
+    "phonetic": "/aɪm ə ˈsɒftweər ˌendʒɪˈnɪər/",
+    "wrongOptions": [
+      { "en": "Looking for a job.", "bn": "এখানে চাকরি খুঁজছি।" },
+      { "en": "I live in Dhaka.", "bn": "আমি ঢাকায় থাকি।" }
+    ],
+    "tipBn": "নিজের পেশা বলতে ছোট ও স্পষ্ট করে 'I'm a...' বললে প্রফেশনাল শোনায়।"
+  },
+  {
+    "id": 7,
+    "partnerEn": "Are you traveling alone or with colleagues today?",
+    "partnerBn": "আপনি কি আজ একা ভ্রমণ করছেন নাকি সহকর্মীদের সাথে?",
+    "goalBn": "বলুন আজ আপনি একাই ভ্রমণ করছেন",
+    "replyEn": "I'm traveling alone today.",
+    "replyBn": "আজ একা এসেছি।",
+    "phonetic": "/aɪm ˈtrævəlɪŋ əˈloʊn təˈdeɪ/",
+    "wrongOptions": [
+      { "en": "With my whole office.", "bn": "পুরো অফিস সাথে আছে।" },
+      { "en": "My flight was delayed.", "bn": "আমার ফ্লাইট দেরি ছিল।" }
+    ],
+    "tipBn": "একা ভ্রমণ করলে সহজ করে 'I'm traveling alone today' বলুন।"
+  },
+  {
+    "id": 8,
+    "partnerEn": "Do you have anything to declare at customs?",
+    "partnerBn": "কাস্টমসে ডিক্লেয়ার করার মতো কিছু আছে কি?",
+    "goalBn": "জানান ডিক্লেয়ার করার কিছু নেই",
+    "replyEn": "Nothing to declare, sir.",
+    "replyBn": "কিছু ডিক্লেয়ার নেই।",
+    "phonetic": "/ˈnʌθɪŋ tuː dɪˈkleər sɜːr/",
+    "wrongOptions": [
+      { "en": "Five boxes of cash.", "bn": "পাঁচ বক্স নগদ টাকা।" },
+      { "en": "Not sure what's inside.", "bn": "ভেতরে কী আছে জানি না।" }
+    ],
+    "tipBn": "কাস্টমস প্রশ্নে 'Nothing to declare' হলো সবচেয়ে প্রচলিত ও সঠিক উত্তর।"
+  },
+  {
+    "id": 9,
+    "partnerEn": "Please place your fingers on the scanner and look ahead.",
+    "partnerBn": "দয়া করে স্ক্যানারে আঙুল রাখুন আর সামনের দিকে তাকান।",
+    "goalBn": "জিজ্ঞেস করুন ডান হাত দেবেন নাকি বাম হাত",
+    "replyEn": "Right or left hand?",
+    "replyBn": "ডান নাকি বাম?",
+    "phonetic": "/raɪt ɔːr left hænd/",
+    "wrongOptions": [
+      { "en": "No fingerprints for me.", "bn": "ফিঙ্গারপ্রিন্ট দেব না।" },
+      { "en": "Where's my baggage now?", "bn": "আমার ব্যাগেজ কোথায়?" }
+    ],
+    "tipBn": "কনফিউশন থাকলে ভয় না পেয়ে ছোট করে 'Right or left hand?' জিজ্ঞেস করুন।"
+  },
+  {
+    "id": 10,
+    "partnerEn": "Right hand first. All done—welcome, and enjoy your trip!",
+    "partnerBn": "আগে ডান হাত। সব শেষ—স্বাগতম, আপনার ভ্রমণ শুভ হোক!",
+    "goalBn": "অফিসারকে ধন্যবাদ দিয়ে দিনটা ভালো যাওয়ার শুভেচ্ছা জানান",
+    "replyEn": "Have a great day!",
+    "replyBn": "দিনটা ভালো কাটুক!",
+    "phonetic": "/hæv ə ɡreɪt deɪ/",
+    "wrongOptions": [
+      { "en": "Why stamp my passport?", "bn": "পাসপোর্টে সিল দিলেন কেন?" },
+      { "en": "See you at gate.", "bn": "গেটে আবার দেখা হবে।" }
+    ],
+    "tipBn": "পাসপোর্ট ফেরত পেয়ে হাসিমুখে 'Have a great day!' বললে ভালো ইমপ্রেশন হয়।"
+  }
+]

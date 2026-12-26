@@ -1,0 +1,142 @@
+[
+  {
+    "id": 1,
+    "partnerEn": "Good morning! Could you tell me your full name, please?",
+    "partnerBn": "সুপ্রভাত! দয়া করে আপনার পুরো নামটা বলবেন কি?",
+    "goalBn": "ভদ্রভাবে বলুন আপনাকে তানভীর বলে ডাকতে পারেন",
+    "replyEn": "Call me Tanvir.",
+    "replyBn": "তানভীর ডাকতে পারেন।",
+    "phonetic": "/kɔːl miː tænˈvɪər/",
+    "wrongOptions": [
+      { "en": "Read it on my passport.", "bn": "আমার পাসপোর্টে দেখে নিন।" },
+      { "en": "Why need my name?", "bn": "আমার নামের কী দরকার?" }
+    ],
+    "tipBn": "আইইএলটিএস-এ 'Call me...' দিয়ে শুরু করলে একদম সাবলীল ও আত্মবিশ্বাসী শোনায়।"
+  },
+  {
+    "id": 2,
+    "partnerEn": "Nice to meet you, Tanvir. Where is your hometown?",
+    "partnerBn": "আপনার সাথে পরিচিত হয়ে ভালো লাগল, তানভীর। আপনার হোমটাউন কোথায়?",
+    "goalBn": "স্বাভাবিকভাবে বলুন আপনি ঢাকা, বাংলাদেশ থেকে এসেছেন",
+    "replyEn": "I'm from Dhaka, Bangladesh.",
+    "replyBn": "ঢাকা, বাংলাদেশ থেকে।",
+    "phonetic": "/aɪm frɒm ˈdɑːkɑː ˌbæŋɡləˈdeʃ/",
+    "wrongOptions": [
+      { "en": "Just some random city.", "bn": "জাস্ট একটা সাধারণ শহর।" },
+      { "en": "I forgot where I live.", "bn": "কোথায় থাকি ভুলে গেছি।" }
+    ],
+    "tipBn": "শহর ও দেশের নাম একসাথে 'I'm from Dhaka, Bangladesh' বললে পরিষ্কার ও আত্মবিশ্বাসী শোনায়।"
+  },
+  {
+    "id": 3,
+    "partnerEn": "Sounds vibrant! What do you enjoy most about living there?",
+    "partnerBn": "বেশ প্রাণবন্ত মনে হচ্ছে! ওখানে থাকার কোন দিকটা আপনার সবচেয়ে ভালো লাগে?",
+    "goalBn": "বলুন সেখানকার স্ট্রিট ফুড আপনার খুব প্রিয়",
+    "replyEn": "Love the street food.",
+    "replyBn": "স্ট্রিট ফুড প্রিয়।",
+    "phonetic": "/lʌv ðə striːt fuːd/",
+    "wrongOptions": [
+      { "en": "I hate living there.", "bn": "ওখানে থাকতে ভালো লাগে না।" },
+      { "en": "It snows all year.", "bn": "সারা বছর তুষারপাত হয়।" }
+    ],
+    "tipBn": "পছন্দের জিনিস বলতে 'Love the street food' খুব ন্যাচারাল আর প্রাণবন্ত শোনায়।"
+  },
+  {
+    "id": 4,
+    "partnerEn": "That's wonderful. Now, do you currently work or study?",
+    "partnerBn": "খুব সুন্দর। এবার বলুন, আপনি কি বর্তমানে চাকরি করেন নাকি পড়াশোনা?",
+    "goalBn": "বলুন আপনি কম্পিউটার সায়েন্স পড়েন",
+    "replyEn": "I study computer science.",
+    "replyBn": "কম্পিউটার সায়েন্স পড়ি।",
+    "phonetic": "/aɪ ˈstʌdi kəmˈpjuːtər ˈsaɪəns/",
+    "wrongOptions": [
+      { "en": "I'm retired by the beach.", "bn": "অবসর নিয়ে সমুদ্রের পাড়ে থাকি।" },
+      { "en": "I do nothing all day.", "bn": "সারাদিন কিছুই করি না।" }
+    ],
+    "tipBn": "নিজের বিষয় স্পষ্ট করে 'I study computer science' বলুন—সংক্ষিপ্ত ও নিখুঁত।"
+  },
+  {
+    "id": 5,
+    "partnerEn": "Interesting! Why did you choose computer science as your major?",
+    "partnerBn": "দারুণ! আপনি মেজর হিসেবে কম্পিউটার সায়েন্স কেন বেছে নিলেন?",
+    "goalBn": "বলুন বাস্তব সমস্যার সমাধান করতে আপনার ভালো লাগে",
+    "replyEn": "I enjoy solving problems.",
+    "replyBn": "সমস্যা সমাধান প্রিয়।",
+    "phonetic": "/aɪ ɪnˈdʒɔɪ ˈsɒlvɪŋ ˈprɒbləmz/",
+    "wrongOptions": [
+      { "en": "My neighbor forced me.", "bn": "প্রতিবেশী আমাকে বাধ্য করেছে।" },
+      { "en": "I dislike using computers.", "bn": "কম্পিউটার আমার ভালো লাগে না।" }
+    ],
+    "tipBn": "'I like' বারবার না বলে 'I enjoy + verb-ing' ব্যবহার করলে ফ্লুয়েন্সি দারুণ শোনায়।"
+  },
+  {
+    "id": 6,
+    "partnerEn": "Great answer. What do you like doing in your free time?",
+    "partnerBn": "চমৎকার উত্তর। অবসর সময়ে আপনি কী করতে পছন্দ করেন?",
+    "goalBn": "জানান ফটোগ্রাফির প্রতি আপনার বেশ আগ্রহ আছে",
+    "replyEn": "I'm really into photography.",
+    "replyBn": "ফটোগ্রাফির শখ আছে।",
+    "phonetic": "/aɪm ˈrɪəli ˈɪntuː fəˈtɒɡrəfi/",
+    "wrongOptions": [
+      { "en": "No free time ever.", "bn": "আমার কোনো অবসর নেই।" },
+      { "en": "History is my major.", "bn": "ইতিহাস আমার প্রিয় বিষয়।" }
+    ],
+    "tipBn": "শখ বোঝাতে 'I'm really into [hobby]' হলো খুব ন্যাচারাল নেটিভ-স্টাইল এক্সপ্রেশন।"
+  },
+  {
+    "id": 7,
+    "partnerEn": "Nice! How do you usually spend your weekends?",
+    "partnerBn": "বেশ! আপনি সাধারণত সাপ্তাহিক ছুটির দিনগুলো কীভাবে কাটান?",
+    "goalBn": "বলুন কাছের বন্ধুদের সাথে সময় কাটিয়ে রিল্যাক্স করেন",
+    "replyEn": "Unwind with close friends.",
+    "replyBn": "বন্ধুদের সাথে আড্ডা।",
+    "phonetic": "/ʌnˈwaɪnd wɪð kloʊs frendz/",
+    "wrongOptions": [
+      { "en": "Take ten exams weekly.", "bn": "প্রতি সপ্তাহে দশটা পরীক্ষা দিই।" },
+      { "en": "What is a weekend?", "bn": "উইকেন্ড কী জিনিস জানি না।" }
+    ],
+    "tipBn": "'Relax'-এর বদলে 'unwind' বললে স্পিকিং স্কোর সহজেই বাড়ে।"
+  },
+  {
+    "id": 8,
+    "partnerEn": "Sounds relaxing! Do you do anything to stay active and healthy?",
+    "partnerBn": "বেশ আরামদায়ক! সুস্থ ও ফিট থাকতে আপনি কি কিছু করেন?",
+    "goalBn": "বলুন আপনি একদিন পরপর সকালে জগিং করেন",
+    "replyEn": "Jog every other day.",
+    "replyBn": "একদিন পরপর জগিং।",
+    "phonetic": "/dʒɒɡ ˈevri ˈʌðər deɪ/",
+    "wrongOptions": [
+      { "en": "Eat fast food daily.", "bn": "রোজ ফাস্ট ফুড খাই।" },
+      { "en": "Sleep eighteen hours daily.", "bn": "প্রতিদিন আঠারো ঘণ্টা ঘুমাই।" }
+    ],
+    "tipBn": "'একদিন পরপর' বোঝাতে ইংরেজিতে 'every other day' দারুণ প্রাকৃতিক।"
+  },
+  {
+    "id": 9,
+    "partnerEn": "Good habit! Lastly, what are your main goals for the future?",
+    "partnerBn": "ভালো অভ্যাস! সবশেষে, ভবিষ্যতের জন্য আপনার মূল লক্ষ্য কী?",
+    "goalBn": "বলুন নিজের একটা টেক স্টার্টআপ শুরু করতে চান",
+    "replyEn": "Launch a tech startup.",
+    "replyBn": "টেক স্টার্টআপ গড়া।",
+    "phonetic": "/lɔːntʃ ə tek ˈstɑːrtʌp/",
+    "wrongOptions": [
+      { "en": "Zero plans for future.", "bn": "ভবিষ্যৎ নিয়ে কোনো প্ল্যান নেই।" },
+      { "en": "Stay in school forever.", "bn": "সারাজীবন স্কুলেই থাকব।" }
+    ],
+    "tipBn": "ভবিষ্যৎ লক্ষ্য বলতে 'Launch a tech startup' খুব আত্মবিশ্বাসী ও স্পষ্ট শোনায়।"
+  },
+  {
+    "id": 10,
+    "partnerEn": "Best of luck with that! That's the end of our speaking test.",
+    "partnerBn": "সেজন্য শুভকামনা! আমাদের স্পিকিং টেস্ট এখানেই শেষ হলো।",
+    "goalBn": "ভদ্রভাবে বলুন আজ কথা বলে খুব ভালো লেগেছে",
+    "replyEn": "Lovely speaking with you.",
+    "replyBn": "ধন্যবাদ, ভালো লাগল।",
+    "phonetic": "/ˈlʌvli ˈspiːkɪŋ wɪð juː/",
+    "wrongOptions": [
+      { "en": "Tell me my score.", "bn": "আমার ব্যান্ড স্কোর বলুন।" },
+      { "en": "Finally over, so bored.", "bn": "যাক শেষ, খুব বোর হয়েছি।" }
+    ],
+    "tipBn": "টেস্ট শেষে হাসিমুখে 'Lovely speaking with you' বললে চমৎকার সমাপ্তি হয়।"
+  }
+]

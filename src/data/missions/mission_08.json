@@ -1,0 +1,202 @@
+[
+  {
+    "id": 1,
+    "partnerEn": "Good morning! We just started the lecture. Come on in.",
+    "partnerBn": "শুভ সকাল! আমরা মাত্রই লেকচার শুরু করেছি। ভেতরে এসো।",
+    "goalBn": "ভেতরে আসার অনুমতি চাইবেন — কী বলবেন?",
+    "replyEn": "May I come in?",
+    "replyBn": "ভেতরে আসতে পারি?",
+    "phonetic": "/meɪ aɪ kʌm ɪn/",
+    "wrongOptions": [
+      {
+        "en": "Cancel today's class.",
+        "bn": "ক্লাস বাদ দিন।"
+      },
+      {
+        "en": "I already graduated.",
+        "bn": "গ্র্যাজুয়েশন শেষ হয়েছে।"
+      }
+    ],
+    "tipBn": "ক্লাসে দেরি হলে ঢোকার আগে 'May I come in?' বলা ভদ্রতা।"
+  },
+  {
+    "id": 2,
+    "partnerEn": "Sure, take a seat. Does anyone have questions so far?",
+    "partnerBn": "ঠিক আছে, বসো। এ পর্যন্ত কারও কোনো প্রশ্ন আছে?",
+    "goalBn": "পয়েন্টটা আরেকবার বুঝিয়ে দিতে বলবেন — কী বলবেন?",
+    "replyEn": "Explain that again?",
+    "replyBn": "আরেকবার বুঝিয়ে দেবেন?",
+    "phonetic": "/ɪkˈspleɪn ðæt əˈɡɛn/",
+    "wrongOptions": [
+      {
+        "en": "Nice handwriting today.",
+        "bn": "হাতের লেখা সুন্দর।"
+      },
+      {
+        "en": "What's for lunch?",
+        "bn": "লাঞ্চে কী আছে?"
+      }
+    ],
+    "tipBn": "ক্লাসে বুঝতে না পারলে লজ্জা না করে 'Explain that again?' বলুন।"
+  },
+  {
+    "id": 3,
+    "partnerEn": "Of course! Basically, demand drops when prices rise sharply.",
+    "partnerBn": "অবশ্যই! মূলত দাম হঠাৎ বেড়ে গেলে চাহিদা কমে যায়।",
+    "goalBn": "ভালোভাবে বুঝতে একটা উদাহরণ চাইবেন — কী বলবেন?",
+    "replyEn": "Any example, sir?",
+    "replyBn": "একটা উদাহরণ দেবেন?",
+    "phonetic": "/ˈɛni ɪɡˈzɑːmpəl sɜːr/",
+    "wrongOptions": [
+      {
+        "en": "Close the library.",
+        "bn": "লাইব্রেরি বন্ধ করুন।"
+      },
+      {
+        "en": "Need a pen.",
+        "bn": "একটা কলম লাগবে।"
+      }
+    ],
+    "tipBn": "জটিল টপিক সহজে বুঝতে চাইলে 'Any example, sir?' খুব কাজের প্রশ্ন।"
+  },
+  {
+    "id": 4,
+    "partnerEn": "Think of movie tickets doubling overnight. Clearer now?",
+    "partnerBn": "ধরো রাতারাতি সিনেমার টিকিটের দাম দ্বিগুণ হয়ে গেল। এখন পরিষ্কার?",
+    "goalBn": "এটা পরীক্ষায় আসবে কি না জানতে চাইবেন — কী বলবেন?",
+    "replyEn": "On the exam?",
+    "replyBn": "এটা পরীক্ষায় আসবে?",
+    "phonetic": "/ɒn ði ɪɡˈzæm/",
+    "wrongOptions": [
+      {
+        "en": "Never watch movies.",
+        "bn": "সিনেমা দেখি না।"
+      },
+      {
+        "en": "Where's bike parking?",
+        "bn": "সাইকেল কোথায় রাখবো?"
+      }
+    ],
+    "tipBn": "পরীক্ষার সিলেবাস জানতে 'On the exam?' সরাসরি আর স্বাভাবিক প্রশ্ন।"
+  },
+  {
+    "id": 5,
+    "partnerEn": "Yes, chapter three will be on the midterm. Other questions?",
+    "partnerBn": "হ্যাঁ, চ্যাপ্টার থ্রি মিডটার্মে থাকবে। আর কোনো প্রশ্ন?",
+    "goalBn": "অ্যাসাইনমেন্ট জমা দেওয়ার শেষ তারিখ কবে জানতে চাইবেন — কী বলবেন?",
+    "replyEn": "When's it due?",
+    "replyBn": "জমার শেষ কবে?",
+    "phonetic": "/wɛnz ɪt djuː/",
+    "wrongOptions": [
+      {
+        "en": "Nice textbook, sir.",
+        "bn": "বইটা খুব সুন্দর।"
+      },
+      {
+        "en": "Fast internet yesterday.",
+        "bn": "নেট ফাস্ট ছিল।"
+      }
+    ],
+    "tipBn": "ডেডলাইন জানতে 'last date' এর চেয়ে 'When's it due?' বলা বেশি প্রফেশনাল।"
+  },
+  {
+    "id": 6,
+    "partnerEn": "It's due next Monday by five PM. Work carefully.",
+    "partnerBn": "আগামী সোমবার বিকেল পাঁচটার মধ্যে জমা দিতে হবে। মন দিয়ে করো।",
+    "goalBn": "এটা একা করতে হবে নাকি গ্রুপে, জানতে চাইবেন — কী বলবেন?",
+    "replyEn": "Solo or group?",
+    "replyBn": "একা নাকি গ্রুপে?",
+    "phonetic": "/ˈsoʊloʊ ɔːr ɡruːp/",
+    "wrongOptions": [
+      {
+        "en": "Submit next semester?",
+        "bn": "পরের সেমিস্টারে দেবো?"
+      },
+      {
+        "en": "Loud classroom fan.",
+        "bn": "ফ্যানটা শব্দ করছে।"
+      }
+    ],
+    "tipBn": "ক্লাস প্রজেক্টে 'Solo or group?' বললে স্যার সাথে সাথে নিয়মটা ক্লিয়ার করেন।"
+  },
+  {
+    "id": 7,
+    "partnerEn": "You can work in pairs! Anything else before we finish?",
+    "partnerBn": "তোমরা দুজন করে জুটি বেঁধে করতে পারো! শেষ করার আগে আর কিছু?",
+    "goalBn": "লেকচারের স্লাইডগুলো শেয়ার করবেন কি না জানতে চাইবেন — কী বলবেন?",
+    "replyEn": "Share the slides?",
+    "replyBn": "স্লাইডগুলো শেয়ার করবেন?",
+    "phonetic": "/ʃɛr ðə slaɪdz/",
+    "wrongOptions": [
+      {
+        "en": "Borrow car keys?",
+        "bn": "গাড়ির চাবি নেবো?"
+      },
+      {
+        "en": "Forgot ID card.",
+        "bn": "আইডি ভুলে এসেছি।"
+      }
+    ],
+    "tipBn": "ক্লাসের নোটস বা প্রেজেন্টেশন চাইতে 'Share the slides?' একদম স্মার্ট কথা।"
+  },
+  {
+    "id": 8,
+    "partnerEn": "I'll upload them tonight. Want to discuss your topic?",
+    "partnerBn": "আজ রাতেই আপলোড করে দেবো। তোমার টপিক নিয়ে কথা বলবে?",
+    "goalBn": "ক্লাসের পর স্যারের সাথে একটু কথা বলতে চাইবেন — কী বলবেন?",
+    "replyEn": "Talk after class?",
+    "replyBn": "ক্লাসের পর বলবো?",
+    "phonetic": "/tɔːk ˈæftər klæs/",
+    "wrongOptions": [
+      {
+        "en": "Call my parents.",
+        "bn": "মা-বাবাকে কল দিন।"
+      },
+      {
+        "en": "Dropping out today.",
+        "bn": "কলেজ ছেড়ে দিচ্ছি।"
+      }
+    ],
+    "tipBn": "শিক্ষকের সাথে আলাদা কথা বলতে চাইলে 'Talk after class?' বলুন।"
+  },
+  {
+    "id": 9,
+    "partnerEn": "Sure, what's going on? Everything alright with your project?",
+    "partnerBn": "অবশ্যই, কী হয়েছে? তোমার প্রজেক্টের সবকিছু ঠিক আছে?",
+    "goalBn": "অসুস্থ ছিলেন বলে একদিন বাড়তি সময় চাইবেন — কী বলবেন?",
+    "replyEn": "One extra day?",
+    "replyBn": "একদিন বাড়তি সময়?",
+    "phonetic": "/wʌn ˈɛkstrə deɪ/",
+    "wrongOptions": [
+      {
+        "en": "Skipped studying today.",
+        "bn": "পড়াশোনা করিনি আজ।"
+      },
+      {
+        "en": "Results came out.",
+        "bn": "রেজাল্ট বের হয়েছে।"
+      }
+    ],
+    "tipBn": "ডেডলাইন বাড়ানোর অনুরোধে 'One extra day?' খুব বিনয়ী শোনায়।"
+  },
+  {
+    "id": 10,
+    "partnerEn": "No problem, submit it by Tuesday. Take care of yourself.",
+    "partnerBn": "সমস্যা নেই, মঙ্গলবারের মধ্যে জমা দিও। নিজের যত্ন নিও।",
+    "goalBn": "স্যারকে আন্তরিকভাবে ধন্যবাদ জানাবেন — কী বলবেন?",
+    "replyEn": "Really appreciate it!",
+    "replyBn": "ধন্যবাদ, সত্যিই কৃতজ্ঞ!",
+    "phonetic": "/ˈrɪli əˈpriːʃieɪt ɪt/",
+    "wrongOptions": [
+      {
+        "en": "Missed school bus.",
+        "bn": "বাস মিস করেছি।"
+      },
+      {
+        "en": "When's summer break?",
+        "bn": "গরমের ছুটি কবে?"
+      }
+    ],
+    "tipBn": "কারও বড় সাহায্যের পর 'Really appreciate it!' বললে কৃতজ্ঞতা দারুণভাবে প্রকাশ পায়।"
+  }
+]

@@ -1,0 +1,142 @@
+[
+  {
+    "id": 1,
+    "partnerEn": "Phew, what a packed seminar! Enjoying the event so far?",
+    "partnerBn": "উফ, দারুণ জমজমাট সেমিনার! এখন পর্যন্ত ইভেন্টটা কেমন লাগছে?",
+    "goalBn": "কিনোট সেশনটার প্রশংসা করে আলাপ শুরু করুন",
+    "replyEn": "Keynote was really insightful.",
+    "replyBn": "কিনোটটা দারুণ তথ্যবহুল।",
+    "phonetic": "/ˈkiːnoʊt wɒz ˈrɪəli ˈɪnsaɪtfəl/",
+    "wrongOptions": [
+      { "en": "Slept through the speech.", "bn": "বক্তৃতার সময় ঘুমিয়ে ছিলাম।" },
+      { "en": "Only here for snacks.", "bn": "শুধু ফ্রি নাস্তা খেতে এসেছি।" }
+    ],
+    "tipBn": "সেমিনারে আলাপ জমাতে 'really insightful' বললে আপনি মনোযোগী শ্রোতা বলে মনে হয়।"
+  },
+  {
+    "id": 2,
+    "partnerEn": "Totally agree! By the way, I'm Sarah. What do you do?",
+    "partnerBn": "একদম ঠিক! বাই দ্য ওয়ে, আমি সারাহ। আপনি কী করেন?",
+    "goalBn": "নিজের নাম নাবিল বলে জানান আপনি মোবাইল ডেভেলপার",
+    "replyEn": "I'm Nabil, mobile developer.",
+    "replyBn": "নাবিল, মোবাইল ডেভেলপার।",
+    "phonetic": "/aɪm næˈbiːl ˈmoʊbaɪl dɪˈveləpər/",
+    "wrongOptions": [
+      { "en": "Won't share my work.", "bn": "নিজের কাজ নিয়ে বলি না।" },
+      { "en": "I forgot my job.", "bn": "আমার কাজ কী ভুলে গেছি।" }
+    ],
+    "tipBn": "নেটওয়ার্কিংয়ে নিজের নাম আর পেশা এক বাক্যে ছোট করে বলাই সবচেয়ে স্মার্ট।"
+  },
+  {
+    "id": 3,
+    "partnerEn": "Cool! I lead a product team at a fintech startup.",
+    "partnerBn": "কুল! আমি একটা ফিনটেক স্টার্টআপে প্রোডাক্ট টিম লিড করি।",
+    "goalBn": "ওনারা এখন কী বানাচ্ছেন জানতে চান",
+    "replyEn": "What are you building?",
+    "replyBn": "এখন কী বানাচ্ছেন?",
+    "phonetic": "/wɒt ɑːr juː ˈbɪldɪŋ/",
+    "wrongOptions": [
+      { "en": "What's your monthly salary?", "bn": "আপনার মাসিক বেতন কত?" },
+      { "en": "Fintech sounds super boring.", "bn": "ফিনটেক আমার খুব বোরিং লাগে।" }
+    ],
+    "tipBn": "নেটওয়ার্কিংয়ে মানুষ নিজের কাজ নিয়ে বলতে ভালোবাসে—তাই আগ্রহ নিয়ে প্রশ্ন করুন।"
+  },
+  {
+    "id": 4,
+    "partnerEn": "We're launching a fast cross-border payment app for freelancers.",
+    "partnerBn": "আমরা ফ্রিল্যান্সারদের জন্য দ্রুত আন্তর্জাতিক পেমেন্টের একটা অ্যাপ আনছি।",
+    "goalBn": "আগ্রহ দেখিয়ে আরও বিস্তারিত জানতে চান",
+    "replyEn": "Awesome! Tell me more.",
+    "replyBn": "দারুণ! আরেকটু বলুন।",
+    "phonetic": "/ˈɔːsəm tel miː mɔːr/",
+    "wrongOptions": [
+      { "en": "Nobody needs that app.", "bn": "ওই অ্যাপের কোনো দরকার নেই।" },
+      { "en": "Checking my phone now.", "bn": "এখন আমার ফোন চেক করব।" }
+    ],
+    "tipBn": "'Tell me more' হলো কথোপকথন চালিয়ে যাওয়ার সবচেয়ে সহজ আর কার্যকর চাবি।"
+  },
+  {
+    "id": 5,
+    "partnerEn": "Our biggest challenge right now is keeping mobile onboarding super simple.",
+    "partnerBn": "আমাদের এখন সবচেয়ে বড় চ্যালেঞ্জ হলো মোবাইল অনবোর্ডিংটা খুব সহজ রাখা।",
+    "goalBn": "বলুন আপনারাও ঠিক একই চ্যালেঞ্জের মুখোমুখি হন",
+    "replyEn": "Same challenge for us.",
+    "replyBn": "আমাদেরও একই চ্যালেঞ্জ।",
+    "phonetic": "/seɪm ˈtʃælɪndʒ fɔːr ʌs/",
+    "wrongOptions": [
+      { "en": "That's a very easy issue.", "bn": "ওটা খুব সহজ একটা সমস্যা।" },
+      { "en": "No idea what onboarding is.", "bn": "অনবোর্ডিং কী আমি জানি না।" }
+    ],
+    "tipBn": "অন্যের কথার সাথে মিল খুঁজে 'Same challenge for us' বললে সম্পর্ক দ্রুত জমে।"
+  },
+  {
+    "id": 6,
+    "partnerEn": "Really? I'd love to hear how your team solved it!",
+    "partnerBn": "তাই নাকি? তোমাদের টিম এটা কীভাবে সমাধান করেছে শুনতে খুব ভালো লাগবে!",
+    "goalBn": "লিংকডইনে কানেক্ট হওয়ার প্রস্তাব দিন",
+    "replyEn": "Let's connect on LinkedIn!",
+    "replyBn": "লিংকডইনে কানেক্ট হই!",
+    "phonetic": "/lets kəˈnekt ɒn ˈlɪŋktɪn/",
+    "wrongOptions": [
+      { "en": "Our solution is secret.", "bn": "আমাদের সমাধানটা একদম গোপন।" },
+      { "en": "Give your home address.", "bn": "আপনার বাসার ঠিকানা দিন।" }
+    ],
+    "tipBn": "প্রফেশনাল ইভেন্টে ফোন নম্বর নয়, 'Let's connect on LinkedIn!' বলা সবচেয়ে মার্জিত।"
+  },
+  {
+    "id": 7,
+    "partnerEn": "Sure thing! Should I search your name or scan your code?",
+    "partnerBn": "নিশ্চয়ই! আপনার নাম সার্চ করব নাকি কিউআর কোড স্ক্যান করব?",
+    "goalBn": "আপনার ফোনের কিউআর কোড দেখান",
+    "replyEn": "Here's my QR code.",
+    "replyBn": "আমার কিউআর কোড।",
+    "phonetic": "/hɪərz maɪ kjuː-ɑːr koʊd/",
+    "wrongOptions": [
+      { "en": "Don't use LinkedIn anymore.", "bn": "আমি আর লিংকডইন চালাই না।" },
+      { "en": "Write my bio down.", "bn": "কাগজে আমার বায়ো লিখে নিন।" }
+    ],
+    "tipBn": "ইভেন্টে যাওয়ার আগে লিংকডইন কিউআর কোড রেডি রাখুন আর 'Here's my QR code' বলুন।"
+  },
+  {
+    "id": 8,
+    "partnerEn": "Got it, sent you a connection request! Let's definitely stay in touch.",
+    "partnerBn": "পেয়েছি, কানেকশন রিকোয়েস্ট পাঠিয়েছি! অবশ্যই যোগাযোগ রাখব।",
+    "goalBn": "পরের সপ্তাহে কফি খাওয়ার প্রস্তাব দিন",
+    "replyEn": "Grab coffee next week?",
+    "replyBn": "পরের সপ্তাহে কফি?",
+    "phonetic": "/ɡræb ˈkɒfi nekst wiːk/",
+    "wrongOptions": [
+      { "en": "Let's never talk again.", "bn": "আর কখনো কথা না বলি।" },
+      { "en": "Hire me right now.", "bn": "এখনই আমাকে চাকরি দিন।" }
+    ],
+    "tipBn": "চাকরি না চেয়ে হালকাভাবে 'Grab coffee next week?' বললে প্রফেশনাল সম্পর্ক গড়ে ওঠে।"
+  },
+  {
+    "id": 9,
+    "partnerEn": "Sounds great! Just drop me a message whenever you're free.",
+    "partnerBn": "দারুণ! আপনি ফ্রি হলেই আমাকে একটা মেসেজ দিয়ে দেবেন।",
+    "goalBn": "বলুন আগামীকাল সকালেই মেসেজ দেবেন",
+    "replyEn": "I'll message you tomorrow.",
+    "replyBn": "কাল মেসেজ দেব।",
+    "phonetic": "/aɪl ˈmesɪdʒ juː təˈmɒroʊ/",
+    "wrongOptions": [
+      { "en": "Text after six months.", "bn": "ছয় মাস পর মেসেজ দেব।" },
+      { "en": "Remind me ten times.", "bn": "দশবার মনে করিয়ে দেবেন।" }
+    ],
+    "tipBn": "নেটওয়ার্কিংয়ের ২৪ ঘণ্টার মধ্যে ফলো-আপ করার কথা বললে দারুণ পেশাদারিত্ব বোঝা যায়।"
+  },
+  {
+    "id": 10,
+    "partnerEn": "Awesome! Looks like the next panel is starting soon.",
+    "partnerBn": "দারুণ! মনে হচ্ছে পরের প্যানেলটা একটু পরেই শুরু হবে।",
+    "goalBn": "পরিচিত হয়ে ভালো লেগেছে বলে বিদায় নিন",
+    "replyEn": "Great meeting you today!",
+    "replyBn": "পরিচয়ে ভালো লাগল!",
+    "phonetic": "/ɡreɪt ˈmiːtɪŋ juː təˈdeɪ/",
+    "wrongOptions": [
+      { "en": "Walking away without bye.", "bn": "বিদায় না বলেই যাচ্ছি।" },
+      { "en": "Hope it's super short.", "bn": "আশা করি সেশনটা ছোট হবে।" }
+    ],
+    "tipBn": "প্রথমবার দেখা হওয়ার পর বিদায় নেওয়ার সেরা লাইন হলো 'Great meeting you today!'।"
+  }
+]

@@ -1,0 +1,142 @@
+[
+  {
+    "id": 1,
+    "partnerEn": "Good afternoon! Welcome to Grand Horizon Hotel. Checking in today?",
+    "partnerBn": "শুভ অপরাহ্ণ! গ্র্যান্ড হরাইজন হোটেলে স্বাগতম। আজ কি চেক-ইন করছেন?",
+    "goalBn": "জানান আপনার একটি রুম বুক করা আছে",
+    "replyEn": "I have a booking.",
+    "replyBn": "আমার বুকিং আছে।",
+    "phonetic": "/aɪ hæv ə ˈbʊkɪŋ/",
+    "wrongOptions": [
+      { "en": "I'm checking out now.", "bn": "আমি এখনই চেক-আউট করছি।" },
+      { "en": "I need a job.", "bn": "আমার একটা চাকরি দরকার।" }
+    ],
+    "tipBn": "হোটেলে ঢুকেই 'I have a booking' বললে একদম প্রফেশনাল শোনায়।"
+  },
+  {
+    "id": 2,
+    "partnerEn": "Welcome, Mr. Hasan! Could I see your passport and booking confirmation?",
+    "partnerBn": "স্বাগতম, মিস্টার হাসান! আপনার পাসপোর্ট আর বুকিং কনফার্মেশনটা কি দেখতে পারি?",
+    "goalBn": "আপনার পাসপোর্ট এগিয়ে দিন",
+    "replyEn": "Here's my passport.",
+    "replyBn": "এই নিন পাসপোর্ট।",
+    "phonetic": "/hɪərz maɪ ˈpæspɔːrt/",
+    "wrongOptions": [
+      { "en": "I didn't book anything.", "bn": "আমি কিছু বুক করিনি।" },
+      { "en": "Show me your passport.", "bn": "আগে আপনার পাসপোর্ট দেখান।" }
+    ],
+    "tipBn": "রিসেপশনে কাগজপত্র দেখানোর সময় 'Here's my...' বলুন।"
+  },
+  {
+    "id": 3,
+    "partnerEn": "Got it, two nights in a deluxe room. Any room preferences?",
+    "partnerBn": "পেয়েছি, ডিলাক্স রুমে দুই রাত। রুম নিয়ে কোনো পছন্দ আছে কি?",
+    "goalBn": "ওপরের তলায় নিরিবিলি একটা রুম চান",
+    "replyEn": "Any quiet room upstairs?",
+    "replyBn": "ওপরে নিরিবিলি রুম?",
+    "phonetic": "/ˈeni ˈkwaɪət ruːm ʌpˈsteərz/",
+    "wrongOptions": [
+      { "en": "Give me a noisy room.", "bn": "রাস্তার পাশের রুম দিন।" },
+      { "en": "Cancel my second night.", "bn": "দ্বিতীয় রাতটা ক্যানসেল করুন।" }
+    ],
+    "tipBn": "সংক্ষেপে পছন্দ জানাতে 'Any quiet room upstairs?' খুব স্মার্ট শোনায়।"
+  },
+  {
+    "id": 4,
+    "partnerEn": "We have a quiet room on floor eight. Non-smoking, right?",
+    "partnerBn": "আট তলায় নিরিবিলি রুম আছে। নন-স্মোকিং রুম তো, তাই না?",
+    "goalBn": "নিশ্চিত করুন যে আপনি নন-স্মোকিং আর কিং বেড চান",
+    "replyEn": "Non-smoking with king bed.",
+    "replyBn": "নন-স্মোকিং, কিং বেড।",
+    "phonetic": "/nɒn-ˈsmoʊkɪŋ wɪð kɪŋ bed/",
+    "wrongOptions": [
+      { "en": "I need three beds.", "bn": "আমার তিনটি বেড লাগবে।" },
+      { "en": "I don't care where.", "bn": "আমার কোনো পছন্দ নেই।" }
+    ],
+    "tipBn": "হোটেলে বড় ডাবল বেডকে সাধারণত 'king bed' বা 'queen bed' বলা হয়।"
+  },
+  {
+    "id": 5,
+    "partnerEn": "All set! Here's your key card for room 804.",
+    "partnerBn": "সব রেডি! এই নিন ৮০৪ নম্বর রুমের কী কার্ড।",
+    "goalBn": "হোটেলের ওয়াই-ফাই পাসওয়ার্ড জিজ্ঞেস করুন",
+    "replyEn": "What's the Wi-Fi password?",
+    "replyBn": "ওয়াই-ফাই পাসওয়ার্ড কী?",
+    "phonetic": "/wɒts ðə ˈwaɪfaɪ ˈpæswɜːrd/",
+    "wrongOptions": [
+      { "en": "Where's a new router?", "bn": "নতুন রাউটার কোথায় পাব?" },
+      { "en": "My key isn't working.", "bn": "আমার চাবি কাজ করছে না।" }
+    ],
+    "tipBn": "সরাসরি 'What's the Wi-Fi password?' বলুন—ছোট, স্পষ্ট আর সবার কাছে পরিচিত।"
+  },
+  {
+    "id": 6,
+    "partnerEn": "It's printed inside your key folder. Breakfast is included too.",
+    "partnerBn": "কী ফোল্ডারের ভেতরে লেখা আছে। ব্রেকফাস্টও এর সাথে ইনক্লুডেড।",
+    "goalBn": "সকালের নাস্তা কয়টায় দেওয়া হয় জানুন",
+    "replyEn": "What time is breakfast?",
+    "replyBn": "সকালের নাস্তা কয়টায়?",
+    "phonetic": "/wɒt taɪm ɪz ˈbrekfəst/",
+    "wrongOptions": [
+      { "en": "Is dinner at midnight?", "bn": "ডিনার কি মধ্যরাতে হয়?" },
+      { "en": "How much is breakfast?", "bn": "নাস্তার দাম কত?" }
+    ],
+    "tipBn": "হোটেলে নাস্তার সময় জানতে 'What time is breakfast?' সবচেয়ে সহজ ও স্বাভাবিক।"
+  },
+  {
+    "id": 7,
+    "partnerEn": "From seven to ten in the lobby restaurant.",
+    "partnerBn": "সকাল সাতটা থেকে দশটা পর্যন্ত লবির রেস্টুরেন্টে।",
+    "goalBn": "লিফটটা কোন দিকে জানতে চান",
+    "replyEn": "Where's the elevator?",
+    "replyBn": "লিফটটা কোন দিকে?",
+    "phonetic": "/weərz ði ˈelɪveɪtər/",
+    "wrongOptions": [
+      { "en": "Where's the rooftop pool?", "bn": "ছাদের পুলটা কোথায়?" },
+      { "en": "Where can I park?", "bn": "গাড়ি কোথায় পার্ক করব?" }
+    ],
+    "tipBn": "দিক জানতে চাইলে ছোট করে 'Where's the elevator?' বললেই যথেষ্ট।"
+  },
+  {
+    "id": 8,
+    "partnerEn": "Right past the cafe on your left. Need help with luggage?",
+    "partnerBn": "বাম দিকে ক্যাফেটা পার হলেই। ব্যাগ নেওয়ার জন্য সাহায্য লাগবে কি?",
+    "goalBn": "জানান কেউ ব্যাগগুলো রুমে নিয়ে দিলে ভালো হয়",
+    "replyEn": "Help with my bags?",
+    "replyBn": "ব্যাগগুলো নিয়ে দেবেন?",
+    "phonetic": "/help wɪð maɪ bæɡz/",
+    "wrongOptions": [
+      { "en": "I left them home.", "bn": "ব্যাগ বাসায় রেখে এসেছি।" },
+      { "en": "Carry me upstairs now.", "bn": "আমাকে ওপরে নিয়ে যান।" }
+    ],
+    "tipBn": "সাহায্য চাইতে 'Help with my bags?' খুবই সংক্ষিপ্ত ও কার্যকর।"
+  },
+  {
+    "id": 9,
+    "partnerEn": "Sure, our bellboy is right behind you. Anything else?",
+    "partnerBn": "অবশ্যই, আমাদের বেলবয় আপনার পেছনেই আছেন। আর কিছু লাগবে?",
+    "goalBn": "জানতে চান দেরিতে চেক-আউট করা যাবে কিনা",
+    "replyEn": "Late checkout, please?",
+    "replyBn": "লেট চেক-আউট হবে?",
+    "phonetic": "/leɪt ˈtʃekaʊt pliːz/",
+    "wrongOptions": [
+      { "en": "Check in again tomorrow?", "bn": "কাল আবার চেক-ইন করব?" },
+      { "en": "Pay my bill now?", "bn": "বিলটা এখনই দিয়ে দেব?" }
+    ],
+    "tipBn": "নির্ধারিত সময়ের পরে রুম ছাড়াকে হোটেলে 'late checkout' বলা হয়।"
+  },
+  {
+    "id": 10,
+    "partnerEn": "Just let us know the night before. Enjoy your stay!",
+    "partnerBn": "আগের রাতে আমাদের জানিয়ে দেবেন। আপনার থাকাটা আনন্দদায়ক হোক!",
+    "goalBn": "হাসিমুখে ধন্যবাদ জানিয়ে বিদায় নিন",
+    "replyEn": "Sounds great, thank you!",
+    "replyBn": "দারুণ, অনেক ধন্যবাদ!",
+    "phonetic": "/saʊndz ɡreɪt θæŋk juː/",
+    "wrongOptions": [
+      { "en": "That's terrible, I'm leaving.", "bn": "একদম বাজে, চলে যাচ্ছি।" },
+      { "en": "Wake me at four.", "bn": "ভোর চারটায় ডেকে দেবেন।" }
+    ],
+    "tipBn": "কোনো তথ্য ভালো লাগলে 'Sounds great, thank you!' বললে দারুণ আন্তরিক শোনায়।"
+  }
+]

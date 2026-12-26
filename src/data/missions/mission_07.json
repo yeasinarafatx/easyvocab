@@ -1,0 +1,202 @@
+[
+  {
+    "id": 1,
+    "partnerEn": "Hey! Long time no see! How have you been?",
+    "partnerBn": "হেই! অনেকদিন পর দেখা! কেমন চলছিল সব?",
+    "goalBn": "বলবেন দারুণ আছেন, বন্ধুর কী খবর জানতে চাইবেন — কী বলবেন?",
+    "replyEn": "Doing great! You?",
+    "replyBn": "দারুণ! তোমার খবর?",
+    "phonetic": "/ˈduːɪŋ ɡreɪt juː/",
+    "wrongOptions": [
+      {
+        "en": "Saw you earlier.",
+        "bn": "আগেই তো দেখলাম।"
+      },
+      {
+        "en": "Where's the hospital?",
+        "bn": "হাসপাতালটা কোথায়?"
+      }
+    ],
+    "tipBn": "'How have you been?' এর উত্তরে 'Doing great! You?' একদম ফ্লুয়েন্ট শোনায়।"
+  },
+  {
+    "id": 2,
+    "partnerEn": "Not bad, just busy with work. What's new with you?",
+    "partnerBn": "মন্দ না, কাজ নিয়ে ব্যস্ত। তোমার নতুন কী খবর?",
+    "goalBn": "বলবেন সম্প্রতি নতুন একটা কোর্স শুরু করেছেন — কী বলবেন?",
+    "replyEn": "Started a course.",
+    "replyBn": "নতুন কোর্স করছি।",
+    "phonetic": "/ˈstɑːrtɪd ə kɔːrs/",
+    "wrongOptions": [
+      {
+        "en": "Hate cold coffee.",
+        "bn": "ঠান্ডা কফি অপছন্দ।"
+      },
+      {
+        "en": "Pass the salt.",
+        "bn": "লবণটা এদিকে দাও।"
+      }
+    ],
+    "tipBn": "সম্প্রতি কিছু শুরু করলে 'Started a...' বলে চটপটে উত্তর দিন।"
+  },
+  {
+    "id": 3,
+    "partnerEn": "Nice! By the way, isn't it super hot outside today?",
+    "partnerBn": "দারুণ! তা, আজকে বাইরে ভীষণ গরম পড়েছে, তাই না?",
+    "goalBn": "পুরোপুরি একমত হয়ে বলবেন আর বলো না — কী বলবেন?",
+    "replyEn": "Tell me about it!",
+    "replyBn": "আর বলো না!",
+    "phonetic": "/tɛl miː əˈbaʊt ɪt/",
+    "wrongOptions": [
+      {
+        "en": "Forgot winter coat.",
+        "bn": "শীতের কোট ভুলেছি।"
+      },
+      {
+        "en": "Never check email.",
+        "bn": "ইমেইল চেক করিনা।"
+      }
+    ],
+    "tipBn": "কারও কথায় পুরোপুরি একমত হলে 'Tell me about it!' মানে 'আর বলো না!'।"
+  },
+  {
+    "id": 4,
+    "partnerEn": "Right? Anyway, do you have any plans this weekend?",
+    "partnerBn": "তাই না? যাক, এই উইকেন্ডে তোমার কোনো প্ল্যান আছে?",
+    "goalBn": "বলবেন বাসায় একটু আরাম বা চিল করবেন — কী বলবেন?",
+    "replyEn": "Chilling at home.",
+    "replyBn": "বাসায় চিল করবো।",
+    "phonetic": "/ˈtʃɪlɪŋ æt hoʊm/",
+    "wrongOptions": [
+      {
+        "en": "Busy Monday yesterday.",
+        "bn": "গতকাল ব্যস্ত ছিল।"
+      },
+      {
+        "en": "Coffee cup empty.",
+        "bn": "কফির কাপ খালি।"
+      }
+    ],
+    "tipBn": "বন্ধুদের সাথে কথাবার্তায় বিশ্রাম নেওয়া বোঝাতে 'Chilling at home' খুব জনপ্রিয়।"
+  },
+  {
+    "id": 5,
+    "partnerEn": "Sounds relaxing! Have you watched any good movies lately?",
+    "partnerBn": "বেশ রিল্যাক্সিং! ইদানীং কোনো ভালো মুভি দেখেছো?",
+    "goalBn": "বলবেন দারুণ একটা থ্রিলার দেখেছেন — কী বলবেন?",
+    "replyEn": "Saw a thriller.",
+    "replyBn": "একটা থ্রিলার দেখলাম।",
+    "phonetic": "/sɔː ə ˈθrɪlər/",
+    "wrongOptions": [
+      {
+        "en": "No online groceries.",
+        "bn": "অনলাইনে বাজার করিনা।"
+      },
+      {
+        "en": "Terrible traffic tonight.",
+        "bn": "রাতে জ্যাম ভয়াবহ।"
+      }
+    ],
+    "tipBn": "মুভি দেখা বোঝাতে 'watched' এর পাশাপাশি 'saw a movie/thriller' বলাও খুব স্বাভাবিক।"
+  },
+  {
+    "id": 6,
+    "partnerEn": "Oh really? Would you say it's worth watching?",
+    "partnerBn": "সত্যি নাকি? মুভিটা কি দেখার মতো?",
+    "goalBn": "বলবেন অবশ্যই দেখার মতো — কী বলবেন?",
+    "replyEn": "Totally worth it!",
+    "replyBn": "অবশ্যই দেখা উচিত!",
+    "phonetic": "/ˈtoʊtəli wɜːrθ ɪt/",
+    "wrongOptions": [
+      {
+        "en": "No Wi-Fi password.",
+        "bn": "পাসওয়ার্ড জানি না।"
+      },
+      {
+        "en": "Order two milks.",
+        "bn": "দুই গ্লাস দুধ।"
+      }
+    ],
+    "tipBn": "কোনো কিছু জোর দিয়ে সাজেস্ট করতে 'Totally worth it!' দারুণ কাজে দেয়।"
+  },
+  {
+    "id": 7,
+    "partnerEn": "I'll add it to my list! Want to split a brownie?",
+    "partnerBn": "লিস্টে রাখলাম! একটা ব্রাউনি শেয়ার করে খাবে?",
+    "goalBn": "বলবেন আমি রাজি — কী বলবেন?",
+    "replyEn": "Count me in!",
+    "replyBn": "আমি রাজি!",
+    "phonetic": "/kaʊnt miː ɪn/",
+    "wrongOptions": [
+      {
+        "en": "Lost my wallet.",
+        "bn": "মানিব্যাগ হারিয়ে গেছে।"
+      },
+      {
+        "en": "Shop is closed.",
+        "bn": "দোকানটা এখন বন্ধ।"
+      }
+    ],
+    "tipBn": "কোনো প্ল্যান বা খাবারে সাথে থাকতে চাইলে 'Count me in!' বলা খুব স্মার্ট।"
+  },
+  {
+    "id": 8,
+    "partnerEn": "Also, guess what? I just got promoted at work!",
+    "partnerBn": "আর শোনো, দারুণ খবর! অফিসে আমার প্রমোশন হয়েছে!",
+    "goalBn": "অবাক ও খুশি হয়ে অভিনন্দন জানাবেন — কী বলবেন?",
+    "replyEn": "No way! Congrats!",
+    "replyBn": "সত্যি! অনেক অভিনন্দন!",
+    "phonetic": "/noʊ weɪ kənˈɡræts/",
+    "wrongOptions": [
+      {
+        "en": "Better luck next.",
+        "bn": "পরের বার হবে।"
+      },
+      {
+        "en": "Lend your pen.",
+        "bn": "কলমটা একটু দেবে?"
+      }
+    ],
+    "tipBn": "সুখবর শুনে আনন্দ ও বিস্ময় প্রকাশ করতে 'No way! Congrats!' দারুণ মানায়।"
+  },
+  {
+    "id": 9,
+    "partnerEn": "Thanks so much! Drinks are totally on me today.",
+    "partnerBn": "অনেক ধন্যবাদ! আজকের ড্রিঙ্কসের বিল পুরোটাই আমার।",
+    "goalBn": "বলবেন চলো বিলটা ভাগ করে দিই — কী বলবেন?",
+    "replyEn": "Split the bill!",
+    "replyBn": "বিলটা ভাগ করি!",
+    "phonetic": "/splɪt ðə bɪl/",
+    "wrongOptions": [
+      {
+        "en": "Pay my rent.",
+        "bn": "ভাড়া দিয়ে দাও।"
+      },
+      {
+        "en": "Can you swim?",
+        "bn": "তুমি সাঁতার পারো?"
+      }
+    ],
+    "tipBn": "বিল ভাগ করে দেওয়াকে ইংরেজিতে 'split the bill' বলে।"
+  },
+  {
+    "id": 10,
+    "partnerEn": "No, seriously, it's my treat! Let's hang out again soon.",
+    "partnerBn": "না সত্যিই, আজ আমার ট্রিট! শিগগিরই আবার আড্ডা দেবো।",
+    "goalBn": "বলবেন দারুণ সময় কাটলো — কী বলবেন?",
+    "replyEn": "Had a blast!",
+    "replyBn": "দারুণ সময় কাটলো!",
+    "phonetic": "/hæd ə blæst/",
+    "wrongOptions": [
+      {
+        "en": "Nice meeting you.",
+        "bn": "পরিচয়ে ভালো লাগলো।"
+      },
+      {
+        "en": "Forgot your name.",
+        "bn": "নাম ভুলে গেছি।"
+      }
+    ],
+    "tipBn": "আড্ডায় খুব মজা লাগলে 'Had a blast!' বললে বন্ধু খুশি হয়ে যাবে।"
+  }
+]

@@ -1,0 +1,202 @@
+[
+  {
+    "id": 1,
+    "partnerEn": "Hi there! You look a bit lost. Need some help?",
+    "partnerBn": "হাই! আপনাকে একটু দ্বিধায় মনে হচ্ছে। কোনো সাহায্য লাগবে?",
+    "goalBn": "মেট্রো স্টেশনটা কোথায় জানতে চাইবেন — কী বলবেন?",
+    "replyEn": "Where's the station?",
+    "replyBn": "মেট্রো স্টেশন কোথায়?",
+    "phonetic": "/wɛrz ðə ˈsteɪʃən/",
+    "wrongOptions": [
+      {
+        "en": "Movie starting when?",
+        "bn": "সিনেমা কখন শুরু?"
+      },
+      {
+        "en": "Bought my ticket.",
+        "bn": "টিকিট কিনে নিয়েছি।"
+      }
+    ],
+    "tipBn": "রাস্তায় কোনো জায়গা খুঁজতে 'Where's the [জায়গা]?' সবচেয়ে দ্রুত ও সহজ।"
+  },
+  {
+    "id": 2,
+    "partnerEn": "Just go straight and turn left at the big signal.",
+    "partnerBn": "সোজা গিয়ে বড় সিগন্যাল থেকে বাঁয়ে ঘুরবেন।",
+    "goalBn": "হেঁটে যেতে কতটা দূর বা সময় লাগবে জানতে চাইবেন — কী বলবেন?",
+    "replyEn": "How far on foot?",
+    "replyBn": "হেঁটে কতক্ষণ লাগবে?",
+    "phonetic": "/haʊ fɑːr ɒn fʊt/",
+    "wrongOptions": [
+      {
+        "en": "Drive me there.",
+        "bn": "গাড়িতে দিয়ে আসুন।"
+      },
+      {
+        "en": "Pharmacy on train?",
+        "bn": "ট্রেনে ফার্মেসি আছে?"
+      }
+    ],
+    "tipBn": "হেঁটে যাওয়া বোঝাতে 'by walking' না বলে 'on foot' বলা সঠিক ইংরেজি।"
+  },
+  {
+    "id": 3,
+    "partnerEn": "About fifteen minutes. Better grab a ride if you're hurrying.",
+    "partnerBn": "প্রায় পনেরো মিনিট। তাড়া থাকলে গাড়ি নিয়ে নেওয়াই ভালো।",
+    "goalBn": "একজন ড্রাইভারকে জিজ্ঞেস করবেন উনি গুলশান যাবেন কি না — কী বলবেন?",
+    "replyEn": "Going to Gulshan?",
+    "replyBn": "ভাই, গুলশান যাবেন?",
+    "phonetic": "/ˈɡoʊɪŋ tuː ˈɡʊlʃɑːn/",
+    "wrongOptions": [
+      {
+        "en": "Stop red light.",
+        "bn": "লাল সিগন্যালে থামাবেন।"
+      },
+      {
+        "en": "Where'd you park?",
+        "bn": "গাড়ি কোথায় পার্ক?"
+      }
+    ],
+    "tipBn": "ড্রাইভারকে গন্তব্য জিজ্ঞেস করতে 'Going to [জায়গা]?' সবচেয়ে সহজ।"
+  },
+  {
+    "id": 4,
+    "partnerEn": "Sure, I can take you there. Hop right in!",
+    "partnerBn": "হ্যাঁ, নিয়ে যেতে পারবো। উঠে পড়ুন!",
+    "goalBn": "গাড়িতে ওঠার আগে ভাড়া কত লাগবে জানতে চাইবেন — কী বলবেন?",
+    "replyEn": "What's the fare?",
+    "replyBn": "ভাড়া কত লাগবে?",
+    "phonetic": "/wʌts ðə fɛr/",
+    "wrongOptions": [
+      {
+        "en": "How many seats?",
+        "bn": "কয়টা সিট আছে?"
+      },
+      {
+        "en": "Forgot my suitcase.",
+        "bn": "স্যুটকেস ফেলে এসেছি।"
+      }
+    ],
+    "tipBn": "যানবাহনের ভাড়াকে 'rent' নয়, সবসময় 'fare' বলতে হয়।"
+  },
+  {
+    "id": 5,
+    "partnerEn": "It's four hundred taka because of the heavy traffic.",
+    "partnerBn": "অনেক জ্যাম আছে, তাই চারশ টাকা লাগবে।",
+    "goalBn": "তিনশ টাকায় যাবেন কি না জিজ্ঞেস করবেন — কী বলবেন?",
+    "replyEn": "Three hundred okay?",
+    "replyBn": "তিনশ টাকায় যাবেন?",
+    "phonetic": "/θriː ˈhʌndrəd oʊˈkeɪ/",
+    "wrongOptions": [
+      {
+        "en": "Take the train.",
+        "bn": "ট্রেনে করে যাই।"
+      },
+      {
+        "en": "Turn right here.",
+        "bn": "এখান থেকে ডানে।"
+      }
+    ],
+    "tipBn": "ভাড়া ঠিক করতে '[টাকা] okay?' একদম বাস্তবসম্মত স্পোকেন স্টাইল।"
+  },
+  {
+    "id": 6,
+    "partnerEn": "Okay, get in! Where exactly in Gulshan should I drop you?",
+    "partnerBn": "আচ্ছা, উঠুন! গুলশানের ঠিক কোথায় নামাবো আপনাকে?",
+    "goalBn": "বলবেন ব্যাংকটার কাছে নামিয়ে দিতে — কী বলবেন?",
+    "replyEn": "Near the bank.",
+    "replyBn": "ব্যাংকের কাছে নামান।",
+    "phonetic": "/nɪr ðə bæŋk/",
+    "wrongOptions": [
+      {
+        "en": "Pick me tonight.",
+        "bn": "রাতে নিয়ে যাবেন।"
+      },
+      {
+        "en": "Have no license.",
+        "bn": "আমার লাইসেন্স নেই।"
+      }
+    ],
+    "tipBn": "ড্রাইভারকে লোকেশন বলতে 'Near the [জায়গা]' খুব স্পষ্ট ও সহজ।"
+  },
+  {
+    "id": 7,
+    "partnerEn": "Got it. Is the AC okay, or should I turn it up?",
+    "partnerBn": "বুঝেছি। এসি কি ঠিক আছে, নাকি একটু বাড়িয়ে দেবো?",
+    "goalBn": "বলবেন এসিটা একটু বাড়িয়ে দিতে — কী বলবেন?",
+    "replyEn": "Turn AC up.",
+    "replyBn": "এসিটা বাড়িয়ে দিন।",
+    "phonetic": "/tɜːrn ˌeɪˈsiː ʌp/",
+    "wrongOptions": [
+      {
+        "en": "Open car trunk.",
+        "bn": "গাড়ির ডিকি খুলুন।"
+      },
+      {
+        "en": "Reached office early.",
+        "bn": "অফিসে পৌঁছে গেছি।"
+      }
+    ],
+    "tipBn": "এসি বা ভলিউম বাড়াতে 'turn up' আর কমাতে 'turn down' ব্যবহার করুন।"
+  },
+  {
+    "id": 8,
+    "partnerEn": "Sure! Looks like there's a bit of a jam ahead.",
+    "partnerBn": "অবশ্যই! মনে হচ্ছে সামনে একটু জ্যাম আছে।",
+    "goalBn": "পৌঁছাতে আর কতক্ষণ লাগবে জানতে চাইবেন — কী বলবেন?",
+    "replyEn": "How much longer?",
+    "replyBn": "আর কতক্ষণ লাগবে?",
+    "phonetic": "/haʊ mʌtʃ ˈlɒŋɡər/",
+    "wrongOptions": [
+      {
+        "en": "Which lane left?",
+        "bn": "কোন লেন বাঁয়ে?"
+      },
+      {
+        "en": "Car smells fresh.",
+        "bn": "গাড়িটা বেশ ফ্রেশ।"
+      }
+    ],
+    "tipBn": "আর কত সময় লাগবে জানতে 'How much longer?' খুব দ্রুত ও স্বাভাবিক।"
+  },
+  {
+    "id": 9,
+    "partnerEn": "About ten minutes. Are we getting close to your spot?",
+    "partnerBn": "প্রায় দশ মিনিট। আমরা কি আপনার জায়গার কাছাকাছি চলে এসেছি?",
+    "goalBn": "বলবেন ঠিক এখানেই গাড়িটা থামাতে — কী বলবেন?",
+    "replyEn": "Stop right here.",
+    "replyBn": "ঠিক এখানেই থামান।",
+    "phonetic": "/stɒp raɪt hɪr/",
+    "wrongOptions": [
+      {
+        "en": "Drive two hours.",
+        "bn": "দুই ঘণ্টা চালান।"
+      },
+      {
+        "en": "Is Uttara bus?",
+        "bn": "এটা উত্তরার বাস?"
+      }
+    ],
+    "tipBn": "নির্দিষ্ট জায়গায় গাড়ি থামাতে 'Stop right here' খুব স্পষ্ট নির্দেশ দেয়।"
+  },
+  {
+    "id": 10,
+    "partnerEn": "Alright, we're here! That'll be three hundred taka.",
+    "partnerBn": "চলে এসেছি! আপনার ভাড়া হলো তিনশ টাকা।",
+    "goalBn": "পাঁচশ টাকার নোট দিয়ে ভাঙতি আছে কি না জানতে চাইবেন — কী বলবেন?",
+    "replyEn": "Got any change?",
+    "replyBn": "ভাঙতি টাকা আছে?",
+    "phonetic": "/ɡɒt ˈɛni tʃeɪndʒ/",
+    "wrongOptions": [
+      {
+        "en": "Start trip again.",
+        "bn": "আবার প্রথম থেকে।"
+      },
+      {
+        "en": "Wait till morning.",
+        "bn": "সকাল পর্যন্ত থাকুন।"
+      }
+    ],
+    "tipBn": "ভাঙতি টাকাকে ইংরেজিতে 'change' বলে, 'broken money' নয়!"
+  }
+]

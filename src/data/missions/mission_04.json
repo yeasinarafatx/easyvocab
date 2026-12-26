@@ -1,0 +1,202 @@
+[
+  {
+    "id": 1,
+    "partnerEn": "Hey Coach, everyone's on the pitch! What should we do first?",
+    "partnerBn": "কোচ, সবাই মাঠে চলে এসেছে! প্রথমে কী করবো?",
+    "goalBn": "টিমকে এখনই ওয়ার্ম-আপ করতে বলবেন — কী বলবেন?",
+    "replyEn": "Warm up now!",
+    "replyBn": "ওয়ার্ম-আপ শুরু করো!",
+    "phonetic": "/wɔːrm ʌp naʊ/",
+    "wrongOptions": [
+      {
+        "en": "Go home now.",
+        "bn": "এক্ষুনি বাসায় যাও।"
+      },
+      {
+        "en": "Match is over.",
+        "bn": "খেলা শেষ গেছে।"
+      }
+    ],
+    "tipBn": "অনুশীলনের শুরুতে 'Warm up now!' কোচদের সবচেয়ে কমন কমান্ড।"
+  },
+  {
+    "id": 2,
+    "partnerEn": "I keep losing the ball while dribbling! Any tip?",
+    "partnerBn": "ড্রিবল করার সময় বারবার বল হারিয়ে ফেলছি! কী করবো?",
+    "goalBn": "বলবেন মাথা উঁচু রেখে মাঠ দেখতে — কী বলবেন?",
+    "replyEn": "Keep your head up!",
+    "replyBn": "মাথা উঁচু রাখো!",
+    "phonetic": "/kiːp jʊr hɛd ʌp/",
+    "wrongOptions": [
+      {
+        "en": "Watch your shoes.",
+        "bn": "জুতার দিকে তাকাও।"
+      },
+      {
+        "en": "Sit on bench.",
+        "bn": "বেঞ্চে বসে থাকো।"
+      }
+    ],
+    "tipBn": "'Keep your head up!' মাঠে ভিশন ঠিক রাখতে ও মনোবল বাড়াতে দুটোতেই ব্যবহৃত হয়।"
+  },
+  {
+    "id": 3,
+    "partnerEn": "The middle is super crowded! Where should I send the ball?",
+    "partnerBn": "মাঝমাঠে অনেক ভিড়! বলটা কোন দিকে পাঠাবো?",
+    "goalBn": "উইংয়ে পাস দিতে বলবেন — কী বলবেন?",
+    "replyEn": "Pass it wide!",
+    "replyBn": "উইংয়ে পাস দাও!",
+    "phonetic": "/pæs ɪt waɪd/",
+    "wrongOptions": [
+      {
+        "en": "Kick it out.",
+        "bn": "বাইরে মেরে দাও।"
+      },
+      {
+        "en": "Stop running now.",
+        "bn": "দৌড়ানো থামাও এখন।"
+      }
+    ],
+    "tipBn": "মাঠের ফাঁকা দুই পাশে (উইংয়ে) বল পাঠাতে 'Pass it wide!' বলুন।"
+  },
+  {
+    "id": 4,
+    "partnerEn": "Should I run forward to attack with the strikers?",
+    "partnerBn": "আমি কি স্ট্রাইকারদের সাথে সামনে অ্যাটাকে উঠে যাবো?",
+    "goalBn": "ডিফেন্ডারকে নিজের পজিশন ধরে রাখতে বলবেন — কী বলবেন?",
+    "replyEn": "Hold your line!",
+    "replyBn": "পজিশন ধরে রাখো!",
+    "phonetic": "/hoʊld jʊr laɪn/",
+    "wrongOptions": [
+      {
+        "en": "Leave the field.",
+        "bn": "মাঠ ছেড়ে যাও।"
+      },
+      {
+        "en": "Tie your laces.",
+        "bn": "জুতার ফিতা বাঁধো।"
+      }
+    ],
+    "tipBn": "ডিফেন্সের ফর্মেশন ঠিক রাখতে 'Hold your line!' আসল ফুটবল কোচিং ভাষা।"
+  },
+  {
+    "id": 5,
+    "partnerEn": "Their defenders are passing slowly at the back. What's the plan?",
+    "partnerBn": "ওদের ডিফেন্ডাররা পেছনে আস্তে পাস খেলছে। এখন কী করবো?",
+    "goalBn": "ওদের ওপর থেকেই চাপে রাখতে বা প্রেস করতে বলবেন — কী বলবেন?",
+    "replyEn": "Press them high!",
+    "replyBn": "ওপর থেকে প্রেস!",
+    "phonetic": "/prɛs ðɛm haɪ/",
+    "wrongOptions": [
+      {
+        "en": "Walk back slowly.",
+        "bn": "আস্তে পিছিয়ে আসো।"
+      },
+      {
+        "en": "Ask the referee.",
+        "bn": "রেফারিকে জিজ্ঞেস করো।"
+      }
+    ],
+    "tipBn": "প্রতিপক্ষের অর্ধেই বল কাড়ার চেষ্টাকে 'Press them high!' বলে।"
+  },
+  {
+    "id": 6,
+    "partnerEn": "Phew, that sprint drill was intense! Everyone's out of breath.",
+    "partnerBn": "উফ, স্প্রিন্ট ড্রিলটা খুব কঠিন ছিল! সবার দম ফুরিয়ে গেছে।",
+    "goalBn": "সবাইকে একটু পানি খাওয়ার ব্রেক নিতে বলবেন — কী বলবেন?",
+    "replyEn": "Water break!",
+    "replyBn": "পানি বিরতি!",
+    "phonetic": "/ˈwɔːtər breɪk/",
+    "wrongOptions": [
+      {
+        "en": "Run more laps.",
+        "bn": "আরও চক্কর দৌড়াও।"
+      },
+      {
+        "en": "Pack all cones.",
+        "bn": "সব কোন গোছাও।"
+      }
+    ],
+    "tipBn": "প্র্যাকটিসের মাঝে ছোট বিরতি দিতে 'Water break!' সবচেয়ে দ্রুত ও স্বাভাবিক কথা।"
+  },
+  {
+    "id": 7,
+    "partnerEn": "Ouch, I twisted my ankle a bit during that tackle.",
+    "partnerBn": "আহ, ট্যাকল করতে গিয়ে গোড়ালিতে একটু ব্যথা পেলাম।",
+    "goalBn": "প্লেয়ার ঠিক আছে কি না জিজ্ঞেস করবেন — কী বলবেন?",
+    "replyEn": "Are you okay?",
+    "replyBn": "ঠিক আছো তো?",
+    "phonetic": "/ɑːr juː oʊˈkeɪ/",
+    "wrongOptions": [
+      {
+        "en": "Scored yesterday?",
+        "bn": "গতকাল গোল দিয়েছো?"
+      },
+      {
+        "en": "Take team photo.",
+        "bn": "টিম ফটো তোলো।"
+      }
+    ],
+    "tipBn": "চোট পাওয়া খেলোয়াড়ের অবস্থা জানতে 'Are you okay?' একদম সঠিক প্রশ্ন।"
+  },
+  {
+    "id": 8,
+    "partnerEn": "We're one goal down with ten minutes left! Guys look nervous.",
+    "partnerBn": "আর দশ মিনিট বাকি, আমরা এক গোলে পিছিয়ে! সবাই নার্ভাস।",
+    "goalBn": "সবাইকে ফোকাসড থাকতে বলবেন — কী বলবেন?",
+    "replyEn": "Stay focused, team!",
+    "replyBn": "মনোযোগ রাখো, টিম!",
+    "phonetic": "/steɪ ˈfoʊkəst tiːm/",
+    "wrongOptions": [
+      {
+        "en": "Just give up.",
+        "bn": "হার মেনে নিই।"
+      },
+      {
+        "en": "Grass looks green.",
+        "bn": "ঘাস বেশ সবুজ।"
+      }
+    ],
+    "tipBn": "চাপের মুহূর্তে মনোবল চাঙ্গা করতে 'Stay focused, team!' দারুণ কাজ করে।"
+  },
+  {
+    "id": 9,
+    "partnerEn": "Nobody warned me a defender was right behind me!",
+    "partnerBn": "পেছনে ডিফেন্ডার ছিল, কেউ আমাকে জানালো না!",
+    "goalBn": "মাঠে সতীর্থদের সাথে কথা বলতে বা কমিউনিকেট করতে বলবেন — কী বলবেন?",
+    "replyEn": "Talk out there!",
+    "replyBn": "মাঠে কথা বলো!",
+    "phonetic": "/tɔːk aʊt ðɛr/",
+    "wrongOptions": [
+      {
+        "en": "Dribble everyone alone.",
+        "bn": "একা কাটিয়ে যাও।"
+      },
+      {
+        "en": "Stay quiet now.",
+        "bn": "একদম চুপ থাকো।"
+      }
+    ],
+    "tipBn": "মাঠে টিমওয়ার্ক আর কমিউনিকেশন বোঝাতে 'Talk out there!' কোচদের প্রিয় কথা।"
+  },
+  {
+    "id": 10,
+    "partnerEn": "Full time whistle! What a match—everyone gave it their all.",
+    "partnerBn": "ফুল-টাইম বাঁশি বাজলো! কী দারুণ ম্যাচ—সবাই জান দিয়ে খেলেছে।",
+    "goalBn": "পুরো টিমকে আজকের দারুণ চেষ্টার জন্য প্রশংসা করবেন — কী বলবেন?",
+    "replyEn": "Great hustle, team!",
+    "replyBn": "দারুণ খেলেছো, টিম!",
+    "phonetic": "/ɡreɪt ˈhʌsəl tiːm/",
+    "wrongOptions": [
+      {
+        "en": "Start warm-up now.",
+        "bn": "ওয়ার্ম-আপ শুরু করো।"
+      },
+      {
+        "en": "Need shin guards.",
+        "bn": "শিন গার্ড লাগবে।"
+      }
+    ],
+    "tipBn": "ম্যাচ বা প্র্যাকটিস শেষে 'Great hustle, team!' বললে পুরো দল অনুপ্রাণিত হয়।"
+  }
+]

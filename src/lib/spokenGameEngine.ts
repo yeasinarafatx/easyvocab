@@ -35,21 +35,10 @@ const GRAMMAR_FAMILIES: string[][] = [
   ["really", "very", "maybe", "actually", "honestly", "because"],
 ];
 
-function deterministicHash(seed: string): number {
-  let h = 2166136261;
-  for (let i = 0; i < seed.length; i += 1) {
-    h ^= seed.charCodeAt(i);
-    h = Math.imul(h, 16777619);
-  }
-  return h >>> 0;
-}
-
-function seededShuffle<T>(items: T[], seed: string): T[] {
+function randomShuffle<T>(items: T[]): T[] {
   const arr = [...items];
-  let s = deterministicHash(seed) || 1;
   for (let i = arr.length - 1; i > 0; i -= 1) {
-    s = (Math.imul(s, 1664525) + 1013904223) >>> 0;
-    const j = s % (i + 1);
+    const j = Math.floor(Math.random() * (i + 1));
     const tmp = arr[i];
     arr[i] = arr[j];
     arr[j] = tmp;
@@ -77,11 +66,10 @@ function matchCase(choice: string, original: string): string {
   return choice;
 }
 
-function buildTilesRound(word: Word, index: number, levelId: string): GameRound {
+function buildTilesRound(word: Word, index: number): GameRound {
   const tokens = tokenizeSentence(word.word);
-  let shuffled = seededShuffle(
-    tokens.map((text, idx) => ({ id: `${index}-${idx}-${text}`, text })),
-    `${levelId}-tiles-${index}`
+  let shuffled = randomShuffle(
+    tokens.map((text, idx) => ({ id: `${index}-${idx}-${text}`, text }))
   );
 
   // Ensure the shuffled order isn't identical to the answer when sentence has 2+ words
@@ -90,7 +78,7 @@ function buildTilesRound(word: Word, index: number, levelId: string): GameRound 
   }
 
   return {
-    uid: `tiles-${index}`,
+    uid: `tiles-${index}-${Math.random().toString(36).slice(2, 7)}`,
     itemIndex: index,
     type: "tiles",
     word,
@@ -99,15 +87,17 @@ function buildTilesRound(word: Word, index: number, levelId: string): GameRound 
   };
 }
 
-function buildChatRound(word: Word, index: number, allWords: Word[], levelId: string): GameRound {
+function buildChatRound(word: Word, index: number, allWords: Word[]): GameRound {
   const correctReply = word.qaSampleReplies?.[0] || word.word;
   const correctReplyBn = word.qaSampleRepliesBn?.[0] || word.bangla;
 
   const distractorPool: { text: string; bangla: string }[] = [];
   const seen = new Set<string>([correctReply.toLowerCase().trim()]);
 
-  for (let offset = 1; offset < allWords.length; offset += 1) {
-    const other = allWords[(index + offset * 3) % allWords.length];
+  const shuffledOthers = randomShuffle(
+    allWords.filter((_, idx) => idx !== index)
+  );
+  for (const other of shuffledOthers) {
     const candidate = other?.qaSampleReplies?.[0] || other?.word || "";
     const candidateBn = other?.qaSampleRepliesBn?.[0] || other?.bangla || "";
     const key = candidate.toLowerCase().trim();
@@ -118,16 +108,13 @@ function buildChatRound(word: Word, index: number, allWords: Word[], levelId: st
     if (distractorPool.length >= 2) break;
   }
 
-  const options = seededShuffle(
-    [
-      { text: correctReply, bangla: correctReplyBn, isCorrect: true },
-      ...distractorPool.map((d) => ({ ...d, isCorrect: false })),
-    ],
-    `${levelId}-chat-${index}`
-  );
+  const options = randomShuffle([
+    { text: correctReply, bangla: correctReplyBn, isCorrect: true },
+    ...distractorPool.map((d) => ({ ...d, isCorrect: false })),
+  ]);
 
   return {
-    uid: `chat-${index}`,
+    uid: `chat-${index}-${Math.random().toString(36).slice(2, 7)}`,
     itemIndex: index,
     type: "chat",
     word,
@@ -137,7 +124,7 @@ function buildChatRound(word: Word, index: number, allWords: Word[], levelId: st
   };
 }
 
-function buildFillRound(word: Word, index: number, allWords: Word[], levelId: string): GameRound {
+function buildFillRound(word: Word, index: number, allWords: Word[]): GameRound {
   const tokens = tokenizeSentence(word.word);
   let targetIdx = 0;
   let matchedFamily: string[] | null = null;
@@ -180,7 +167,7 @@ function buildFillRound(word: Word, index: number, allWords: Word[], levelId: st
   const used = new Set<string>([cleanAnswerLower]);
 
   if (matchedFamily) {
-    const familyShuffled = seededShuffle(matchedFamily, `${levelId}-fam-${index}`);
+    const familyShuffled = randomShuffle(matchedFamily);
     for (const candidate of familyShuffled) {
       if (!used.has(candidate)) {
         used.add(candidate);
@@ -192,8 +179,10 @@ function buildFillRound(word: Word, index: number, allWords: Word[], levelId: st
 
   // Fallback distractors from other sentences in this pack
   if (distractors.length < 2) {
-    for (let offset = 1; offset < allWords.length && distractors.length < 2; offset += 1) {
-      const otherTokens = tokenizeSentence(allWords[(index + offset) % allWords.length].word);
+    const shuffledOthers = randomShuffle(allWords.filter((_, idx) => idx !== index));
+    for (const other of shuffledOthers) {
+      if (distractors.length >= 2) break;
+      const otherTokens = randomShuffle(tokenizeSentence(other.word));
       for (const ot of otherTokens) {
         const cleanOt = ot.replace(/[?!.,]+$/, "");
         const lowerOt = cleanWordForCompare(cleanOt);
@@ -206,10 +195,10 @@ function buildFillRound(word: Word, index: number, allWords: Word[], levelId: st
     }
   }
 
-  const choices = seededShuffle([cleanAnswer, ...distractors.slice(0, 2)], `${levelId}-fill-${index}`);
+  const choices = randomShuffle([cleanAnswer, ...distractors.slice(0, 2)]);
 
   return {
-    uid: `fill-${index}`,
+    uid: `fill-${index}-${Math.random().toString(36).slice(2, 7)}`,
     itemIndex: index,
     type: "fill",
     word,
@@ -221,36 +210,64 @@ function buildFillRound(word: Word, index: number, allWords: Word[], levelId: st
 }
 
 /**
- * Generates a balanced, addictive 10-round Duolingo/Busuu/Babbel-inspired lesson
- * rotating seamlessly between Sentence Tiles, Chat Reply, and Smart Blank Fill.
+ * Re-shuffles a missed round's options or word tiles before placing it in the
+ * Mistake Retry Loop so learners cannot memorize option positions.
  */
-export function buildSpokenGameRounds(words: Word[], levelId: string): GameRound[] {
-  const pattern: GameRoundType[] = [
-    "tiles",
-    "chat",
-    "fill",
-    "tiles",
-    "chat",
-    "fill",
-    "tiles",
-    "chat",
-    "fill",
-    "tiles",
-  ];
+export function reshuffleGameRound(round: GameRound, retryCount: number): GameRound {
+  const nextUid = `${round.uid}-retry-${retryCount}`;
+  if (round.type === "tiles" && round.shuffledTokens && round.correctTokens) {
+    let shuffled = randomShuffle(round.shuffledTokens);
+    if (
+      round.correctTokens.length >= 2 &&
+      shuffled.every((t, idx) => t.text === round.correctTokens?.[idx])
+    ) {
+      shuffled = [...shuffled.slice(1), shuffled[0]];
+    }
+    return { ...round, uid: nextUid, shuffledTokens: shuffled, isRetry: true };
+  }
+  if (round.type === "chat" && round.chatOptions) {
+    return { ...round, uid: nextUid, chatOptions: randomShuffle(round.chatOptions), isRetry: true };
+  }
+  if (round.type === "fill" && round.fillChoices) {
+    return { ...round, uid: nextUid, fillChoices: randomShuffle(round.fillChoices), isRetry: true };
+  }
+  return { ...round, uid: nextUid, isRetry: true };
+}
 
-  return words.map((word, index) => {
-    const kind = pattern[index % pattern.length];
+/**
+ * Generates a freshly shuffled 10-round interactive lesson rotating between
+ * Sentence Tiles, Chat Reply, and Smart Blank Fill so every attempt tests real recall.
+ */
+export function buildSpokenGameRounds(words: Word[], _levelId?: string): GameRound[] {
+  void _levelId;
+  const pattern = randomShuffle<GameRoundType>([
+    "tiles",
+    "chat",
+    "fill",
+    "tiles",
+    "chat",
+    "fill",
+    "tiles",
+    "chat",
+    "fill",
+    "tiles",
+  ]);
+
+  const indexedWords = randomShuffle(words.map((word, index) => ({ word, index })));
+
+  return indexedWords.map(({ word, index }, pos) => {
+    const kind = pattern[pos % pattern.length];
     const tokenCount = tokenizeSentence(word.word).length;
 
     if (kind === "tiles" && tokenCount >= 2) {
-      return buildTilesRound(word, index, levelId);
+      return buildTilesRound(word, index);
     }
     if (kind === "chat" && word.qaPrompt && word.qaSampleReplies?.length) {
-      return buildChatRound(word, index, words, levelId);
+      return buildChatRound(word, index, words);
     }
     if (tokenCount >= 2) {
-      return buildFillRound(word, index, words, levelId);
+      return buildFillRound(word, index, words);
     }
-    return buildChatRound(word, index, words, levelId);
+    return buildChatRound(word, index, words);
   });
 }

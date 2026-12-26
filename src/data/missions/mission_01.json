@@ -1,0 +1,202 @@
+[
+  {
+    "id": 1,
+    "partnerEn": "Hi there! Is this seat taken?",
+    "partnerBn": "হাই! এই সিটটা কি কারও জন্য রাখা?",
+    "goalBn": "আপনি বলবেন সিটটা খালি, নির্দ্বিধায় বসতে পারেন — কী বলবেন?",
+    "replyEn": "Go right ahead!",
+    "replyBn": "নির্দ্বিধায় বসুন!",
+    "phonetic": "/ɡoʊ raɪt əˈhɛd/",
+    "wrongOptions": [
+      {
+        "en": "I already ate.",
+        "bn": "আমি খেয়ে ফেলেছি।"
+      },
+      {
+        "en": "Close the door.",
+        "bn": "দরজাটা বন্ধ করুন।"
+      }
+    ],
+    "tipBn": "কাউকে বসতে বা শুরু করতে অনুমতি দিতে 'Go right ahead!' খুব স্মার্ট শোনায়।"
+  },
+  {
+    "id": 2,
+    "partnerEn": "Thanks! I'm Alex, by the way.",
+    "partnerBn": "ধন্যবাদ! আমি অ্যালেক্স।",
+    "goalBn": "পরিচিত হয়ে ভালো লাগল জানাবেন — কী বলবেন?",
+    "replyEn": "Nice to meet you!",
+    "replyBn": "পরিচিত হয়ে খুশি!",
+    "phonetic": "/naɪs tuː miːt juː/",
+    "wrongOptions": [
+      {
+        "en": "I live nearby.",
+        "bn": "আমি কাছেই থাকি।"
+      },
+      {
+        "en": "See you tomorrow.",
+        "bn": "কাল দেখা হবে।"
+      }
+    ],
+    "tipBn": "প্রথম পরিচয়ে 'Nice to meet you!' বলা সবচেয়ে স্বাভাবিক ও ভদ্র।"
+  },
+  {
+    "id": 3,
+    "partnerEn": "Nice to meet you too! Are you from around here?",
+    "partnerBn": "আমারও ভালো লাগলো! আপনি কি এই এলাকারই?",
+    "goalBn": "আপনি বলবেন যে আপনি ঢাকা থেকে এসেছেন — কী বলবেন?",
+    "replyEn": "I'm from Dhaka.",
+    "replyBn": "আমি ঢাকা থেকে।",
+    "phonetic": "/aɪm frʌm ˈdɑːkɑː/",
+    "wrongOptions": [
+      {
+        "en": "It's raining outside.",
+        "bn": "বাইরে বৃষ্টি হচ্ছে।"
+      },
+      {
+        "en": "Where is Alex?",
+        "bn": "অ্যালেক্স কোথায়?"
+      }
+    ],
+    "tipBn": "নিজের শহর বা এলাকা বলতে 'I'm from [শহর]' সবচেয়ে সহজ ও স্বাভাবিক।"
+  },
+  {
+    "id": 4,
+    "partnerEn": "Cool! So what do you do for a living?",
+    "partnerBn": "দারুণ! তা আপনি পেশায় কী করেন?",
+    "goalBn": "বলবেন আপনি পার্ট-টাইম কাজ করেন — কী বলবেন?",
+    "replyEn": "I work part-time.",
+    "replyBn": "পার্ট-টাইম কাজ করি।",
+    "phonetic": "/aɪ wɜːrk ˈpɑːrt taɪm/",
+    "wrongOptions": [
+      {
+        "en": "I feel tired.",
+        "bn": "খুব ক্লান্ত লাগছে।"
+      },
+      {
+        "en": "Went shopping yesterday.",
+        "bn": "গতকাল শপিংয়ে গেছি।"
+      }
+    ],
+    "tipBn": "'What do you do for a living?' মানে আপনার পেশা বা কাজ কী।"
+  },
+  {
+    "id": 5,
+    "partnerEn": "That's awesome. Is this your first time at this seminar?",
+    "partnerBn": "চমৎকার। এই সেমিনারে কি আপনার প্রথমবার আসা?",
+    "goalBn": "বলবেন হ্যাঁ, এটাই আপনার প্রথমবার — কী বলবেন?",
+    "replyEn": "Yes, first time!",
+    "replyBn": "হ্যাঁ, প্রথমবার এলাম!",
+    "phonetic": "/jɛs fɜːrst taɪm/",
+    "wrongOptions": [
+      {
+        "en": "Forgot my bag.",
+        "bn": "ব্যাগ ভুলে এসেছি।"
+      },
+      {
+        "en": "Food was spicy.",
+        "bn": "খাবারটা ঝাল ছিল।"
+      }
+    ],
+    "tipBn": "কোনো জায়গায় প্রথমবার এলে 'Yes, first time!' বলে চটপটে উত্তর দিন।"
+  },
+  {
+    "id": 6,
+    "partnerEn": "Great! By the way, which university are you attending?",
+    "partnerBn": "ভালো! তা আপনি কোন ভার্সিটিতে পড়াশোনা করছেন?",
+    "goalBn": "কথাটা স্পষ্ট শোনেননি, তাই আবার বলতে বলবেন — কী বলবেন?",
+    "replyEn": "Repeat that, please?",
+    "replyBn": "আরেকবার একটু বলবেন?",
+    "phonetic": "/rɪˈpiːt ðæt pliːz/",
+    "wrongOptions": [
+      {
+        "en": "Don't talk now.",
+        "bn": "এখন কথা বলবেন না।"
+      },
+      {
+        "en": "Finished my coffee.",
+        "bn": "কফি খাওয়া শেষ।"
+      }
+    ],
+    "tipBn": "না শুনলে 'What?' না বলে 'Repeat that, please?' বলা অনেক ভদ্র।"
+  },
+  {
+    "id": 7,
+    "partnerEn": "Oh, I asked which university you go to.",
+    "partnerBn": "ওহ, আমি জিজ্ঞেস করছিলাম আপনি কোন ভার্সিটিতে পড়েন।",
+    "goalBn": "বিজনেস পড়ছেন জানিয়ে অ্যালেক্সের কথা জানতে চাইবেন — কী বলবেন?",
+    "replyEn": "Business! And you?",
+    "replyBn": "বিজনেস পড়ি। আপনি?",
+    "phonetic": "/ˈbɪznəs ænd juː/",
+    "wrongOptions": [
+      {
+        "en": "Room is cold.",
+        "bn": "ঘরটা অনেক ঠান্ডা।"
+      },
+      {
+        "en": "Must leave now.",
+        "bn": "এখনই যেতে হবে।"
+      }
+    ],
+    "tipBn": "কথা চালিয়ে যেতে নিজের উত্তর দিয়ে 'And you?' জুড়ে দিন।"
+  },
+  {
+    "id": 8,
+    "partnerEn": "I'm a web designer. Want to grab coffee during the break?",
+    "partnerBn": "আমি একজন ওয়েব ডিজাইনার। ব্রেকে একসাথে কফি খাবেন?",
+    "goalBn": "খুশি হয়ে কফির দাওয়াতটা গ্রহণ করবেন — কী বলবেন?",
+    "replyEn": "I'd love to!",
+    "replyBn": "অবশ্যই, দারুণ হবে!",
+    "phonetic": "/aɪd lʌv tuː/",
+    "wrongOptions": [
+      {
+        "en": "Forgot your name.",
+        "bn": "নাম ভুলে গেছি।"
+      },
+      {
+        "en": "Laptop is dead.",
+        "bn": "ল্যাপটপ বন্ধ আছে।"
+      }
+    ],
+    "tipBn": "কেউ কোনো প্ল্যান দিলে 'I'd love to!' বলে সহজেই আগ্রহ দেখাতে পারেন।"
+  },
+  {
+    "id": 9,
+    "partnerEn": "Awesome! Do you mind if we stay in touch?",
+    "partnerBn": "চমৎকার! আমরা কি পরেও যোগাযোগ রাখতে পারি?",
+    "goalBn": "বলবেন অবশ্যই, চলুন কানেক্ট হই — কী বলবেন?",
+    "replyEn": "Sure, let's connect!",
+    "replyBn": "চলুন কানেক্ট হই!",
+    "phonetic": "/ʃʊr lɛts kəˈnɛkt/",
+    "wrongOptions": [
+      {
+        "en": "Forgot my umbrella.",
+        "bn": "ছাতা ভুলে এসেছি।"
+      },
+      {
+        "en": "Dislike this speaker.",
+        "bn": "বক্তাকে ভালো লাগেনি।"
+      }
+    ],
+    "tipBn": "যোগাযোগ রাখতে চাইলে 'Sure, let's connect!' খুব আধুনিক ও স্মার্ট শোনায়।"
+  },
+  {
+    "id": 10,
+    "partnerEn": "Looks like the session is starting now. Talk soon!",
+    "partnerBn": "মনে হচ্ছে সেশন শুরু হয়ে যাচ্ছে। পরে কথা হবে!",
+    "goalBn": "বলবেন শিগগিরই আবার দেখা হবে — কী বলবেন?",
+    "replyEn": "See you soon!",
+    "replyBn": "শিগগিরই দেখা হবে!",
+    "phonetic": "/siː juː suːn/",
+    "wrongOptions": [
+      {
+        "en": "Nice to meet.",
+        "bn": "পরিচয়ে ভালো লাগল।"
+      },
+      {
+        "en": "Where's ticket counter?",
+        "bn": "টিকিট কাউন্টার কোথায়?"
+      }
+    ],
+    "tipBn": "কিছুক্ষণ পর বা দ্রুত আবার দেখা হওয়ার কথা থাকলে 'See you soon!' বলুন।"
+  }
+]

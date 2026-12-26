@@ -1,0 +1,202 @@
+[
+  {
+    "id": 1,
+    "partnerEn": "Hey everyone! Welcome to the call. Can you hear me okay?",
+    "partnerBn": "হ্যালো সবাই! কলে স্বাগতম। আমার কথা কি ঠিকমতো শোনা যাচ্ছে?",
+    "goalBn": "বলবেন একদম পরিষ্কার শোনা যাচ্ছে — কী বলবেন?",
+    "replyEn": "Loud and clear!",
+    "replyBn": "একদম পরিষ্কার শুনছি!",
+    "phonetic": "/laʊd ænd klɪr/",
+    "wrongOptions": [
+      {
+        "en": "My webcam broke.",
+        "bn": "ওয়েবক্যামটা নষ্ট।"
+      },
+      {
+        "en": "Send lunch menu.",
+        "bn": "লাঞ্চ মেনু পাঠান।"
+      }
+    ],
+    "tipBn": "অনলাইন মিটিংয়ে অডিও ঠিক থাকলে 'Loud and clear!' বলা একদম কর্পোরেট স্টাইল।"
+  },
+  {
+    "id": 2,
+    "partnerEn": "Wait, why is nobody answering? Did you hear my point?",
+    "partnerBn": "দাঁড়ান, কেউ উত্তর দিচ্ছেন না কেন? আমার কথা কি শুনেছেন?",
+    "goalBn": "ভদ্রভাবে জানাবেন ওনার মাইকটা মিউট করা — কী বলবেন?",
+    "replyEn": "You are muted.",
+    "replyBn": "আপনার মাইক মিউট।",
+    "phonetic": "/juː ɑːr ˈmjuːtɪd/",
+    "wrongOptions": [
+      {
+        "en": "We ignored you.",
+        "bn": "কথা শুনিনি ইচ্ছে করে।"
+      },
+      {
+        "en": "Leave call now.",
+        "bn": "কল থেকে বের হন।"
+      }
+    ],
+    "tipBn": "জুম মিটিংয়ের সবচেয়ে দরকারি লাইন হলো 'You are muted'।"
+  },
+  {
+    "id": 3,
+    "partnerEn": "Oops, thanks! Ready to walk us through your design update?",
+    "partnerBn": "উপস, ধন্যবাদ! আপনার ডিজাইনের আপডেটটা কি দেখাতে রেডি?",
+    "goalBn": "বলবেন এখন আপনার স্ক্রিন শেয়ার করছেন — কী বলবেন?",
+    "replyEn": "Sharing my screen.",
+    "replyBn": "স্ক্রিন শেয়ার করছি।",
+    "phonetic": "/ˈʃɛrɪŋ maɪ skriːn/",
+    "wrongOptions": [
+      {
+        "en": "Laptop is off.",
+        "bn": "ল্যাপটপ বন্ধ আছে।"
+      },
+      {
+        "en": "Cancel project today.",
+        "bn": "প্রজেক্ট বাতিল করি।"
+      }
+    ],
+    "tipBn": "স্ক্রিন শেয়ার করার আগে 'Sharing my screen' বললে সবাই মনোযোগ দেয়।"
+  },
+  {
+    "id": 4,
+    "partnerEn": "Take your time, I see it loading on my end.",
+    "partnerBn": "সময় নিন, আমার এখানে লোড হচ্ছে দেখতে পাচ্ছি।",
+    "goalBn": "আপনার স্ক্রিনটা দেখা যাচ্ছে কি না জিজ্ঞেস করবেন — কী বলবেন?",
+    "replyEn": "See my screen?",
+    "replyBn": "স্ক্রিন দেখতে পাচ্ছেন?",
+    "phonetic": "/siː maɪ skriːn/",
+    "wrongOptions": [
+      {
+        "en": "Hear my dog?",
+        "bn": "কুকুরের ডাক শুনছেন?"
+      },
+      {
+        "en": "When's office bus?",
+        "bn": "অফিসের বাস কয়টায়?"
+      }
+    ],
+    "tipBn": "প্রেজেন্টেশন শুরু করার আগে 'See my screen?' জিজ্ঞেস করা ভালো অভ্যাস।"
+  },
+  {
+    "id": 5,
+    "partnerEn": "Yes, looks super clean! What's the current progress status?",
+    "partnerBn": "হ্যাঁ, দারুণ পরিষ্কার দেখাচ্ছে! কাজের বর্তমান অগ্রগতি কী?",
+    "goalBn": "বলবেন এখন টেস্টিং চলছে — কী বলবেন?",
+    "replyEn": "Testing it now.",
+    "replyBn": "এখন টেস্ট চলছে।",
+    "phonetic": "/ˈtɛstɪŋ ɪt naʊ/",
+    "wrongOptions": [
+      {
+        "en": "File not opened.",
+        "bn": "ফাইল এখনো খুলিনি।"
+      },
+      {
+        "en": "Chair hurts today.",
+        "bn": "চেয়ারটা অস্বস্তিকর।"
+      }
+    ],
+    "tipBn": "মিটিংয়ে আপডেট সবসময় ছোট আর স্পষ্ট রাখুন—এখন কী চলছে তা সরাসরি বলুন।"
+  },
+  {
+    "id": 6,
+    "partnerEn": "Great! Let's launch it on Friday morning without any changes.",
+    "partnerBn": "দারুণ! চলুন কোনো পরিবর্তন ছাড়াই শুক্রবার সকালে লঞ্চ করি।",
+    "goalBn": "ভদ্রভাবে একটা কথা যোগ করতে চাইবেন — কী বলবেন?",
+    "replyEn": "May I jump in?",
+    "replyBn": "একটা কথা বলবো?",
+    "phonetic": "/meɪ aɪ dʒʌmp ɪn/",
+    "wrongOptions": [
+      {
+        "en": "Stop talking now.",
+        "bn": "এখনই কথা থামান।"
+      },
+      {
+        "en": "Happy birthday, team!",
+        "bn": "শুভ জন্মদিন টিম!"
+      }
+    ],
+    "tipBn": "মিটিংয়ে কারও কথার মাঝে কিছু বলতে হলে 'May I jump in?' সবচেয়ে ভদ্র উপায়।"
+  },
+  {
+    "id": 7,
+    "partnerEn": "Of course, go ahead! What's on your mind?",
+    "partnerBn": "অবশ্যই, বলুন! কী ভাবছেন?",
+    "goalBn": "বলবেন আরও সময় লাগবে — কী বলবেন?",
+    "replyEn": "Need more time.",
+    "replyBn": "আরও সময় লাগবে।",
+    "phonetic": "/niːd mɔːr taɪm/",
+    "wrongOptions": [
+      {
+        "en": "Need vacation tomorrow.",
+        "bn": "কাল ছুটি চাই।"
+      },
+      {
+        "en": "Bitter office coffee.",
+        "bn": "কফিটা খুব তেতো।"
+      }
+    ],
+    "tipBn": "সমস্যা বা দেরি হলে তা লুকাবেন না—সোজা 'Need more time' বলুন।"
+  },
+  {
+    "id": 8,
+    "partnerEn": "Good catch! Who can follow up with the client today?",
+    "partnerBn": "ভালো পয়েন্ট! আজ ক্লায়েন্টের সাথে কে ফলো-আপ করতে পারবেন?",
+    "goalBn": "বলবেন আপনি ওটা সামলে নেবেন — কী বলবেন?",
+    "replyEn": "I'll handle it.",
+    "replyBn": "আমি সামলে নেবো।",
+    "phonetic": "/aɪl ˈhændəl ɪt/",
+    "wrongOptions": [
+      {
+        "en": "Not my job.",
+        "bn": "আমার কাজ নয়।"
+      },
+      {
+        "en": "Who is client?",
+        "bn": "ক্লায়েন্ট আবার কে?"
+      }
+    ],
+    "tipBn": "দায়িত্ব নিতে 'I'll handle it' বললে টিম লিডের ভরসা অনেক বেড়ে যায়।"
+  },
+  {
+    "id": 9,
+    "partnerEn": "Appreciate it! Just drop the summary in Slack, okay?",
+    "partnerBn": "ধন্যবাদ! কাজের সামারিটা স্ল্যাকে দিয়ে দেবেন, ঠিক আছে?",
+    "goalBn": "বলবেন অবশ্যই, একটু পরই পাঠিয়ে দিচ্ছেন — কী বলবেন?",
+    "replyEn": "Will do, thanks!",
+    "replyBn": "অবশ্যই, পাঠিয়ে দিচ্ছি!",
+    "phonetic": "/wɪl duː θæŋks/",
+    "wrongOptions": [
+      {
+        "en": "No email skills.",
+        "bn": "ইমেইল লিখতে জানিনা।"
+      },
+      {
+        "en": "Remind next year.",
+        "bn": "পরের বছর জানাবেন।"
+      }
+    ],
+    "tipBn": "অফিসে কোনো কাজের সম্মতিতে 'Will do!' বলা খুব স্মার্ট ও সংক্ষিপ্ত।"
+  },
+  {
+    "id": 10,
+    "partnerEn": "Awesome work today, team! Any last questions before we hop off?",
+    "partnerBn": "আজ দারুণ কাজ হয়েছে টিম! কল কাটার আগে আর কোনো প্রশ্ন?",
+    "goalBn": "বলবেন আপনার দিক থেকে সব ক্লিয়ার — কী বলবেন?",
+    "replyEn": "All clear here!",
+    "replyBn": "সব ক্লিয়ার আছে!",
+    "phonetic": "/ɔːl klɪr hɪr/",
+    "wrongOptions": [
+      {
+        "en": "Restart slide one.",
+        "bn": "শুরু থেকে দেখান।"
+      },
+      {
+        "en": "Hear me now?",
+        "bn": "কথা শুনতে পাচ্ছেন?"
+      }
+    ],
+    "tipBn": "মিটিং শেষে সবকিছু বোঝা গেলে 'All clear here!' বলা প্রফেশনাল রীতি।"
+  }
+]

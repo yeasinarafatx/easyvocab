@@ -1,0 +1,142 @@
+[
+  {
+    "id": 1,
+    "partnerEn": "Hey! A few of us are hanging out tonight. Wanna join?",
+    "partnerBn": "হেই! আজ রাতে আমরা কয়েকজন আড্ডা দেব। আসবি নাকি?",
+    "goalBn": "ভদ্রভাবে বলুন আজ রাতে ব্যস্ত আছেন",
+    "replyEn": "I'm busy tonight.",
+    "replyBn": "আজ রাতে ব্যস্ত।",
+    "phonetic": "/aɪm ˈbɪzi təˈnaɪt/",
+    "wrongOptions": [
+      { "en": "I hate hanging out.", "bn": "আড্ডা আমার ভালো লাগে না।" },
+      { "en": "I'm totally free tonight.", "bn": "আজ রাতে পুরোপুরি ফ্রি।" }
+    ],
+    "tipBn": "সরাসরি 'No' না বলে 'I'm busy tonight' বললে দারুণ ভদ্র শোনায়।"
+  },
+  {
+    "id": 2,
+    "partnerEn": "Oh no, what's keeping you busy? Office stuff again?",
+    "partnerBn": "আহারে, কিসের এত ব্যস্ততা? আবার অফিসের কাজ?",
+    "goalBn": "বলুন আপনার একটা জরুরি ডেডলাইন আছে",
+    "replyEn": "Got a tight deadline.",
+    "replyBn": "কড়া ডেডলাইন আছে।",
+    "phonetic": "/ɡɒt ə taɪt ˈdedlaɪn/",
+    "wrongOptions": [
+      { "en": "Just bored at home.", "bn": "বাসায় বসে বোর হচ্ছি।" },
+      { "en": "Finished everything last Monday.", "bn": "সোমবারই সব কাজ শেষ।" }
+    ],
+    "tipBn": "'Tight deadline' বললে কাজের চাপটা খুব অল্প কথায় স্পষ্ট বোঝানো যায়।"
+  },
+  {
+    "id": 3,
+    "partnerEn": "Fair enough! We haven't caught up in ages though.",
+    "partnerBn": "তা ঠিক! তবে অনেক দিন তোর সাথে দেখা হয় না।",
+    "goalBn": "এই শুক্রবার দেখা করার প্রস্তাব দিন",
+    "replyEn": "How about this Friday?",
+    "replyBn": "এই শুক্রবারে চলবে?",
+    "phonetic": "/haʊ əˈbaʊt ðɪs ˈfraɪdeɪ/",
+    "wrongOptions": [
+      { "en": "Let's never meet up.", "bn": "আর দেখাই না করি।" },
+      { "en": "Why meet last Friday?", "bn": "গত শুক্রবার দেখা করলাম কেন?" }
+    ],
+    "tipBn": "না বলার পর 'How about...' দিয়ে বিকল্প দিন প্রস্তাব করলে বন্ধুত্ব অটুট থাকে।"
+  },
+  {
+    "id": 4,
+    "partnerEn": "Friday sounds great! What time works best for you?",
+    "partnerBn": "শুক্রবার তো দারুণ! তোর জন্য কোন সময়টা সুবিধা হবে?",
+    "goalBn": "বলুন সন্ধ্যা সাতটা আপনার জন্য একদম ঠিক আছে",
+    "replyEn": "Seven PM works great.",
+    "replyBn": "সন্ধ্যা সাতটা দারুণ।",
+    "phonetic": "/ˈsevən piː-em wɜːrks ɡreɪt/",
+    "wrongOptions": [
+      { "en": "Can't make it Friday.", "bn": "শুক্রবার আর আসতে পারব না।" },
+      { "en": "Seven AM is late.", "bn": "সকাল সাতটা অনেক দেরি।" }
+    ],
+    "tipBn": "কোনো সময় সুবিধাজনক বোঝাতে '[Time] works great' খুব স্মার্ট ও প্রচলিত।"
+  },
+  {
+    "id": 5,
+    "partnerEn": "Done! Where should we meet up on Friday?",
+    "partnerBn": "ডান! শুক্রবার কোথায় দেখা করব আমরা?",
+    "goalBn": "কাছাকাছি কোথাও কফি খাওয়ার প্রস্তাব দিন",
+    "replyEn": "Let's grab coffee nearby.",
+    "replyBn": "কাছাকাছি কফি খাই।",
+    "phonetic": "/lets ɡræb ˈkɒfi ˈnɪərbaɪ/",
+    "wrongOptions": [
+      { "en": "I never eat outside.", "bn": "আমি বাইরে কিছু খাই না।" },
+      { "en": "Go alone without me.", "bn": "আমাকে ছাড়াই একা যা।" }
+    ],
+    "tipBn": "হালকা কফি বা নাস্তার প্ল্যানে 'drink coffee'-এর বদলে 'grab coffee' বলুন।"
+  },
+  {
+    "id": 6,
+    "partnerEn": "Cool! Wanna try that fancy new steakhouse right after?",
+    "partnerBn": "কুল! এর পরেই নতুন দামি স্টেকহাউসটায় ঢুঁ মারবি নাকি?",
+    "goalBn": "বাজেটের কথা বলে ভদ্রভাবে ডিনারটা এড়িয়ে যান",
+    "replyEn": "Skip dinner, I'm budgeting.",
+    "replyBn": "ডিনার থাক, বাজেটে।",
+    "phonetic": "/skɪp ˈdɪnər aɪm ˈbʌdʒɪtɪŋ/",
+    "wrongOptions": [
+      { "en": "I'll pay for everyone.", "bn": "সবার বিল আমিই দেব।" },
+      { "en": "Their coffee tastes awful.", "bn": "ওদের কফি একদম বাজে।" }
+    ],
+    "tipBn": "টাকা বাঁচানোর কথা মার্জিতভাবে বলতে 'I'm budgeting' দারুণ শোনায়।"
+  },
+  {
+    "id": 7,
+    "partnerEn": "Totally get it! Coming to Tariq's loud rooftop party Saturday?",
+    "partnerBn": "একদম বুঝি! আচ্ছা, শনিবার তারিকের রুফটপ পার্টিতে যাচ্ছিস?",
+    "goalBn": "ভদ্রভাবে বলুন ওটা আপনার পছন্দের পরিবেশ না",
+    "replyEn": "Not really my vibe.",
+    "replyBn": "আমার পছন্দ না।",
+    "phonetic": "/nɒt ˈrɪəli maɪ vaɪb/",
+    "wrongOptions": [
+      { "en": "Bringing ten friends along.", "bn": "দশজন বন্ধু নিয়ে যাচ্ছি।" },
+      { "en": "Tariq forgot to invite.", "bn": "তারিক দাওয়াত দেয়নি।" }
+    ],
+    "tipBn": "কোনো জায়গা বা অনুষ্ঠান ভালো না লাগলে 'Not really my vibe' বললে কেউ মন খারাপ করে না।"
+  },
+  {
+    "id": 8,
+    "partnerEn": "Haha, fair! Hey, quick favor—could you review my slides tonight?",
+    "partnerBn": "হাহা, ঠিক আছে! একটা ছোট অনুরোধ—আজ রাতে আমার স্লাইডগুলো একটু দেখে দিবি?",
+    "goalBn": "ভদ্রভাবে না বলুন, কারণ আপনি কাজের চাপে আছেন",
+    "replyEn": "Sorry, I'm super swamped.",
+    "replyBn": "সরি, খুব চাপে।",
+    "phonetic": "/ˈsɒri aɪm ˈsuːpər swɒmpt/",
+    "wrongOptions": [
+      { "en": "Send them right now.", "bn": "এখনই পাঠিয়ে দে।" },
+      { "en": "Your slides are boring.", "bn": "তোর স্লাইড খুব বোরিং।" }
+    ],
+    "tipBn": "'Super swamped' বললে কাজের প্রচণ্ড চাপ খুব আন্তরিকভাবে বোঝানো যায়।"
+  },
+  {
+    "id": 9,
+    "partnerEn": "No worries at all, I'll handle it. Still on for Friday?",
+    "partnerBn": "কোনো সমস্যা নেই, আমি সামলে নেব। শুক্রবারের প্ল্যান ঠিক আছে তো?",
+    "goalBn": "নিশ্চিত করুন আর বলুন শুক্রবার মেসেজ দেবেন",
+    "replyEn": "I'll text you Friday.",
+    "replyBn": "শুক্রবার মেসেজ দেব।",
+    "phonetic": "/aɪl tekst juː ˈfraɪdeɪ/",
+    "wrongOptions": [
+      { "en": "Let's cancel Friday too.", "bn": "শুক্রবারের প্ল্যানটাও বাদ দিই।" },
+      { "en": "I lost your number.", "bn": "তোর নম্বর হারিয়ে ফেলেছি।" }
+    ],
+    "tipBn": "প্ল্যান কনফার্ম করতে 'I'll text you Friday' বললে অপর পাশের মানুষ ভরসা পায়।"
+  },
+  {
+    "id": 10,
+    "partnerEn": "Awesome, take it easy with that deadline. Talk soon!",
+    "partnerBn": "দারুণ, ডেডলাইন নিয়ে বেশি চাপ নিস না। শিগগিরই কথা হবে!",
+    "goalBn": "বন্ধুত্বপূর্ণভাবে বিদায় জানান",
+    "replyEn": "See you Friday!",
+    "replyBn": "শুক্রবার দেখা হচ্ছে!",
+    "phonetic": "/siː juː ˈfraɪdeɪ/",
+    "wrongOptions": [
+      { "en": "Don't call me again.", "bn": "আমাকে আর কল দিস না।" },
+      { "en": "Find another friend today.", "bn": "অন্য বন্ধু খুঁজে নে।" }
+    ],
+    "tipBn": "বন্ধু বা কাছের কলিগের সাথে কথার শেষে 'See you Friday!' দারুণ স্বাভাবিক।"
+  }
+]

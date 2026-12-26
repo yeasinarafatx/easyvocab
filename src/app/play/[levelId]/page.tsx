@@ -4,11 +4,16 @@ import Link from "next/link";
 import { useParams, useSearchParams } from "next/navigation";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { trackModuleActivity } from "@/lib/activityTracker";
-import { playBanglaMeaning, stopBanglaAudio } from "@/lib/banglaAudio";
+import {
+  playBanglaMeaning,
+  preloadBanglaAudio,
+  preloadBanglaTexts,
+  stopBanglaAudio,
+} from "@/lib/banglaAudio";
 import { stopEnglishAudio } from "@/lib/englishAudio";
 import { saveLevelProgress } from "@/lib/progressSync";
 import { playSound } from "@/lib/sounds";
-import { buildSpokenGameRounds, type GameRound } from "@/lib/spokenGameEngine";
+import { buildSpokenGameRounds, reshuffleGameRound, type GameRound } from "@/lib/spokenGameEngine";
 import { ZERO_TO_SPOKEN_PACKS } from "@/lib/spokenPatterns";
 import { useWordData } from "@/lib/useWordData";
 
@@ -17,6 +22,9 @@ type FeedbackState =
   | {
       correct: boolean;
       correctSentence: string;
+      correctBangla?: string;
+      itemIndex: number;
+      useDynamicBangla?: boolean;
       tip?: string;
       userReplyText?: string;
     };
@@ -62,6 +70,8 @@ export default function PlayGameLevelPage() {
   const [isPrevLocked, setIsPrevLocked] = useState(false);
   const completedSavedRef = useRef(false);
   const lastAutoPlayedUidRef = useRef<string>("");
+  const speechSeqRef = useRef(0);
+  const chainedTimerRef = useRef<number | null>(null);
 
   // Sequential 70% pass unlock check for patterns Pack 2+
   useEffect(() => {
@@ -116,7 +126,22 @@ export default function PlayGameLevelPage() {
   }, []);
 
   useEffect(() => {
+    if (words.length > 0) {
+      preloadBanglaAudio(
+        stage,
+        file,
+        words.map((_, idx) => idx)
+      );
+    }
+  }, [words, stage, file]);
+
+  useEffect(() => {
     return () => {
+      speechSeqRef.current += 1;
+      if (chainedTimerRef.current) {
+        window.clearTimeout(chainedTimerRef.current);
+        chainedTimerRef.current = null;
+      }
       stopBanglaAudio();
       stopEnglishAudio();
       if (typeof window !== "undefined" && "speechSynthesis" in window) {
@@ -125,12 +150,48 @@ export default function PlayGameLevelPage() {
     };
   }, []);
 
-  const speakEnglish = useCallback(
-    (text: string, rate = 0.92) => {
-      if (typeof window === "undefined" || !("speechSynthesis" in window) || !text.trim()) return;
-      stopBanglaAudio();
-      stopEnglishAudio();
+  const cancelAllSpeech = useCallback(() => {
+    speechSeqRef.current += 1;
+    if (chainedTimerRef.current) {
+      window.clearTimeout(chainedTimerRef.current);
+      chainedTimerRef.current = null;
+    }
+    stopBanglaAudio();
+    stopEnglishAudio();
+    if (typeof window !== "undefined" && "speechSynthesis" in window) {
       window.speechSynthesis.cancel();
+    }
+  }, []);
+
+  const speakBangla = useCallback(
+    (text: string, itemIndex: number) => {
+      if (!text.trim()) return;
+      cancelAllSpeech();
+      playBanglaMeaning({
+        stage,
+        file,
+        index: itemIndex,
+        text,
+      });
+    },
+    [stage, file, cancelAllSpeech]
+  );
+
+  const speakEnglish = useCallback(
+    (text: string, rate = 0.92, thenBangla?: { text: string; itemIndex: number }) => {
+      if (typeof window === "undefined" || !("speechSynthesis" in window) || !text.trim()) {
+        if (thenBangla?.text?.trim()) {
+          playBanglaMeaning({
+            stage,
+            file,
+            index: thenBangla.itemIndex,
+            text: thenBangla.text,
+          });
+        }
+        return;
+      }
+      cancelAllSpeech();
+      const mySeq = speechSeqRef.current;
       const utterance = new SpeechSynthesisUtterance(text.trim());
       utterance.lang = "en-US";
       utterance.rate = rate;
@@ -140,45 +201,79 @@ export default function PlayGameLevelPage() {
           .find((v) => v.voiceURI === selectedVoiceURI);
         if (matched) utterance.voice = matched;
       }
+
+      if (thenBangla?.text?.trim()) {
+        const triggerBangla = () => {
+          if (speechSeqRef.current !== mySeq) return;
+          chainedTimerRef.current = window.setTimeout(() => {
+            if (speechSeqRef.current !== mySeq) return;
+            playBanglaMeaning({
+              stage,
+              file,
+              index: thenBangla.itemIndex,
+              text: thenBangla.text,
+            });
+          }, 40);
+        };
+        utterance.onend = triggerBangla;
+        utterance.onerror = triggerBangla;
+      }
+
       window.speechSynthesis.speak(utterance);
     },
-    [selectedVoiceURI]
-  );
-
-  const speakBangla = useCallback(
-    (text: string, itemIndex: number) => {
-      if (!text.trim()) return;
-      stopEnglishAudio();
-      playBanglaMeaning({
-        stage,
-        file,
-        index: itemIndex,
-        text,
-      });
-    },
-    [stage, file]
+    [selectedVoiceURI, stage, file, cancelAllSpeech]
   );
 
   const totalUnique = words.length;
   const isCompleted = queue.length > 0 && cursor >= queue.length;
   const activeRound = !isCompleted ? queue[cursor] : undefined;
 
+  // Preload current + next round R2 studio Male Bangla MP3s (0..9 main, 100..109 chat prompt, 200..209 chat reply)
+  useEffect(() => {
+    if (queue.length === 0 || isCompleted) return;
+    const indicesToWarm: number[] = [];
+    const textsToWarm: string[] = [];
+    for (const r of queue.slice(cursor, cursor + 2)) {
+      indicesToWarm.push(r.itemIndex);
+      if (r.type === "chat") {
+        indicesToWarm.push(100 + r.itemIndex, 200 + r.itemIndex);
+      }
+      if (stage !== "patterns") {
+        if (r.word?.bangla) textsToWarm.push(r.word.bangla);
+        if (r.chatPromptBn) textsToWarm.push(r.chatPromptBn);
+      }
+    }
+    preloadBanglaAudio(stage, file, indicesToWarm);
+    if (textsToWarm.length > 0) preloadBanglaTexts(textsToWarm);
+  }, [queue, cursor, isCompleted, stage, file]);
+
   const progressPercent = useMemo(() => {
     if (totalUnique === 0) return 0;
     return Math.min(100, Math.round((masteredIndices.size / totalUnique) * 100));
   }, [masteredIndices.size, totalUnique]);
 
-  // Auto-play chat partner question cleanly when entering a chat round (from round 2 onwards)
+  // Auto-play chat partner question (English -> then Male studio Bangla) when entering a chat round
   useEffect(() => {
     if (!activeRound || activeRound.type !== "chat" || cursor === 0) return;
     if (lastAutoPlayedUidRef.current === activeRound.uid) return;
     lastAutoPlayedUidRef.current = activeRound.uid;
     const prompt = activeRound.chatPrompt || activeRound.word.word;
+    const promptBn = activeRound.chatPromptBn || "";
+    const bnIndex =
+      stage === "patterns"
+        ? 100 + activeRound.itemIndex
+        : promptBn.trim() === activeRound.word.bangla.trim()
+          ? activeRound.itemIndex
+          : -1;
     const timer = window.setTimeout(() => {
-      speakEnglish(prompt, 0.9);
-    }, 220);
+      speakEnglish(
+        prompt,
+        0.94,
+        promptBn ? { text: promptBn, itemIndex: bnIndex } : undefined
+      );
+    }, 180);
     return () => window.clearTimeout(timer);
-  }, [activeRound, cursor, speakEnglish]);
+  }, [activeRound, cursor, stage, speakEnglish]);
 
   // Save completion ONLY when user achieves 70%+ accuracy (sequential unlock rule)
   useEffect(() => {
@@ -205,7 +300,16 @@ export default function PlayGameLevelPage() {
   }, [isCompleted, levelId, firstTryAttempts, firstTryCorrect]);
 
   const recordAnswer = useCallback(
-    (round: GameRound, isCorrect: boolean, correctSentence: string, userReplyText?: string) => {
+    (
+      round: GameRound,
+      isCorrect: boolean,
+      correctSentence: string,
+      options?: { userReplyText?: string; correctBangla?: string; banglaIndexOverride?: number }
+    ) => {
+      const correctBangla = options?.correctBangla ?? round.word.bangla;
+      const bnIdx =
+        options?.banglaIndexOverride !== undefined ? options.banglaIndexOverride : round.itemIndex;
+
       if (!round.isRetry) {
         setFirstTryAttempts((prev) => prev + 1);
         if (isCorrect) setFirstTryCorrect((prev) => prev + 1);
@@ -224,26 +328,25 @@ export default function PlayGameLevelPage() {
           setMaxCombo((m) => Math.max(m, next));
           return next;
         });
-        speakEnglish(correctSentence, 0.92);
+        speakEnglish(
+          correctSentence,
+          0.94,
+          correctBangla ? { text: correctBangla, itemIndex: bnIdx } : undefined
+        );
       } else {
         playSound("prev");
         setCombo(0);
-        // Smart Duolingo Mistake Retry Loop: queue this exact round at the end
-        setQueue((prev) => [
-          ...prev,
-          {
-            ...round,
-            uid: `${round.uid}-retry-${prev.length}`,
-            isRetry: true,
-          },
-        ]);
+        // Smart Mistake Retry Loop: re-shuffle options/tiles before re-queuing so user can't memorize positions
+        setQueue((prev) => [...prev, reshuffleGameRound(round, prev.length)]);
       }
 
       setFeedback({
         correct: isCorrect,
         correctSentence,
+        correctBangla,
+        itemIndex: bnIdx,
         tip: round.word.patternTip,
-        userReplyText,
+        userReplyText: options?.userReplyText,
       });
     },
     [speakEnglish]
@@ -251,12 +354,13 @@ export default function PlayGameLevelPage() {
 
   const handleContinue = useCallback(() => {
     if (!feedback) return;
+    cancelAllSpeech();
     playSound("next");
     setFeedback(null);
     setPlacedTiles([]);
     setSelectedChoice(null);
     setCursor((prev) => prev + 1);
-  }, [feedback]);
+  }, [feedback, cancelAllSpeech]);
 
   const handleCheckTiles = useCallback(() => {
     if (!activeRound || activeRound.type !== "tiles" || feedback) return;
@@ -310,7 +414,17 @@ export default function PlayGameLevelPage() {
     setSelectedChoice(option.text);
     const rightOption = activeRound.chatOptions?.find((o) => o.isCorrect);
     const correctText = rightOption?.text || activeRound.word.word;
-    recordAnswer(activeRound, option.isCorrect, correctText, option.text);
+    const correctBn = rightOption?.bangla || activeRound.word.bangla;
+    recordAnswer(activeRound, option.isCorrect, correctText, {
+      userReplyText: option.text,
+      correctBangla: correctBn,
+      banglaIndexOverride:
+        stage === "patterns"
+          ? 200 + activeRound.itemIndex
+          : correctBn.trim() === activeRound.word.bangla.trim()
+            ? activeRound.itemIndex
+            : -1,
+    });
   };
 
   const handlePickFillChoice = (choice: string) => {
@@ -719,7 +833,16 @@ export default function PlayGameLevelPage() {
                             {activeRound.chatPromptBn ? (
                               <button
                                 type="button"
-                                onClick={() => speakBangla(activeRound.chatPromptBn || "", activeRound.itemIndex)}
+                                onClick={() =>
+                                  speakBangla(
+                                    activeRound.chatPromptBn || "",
+                                    stage === "patterns"
+                                      ? 100 + activeRound.itemIndex
+                                      : activeRound.chatPromptBn?.trim() === activeRound.word.bangla.trim()
+                                        ? activeRound.itemIndex
+                                        : -1
+                                  )
+                                }
                                 className="cursor-pointer rounded-lg border border-emerald-300/35 bg-emerald-400/15 px-2 py-1 text-[11px] font-bold text-emerald-100 hover:bg-emerald-400/25"
                                 aria-label="Play Bangla meaning"
                               >
@@ -914,7 +1037,18 @@ export default function PlayGameLevelPage() {
                     </div>
                     <button
                       type="button"
-                      onClick={() => speakEnglish(feedback.correctSentence, 0.9)}
+                      onClick={() =>
+                        speakEnglish(
+                          feedback.correctSentence,
+                          0.94,
+                          feedback.correctBangla
+                            ? {
+                                text: feedback.correctBangla,
+                                itemIndex: feedback.itemIndex,
+                              }
+                            : undefined
+                        )
+                      }
                       className="shrink-0 cursor-pointer rounded-xl border border-white/20 bg-white/10 px-2.5 py-1.5 text-xs font-bold text-white hover:bg-white/20"
                       aria-label="Replay correct sentence"
                     >

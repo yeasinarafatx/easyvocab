@@ -1,0 +1,142 @@
+[
+  {
+    "id": 1,
+    "partnerEn": "Good morning! Welcome to City Bank. How can I help you?",
+    "partnerBn": "সুপ্রভাত! সিটি ব্যাংকে স্বাগতম। আমি কীভাবে আপনাকে সাহায্য করতে পারি?",
+    "goalBn": "বলুন আপনার কার্ডটা কাজ করছে না",
+    "replyEn": "My card stopped working.",
+    "replyBn": "কার্ড চলছে না।",
+    "phonetic": "/maɪ kɑːrd stɒpt ˈwɜːrkɪŋ/",
+    "wrongOptions": [
+      { "en": "Open a new account.", "bn": "নতুন অ্যাকাউন্ট খুলতে চাই।" },
+      { "en": "I want to deposit cash.", "bn": "আমি টাকা জমা দেব।" }
+    ],
+    "tipBn": "'Stopped working' বললে হঠাৎ নষ্ট বা বন্ধ হয়ে যাওয়া খুব স্বাভাবিক শোনায়।"
+  },
+  {
+    "id": 2,
+    "partnerEn": "I can check that. May I see your NID and account number?",
+    "partnerBn": "আমি চেক করে দেখছি। আপনার এনআইডি আর অ্যাকাউন্ট নম্বরটা কি দেখতে পারি?",
+    "goalBn": "আপনার এনআইডি এগিয়ে দিন",
+    "replyEn": "Here's my NID.",
+    "replyBn": "এই নিন এনআইডি।",
+    "phonetic": "/hɪərz maɪ en-aɪ-diː/",
+    "wrongOptions": [
+      { "en": "I have no account here.", "bn": "এখানে আমার অ্যাকাউন্ট নেই।" },
+      { "en": "Tell me your number first.", "bn": "আগে আপনার নম্বরটা বলুন।" }
+    ],
+    "tipBn": "কোনো কাগজ বা কার্ড হাতে দেওয়ার সময় 'Here's my...' বলা সবচেয়ে স্মার্ট।"
+  },
+  {
+    "id": 3,
+    "partnerEn": "Thanks. What exactly happened when you tried using the card?",
+    "partnerBn": "ধন্যবাদ। কার্ডটা ব্যবহার করার সময় ঠিক কী হয়েছিল?",
+    "goalBn": "বলুন কার্ডটা দুইবার ডিক্লাইন হয়েছে",
+    "replyEn": "It got declined twice.",
+    "replyBn": "দুইবার ডিক্লাইন হয়েছে।",
+    "phonetic": "/ɪt ɡɒt dɪˈklaɪnd twaɪs/",
+    "wrongOptions": [
+      { "en": "It gave extra cash.", "bn": "এটিএম বাড়তি টাকা দিয়েছে।" },
+      { "en": "I forgot my wallet.", "bn": "আমি ওয়ালেট ভুলে গেছি।" }
+    ],
+    "tipBn": "কার্ড রিজেক্ট হলে ইংরেজিতে 'got declined' বললে একদম প্রফেশনাল শোনায়।"
+  },
+  {
+    "id": 4,
+    "partnerEn": "I see an online charge from last night. Did you make it?",
+    "partnerBn": "গত রাতের একটা অনলাইন চার্জ দেখাচ্ছে। এটা কি আপনি করেছেন?",
+    "goalBn": "স্পষ্টভাবে বলুন আপনি ওই পেমেন্টটা করেননি",
+    "replyEn": "Not my payment.",
+    "replyBn": "আমার পেমেন্ট না।",
+    "phonetic": "/nɒt maɪ ˈpeɪmənt/",
+    "wrongOptions": [
+      { "en": "I paid my bill.", "bn": "আমি বিদ্যুৎ বিল দিয়েছি।" },
+      { "en": "I'll pay next week.", "bn": "আমি পরের সপ্তাহে দেব।" }
+    ],
+    "tipBn": "সন্দেহজনক লেনদেন অস্বীকার করতে সরাসরি 'Not my payment' বলুন।"
+  },
+  {
+    "id": 5,
+    "partnerEn": "Our system flagged it for security. Should I block this card permanently?",
+    "partnerBn": "নিরাপত্তার কারণে সিস্টেম এটা ফ্ল্যাগ করেছে। কার্ডটা কি স্থায়ীভাবে ব্লক করে দেব?",
+    "goalBn": "এক্ষুনি কার্ডটা ব্লক করে দিতে বলুন",
+    "replyEn": "Block my card now.",
+    "replyBn": "কার্ডটা ব্লক করুন।",
+    "phonetic": "/blɒk maɪ kɑːrd naʊ/",
+    "wrongOptions": [
+      { "en": "Please raise my limit.", "bn": "আমার লিমিট বাড়িয়ে দিন।" },
+      { "en": "Keep it active, please.", "bn": "এটা এখন চালু রাখুন।" }
+    ],
+    "tipBn": "জরুরি অনুরোধে 'Block my card now' বললে কাজ দ্রুত হয়।"
+  },
+  {
+    "id": 6,
+    "partnerEn": "Done, your old card is blocked. Would you like a replacement?",
+    "partnerBn": "হয়ে গেছে, আপনার পুরনো কার্ড ব্লক করা হয়েছে। নতুন কার্ড নেবেন কি?",
+    "goalBn": "একটি নতুন কার্ড ইস্যু করার অনুরোধ করুন",
+    "replyEn": "Issue a new card.",
+    "replyBn": "নতুন কার্ড দিন।",
+    "phonetic": "/ˈɪʃuː ə njuː kɑːrd/",
+    "wrongOptions": [
+      { "en": "Please close my account.", "bn": "আমার অ্যাকাউন্ট বন্ধ করুন।" },
+      { "en": "Print my old statement.", "bn": "পুরনো স্টেটমেন্ট প্রিন্ট করুন।" }
+    ],
+    "tipBn": "ব্যাংকের ভাষায় নতুন কার্ড বানানোকে 'issue a new card' বলে।"
+  },
+  {
+    "id": 7,
+    "partnerEn": "Of course, I've submitted the request for your new debit card.",
+    "partnerBn": "অবশ্যই, আপনার নতুন ডেবিট কার্ডের রিকোয়েস্ট দিয়ে দিয়েছি।",
+    "goalBn": "নতুন কার্ডের জন্য কোনো ফি লাগবে কিনা জিজ্ঞেস করুন",
+    "replyEn": "Any replacement fee?",
+    "replyBn": "কোনো ফি লাগবে?",
+    "phonetic": "/ˈeni rɪˈpleɪsmənt fiː/",
+    "wrongOptions": [
+      { "en": "What's the loan rate?", "bn": "লোনের সুদের হার কত?" },
+      { "en": "Where's the nearest ATM?", "bn": "কাছের এটিএম বুথ কোথায়?" }
+    ],
+    "tipBn": "কোনো সার্ভিসের চার্জ জানতে সংক্ষেপে 'Any replacement fee?' বলা সবচেয়ে সহজ।"
+  },
+  {
+    "id": 8,
+    "partnerEn": "No charge for fraud cases. Anything else I can update today?",
+    "partnerBn": "ফ্রড কেসে কোনো চার্জ নেই। আজ আর কিছু আপডেট করতে হবে কি?",
+    "goalBn": "আপনার ফোন নম্বরটা আপডেট করে দিতে বলুন",
+    "replyEn": "Update my phone number.",
+    "replyBn": "নম্বর আপডেট করুন।",
+    "phonetic": "/ʌpˈdeɪt maɪ foʊn ˈnʌmbər/",
+    "wrongOptions": [
+      { "en": "Cancel my SMS alerts.", "bn": "এসএমএস অ্যালার্ট বন্ধ করুন।" },
+      { "en": "Change my bank branch.", "bn": "আমার ব্রাঞ্চ বদলে দিন।" }
+    ],
+    "tipBn": "তথ্য হালনাগাদ করতে 'Update my phone number' খুব স্পষ্ট ও স্বাভাবিক।"
+  },
+  {
+    "id": 9,
+    "partnerEn": "Your phone number is updated now. You'll get SMS updates soon.",
+    "partnerBn": "আপনার ফোন নম্বর আপডেট হয়ে গেছে। শিগগিরই এসএমএস আপডেট পাবেন।",
+    "goalBn": "নতুন কার্ডটা হাতে পেতে কত দিন লাগবে জানুন",
+    "replyEn": "How long for delivery?",
+    "replyBn": "কত দিন লাগবে?",
+    "phonetic": "/haʊ lɒŋ fɔːr dɪˈlɪvəri/",
+    "wrongOptions": [
+      { "en": "When do you close?", "bn": "ব্যাংক কয়টায় বন্ধ হয়?" },
+      { "en": "What's my current balance?", "bn": "আমার অ্যাকাউন্টে কত আছে?" }
+    ],
+    "tipBn": "সময় জানতে 'How long for delivery?' ব্যবহার করা সবচেয়ে সহজ ও স্বাভাবিক।"
+  },
+  {
+    "id": 10,
+    "partnerEn": "Five working days, and we'll text you once it's ready.",
+    "partnerBn": "পাঁচ কর্মদিবস লাগবে, রেডি হলে আমরা মেসেজ দিয়ে জানাব।",
+    "goalBn": "সমস্যাটা দ্রুত সমাধান করার জন্য ধন্যবাদ দিন",
+    "replyEn": "Thanks for sorting it.",
+    "replyBn": "সমাধানের জন্য ধন্যবাদ।",
+    "phonetic": "/θæŋks fɔːr ˈsɔːrtɪŋ ɪt/",
+    "wrongOptions": [
+      { "en": "I'm not happy here.", "bn": "আমি এখানে খুশি নই।" },
+      { "en": "Call me back later.", "bn": "পরে আমাকে কল করুন।" }
+    ],
+    "tipBn": "'Sorting it' মানে ঝামেলা গুছিয়ে সমাধান করা—খুব ন্যাচারাল ইংরেজি!"
+  }
+]
