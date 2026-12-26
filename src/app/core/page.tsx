@@ -213,6 +213,34 @@ export default function CorePage() {
               );
             })}
           </div>
+
+          {/* Dedicated Computer-Delivered IELTS Mock Test Section */}
+          <div className="mt-7 rounded-2xl border border-emerald-300/35 bg-gradient-to-r from-cyan-400/14 via-slate-900/90 to-emerald-400/14 p-5 shadow-xl shadow-black/25 sm:p-6">
+            <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-center">
+              <div className="min-w-0">
+                <div className="flex flex-wrap items-center gap-2">
+                  <span className="rounded-full border border-emerald-300/45 bg-emerald-400/20 px-2.5 py-0.5 text-[10.5px] font-extrabold uppercase tracking-wider text-emerald-200">
+                    IDP / CAMBRIDGE CDI INTERFACE
+                  </span>
+                  <span className="text-xs font-bold text-cyan-200">
+                    🎧 Listening &amp; 📖 Reading
+                  </span>
+                </div>
+                <h2 className="mt-2 text-xl font-extrabold text-white sm:text-2xl">
+                  🎓 IELTS Computer-Delivered Mock Tests (20 Full Tests)
+                </h2>
+                <p className="mt-1 text-xs font-medium text-slate-300 sm:text-sm">
+                  আসল কম্পিউটার-বেসড পরীক্ষার মতো Split-Screen, Highlight, Notes, টাইমার ও ইনস্ট্যান্ট Band Score — Test 01 সবার জন্য ফ্রি!
+                </p>
+              </div>
+              <Link
+                href="/ielts-mock"
+                className="shrink-0 rounded-xl bg-gradient-to-r from-cyan-300 to-emerald-300 px-5 py-3 text-center text-xs font-extrabold text-[#0f0f1a] shadow-md transition hover:brightness-110 sm:text-sm"
+              >
+                মক টেস্ট শুরু করুন →
+              </Link>
+            </div>
+          </div>
         </section>
       </main>
     </div>

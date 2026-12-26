@@ -1049,7 +1049,7 @@ export default function DashboardPage() {
                 </span>
               </div>
               <h2 className="mt-1.5 text-lg font-extrabold text-white sm:text-xl">
-                🎓 IELTS Mock Test Center (5 Full Academic Tests)
+                🎓 IELTS Mock Test Center (20 Full Academic Tests)
               </h2>
               <p className="mt-0.5 text-xs font-medium text-slate-300 sm:text-sm">
                 Test 01 ফ্রি ডেমো · প্রিমিয়াম ইউজারদের জন্য লাইফটাইম ফ্রি কম্পিউটার-বেসড মক টেস্ট।

@@ -23,6 +23,7 @@ export default function IeltsMockLobbyPage() {
   const [isPremium, setIsPremium] = useState(() => Boolean(initialPremium?.isPremium));
   const [premiumReady, setPremiumReady] = useState(() => Boolean(initialPremium?.hasSession));
   const [attempts, setAttempts] = useState<IeltsMockAttempt[]>(() => getLocalIeltsAttemptsSync());
+  const [filter, setFilter] = useState<"all" | "done" | "pending">("all");
 
   useEffect(() => {
     let active = true;
@@ -125,7 +126,7 @@ export default function IeltsMockLobbyPage() {
           {premiumReady && !isPremium ? (
             <div className="mt-4 flex flex-wrap items-center justify-between gap-2.5 rounded-xl border border-amber-300/35 bg-gradient-to-r from-amber-400/12 via-cyan-400/10 to-emerald-400/10 px-4 py-3">
               <p className="text-xs font-bold text-amber-100 sm:text-sm">
-                🎁 Test 01 সবার জন্য ফ্রি! Test 02–05 সহ লাইফটাইম ফ্রি মক টেস্ট আনলক করতে প্রিমিয়াম নিন।
+                🎁 Test 01 সবার জন্য ফ্রি! Test 02–20 সহ ২০টি ফুল কম্পিউটার-বেসড মক টেস্ট লাইফটাইম ফ্রি পেতে প্রিমিয়াম নিন।
               </p>
               <Link
                 href="/payment"
@@ -137,9 +138,45 @@ export default function IeltsMockLobbyPage() {
             </div>
           ) : null}
 
+          {/* Filter Bar */}
+          <div className="mt-5 flex flex-wrap items-center justify-between gap-2">
+            <p className="text-xs font-bold text-slate-300 sm:text-sm">
+              মোট {IELTS_MOCK_TESTS.length}টি পূর্ণাঙ্গ Academic Mock Test (১,৬০০ প্রশ্ন)
+            </p>
+            <div className="flex items-center gap-1.5">
+              {(
+                [
+                  { id: "all", label: `সব (${IELTS_MOCK_TESTS.length})` },
+                  { id: "done", label: "সম্পন্ন" },
+                  { id: "pending", label: "বাকি আছে" },
+                ] as const
+              ).map((tab) => (
+                <button
+                  key={tab.id}
+                  type="button"
+                  onClick={() => setFilter(tab.id)}
+                  className={`cursor-pointer rounded-lg border px-2.5 py-1 text-xs font-bold transition ${
+                    filter === tab.id
+                      ? "border-cyan-300/60 bg-cyan-400/20 text-cyan-100"
+                      : "border-white/15 bg-white/5 text-slate-300 hover:bg-white/10"
+                  }`}
+                >
+                  {tab.label}
+                </button>
+              ))}
+            </div>
+          </div>
+
           {/* Mock Test Cards Grid */}
-          <div className="mt-5 grid grid-cols-1 gap-4 md:grid-cols-2">
-            {IELTS_MOCK_TESTS.map((test) => {
+          <div className="mt-3.5 grid grid-cols-1 gap-4 md:grid-cols-2">
+            {IELTS_MOCK_TESTS.filter((test) => {
+              const hasAttempt =
+                getBestBandForTest(attempts, test.slug, "listening") !== null ||
+                getBestBandForTest(attempts, test.slug, "reading") !== null;
+              if (filter === "done") return hasAttempt;
+              if (filter === "pending") return !hasAttempt;
+              return true;
+            }).map((test) => {
               const locked = !test.isFree && (!premiumReady || !isPremium);
               const bestL = getBestBandForTest(attempts, test.slug, "listening");
               const bestR = getBestBandForTest(attempts, test.slug, "reading");

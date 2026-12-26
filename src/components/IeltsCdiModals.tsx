@@ -267,3 +267,240 @@ export function IeltsCdiHelpModal({ open, onClose, module }: HelpModalProps) {
     </div>
   );
 }
+
+type SubmitModalProps = {
+  open: boolean;
+  onClose: () => void;
+  onConfirmSubmit: () => void;
+  module: "reading" | "listening";
+  totalQuestions: number;
+  answeredCount: number;
+  unansweredNumbers: number[];
+  flaggedNumbers: number[];
+  onJumpToQuestion: (qNum: number) => void;
+};
+
+export function IeltsCdiSubmitModal({
+  open,
+  onClose,
+  onConfirmSubmit,
+  module,
+  totalQuestions,
+  answeredCount,
+  unansweredNumbers,
+  flaggedNumbers,
+  onJumpToQuestion,
+}: SubmitModalProps) {
+  if (!open) return null;
+
+  return (
+    <div
+      className="fixed inset-0 z-50 flex items-center justify-center bg-black/65 p-2.5 backdrop-blur-xs sm:p-4"
+      onClick={onClose}
+    >
+      <div
+        role="dialog"
+        aria-modal="true"
+        aria-label="Submit Exam Review"
+        onClick={(e) => e.stopPropagation()}
+        className="flex max-h-[92dvh] w-full max-w-md flex-col overflow-hidden rounded-xl border border-gray-300 bg-white text-gray-900 shadow-2xl"
+      >
+        <div className="flex shrink-0 items-center justify-between border-b border-gray-200 bg-gray-50 px-4 py-3">
+          <h2 className="text-sm font-bold text-gray-900">
+            Finish {module === "reading" ? "Academic Reading" : "Listening"} Test?
+          </h2>
+          <button
+            type="button"
+            onClick={onClose}
+            aria-label="Close"
+            className="flex h-7 w-7 cursor-pointer items-center justify-center rounded-md border border-gray-300 bg-white text-xs font-bold text-gray-700 hover:bg-gray-100"
+          >
+            ✕
+          </button>
+        </div>
+
+        <div className="flex-1 space-y-3 overflow-y-auto p-4">
+          <div className="grid grid-cols-3 gap-2 text-center">
+            <div className="rounded-lg border border-emerald-200 bg-emerald-50 p-2">
+              <p className="text-[10px] font-bold uppercase text-emerald-700">Answered</p>
+              <p className="mt-0.5 text-lg font-black text-emerald-800">
+                {answeredCount}/{totalQuestions}
+              </p>
+            </div>
+            <div className="rounded-lg border border-gray-200 bg-gray-50 p-2">
+              <p className="text-[10px] font-bold uppercase text-gray-600">Unanswered</p>
+              <p className="mt-0.5 text-lg font-black text-gray-900">
+                {unansweredNumbers.length}
+              </p>
+            </div>
+            <div className="rounded-lg border border-amber-200 bg-amber-50 p-2">
+              <p className="text-[10px] font-bold uppercase text-amber-700">Flagged</p>
+              <p className="mt-0.5 text-lg font-black text-amber-800">
+                {flaggedNumbers.length}
+              </p>
+            </div>
+          </div>
+
+          {unansweredNumbers.length > 0 ? (
+            <div className="rounded-lg border border-gray-200 bg-gray-50 p-2.5">
+              <p className="text-[11px] font-bold text-gray-700">
+                Unanswered questions (click to jump):
+              </p>
+              <div className="mt-1.5 flex flex-wrap gap-1">
+                {unansweredNumbers.slice(0, 20).map((n) => (
+                  <button
+                    key={n}
+                    type="button"
+                    onClick={() => {
+                      onClose();
+                      onJumpToQuestion(n);
+                    }}
+                    className="h-6 min-w-[24px] cursor-pointer rounded border border-gray-300 bg-white px-1 text-[11px] font-bold text-gray-800 hover:border-blue-600 hover:text-blue-700"
+                  >
+                    {n}
+                  </button>
+                ))}
+                {unansweredNumbers.length > 20 ? (
+                  <span className="self-center text-[11px] font-semibold text-gray-500">
+                    +{unansweredNumbers.length - 20} more
+                  </span>
+                ) : null}
+              </div>
+            </div>
+          ) : null}
+
+          {flaggedNumbers.length > 0 ? (
+            <div className="rounded-lg border border-amber-200 bg-amber-50/70 p-2.5">
+              <p className="text-[11px] font-bold text-amber-900">
+                Flagged for review (click to jump):
+              </p>
+              <div className="mt-1.5 flex flex-wrap gap-1">
+                {flaggedNumbers.map((n) => (
+                  <button
+                    key={n}
+                    type="button"
+                    onClick={() => {
+                      onClose();
+                      onJumpToQuestion(n);
+                    }}
+                    className="h-6 min-w-[24px] cursor-pointer rounded border border-amber-400 bg-amber-100 px-1 text-[11px] font-bold text-amber-950 hover:bg-amber-200"
+                  >
+                    {n}
+                  </button>
+                ))}
+              </div>
+            </div>
+          ) : null}
+
+          <p className="text-xs text-gray-600">
+            Once submitted, your answers will be graded immediately and your official IELTS Band Score will be displayed.
+          </p>
+        </div>
+
+        <div className="flex shrink-0 items-center justify-between gap-2 border-t border-gray-200 bg-gray-50 px-4 py-2.5">
+          <button
+            type="button"
+            onClick={onClose}
+            className="cursor-pointer rounded-lg border border-gray-300 bg-white px-3.5 py-2 text-xs font-bold text-gray-800 hover:bg-gray-100"
+          >
+            ← Return to Test
+          </button>
+          <button
+            type="button"
+            onClick={() => {
+              onClose();
+              onConfirmSubmit();
+            }}
+            className="cursor-pointer rounded-lg bg-[#1d4ed8] px-4 py-2 text-xs font-bold text-white hover:bg-[#1e40af]"
+          >
+            Confirm &amp; Submit ✓
+          </button>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+type NoteModalProps = {
+  open: boolean;
+  quote: string;
+  initialText?: string;
+  onClose: () => void;
+  onSave: (noteText: string) => void;
+};
+
+export function IeltsCdiNoteModal({
+  open,
+  quote,
+  initialText = "",
+  onClose,
+  onSave,
+}: NoteModalProps) {
+  if (!open) return null;
+
+  return (
+    <div
+      className="fixed inset-0 z-50 flex items-center justify-center bg-black/60 p-2.5 backdrop-blur-xs sm:p-4"
+      onClick={onClose}
+    >
+      <form
+        role="dialog"
+        aria-modal="true"
+        aria-label="Add Exam Note"
+        onClick={(e) => e.stopPropagation()}
+        onSubmit={(e) => {
+          e.preventDefault();
+          const formData = new FormData(e.currentTarget);
+          const val = String(formData.get("noteText") ?? "").trim();
+          if (val) onSave(val);
+          onClose();
+        }}
+        className="flex max-h-[92dvh] w-full max-w-md flex-col overflow-hidden rounded-xl border border-gray-300 bg-white text-gray-900 shadow-2xl"
+      >
+        <div className="flex shrink-0 items-center justify-between border-b border-gray-200 bg-amber-50 px-4 py-2.5">
+          <h2 className="text-sm font-bold text-amber-950">📝 Add Study Note</h2>
+          <button
+            type="button"
+            onClick={onClose}
+            aria-label="Close note modal"
+            className="flex h-7 w-7 cursor-pointer items-center justify-center rounded-md border border-amber-300 bg-white text-xs font-bold text-gray-700 hover:bg-gray-100"
+          >
+            ✕
+          </button>
+        </div>
+
+        <div className="flex-1 space-y-2.5 overflow-y-auto p-4">
+          {quote ? (
+            <p className="rounded border border-amber-200 bg-amber-50/70 px-2.5 py-1.5 text-xs italic text-gray-700">
+              &ldquo;{quote}&rdquo;
+            </p>
+          ) : null}
+          <textarea
+            name="noteText"
+            defaultValue={initialText}
+            rows={3}
+            autoFocus
+            placeholder="Write your note here..."
+            className="w-full rounded-lg border border-gray-300 bg-white p-2.5 text-sm text-gray-900 focus:border-blue-600 focus:outline-none"
+          />
+        </div>
+
+        <div className="flex shrink-0 items-center justify-end gap-2 border-t border-gray-200 bg-gray-50 px-4 py-2.5">
+          <button
+            type="button"
+            onClick={onClose}
+            className="cursor-pointer rounded-lg border border-gray-300 bg-white px-3 py-1.5 text-xs font-bold text-gray-700 hover:bg-gray-100"
+          >
+            Cancel
+          </button>
+          <button
+            type="submit"
+            className="cursor-pointer rounded-lg bg-[#111827] px-4 py-1.5 text-xs font-bold text-white hover:bg-black"
+          >
+            Save Note
+          </button>
+        </div>
+      </form>
+    </div>
+  );
+}

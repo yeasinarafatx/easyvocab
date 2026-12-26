@@ -12,6 +12,12 @@ import {
   type UserProfilePrefs,
 } from "@/lib/avatarProfile";
 import { getLocalStreakSync, getStudyDaysSync, syncStreakFromCloud } from "@/lib/activityTracker";
+import { formatBand } from "@/lib/ieltsMock";
+import {
+  getLocalIeltsAttemptsSync,
+  syncIeltsAttemptsWithCloud,
+  type IeltsMockAttempt,
+} from "@/lib/ieltsMockProgress";
 import { fetchPremiumSnapshot } from "@/lib/premium";
 import { syncProgressWithCloud } from "@/lib/progressSync";
 import { supabase } from "@/lib/supabase";
@@ -157,6 +163,9 @@ export default function ProfilePage() {
   const [streak, setStreak] = useState(() => getLocalStreakSync());
   const [studyDays, setStudyDays] = useState<string[]>(() => getStudyDaysSync());
   const [recentHistory, setRecentHistory] = useState<RecentHistoryItem[]>([]);
+  const [ieltsAttempts, setIeltsAttempts] = useState<IeltsMockAttempt[]>(() =>
+    getLocalIeltsAttemptsSync()
+  );
 
   const readLocalProgress = () => {
     if (typeof window === "undefined") return;
@@ -255,6 +264,9 @@ export default function ProfilePage() {
           setStreak(syncedStreak);
           setStudyDays(getStudyDaysSync());
         }
+      });
+      void syncIeltsAttemptsWithCloud().then((merged) => {
+        if (active) setIeltsAttempts(merged);
       });
     };
 
@@ -625,6 +637,54 @@ export default function ProfilePage() {
               );
             })}
           </div>
+        </section>
+
+        {/* IELTS Mock Test Performance & History */}
+        <section className="mt-5 rounded-2xl border border-cyan-200/20 bg-slate-900/75 p-4 shadow-xl backdrop-blur-xl sm:rounded-3xl sm:p-6">
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <h2 className="text-base font-extrabold text-white sm:text-lg">
+                🎓 IELTS Mock Test প্রগ্রেস
+              </h2>
+              <p className="text-xs font-semibold text-slate-300">
+                Listening ও Reading মক টেস্টের ব্যান্ড স্কোর হিস্ট্রি
+              </p>
+            </div>
+            <Link
+              href="/ielts-mock"
+              className="rounded-xl border border-cyan-300/40 bg-cyan-400/15 px-3 py-1.5 text-xs font-extrabold text-cyan-100 hover:bg-cyan-400/25"
+            >
+              মক টেস্ট দিন →
+            </Link>
+          </div>
+
+          {ieltsAttempts.length === 0 ? (
+            <p className="mt-3 text-xs font-semibold text-slate-300 sm:text-sm">
+              এখনও কোনো IELTS Mock Test দেওয়া হয়নি। Test 01 ফ্রি ডেমো দিয়ে আপনার Band Score যাচাই করুন!
+            </p>
+          ) : (
+            <div className="mt-3.5 grid gap-2 sm:grid-cols-2">
+              {ieltsAttempts.slice(0, 6).map((a) => (
+                <Link
+                  key={a.id}
+                  href={`/ielts-mock/${a.testSlug}/${a.module}`}
+                  className="flex items-center justify-between gap-2 rounded-xl border border-white/10 bg-white/[0.04] px-3.5 py-2.5 transition hover:border-cyan-300/40 hover:bg-white/[0.08]"
+                >
+                  <div className="min-w-0">
+                    <p className="truncate text-xs font-extrabold capitalize text-white sm:text-sm">
+                      {a.module === "listening" ? "🎧" : "📖"} {a.testSlug.replace("-", " ")} · {a.module}
+                    </p>
+                    <p className="text-[11px] font-semibold text-slate-300">
+                      সঠিক: {a.correctCount}/{a.totalQuestions}
+                    </p>
+                  </div>
+                  <span className="shrink-0 rounded-lg border border-emerald-300/40 bg-emerald-400/15 px-2.5 py-1 text-xs font-black text-emerald-200">
+                    Band {formatBand(a.bandScore)}
+                  </span>
+                </Link>
+              ))}
+            </div>
+          )}
         </section>
 
         {/* Recent Learning History */}

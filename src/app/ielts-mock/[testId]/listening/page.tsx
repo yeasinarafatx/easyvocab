@@ -7,6 +7,7 @@ import {
   getCdiTheme,
   IeltsCdiHelpModal,
   IeltsCdiOptionsModal,
+  IeltsCdiSubmitModal,
   type CdiContrast,
   type CdiTextSize,
 } from "@/components/IeltsCdiModals";
@@ -53,6 +54,9 @@ export default function IeltsListeningExamPage() {
   const [textSize, setTextSize] = useState<CdiTextSize>("standard");
   const [optionsOpen, setOptionsOpen] = useState(false);
   const [helpOpen, setHelpOpen] = useState(false);
+  const [submitModalOpen, setSubmitModalOpen] = useState(false);
+  const [strictExamMode, setStrictExamMode] = useState(false);
+  const [playedParts, setPlayedParts] = useState<Set<number>>(new Set());
 
   const [answers, setAnswers] = useState<Record<number, string>>({});
   const [flagged, setFlagged] = useState<Set<number>>(new Set());
@@ -147,42 +151,43 @@ export default function IeltsListeningExamPage() {
     }
   }, [activePart, volume]);
 
+  const executeSubmit = useCallback(() => {
+    if (!testData || submittedRef.current) return;
+    if (audioRef.current) audioRef.current.pause();
+    submittedRef.current = true;
+    const elapsed = Math.max(1, Math.round((Date.now() - startedAtRef.current) / 1000));
+    setTimeSpent(elapsed);
+    setSubmitted(true);
+    playSound("winner");
+
+    const partScores = testData.parts.map((p) => {
+      const qs = p.groups.flatMap((g) => g.questions);
+      return qs.filter((q) => isIeltsAnswerCorrect(q, answers[q.number])).length;
+    });
+    const totalCorrect = partScores.reduce((a, b) => a + b, 0);
+    const band = calculateIeltsBand("listening", totalCorrect);
+
+    void saveIeltsMockAttempt({
+      testSlug: testId,
+      module: "listening",
+      correctCount: totalCorrect,
+      totalQuestions: allQuestions.length,
+      bandScore: band,
+      partScores,
+      timeSpentSeconds: elapsed,
+    });
+  }, [testData, answers, allQuestions.length, testId]);
+
   const handleSubmit = useCallback(
     (auto = false) => {
       if (!testData || submittedRef.current) return;
-      if (!auto) {
-        const answeredCount = Object.values(answers).filter((v) => v.trim()).length;
-        const ok = window.confirm(
-          `You have answered ${answeredCount} of ${allQuestions.length} questions. Are you sure you want to submit your Listening test?`
-        );
-        if (!ok) return;
+      if (auto) {
+        executeSubmit();
+      } else {
+        setSubmitModalOpen(true);
       }
-
-      if (audioRef.current) audioRef.current.pause();
-      submittedRef.current = true;
-      const elapsed = Math.max(1, Math.round((Date.now() - startedAtRef.current) / 1000));
-      setTimeSpent(elapsed);
-      setSubmitted(true);
-      playSound("winner");
-
-      const partScores = testData.parts.map((p) => {
-        const qs = p.groups.flatMap((g) => g.questions);
-        return qs.filter((q) => isIeltsAnswerCorrect(q, answers[q.number])).length;
-      });
-      const totalCorrect = partScores.reduce((a, b) => a + b, 0);
-      const band = calculateIeltsBand("listening", totalCorrect);
-
-      void saveIeltsMockAttempt({
-        testSlug: testId,
-        module: "listening",
-        correctCount: totalCorrect,
-        totalQuestions: allQuestions.length,
-        bandScore: band,
-        partScores,
-        timeSpentSeconds: elapsed,
-      });
     },
-    [testData, answers, allQuestions.length, testId]
+    [testData, executeSubmit]
   );
 
   useEffect(() => {
@@ -204,11 +209,13 @@ export default function IeltsListeningExamPage() {
     const el = audioRef.current;
     if (!el) return;
     if (el.paused) {
+      if (strictExamMode && playedParts.has(activePart)) return;
       el.volume = volume;
       void el.play().catch(() => {
         setAudioError("Click Play again to start audio.");
       });
     } else {
+      if (strictExamMode) return;
       el.pause();
     }
   };
@@ -449,7 +456,10 @@ export default function IeltsListeningExamPage() {
                 setAudioError(null);
               }}
               onPause={() => setIsPlaying(false)}
-              onEnded={() => setIsPlaying(false)}
+              onEnded={() => {
+                setIsPlaying(false);
+                setPlayedParts((prev) => new Set(prev).add(currentPart.part));
+              }}
               onLoadedMetadata={(e) => setAudioDuration(e.currentTarget.duration || 0)}
               onTimeUpdate={(e) => setAudioCurrent(e.currentTarget.currentTime || 0)}
               onError={() => {
@@ -459,10 +469,17 @@ export default function IeltsListeningExamPage() {
             />
             <button
               type="button"
+              disabled={strictExamMode && (isPlaying || playedParts.has(currentPart.part))}
               onClick={togglePlay}
-              className={`shrink-0 cursor-pointer rounded px-3 py-1 text-xs font-bold transition ${theme.accentBg}`}
+              className={`shrink-0 cursor-pointer rounded px-3 py-1 text-xs font-bold transition disabled:cursor-not-allowed disabled:opacity-60 ${theme.accentBg}`}
             >
-              {isPlaying ? "⏸ Pause" : `▶ Play Part ${currentPart.part}`}
+              {strictExamMode && isPlaying
+                ? "● LIVE EXAM"
+                : strictExamMode && playedParts.has(currentPart.part)
+                  ? "✓ Played (1x)"
+                  : isPlaying
+                    ? "⏸ Pause"
+                    : `▶ Play Part ${currentPart.part}`}
             </button>
             <span className="font-mono text-[11px] font-bold tabular-nums">
               {formatClock(audioCurrent)}
@@ -472,18 +489,32 @@ export default function IeltsListeningExamPage() {
               min={0}
               max={audioDuration || 1}
               step={0.5}
+              disabled={strictExamMode}
               value={audioCurrent}
               onChange={(e) => {
+                if (strictExamMode) return;
                 const val = Number(e.target.value);
                 if (audioRef.current) audioRef.current.currentTime = val;
                 setAudioCurrent(val);
               }}
               aria-label="Audio progress"
-              className="h-1.5 flex-1 cursor-pointer accent-[#1d4ed8]"
+              className="h-1.5 flex-1 cursor-pointer accent-[#1d4ed8] disabled:cursor-not-allowed disabled:opacity-60"
             />
             <span className={`font-mono text-[11px] font-bold tabular-nums ${theme.mutedText}`}>
               {formatClock(audioDuration)}
             </span>
+            <button
+              type="button"
+              onClick={() => setStrictExamMode((v) => !v)}
+              title="Toggle between Strict Real Exam (1x play, no pause) and Practice Mode"
+              className={`shrink-0 cursor-pointer rounded border px-2 py-1 text-[10.5px] font-bold transition ${
+                strictExamMode
+                  ? "border-red-600 bg-red-600 text-white"
+                  : `${theme.border} ${theme.surfaceBg} ${theme.text}`
+              }`}
+            >
+              {strictExamMode ? "🎯 Exam (1x)" : "🔁 Practice"}
+            </button>
           </div>
         </div>
         {audioError ? (
@@ -625,6 +656,19 @@ export default function IeltsListeningExamPage() {
         open={helpOpen}
         onClose={() => setHelpOpen(false)}
         module="listening"
+      />
+      <IeltsCdiSubmitModal
+        open={submitModalOpen}
+        onClose={() => setSubmitModalOpen(false)}
+        onConfirmSubmit={executeSubmit}
+        module="listening"
+        totalQuestions={allQuestions.length}
+        answeredCount={Object.values(answers).filter((v) => v.trim()).length}
+        unansweredNumbers={allQuestions
+          .filter((q) => !answers[q.number]?.trim())
+          .map((q) => q.number)}
+        flaggedNumbers={Array.from(flagged).sort((a, b) => a - b)}
+        onJumpToQuestion={handleJumpToQuestion}
       />
     </div>
   );

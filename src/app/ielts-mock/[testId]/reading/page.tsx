@@ -7,7 +7,9 @@ import {
   getCdiTextSizeClass,
   getCdiTheme,
   IeltsCdiHelpModal,
+  IeltsCdiNoteModal,
   IeltsCdiOptionsModal,
+  IeltsCdiSubmitModal,
   type CdiContrast,
   type CdiTextSize,
 } from "@/components/IeltsCdiModals";
@@ -59,6 +61,17 @@ export default function IeltsReadingExamPage() {
   const [showExactClock, setShowExactClock] = useState(true);
   const [optionsOpen, setOptionsOpen] = useState(false);
   const [helpOpen, setHelpOpen] = useState(false);
+  const [submitModalOpen, setSubmitModalOpen] = useState(false);
+  const [noteModalState, setNoteModalState] = useState<{ open: boolean; quote: string }>({
+    open: false,
+    quote: "",
+  });
+  const [contextMenu, setContextMenu] = useState<{
+    x: number;
+    y: number;
+    targetMark: HTMLElement | null;
+    hasSelection: boolean;
+  } | null>(null);
   const [notesOpen, setNotesOpen] = useState(false);
   const [notes, setNotes] = useState<Array<{ id: string; quote: string; text: string }>>([]);
 
@@ -159,41 +172,42 @@ export default function IeltsReadingExamPage() {
     return map;
   }, [testData]);
 
+  const executeSubmit = useCallback(() => {
+    if (!testData || submittedRef.current) return;
+    submittedRef.current = true;
+    const elapsed = Math.max(1, Math.round((Date.now() - startedAtRef.current) / 1000));
+    setTimeSpent(elapsed);
+    setSubmitted(true);
+    playSound("winner");
+
+    const partScores = testData.passages.map((p) => {
+      const qs = p.groups.flatMap((g) => g.questions);
+      return qs.filter((q) => isIeltsAnswerCorrect(q, answers[q.number])).length;
+    });
+    const totalCorrect = partScores.reduce((a, b) => a + b, 0);
+    const band = calculateIeltsBand("reading", totalCorrect);
+
+    void saveIeltsMockAttempt({
+      testSlug: testId,
+      module: "reading",
+      correctCount: totalCorrect,
+      totalQuestions: allQuestions.length,
+      bandScore: band,
+      partScores,
+      timeSpentSeconds: elapsed,
+    });
+  }, [testData, answers, allQuestions.length, testId]);
+
   const handleSubmit = useCallback(
     (auto = false) => {
       if (!testData || submittedRef.current) return;
-      if (!auto) {
-        const answeredCount = Object.values(answers).filter((v) => v.trim()).length;
-        const ok = window.confirm(
-          `You have answered ${answeredCount} of ${allQuestions.length} questions. Are you sure you want to submit your Reading test?`
-        );
-        if (!ok) return;
+      if (auto) {
+        executeSubmit();
+      } else {
+        setSubmitModalOpen(true);
       }
-
-      submittedRef.current = true;
-      const elapsed = Math.max(1, Math.round((Date.now() - startedAtRef.current) / 1000));
-      setTimeSpent(elapsed);
-      setSubmitted(true);
-      playSound("winner");
-
-      const partScores = testData.passages.map((p) => {
-        const qs = p.groups.flatMap((g) => g.questions);
-        return qs.filter((q) => isIeltsAnswerCorrect(q, answers[q.number])).length;
-      });
-      const totalCorrect = partScores.reduce((a, b) => a + b, 0);
-      const band = calculateIeltsBand("reading", totalCorrect);
-
-      void saveIeltsMockAttempt({
-        testSlug: testId,
-        module: "reading",
-        correctCount: totalCorrect,
-        totalQuestions: allQuestions.length,
-        bandScore: band,
-        partScores,
-        timeSpentSeconds: elapsed,
-      });
     },
-    [testData, answers, allQuestions.length, testId]
+    [testData, executeSubmit]
   );
 
   useEffect(() => {
@@ -241,16 +255,33 @@ export default function IeltsReadingExamPage() {
   const handleAddNoteFromSelection = () => {
     if (typeof window === "undefined") return;
     const selectedText = window.getSelection()?.toString().trim() ?? "";
-    const noteText = window.prompt(
-      selectedText ? `Add note for: "${selectedText.slice(0, 60)}"` : "Enter a study note:"
-    );
-    if (!noteText || !noteText.trim()) return;
     if (selectedText) handleHighlightSelection();
-    setNotes((prev) => [
-      { id: String(Date.now()), quote: selectedText.slice(0, 80), text: noteText.trim() },
-      ...prev,
-    ]);
-    setNotesOpen(true);
+    setNoteModalState({ open: true, quote: selectedText.slice(0, 120) });
+  };
+
+  const handlePassageContextMenu = (e: React.MouseEvent<HTMLDivElement>) => {
+    const sel = window.getSelection();
+    const hasSelection = Boolean(sel && !sel.isCollapsed && sel.toString().trim().length > 0);
+    const targetEl = e.target as HTMLElement | null;
+    const markEl = targetEl?.closest("mark.ielts-hl") as HTMLElement | null;
+
+    if (!hasSelection && !markEl) return;
+    e.preventDefault();
+    const maxX = typeof window !== "undefined" ? window.innerWidth - 190 : e.clientX;
+    const maxY = typeof window !== "undefined" ? window.innerHeight - 150 : e.clientY;
+    setContextMenu({
+      x: Math.max(8, Math.min(e.clientX, maxX)),
+      y: Math.max(8, Math.min(e.clientY, maxY)),
+      targetMark: markEl,
+      hasSelection,
+    });
+  };
+
+  const removeSingleMark = (mark: HTMLElement | null) => {
+    if (!mark || !mark.parentNode) return;
+    const parent = mark.parentNode;
+    while (mark.firstChild) parent.insertBefore(mark.firstChild, mark);
+    parent.removeChild(mark);
   };
 
   const handleClearHighlights = () => {
@@ -558,6 +589,10 @@ export default function IeltsReadingExamPage() {
         >
           <div
             ref={passageRef}
+            onContextMenu={handlePassageContextMenu}
+            onClick={() => {
+              if (contextMenu) setContextMenu(null);
+            }}
             className="flex-1 overflow-y-auto px-4 py-5 sm:px-7 sm:py-6"
           >
             <h1 className="text-lg font-bold leading-snug sm:text-2xl">
@@ -715,6 +750,66 @@ export default function IeltsReadingExamPage() {
         </div>
       </footer>
 
+      {/* Official Right-Click Context Menu (IDP / Cambridge CDI Feature) */}
+      {contextMenu ? (
+        <div
+          style={{ left: contextMenu.x, top: contextMenu.y }}
+          className="fixed z-50 w-44 overflow-hidden rounded-lg border border-gray-300 bg-white py-1 text-xs font-bold text-gray-900 shadow-2xl"
+          onMouseLeave={() => setContextMenu(null)}
+        >
+          {contextMenu.hasSelection ? (
+            <>
+              <button
+                type="button"
+                onClick={() => {
+                  handleHighlightSelection();
+                  setContextMenu(null);
+                }}
+                className="flex w-full cursor-pointer items-center gap-2 px-3 py-2 text-left hover:bg-amber-50"
+              >
+                <span>🖍</span>
+                <span>Highlight</span>
+              </button>
+              <button
+                type="button"
+                onClick={() => {
+                  handleAddNoteFromSelection();
+                  setContextMenu(null);
+                }}
+                className="flex w-full cursor-pointer items-center gap-2 px-3 py-2 text-left hover:bg-blue-50"
+              >
+                <span>📝</span>
+                <span>Add Note</span>
+              </button>
+            </>
+          ) : null}
+          {contextMenu.targetMark ? (
+            <button
+              type="button"
+              onClick={() => {
+                removeSingleMark(contextMenu.targetMark);
+                setContextMenu(null);
+              }}
+              className="flex w-full cursor-pointer items-center gap-2 px-3 py-2 text-left text-rose-700 hover:bg-rose-50"
+            >
+              <span>✕</span>
+              <span>Clear Highlight</span>
+            </button>
+          ) : null}
+          <button
+            type="button"
+            onClick={() => {
+              handleClearHighlights();
+              setContextMenu(null);
+            }}
+            className="flex w-full cursor-pointer items-center gap-2 border-t border-gray-100 px-3 py-2 text-left text-gray-600 hover:bg-gray-50"
+          >
+            <span>🧹</span>
+            <span>Clear All</span>
+          </button>
+        </div>
+      ) : null}
+
       <IeltsCdiOptionsModal
         open={optionsOpen}
         onClose={() => setOptionsOpen(false)}
@@ -727,6 +822,31 @@ export default function IeltsReadingExamPage() {
         open={helpOpen}
         onClose={() => setHelpOpen(false)}
         module="reading"
+      />
+      <IeltsCdiNoteModal
+        open={noteModalState.open}
+        quote={noteModalState.quote}
+        onClose={() => setNoteModalState({ open: false, quote: "" })}
+        onSave={(noteText) => {
+          setNotes((prev) => [
+            { id: String(Date.now()), quote: noteModalState.quote, text: noteText },
+            ...prev,
+          ]);
+          setNotesOpen(true);
+        }}
+      />
+      <IeltsCdiSubmitModal
+        open={submitModalOpen}
+        onClose={() => setSubmitModalOpen(false)}
+        onConfirmSubmit={executeSubmit}
+        module="reading"
+        totalQuestions={allQuestions.length}
+        answeredCount={Object.values(answers).filter((v) => v.trim()).length}
+        unansweredNumbers={allQuestions
+          .filter((q) => !answers[q.number]?.trim())
+          .map((q) => q.number)}
+        flaggedNumbers={Array.from(flagged).sort((a, b) => a - b)}
+        onJumpToQuestion={handleJumpToQuestion}
       />
     </div>
   );
