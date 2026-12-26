@@ -276,23 +276,23 @@ export default function StagePage() {
       <div className="pointer-events-none absolute -left-20 top-12 h-72 w-72 rounded-full bg-cyan-400/20 blur-3xl" />
       <div className="pointer-events-none absolute -right-24 bottom-0 h-80 w-80 rounded-full bg-emerald-300/15 blur-3xl" />
 
-      <main className="relative z-10 mx-auto w-full max-w-6xl px-4 py-10 sm:px-6 lg:px-10">
-        <section className="rounded-3xl border border-cyan-200/20 bg-gradient-to-br from-slate-900/80 via-slate-900/70 to-[#122531]/70 p-6 shadow-2xl shadow-black/35 backdrop-blur-xl sm:p-8 lg:p-10">
-          <div className="flex flex-col gap-4 border-b border-white/10 pb-6 sm:pb-8">
-            <div className="flex flex-wrap items-center justify-between gap-3">
-              <div>
-                <p className="text-xs font-semibold uppercase tracking-[0.2em] text-cyan-200">
+      <main className="relative z-10 mx-auto w-full max-w-6xl px-2.5 py-4 sm:px-6 sm:py-8 lg:px-10">
+        <section className="rounded-2xl border border-cyan-200/20 bg-gradient-to-br from-slate-900/80 via-slate-900/70 to-[#122531]/70 p-3.5 shadow-2xl shadow-black/35 backdrop-blur-xl sm:rounded-3xl sm:p-8 lg:p-10">
+          <div className="flex flex-col gap-3 border-b border-white/10 pb-4 sm:gap-4 sm:pb-7">
+            <div className="flex items-center justify-between gap-2.5">
+              <div className="min-w-0">
+                <p className="text-[10px] font-semibold uppercase tracking-[0.2em] text-cyan-200 sm:text-xs">
                   Vocab Speak
                 </p>
-                <h1 className="mt-1.5 text-2xl font-extrabold leading-tight sm:text-4xl">{config.bengali}</h1>
+                <h1 className="mt-1 truncate text-xl font-extrabold leading-tight sm:mt-1.5 sm:text-4xl">{config.bengali}</h1>
               </div>
 
               {isSpokenStage ? (
                 <Link
                   href={backHref}
-                  className="rounded-lg border border-white/25 bg-white/15 px-4 py-2 text-sm font-semibold text-slate-100 transition hover:bg-white/20 whitespace-nowrap"
+                  className="shrink-0 rounded-xl border border-white/25 bg-white/15 px-3 py-1.5 text-xs font-semibold text-slate-100 transition hover:bg-white/20 whitespace-nowrap sm:px-4 sm:py-2 sm:text-sm"
                 >
-                  {backLabel}
+                  ← <span className="hidden sm:inline">Dashboard</span><span className="sm:hidden">ড্যাশবোর্ড</span>
                 </Link>
               ) : null}
             </div>
@@ -359,52 +359,66 @@ export default function StagePage() {
             ) : null}
           </div>
 
-          <div className="mt-7 sm:mt-8">
-            {/* Clean 2-Track Switcher inside Spoken English: Zero-to-Spoken Patterns vs Real-Life Situations */}
+          <div className="mt-4 sm:mt-7">
+            {/* Clean Side-by-Side 2-Track Switcher on Mobile & Desktop: Zero to Spoken vs Real-Life Missions */}
             {isSpokenStage ? (
-              <div className="mb-6">
-                <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 sm:gap-4">
+              <div className="mb-5">
+                <div className="grid grid-cols-2 gap-2 rounded-2xl border border-white/12 bg-slate-950/65 p-1.5 sm:gap-3 sm:p-2">
                   <button
                     type="button"
                     onClick={() => handleSelectSpokenSection("patterns")}
-                    className={`cursor-pointer rounded-2xl border p-4 text-left transition sm:p-5 ${
+                    className={`flex cursor-pointer flex-col justify-between rounded-xl border p-2.5 text-left transition sm:p-4 ${
                       spokenSection === "patterns"
-                        ? "border-cyan-300/65 bg-gradient-to-br from-cyan-400/20 via-emerald-400/12 to-slate-900/80 shadow-lg shadow-cyan-500/10"
-                        : "border-white/15 bg-white/[0.04] hover:bg-white/[0.08]"
+                        ? "border-cyan-300/65 bg-gradient-to-br from-cyan-400/22 via-emerald-400/14 to-slate-900/85 shadow-md shadow-cyan-500/10"
+                        : "border-transparent bg-white/[0.03] hover:bg-white/[0.07]"
                     }`}
                   >
-                    <div className="flex items-center justify-between gap-2">
-                      <span className="text-base font-extrabold text-white sm:text-lg">
-                        🔥 Zero to Spoken
-                      </span>
-                      <span className="rounded-full border border-emerald-300/45 bg-emerald-400/20 px-2.5 py-0.5 text-[11px] font-bold text-emerald-200">
+                    <div className="flex items-center justify-between gap-1.5">
+                      <span className="text-base sm:text-xl">🔥</span>
+                      <span
+                        className={`rounded-full px-2 py-0.5 text-[10px] font-extrabold sm:text-[11px] ${
+                          spokenSection === "patterns"
+                            ? "border border-emerald-300/45 bg-emerald-400/20 text-emerald-200"
+                            : "bg-white/10 text-slate-300"
+                        }`}
+                      >
                         ২০ প্যাক
                       </span>
                     </div>
-                    <p className="mt-1.5 text-xs font-medium text-slate-300 sm:text-sm">
-                      সহজ ফ্ল্যাশকার্ড ও গেম
+                    <p className="mt-1.5 text-xs font-extrabold leading-snug text-white sm:mt-2 sm:text-base">
+                      Zero to Spoken
+                    </p>
+                    <p className="mt-0.5 text-[10.5px] font-medium leading-snug text-slate-300 sm:text-xs">
+                      ফ্ল্যাশকার্ড ও গেম
                     </p>
                   </button>
 
                   <button
                     type="button"
                     onClick={() => handleSelectSpokenSection("missions")}
-                    className={`cursor-pointer rounded-2xl border p-4 text-left transition sm:p-5 ${
+                    className={`flex cursor-pointer flex-col justify-between rounded-xl border p-2.5 text-left transition sm:p-4 ${
                       spokenSection === "missions"
-                        ? "border-violet-300/65 bg-gradient-to-br from-violet-400/20 via-cyan-400/10 to-slate-900/80 shadow-lg shadow-violet-500/10"
-                        : "border-white/15 bg-white/[0.04] hover:bg-white/[0.08]"
+                        ? "border-violet-300/65 bg-gradient-to-br from-violet-400/22 via-cyan-400/12 to-slate-900/85 shadow-md shadow-violet-500/10"
+                        : "border-transparent bg-white/[0.03] hover:bg-white/[0.07]"
                     }`}
                   >
-                    <div className="flex items-center justify-between gap-2">
-                      <span className="text-base font-extrabold text-white sm:text-lg">
-                        🎭 Real-Life Missions
-                      </span>
-                      <span className="rounded-full border border-white/20 bg-white/10 px-2.5 py-0.5 text-[11px] font-bold text-slate-200">
+                    <div className="flex items-center justify-between gap-1.5">
+                      <span className="text-base sm:text-xl">🎭</span>
+                      <span
+                        className={`rounded-full px-2 py-0.5 text-[10px] font-extrabold sm:text-[11px] ${
+                          spokenSection === "missions"
+                            ? "border border-violet-300/45 bg-violet-400/20 text-violet-100"
+                            : "bg-white/10 text-slate-300"
+                        }`}
+                      >
                         ২০ মিশন
                       </span>
                     </div>
-                    <p className="mt-1.5 text-xs font-medium text-slate-300 sm:text-sm">
-                      ফ্ল্যাশকার্ড ও জোড়া মেলাও গেম
+                    <p className="mt-1.5 text-xs font-extrabold leading-snug text-white sm:mt-2 sm:text-base">
+                      Real-Life Missions
+                    </p>
+                    <p className="mt-0.5 text-[10.5px] font-medium leading-snug text-slate-300 sm:text-xs">
+                      বাস্তব কথা ও জোড়া মেলাও
                     </p>
                   </button>
                 </div>

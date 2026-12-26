@@ -86,10 +86,21 @@ export default function PushNotificationPrompt({ variant = "banner" }: Props) {
 
     setSubscribed(true);
     setEnv(detectPushEnvironment());
-    setFeedback({
-      type: "ok",
-      text: "✅ ডেইলি রিমাইন্ডার চালু হয়েছে! এখন প্রতিদিন সময়মতো স্ট্রিক আপডেট পাবেন।",
-    });
+    if (variant === "banner") {
+      // On Dashboard: show a brief confirmation and auto-hide cleanly (user can manage OFF/ON from Profile Analytics)
+      setFeedback({
+        type: "ok",
+        text: "✅ ডেইলি রিমাইন্ডার চালু হয়েছে! বন্ধ করতে My Profile (Analytics) থেকে পারবেন।",
+      });
+      window.setTimeout(() => {
+        setFeedback(null);
+      }, 2800);
+    } else {
+      setFeedback({
+        type: "ok",
+        text: "✅ ডেইলি রিমাইন্ডার চালু হয়েছে! এখন প্রতিদিন সময়মতো স্ট্রিক আপডেট পাবেন।",
+      });
+    }
   };
 
   const handleDisable = async () => {
@@ -113,11 +124,19 @@ export default function PushNotificationPrompt({ variant = "banner" }: Props) {
     return null;
   }
 
-  // Banner mode: Super compact Soft-Ask on Dashboard — disappears cleanly once subscribed or dismissed
+  // Banner mode: Super compact Soft-Ask on Dashboard — disappears permanently once permission is granted/subscribed
+  // (Users can turn notifications OFF/ON anytime from My Profile / Analytics)
   if (variant === "banner") {
     if (dismissed) return null;
     if (env.permission === "denied") return null;
-    if (subscribed && !feedback) return null;
+    if ((subscribed || env.permission === "granted") && !feedback) return null;
+    if ((subscribed || env.permission === "granted") && feedback) {
+      return (
+        <div className="mt-3 rounded-2xl border border-emerald-300/35 bg-emerald-400/12 px-3.5 py-2.5 text-xs font-bold text-emerald-100 shadow-sm sm:px-4">
+          {feedback.text}
+        </div>
+      );
+    }
 
     if (!env.supported) {
       if (env.isIos && !env.isStandalone) {

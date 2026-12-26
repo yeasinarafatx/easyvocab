@@ -544,8 +544,8 @@ export default function MissionPage() {
       <div className="pointer-events-none absolute -left-20 top-8 h-72 w-72 rounded-full bg-cyan-400/20 blur-3xl" />
       <div className="pointer-events-none absolute -right-24 bottom-0 h-80 w-80 rounded-full bg-emerald-300/15 blur-3xl" />
 
-      <main className="relative z-10 mx-auto flex min-h-[100dvh] w-full max-w-2xl flex-col justify-center px-3 py-4 sm:px-6 sm:py-7">
-        <section className="w-full rounded-2xl border border-cyan-200/20 bg-gradient-to-br from-slate-900/90 via-slate-900/80 to-[#122531]/85 p-3.5 shadow-2xl shadow-black/45 backdrop-blur-xl sm:rounded-3xl sm:p-6">
+      <main className="relative z-10 mx-auto flex min-h-[100dvh] w-full max-w-2xl flex-col justify-center px-2.5 py-3 sm:px-6 sm:py-7">
+        <section className="w-full rounded-2xl border border-cyan-200/20 bg-gradient-to-br from-slate-900/90 via-slate-900/80 to-[#122531]/85 p-3 shadow-2xl shadow-black/45 backdrop-blur-xl sm:rounded-3xl sm:p-6">
           {/* Top Bar */}
           <div className="flex items-center justify-between gap-2.5">
             <Link
@@ -600,9 +600,9 @@ export default function MissionPage() {
              ================================================================ */}
           {tab === "flashcard" && activeCard ? (
             <div className="mt-3.5">
-              {/* Mode + Audio Row */}
-              <div className="flex flex-wrap items-center justify-between gap-2">
-                <div className="flex items-center gap-1 rounded-xl border border-white/15 bg-white/10 p-1">
+              {/* Mode + Audio Row — Clean Single/Compact Wrap on 320px-430px Phones */}
+              <div className="flex flex-wrap items-center justify-between gap-1.5 sm:gap-2">
+                <div className="flex items-center gap-0.5 rounded-xl border border-white/15 bg-white/10 p-0.5 sm:gap-1 sm:p-1">
                   <button
                     type="button"
                     onClick={() => {
@@ -610,13 +610,13 @@ export default function MissionPage() {
                       setCardMode("english-to-bangla");
                       setIsFlipped(false);
                     }}
-                    className={`cursor-pointer rounded-lg px-2.5 py-1 text-[11px] font-bold transition sm:text-xs ${
+                    className={`cursor-pointer rounded-lg px-2 py-1 text-[10.5px] font-bold transition sm:px-2.5 sm:text-xs ${
                       cardMode === "english-to-bangla"
                         ? "bg-cyan-300/25 text-cyan-100"
                         : "text-slate-200 hover:bg-white/12"
                     }`}
                   >
-                    EN → BN
+                    EN→BN
                   </button>
                   <button
                     type="button"
@@ -625,23 +625,23 @@ export default function MissionPage() {
                       setCardMode("bangla-to-english");
                       setIsFlipped(false);
                     }}
-                    className={`cursor-pointer rounded-lg px-2.5 py-1 text-[11px] font-bold transition sm:text-xs ${
+                    className={`cursor-pointer rounded-lg px-2 py-1 text-[10.5px] font-bold transition sm:px-2.5 sm:text-xs ${
                       cardMode === "bangla-to-english"
                         ? "bg-emerald-300/25 text-emerald-100"
                         : "text-slate-200 hover:bg-white/12"
                     }`}
                   >
-                    BN → EN
+                    BN→EN
                   </button>
                 </div>
 
-                <div className="flex items-center gap-1.5">
+                <div className="flex items-center gap-1 sm:gap-1.5">
                   <button
                     type="button"
                     onClick={toggleAutoSound}
                     aria-pressed={autoSound}
                     title={autoSound ? "অটো সাউন্ড বন্ধ করুন" : "অটো সাউন্ড চালু করুন"}
-                    className={`inline-flex h-8 cursor-pointer items-center gap-1 rounded-xl border px-2.5 text-[11px] font-bold transition-colors sm:h-9 sm:px-3 sm:text-xs ${
+                    className={`inline-flex h-8 cursor-pointer items-center gap-1 rounded-xl border px-2 text-[10.5px] font-bold transition-colors sm:h-9 sm:px-3 sm:text-xs ${
                       autoSound
                         ? "border-cyan-300/45 bg-cyan-400/18 text-cyan-100 hover:bg-cyan-400/28"
                         : "border-white/15 bg-white/8 text-slate-400 hover:bg-white/15"
@@ -656,7 +656,7 @@ export default function MissionPage() {
                       stopAllAudio();
                       speakEn(cardIndex, activeCard.replyEn);
                     }}
-                    className="inline-flex h-8 cursor-pointer items-center gap-1 rounded-xl border border-white/20 bg-white/12 px-2.5 text-xs font-bold text-white transition-colors hover:bg-white/20 sm:h-9 sm:px-3"
+                    className="inline-flex h-8 cursor-pointer items-center gap-1 rounded-xl border border-white/20 bg-white/12 px-2 text-[11px] font-bold text-white transition-colors hover:bg-white/20 sm:h-9 sm:px-3 sm:text-xs"
                   >
                     <img src="/icons/premium/megaphone-front-premium.svg" alt="EN" className="h-3.5 w-3.5" />
                     <span>EN</span>
@@ -667,7 +667,7 @@ export default function MissionPage() {
                       stopAllAudio();
                       speakBn(cardIndex, activeCard.replyBn);
                     }}
-                    className="inline-flex h-8 cursor-pointer items-center gap-1 rounded-xl border border-emerald-300/35 bg-emerald-400/15 px-2.5 text-xs font-bold text-emerald-200 transition-colors hover:bg-emerald-400/25 sm:h-9 sm:px-3"
+                    className="inline-flex h-8 cursor-pointer items-center gap-1 rounded-xl border border-emerald-300/35 bg-emerald-400/15 px-2 text-[11px] font-bold text-emerald-200 transition-colors hover:bg-emerald-400/25 sm:h-9 sm:px-3 sm:text-xs"
                   >
                     <img src="/icons/premium/megaphone-front-premium.svg" alt="BN" className="h-3.5 w-3.5" />
                     <span>বাংলা</span>

@@ -502,8 +502,8 @@ export default function PlayGameLevelPage() {
       <div className="pointer-events-none absolute -left-20 top-8 h-72 w-72 rounded-full bg-cyan-400/20 blur-3xl" />
       <div className="pointer-events-none absolute -right-24 bottom-0 h-80 w-80 rounded-full bg-emerald-300/15 blur-3xl" />
 
-      <main className="relative z-10 mx-auto flex min-h-[100dvh] w-full max-w-2xl flex-col justify-center px-3 py-4 sm:px-6 sm:py-8">
-        <section className="w-full rounded-2xl border border-cyan-200/20 bg-gradient-to-br from-slate-900/90 via-slate-900/80 to-[#122531]/85 p-3.5 shadow-2xl shadow-black/45 backdrop-blur-xl sm:rounded-3xl sm:p-6">
+      <main className="relative z-10 mx-auto flex min-h-[100dvh] w-full max-w-2xl flex-col justify-center px-2.5 py-3 sm:px-6 sm:py-8">
+        <section className="w-full rounded-2xl border border-cyan-200/20 bg-gradient-to-br from-slate-900/90 via-slate-900/80 to-[#122531]/85 p-3 shadow-2xl shadow-black/45 backdrop-blur-xl sm:rounded-3xl sm:p-6">
           {/* Top Progress & Combo Bar */}
           <div className="flex items-center gap-2.5 sm:gap-3.5">
             <Link
@@ -544,8 +544,8 @@ export default function PlayGameLevelPage() {
 
           {/* Clear 70% Pass Target Notice */}
           {!isCompleted ? (
-            <div className="mt-2.5 flex items-center justify-between gap-2 rounded-xl border border-emerald-300/25 bg-emerald-400/[0.08] px-3 py-1.5 text-[11px] font-bold text-emerald-100 sm:text-xs">
-              <span>🎯 পরের প্যাক আনলক করতে কমপক্ষে ৭০% স্কোর প্রয়োজন</span>
+            <div className="mt-2.5 flex items-center justify-between gap-2 rounded-xl border border-emerald-300/25 bg-emerald-400/[0.08] px-2.5 py-1.5 text-[11px] font-bold text-emerald-100 sm:px-3 sm:text-xs">
+              <span className="truncate">🎯 ৭০%+ স্কোরে পরের প্যাক আনলক</span>
               {firstTryAttempts > 0 ? (
                 <span
                   className={`shrink-0 rounded-full px-2 py-0.5 text-[10.5px] font-extrabold ${
@@ -554,7 +554,7 @@ export default function PlayGameLevelPage() {
                       : "bg-amber-400/25 text-amber-200"
                   }`}
                 >
-                  বর্তমান: {accuracy}%
+                  স্কোর: {accuracy}%
                 </span>
               ) : null}
             </div>
@@ -672,18 +672,18 @@ export default function PlayGameLevelPage() {
           ) : activeRound ? (
             <div className="mt-4 sm:mt-5">
               {/* Round Kind Pill */}
-              <div className="flex flex-wrap items-center justify-between gap-2">
-                <span className="inline-flex items-center gap-1.5 rounded-full border border-cyan-300/35 bg-cyan-400/12 px-3 py-1 text-[11px] font-extrabold text-cyan-100 sm:text-xs">
+              <div className="flex flex-wrap items-center justify-between gap-1.5">
+                <span className="inline-flex items-center gap-1.5 rounded-full border border-cyan-300/35 bg-cyan-400/12 px-2.5 py-1 text-[11px] font-extrabold text-cyan-100 sm:px-3 sm:text-xs">
                   {activeRound.type === "tiles"
-                    ? "🧩 বাক্যটি সাজাও (শব্দে ট্যাপ করো)"
+                    ? "🧩 বাক্য সাজাও"
                     : activeRound.type === "chat"
-                      ? "💬 চ্যাট রিপ্লাই দাও (সঠিক উত্তর বেছে নাও)"
+                      ? "💬 চ্যাট রিপ্লাই দাও"
                       : "⚡ শূন্যস্থান পূরণ করো"}
                 </span>
 
                 {activeRound.isRetry ? (
                   <span className="rounded-full border border-amber-300/45 bg-amber-400/18 px-2.5 py-1 text-[10.5px] font-extrabold text-amber-200">
-                    🔁 আগের ভুলটি এবার ঠিক করো
+                    🔁 আবার চেষ্টা করো
                   </span>
                 ) : null}
               </div>
@@ -803,78 +803,82 @@ export default function PlayGameLevelPage() {
                   GAME TYPE 2: BUSUU / WHATSAPP CHAT REPLY SIMULATOR
                  ============================================================ */}
               {activeRound.type === "chat" ? (
-                <div className="mt-3.5 space-y-3.5">
+                <div className="mt-3 space-y-3">
                   {/* Chat Thread Box */}
-                  <div className="space-y-3 rounded-2xl border border-white/12 bg-slate-950/70 p-3.5 sm:p-4">
-                    {/* Incoming Partner Bubble */}
-                    <div className="flex items-start gap-2.5">
-                      <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-cyan-300/40 bg-cyan-400/15 text-base">
-                        🤖
-                      </div>
-                      <div className="min-w-0 flex-1 rounded-2xl rounded-tl-sm border border-cyan-300/30 bg-[#182c3d] px-3.5 py-2.5">
-                        <div className="flex items-start justify-between gap-2">
-                          <div className="min-w-0">
-                            <p className="text-base font-black leading-snug text-white sm:text-lg">
-                              {activeRound.chatPrompt}
-                            </p>
-                            <p className="mt-0.5 text-xs font-semibold text-cyan-200 sm:text-sm">
-                              {activeRound.chatPromptBn}
-                            </p>
-                          </div>
-                          <div className="flex shrink-0 items-center gap-1.5">
+                  <div className="space-y-3 rounded-2xl border border-white/12 bg-slate-950/70 p-3 sm:p-4">
+                    {/* Incoming Partner Bubble — Full-Width Text on All Phones */}
+                    <div className="rounded-2xl rounded-tl-sm border border-cyan-300/30 bg-[#182c3d] p-3 sm:p-4">
+                      {/* Compact Top Header Row: Avatar + Audio Buttons */}
+                      <div className="mb-2 flex items-center justify-between gap-2 border-b border-white/10 pb-2">
+                        <div className="flex items-center gap-1.5">
+                          <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full border border-cyan-300/40 bg-cyan-400/15 text-xs">
+                            🤖
+                          </span>
+                          <span className="text-[11px] font-bold text-cyan-200/90">Partner</span>
+                        </div>
+                        <div className="flex shrink-0 items-center gap-1.5">
+                          <button
+                            type="button"
+                            onClick={() => speakEnglish(activeRound.chatPrompt || activeRound.word.word, 0.9)}
+                            className="cursor-pointer rounded-lg border border-cyan-300/35 bg-cyan-400/15 px-2.5 py-1 text-[11px] font-bold text-cyan-100 hover:bg-cyan-400/25"
+                            aria-label="Play English message"
+                          >
+                            🔊 EN
+                          </button>
+                          {activeRound.chatPromptBn ? (
                             <button
                               type="button"
-                              onClick={() => speakEnglish(activeRound.chatPrompt || activeRound.word.word, 0.9)}
-                              className="cursor-pointer rounded-lg border border-cyan-300/35 bg-cyan-400/15 px-2 py-1 text-[11px] font-bold text-cyan-100 hover:bg-cyan-400/25"
-                              aria-label="Play English message"
+                              onClick={() =>
+                                speakBangla(
+                                  activeRound.chatPromptBn || "",
+                                  stage === "patterns"
+                                    ? 100 + activeRound.itemIndex
+                                    : activeRound.chatPromptBn?.trim() === activeRound.word.bangla.trim()
+                                      ? activeRound.itemIndex
+                                      : -1
+                                )
+                              }
+                              className="cursor-pointer rounded-lg border border-emerald-300/35 bg-emerald-400/15 px-2.5 py-1 text-[11px] font-bold text-emerald-100 hover:bg-emerald-400/25"
+                              aria-label="Play Bangla meaning"
                             >
-                              🔊 EN
+                              🔊 বাংলা
                             </button>
-                            {activeRound.chatPromptBn ? (
-                              <button
-                                type="button"
-                                onClick={() =>
-                                  speakBangla(
-                                    activeRound.chatPromptBn || "",
-                                    stage === "patterns"
-                                      ? 100 + activeRound.itemIndex
-                                      : activeRound.chatPromptBn?.trim() === activeRound.word.bangla.trim()
-                                        ? activeRound.itemIndex
-                                        : -1
-                                  )
-                                }
-                                className="cursor-pointer rounded-lg border border-emerald-300/35 bg-emerald-400/15 px-2 py-1 text-[11px] font-bold text-emerald-100 hover:bg-emerald-400/25"
-                                aria-label="Play Bangla meaning"
-                              >
-                                🔊 বাংলা
-                              </button>
-                            ) : null}
-                          </div>
+                          ) : null}
                         </div>
                       </div>
+
+                      {/* Full-Width Message Text (Never Squeezed on 320px-430px Phones) */}
+                      <p className="text-base font-black leading-snug text-white sm:text-lg">
+                        {activeRound.chatPrompt}
+                      </p>
+                      {activeRound.chatPromptBn ? (
+                        <p className="mt-1 text-xs font-semibold leading-relaxed text-cyan-200 sm:text-sm">
+                          {activeRound.chatPromptBn}
+                        </p>
+                      ) : null}
                     </div>
 
                     {/* Sent User Bubble (appears once answered) */}
                     {feedback && feedback.userReplyText ? (
-                      <div className="flex items-start justify-end gap-2.5">
+                      <div className="flex items-start justify-end gap-2">
                         <div
-                          className={`max-w-[85%] rounded-2xl rounded-tr-sm border px-3.5 py-2.5 text-right ${
+                          className={`max-w-[88%] rounded-2xl rounded-tr-sm border px-3 py-2 text-right sm:px-3.5 sm:py-2.5 ${
                             feedback.correct
                               ? "border-emerald-300/50 bg-emerald-500/25 text-emerald-50"
                               : "border-rose-400/50 bg-rose-500/20 text-rose-100"
                           }`}
                         >
-                          <p className="text-sm font-extrabold sm:text-base">
+                          <p className="text-sm font-extrabold leading-snug sm:text-base">
                             {feedback.userReplyText}
                           </p>
                         </div>
-                        <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-emerald-300/40 bg-emerald-400/15 text-base">
+                        <div className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full border border-emerald-300/40 bg-emerald-400/15 text-xs sm:h-8 sm:w-8 sm:text-sm">
                           🧑
                         </div>
                       </div>
                     ) : (
                       <p className="text-center text-[11px] font-semibold text-slate-400">
-                        তুমি কোন উত্তরটা পাঠাবে? নিচে ট্যাপ করো 👇
+                        সঠিক উত্তরটি বেছে নাও 👇
                       </p>
                     )}
                   </div>
@@ -901,22 +905,24 @@ export default function PlayGameLevelPage() {
                           type="button"
                           disabled={Boolean(feedback)}
                           onClick={() => handlePickChatOption(opt)}
-                          className={`flex w-full cursor-pointer items-center justify-between gap-3 rounded-2xl border border-b-2 px-4 py-3 text-left transition-colors disabled:cursor-default ${btnClass}`}
+                          className={`flex w-full cursor-pointer items-center justify-between gap-2.5 rounded-2xl border border-b-2 px-3.5 py-2.5 text-left transition-colors disabled:cursor-default sm:px-4 sm:py-3 ${btnClass}`}
                         >
-                          <div className="min-w-0">
-                            <p className="text-sm font-extrabold text-white sm:text-base">
+                          <div className="min-w-0 flex-1">
+                            <p className="text-sm font-extrabold leading-snug text-white sm:text-base">
                               {opt.text}
                             </p>
-                            <p className="mt-0.5 text-xs font-semibold text-emerald-200/90">
+                            <p className="mt-0.5 text-xs font-semibold leading-snug text-emerald-200/90">
                               {opt.bangla}
                             </p>
                           </div>
                           {feedback && opt.isCorrect ? (
-                            <span className="shrink-0 text-lg">✅</span>
+                            <span className="shrink-0 text-base sm:text-lg">✅</span>
                           ) : feedback && isPicked && !opt.isCorrect ? (
-                            <span className="shrink-0 text-lg">❌</span>
+                            <span className="shrink-0 text-base sm:text-lg">❌</span>
                           ) : (
-                            <span className="shrink-0 text-xs font-bold text-cyan-300">পাঠান →</span>
+                            <span className="shrink-0 rounded-lg border border-cyan-300/30 bg-cyan-400/10 px-2 py-1 text-[11px] font-bold text-cyan-200 sm:text-xs">
+                              <span className="hidden sm:inline">পাঠান </span>→
+                            </span>
                           )}
                         </button>
                       );
@@ -964,7 +970,7 @@ export default function PlayGameLevelPage() {
                   </div>
 
                   {/* 3 Big Choice Pills */}
-                  <div className="grid grid-cols-3 gap-2.5 sm:gap-3">
+                  <div className="grid grid-cols-3 gap-2 sm:gap-3">
                     {(activeRound.fillChoices ?? []).map((choice) => {
                       const isRight =
                         choice.toLowerCase().trim() ===
@@ -989,7 +995,7 @@ export default function PlayGameLevelPage() {
                           type="button"
                           disabled={Boolean(feedback)}
                           onClick={() => handlePickFillChoice(choice)}
-                          className={`cursor-pointer rounded-2xl border border-b-2 px-3 py-3.5 text-center text-sm font-black transition-colors disabled:cursor-default sm:py-4 sm:text-base ${cls}`}
+                          className={`cursor-pointer break-words rounded-2xl border border-b-2 px-2 py-3 text-center text-xs font-black transition-colors disabled:cursor-default sm:px-3 sm:py-4 sm:text-base ${cls}`}
                         >
                           {choice}
                         </button>
