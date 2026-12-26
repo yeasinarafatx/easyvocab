@@ -1,0 +1,505 @@
+{
+  "testId": "test-30",
+  "title": "Academic Mock Test 30",
+  "durationMinutes": 60,
+  "passages": [
+    {
+      "part": 1,
+      "title": "Solid-State Batteries: Overcoming Range and Safety Limits in EVs",
+      "subtitle": "You should spend about 20 minutes on Questions 1–13, which are based on Reading Passage 1 below.",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Over the past fifteen years, lithium-ion batteries have transformed electric vehicles from niche city runabouts into mainstream passenger cars. Yet conventional cells rely on a flammable liquid electrolyte to ferry lithium ions between the graphite anode and metal-oxide cathode during charging and discharging. Because this liquid solvent can ignite if a battery pack is punctured, crushed in a collision, or severely overheated, automakers must encase modules in heavy steel armour and complex liquid-cooling circuits. That extra protective hardware adds hundreds of kilograms to an electric car, steadily eroding energy efficiency, inflating manufacturing bills, and capping practical driving range."
+        },
+        {
+          "label": "B",
+          "text": "Solid-state batteries replace the volatile liquid electrolyte with a dense solid separator made from ceramic, glass, or specialised polymer compounds. Eliminating organic solvents immediately lowers the risk of thermal runaway, allowing engineers to strip away bulky fire barriers and simplify pack cooling. Even more importantly, a rigid solid electrolyte makes it feasible to swap conventional graphite anodes for pure lithium metal, which can store roughly ten times more charge per gram. In laboratory prototypes, this architecture has pushed energy density beyond 450 watt-hours per kilogram—nearly double that of standard commercial cells."
+        },
+        {
+          "label": "C",
+          "text": "For everyday drivers, higher energy density translates into tangible improvements in convenience, cold-weather reliability, and highway performance. A family saloon fitted with a solid-state pack of the same weight could travel more than 1,000 kilometres on a single charge, or alternatively carry a much smaller, lighter battery to deliver today's 500-kilometre range at noticeably lower vehicle mass and reduced tyre wear. Furthermore, because solid electrolytes tolerate higher operating temperatures without decomposing, high-power fast-charging stations could replenish a depleted pack from ten to eighty percent in roughly twelve minutes, closely approaching the familiar refuelling rhythm of petrol cars."
+        },
+        {
+          "label": "D",
+          "text": "Despite these enticing advantages, scaling solid-state cells from laboratory coin prototypes to automotive gigafactories has proved extraordinarily stubborn. A persistent failure mode involves dendrites—microscopic needle-like filaments of lithium metal that sprout during rapid charging. Even through dense ceramic separators, dendrites can exploit tiny grain boundaries and hairline pores, piercing across to the cathode and triggering an internal short circuit. Researchers are countering this threat by polishing ceramic interfaces to atomic smoothness and applying ultrathin buffer coatings that guide lithium ions to deposit evenly."
+        },
+        {
+          "label": "E",
+          "text": "Mechanical expansion presents a second formidable hurdle for automotive engineers. Unlike a liquid that flows effortlessly into every microscopic crevice, a solid electrolyte maintains rigid point-to-point contact with the adjacent electrodes. As lithium leaves and returns to the anode during each charge and discharge cycle, the electrode swells and contracts like a breathing lung, gradually opening microscopic voids at the interface that raise electrical resistance and choke power output. Many prototype automotive cells currently require heavy external clamps applying several megapascals of continuous stack pressure simply to keep internal layers firmly pressed together over thousands of cycles."
+        },
+        {
+          "label": "F",
+          "text": "Manufacturing economics remain equally decisive. Sulfide-based solid electrolytes conduct ions nearly as swiftly as liquids, yet they react violently with ambient moisture to release toxic hydrogen sulfide gas, forcing factories to operate inside ultra-dry rooms that inflate capital costs. Meanwhile, oxide ceramics are chemically stable in air but brittle and expensive to sinter at high temperatures. Consequently, industry analysts expect semi-solid hybrid cells—combining a solid framework with a small gel fraction—to dominate late-2020s showrooms before fully solid-state packs achieve mass-market price parity."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p1-g1",
+          "rangeLabel": "Questions 1–6",
+          "instruction": "Do the following statements agree with the information given in Reading Passage 1? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+          "type": "tfng",
+          "questions": [
+            {
+              "number": 1,
+              "type": "tfng",
+              "prompt": "The protective casings and cooling systems needed for conventional lithium-ion batteries reduce an electric vehicle's overall efficiency.",
+              "answer": "TRUE",
+              "explanation": "Paragraph A states that heavy steel armour and cooling circuits add hundreds of kilograms, 'eroding efficiency and capping practical driving range.' (প্যারাগ্রাফ A অনুযায়ী, বাড়তি সুরক্ষা কাঠামো ও কুলিং সিস্টেমের ওজন গাড়ির দক্ষতা কমিয়ে দেয়।)"
+            },
+            {
+              "number": 2,
+              "type": "tfng",
+              "prompt": "Pure lithium metal anodes can hold approximately ten times as much electrical charge per gram as graphite anodes.",
+              "answer": "TRUE",
+              "explanation": "Paragraph B notes that pure lithium metal 'can store roughly ten times more charge per gram' than conventional graphite anodes. (প্যারাগ্রাফ B অনুযায়ী, গ্রাফাইটের তুলনায় বিশুদ্ধ লিথিয়াম মেটাল প্রতি গ্রামে প্রায় দশ গুণ বেশি চার্জ ধারণ করতে পারে।)"
+            },
+            {
+              "number": 3,
+              "type": "tfng",
+              "prompt": "Solid-state battery packs must always be heavier than conventional packs in order to achieve a 1,000-kilometre driving range.",
+              "answer": "FALSE",
+              "explanation": "Paragraph C explicitly says a saloon 'fitted with a solid-state pack of the same weight could travel more than 1,000 kilometres on a single charge.' (প্যারাগ্রাফ C অনুযায়ী, একই ওজনের সলিড-স্টেট ব্যাটারি দিয়েই ১,০০০ কিলোমিটারের বেশি পথ চলা সম্ভব।)"
+            },
+            {
+              "number": 4,
+              "type": "tfng",
+              "prompt": "Japanese automakers have filed more solid-state battery patents than European competitors over the past decade.",
+              "answer": "NOT GIVEN",
+              "explanation": "The passage discusses laboratory prototypes and industry analysts, but never compares patent counts between Japanese and European automakers. (জাপানি ও ইউরোপীয় অটোমেকারদের পেটেন্ট সংখ্যার কোনো তুলনা প্যাসেজে নেই।)"
+            },
+            {
+              "number": 5,
+              "type": "tfng",
+              "prompt": "Dense ceramic separators completely prevent lithium dendrites from forming short circuits.",
+              "answer": "FALSE",
+              "explanation": "Paragraph D states that 'Even through dense ceramic separators, dendrites can exploit tiny grain boundaries and hairline pores, piercing across to the cathode and triggering an internal short circuit.' (ঘন সিরামিক সেপারেটরের মধ্য দিয়েও ডেনড্রাইট ছিদ্র করে শর্ট সার্কিট ঘটাতে পারে।)"
+            },
+            {
+              "number": 6,
+              "type": "tfng",
+              "prompt": "Most drivers are unwilling to pay a higher purchase price for semi-solid hybrid electric vehicles.",
+              "answer": "NOT GIVEN",
+              "explanation": "Paragraph F predicts semi-solid hybrid cells will dominate late-2020s showrooms, but says nothing about driver willingness to pay extra. (সেমি-সলিড হাইব্রিড গাড়ির জন্য চালকরা বাড়তি দাম দিতে রাজি কিনা তা প্যাসেজে বলা হয়নি।)"
+            }
+          ]
+        },
+        {
+          "id": "p1-g2",
+          "rangeLabel": "Questions 7–13",
+          "instruction": "Complete the notes below. Choose ONE WORD ONLY from the passage for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 7,
+              "type": "fill",
+              "prompt": "In standard EV batteries, a flammable liquid ___ moves lithium ions between the two electrodes.",
+              "answer": "electrolyte",
+              "explanation": "Paragraph A: 'conventional cells rely on a flammable liquid electrolyte to ferry lithium ions'. (সঠিক শব্দ: electrolyte।)"
+            },
+            {
+              "number": 8,
+              "type": "fill",
+              "prompt": "Removing organic solvents reduces the hazard of thermal ___ inside the battery pack.",
+              "answer": "runaway",
+              "explanation": "Paragraph B: 'Eliminating organic solvents immediately lowers the risk of thermal runaway'. (সঠিক শব্দ: runaway।)"
+            },
+            {
+              "number": 9,
+              "type": "fill",
+              "prompt": "Needle-like metallic growths called ___ can puncture separators during fast charging.",
+              "answer": "dendrites",
+              "explanation": "Paragraph D: 'A persistent failure mode involves dendrites—microscopic needle-like filaments of lithium metal'. (সঠিক শব্দ: dendrites।)"
+            },
+            {
+              "number": 10,
+              "type": "fill",
+              "prompt": "Repeated swelling and contraction of the anode creates tiny ___ that increase electrical resistance.",
+              "answer": "voids",
+              "explanation": "Paragraph E: 'gradually opening microscopic voids at the interface that raise electrical resistance'. (সঠিক শব্দ: voids।)"
+            },
+            {
+              "number": 11,
+              "type": "fill",
+              "prompt": "Many current automotive prototypes depend on external ___ to maintain sufficient stack pressure.",
+              "answer": "clamps",
+              "explanation": "Paragraph E: 'require heavy external clamps applying several megapascals of stack pressure'. (সঠিক শব্দ: clamps।)"
+            },
+            {
+              "number": 12,
+              "type": "fill",
+              "prompt": "Sulfide-based electrolytes emit toxic gas when exposed to ambient ___ during production.",
+              "answer": "moisture",
+              "explanation": "Paragraph F: 'they react violently with ambient moisture to release toxic hydrogen sulfide gas'. (সঠিক শব্দ: moisture।)"
+            },
+            {
+              "number": 13,
+              "type": "fill",
+              "prompt": "Analysts expect semi-solid ___ cells containing a small amount of gel to reach showrooms first.",
+              "answer": "hybrid",
+              "explanation": "Paragraph F: 'industry analysts expect semi-solid hybrid cells—combining a solid framework with a small gel fraction—to dominate'. (সঠিক শব্দ: hybrid।)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "title": "The Golden Age of Botanical Illustration in Scientific Discovery",
+      "subtitle": "You should spend about 20 minutes on Questions 14–26, which are based on Reading Passage 2 below.",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Long before high-resolution cameras or DNA sequencing existed, botany depended on the trained eye and steady brush of the scientific illustrator. When European ships returned from Asia, the Americas, and the Pacific between the seventeenth and nineteenth centuries, living plants frequently perished during gruelling months at sea, while pressed herbarium specimens flattened into brittle brown silhouettes that lost their vivid colour and three-dimensional geometry. Accurate visual plates therefore served not as decorative parlour luxuries, but as indispensable taxonomic instruments enabling naturalists, physicians, and colonial administrators across continents to identify medicinal herbs, durable timber trees, and profitable cash crops."
+        },
+        {
+          "label": "B",
+          "text": "A decisive turning point arrived in 1699 when German-born artist and naturalist Maria Sibylla Merian funded her own voyage to Dutch Suriname at the age of fifty-two. Rather than painting isolated blossoms plucked from greenhouse pots, Merian ventured into tropical riverbanks to depict whole ecosystems on single sheets of vellum. Her celebrated volume Metamorphosis Insectorum Surinamensium portrayed host plants alongside the caterpillars, pupae, and butterflies that fed upon them, challenging the prevailing European assumption that insects arose spontaneously from decaying mud."
+        },
+        {
+          "label": "C",
+          "text": "During the eighteenth century, Swedish taxonomist Carl Linnaeus revolutionised plant classification by grouping species according to the number and arrangement of their reproductive organs—stamens and pistils. This new sexual system placed unprecedented technical demands on artists, who could no longer sketch impressionistic foliage. Illustrators such as Georg Dionysius Ehret began collaborating directly with botanists, dissecting flowers under magnifying lenses and adding enlarged marginal diagrams of anthers, pollen grains, and seed cross-sections so that scholars could verify a species' exact placement in the Linnaean hierarchy."
+        },
+        {
+          "label": "D",
+          "text": "Perhaps the most heroic chapter of botanical art unfolded aboard exploratory ocean voyages. On Captain James Cook's first expedition to the South Pacific in 1768, naturalist Joseph Banks employed Scottish draughtsman Sydney Parkinson to record unfamiliar Australian and Tahitian flora. Working inside a cramped, pitching ship's cabin while fresh specimens wilted within hours, Parkinson developed an ingenious shorthand: he painted a single leaf or petal in full watercolour and left the remaining stems in crisp pencil outline with colour notes written in the margins. Before dying of fever near Java, he completed nearly a thousand drawings that later guided copperplate engravers in London."
+        },
+        {
+          "label": "E",
+          "text": "In the early nineteenth century, the Bavarian-born brothers Franz and Ferdinand Bauer elevated botanical precision to levels that modern microscopists still marvel at. Ferdinand devised an intricate numerical colour code containing over a thousand numbered pigments, allowing him to annotate hurried field sketches in Greece and Australia before mixing exact mineral hues years later in his London studio. Meanwhile, Franz became the first permanent resident artist at the Royal Botanic Gardens at Kew, documenting microscopic orchid pollination structures and fungal spores with a crispness and clarity that far exceeded the optical resolution of early glass-plate photography."
+        },
+        {
+          "label": "F",
+          "text": "Although digital photography eventually replaced hand-engraved folios in everyday field guides, botanical illustration has never become obsolete in serious plant taxonomy. A photograph faithfully captures one imperfect individual plant at a single fleeting moment in time, complete with insect bites, harsh shadows, and overlapping leaves that obscure diagnostic joints. By contrast, a skilled botanical illustrator synthesises multiple specimens into an idealised composite plate, displaying tight buds, open flowers, mature fruit, and subterranean root systems simultaneously at consistent scale. For this reason, leading herbaria and peer-reviewed journals still commission hand-drawn ink plates whenever a newly discovered plant species is formally named."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p2-g1",
+          "rangeLabel": "Questions 14–18",
+          "instruction": "Reading Passage 2 has six paragraphs, A–F. Which paragraph contains the following information? Choose the correct letter, A–F, for each question.",
+          "type": "match",
+          "sharedOptions": ["A", "B", "C", "D", "E", "F"],
+          "questions": [
+            {
+              "number": 14,
+              "type": "match",
+              "prompt": "A time-saving method an expedition artist invented to record wilting plants at sea.",
+              "answer": "D",
+              "explanation": "Paragraph D describes Sydney Parkinson's shorthand of painting a single leaf or petal in watercolour and leaving the rest in pencil with margin colour notes. (প্যারাগ্রাফ D-তে সমুদ্রযাত্রায় তাজা উদ্ভিদ নষ্ট হওয়ার আগে দ্রুত আঁকার জন্য সিডনি পার্কিনসনের শর্টহ্যান্ড পদ্ধতির কথা বলা হয়েছে।)"
+            },
+            {
+              "number": 15,
+              "type": "match",
+              "prompt": "Why hand-drawn composite plates remain superior to photographs for formal taxonomic descriptions.",
+              "answer": "F",
+              "explanation": "Paragraph F explains that unlike a photograph of one imperfect plant at one moment, an illustration synthesises buds, flowers, fruit, and roots simultaneously. (প্যারাগ্রাফ F-তে কেন ট্যাক্সোনমির জন্য হাতে আঁকা ছবি ফটোগ্রাফের চেয়ে বেশি কার্যকর তা ব্যাখ্যা করা হয়েছে।)"
+            },
+            {
+              "number": 16,
+              "type": "match",
+              "prompt": "An illustrator's self-financed journey that overturned a false belief about how insects originated.",
+              "answer": "B",
+              "explanation": "Paragraph B recounts Maria Sibylla Merian funding her own voyage to Suriname and challenging the belief that insects arose spontaneously from mud. (প্যারাগ্রাফ B-তে মারিয়া সিবিল্লা মেরিয়ানের নিজ খরচে সুরিনাম যাত্রা ও পোকামাকড়ের উৎপত্তি নিয়ে ভুল ধারণা ভাঙার কথা আছে।)"
+            },
+            {
+              "number": 17,
+              "type": "match",
+              "prompt": "A numbered pigment system used to reproduce field colours accurately years later.",
+              "answer": "E",
+              "explanation": "Paragraph E notes that Ferdinand Bauer devised a numerical colour code with over a thousand numbered pigments to recreate exact hues later in his studio. (প্যারাগ্রাফ E-তে ফার্ডিনান্ড বাউয়ারের সংখ্যাভিত্তিক রঙের কোডের বর্ণনা রয়েছে।)"
+            },
+            {
+              "number": 18,
+              "type": "match",
+              "prompt": "How a new botanical classification system required artists to depict microscopic reproductive parts.",
+              "answer": "C",
+              "explanation": "Paragraph C explains how Carl Linnaeus's sexual system led artists like Ehret to dissect flowers and draw enlarged anthers, pollen grains, and seed cross-sections. (প্যারাগ্রাফ C-তে লিনিয়াসের শ্রেণিবিন্যাসের কারণে উদ্ভিদের প্রজনন অঙ্গ আঁকার প্রয়োজনীয়তার কথা বলা হয়েছে।)"
+            }
+          ]
+        },
+        {
+          "id": "p2-g2",
+          "rangeLabel": "Questions 19–22",
+          "instruction": "Choose the correct letter, A, B, C or D.",
+          "type": "mcq",
+          "questions": [
+            {
+              "number": 19,
+              "type": "mcq",
+              "prompt": "According to Paragraph A, why were pressed herbarium specimens insufficient on their own for early botanists?",
+              "options": [
+                "A. They were banned from being transported on European trading ships.",
+                "B. They turned brown and lost both their original colour and three-dimensional shape.",
+                "C. They could only be preserved using expensive chemical solvents.",
+                "D. They were reserved exclusively for private art collectors."
+              ],
+              "answer": "B. They turned brown and lost both their original colour and three-dimensional shape.",
+              "explanation": "Paragraph A states that pressed herbarium specimens 'flattened into brittle brown silhouettes that lost their colour and three-dimensional geometry.' (শুকানো নমুনাগুলো চ্যাপ্টা হয়ে বাদামি হয়ে যেত এবং রঙ ও ত্রিমাত্রিক আকার হারাত।)"
+            },
+            {
+              "number": 20,
+              "type": "mcq",
+              "prompt": "What distinguished Maria Sibylla Merian's Suriname artwork from earlier European floral paintings?",
+              "options": [
+                "A. She worked strictly from dried specimens sent to Amsterdam.",
+                "B. She was the first artist to use copperplate engraving.",
+                "C. She illustrated plants together with the life cycles of the insects dependent on them.",
+                "D. She focused exclusively on commercially profitable timber trees."
+              ],
+              "answer": "C. She illustrated plants together with the life cycles of the insects dependent on them.",
+              "explanation": "Paragraph B highlights that Merian depicted whole ecosystems, portraying 'host plants alongside the caterpillars, pupae, and butterflies that fed upon them.' (তিনি উদ্ভিদের পাশাপাশি তার ওপর নির্ভরশীল পোকামাকড়ের জীবনচক্র একসাথে এঁকেছিলেন।)"
+            },
+            {
+              "number": 21,
+              "type": "mcq",
+              "prompt": "Why did Georg Dionysius Ehret add enlarged marginal diagrams to his botanical plates?",
+              "options": [
+                "A. To fill empty white space around small decorative flowers.",
+                "B. To allow scholars to check a plant's classification under Linnaeus's system.",
+                "C. To help sailors distinguish poisonous berries from edible ones.",
+                "D. To demonstrate the superiority of watercolour over pencil drawing."
+              ],
+              "answer": "B. To allow scholars to check a plant's classification under Linnaeus's system.",
+              "explanation": "Paragraph C says Ehret added enlarged marginal diagrams of anthers, pollen grains, and seed cross-sections 'so that scholars could verify a species' exact placement in the Linnaean hierarchy.' (লিনিয়াসের শ্রেণিবিন্যাসে উদ্ভিদের সঠিক অবস্থান যাচাই করার জন্য তিনি এই বর্ধিত চিত্র যোগ করতেন।)"
+            },
+            {
+              "number": 22,
+              "type": "mcq",
+              "prompt": "What point does the author make about Franz Bauer's work at Kew Gardens?",
+              "options": [
+                "A. His detailed renderings of tiny plant structures surpassed early photographic clarity.",
+                "B. He relied primarily on glass-plate cameras to trace orchid petals.",
+                "C. He spent most of his career travelling across Australia with Captain Cook.",
+                "D. His work was largely ignored until digital photography emerged."
+              ],
+              "answer": "A. His detailed renderings of tiny plant structures surpassed early photographic clarity.",
+              "explanation": "Paragraph E notes that Franz Bauer documented microscopic orchid structures and fungal spores 'with a clarity that exceeded the optical resolution of early glass-plate photography.' (তার আঁকা সূক্ষ্ম চিত্রগুলো প্রাথমিক যুগের ফটোগ্রাফির চেয়েও বেশি স্পষ্ট ছিল।)"
+            }
+          ]
+        },
+        {
+          "id": "p2-g3",
+          "rangeLabel": "Questions 23–26",
+          "instruction": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 23,
+              "type": "fill",
+              "prompt": "Maria Sibylla Merian painted tropical plants and insects together on sheets of ___.",
+              "answer": "vellum",
+              "explanation": "Paragraph B: 'ventured into tropical riverbanks to depict whole ecosystems on single sheets of vellum.' (সঠিক শব্দ: vellum।)"
+            },
+            {
+              "number": 24,
+              "type": "fill",
+              "prompt": "Sydney Parkinson's field sketches later served as guides for London ___ who produced printed plates.",
+              "answer": "engravers",
+              "explanation": "Paragraph D: 'completed nearly a thousand drawings that later guided copperplate engravers in London.' (সঠিক শব্দ: engravers।)"
+            },
+            {
+              "number": 25,
+              "type": "fill",
+              "prompt": "At Kew Gardens, Franz Bauer illustrated microscopic pollination features of orchids as well as fungal ___.",
+              "answer": "spores",
+              "explanation": "Paragraph E: 'documenting microscopic orchid pollination structures and fungal spores'. (সঠিক শব্দ: spores।)"
+            },
+            {
+              "number": 26,
+              "type": "fill",
+              "prompt": "Modern scientific journals still rely on hand-drawn ___ plates when naming a new plant species.",
+              "answer": "ink",
+              "explanation": "Paragraph F: 'still commission hand-drawn ink plates whenever a newly discovered plant species is formally named.' (সঠিক শব্দ: ink।)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "title": "Collective Intelligence and Diversity in Problem-Solving Teams",
+      "subtitle": "You should spend about 20 minutes on Questions 27–40, which are based on Reading Passage 3 below.",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "When organisations assemble teams to tackle complex strategic or technical challenges, they instinctively recruit the individuals with the highest test scores, academic credentials, or domain seniority. Yet a growing body of cognitive science suggests that merely summing individual brilliance rarely produces the smartest group. In a landmark 2010 study led by Anita Williams Woolley at Carnegie Mellon University, researchers tested hundreds of small groups across remarkably diverse tasks—from visual puzzles and ethical negotiations to architectural design and brainstorming. They discovered a statistically consistent 'collective intelligence factor', dubbed c, which predicted a team's overall performance far better than either the average or the maximum IQ of its individual members."
+        },
+        {
+          "label": "B",
+          "text": "Closer analysis of Woolley's recordings revealed that collective intelligence was driven less by sheer analytical firepower than by how members interacted. Three social variables stood out above all others. First, high-performing groups scored well on 'social perceptiveness'—the ability to read subtle facial cues and emotional states in teammates. Second, speaking time was distributed remarkably evenly across participants; teams dominated by one or two vocal authorities consistently underperformed quieter, turn-taking groups. Third, groups containing a higher proportion of women tended to score better, a pattern the authors attributed largely to their higher average scores on social perceptiveness rather than gender itself."
+        },
+        {
+          "label": "C",
+          "text": "Parallel work in complexity theory reinforces this empirical picture from a rigorous mathematical angle. Political scientist Scott Page demonstrated through formal modelling that when a problem is genuinely difficult—containing multiple local traps where a single search strategy gets stuck—a cognitively diverse group of capable problem solvers regularly outperforms a homogeneous team of top-ranked specialists. Specialists trained in the same discipline tend to share identical mental models, vocabulary, and analytical blind spots; when one hits a dead end, the others hit the very same wall. By contrast, teammates bringing distinct heuristics and disciplinary frameworks can leapfrog past each other's dead ends and locate superior solutions."
+        },
+        {
+          "label": "D",
+          "text": "Nevertheless, diversity is not an automatic recipe for excellence, and romanticising it can backfire badly in real workplaces. Organisational psychologists distinguish between cognitive friction—healthy debate over ideas—and interpersonal friction, which breeds mistrust and defensive silences. Studies of corporate merger teams show that diverse groups often feel less comfortable and initially report lower confidence in their decisions than homogeneous ones, precisely because assumptions are questioned rather than echoed. Without skilled facilitation and explicit norms of psychological safety, diverse teams frequently splinter into sub-groups that withhold dissenting evidence to avoid awkward conflict."
+        },
+        {
+          "label": "E",
+          "text": "How groups structure their deliberations therefore matters just as much as who sits around the conference table. Research on geopolitical forecasting tournaments and hospital diagnostic panels highlights the danger of 'informational cascades', in which early opinions spoken aloud by a senior figure subconsciously anchor everyone else's thinking and suppress independent judgement. Simple procedural safeguards can dramatically curb this costly distortion. Asking team members to record independent written estimates privately before open discussion—a technique known as the nominal group method—preserves valuable minority perspectives and reliably lifts forecast accuracy without adding extra meeting hours or bureaucratic overhead."
+        },
+        {
+          "label": "F",
+          "text": "These findings carry sobering implications for how universities and employers evaluate talent. Standardised hiring interviews and academic exams overwhelmingly measure solo speed on well-defined problems, rewarding traits that correlate weakly with collaborative effectiveness. As artificial intelligence systems increasingly handle routine calculation and solitary code generation, the comparative advantage of human teams will shift decisively toward cross-disciplinary synthesis, attentive listening, and structured dissent. Designing organisations that cultivate collective intelligence—rather than merely collecting individual stars—may prove to be the defining management challenge of the coming decade."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p3-g1",
+          "rangeLabel": "Questions 27–31",
+          "instruction": "Do the following statements agree with the views of the writer in Reading Passage 3? Choose YES if the statement agrees with the views of the writer, NO if the statement contradicts the views of the writer, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+          "type": "ynng",
+          "questions": [
+            {
+              "number": 27,
+              "type": "ynng",
+              "prompt": "Selecting the highest-scoring individuals is usually the most reliable way to build an intelligent problem-solving team.",
+              "answer": "NO",
+              "explanation": "Paragraph A states that 'summing individual brilliance rarely produces the smartest group' and that collective intelligence c predicted performance far better than average or maximum IQ. (প্যারাগ্রাফ A অনুযায়ী, শুধু সর্বোচ্চ মেধাবীদের একত্র করলেই সবচেয়ে বুদ্ধিমান দল তৈরি হয় না।)"
+            },
+            {
+              "number": 28,
+              "type": "ynng",
+              "prompt": "Teams in which one or two knowledgeable speakers dominate discussion tend to perform worse than groups that share speaking turns.",
+              "answer": "YES",
+              "explanation": "Paragraph B confirms that 'teams dominated by one or two vocal authorities consistently underperformed quieter, turn-taking groups.' (এক বা দুজন প্রভাবশালী বক্তার আধিপত্য থাকা দলগুলো সাধারণত খারাপ ফলাফল করে।)"
+            },
+            {
+              "number": 29,
+              "type": "ynng",
+              "prompt": "Remote video meetings make it significantly harder for teammates to display social perceptiveness than in-person meetings.",
+              "answer": "NOT GIVEN",
+              "explanation": "The passage discusses social perceptiveness in Paragraph B, but never compares remote video meetings with in-person meetings. (ভিডিও মিটিং বনাম সরাসরি মিটিংয়ের কোনো তুলনা প্যাসেজে নেই।)"
+            },
+            {
+              "number": 30,
+              "type": "ynng",
+              "prompt": "Diverse teams often feel less comfortable during discussions because members challenge one another's assumptions.",
+              "answer": "YES",
+              "explanation": "Paragraph D notes that diverse groups 'often feel less comfortable and initially report lower confidence in their decisions... precisely because assumptions are questioned rather than echoed.' (ধারণাগুলো নিয়ে প্রশ্ন ওঠায় বৈচিত্র্যময় দলগুলো শুরুতে কম স্বস্তি বোধ করে।)"
+            },
+            {
+              "number": 31,
+              "type": "ynng",
+              "prompt": "Conventional university exams and hiring interviews already do a good job of measuring collaborative problem-solving ability.",
+              "answer": "NO",
+              "explanation": "Paragraph F argues that standardised interviews and exams 'overwhelmingly measure solo speed on well-defined problems, rewarding traits that correlate weakly with collaborative effectiveness.' (প্রচলিত পরীক্ষা ও ইন্টারভিউ দলগত দক্ষতা পরিমাপে দুর্বল।)"
+            }
+          ]
+        },
+        {
+          "id": "p3-g2",
+          "rangeLabel": "Questions 32–36",
+          "instruction": "Choose the correct letter, A, B, C or D.",
+          "type": "mcq",
+          "questions": [
+            {
+              "number": 32,
+              "type": "mcq",
+              "prompt": "In Woolley's 2010 study, how did the researchers explain the higher collective intelligence scores of groups with more women?",
+              "options": [
+                "A. Women spent longer preparing for the visual puzzles beforehand.",
+                "B. Those groups scored higher on average in reading teammates' social and emotional cues.",
+                "C. Those groups had a higher maximum individual IQ than all-male groups.",
+                "D. Women were more likely to follow a single vocal team leader."
+              ],
+              "answer": "B. Those groups scored higher on average in reading teammates' social and emotional cues.",
+              "explanation": "Paragraph B notes that the authors attributed the pattern 'largely to their higher average scores on social perceptiveness rather than gender itself.' (লিঙ্গের চেয়ে সামাজিক ও আবেগীয় সংকেত বোঝার উচ্চতর দক্ষতাকে এর মূল কারণ হিসেবে দেখানো হয়েছে।)"
+            },
+            {
+              "number": 33,
+              "type": "mcq",
+              "prompt": "According to Scott Page's modelling in Paragraph C, why can a homogeneous team of top specialists fail on a hard problem?",
+              "options": [
+                "A. Specialists are usually unwilling to share credit for a solution.",
+                "B. They tend to rely on similar mental models and get stuck at the same obstacles.",
+                "C. They spend too much time arguing over minor disciplinary definitions.",
+                "D. Complex mathematical problems require larger team sizes to solve."
+              ],
+              "answer": "B. They tend to rely on similar mental models and get stuck at the same obstacles.",
+              "explanation": "Paragraph C explains that specialists trained in the same discipline 'share identical mental models and blind spots; when one hits a dead end, the others hit the very same wall.' (একই বিষয়ের বিশেষজ্ঞদের চিন্তাভাবনার ধরন একই হওয়ায় তারা একই বাধায় আটকে যান।)"
+            },
+            {
+              "number": 34,
+              "type": "mcq",
+              "prompt": "What risk does Paragraph D warn about when diverse teams lack psychological safety?",
+              "options": [
+                "A. Members may reach unanimous agreement too quickly.",
+                "B. The team may divide into factions that hide dissenting views to avoid conflict.",
+                "C. Managers may replace human team members with automated tools.",
+                "D. Specialists may abandon their own disciplinary frameworks."
+              ],
+              "answer": "B. The team may divide into factions that hide dissenting views to avoid conflict.",
+              "explanation": "Paragraph D warns that without psychological safety, 'diverse teams frequently splinter into sub-groups that withhold dissenting evidence to avoid awkward conflict.' (নিরাপদ পরিবেশ না থাকলে দল উপদলে বিভক্ত হয়ে ভিন্নমত লুকিয়ে রাখে।)"
+            },
+            {
+              "number": 35,
+              "type": "mcq",
+              "prompt": "How does the nominal group method reduce the problem of informational cascades?",
+              "options": [
+                "A. By removing senior executives from forecasting committees altogether.",
+                "B. By extending meeting lengths so every opinion is debated twice.",
+                "C. By having members write down independent estimates before open discussion begins.",
+                "D. By averaging only the highest and lowest predictions in the room."
+              ],
+              "answer": "C. By having members write down independent estimates before open discussion begins.",
+              "explanation": "Paragraph E explains that 'Asking team members to record independent written estimates before open discussion—a technique known as the nominal group method—preserves minority perspectives'. (খোলা আলোচনার আগে স্বাধীনভাবে লিখিত মতামত নেওয়ায় সংখ্যালঘু দৃষ্টিভঙ্গি বজায় থাকে।)"
+            },
+            {
+              "number": 36,
+              "type": "mcq",
+              "prompt": "What does the writer suggest in Paragraph F about the impact of artificial intelligence on human teamwork?",
+              "options": [
+                "A. AI will eliminate the need for diverse cross-disciplinary teams.",
+                "B. Human teams will gain their greatest value from synthesis, listening, and structured disagreement.",
+                "C. AI systems already outperform human groups in collective intelligence tests.",
+                "D. Employers should focus more heavily on solitary calculation speed."
+              ],
+              "answer": "B. Human teams will gain their greatest value from synthesis, listening, and structured disagreement.",
+              "explanation": "Paragraph F states that as AI handles routine tasks, 'the comparative advantage of human teams will shift decisively toward cross-disciplinary synthesis, attentive listening, and structured dissent.' (এআই রুটিন কাজ নিয়ে নিলে মানুষের দলের মূল শক্তি হবে সমন্বয়, মনোযোগী শ্রবণ ও গঠনমূলক ভিন্নমত।)"
+            }
+          ]
+        },
+        {
+          "id": "p3-g3",
+          "rangeLabel": "Questions 37–40",
+          "instruction": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 37,
+              "type": "fill",
+              "prompt": "High-performing groups in Woolley's study scored strongly on social ___, reading subtle emotional cues in others.",
+              "answer": "perceptiveness",
+              "explanation": "Paragraph B: 'high-performing groups scored well on social perceptiveness—the ability to read subtle facial cues'. (সঠিক শব্দ: perceptiveness।)"
+            },
+            {
+              "number": 38,
+              "type": "fill",
+              "prompt": "In Scott Page's models, teammates with varied ___ can help a group move past dead ends.",
+              "answer": "heuristics",
+              "explanation": "Paragraph C: 'teammates bringing distinct heuristics and disciplinary frameworks can leapfrog past each other's dead ends.' (সঠিক শব্দ: heuristics।)"
+            },
+            {
+              "number": 39,
+              "type": "fill",
+              "prompt": "Psychologists distinguish productive cognitive debate from interpersonal ___, which damages trust.",
+              "answer": "friction",
+              "explanation": "Paragraph D: 'distinguish between cognitive friction—healthy debate over ideas—and interpersonal friction, which breeds mistrust'. (সঠিক শব্দ: friction।)"
+            },
+            {
+              "number": 40,
+              "type": "fill",
+              "prompt": "When a senior person speaks first, their view can trigger informational ___ that distort group judgment.",
+              "answer": "cascades",
+              "explanation": "Paragraph E: 'highlights the danger of informational cascades, in which early opinions spoken aloud by a senior figure anchor everyone else's thinking.' (সঠিক শব্দ: cascades।)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

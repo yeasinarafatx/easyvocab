@@ -1,0 +1,505 @@
+{
+  "testId": "test-25",
+  "title": "Academic Mock Test 25",
+  "durationMinutes": 60,
+  "passages": [
+    {
+      "part": 1,
+      "title": "Wave Energy Converters: Harnessing Power from Ocean Swells",
+      "subtitle": "You should spend about 20 minutes on Questions 1–13, which are based on Reading Passage 1 below.",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Covering more than seventy percent of Earth's surface, the world's oceans act as vast kinetic reservoirs shaped by planetary winds. Unlike solar irradiance, which vanishes at dusk, or coastal breezes that can drop without warning, deep-ocean swells travel thousands of kilometres across open basins and arrive along continental shelves with remarkable predictability. Marine engineers estimate that wave energy carries a power density roughly five times higher than wind at comparable latitudes. Because major coastal metropolises already sit within a few dozen kilometres of energetic shorelines, wave power could theoretically supply clean baseload electricity while minimising long-distance transmission losses."
+        },
+        {
+          "label": "B",
+          "text": "Converting rhythmic vertical and horizontal water motion into grid-ready electricity requires specialised machinery known as wave energy converters, or WECs. One widely tested family is the point absorber: a floating buoy tethered to the seabed by a taut hydraulic cable. As passing swells lift and lower the buoy relative to its anchored base, an internal piston pressurises fluid that spins a generator. A contrasting design, the oscillating water column, consists of a partially submerged concrete chamber open below the waterline. Rising waves compress trapped air inside the chamber and force it upward through a bidirectional turbine, while receding troughs draw air back inward, generating electricity during both halves of the wave cycle."
+        },
+        {
+          "label": "C",
+          "text": "A third configuration, the hinged attenuator, floats parallel to the incoming wave direction like a segmented steel serpent. Flexible joints connecting cylindrical sections flex continuously as crests roll along the hull, driving internal hydraulic pumps. Meanwhile, shoreline overtopping devices channel surging water up a sloped ramp into an elevated basin, from which seawater drains back to the ocean through low-head hydro turbines. Although all four architectures have produced megawatt-hours during sea trials in Scotland, Portugal, and Australia, no single design has yet emerged as the clear industry equivalent of the three-bladed horizontal wind turbine."
+        },
+        {
+          "label": "D",
+          "text": "The primary obstacle to commercial scale is the extreme hostility of the marine environment. A device engineered to capture modest two-metre summer swells must also survive twenty-metre winter storm surges capable of exerting fifty times the normal structural load. Saltwater accelerates metallic corrosion, while barnacles and marine algae rapidly colonise submerged hulls—a process called biofouling—adding unwanted drag and clogging intake grates. Servicing broken gearboxes or ruptured seals offshore demands specialised vessels and calm weather windows, meaning routine maintenance can account for nearly half of a wave farm's lifetime operating expenditure."
+        },
+        {
+          "label": "E",
+          "text": "Recent engineering advances aim to lower both capital and survival costs by shifting away from rigid steel toward compliant structures and intelligent control. Several research teams now incorporate predictive algorithms linked to upstream radar buoys that measure incoming wave height several seconds in advance. By dynamically adjusting generator resistance to match each approaching crest, real-time tuning can double energy capture without enlarging the hull. Other prototypes rely on submerged elastomeric membranes that flex harmlessly during violent storms rather than resisting them, shedding peak loads automatically before structural fatigue sets in."
+        },
+        {
+          "label": "F",
+          "text": "Economic viability may first arrive not in utility-scale grids, but in remote coastal niches where diesel generators remain prohibitively expensive. Island communities, offshore aquaculture pens, and autonomous oceanographic sensors require reliable local power and already pay premium electricity tariffs. Co-locating wave converters alongside existing offshore wind farms offers another promising pathway: shared subsea cables, substations, and maintenance crews cut infrastructure costs substantially, while calm periods for wind often coincide with lingering ocean swells, smoothing total power output fed into national grids."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p1-g1",
+          "rangeLabel": "Questions 1–6",
+          "instruction": "Do the following statements agree with the information given in Reading Passage 1? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+          "type": "tfng",
+          "questions": [
+            {
+              "number": 1,
+              "type": "tfng",
+              "prompt": "Ocean swells are generally more predictable than local coastal winds.",
+              "answer": "TRUE",
+              "explanation": "Paragraph A contrasts coastal breezes that 'can drop without warning' with deep-ocean swells that arrive with 'remarkable predictability'. (প্যারাগ্রাফ A অনুযায়ী, উপকূলীয় বাতাসের তুলনায় গভীর সমুদ্রের ঢেউ অনেক বেশি অনুমানযোগ্য।)"
+            },
+            {
+              "number": 2,
+              "type": "tfng",
+              "prompt": "An oscillating water column produces electricity only when waves are rising inside its chamber.",
+              "answer": "FALSE",
+              "explanation": "Paragraph B states that rising waves force air upward through a bidirectional turbine, while receding troughs draw air back inward, 'generating electricity during both halves of the wave cycle.' (ঢেউ ওঠা এবং নামা—উভয় পর্যায়েই এটি বিদ্যুৎ উৎপাদন করে।)"
+            },
+            {
+              "number": 3,
+              "type": "tfng",
+              "prompt": "The hinged attenuator has now become the standard wave converter design used across Scotland and Portugal.",
+              "answer": "FALSE",
+              "explanation": "Paragraph C explicitly notes that 'no single design has yet emerged as the clear industry equivalent of the three-bladed horizontal wind turbine.' (এখনো কোনো একটি নকশা একক ইন্ডাস্ট্রি স্ট্যান্ডার্ড হিসেবে প্রতিষ্ঠিত হয়নি।)"
+            },
+            {
+              "number": 4,
+              "type": "tfng",
+              "prompt": "Australia has invested more public funding in wave energy sea trials than Scotland.",
+              "answer": "NOT GIVEN",
+              "explanation": "Paragraph C mentions sea trials in Scotland, Portugal, and Australia, but provides no comparison of public funding levels. (অস্ট্রেলিয়া ও স্কটল্যান্ডের সরকারি অর্থায়নের তুলনা প্যাসেজে নেই।)"
+            },
+            {
+              "number": 5,
+              "type": "tfng",
+              "prompt": "Upfront predictive control systems can substantially raise a converter's power output without requiring a bigger structure.",
+              "answer": "TRUE",
+              "explanation": "Paragraph E explains that real-time tuning using predictive algorithms and upstream radar buoys 'can double energy capture without enlarging the hull.' (হাল বড় না করেই প্রেডিক্টিভ কন্ট্রোল বিদ্যুৎ উৎপাদন দ্বিগুণ করতে পারে।)"
+            },
+            {
+              "number": 6,
+              "type": "tfng",
+              "prompt": "Most offshore wind farm operators have already installed wave converters next to their existing turbines.",
+              "answer": "NOT GIVEN",
+              "explanation": "Paragraph F describes co-locating wave converters with offshore wind farms as 'another promising pathway', but does not say whether most operators have already done so. (অধিকাংশ উইন্ড ফার্ম অপারেটর এটি ইতিমধ্যে স্থাপন করেছে কিনা তা প্যাসেজে বলা হয়নি।)"
+            }
+          ]
+        },
+        {
+          "id": "p1-g2",
+          "rangeLabel": "Questions 7–13",
+          "instruction": "Complete the notes below. Choose ONE WORD ONLY from the passage for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 7,
+              "type": "fill",
+              "prompt": "A point absorber uses a floating ___ anchored to the seabed to pressurise hydraulic fluid.",
+              "answer": "buoy",
+              "explanation": "Paragraph B: 'the point absorber: a floating buoy tethered to the seabed by a taut hydraulic cable.' (সঠিক শব্দ: buoy।)"
+            },
+            {
+              "number": 8,
+              "type": "fill",
+              "prompt": "In an oscillating water column, compressed air passes through a bidirectional ___ to generate power.",
+              "answer": "turbine",
+              "explanation": "Paragraph B: 'force it upward through a bidirectional turbine'. (সঠিক শব্দ: turbine।)"
+            },
+            {
+              "number": 9,
+              "type": "fill",
+              "prompt": "Shoreline overtopping converters guide waves up a ramp into a raised ___ before water drains back to sea.",
+              "answer": "basin",
+              "explanation": "Paragraph C: 'channel surging water up a sloped ramp into an elevated basin'. (সঠিক শব্দ: basin।)"
+            },
+            {
+              "number": 10,
+              "type": "fill",
+              "prompt": "The buildup of barnacles and algae on submerged hulls is referred to as ___.",
+              "answer": "biofouling",
+              "explanation": "Paragraph D: 'barnacles and marine algae rapidly colonise submerged hulls—a process called biofouling'. (সঠিক শব্দ: biofouling।)"
+            },
+            {
+              "number": 11,
+              "type": "fill",
+              "prompt": "Offshore ___ can represent nearly fifty percent of a wave farm's lifetime operating costs.",
+              "answer": "maintenance",
+              "explanation": "Paragraph D: 'meaning routine maintenance can account for nearly half of a wave farm's lifetime operating expenditure.' (সঠিক শব্দ: maintenance।)"
+            },
+            {
+              "number": 12,
+              "type": "fill",
+              "prompt": "Some modern prototypes use flexible elastomeric ___ that bend harmlessly under storm forces.",
+              "answer": "membranes",
+              "explanation": "Paragraph E: 'rely on submerged elastomeric membranes that flex harmlessly during violent storms'. (সঠিক শব্দ: membranes।)"
+            },
+            {
+              "number": 13,
+              "type": "fill",
+              "prompt": "Isolated island settlements that rely on costly ___ generators offer an early commercial market for wave power.",
+              "answer": "diesel",
+              "explanation": "Paragraph F: 'in remote coastal niches where diesel generators remain prohibitively expensive.' (সঠিক শব্দ: diesel।)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "title": "From Jacquard Cards to Power Looms: Mechanising Textile Production",
+      "subtitle": "You should spend about 20 minutes on Questions 14–26, which are based on Reading Passage 2 below.",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "For millennia, weaving patterned cloth was among the most labour-intensive crafts in human society. On a traditional handloom, lengthwise warp threads are held under tension while a weaver passes a shuttle carrying crosswise weft thread back and forth. Creating intricate brocades or silk damasks required raising specific combinations of hundreds of warp threads on every single pass. In eighteenth-century Lyon, master weavers relied on young assistants known as drawboys, who perched atop tall wooden frames pulling weighted cords in strict sequence—work that was physically exhausting, slow, and prone to costly errors."
+        },
+        {
+          "label": "B",
+          "text": "Several French inventors attempted to automate this thread-selection process during the 1700s, experimenting with perforated paper rolls and rotating wooden cylinders. Yet it was Joseph Marie Jacquard who synthesised earlier ideas into a reliable commercial attachment in 1804. Jacquard's mechanism used a continuous chain of stiff pasteboard cards punched with rows of holes. As each card pressed against a matrix of spring-loaded needles, a hole allowed a needle to pass through and lift its linked warp thread, whereas an unpunched surface blocked it. Changing a complex floral motif no longer meant re-rigging the entire loom; weavers simply swapped in a new deck of cards."
+        },
+        {
+          "label": "C",
+          "text": "Jacquard's binary logic—hole or no hole—reverberated far beyond silk workshops. In the 1830s, British mathematician Charles Babbage adopted punched cards to feed instructions and data into his proposed Analytical Engine, while Ada Lovelace famously observed that the machine would weave algebraic patterns just as the Jacquard loom wove flowers and leaves. Later in the nineteenth century, Herman Hollerith adapted punched cards to tabulate the 1890 United States census, founding the company that eventually became IBM. Thus, a textile innovation inadvertently laid the conceptual foundation for programmable computing."
+        },
+        {
+          "label": "D",
+          "text": "While Jacquard mechanised pattern control in continental Europe, British industrialists focused on sheer weaving speed and mass output. Earlier in 1733, John Kay's flying shuttle had doubled the pace at which weft crossed the loom, creating a severe yarn shortage that spurred mechanical spinning inventions such as James Hargreaves's spinning jenny and Richard Arkwright's water frame. Once steam-driven spinning mills flooded Britain with cheap, uniform cotton yarn, traditional handloom weavers became the new production bottleneck. In 1785, clergyman Edmund Cartwright patented a water-powered loom, though his early prototypes snapped warp threads so frequently that Lancashire factory owners initially dismissed them as impractical."
+        },
+        {
+          "label": "E",
+          "text": "Commercial adoption of power looms accelerated only after Scottish and English mechanics introduced crucial refinements during the 1810s and 1820s. Cast-iron frames replaced warping timber, mechanical warp-stop motions halted the shuttle instantly whenever a thread broke, and starch-based sizing treatments strengthened cotton fibres against friction. Coupled with James Watt's rotary steam engines, a single factory operative could suddenly supervise four power looms simultaneously, producing twenty times more plain calico per shift than a skilled cottage weaver. Between 1820 and 1850, the number of power looms in Britain surged from roughly fourteen thousand to over a quarter of a million."
+        },
+        {
+          "label": "F",
+          "text": "The social upheaval accompanying textile mechanisation was profound and bitterly contested across Europe's industrial belt. Skilled handloom weavers—who had once enjoyed modest independence working from family cottages—watched their wages collapse by more than sixty percent within a single generation, prompting organised protests and episodes of machine-breaking across northern England and Lyon. Yet falling fabric prices also democratised clothing, allowing working-class households to afford washable cotton garments that improved everyday hygiene and reduced lice-borne illness. Even today, modern air-jet looms—which shoot weft threads across a warp on bursts of compressed air at over a thousand picks per minute—descend directly from the mechanical principles forged during that turbulent industrial era."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p2-g1",
+          "rangeLabel": "Questions 14–18",
+          "instruction": "Reading Passage 2 has six paragraphs, A–F. Which paragraph contains the following information? Choose the correct letter, A–F, for each question.",
+          "type": "match",
+          "sharedOptions": ["A", "B", "C", "D", "E", "F"],
+          "questions": [
+            {
+              "number": 14,
+              "type": "match",
+              "prompt": "A description of how punched cards inspired pioneers of early computing and data processing.",
+              "answer": "C",
+              "explanation": "Paragraph C links Jacquard's cards to Charles Babbage's Analytical Engine, Ada Lovelace, and Herman Hollerith's 1890 census tabulator. (প্যারাগ্রাফ C-তে জ্যাকার্ড কার্ড কীভাবে কম্পিউটিং ও ডেটা প্রসেসিংয়ের পথিকৃৎদের অনুপ্রাণিত করেছিল তা বলা হয়েছে।)"
+            },
+            {
+              "number": 15,
+              "type": "match",
+              "prompt": "An account of the manual labour assistants once performed to weave complex silk designs.",
+              "answer": "A",
+              "explanation": "Paragraph A describes young assistants called drawboys perched on wooden frames pulling weighted cords in strict sequence. (প্যারাগ্রাফ A-তে ড্রবয়দের কায়িক শ্রমের বিবরণ রয়েছে।)"
+            },
+            {
+              "number": 16,
+              "type": "match",
+              "prompt": "Technical improvements that made powered looms reliable enough for large-scale factories.",
+              "answer": "E",
+              "explanation": "Paragraph E lists cast-iron frames, mechanical warp-stop motions, and starch-based sizing treatments introduced in the 1810s and 1820s. (প্যারাগ্রাফ E-তে পাওয়ার লুমকে নির্ভরযোগ্য করে তোলা প্রযুক্তিগত উন্নতিগুলোর তালিকা রয়েছে।)"
+            },
+            {
+              "number": 17,
+              "type": "match",
+              "prompt": "A contrast between the economic hardship of displaced artisans and a public-health benefit for consumers.",
+              "answer": "F",
+              "explanation": "Paragraph F contrasts collapsing handloom weavers' wages with affordable washable cotton garments that improved everyday hygiene. (প্যারাগ্রাফ F-তে তাঁতিদের আয় কমে যাওয়া এবং সাধারণ মানুষের স্বাস্থ্যবিধির উন্নতির বৈপরীত্য দেখানো হয়েছে।)"
+            },
+            {
+              "number": 18,
+              "type": "match",
+              "prompt": "The reason factory owners were initially reluctant to invest in Cartwright's powered loom.",
+              "answer": "D",
+              "explanation": "Paragraph D notes that Cartwright's early prototypes snapped warp threads so frequently that factory owners dismissed them as impractical. (প্যারাগ্রাফ D-তে কার্টরাইটের প্রাথমিক লুমে সুতা ছিঁড়ে যাওয়ার সমস্যার কথা বলা হয়েছে।)"
+            }
+          ]
+        },
+        {
+          "id": "p2-g2",
+          "rangeLabel": "Questions 19–22",
+          "instruction": "Choose the correct letter, A, B, C or D.",
+          "type": "mcq",
+          "questions": [
+            {
+              "number": 19,
+              "type": "mcq",
+              "prompt": "What was the main practical advantage of Jacquard's punched-card attachment for silk weavers?",
+              "options": [
+                "A. It eliminated the need for wooden loom frames.",
+                "B. It allowed patterns to be changed without re-rigging the loom.",
+                "C. It doubled the speed of the flying shuttle.",
+                "D. It automatically spun raw silk into stronger yarn."
+              ],
+              "answer": "B. It allowed patterns to be changed without re-rigging the loom.",
+              "explanation": "Paragraph B states that 'Changing a complex floral motif no longer meant re-rigging the entire loom; weavers simply swapped in a new deck of cards.' (নতুন নকশার জন্য পুরো তাঁত নতুন করে সাজাতে হতো না; শুধু কার্ডের সেট বদলালেই হতো।)"
+            },
+            {
+              "number": 20,
+              "type": "mcq",
+              "prompt": "According to Paragraph D, how did John Kay's flying shuttle indirectly accelerate textile mechanisation?",
+              "options": [
+                "A. By encouraging the invention of mechanical spinning machines.",
+                "B. By persuading French weavers to move to British factories.",
+                "C. By proving that steam engines could power handlooms directly.",
+                "D. By reducing the cost of cast-iron loom frames."
+              ],
+              "answer": "A. By encouraging the invention of mechanical spinning machines.",
+              "explanation": "Paragraph D explains that the flying shuttle doubled weaving pace, 'creating a yarn shortage that spurred mechanical spinning inventions such as the spinning jenny and water frame.' (সুতার ঘাটতি মেটাতে যান্ত্রিক সুতা কাটার যন্ত্র আবিষ্কৃত হয়।)"
+            },
+            {
+              "number": 21,
+              "type": "mcq",
+              "prompt": "Why were cotton fibres treated with starch-based sizing in nineteenth-century factories?",
+              "options": [
+                "A. To dye plain calico brighter shades before weaving.",
+                "B. To keep wooden shuttles from warping in damp mills.",
+                "C. To protect the threads from breaking under mechanical friction.",
+                "D. To make finished garments easier to wash at home."
+              ],
+              "answer": "C. To protect the threads from breaking under mechanical friction.",
+              "explanation": "Paragraph E states that 'starch-based sizing treatments strengthened cotton fibres against friction.' (যান্ত্রিক ঘর্ষণ থেকে সুতা রক্ষায় স্টার্চ সাইজিং ব্যবহৃত হতো।)"
+            },
+            {
+              "number": 22,
+              "type": "mcq",
+              "prompt": "How do modern air-jet looms propel weft threads across the warp?",
+              "options": [
+                "A. Using spring-loaded steel needles.",
+                "B. Using blasts of compressed air.",
+                "C. Using magnetic wooden shuttles.",
+                "D. Using weighted overhead cords."
+              ],
+              "answer": "B. Using blasts of compressed air.",
+              "explanation": "Paragraph F notes that modern air-jet looms 'shoot weft threads across a warp on bursts of compressed air at over a thousand picks per minute'. (কম্প্রেসড এয়ার বা সংকুচিত বাতাসের ঝাপটায় ওয়েফট সুতা চালানো হয়।)"
+            }
+          ]
+        },
+        {
+          "id": "p2-g3",
+          "rangeLabel": "Questions 23–26",
+          "instruction": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 23,
+              "type": "fill",
+              "prompt": "In Jacquard's attachment, each punched card pressed against spring-loaded ___ that selectively lifted warp threads.",
+              "answer": "needles",
+              "explanation": "Paragraph B: 'each card pressed against a matrix of spring-loaded needles'. (সঠিক শব্দ: needles।)"
+            },
+            {
+              "number": 24,
+              "type": "fill",
+              "prompt": "Herman Hollerith used punched cards to process data from the 1890 United States ___.",
+              "answer": "census",
+              "explanation": "Paragraph C: 'adapted punched cards to tabulate the 1890 United States census'. (সঠিক শব্দ: census।)"
+            },
+            {
+              "number": 25,
+              "type": "fill",
+              "prompt": "In upgraded British mills, one worker could operate four power looms at once, weaving twenty times more plain ___ per shift.",
+              "answer": "calico",
+              "explanation": "Paragraph E: 'producing twenty times more plain calico per shift than a skilled cottage weaver.' (সঠিক শব্দ: calico।)"
+            },
+            {
+              "number": 26,
+              "type": "fill",
+              "prompt": "Cheaper, washable cotton clothes helped raise everyday standards of ___ among working-class families.",
+              "answer": "hygiene",
+              "explanation": "Paragraph F: 'washable cotton garments that improved everyday hygiene.' (সঠিক শব্দ: hygiene।)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "title": "Confirmation Bias in Scientific Inquiry and Media Consumption",
+      "subtitle": "You should spend about 20 minutes on Questions 27–40, which are based on Reading Passage 3 below.",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Human reasoning rarely resembles the impartial weighing of evidence idealised in formal logic textbooks. Across decades of cognitive psychology experiments, researchers have documented a pervasive mental habit known as confirmation bias: the tendency to seek out, interpret, and remember information in ways that validate pre-existing beliefs while quietly discounting contradictory facts. First named by English psychologist Peter Wason in the 1960s through his celebrated number-sequence tasks—in which volunteers repeatedly tested examples that fit their initial rule rather than attempting to falsify it—the phenomenon is not a sign of low intelligence. On the contrary, empirical studies consistently show that highly educated individuals are often even more adept at constructing elaborate rationalisations to defend cherished conclusions."
+        },
+        {
+          "label": "B",
+          "text": "Evolutionary psychologists argue that this cognitive shortcut originally served practical social functions. According to the argumentative theory of reasoning advanced by Hugo Mercier and Dan Sperber, human logic evolved primarily not for solitary truth-seeking, but to persuade peers within competitive groups. When individuals debate collaboratively, one person's biased search for supporting arguments is counterbalanced by another's critical scrutiny of those claims. In small face-to-face communities where dissenting voices are routinely encountered, confirmation bias can therefore act as a division of cognitive labour rather than a fatal flaw."
+        },
+        {
+          "label": "C",
+          "text": "Within formal science, however, unchecked confirmation bias poses a serious threat to empirical reliability and public trust. Scientists are human beings invested in grant renewals, academic reputations, peer recognition, and elegant theories they have spent years building. Without rigorous institutional safeguards, researchers may unconsciously select experimental samples that favour a preferred hypothesis, stop collecting data the moment a statistically significant result appears, or dismiss anomalous measurements as mere instrument noise. Historically, entire fields—from early nineteenth-century craniometry to mid-twentieth-century dietary guidelines—have been steered off course for decades because investigators saw precisely what they expected to observe."
+        },
+        {
+          "label": "D",
+          "text": "To counteract these subtle distortions, modern scientific methodology relies on structural barriers rather than personal willpower or good intentions. Double-blind clinical trials prevent both patients and examining physicians from knowing who receives an active drug or a placebo, neutralising expectation effects during diagnosis and symptom reporting. Increasingly, leading journals also encourage preregistration, requiring scientists to deposit their hypotheses, sample sizes, and statistical analysis plans in a timestamped public archive before gathering data. Coupled with adversarial collaborations—where rival scholars jointly design an experiment whose outcome both agree to accept—these procedures shift the burden of objectivity from fallible individuals onto transparent systems."
+        },
+        {
+          "label": "E",
+          "text": "Outside the laboratory, digital media ecosystems have amplified confirmation bias on an unprecedented global scale. Traditional print newspapers and evening broadcasts exposed readers to a broad mix of civic topics curated by professional editors, whereas algorithmic recommendation feeds optimise relentlessly for engagement, emotional arousal, and watch time. Because outrage and ideological validation hold human attention far longer than nuanced disagreement, social platforms preferentially surface headlines and videos that mirror a user's past clicks and search history. Over time, this automated feedback loop can trap audiences inside self-reinforcing information bubbles where opposing viewpoints appear not merely mistaken, but alien or malicious."
+        },
+        {
+          "label": "F",
+          "text": "Encouragingly, empirical research suggests that passive exposure to opposite partisan content often backfires, triggering defensive hostility rather than open-mindedness. More effective interventions focus on intellectual humility and procedural habits. Asking people to explain step-by-step how a complex policy actually works frequently exposes gaps in their own understanding, softening extreme certainty. Similarly, media literacy programmes that teach citizens to evaluate source incentives, check lateral references across independent outlets, and pause before sharing emotionally charged claims have yielded measurable reductions in susceptibility to misinformation. Eliminating confirmation bias entirely may be biologically impossible, yet designing institutions and habits that anticipate it remains essential for both science and democracy."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p3-g1",
+          "rangeLabel": "Questions 27–31",
+          "instruction": "Do the following statements agree with the views of the writer in Reading Passage 3? Choose YES if the statement agrees with the claims of the writer, NO if the statement contradicts the claims of the writer, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+          "type": "ynng",
+          "questions": [
+            {
+              "number": 27,
+              "type": "ynng",
+              "prompt": "Higher levels of formal education reliably protect people from confirmation bias.",
+              "answer": "NO",
+              "explanation": "Paragraph A states that confirmation bias is not a sign of low intelligence and that 'highly educated individuals are often even more adept at constructing elaborate rationalisations to defend cherished conclusions.' (উচ্চশিক্ষা কনফার্মেশন বায়াস থেকে সুরক্ষা দেয় না; বরং উচ্চশিক্ষিতরা প্রায়ই আরও সূক্ষ্ম যুক্তি তৈরি করে নিজেদের মত রক্ষা করেন।)"
+            },
+            {
+              "number": 28,
+              "type": "ynng",
+              "prompt": "In collaborative group discussions with dissenting viewpoints, confirmation bias can actually serve a useful purpose.",
+              "answer": "YES",
+              "explanation": "Paragraph B explains that in communities where dissenting voices are encountered, confirmation bias 'can therefore act as a division of cognitive labour rather than a fatal flaw.' (ভিন্নমত উপস্থিত থাকলে দলগত আলোচনায় এটি কার্যকর ভূমিকা রাখতে পারে।)"
+            },
+            {
+              "number": 29,
+              "type": "ynng",
+              "prompt": "Personal self-discipline is sufficient for experienced scientists to eliminate bias from their experiments.",
+              "answer": "NO",
+              "explanation": "Paragraph D explicitly says modern scientific methodology 'relies on structural barriers rather than personal willpower', shifting objectivity from 'fallible individuals onto transparent systems.' (শুধু ব্যক্তিগত ইচ্ছাশক্তি যথেষ্ট নয়; কাঠামোগত ব্যবস্থা প্রয়োজন।)"
+            },
+            {
+              "number": 30,
+              "type": "ynng",
+              "prompt": "Government regulation of social media algorithms is the only way to break online information bubbles.",
+              "answer": "NOT GIVEN",
+              "explanation": "Paragraphs E and F discuss algorithmic feeds and media literacy interventions, but the writer never claims government regulation is the only solution. (সরকারি নিয়ন্ত্রণই একমাত্র উপায় কিনা তা লেখক উল্লেখ করেননি।)"
+            },
+            {
+              "number": 31,
+              "type": "ynng",
+              "prompt": "Forcing media users to view opposing political content frequently makes them even more defensive.",
+              "answer": "YES",
+              "explanation": "Paragraph F notes that 'passive exposure to opposite partisan content often backfires, triggering defensive hostility rather than open-mindedness.' (বিপরীত মতের কনটেন্ট দেখানো হলে প্রায়ই উল্টো রক্ষণাত্মক প্রতিক্রিয়া সৃষ্টি হয়।)"
+            }
+          ]
+        },
+        {
+          "id": "p3-g2",
+          "rangeLabel": "Questions 32–36",
+          "instruction": "Choose the correct letter, A, B, C or D.",
+          "type": "mcq",
+          "questions": [
+            {
+              "number": 32,
+              "type": "mcq",
+              "prompt": "According to Mercier and Sperber's argumentative theory, what was the main evolutionary purpose of human reasoning?",
+              "options": [
+                "A. To solve abstract mathematical puzzles independently.",
+                "B. To convince other members of a social group.",
+                "C. To memorise complex environmental hazards accurately.",
+                "D. To suppress emotional reactions during conflict."
+              ],
+              "answer": "B. To convince other members of a social group.",
+              "explanation": "Paragraph B states that human logic 'evolved primarily not for solitary truth-seeking, but to persuade peers within competitive groups.' (প্রতিযোগিতামূলক দলে অন্যদের রাজি করানোর জন্য যুক্তিবোধের বিবর্তন ঘটেছে।)"
+            },
+            {
+              "number": 33,
+              "type": "mcq",
+              "prompt": "Why does the writer mention nineteenth-century craniometry in Paragraph C?",
+              "options": [
+                "A. To praise early researchers for inventing double-blind methods.",
+                "B. To show how lack of funding slowed anatomical studies.",
+                "C. To illustrate how researcher expectations can distort an entire scientific field.",
+                "D. To argue that modern dietary science is completely untrustworthy."
+              ],
+              "answer": "C. To illustrate how researcher expectations can distort an entire scientific field.",
+              "explanation": "Paragraph C cites craniometry and mid-century dietary guidelines as examples where entire fields were steered off course 'because investigators saw what they expected to observe.' (গবেষকদের পূর্বধারণা কীভাবে পুরো একটি শাখাকে ভুল পথে চালিত করতে পারে তার উদাহরণ।)"
+            },
+            {
+              "number": 34,
+              "type": "mcq",
+              "prompt": "What is the key requirement of scientific preregistration as described in Paragraph D?",
+              "options": [
+                "A. Publishing raw data only after peer reviewers approve the conclusions.",
+                "B. Recording hypotheses and analysis plans publicly before collecting data.",
+                "C. Hiring independent journalists to observe laboratory trials.",
+                "D. Repeating every clinical trial in at least three different countries."
+              ],
+              "answer": "B. Recording hypotheses and analysis plans publicly before collecting data.",
+              "explanation": "Paragraph D explains that preregistration requires scientists 'to deposit their hypotheses, sample sizes, and statistical analysis plans in a public archive before gathering data.' (ডেটা সংগ্রহের আগেই অনুমান ও বিশ্লেষণ পরিকল্পনা প্রকাশ্যে নথিভুক্ত করা।)"
+            },
+            {
+              "number": 35,
+              "type": "mcq",
+              "prompt": "Why do algorithmic media feeds tend to intensify confirmation bias compared with traditional newspapers?",
+              "options": [
+                "A. They charge subscribers extra fees for investigative reporting.",
+                "B. They are designed to maximise user attention by echoing previous clicks.",
+                "C. They rely exclusively on automated articles written without editors.",
+                "D. They block users from searching for historical archives."
+              ],
+              "answer": "B. They are designed to maximise user attention by echoing previous clicks.",
+              "explanation": "Paragraph E notes that algorithmic feeds 'optimise relentlessly for engagement and watch time' and 'preferentially surface headlines that mirror a user's past clicks.' (ব্যবহারকারীর মনোযোগ ধরে রাখতে আগের ক্লিকের সাথে মিলিয়ে খবর দেখানো হয়।)"
+            },
+            {
+              "number": 36,
+              "type": "mcq",
+              "prompt": "How does asking people to explain a complex policy step-by-step help reduce extreme certainty?",
+              "options": [
+                "A. It reveals limitations in their own grasp of the topic.",
+                "B. It encourages them to abandon political debates altogether.",
+                "C. It forces them to memorise official government statistics.",
+                "D. It proves that most public policies are impossible to implement."
+              ],
+              "answer": "A. It reveals limitations in their own grasp of the topic.",
+              "explanation": "Paragraph F states that asking people to explain step-by-step how a complex policy works 'frequently exposes gaps in their own understanding, softening extreme certainty.' (ধাপে ধাপে ব্যাখ্যা করতে বললে নিজের জ্ঞানের ঘাটতি ধরা পড়ে।)"
+            }
+          ]
+        },
+        {
+          "id": "p3-g3",
+          "rangeLabel": "Questions 37–40",
+          "instruction": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 37,
+              "type": "fill",
+              "prompt": "Psychologist Peter Wason originally coined the term confirmation bias after conducting experiments with ___ sequences.",
+              "answer": "number",
+              "explanation": "Paragraph A: 'First named by English psychologist Peter Wason in the 1960s through his celebrated number-sequence tasks'. (সঠিক শব্দ: number।)"
+            },
+            {
+              "number": 38,
+              "type": "fill",
+              "prompt": "Without proper safeguards, researchers may dismiss unexpected measurements as instrument ___.",
+              "answer": "noise",
+              "explanation": "Paragraph C: 'dismiss anomalous measurements as instrument noise.' (সঠিক শব্দ: noise।)"
+            },
+            {
+              "number": 39,
+              "type": "fill",
+              "prompt": "In double-blind clinical trials, neither doctors nor participants know who is receiving the active medicine or a ___.",
+              "answer": "placebo",
+              "explanation": "Paragraph D: 'prevent both patients and physicians from knowing who receives an active drug or a placebo'. (সঠিক শব্দ: placebo।)"
+            },
+            {
+              "number": 40,
+              "type": "fill",
+              "prompt": "Media literacy training teaches readers to verify claims across independent outlets, lowering their vulnerability to ___.",
+              "answer": "misinformation",
+              "explanation": "Paragraph F: 'yielded measurable reductions in susceptibility to misinformation.' (সঠিক শব্দ: misinformation।)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

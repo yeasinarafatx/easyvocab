@@ -1,0 +1,707 @@
+{
+  "testId": "test-28",
+  "title": "Academic Mock Test 28",
+  "durationMinutes": 32,
+  "parts": [
+    {
+      "part": 1,
+      "title": "Civic Repertory Theatre Season Ticket Subscription",
+      "context": "You will hear an Australian man phoning a British theatre box office clerk to subscribe to a season ticket package.",
+      "audioFile": "audio/ielts/test_28/part_1.mp3",
+      "transcript": [
+        {
+          "speaker": "Clerk",
+          "voice": "gb-female",
+          "text": "Good afternoon, Civic Repertory Theatre box office. Claire speaking. How can I help you today?"
+        },
+        {
+          "speaker": "Callum",
+          "voice": "au-male",
+          "text": "Hi Claire, I'd like to sign up for one of your autumn season ticket subscriptions, please."
+        },
+        {
+          "speaker": "Clerk",
+          "voice": "gb-female",
+          "text": "Certainly! Let me start a booking profile for you. May I take your full name and residential address?"
+        },
+        {
+          "speaker": "Callum",
+          "voice": "au-male",
+          "text": "Sure, it's Callum Pemberton — that's P-E-M-B-E-R-T-O-N. I live at 18 Orchard Avenue, postcode OX2 7KL."
+        },
+        {
+          "speaker": "Clerk",
+          "voice": "gb-female",
+          "text": "Thank you. We offer a four-play Classic bundle and a six-play Premier bundle. Which one would you prefer?"
+        },
+        {
+          "speaker": "Callum",
+          "voice": "au-male",
+          "text": "I travel for work quite often, so six shows might be tight. Let's go with the four-play Classic bundle."
+        },
+        {
+          "speaker": "Clerk",
+          "voice": "gb-female",
+          "text": "Great choice. For seating, the main stalls are 148 pounds, while the dress circle is 124 pounds. Both include free interval programmes."
+        },
+        {
+          "speaker": "Callum",
+          "voice": "au-male",
+          "text": "I actually prefer the view from above, so I'll take the dress circle at 124 pounds. Could I choose Saturday matinees?"
+        },
+        {
+          "speaker": "Clerk",
+          "voice": "gb-female",
+          "text": "Saturday matinees are available starting 19 October, with doors opening at 2:15 p.m. Do you need any accessibility support, like a hearing loop?"
+        },
+        {
+          "speaker": "Callum",
+          "voice": "au-male",
+          "text": "No hearing loop, thanks, just an aisle seat because I have a stiff knee. Also, can I swap a date if a work trip comes up?"
+        },
+        {
+          "speaker": "Clerk",
+          "voice": "gb-female",
+          "text": "Yes, subscribers get free ticket exchanges with 48 hours' notice. Your booking reference is REP28, and your membership card arrives by post."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p1-g1",
+          "rangeLabel": "Questions 1–10",
+          "instruction": "Complete the subscription form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 1,
+              "type": "fill",
+              "prompt": "Subscriber's surname: Callum ___",
+              "answer": "Pemberton",
+              "acceptedAnswers": ["Pemberton", "pemberton"],
+              "explanation": "Callum spells his surname clearly: P-E-M-B-E-R-T-O-N. (ক্যালাম তার পদবি বানান করে বলেন: Pemberton।)"
+            },
+            {
+              "number": 2,
+              "type": "fill",
+              "prompt": "Street address: 18 ___ Avenue",
+              "answer": "Orchard",
+              "acceptedAnswers": ["Orchard", "orchard"],
+              "explanation": "Callum gives his address as '18 Orchard Avenue'. (তার ঠিকানা 18 Orchard Avenue।)"
+            },
+            {
+              "number": 3,
+              "type": "fill",
+              "prompt": "Selected subscription package: four-play ___ bundle",
+              "answer": "Classic",
+              "acceptedAnswers": ["Classic", "classic"],
+              "explanation": "Callum declines the six-play Premier bundle and chooses 'the four-play Classic bundle'. (তিনি ফোর-প্লে ক্লাসিক বান্ডল বেছে নেন।)"
+            },
+            {
+              "number": 4,
+              "type": "fill",
+              "prompt": "Preferred seating section: dress ___",
+              "answer": "circle",
+              "acceptedAnswers": ["circle", "Circle"],
+              "explanation": "Callum prefers the view from above and selects 'the dress circle'. (তিনি ড্রেস সার্কেল আসন বেছে নেন।)"
+            },
+            {
+              "number": 5,
+              "type": "fill",
+              "prompt": "Total subscription price: £___",
+              "answer": "124",
+              "acceptedAnswers": ["124", "£124"],
+              "explanation": "The main stalls cost £148, while Callum confirms 'the dress circle at 124 pounds'. (ড্রেস সার্কেলের মূল্য ১২৪ পাউন্ড।)"
+            },
+            {
+              "number": 6,
+              "type": "fill",
+              "prompt": "Complimentary item included with every show: interval ___",
+              "answer": "programmes",
+              "acceptedAnswers": ["programmes", "programs"],
+              "explanation": "Claire notes that both seating tiers 'include free interval programmes'. (প্রতিটি শোয়ের সাথে বিনামূল্যে ইন্টারভ্যাল প্রোগ্রাম পাওয়া যায়।)"
+            },
+            {
+              "number": 7,
+              "type": "fill",
+              "prompt": "First Saturday matinee date: ___ October",
+              "answer": "19",
+              "acceptedAnswers": ["19", "19th", "nineteen", "nineteenth"],
+              "explanation": "Claire confirms Saturday matinees are available 'starting 19 October'. (প্রথম শনিবারের ম্যাটিনি ১৯ অক্টোবর শুরু হবে।)"
+            },
+            {
+              "number": 8,
+              "type": "fill",
+              "prompt": "Seating request due to stiff knee: an ___ seat",
+              "answer": "aisle",
+              "acceptedAnswers": ["aisle", "Aisle"],
+              "explanation": "Callum requests 'just an aisle seat because I have a stiff knee'. (হাঁটুতে ব্যথার কারণে তিনি আইল সিট চেয়েছেন।)"
+            },
+            {
+              "number": 9,
+              "type": "fill",
+              "prompt": "Minimum notice required for free ticket exchanges: ___ hours",
+              "answer": "48",
+              "acceptedAnswers": ["48", "forty-eight", "forty eight"],
+              "explanation": "Claire explains that subscribers get 'free ticket exchanges with 48 hours' notice'. (বিনামূল্যে টিকিট পরিবর্তনের জন্য ৪৮ ঘণ্টা আগে জানাতে হবে।)"
+            },
+            {
+              "number": 10,
+              "type": "fill",
+              "prompt": "Booking reference code: ___",
+              "answer": "REP28",
+              "acceptedAnswers": ["REP28", "rep28"],
+              "explanation": "Claire gives his booking reference as 'REP28'. (বুকিং রেফারেন্স কোড হলো REP28।)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "title": "Emerald Island Nature Reserve Map Guide",
+      "context": "You will hear an Australian park ranger welcoming visitors to Emerald Island Nature Reserve and explaining the reserve map.",
+      "audioFile": "audio/ielts/test_28/part_2.mp3",
+      "transcript": [
+        {
+          "speaker": "Ranger",
+          "voice": "au-male",
+          "text": "Welcome aboard the ferry to Emerald Island Nature Reserve! I'm Lachlan, the senior ranger, with a few updates before we dock."
+        },
+        {
+          "speaker": "Ranger",
+          "voice": "au-male",
+          "text": "The reserve became a protected sanctuary in 1984 after the timber wharf closed, though our solar ferry only launched in 2018."
+        },
+        {
+          "speaker": "Ranger",
+          "voice": "au-male",
+          "text": "Today's eleven o'clock cliff-top walk is closed—not for erosion repairs, which finished last month, but because sea eagles are nesting near the ridge."
+        },
+        {
+          "speaker": "Ranger",
+          "voice": "au-male",
+          "text": "We follow a strict pack-in, pack-out rule. There are no bins on the trails, so carry all food wrappers back to the mainland ferry terminal."
+        },
+        {
+          "speaker": "Ranger",
+          "voice": "au-male",
+          "text": "The Eco-Kiosk serves soup and sandwiches until three, though our wattleseed scones usually sell out well before noon."
+        },
+        {
+          "speaker": "Ranger",
+          "voice": "au-male",
+          "text": "Now check your Emerald Island map. Step ashore at the Ferry Pier in the south and walk north along the Coastal Boardwalk."
+        },
+        {
+          "speaker": "Ranger",
+          "voice": "au-male",
+          "text": "You'll pass the Information Hut on your left; directly opposite on the eastern side of the boardwalk is the Bike Hire Shelter with electric cruisers."
+        },
+        {
+          "speaker": "Ranger",
+          "voice": "au-male",
+          "text": "Heading west along the northern edge of Golden Beach, just south of the Cross-Island Trail, brings you to the Seal Viewing Deck."
+        },
+        {
+          "speaker": "Ranger",
+          "voice": "au-male",
+          "text": "Crossing north over the Cross-Island Trail into the southern edge of the Pine Forest takes you to our Botanical Nursery."
+        },
+        {
+          "speaker": "Ranger",
+          "voice": "au-male",
+          "text": "To the east, the southern shore of the Salt Lagoon beside the Cross-Island Trail holds the Birdwatching Hide. Finally, the open area south-east of the boardwalk intersection is our Picnic Meadow."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p2-g1",
+          "rangeLabel": "Questions 11–15",
+          "instruction": "Choose the correct letter, A, B or C.",
+          "type": "mcq",
+          "questions": [
+            {
+              "number": 11,
+              "type": "mcq",
+              "prompt": "When was Emerald Island officially established as a protected nature sanctuary?",
+              "options": [
+                "A. In 1984",
+                "B. In 2018",
+                "C. Last month"
+              ],
+              "answer": "A",
+              "acceptedAnswers": ["A", "1984"],
+              "explanation": "Lachlan says the reserve 'became a protected sanctuary in 1984', whereas 2018 was when the solar ferry launched. (১৯৮৪ সালে এটি সংরক্ষিত অভয়ারণ্য হিসেবে প্রতিষ্ঠিত হয়।)"
+            },
+            {
+              "number": 12,
+              "type": "mcq",
+              "prompt": "Why is the eleven o'clock cliff-top guided walk cancelled today?",
+              "options": [
+                "A. Workers are carrying out erosion repairs.",
+                "B. Sea eagles are nesting close to the ridge.",
+                "C. High winds have made the headland unsafe."
+              ],
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "Erosion repairs finished last month; today it is closed 'because a pair of sea eagles is nesting near the ridge'. (রিজের কাছে সি ইগল বাসা বাঁধায় আজ ওয়াকটি বন্ধ রয়েছে।)"
+            },
+            {
+              "number": 13,
+              "type": "mcq",
+              "prompt": "What are visitors instructed to do with their food wrappers on the island?",
+              "options": [
+                "A. Place them in recycling bins at the Eco-Kiosk.",
+                "B. Hand them to rangers at the Information Hut.",
+                "C. Take them back to the mainland ferry terminal."
+              ],
+              "answer": "C",
+              "acceptedAnswers": ["C"],
+              "explanation": "Under the pack-in, pack-out policy, visitors must 'carry all food wrappers back to the mainland ferry terminal'. (খাবারের মোড়কগুলো মেইনল্যান্ড ফেরি টার্মিনালে ফিরিয়ে নিয়ে যেতে হবে।)"
+            },
+            {
+              "number": 14,
+              "type": "mcq",
+              "prompt": "What warning does Lachlan give about the wattleseed scones at the Eco-Kiosk?",
+              "options": [
+                "A. They are only available on weekends.",
+                "B. They tend to run out before midday.",
+                "C. They must be pre-ordered on the ferry."
+              ],
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "Lachlan warns that the freshly baked wattleseed scones 'usually sell out well before noon'. (দুপুরের আগেই এগুলো সাধারণত বিক্রি হয়ে শেষ হয়ে যায়।)"
+            },
+            {
+              "number": 15,
+              "type": "mcq",
+              "prompt": "What kind of bicycles can visitors rent at the Bike Hire Shelter?",
+              "options": [
+                "A. Electric cruisers",
+                "B. Mountain bikes",
+                "C. Tandem bicycles"
+              ],
+              "answer": "A",
+              "acceptedAnswers": ["A"],
+              "explanation": "Lachlan mentions the Bike Hire Shelter 'where electric cruisers are parked'. (বাইক হায়ার শেল্টারে ইলেকট্রিক ক্রুজার ভাড়া পাওয়া যায়।)"
+            }
+          ]
+        },
+        {
+          "id": "p2-g2",
+          "rangeLabel": "Questions 16–20",
+          "instruction": "Label the map of Emerald Island Nature Reserve below. Choose FIVE answers from the pins A–G on the map and select the correct letter next to Questions 16–20.",
+          "type": "match",
+          "mapDiagram": {
+            "title": "Emerald Island Nature Reserve Map",
+            "kind": "map",
+            "compass": true,
+            "features": [
+              { "label": "Ferry Pier", "x": 245, "y": 295, "w": 110, "h": 32, "style": "entrance" },
+              { "label": "Coastal Boardwalk", "x": 290, "y": 130, "w": 20, "h": 165, "style": "road" },
+              { "label": "Cross-Island Trail", "x": 60, "y": 165, "w": 480, "h": 18, "style": "road" },
+              { "label": "Information Hut", "x": 212, "y": 215, "w": 72, "h": 42, "style": "building" },
+              { "label": "Golden Beach", "x": 20, "y": 268, "w": 195, "h": 52, "style": "water" },
+              { "label": "Pine Forest", "x": 35, "y": 25, "w": 190, "h": 115, "style": "park" },
+              { "label": "Salt Lagoon", "x": 365, "y": 40, "w": 145, "h": 100, "style": "water" }
+            ],
+            "pins": [
+              { "letter": "A", "x": 115, "y": 245 },
+              { "letter": "B", "x": 130, "y": 120 },
+              { "letter": "C", "x": 255, "y": 95 },
+              { "letter": "D", "x": 340, "y": 95 },
+              { "letter": "E", "x": 455, "y": 148 },
+              { "letter": "F", "x": 475, "y": 245 },
+              { "letter": "G", "x": 345, "y": 236 }
+            ]
+          },
+          "questions": [
+            {
+              "number": 16,
+              "type": "match",
+              "prompt": "Bike Hire Shelter",
+              "options": ["A", "B", "C", "D", "E", "F", "G"],
+              "answer": "G",
+              "acceptedAnswers": ["G"],
+              "explanation": "It is directly opposite the Information Hut on the eastern side of the Coastal Boardwalk, which corresponds to pin G. (ইনফরমেশন হাটের ঠিক বিপরীতে কোস্টাল বোর্ডওয়াকের পূর্ব পাশে পিন G অবস্থিত।)"
+            },
+            {
+              "number": 17,
+              "type": "match",
+              "prompt": "Seal Viewing Deck",
+              "options": ["A", "B", "C", "D", "E", "F", "G"],
+              "answer": "A",
+              "acceptedAnswers": ["A"],
+              "explanation": "Located west of the pier along the northern edge of Golden Beach and south of the Cross-Island Trail—pin A. (গোল্ডেন বিচের উত্তর প্রান্তে ও ক্রস-আইল্যান্ড ট্রেইলের দক্ষিণে পিন A অবস্থিত।)"
+            },
+            {
+              "number": 18,
+              "type": "match",
+              "prompt": "Botanical Nursery",
+              "options": ["A", "B", "C", "D", "E", "F", "G"],
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "Located north of the Cross-Island Trail inside the southern edge of the Pine Forest—pin B. (পাইন ফরেস্টের দক্ষিণ প্রান্তে ক্রস-আইল্যান্ড ট্রেইলের উত্তরে পিন B অবস্থিত।)"
+            },
+            {
+              "number": 19,
+              "type": "match",
+              "prompt": "Birdwatching Hide",
+              "options": ["A", "B", "C", "D", "E", "F", "G"],
+              "answer": "E",
+              "acceptedAnswers": ["E"],
+              "explanation": "Located on the southern shore of the Salt Lagoon right beside the Cross-Island Trail—pin E. (সল্ট লেগুনের দক্ষিণ তীরে ক্রস-আইল্যান্ড ট্রেইলের পাশে পিন E অবস্থিত।)"
+            },
+            {
+              "number": 20,
+              "type": "match",
+              "prompt": "Picnic Meadow",
+              "options": ["A", "B", "C", "D", "E", "F", "G"],
+              "answer": "F",
+              "acceptedAnswers": ["F"],
+              "explanation": "Located in the open grassy area south-east of the boardwalk intersection—pin F. (বোর্ডওয়াক সংযোগস্থলের দক্ষিণ-পূর্বে খোলা জায়গায় পিন F অবস্থিত।)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "title": "Smart Grid Peak-Demand Pricing Research",
+      "context": "You will hear two energy engineering students, Owen and Maya, discussing their smart grid peak-demand pricing study with their British tutor.",
+      "audioFile": "audio/ielts/test_28/part_3.mp3",
+      "transcript": [
+        {
+          "speaker": "Tutor",
+          "voice": "gb-female",
+          "text": "Come in, Owen and Maya. How is your dissertation study on smart grid peak-demand pricing progressing?"
+        },
+        {
+          "speaker": "Owen",
+          "voice": "gb-male",
+          "text": "Really well, Dr. Bennett. We analysed hourly smart-meter readings from 420 suburban households during the winter evening peak between five and eight o'clock."
+        },
+        {
+          "speaker": "Maya",
+          "voice": "us-female",
+          "text": "What surprised us most was how unevenly households responded to dynamic tariffs. Families with automated heat pumps shifted loads effortlessly, whereas manual-control homes soon grew frustrated checking mobile price alerts."
+        },
+        {
+          "speaker": "Tutor",
+          "voice": "gb-female",
+          "text": "That's a sharp insight. Did you run into any methodological hiccups with the utility company's dataset?"
+        },
+        {
+          "speaker": "Owen",
+          "voice": "gb-male",
+          "text": "Yes—nearly thirty meters dropped Wi-Fi connectivity during a January cold snap, so we had to exclude incomplete weeks rather than guess missing consumption figures."
+        },
+        {
+          "speaker": "Maya",
+          "voice": "us-female",
+          "text": "We also worried low-income renters might face unfair bill spikes, because landlords rarely install home batteries or smart thermostats."
+        },
+        {
+          "speaker": "Tutor",
+          "voice": "gb-female",
+          "text": "Good ethics check. Before you submit the draft, let's map each section of your paper to its main focus. Owen, what's the priority for the literature review?"
+        },
+        {
+          "speaker": "Owen",
+          "voice": "gb-male",
+          "text": "I'll compare European time-of-use trials to highlight why flat rebates underperform automated scheduling. Then for the methodology chapter, I'll document our data-cleaning rules for those disconnected meters."
+        },
+        {
+          "speaker": "Maya",
+          "voice": "us-female",
+          "text": "For the results section, I'm building colour-coded load curves comparing evening demand drops across income brackets. In the discussion chapter, I'll examine renter protection caps so vulnerable households aren't penalised."
+        },
+        {
+          "speaker": "Tutor",
+          "voice": "gb-female",
+          "text": "Excellent. And for the appendix, include the plain-language consent leaflet you gave participants—the ethics board always checks transparency."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p3-g1",
+          "rangeLabel": "Questions 21–25",
+          "instruction": "Choose the correct letter, A, B or C.",
+          "type": "mcq",
+          "questions": [
+            {
+              "number": 21,
+              "type": "mcq",
+              "prompt": "Which daily time window did Owen and Maya focus on in their smart-meter analysis?",
+              "options": [
+                "A. Early morning from six to nine",
+                "B. Winter evenings from five to eight",
+                "C. Late night after eleven o'clock"
+              ],
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "Owen states they analysed readings 'during the winter evening peak between five and eight o'clock'. (শীতকালীন সন্ধ্যা ৫টা থেকে ৮টার পিক আওয়ার বিশ্লেষণ করা হয়েছে।)"
+            },
+            {
+              "number": 22,
+              "type": "mcq",
+              "prompt": "What surprised Maya most about how households reacted to dynamic electricity pricing?",
+              "options": [
+                "A. Households without automation quickly tired of monitoring price alerts.",
+                "B. Automated heat pumps failed to turn off during peak hours.",
+                "C. Almost all families ignored dynamic tariffs completely."
+              ],
+              "answer": "A",
+              "acceptedAnswers": ["A"],
+              "explanation": "Maya explains that 'manual-control homes soon grew frustrated checking mobile price alerts', unlike homes with automated heat pumps. (অটোমেশনহীন পরিবারগুলো মোবাইলে প্রাইস অ্যালার্ট দেখতে দেখতে বিরক্ত হয়ে গিয়েছিল।)"
+            },
+            {
+              "number": 23,
+              "type": "mcq",
+              "prompt": "How did the students handle meters that lost Wi-Fi connectivity in January?",
+              "options": [
+                "A. They estimated the missing figures using previous months.",
+                "B. They removed the incomplete weeks from their dataset.",
+                "C. They telephoned residents to request manual meter readings."
+              ],
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "Owen says 'we had to exclude incomplete weeks rather than guess missing consumption figures.' (অনুমান করার বদলে অসম্পূর্ণ সপ্তাহগুলো ডেটাসেট থেকে বাদ দেওয়া হয়েছে।)"
+            },
+            {
+              "number": 24,
+              "type": "mcq",
+              "prompt": "Why is Maya concerned about low-income renters under peak-demand pricing?",
+              "options": [
+                "A. Renters typically consume more electricity than homeowners.",
+                "B. Utility companies refuse to install smart meters in rented flats.",
+                "C. Landlords seldom provide batteries or smart thermostats to shift usage."
+              ],
+              "answer": "C",
+              "acceptedAnswers": ["C"],
+              "explanation": "Maya warns renters may face bill spikes 'because landlords rarely install home batteries or smart thermostats'. (বাড়িওয়ালারা সাধারণত ব্যাটারি বা স্মার্ট থার্মোস্ট্যাট বসান না।)"
+            },
+            {
+              "number": 25,
+              "type": "mcq",
+              "prompt": "Why does Dr. Bennett ask the students to include the participant consent leaflet?",
+              "options": [
+                "A. The ethics board routinely checks participant transparency.",
+                "B. The utility company requires proof of customer signatures.",
+                "C. It helps lengthen the final dissertation word count."
+              ],
+              "answer": "A",
+              "acceptedAnswers": ["A"],
+              "explanation": "Dr. Bennett notes that 'the ethics board always checks transparency'. (এথিকস বোর্ড সবসময় স্বচ্ছতা যাচাই করে।)"
+            }
+          ]
+        },
+        {
+          "id": "p3-g2",
+          "rangeLabel": "Questions 26–30",
+          "instruction": "What is the main focus planned for each section of the dissertation? Choose FIVE answers from the box and select the correct letter, A–G, next to Questions 26–30.",
+          "type": "match",
+          "sharedOptions": [
+            "A. Plain-language participant consent leaflet",
+            "B. Colour-coded demand curves by income bracket",
+            "C. Comparison of European time-of-use trials",
+            "D. Policy caps protecting vulnerable renters",
+            "E. Data-cleaning criteria for disconnected meters",
+            "F. Cost breakdown of residential solar panels",
+            "G. Interviews with utility grid engineers"
+          ],
+          "questions": [
+            {
+              "number": 26,
+              "type": "match",
+              "prompt": "Literature review",
+              "answer": "C",
+              "acceptedAnswers": ["C"],
+              "explanation": "Owen plans to 'compare European time-of-use trials to highlight why flat rebates underperform automated scheduling.' (লিটারেচার রিভিউতে ইউরোপীয় ট্রায়ালগুলোর তুলনা থাকবে।)"
+            },
+            {
+              "number": 27,
+              "type": "match",
+              "prompt": "Methodology chapter",
+              "answer": "E",
+              "acceptedAnswers": ["E"],
+              "explanation": "Owen will 'document our data-cleaning rules for those disconnected meters.' (মেথডোলজিতে বিচ্ছিন্ন মিটারের ডেটা-ক্লিনিং নিয়ম থাকবে।)"
+            },
+            {
+              "number": 28,
+              "type": "match",
+              "prompt": "Results section",
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "Maya is 'building colour-coded load curves comparing evening demand drops across income brackets.' (রেজাল্ট সেকশনে আয়ের স্তর অনুযায়ী কালার-কোডেড লোড কার্ভ থাকবে।)"
+            },
+            {
+              "number": 29,
+              "type": "match",
+              "prompt": "Discussion chapter",
+              "answer": "D",
+              "acceptedAnswers": ["D"],
+              "explanation": "Maya will 'examine renter protection caps so vulnerable households aren't penalised.' (ডিসকাশন অধ্যায়ে ভাড়াটিয়াদের সুরক্ষা ক্যাপ নিয়ে আলোচনা থাকবে।)"
+            },
+            {
+              "number": 30,
+              "type": "match",
+              "prompt": "Appendix",
+              "answer": "A",
+              "acceptedAnswers": ["A"],
+              "explanation": "Dr. Bennett instructs them to include 'the plain-language consent leaflet you gave participants'. (অ্যাপেনডিক্সে সহজ ভাষার সম্মতি লিফলেট যুক্ত করতে বলা হয়েছে।)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 4,
+      "title": "Lecture: Galileo, Huygens and the Precision of Pendulum Clocks",
+      "context": "You will hear a British history of science professor lecturing on how pendulum clocks transformed precision timekeeping.",
+      "audioFile": "audio/ielts/test_28/part_4.mp3",
+      "transcript": [
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "Good morning. Today we examine how seventeenth-century scientists harnessed the swinging pendulum to build the first truly accurate mechanical clocks."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "Before 1650, European tower clocks used crude verge-and-foliot mechanisms that drifted by fifteen minutes or more daily, making minute hands pointless."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "The breakthrough began in Pisa around 1583, when young Galileo Galilei reportedly timed a swaying bronze chandelier in the cathedral using his own pulse."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "Galileo noticed small swings took the same duration regardless of width—a property called isochronism—though he died before building a working timepiece."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "Dutch mathematician Christiaan Huygens built the first functional pendulum clock in 1656, slashing daily error from fifteen minutes to under fifteen seconds."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "Because wide circular arcs still slowed slightly, Huygens fitted curved brass cheeks beside the suspension cord to guide the bob cleanly."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "Soon afterwards, English clockmakers introduced the anchor escapement, allowing heavier pendulums to swing through narrow arcs inside tall longcase clocks."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "One obstacle remained: summer heat caused metal rods to expand and slow the clock, while winter cold shortened them and sped it up."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "In the 1720s, George Graham solved thermal drift with a glass cylinder of mercury, whose upward expansion offset the downward lengthening of steel."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "Pendulum regulators remained the supreme standard for astronomical observatories for nearly three centuries, until quartz crystal oscillators surpassed them in the 1920s."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p4-g1",
+          "rangeLabel": "Questions 31–40",
+          "instruction": "Complete the lecture notes below. Write ONE WORD ONLY for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 31,
+              "type": "fill",
+              "prompt": "Prior to 1650, European ___ clocks drifted by at least fifteen minutes a day.",
+              "answer": "tower",
+              "acceptedAnswers": ["tower", "Tower"],
+              "explanation": "The professor states that before 1650, 'European tower clocks relied on crude verge-and-foliot mechanisms'. (সঠিক শব্দ: tower।)"
+            },
+            {
+              "number": 32,
+              "type": "fill",
+              "prompt": "In 1583, Galileo reportedly timed a swinging bronze ___ in Pisa cathedral.",
+              "answer": "chandelier",
+              "acceptedAnswers": ["chandelier"],
+              "explanation": "Galileo 'allegedly timed a swaying bronze chandelier inside the cathedral'. (সঠিক শব্দ: chandelier।)"
+            },
+            {
+              "number": 33,
+              "type": "fill",
+              "prompt": "Galileo measured the swings using his own ___.",
+              "answer": "pulse",
+              "acceptedAnswers": ["pulse"],
+              "explanation": "The professor notes Galileo timed it 'using his own pulse'. (সঠিক শব্দ: pulse।)"
+            },
+            {
+              "number": 34,
+              "type": "fill",
+              "prompt": "The constant timing of small pendulum swings is known in physics as ___.",
+              "answer": "isochronism",
+              "acceptedAnswers": ["isochronism"],
+              "explanation": "The professor defines this as 'a property physicists call isochronism'. (সঠিক শব্দ: isochronism।)"
+            },
+            {
+              "number": 35,
+              "type": "fill",
+              "prompt": "Christiaan Huygens reduced daily clock error to less than fifteen ___ in 1656.",
+              "answer": "seconds",
+              "acceptedAnswers": ["seconds"],
+              "explanation": "Huygens 'slashed daily error from fifteen minutes to under fifteen seconds'. (সঠিক শব্দ: seconds।)"
+            },
+            {
+              "number": 36,
+              "type": "fill",
+              "prompt": "Huygens attached curved ___ cheeks beside the suspension cord to keep swings uniform.",
+              "answer": "brass",
+              "acceptedAnswers": ["brass"],
+              "explanation": "He 'fitted curved brass cheeks beside the suspension cord to guide the bob'. (সঠিক শব্দ: brass।)"
+            },
+            {
+              "number": 37,
+              "type": "fill",
+              "prompt": "The ___ escapement enabled tall longcase clocks to use narrow pendulum arcs.",
+              "answer": "anchor",
+              "acceptedAnswers": ["anchor"],
+              "explanation": "English clockmakers 'introduced the anchor escapement'. (সঠিক শব্দ: anchor।)"
+            },
+            {
+              "number": 38,
+              "type": "fill",
+              "prompt": "Metal pendulum rods tended to ___ during hot summer weather, making clocks lose time.",
+              "answer": "expand",
+              "acceptedAnswers": ["expand"],
+              "explanation": "The professor explains that 'summer heat caused metal rods to expand, slowing the clock'. (সঠিক শব্দ: expand।)"
+            },
+            {
+              "number": 39,
+              "type": "fill",
+              "prompt": "George Graham offset thermal expansion using a glass cylinder containing ___.",
+              "answer": "mercury",
+              "acceptedAnswers": ["mercury"],
+              "explanation": "George Graham solved thermal drift 'with a glass cylinder filled with mercury'. (সঠিক শব্দ: mercury।)"
+            },
+            {
+              "number": 40,
+              "type": "fill",
+              "prompt": "Pendulum clocks served as the observatory standard until ___ oscillators replaced them in the 1920s.",
+              "answer": "quartz",
+              "acceptedAnswers": ["quartz"],
+              "explanation": "They remained the standard 'until quartz crystal oscillators finally surpassed them in the 1920s'. (সঠিক শব্দ: quartz।)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

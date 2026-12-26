@@ -227,7 +227,7 @@ export default function CorePage() {
                   </span>
                 </div>
                 <h2 className="mt-2 text-xl font-extrabold text-white sm:text-2xl">
-                  🎓 IELTS Computer-Delivered Mock Tests (20 Full Tests)
+                  🎓 IELTS Computer-Delivered Mock Tests (30 Full Tests)
                 </h2>
                 <p className="mt-1 text-xs font-medium text-slate-300 sm:text-sm">
                   আসল কম্পিউটার-বেসড পরীক্ষার মতো Split-Screen, Highlight, Notes, টাইমার ও ইনস্ট্যান্ট Band Score — Test 01 সবার জন্য ফ্রি!

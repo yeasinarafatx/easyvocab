@@ -1,0 +1,739 @@
+{
+  "testId": "test-30",
+  "title": "Academic Mock Test 30",
+  "durationMinutes": 32,
+  "parts": [
+    {
+      "part": 1,
+      "title": "University Evening Astronomy Course Registration",
+      "context": "You will hear an American man phoning a British university continuing-education coordinator to register for an evening astronomy course.",
+      "audioFile": "audio/ielts/test_30/part_1.mp3",
+      "transcript": [
+        {
+          "speaker": "Coordinator",
+          "voice": "gb-female",
+          "text": "Good afternoon, Continuing Education Office, Claire speaking. How can I help you?"
+        },
+        {
+          "speaker": "Daniel",
+          "voice": "us-male",
+          "text": "Hi Claire, I'd like to sign up for the introductory evening astronomy course starting this autumn."
+        },
+        {
+          "speaker": "Coordinator",
+          "voice": "gb-female",
+          "text": "Lovely! We still have four seats left. Could I take your full name and home address first?"
+        },
+        {
+          "speaker": "Daniel",
+          "voice": "us-male",
+          "text": "Sure, I'm Daniel Callahan — that's C-A-L-L-A-H-A-N. I live at 18 Elmwood Terrace, flat 3B."
+        },
+        {
+          "speaker": "Coordinator",
+          "voice": "gb-female",
+          "text": "Thank you. The ten-week course runs on Tuesday evenings from 6:30 to 8:30, starting on 14 October. Does Tuesday work for you?"
+        },
+        {
+          "speaker": "Daniel",
+          "voice": "us-male",
+          "text": "Tuesday 14 October is ideal. What's the total tuition fee, and do I need to buy my own telescope?"
+        },
+        {
+          "speaker": "Coordinator",
+          "voice": "gb-female",
+          "text": "The full fee is 145 pounds, or 115 pounds for university alumni. You don't need a telescope — the department lends refractor kits, and a printed star atlas is included."
+        },
+        {
+          "speaker": "Daniel",
+          "voice": "us-male",
+          "text": "I'm not an alumnus, so 145 pounds it is. Should I bring anything specific for the rooftop observing nights?"
+        },
+        {
+          "speaker": "Coordinator",
+          "voice": "gb-female",
+          "text": "Yes, bring a red-light torch so you don't spoil anyone's night vision, plus thermal gloves because the roof gets windy. Avoid white phone screens during observations."
+        },
+        {
+          "speaker": "Daniel",
+          "voice": "us-male",
+          "text": "Got it. Where is the first lecture held, and how do I get onto campus after six?"
+        },
+        {
+          "speaker": "Coordinator",
+          "voice": "gb-female",
+          "text": "Meet Dr. Patel in the Kepler Observatory Annex on the North Quad. Show your booking reference ASTRO30 at the security gate for free evening parking."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p1-g1",
+          "rangeLabel": "Questions 1–10",
+          "instruction": "Complete the registration form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 1,
+              "type": "fill",
+              "prompt": "Applicant's surname: Daniel ___",
+              "answer": "Callahan",
+              "acceptedAnswers": ["Callahan", "callahan"],
+              "explanation": "Daniel spells his surname clearly: C-A-L-L-A-H-A-N. (ড্যানিয়েল তার পদবি বানান করে বলেন: Callahan।)"
+            },
+            {
+              "number": 2,
+              "type": "fill",
+              "prompt": "Street address: 18 ___ Terrace",
+              "answer": "Elmwood",
+              "acceptedAnswers": ["Elmwood", "elmwood"],
+              "explanation": "Daniel says he lives at '18 Elmwood Terrace, flat 3B'. (তার ঠিকানা 18 Elmwood Terrace।)"
+            },
+            {
+              "number": 3,
+              "type": "fill",
+              "prompt": "Weekly class day: ___ evenings",
+              "answer": "Tuesday",
+              "acceptedAnswers": ["Tuesday", "tuesday"],
+              "explanation": "Claire explains the course runs 'on Tuesday evenings from 6:30 to 8:30'. (ক্লাস প্রতি মঙ্গলবার সন্ধ্যায় হবে।)"
+            },
+            {
+              "number": 4,
+              "type": "fill",
+              "prompt": "Course start date: ___ October",
+              "answer": "14",
+              "acceptedAnswers": ["14", "14th", "fourteen", "fourteenth"],
+              "explanation": "Both confirm the course starts on '14 October'. (কোর্স শুরু হবে ১৪ অক্টোবর।)"
+            },
+            {
+              "number": 5,
+              "type": "fill",
+              "prompt": "Tuition fee payable by applicant: £___",
+              "answer": "145",
+              "acceptedAnswers": ["145", "£145"],
+              "explanation": "University alumni pay £115, but Daniel is not an alumnus and confirms '145 pounds it is'. (অ্যালামনাই না হওয়ায় তার ফি ১৪৫ পাউন্ড।)"
+            },
+            {
+              "number": 6,
+              "type": "fill",
+              "prompt": "Printed material included in fee: star ___",
+              "answer": "atlas",
+              "acceptedAnswers": ["atlas"],
+              "explanation": "Claire mentions that 'a printed star atlas is included'. (ফি-এর সাথে একটি ছাপানো স্টার অ্যাটলাস দেওয়া হবে।)"
+            },
+            {
+              "number": 7,
+              "type": "fill",
+              "prompt": "Recommended item to protect night vision: red-light ___",
+              "answer": "torch",
+              "acceptedAnswers": ["torch"],
+              "explanation": "Claire advises bringing 'a red-light torch so you don't spoil anyone's night vision'. (রাতের দৃষ্টিশক্তি ঠিক রাখতে লাল আলোর টর্চ আনতে বলা হয়েছে।)"
+            },
+            {
+              "number": 8,
+              "type": "fill",
+              "prompt": "Warm clothing recommended for the windy roof: thermal ___",
+              "answer": "gloves",
+              "acceptedAnswers": ["gloves"],
+              "explanation": "Claire recommends 'thermal gloves because the roof gets windy'. (বাতাসের কারণে থার্মাল গ্লাভস আনতে বলা হয়েছে।)"
+            },
+            {
+              "number": 9,
+              "type": "fill",
+              "prompt": "First session venue: ___ Observatory Annex",
+              "answer": "Kepler",
+              "acceptedAnswers": ["Kepler", "kepler"],
+              "explanation": "Claire tells him to meet Dr. Patel 'in the Kepler Observatory Annex on the North Quad'. (প্রথম ক্লাস Kepler Observatory Annex-এ হবে।)"
+            },
+            {
+              "number": 10,
+              "type": "fill",
+              "prompt": "Booking reference for free evening parking: ___",
+              "answer": "ASTRO30",
+              "acceptedAnswers": ["ASTRO30", "astro30"],
+              "explanation": "Claire gives the booking reference 'ASTRO30' to show at the security gate. (ফ্রি পার্কিংয়ের বুকিং রেফারেন্স ASTRO30।)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "title": "National Science Archive Building Floor Plan Tour",
+      "context": "You will hear a British curator welcoming visitors to the National Science Archive and explaining the layout of the ground floor.",
+      "audioFile": "audio/ielts/test_30/part_2.mp3",
+      "transcript": [
+        {
+          "speaker": "Curator",
+          "voice": "gb-female",
+          "text": "Welcome to the National Science Archive. Opened as a Victorian mint in 1894, this sandstone building became our national scientific repository in 2012."
+        },
+        {
+          "speaker": "Curator",
+          "voice": "gb-female",
+          "text": "Please note the rooftop astronomy gallery is closed today — not for lift maintenance as advertised, but because technicians are installing climate sensors."
+        },
+        {
+          "speaker": "Curator",
+          "voice": "gb-female",
+          "text": "You're welcome to take notes inside research rooms, though ink pens are prohibited near historic notebooks; please use the graphite pencils from reception."
+        },
+        {
+          "speaker": "Curator",
+          "voice": "gb-female",
+          "text": "Free forty-minute highlights tours leave on the hour from the bronze pendulum in the Central Hall, with no prior booking needed."
+        },
+        {
+          "speaker": "Curator",
+          "voice": "gb-female",
+          "text": "For large-print floor guides or audio-description headsets, skip the Cafe counter and ask the volunteer desk just inside the Main Entrance."
+        },
+        {
+          "speaker": "Curator",
+          "voice": "gb-female",
+          "text": "Now check your ground-floor plan. Entering through the Main Entrance at the south and turning left, the Cloakroom and Lockers occupy the south-west corner, directly south of the Reading Room."
+        },
+        {
+          "speaker": "Curator",
+          "voice": "gb-female",
+          "text": "Walking north past the Reading Room brings you to the Rare Manuscripts Vault, tucked in the north-west corner directly north of the Reading Room."
+        },
+        {
+          "speaker": "Curator",
+          "voice": "gb-female",
+          "text": "To watch fragile notebooks being repaired, cross the Central Hall to the northern edge of the Courtyard — that's our Conservation Lab."
+        },
+        {
+          "speaker": "Curator",
+          "voice": "gb-female",
+          "text": "On the east side, our Microfilm Desk sits in the narrow passage directly between the Courtyard and the Lecture Theatre."
+        },
+        {
+          "speaker": "Curator",
+          "voice": "gb-female",
+          "text": "Finally, the Archive Bookshop is in the south-east corner, directly south of the Cafe, stocking facsimile editions."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p2-g1",
+          "rangeLabel": "Questions 11–15",
+          "instruction": "Choose the correct letter, A, B or C.",
+          "type": "mcq",
+          "questions": [
+            {
+              "number": 11,
+              "type": "mcq",
+              "prompt": "When was the building converted into the National Science Archive?",
+              "options": [
+                "A. In 1894",
+                "B. In 2012",
+                "C. Last week"
+              ],
+              "answer": "B",
+              "acceptedAnswers": ["B", "2012"],
+              "explanation": "It opened as a Victorian mint in 1894 and 'was refitted as our national scientific repository in 2012'. (২০১২ সালে এটি ন্যাশনাল সায়েন্স আর্কাইভে রূপান্তরিত হয়।)"
+            },
+            {
+              "number": 12,
+              "type": "mcq",
+              "prompt": "Why is the rooftop astronomy gallery closed today?",
+              "options": [
+                "A. The main passenger lift is being repaired.",
+                "B. Technicians are fitting climate sensors.",
+                "C. A private lecture is taking place there."
+              ],
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "The curator rules out lift maintenance and says 'technicians are installing climate sensors'. (টেকনিশিয়ানরা ক্লাইমেট সেন্সর বসাচ্ছেন বলে গ্যালারিটি বন্ধ।)"
+            },
+            {
+              "number": 13,
+              "type": "mcq",
+              "prompt": "What writing rule applies inside the research rooms?",
+              "options": [
+                "A. Visitors must not use ink pens near historic notebooks.",
+                "B. Visitors must leave all paper notebooks in lockers.",
+                "C. Only laptops are allowed for taking notes."
+              ],
+              "answer": "A",
+              "acceptedAnswers": ["A"],
+              "explanation": "The curator states that 'ink pens are prohibited near historic notebooks; please use the graphite pencils provided at reception.' (ঐতিহাসিক নোটবুকের কাছে কালির কলম ব্যবহার নিষেধ।)"
+            },
+            {
+              "number": 14,
+              "type": "mcq",
+              "prompt": "Where do the free forty-minute highlights tours begin?",
+              "options": [
+                "A. At the Cafe counter",
+                "B. Outside the Lecture Theatre",
+                "C. By the bronze pendulum in the Central Hall"
+              ],
+              "answer": "C",
+              "acceptedAnswers": ["C"],
+              "explanation": "Guided tours 'depart on the hour from the bronze pendulum in the Central Hall'. (সেন্ট্রাল হলের ব্রোঞ্জ পেন্ডুলামের কাছ থেকে ফ্রি ট্যুর শুরু হয়।)"
+            },
+            {
+              "number": 15,
+              "type": "mcq",
+              "prompt": "Where can visitors collect audio-description headsets?",
+              "options": [
+                "A. From the volunteer desk inside the Main Entrance",
+                "B. From the Cafe counter",
+                "C. Inside the Reading Room"
+              ],
+              "answer": "A",
+              "acceptedAnswers": ["A"],
+              "explanation": "Visitors are told to skip the Cafe counter and 'ask the volunteer desk just inside the Main Entrance'. (মেইন এন্ট্রান্সের ভেতরের ভলান্টিয়ার ডেস্ক থেকে হেডসেট পাওয়া যাবে।)"
+            }
+          ]
+        },
+        {
+          "id": "p2-g2",
+          "rangeLabel": "Questions 16–20",
+          "instruction": "Label the ground-floor plan below. Choose FIVE letters, A–G, next to Questions 16–20.",
+          "type": "match",
+          "sharedOptions": ["A", "B", "C", "D", "E", "F", "G"],
+          "mapDiagram": {
+            "title": "National Science Archive — Ground Floor Plan",
+            "kind": "plan",
+            "compass": true,
+            "features": [
+              {
+                "label": "Main Entrance",
+                "x": 240,
+                "y": 295,
+                "w": 120,
+                "h": 32,
+                "style": "entrance"
+              },
+              {
+                "label": "Central Hall",
+                "x": 220,
+                "y": 190,
+                "w": 160,
+                "h": 85,
+                "style": "building"
+              },
+              {
+                "label": "Courtyard",
+                "x": 220,
+                "y": 60,
+                "w": 160,
+                "h": 105,
+                "style": "park"
+              },
+              {
+                "label": "Reading Room",
+                "x": 30,
+                "y": 115,
+                "w": 140,
+                "h": 110,
+                "style": "building"
+              },
+              {
+                "label": "Lecture Theatre",
+                "x": 425,
+                "y": 80,
+                "w": 140,
+                "h": 72,
+                "style": "building"
+              },
+              {
+                "label": "Cafe",
+                "x": 425,
+                "y": 210,
+                "w": 140,
+                "h": 70,
+                "style": "building"
+              }
+            ],
+            "pins": [
+              { "letter": "A", "x": 85, "y": 65 },
+              { "letter": "B", "x": 195, "y": 112 },
+              { "letter": "C", "x": 300, "y": 30 },
+              { "letter": "D", "x": 402, "y": 116 },
+              { "letter": "E", "x": 495, "y": 181 },
+              { "letter": "F", "x": 495, "y": 310 },
+              { "letter": "G", "x": 100, "y": 275 }
+            ]
+          },
+          "questions": [
+            {
+              "number": 16,
+              "type": "match",
+              "prompt": "Cloakroom and Lockers",
+              "answer": "G",
+              "acceptedAnswers": ["G"],
+              "explanation": "Located 'in the south-west corner, directly south of the Reading Room' — pin G. (রিডিং রুমের ঠিক দক্ষিণে দক্ষিণ-পশ্চিম কোণে — পিন G।)"
+            },
+            {
+              "number": 17,
+              "type": "match",
+              "prompt": "Rare Manuscripts Vault",
+              "answer": "A",
+              "acceptedAnswers": ["A"],
+              "explanation": "Tucked 'into the far north-west corner directly north of the Reading Room' — pin A. (রিডিং রুমের ঠিক উত্তরে উত্তর-পশ্চিম কোণে — পিন A।)"
+            },
+            {
+              "number": 18,
+              "type": "match",
+              "prompt": "Conservation Lab",
+              "answer": "C",
+              "acceptedAnswers": ["C"],
+              "explanation": "Found 'directly across to the northern edge of the open-air Courtyard' — pin C. (কোর্টইয়ার্ডের উত্তর প্রান্তে অবস্থিত — পিন C।)"
+            },
+            {
+              "number": 19,
+              "type": "match",
+              "prompt": "Microfilm Desk",
+              "answer": "D",
+              "acceptedAnswers": ["D"],
+              "explanation": "Sits 'in the narrow passage directly between the Courtyard and the Lecture Theatre' — pin D. (কোর্টইয়ার্ড এবং লেকচার থিয়েটারের মাঝখানে — পিন D।)"
+            },
+            {
+              "number": 20,
+              "type": "match",
+              "prompt": "Archive Bookshop",
+              "answer": "F",
+              "acceptedAnswers": ["F"],
+              "explanation": "Located 'in the south-east corner, directly south of the Cafe' — pin F. (ক্যাফের ঠিক দক্ষিণে দক্ষিণ-পূর্ব কোণে — পিন F।)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "title": "Mangrove Forest Coastal Storm-Surge Defense Study",
+      "context": "You will hear two environmental engineering students, Owen and Maya, discussing their research project on mangrove coastal storm-surge defenses with their Australian tutor, Dr. Reid.",
+      "audioFile": "audio/ielts/test_30/part_3.mp3",
+      "transcript": [
+        {
+          "speaker": "Tutor",
+          "voice": "au-female",
+          "text": "Come in, Owen and Maya. I've read your draft on mangrove storm-surge attenuation. Why focus on hybrid mangrove-and-levee belts rather than pure concrete seawalls?"
+        },
+        {
+          "speaker": "Maya",
+          "voice": "gb-female",
+          "text": "Pure seawalls reflect wave energy downward and scour seabed foundations. Adding a 200-metre mangrove belt in front cuts wave height by over sixty percent."
+        },
+        {
+          "speaker": "Owen",
+          "voice": "gb-male",
+          "text": "We initially measured waves with moored surface buoys, but fishing boats kept tangling the lines, so we switched to seabed pressure loggers."
+        },
+        {
+          "speaker": "Tutor",
+          "voice": "au-female",
+          "text": "Smart pivot. Still, your field data only covers three dry-season months — examiners will question whether that reflects monsoon surges."
+        },
+        {
+          "speaker": "Maya",
+          "voice": "gb-female",
+          "text": "True. Rather than delaying submission, we're calibrating a wave-tank simulation with historical cyclone records from the coastal weather bureau to validate extreme surges."
+        },
+        {
+          "speaker": "Owen",
+          "voice": "gb-male",
+          "text": "The biggest surprise in our cost-benefit table was how rapidly mangrove roots trap river silt, raising shoreline elevation naturally as sea levels rise."
+        },
+        {
+          "speaker": "Tutor",
+          "voice": "au-female",
+          "text": "Strong finding. Let's confirm the revision task for each section before Monday."
+        },
+        {
+          "speaker": "Maya",
+          "voice": "gb-female",
+          "text": "For the Literature Review, I'll add recent Vietnamese delta case studies. For Field Methodology, Owen will add a pressure-logger spacing diagram."
+        },
+        {
+          "speaker": "Owen",
+          "voice": "gb-male",
+          "text": "In Economic Valuation we'll separate fishery nursery income from carbon-credit estimates, and in Policy Discussion we'll clarify how coastal land-tenure rules affect replanting."
+        },
+        {
+          "speaker": "Tutor",
+          "voice": "au-female",
+          "text": "Lastly, trim the Executive Summary by a hundred words so municipal planners can scan your key metrics on one page."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p3-g1",
+          "rangeLabel": "Questions 21–25",
+          "instruction": "Choose the correct letter, A, B or C.",
+          "type": "mcq",
+          "questions": [
+            {
+              "number": 21,
+              "type": "mcq",
+              "prompt": "According to Maya, what is a major drawback of relying solely on concrete seawalls?",
+              "options": [
+                "A. They cannot be built in estuaries with muddy riverbeds.",
+                "B. They reflect wave force downward and erode the seabed beneath them.",
+                "C. They require annual chemical coating to resist saltwater."
+              ],
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "Maya explains that pure seawalls 'reflect wave energy downward and scour out seabed foundations'. (শুধু কংক্রিটের দেয়াল ঢেউয়ের শক্তি নিচে ফিরিয়ে দিয়ে তলদেশ ক্ষয় করে।)"
+            },
+            {
+              "number": 22,
+              "type": "mcq",
+              "prompt": "Why did the students stop using moored surface buoys to record wave data?",
+              "options": [
+                "A. Local fishing vessels repeatedly entangled the buoy lines.",
+                "B. The buoys were too expensive for the department budget.",
+                "C. Saltwater corrosion damaged the radio transmitters."
+              ],
+              "answer": "A",
+              "acceptedAnswers": ["A"],
+              "explanation": "Owen says 'fishing boats kept tangling the lines, so we switched to seabed pressure loggers'. (মাছ ধরার নৌকায় বয়ার রশি জড়িয়ে যেত।)"
+            },
+            {
+              "number": 23,
+              "type": "mcq",
+              "prompt": "What concern does Dr. Reid raise about the students' field measurements?",
+              "options": [
+                "A. The estuary was too narrow to produce measurable waves.",
+                "B. The sensors were placed too close to the concrete levee.",
+                "C. Three dry-season months may not reflect severe monsoon surges."
+              ],
+              "answer": "C",
+              "acceptedAnswers": ["C"],
+              "explanation": "Dr. Reid warns that 'your field data only covers three dry-season months — examiners will question whether that captures monsoon surge conditions.' (শুকনো মৌসুমের তিন মাসের ডেটা বর্ষার জলোচ্ছ্বাস প্রতিফলিত নাও করতে পারে।)"
+            },
+            {
+              "number": 24,
+              "type": "mcq",
+              "prompt": "How will the students strengthen their extreme-surge analysis before the deadline?",
+              "options": [
+                "A. By requesting a two-month extension for monsoon fieldwork",
+                "B. By calibrating a wave-tank simulation with historical cyclone records",
+                "C. By borrowing buoy recordings from a neighbouring university"
+              ],
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "Maya says they are 'calibrating a wave-tank simulation with historical cyclone records from the coastal weather bureau'. (ঐতিহাসিক ঘূর্ণিঝড়ের রেকর্ড দিয়ে ওয়েভ-ট্যাংক সিমুলেশন ক্যালিব্রেট করা হবে।)"
+            },
+            {
+              "number": 25,
+              "type": "mcq",
+              "prompt": "What surprised Owen most in their cost-benefit results?",
+              "options": [
+                "A. How quickly mangrove roots trap silt and naturally raise shoreline height",
+                "B. How cheaply concrete levees can be repaired after storms",
+                "C. How slowly young mangrove saplings grow in brackish water"
+              ],
+              "answer": "A",
+              "acceptedAnswers": ["A"],
+              "explanation": "Owen notes the biggest surprise was 'how rapidly restored mangrove roots trap river silt, raising the shoreline elevation naturally'. (ম্যানগ্রোভের শিকড় কত দ্রুত পলি আটকে উপকূলের উচ্চতা বাড়ায় তা তাকে সবচেয়ে বেশি অবাক করেছে।)"
+            }
+          ]
+        },
+        {
+          "id": "p3-g2",
+          "rangeLabel": "Questions 26–30",
+          "instruction": "What revision is planned for each section of the paper? Choose FIVE answers from the box and write the correct letter, A–G, next to Questions 26–30.",
+          "type": "match",
+          "sharedOptions": [
+            "A. Shorten the text so key metrics fit on one page",
+            "B. Add a diagram showing sensor spacing",
+            "C. Separate fishery income from carbon-credit figures",
+            "D. Include recent Vietnamese delta case studies",
+            "E. Clarify how coastal land-tenure rules affect replanting",
+            "F. Translate interview transcripts into English",
+            "G. Replace all bar charts with satellite photographs"
+          ],
+          "questions": [
+            {
+              "number": 26,
+              "type": "match",
+              "prompt": "Literature Review",
+              "answer": "D",
+              "acceptedAnswers": ["D"],
+              "explanation": "Maya says: 'for the Literature Review, I'll add the recent Vietnamese delta case studies.' (লিটারেচার রিভিউতে ভিয়েতনামের ডেল্টা কেস স্টাডি যোগ করা হবে।)"
+            },
+            {
+              "number": 27,
+              "type": "match",
+              "prompt": "Field Methodology",
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "Maya says: 'For the Field Methodology, Owen will include a diagram of the pressure-logger spacing.' (ফিল্ড মেথডোলজিতে সেন্সরের দূরত্বের ডায়াগ্রাম যোগ হবে।)"
+            },
+            {
+              "number": 28,
+              "type": "match",
+              "prompt": "Economic Valuation",
+              "answer": "C",
+              "acceptedAnswers": ["C"],
+              "explanation": "Owen says: 'in the Economic Valuation section we need to separate fishery nursery income from carbon-credit estimates.' (মৎস্য আয় ও কার্বন-ক্রেডিট হিসাব আলাদা করা হবে।)"
+            },
+            {
+              "number": 29,
+              "type": "match",
+              "prompt": "Policy Discussion",
+              "answer": "E",
+              "acceptedAnswers": ["E"],
+              "explanation": "Owen says: 'In the Policy Discussion, we'll clarify how coastal land-tenure rules affect replanting.' (উপকূলীয় ভূমি-মালিকানা বিধি কীভাবে বনায়নে প্রভাব ফেলে তা ব্যাখ্যা করা হবে।)"
+            },
+            {
+              "number": 30,
+              "type": "match",
+              "prompt": "Executive Summary",
+              "answer": "A",
+              "acceptedAnswers": ["A"],
+              "explanation": "Dr. Reid advises: 'trim the Executive Summary by a hundred words so busy municipal planners can scan your key metrics on a single page.' (এক পৃষ্ঠায় ধরানোর জন্য ১০০ শব্দ কমাতে হবে।)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 4,
+      "title": "Lecture: Harmonic Overtones and the Physics of Musical Strings",
+      "context": "You will hear a British physics professor giving a university lecture on harmonic overtones and the acoustics of stringed musical instruments.",
+      "audioFile": "audio/ielts/test_30/part_4.mp3",
+      "transcript": [
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "Good morning. Today we explore why a violin and a guitar playing the same pitch still sound distinct—a quality musicians call timbre."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "When you pluck a stretched string fixed at both ends, its slowest, full-length vibration produces the fundamental frequency that we hear as the main pitch."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "Simultaneously, the string divides into halves, thirds, and quarters, generating a ladder of higher vibrations known as harmonic overtones."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "Between these loops lie stationary points called nodes where the string barely moves. Touching a guitar string at its midpoint suppresses the fundamental, leaving a shimmering octave."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "Three physical factors set a string's pitch: its vibrating length, linear density, and the mechanical tension applied by the tuning peg."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "Because a thin string pushes very little air, acoustic instruments use a wooden bridge to transfer vibrations into a hollow soundboard that radiates audible waves."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "Where you pluck reshapes the harmonic recipe. Plucking the centre cancels even overtones for a flute-like tone, whereas plucking near the bridge emphasises bright, metallic harmonics."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "Finally, steel piano wires possess slight physical stiffness, nudging upper overtones fractionally sharp—a phenomenon called inharmonicity."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "Concert tuners exploit this by stretching high notes slightly sharper and low notes slightly flatter so chords retain natural warmth across the keyboard."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p4-g1",
+          "rangeLabel": "Questions 31–40",
+          "instruction": "Complete the lecture notes below. Write ONE WORD ONLY for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 31,
+              "type": "fill",
+              "prompt": "The distinct tonal quality separating a violin from a guitar playing the same note is called ___.",
+              "answer": "timbre",
+              "acceptedAnswers": ["timbre"],
+              "explanation": "The professor defines this perceptual quality as 'timbre'. (সঠিক শব্দ: timbre।)"
+            },
+            {
+              "number": 32,
+              "type": "fill",
+              "prompt": "A string's slowest, full-length vibration generates its ___ frequency.",
+              "answer": "fundamental",
+              "acceptedAnswers": ["fundamental"],
+              "explanation": "The professor states: 'Its slowest, full-length vibration produces the fundamental frequency'. (সঠিক শব্দ: fundamental।)"
+            },
+            {
+              "number": 33,
+              "type": "fill",
+              "prompt": "Higher simultaneous vibrations produced as the string divides into fractions are called harmonic ___.",
+              "answer": "overtones",
+              "acceptedAnswers": ["overtones"],
+              "explanation": "The professor refers to them as 'a ladder of higher vibrations known as harmonic overtones'. (সঠিক শব্দ: overtones।)"
+            },
+            {
+              "number": 34,
+              "type": "fill",
+              "prompt": "Motionless points between vibrating segments of a string are known as ___.",
+              "answer": "nodes",
+              "acceptedAnswers": ["nodes"],
+              "explanation": "The professor says: 'Between these vibrating loops lie stationary points called nodes'. (সঠিক শব্দ: nodes।)"
+            },
+            {
+              "number": 35,
+              "type": "fill",
+              "prompt": "Pitch depends on string length, linear density, and the ___ set by the tuning peg.",
+              "answer": "tension",
+              "acceptedAnswers": ["tension"],
+              "explanation": "The professor lists 'its vibrating length, its linear density, and the mechanical tension applied by the tuning peg'. (সঠিক শব্দ: tension।)"
+            },
+            {
+              "number": 36,
+              "type": "fill",
+              "prompt": "Vibrations pass from the string through a wooden ___ to the hollow body.",
+              "answer": "bridge",
+              "acceptedAnswers": ["bridge"],
+              "explanation": "The professor explains that instruments 'rely on a wooden bridge to channel vibrational energy'. (সঠিক শব্দ: bridge।)"
+            },
+            {
+              "number": 37,
+              "type": "fill",
+              "prompt": "The hollow ___ radiates sound energy effectively into the surrounding air.",
+              "answer": "soundboard",
+              "acceptedAnswers": ["soundboard"],
+              "explanation": "The professor says energy is channelled 'into a hollow soundboard that radiates audible waves'. (সঠিক শব্দ: soundboard।)"
+            },
+            {
+              "number": 38,
+              "type": "fill",
+              "prompt": "Plucking a string near the bridge accentuates bright, ___ harmonics.",
+              "answer": "metallic",
+              "acceptedAnswers": ["metallic"],
+              "explanation": "The professor notes that 'plucking near the bridge emphasises bright, metallic harmonics'. (সঠিক শব্দ: metallic।)"
+            },
+            {
+              "number": 39,
+              "type": "fill",
+              "prompt": "Slight physical ___ in steel piano wires pushes upper overtones slightly sharp.",
+              "answer": "stiffness",
+              "acceptedAnswers": ["stiffness"],
+              "explanation": "The professor says 'real steel piano wires possess slight physical stiffness, which nudges their upper overtones fractionally sharp'. (সঠিক শব্দ: stiffness।)"
+            },
+            {
+              "number": 40,
+              "type": "fill",
+              "prompt": "Piano tuners stretch high and low notes so chords retain natural ___ across the keyboard.",
+              "answer": "warmth",
+              "acceptedAnswers": ["warmth"],
+              "explanation": "The professor concludes that tuners do this 'so chords still ring with natural warmth across the entire keyboard'. (সঠিক শব্দ: warmth।)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

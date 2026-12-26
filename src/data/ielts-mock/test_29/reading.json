@@ -1,0 +1,506 @@
+{
+  "testId": "test-29",
+  "title": "Academic Mock Test 29",
+  "durationMinutes": 60,
+  "passages": [
+    {
+      "part": 1,
+      "title": "Precision Fermentation: Brewing Dairy Proteins Without Cows",
+      "subtitle": "You should spend about 20 minutes on Questions 1–13, which are based on Reading Passage 1 below.",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Conventional dairy agriculture supplies billions of consumers with milk, cheese, and yoghurt, yet it carries a substantial ecological footprint. Global cattle herds generate significant quantities of methane through enteric digestion, while cultivating forage crops claims vast expanses of arable land and freshwater. Plant-based alternatives derived from oats, almonds, or soy reduce these emissions considerably, but they struggle to replicate the stretchy melt of mozzarella or the airy foam of steamed milk. Those prized culinary qualities depend almost entirely on two specialised dairy proteins—whey and casein—which plants simply do not synthesise in their natural state."
+        },
+        {
+          "label": "B",
+          "text": "Precision fermentation offers a biological workaround by borrowing techniques long established in pharmaceutical manufacturing. Since the 1980s, engineered microbes have produced human insulin and vegetarian rennet safely inside sterile stainless-steel tanks. Food technologists now apply the same principle to dairy: they copy the digital genetic blueprint for bovine beta-lactoglobulin or casein and insert it into harmless fungi or yeast strains such as Trichoderma reesei. Placed inside warm fermentation bioreactors and fed simple plant sugars, these reprogrammed microorganisms multiply rapidly and secrete pure dairy proteins into the surrounding broth without a single cow ever entering the supply chain."
+        },
+        {
+          "label": "C",
+          "text": "Once the microbial brew reaches peak concentration, technicians separate the liquid fraction from the spent biomass using fine filtration membranes. The isolated protein is then dried into a neutral white powder that behaves identically to farm-derived milk protein at the molecular level. When blended with plant oils, water, minerals, and natural sugars, it yields animal-free cream cheese, ice cream, and artisanal cheddar that melt, brown, and whip just like traditional versions. Because the final formulation omits lactose, cholesterol, and growth hormones, it also appeals to lactose-intolerant shoppers who previously avoided conventional dairy."
+        },
+        {
+          "label": "D",
+          "text": "Life-cycle assessments conducted by independent university teams highlight striking environmental gains. Compared with conventional pasture-fed or feedlot herds, fermentation-derived whey can reduce greenhouse gas emissions by up to ninety percent, cut water consumption by over ninety-five percent, and slash land use by a similar margin. Furthermore, because fermentation facilities occupy compact industrial footprints and operate year-round regardless of drought or frost, food processors can situate production close to urban distribution hubs. This geographic flexibility shortens refrigerated transport routes and insulates regional food supplies from extreme weather disruptions."
+        },
+        {
+          "label": "E",
+          "text": "Despite strong venture investment, scaling precision fermentation from pilot laboratories to supermarket affordability presents formidable engineering hurdles. Bioreactor capacity worldwide remains heavily concentrated in high-margin medical and industrial enzyme plants, leaving food startups competing for scarce fermentation tanks. Electricity required for continuous stirring, aeration, and sterilisation dominates operating budgets, meaning carbon savings depend heavily on renewable grid power. In addition, purifying food-grade proteins to remove trace microbial residues without inflating unit costs demands innovative downstream processing, while any contamination inside a hundred-thousand-litre vessel can ruin an entire production batch."
+        },
+        {
+          "label": "F",
+          "text": "Regulatory approval and consumer perception represent equally decisive hurdles. Food safety authorities in Singapore and the United States have already cleared several fermentation-derived whey ingredients for commercial sale, whereas European Union novel-food reviews require lengthier toxicological dossiers. Meanwhile, food scientists caution that animal-free dairy proteins still trigger immune reactions in people with true milk allergies, necessitating prominent allergen labelling on every carton. Even so, industry analysts predict that hybrid products—combining plant bases with modest proportions of brewed casein—will bridge cost gaps first, gradually reshaping global dairy markets over the coming decade."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p1-g1",
+          "rangeLabel": "Questions 1–6",
+          "instruction": "Do the following statements agree with the information given in Reading Passage 1? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+          "type": "tfng",
+          "questions": [
+            {
+              "number": 1,
+              "type": "tfng",
+              "prompt": "Plant-based milks made from oats or soy naturally contain small amounts of whey and casein.",
+              "answer": "FALSE",
+              "explanation": "Paragraph A explicitly states that whey and casein are two specialised dairy proteins 'which plants simply do not synthesise in their natural state.' (প্যারাগ্রাফ A অনুযায়ী, উদ্ভিদ প্রাকৃতিকভাবে হুই বা কেসিন তৈরি করে না।)"
+            },
+            {
+              "number": 2,
+              "type": "tfng",
+              "prompt": "Engineered microorganisms were used to produce medical and food enzymes well before modern animal-free dairy startups emerged.",
+              "answer": "TRUE",
+              "explanation": "Paragraph B notes that 'Since the 1980s, engineered microbes have produced human insulin and vegetarian rennet safely inside sterile stainless-steel tanks.' (১৯৮০-এর দশক থেকেই ইনসুলিন ও রেনেট তৈরিতে প্রকৌশলকৃত অণুজীব ব্যবহৃত হয়ে আসছে।)"
+            },
+            {
+              "number": 3,
+              "type": "tfng",
+              "prompt": "Precision-fermented dairy products are completely safe for individuals who suffer from true milk allergies.",
+              "answer": "FALSE",
+              "explanation": "Paragraph F warns that 'animal-free dairy proteins still trigger immune reactions in people with true milk allergies, necessitating prominent allergen labelling'. (প্রকৃত দুধের অ্যালার্জি থাকা ব্যক্তিদের মধ্যে এগুলো এখনো অ্যালার্জির প্রতিক্রিয়া ঘটায়।)"
+            },
+            {
+              "number": 4,
+              "type": "tfng",
+              "prompt": "Fermentation facilities can be located near cities, reducing the distance chilled products need to be transported.",
+              "answer": "TRUE",
+              "explanation": "Paragraph D explains that food processors 'can situate production close to urban distribution hubs', which 'shortens refrigerated transport routes'. (শহরের কাছাকাছি স্থাপন করা যায় বলে কোল্ড-চেইন পরিবহনের দূরত্ব কমে।)"
+            },
+            {
+              "number": 5,
+              "type": "tfng",
+              "prompt": "Singapore currently has more commercial fermentation startups than the United States.",
+              "answer": "NOT GIVEN",
+              "explanation": "Paragraph F mentions that food safety authorities in Singapore and the United States have cleared whey ingredients, but never compares the number of startups in the two countries. (সিঙ্গাপুর ও যুক্তরাষ্ট্রের স্টার্টআপের সংখ্যার কোনো তুলনা প্যাসেজে নেই।)"
+            },
+            {
+              "number": 6,
+              "type": "tfng",
+              "prompt": "European Union regulators typically take longer to approve fermentation-derived dairy ingredients than authorities in Singapore.",
+              "answer": "TRUE",
+              "explanation": "Paragraph F contrasts Singapore and the US (which have already cleared ingredients) with 'European Union novel-food reviews' that 'require lengthier toxicological dossiers.' (ইউরোপীয় ইউনিয়নের অনুমোদন প্রক্রিয়ায় দীর্ঘতর টক্সিকোলজিক্যাল নথি প্রয়োজন হয়।)"
+            }
+          ]
+        },
+        {
+          "id": "p1-g2",
+          "rangeLabel": "Questions 7–13",
+          "instruction": "Complete the notes below. Choose ONE WORD ONLY from the passage for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 7,
+              "type": "fill",
+              "prompt": "Cattle herds emit large volumes of ___ through enteric digestion.",
+              "answer": "methane",
+              "explanation": "Paragraph A: 'Global cattle herds generate significant quantities of methane through enteric digestion'. (সঠিক শব্দ: methane।)"
+            },
+            {
+              "number": 8,
+              "type": "fill",
+              "prompt": "Reprogrammed yeast or fungi grow inside heated ___ where they consume simple plant sugars.",
+              "answer": "bioreactors",
+              "explanation": "Paragraph B: 'Placed inside warm fermentation bioreactors and fed simple plant sugars'. (সঠিক শব্দ: bioreactors।)"
+            },
+            {
+              "number": 9,
+              "type": "fill",
+              "prompt": "Technicians use fine filtration ___ to separate the protein-rich liquid from spent microbial biomass.",
+              "answer": "membranes",
+              "explanation": "Paragraph C: 'separate the liquid fraction from the spent biomass using fine filtration membranes.' (সঠিক শব্দ: membranes।)"
+            },
+            {
+              "number": 10,
+              "type": "fill",
+              "prompt": "Because the finished products contain no ___, they are suitable for people who cannot digest milk sugar.",
+              "answer": "lactose",
+              "explanation": "Paragraph C: 'Because the final formulation omits lactose, cholesterol, and growth hormones, it also appeals to lactose-intolerant shoppers'. (সঠিক শব্দ: lactose।)"
+            },
+            {
+              "number": 11,
+              "type": "fill",
+              "prompt": "High ___ expenses for stirring, aeration, and sterilisation make up a major portion of running costs.",
+              "answer": "Electricity",
+              "acceptedAnswers": ["Electricity", "electricity"],
+              "explanation": "Paragraph E: 'Electricity required for continuous stirring, aeration, and sterilisation dominates operating budgets'. (সঠিক শব্দ: Electricity।)"
+            },
+            {
+              "number": 12,
+              "type": "fill",
+              "prompt": "Even minor ___ inside a massive fermentation tank can spoil a complete batch.",
+              "answer": "contamination",
+              "explanation": "Paragraph E: 'any contamination inside a hundred-thousand-litre vessel can ruin an entire production batch.' (সঠিক শব্দ: contamination।)"
+            },
+            {
+              "number": 13,
+              "type": "fill",
+              "prompt": "Analysts expect ___ foods blending plant bases with brewed casein to reach mainstream prices first.",
+              "answer": "hybrid",
+              "explanation": "Paragraph F: 'industry analysts predict that hybrid products—combining plant bases with modest proportions of brewed casein—will bridge cost gaps first'. (সঠিক শব্দ: hybrid।)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "title": "Inca Quipu: Decoding the Knotted String Accounting System",
+      "subtitle": "You should spend about 20 minutes on Questions 14–26, which are based on Reading Passage 2 below.",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "At the height of its power in the early sixteenth century, the Inca Empire—known in Quechua as Tawantinsuyu—governed roughly ten million subjects across four thousand kilometres of Andean mountains, coastal deserts, and cloud forests. Remarkably, this vast state organised taxation, labour drafts, granary inventories, and military logistics without an alphabetic script or ink-and-paper ledgers. Instead, imperial administrators relied on the quipu, an intricate textile device composed of a thick horizontal primary cord from which dozens or even hundreds of dyed cotton or camelid-wool pendant cords hung like a fringe. By tying knots at carefully measured intervals, record-keepers encoded data portable enough to be rolled up and carried by relay runners."
+        },
+        {
+          "label": "B",
+          "text": "The numerical grammar of the quipu was decisively decoded in the 1920s by anthropologist Leland Locke, who demonstrated that most surviving specimens operate on a base-ten positional system. Along each hanging cord, knot clusters positioned closest to the primary cord represent thousands or hundreds, descending smoothly toward single units near the lower tip. Three distinct knot types governed this arithmetic: a simple overhand knot for higher decimal places, a multi-turn long knot for single digits from two to nine, and a compact figure-eight knot exclusively for the number one. A blank space left intentionally along the cord functioned precisely like zero, allowing accountants to sum columns across adjacent strings onto a top-mounted summary cord."
+        },
+        {
+          "label": "C",
+          "text": "Operating this tactile archive required an elite class of state specialists called quipucamayocs, or 'knot-makers', trained in imperial schools in Cusco. Spanish chroniclers who witnessed them at work in the 1530s expressed astonishment at the speed with which these officials ran their fingers down hanging tassels to recite census figures, tribute quotas, and storehouse balances from years earlier. To safeguard against fraud or human error, provincial accountants routinely maintained duplicate quipus—one stored locally and an identical copy dispatched to the imperial capital—so auditors could cross-check tribute deliveries whenever inspectors arrived."
+        },
+        {
+          "label": "D",
+          "text": "Yet numbers tell only part of the story. Roughly one-third of the six hundred surviving quipus catalogued in museums worldwide do not follow standard decimal summation patterns, prompting scholars to suspect that cords also recorded qualitative or narrative information. Harvard anthropologist Gary Urton has proposed that quipucamayocs used a seven-bit binary-like coding framework embedded in physical textile features: whether yarns were spun clockwise or anticlockwise, whether cords were attached to the main string from the front or rear, and how up to hundreds of subtle colour combinations were paired. In theory, such structural choices could identify specific provinces, tribute commodities like maize or llamas, or individual clan lineages."
+        },
+        {
+          "label": "E",
+          "text": "Recent breakthroughs have come from pairing physical cord analysis with colonial Spanish court transcripts. In 2017, researcher Manny Medrano examined a set of six quipus discovered in the Santa Valley of coastal Peru alongside a 1670 Spanish census document from the same region. He noticed that the number of hanging cords matched the 132 taxpayers listed in the census, while distinct colour patterns and cord-attachment styles corresponded directly to the social moieties and first-name groups of the villagers. This discovery provided the first verifiable bridge between a specific quipu's structural coding and named historical individuals."
+        },
+        {
+          "label": "F",
+          "text": "Despite these advances, complete decipherment remains elusive because Spanish colonial authorities burned thousands of quipus during the late sixteenth century, viewing them as instruments of indigenous religion and potential rebellion. No bilingual 'Rosetta Stone' pairing a full narrative quipu with a verbatim Quechua or Spanish translation has ever been uncovered. Today, an international open-source database led by archaeologists and computer scientists digitises every knot, twist direction, and dye shade across museum collections. Even if narrative passages never yield full phonetic reading, the quipu already forces historians to expand their definition of literacy beyond marks pressed onto flat paper."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p2-g1",
+          "rangeLabel": "Questions 14–18",
+          "instruction": "Reading Passage 2 has six paragraphs, A–F. Which paragraph contains the following information? Choose the correct letter, A–F, for each question.",
+          "type": "match",
+          "sharedOptions": ["A", "B", "C", "D", "E", "F"],
+          "questions": [
+            {
+              "number": 14,
+              "type": "match",
+              "prompt": "Evidence linking cord colours and attachment methods on specific quipus to people named in a colonial document.",
+              "answer": "E",
+              "explanation": "Paragraph E details Manny Medrano's 2017 study matching six Santa Valley quipus to 132 taxpayers in a 1670 Spanish census. (প্যারাগ্রাফ E-তে ১৬৭০ সালের স্প্যানিশ আদমশুমারির সঙ্গে ছয়টি কুইপুর সুতার রঙ ও সংযোগ পদ্ধতির মিলের কথা বলা হয়েছে।)"
+            },
+            {
+              "number": 15,
+              "type": "match",
+              "prompt": "An explanation of how Inca accountants verified records to prevent cheating or mistakes.",
+              "answer": "C",
+              "explanation": "Paragraph C explains that provincial accountants kept duplicate quipus—one stored locally and one sent to the capital—so auditors could cross-check deliveries. (প্যারাগ্রাফ C-তে জালিয়াতি বা ভুল ঠেকাতে ডুপ্লিকেট কুইপু রাখার পদ্ধতির বিবরণ আছে।)"
+            },
+            {
+              "number": 16,
+              "type": "match",
+              "prompt": "The reason why a large proportion of original Inca quipus no longer survive today.",
+              "answer": "F",
+              "explanation": "Paragraph F notes that Spanish colonial authorities burned thousands of quipus in the late sixteenth century, viewing them as tools of indigenous religion and rebellion. (প্যারাগ্রাফ F-তে স্প্যানিশ ঔপনিবেশিক কর্তৃপক্ষের কুইপু পুড়িয়ে ফেলার কারণ উল্লেখ আছে।)"
+            },
+            {
+              "number": 17,
+              "type": "match",
+              "prompt": "A theory suggesting that yarn spin direction and knot attachment operated as a multi-bit coding system.",
+              "answer": "D",
+              "explanation": "Paragraph D describes Gary Urton's proposal of a seven-bit binary-like coding framework using spin direction, attachment style, and colour pairings. (প্যারাগ্রাফ D-তে গ্যারি আর্টনের সেভেন-বিট বাইনারি কোডিং তত্ত্বের ব্যাখ্যা রয়েছে।)"
+            },
+            {
+              "number": 18,
+              "type": "match",
+              "prompt": "A breakdown of the three specific knot forms used to represent decimal values.",
+              "answer": "B",
+              "explanation": "Paragraph B details the simple overhand knot, the multi-turn long knot, and the figure-eight knot for the number one. (প্যারাগ্রাফ B-তে দশমিক সংখ্যা বোঝাতে ব্যবহৃত তিনটি গিঁটের বর্ণনা রয়েছে।)"
+            }
+          ]
+        },
+        {
+          "id": "p2-g2",
+          "rangeLabel": "Questions 19–22",
+          "instruction": "Choose the correct letter, A, B, C or D.",
+          "type": "mcq",
+          "questions": [
+            {
+              "number": 19,
+              "type": "mcq",
+              "prompt": "How did Inca quipus represent the value of zero along a pendant cord?",
+              "options": [
+                "A. By tying a figure-eight knot at the bottom tip.",
+                "B. By leaving an unknotted gap in the corresponding position.",
+                "C. By attaching a white cotton string beside the cord.",
+                "D. By reversing the spin direction of the yarn."
+              ],
+              "answer": "B. By leaving an unknotted gap in the corresponding position.",
+              "explanation": "Paragraph B states that 'A blank space left intentionally along the cord functioned precisely like zero'. (সুতার নির্দিষ্ট স্থানে ফাঁকা জায়গা রেখে শূন্য বোঝানো হতো।)"
+            },
+            {
+              "number": 20,
+              "type": "mcq",
+              "prompt": "What impressed sixteenth-century Spanish chroniclers when observing quipucamayocs?",
+              "options": [
+                "A. Their ability to weave raw camelid wool into coloured cords.",
+                "B. The rapid pace at which they read old administrative records by touch.",
+                "C. Their willingness to translate imperial histories into Spanish.",
+                "D. The vast stone libraries they constructed in Cusco."
+              ],
+              "answer": "B. The rapid pace at which they read old administrative records by touch.",
+              "explanation": "Paragraph C says Spanish chroniclers 'expressed astonishment at the speed with which these officials ran their fingers down hanging tassels to recite census figures, tribute quotas, and storehouse balances from years earlier.' (আঙুল বুলিয়ে দ্রুত পুরনো হিসাব পড়ার দক্ষতা স্প্যানিশ ইতিহাসবিদদের বিস্মিত করেছিল।)"
+            },
+            {
+              "number": 21,
+              "type": "mcq",
+              "prompt": "Why do researchers believe roughly a third of surviving quipus may contain non-numerical information?",
+              "options": [
+                "A. They were discovered exclusively inside religious temples.",
+                "B. They lack any knots along their pendant strings.",
+                "C. Their knot arrangements do not conform to standard base-ten addition.",
+                "D. Spanish court records explicitly list them as poetic epics."
+              ],
+              "answer": "C. Their knot arrangements do not conform to standard base-ten addition.",
+              "explanation": "Paragraph D explains that roughly one-third of surviving quipus 'do not follow standard decimal summation patterns, prompting scholars to suspect that cords also recorded qualitative or narrative information.' (এগুলোতে সাধারণ দশমিক যোগফলের নিয়ম না থাকায় গবেষকেরা মনে করেন এগুলোতে বর্ণনামূলক তথ্য থাকতে পারে।)"
+            },
+            {
+              "number": 22,
+              "type": "mcq",
+              "prompt": "What broader lesson does Paragraph F draw from modern research into quipus?",
+              "options": [
+                "A. Digital databases will soon translate every surviving Andean cord.",
+                "B. Literacy should not be defined solely as writing on flat surfaces.",
+                "C. The Inca Empire could have survived longer had it adopted paper.",
+                "D. Museum curators should stop handling fragile cotton textiles."
+              ],
+              "answer": "B. Literacy should not be defined solely as writing on flat surfaces.",
+              "explanation": "Paragraph F concludes that 'the quipu already forces historians to expand their definition of literacy beyond marks pressed onto flat paper.' (সাক্ষরতার সংজ্ঞা শুধু সমতল কাগজে লেখার মধ্যে সীমাবদ্ধ রাখা উচিত নয়।)"
+            }
+          ]
+        },
+        {
+          "id": "p2-g3",
+          "rangeLabel": "Questions 23–26",
+          "instruction": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 23,
+              "type": "fill",
+              "prompt": "Quipus were compact enough to be rolled up and transported across the empire by relay ___.",
+              "answer": "runners",
+              "explanation": "Paragraph A: 'portable enough to be rolled up and carried by relay runners.' (সঠিক শব্দ: runners।)"
+            },
+            {
+              "number": 24,
+              "type": "fill",
+              "prompt": "Totals from several hanging strings were added together and recorded on a top-mounted ___ cord.",
+              "answer": "summary",
+              "explanation": "Paragraph B: 'allowing accountants to sum columns across adjacent strings onto a top-mounted summary cord.' (সঠিক শব্দ: summary।)"
+            },
+            {
+              "number": 25,
+              "type": "fill",
+              "prompt": "In 2017, Manny Medrano matched six Santa Valley quipus against a 1670 colonial ___.",
+              "answer": "census",
+              "explanation": "Paragraph E: 'examined a set of six quipus discovered in the Santa Valley of coastal Peru alongside a 1670 Spanish census document'. (সঠিক শব্দ: census।)"
+            },
+            {
+              "number": 26,
+              "type": "fill",
+              "prompt": "Archaeologists and computer scientists now record each cord's knots, twist direction, and dye shade in an open-source ___.",
+              "answer": "database",
+              "explanation": "Paragraph F: 'an international open-source database led by archaeologists and computer scientists digitises every knot, twist direction, and dye shade'. (সঠিক শব্দ: database।)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "title": "Clinical Empathy and Algorithmic Diagnosis in Modern Medicine",
+      "subtitle": "You should spend about 20 minutes on Questions 27–40, which are based on Reading Passage 3 below.",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Over the past decade, machine-learning systems have demonstrated impressive diagnostic precision across radiology, dermatology, and pathology. Trained on millions of labelled retinal scans, tissue biopsies, and electronic health records, neural networks routinely spot subtle malignant nodules or early signs of sepsis hours before busy hospital teams intervene. Yet this rapid technical ascent has revived a long-standing philosophical debate within medicine: if pattern recognition can be delegated to silicon, what remains irreducibly human about clinical care? A growing body of empirical research suggests that empathy—often dismissed by strictly biomedical traditions as a soft bedside courtesy—is in fact a measurable therapeutic intervention."
+        },
+        {
+          "label": "B",
+          "text": "Controlled clinical trials illustrate how strongly relational communication shapes biological outcomes. In several landmark studies of patients with type 2 diabetes and chronic back pain, individuals treated by physicians scoring high on validated empathy scales achieved significantly lower blood-sugar levels, fewer emergency hospitalisations, and reduced reliance on opioid painkillers compared with peers receiving identical drug regimens from more detached clinicians. Researchers attribute these improvements partly to heightened patient trust: when people feel genuinely heard rather than rushed through a checklist, they disclose embarrassing symptoms more honestly and adhere far more consistently to complex medication schedules at home."
+        },
+        {
+          "label": "C",
+          "text": "Ironically, recent experiments with conversational artificial intelligence have complicated the assumption that warmth belongs exclusively to human doctors. In a widely cited 2023 study published in JAMA Internal Medicine, panels of licensed healthcare evaluators blindly rated written responses to nearly two hundred real patient questions posted on an online medical forum. Evaluators judged the responses generated by a large language model not only higher in clinical quality, but nearly ten times more empathetic than those written by hurried human physicians. Critics quickly pointed out, however, that exhausted doctors typing unpaid replies late at night scarcely represent the depth of an unhurried, face-to-face clinical encounter."
+        },
+        {
+          "label": "D",
+          "text": "Medical ethicists warn against mistaking simulated textual warmth for authentic clinical empathy. A chatbot can assemble polite, validating phrases with tireless patience, yet it possesses no lived vulnerability, cannot hold a trembling hand during a terminal prognosis, and bears no moral accountability if its reassurance masks a missed diagnosis. Philosopher Jodi Halpern argues that genuine clinical empathy is not mere scripted politeness, but 'engaged curiosity'—an emotional attunement that notices a patient's averted gaze, a hesitation before answering, or an unspoken fear of losing independence. When patients realise that an algorithm is generating sympathy automatically, that illusion of care can collapse into alienation."
+        },
+        {
+          "label": "E",
+          "text": "At the same time, outright rejection of clinical AI ignores the structural crisis currently eroding human empathy across modern health systems. Surveys across North America and Europe reveal that primary-care doctors now spend nearly two hours entering administrative notes and insurance codes into electronic screens for every hour spent talking directly with patients. Chronic burnout blunts emotional sensitivity, turning compassionate trainees into defensive box-tickers. Proponents of 'augmented care' contend that ambient AI scribes—software that listens quietly to consultations and drafts structured medical charts automatically—could liberate clinicians from keyboard drudgery and restore eye contact at the bedside."
+        },
+        {
+          "label": "F",
+          "text": "Whether artificial intelligence ultimately deepens or hollows out the healing relationship depends less on algorithmic sophistication than on institutional incentives and leadership priorities. If hospital administrators treat time saved by diagnostic and clerical software merely as an opportunity to squeeze extra ten-minute appointments into an already packed afternoon, technology will accelerate industrialised assembly-line medicine. Conversely, if health systems reinvest those reclaimed minutes into longer consultations, interdisciplinary team care, and structured training in attentive listening, algorithms could become quiet allies of compassion. The future of clinical medicine, therefore, lies not in pitting human empathy against machine accuracy, but in designing thoughtful clinical workflows that protect both."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p3-g1",
+          "rangeLabel": "Questions 27–31",
+          "instruction": "Do the following statements agree with the views of the writer in Reading Passage 3? Choose YES if the statement agrees with the views of the writer, NO if the statement contradicts the views of the writer, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+          "type": "ynng",
+          "questions": [
+            {
+              "number": 27,
+              "type": "ynng",
+              "prompt": "Empathy in medical practice should be regarded as a quantifiable contributor to treatment rather than merely polite manners.",
+              "answer": "YES",
+              "explanation": "Paragraph A states that empathy, 'often dismissed by strictly biomedical traditions as a soft bedside courtesy—is in fact a measurable therapeutic intervention.' (প্যারাগ্রাফ A অনুযায়ী, সহমর্মিতা কেবল ভদ্রতা নয়, বরং একটি পরিমাপযোগ্য চিকিৎসাপদ্ধতি।)"
+            },
+            {
+              "number": 28,
+              "type": "ynng",
+              "prompt": "The 2023 JAMA Internal Medicine study proved that chatbots are superior to doctors during in-person hospital consultations.",
+              "answer": "NO",
+              "explanation": "Paragraph C notes that the study compared written online forum replies, and points out that 'exhausted doctors typing unpaid replies late at night scarcely represent the depth of an unhurried, face-to-face clinical encounter.' (গবেষণাটি ছিল অনলাইন লিখিত উত্তরের ওপর, সরাসরি সামনাসামনি পরামর্শের ওপর নয়।)"
+            },
+            {
+              "number": 29,
+              "type": "ynng",
+              "prompt": "Patients generally prefer receiving a terminal diagnosis from an objective algorithm rather than an emotional clinician.",
+              "answer": "NOT GIVEN",
+              "explanation": "Paragraph D mentions that a chatbot cannot hold a trembling hand during a terminal prognosis, but never claims patients prefer receiving such news from an algorithm. (রোগীরা অ্যালগরিদমের কাছ থেকে মারাত্মক রোগের খবর শুনতে চায় কিনা তা বলা হয়নি।)"
+            },
+            {
+              "number": 30,
+              "type": "ynng",
+              "prompt": "Administrative paperwork is currently a major factor undermining doctors' ability to connect emotionally with patients.",
+              "answer": "YES",
+              "explanation": "Paragraph E highlights that doctors spend nearly two hours on administrative notes for every hour with patients, and 'Chronic burnout blunts emotional sensitivity'. (প্রশাসনিক কাগজপত্র ও বার্নআউট চিকিৎসকদের মানসিক সংবেদনশীলতা কমিয়ে দিচ্ছে।)"
+            },
+            {
+              "number": 31,
+              "type": "ynng",
+              "prompt": "The impact of AI on compassionate care will be determined more by how hospitals manage time than by how advanced the software becomes.",
+              "answer": "YES",
+              "explanation": "Paragraph F explicitly states that 'Whether artificial intelligence ultimately deepens or hollows out the healing relationship depends less on algorithmic sophistication than on institutional incentives.' (সফটওয়্যারের উন্নতির চেয়ে হাসপাতালের প্রাতিষ্ঠানিক নীতি ও সময় ব্যবস্থাপনাই বেশি নির্ধারক।)"
+            }
+          ]
+        },
+        {
+          "id": "p3-g2",
+          "rangeLabel": "Questions 32–36",
+          "instruction": "Choose the correct letter, A, B, C or D.",
+          "type": "mcq",
+          "questions": [
+            {
+              "number": 32,
+              "type": "mcq",
+              "prompt": "According to Paragraph B, how does a doctor's empathy indirectly improve patients' physical health?",
+              "options": [
+                "A. By allowing doctors to prescribe stronger doses of painkillers.",
+                "B. By encouraging patients to share symptoms openly and follow treatments properly.",
+                "C. By replacing standard pharmaceutical regimens with counselling.",
+                "D. By eliminating the need for follow-up blood tests."
+              ],
+              "answer": "B. By encouraging patients to share symptoms openly and follow treatments properly.",
+              "explanation": "Paragraph B states that when patients feel heard, 'they disclose embarrassing symptoms more honestly and adhere far more consistently to complex medication schedules at home.' (রোগীরা খোলামেলা উপসর্গ জানায় এবং নিয়মিত ওষুধ সেবন করে।)"
+            },
+            {
+              "number": 33,
+              "type": "mcq",
+              "prompt": "What surprised observers about the 2023 online medical forum study in Paragraph C?",
+              "options": [
+                "A. Human physicians refused to participate without financial compensation.",
+                "B. Evaluators rated AI-generated replies significantly higher in empathy than human doctors' replies.",
+                "C. Patients immediately recognised which replies had been written by software.",
+                "D. Large language models failed to answer basic clinical questions accurately."
+              ],
+              "answer": "B. Evaluators rated AI-generated replies significantly higher in empathy than human doctors' replies.",
+              "explanation": "Paragraph C reports that evaluators judged the language model's replies 'not only higher in clinical quality, but nearly ten times more empathetic than those written by hurried human physicians.' (মূল্যায়নকারীরা এআই-এর উত্তরকে প্রায় দশ গুণ বেশি সহমর্মী বলে রেটিং দিয়েছিলেন।)"
+            },
+            {
+              "number": 34,
+              "type": "mcq",
+              "prompt": "How does philosopher Jodi Halpern define genuine clinical empathy in Paragraph D?",
+              "options": [
+                "A. Delivering polite, reassuring phrases consistently to every patient.",
+                "B. Sharing one's own personal medical history during consultations.",
+                "C. Attentive emotional engagement that picks up subtle non-verbal cues.",
+                "D. Strictly separating emotional reactions from diagnostic reasoning."
+              ],
+              "answer": "C. Attentive emotional engagement that picks up subtle non-verbal cues.",
+              "explanation": "Paragraph D quotes Halpern defining it as 'engaged curiosity'—an emotional attunement that notices 'a patient's averted gaze, a hesitation before answering, or an unspoken fear'. (জোডি হ্যালপার্ন একে সূক্ষ্ম অ-মৌখিক সংকেত বোঝার সক্রিয় আগ্রহ হিসেবে সংজ্ঞায়িত করেছেন।)"
+            },
+            {
+              "number": 35,
+              "type": "mcq",
+              "prompt": "What benefit do supporters expect from 'ambient AI scribes' mentioned in Paragraph E?",
+              "options": [
+                "A. They will diagnose rare cancers faster than radiologists.",
+                "B. They will automate clinical note-taking so doctors can focus directly on patients.",
+                "C. They will train medical students to score higher on empathy scales.",
+                "D. They will negotiate insurance reimbursement codes with hospital managers."
+              ],
+              "answer": "B. They will automate clinical note-taking so doctors can focus directly on patients.",
+              "explanation": "Paragraph E explains that ambient AI scribes listen to consultations and draft medical charts automatically, which 'could liberate clinicians from keyboard drudgery and restore eye contact at the bedside.' (স্বয়ংক্রিয়ভাবে চার্ট তৈরি করে চিকিৎসকদের কিবোর্ডের ঝামেলা থেকে মুক্ত করে রোগীর প্রতি মনোযোগ ফিরিয়ে আনতে পারে।)"
+            },
+            {
+              "number": 36,
+              "type": "mcq",
+              "prompt": "What risk does the writer warn about in Paragraph F if hospitals misuse efficiency gains from AI?",
+              "options": [
+                "A. Patients will stop visiting clinics for routine check-ups.",
+                "B. Hospital managers may schedule even more brief, rushed appointments.",
+                "C. Diagnostic algorithms will become less accurate over time.",
+                "D. Medical schools will stop teaching pharmacology."
+              ],
+              "answer": "B. Hospital managers may schedule even more brief, rushed appointments.",
+              "explanation": "Paragraph F warns that if administrators use saved time 'to squeeze extra ten-minute appointments into an already packed afternoon, technology will accelerate industrialised assembly-line medicine.' (বাঁচানো সময়ে আরও বেশি সংক্ষিপ্ত অ্যাপয়েন্টমেন্ট ঢোকালে চিকিৎসা যান্ত্রিক হয়ে পড়বে।)"
+            }
+          ]
+        },
+        {
+          "id": "p3-g3",
+          "rangeLabel": "Questions 37–40",
+          "instruction": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 37,
+              "type": "fill",
+              "prompt": "Neural networks trained on scans and health records can detect malignant nodules or early ___ before doctors intervene.",
+              "answer": "sepsis",
+              "explanation": "Paragraph A: 'neural networks routinely spot subtle malignant nodules or early signs of sepsis hours before busy hospital teams intervene.' (সঠিক শব্দ: sepsis।)"
+            },
+            {
+              "number": 38,
+              "type": "fill",
+              "prompt": "Unlike human doctors, a chatbot holds no moral ___ if reassuring text conceals a diagnostic mistake.",
+              "answer": "accountability",
+              "explanation": "Paragraph D: 'bears no moral accountability if its reassurance masks a missed diagnosis.' (সঠিক শব্দ: accountability।)"
+            },
+            {
+              "number": 39,
+              "type": "fill",
+              "prompt": "If patients discover that sympathetic messages are produced automatically by software, they may experience ___.",
+              "answer": "alienation",
+              "explanation": "Paragraph D: 'that illusion of care can collapse into alienation.' (সঠিক শব্দ: alienation।)"
+            },
+            {
+              "number": 40,
+              "type": "fill",
+              "prompt": "Chronic ___ among overworked physicians dulls emotional sensitivity and turns care into mechanical box-ticking.",
+              "answer": "burnout",
+              "explanation": "Paragraph E: 'Chronic burnout blunts emotional sensitivity, turning compassionate trainees into defensive box-tickers.' (সঠিক শব্দ: burnout।)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

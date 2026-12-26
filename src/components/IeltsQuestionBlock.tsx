@@ -1,6 +1,7 @@
 "use client";
 
 import type { IeltsQuestionGroup } from "@/lib/ieltsMock";
+import IeltsMapDiagram from "@/components/IeltsMapDiagram";
 import {
   getCdiTextSizeClass,
   getCdiTheme,
@@ -49,6 +50,11 @@ export default function IeltsQuestionBlock({
         <p className={`mt-1 text-xs leading-relaxed sm:text-[13.5px] ${theme.mutedText}`}>
           {group.instruction}
         </p>
+
+        {/* Official Cambridge Visual Map / Floor Plan / Diagram */}
+        {group.mapDiagram ? (
+          <IeltsMapDiagram diagram={group.mapDiagram} contrast={contrast} />
+        ) : null}
 
         {/* Official Boxed Options Frame (e.g. List of Headings / Matching Features) */}
         {group.sharedOptions && group.sharedOptions.length > 0 ? (

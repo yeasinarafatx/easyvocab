@@ -77,7 +77,10 @@
               "type": "fill",
               "prompt": "Applicant's surname: Hannah ___",
               "answer": "Gallagher",
-              "acceptedAnswers": ["Gallagher", "gallagher"],
+              "acceptedAnswers": [
+                "Gallagher",
+                "gallagher"
+              ],
               "explanation": "Hannah spells her surname clearly: G-A-L-L-A-G-H-E-R. (হ্যানা তার পদবি বানান করে বলেন: Gallagher।)"
             },
             {
@@ -85,7 +88,10 @@
               "type": "fill",
               "prompt": "Postcode: BR7 ___",
               "answer": "4KT",
-              "acceptedAnswers": ["4KT", "4kt"],
+              "acceptedAnswers": [
+                "4KT",
+                "4kt"
+              ],
               "explanation": "Hannah gives her postcode as BR7 4KT. (তার পোস্টকোড BR7 4KT।)"
             },
             {
@@ -93,7 +99,10 @@
               "type": "fill",
               "prompt": "Selected ability level: ___ class",
               "answer": "improver",
-              "acceptedAnswers": ["improver", "Improver"],
+              "acceptedAnswers": [
+                "improver",
+                "Improver"
+              ],
               "explanation": "She is past complete beginner and selects the 'improver' class. (তিনি improver ক্লাস বেছে নেন।)"
             },
             {
@@ -101,7 +110,10 @@
               "type": "fill",
               "prompt": "Main skill to work on: ___ technique",
               "answer": "breathing",
-              "acceptedAnswers": ["breathing", "Breathing"],
+              "acceptedAnswers": [
+                "breathing",
+                "Breathing"
+              ],
               "explanation": "Hannah says she wants 'to fix my breathing technique'. (তিনি শ্বাস-প্রশ্বাসের কৌশল ঠিক করতে চান।)"
             },
             {
@@ -109,7 +121,10 @@
               "type": "fill",
               "prompt": "Chosen session day: ___ evening",
               "answer": "Thursday",
-              "acceptedAnswers": ["Thursday", "thursday"],
+              "acceptedAnswers": [
+                "Thursday",
+                "thursday"
+              ],
               "explanation": "Tuesdays clash with her hospital shift, so she picks Thursday evening. (মঙ্গলবার কাজ থাকায় তিনি Thursday বেছে নেন।)"
             },
             {
@@ -117,7 +132,10 @@
               "type": "fill",
               "prompt": "Lesson start time: ___ p.m.",
               "answer": "6:45",
-              "acceptedAnswers": ["6:45", "6.45"],
+              "acceptedAnswers": [
+                "6:45",
+                "6.45"
+              ],
               "explanation": "The Thursday evening class starts at 6:45. (বৃহস্পতিবার সন্ধ্যার ক্লাস ৬:৪৫-এ শুরু হয়।)"
             },
             {
@@ -125,7 +143,11 @@
               "type": "fill",
               "prompt": "Course start date: ___ May",
               "answer": "14",
-              "acceptedAnswers": ["14", "14th", "fourteen"],
+              "acceptedAnswers": [
+                "14",
+                "14th",
+                "fourteen"
+              ],
               "explanation": "Mark says it is an eight-week course starting on 14 May. (কোর্সটি ১৪ মে শুরু হবে।)"
             },
             {
@@ -133,7 +155,10 @@
               "type": "fill",
               "prompt": "Course fee for local residents: £___",
               "answer": "96",
-              "acceptedAnswers": ["96", "£96"],
+              "acceptedAnswers": [
+                "96",
+                "£96"
+              ],
               "explanation": "112 pounds is the non-member distractor; the resident rate is 96 pounds. (স্থানীয় বাসিন্দাদের জন্য ফি ৯৬ পাউন্ড।)"
             },
             {
@@ -141,7 +166,10 @@
               "type": "fill",
               "prompt": "Required personal item to wear: a silicone ___",
               "answer": "cap",
-              "acceptedAnswers": ["cap", "Cap"],
+              "acceptedAnswers": [
+                "cap",
+                "Cap"
+              ],
               "explanation": "Mark asks her to 'wear a silicone cap' in addition to goggles and a swimsuit. (সিলিকন ক্যাপ পরতে বলা হয়েছে।)"
             },
             {
@@ -149,7 +177,11 @@
               "type": "fill",
               "prompt": "Meeting location before first lesson: Pool ___",
               "answer": "Two",
-              "acceptedAnswers": ["Two", "2", "two"],
+              "acceptedAnswers": [
+                "Two",
+                "2",
+                "two"
+              ],
               "explanation": "Mark instructs her to 'report to Pool Two ten minutes early'. (প্রথম ক্লাসের আগে Pool Two-তে উপস্থিত হতে হবে।)"
             }
           ]
@@ -225,7 +257,10 @@
                 "C. 2016"
               ],
               "answer": "C",
-              "acceptedAnswers": ["C", "2016"],
+              "acceptedAnswers": [
+                "C",
+                "2016"
+              ],
               "explanation": "It was built in 1892 and briefly closed in 2014, then fully restored in 2016. (১৮৯২ সালে নির্মিত এবং ২০১৬ সালে সম্পূর্ণ সংস্কার করা হয়।)"
             },
             {
@@ -238,7 +273,9 @@
                 "C. A school tour has reserved the upper deck."
               ],
               "answer": "B",
-              "acceptedAnswers": ["B"],
+              "acceptedAnswers": [
+                "B"
+              ],
               "explanation": "The curator clarifies it is closed 'not for pruning... but because engineers are replacing overhead misting nozzles.' (মিস্টিং নজল বদলানোর কারণে ওয়াকওয়ে বন্ধ আছে।)"
             },
             {
@@ -251,7 +288,9 @@
                 "C. Flash photography disturbs nocturnal birds."
               ],
               "answer": "B",
-              "acceptedAnswers": ["B"],
+              "acceptedAnswers": [
+                "B"
+              ],
               "explanation": "She requests no tripods on the narrow boardwalks 'so wheelchairs can pass safely.' (হুইলচেয়ার নিরাপদে চলাচলের জন্য ট্রাইপড নিষেধ করা হয়েছে।)"
             },
             {
@@ -264,7 +303,9 @@
                 "C. A free guided herb-tasting session"
               ],
               "answer": "B",
-              "acceptedAnswers": ["B"],
+              "acceptedAnswers": [
+                "B"
+              ],
               "explanation": "This week only, the Terrace Tea Room is offering 'free samples of freshly brewed hibiscus iced tea'. (শুধু এই সপ্তাহে বিনামূল্যে হিবিস্কাস আইসড টি-র স্যাম্পল দেওয়া হচ্ছে।)"
             },
             {
@@ -277,7 +318,9 @@
                 "C. The wooden basket beside the South Arch"
               ],
               "answer": "C",
-              "acceptedAnswers": ["C"],
+              "acceptedAnswers": [
+                "C"
+              ],
               "explanation": "Visitors should return headsets 'to the wooden basket beside the South Arch—don't hand it in at the gift shop counter.' (সাউথ আর্চের পাশের কাঠের ঝুড়িতে হেডসেট ফেরত দিতে হবে।)"
             }
           ]
@@ -302,7 +345,9 @@
               "type": "match",
               "prompt": "Arid Pavilion",
               "answer": "C",
-              "acceptedAnswers": ["C"],
+              "acceptedAnswers": [
+                "C"
+              ],
               "explanation": "The Arid Pavilion houses 'a century-old giant saguaro cactus shipped from Arizona.' (Arid Pavilion-এ শতবর্ষী সাগুয়ারো ক্যাকটাস আছে।)"
             },
             {
@@ -310,7 +355,9 @@
               "type": "match",
               "prompt": "Alpine Rockery",
               "answer": "E",
-              "acceptedAnswers": ["E"],
+              "acceptedAnswers": [
+                "E"
+              ],
               "explanation": "The Alpine Rockery displays 'miniature mountain gentians grown on chilled granite slabs.' (Alpine Rockery-তে ক্ষুদ্র পাহাড়ি জেনশিয়ান ফুল রয়েছে।)"
             },
             {
@@ -318,7 +365,9 @@
               "type": "match",
               "prompt": "Orchid Vault",
               "answer": "A",
-              "acceptedAnswers": ["A"],
+              "acceptedAnswers": [
+                "A"
+              ],
               "explanation": "The Orchid Vault features 'rare vanilla-scented tropical orchids suspended on cork bark.' (Orchid Vault-এ ভ্যানিলা সুগন্ধিযুক্ত অর্কিড আছে।)"
             },
             {
@@ -326,7 +375,9 @@
               "type": "match",
               "prompt": "Aquatic Basin",
               "answer": "F",
-              "acceptedAnswers": ["F"],
+              "acceptedAnswers": [
+                "F"
+              ],
               "explanation": "The Aquatic Basin showcases 'giant Amazonian water lilies'. (Aquatic Basin-এ বিশাল আমাজনিয়ান শাপলা রয়েছে।)"
             },
             {
@@ -334,10 +385,104 @@
               "type": "match",
               "prompt": "Medicinal Herb Cloister",
               "answer": "D",
-              "acceptedAnswers": ["D"],
+              "acceptedAnswers": [
+                "D"
+              ],
               "explanation": "The Medicinal Herb Cloister exhibits 'historic apothecary plants used in medieval herbal remedies.' (Medicinal Herb Cloister-এ মধ্যযুগীয় ভেষজ উদ্ভিদ আছে।)"
             }
-          ]
+          ],
+          "mapDiagram": {
+            "title": "Glasshouse Botanic Conservatory — Floor Plan",
+            "kind": "plan",
+            "compass": true,
+            "features": [
+              {
+                "label": "South Entrance",
+                "x": 235,
+                "y": 295,
+                "w": 130,
+                "h": 30,
+                "style": "entrance"
+              },
+              {
+                "label": "Central Spine",
+                "x": 278,
+                "y": 65,
+                "w": 44,
+                "h": 230,
+                "style": "road"
+              },
+              {
+                "label": "Rainforest Dome",
+                "x": 45,
+                "y": 55,
+                "w": 205,
+                "h": 110,
+                "style": "park"
+              },
+              {
+                "label": "Arid Desert Zone",
+                "x": 350,
+                "y": 55,
+                "w": 180,
+                "h": 110,
+                "style": "building"
+              },
+              {
+                "label": "Lily Pond",
+                "x": 45,
+                "y": 185,
+                "w": 205,
+                "h": 85,
+                "style": "water"
+              },
+              {
+                "label": "Orchid Pavilion",
+                "x": 350,
+                "y": 185,
+                "w": 180,
+                "h": 85,
+                "style": "park"
+              }
+            ],
+            "pins": [
+              {
+                "letter": "A",
+                "x": 115,
+                "y": 95
+              },
+              {
+                "letter": "B",
+                "x": 255,
+                "y": 95
+              },
+              {
+                "letter": "C",
+                "x": 445,
+                "y": 95
+              },
+              {
+                "letter": "D",
+                "x": 115,
+                "y": 220
+              },
+              {
+                "letter": "E",
+                "x": 300,
+                "y": 215
+              },
+              {
+                "letter": "F",
+                "x": 465,
+                "y": 235
+              },
+              {
+                "letter": "G",
+                "x": 190,
+                "y": 265
+              }
+            ]
+          }
         }
       ]
     },
@@ -415,7 +560,9 @@
                 "C. By nearly two thirds"
               ],
               "answer": "A",
-              "acceptedAnswers": ["A"],
+              "acceptedAnswers": [
+                "A"
+              ],
               "explanation": "Chloe reports that replacing 40% of clinker 'cut embodied carbon by roughly a third.' (এটি প্রায় এক-তৃতীয়াংশ কার্বন কমিয়েছে।)"
             },
             {
@@ -428,7 +575,9 @@
                 "C. Contaminated calcined clay powder"
               ],
               "answer": "B",
-              "acceptedAnswers": ["B"],
+              "acceptedAnswers": [
+                "B"
+              ],
               "explanation": "Ben says they initially blamed oven temperature, but discovered 'our water-to-binder ratio was too low, which caused rapid shrinkage.' (পানির অনুপাত কম থাকায় সিমেন্টে ফাটল ধরেছিল।)"
             },
             {
@@ -441,7 +590,9 @@
                 "C. A shortage of trained laboratory technicians"
               ],
               "answer": "B",
-              "acceptedAnswers": ["B"],
+              "acceptedAnswers": [
+                "B"
+              ],
               "explanation": "Chloe explains raw material cost is no longer the main issue; contractors worry most about 'outdated building codes that still mandate traditional Portland cement percentages'. (পুরোনো বিল্ডিং কোডই এখন মূল বাধা।)"
             },
             {
@@ -454,7 +605,9 @@
                 "C. Freeze-thaw testing is cheaper for the university department."
               ],
               "answer": "B",
-              "acceptedAnswers": ["B"],
+              "acceptedAnswers": [
+                "B"
+              ],
               "explanation": "They only have three weeks left, and Dr Patel notes 'saltwater chambers take two months to yield reliable curves'. (লবণাক্ত পানির পরীক্ষায় দুই মাস লাগে, কিন্তু তাদের হাতে মাত্র তিন সপ্তাহ সময় আছে।)"
             },
             {
@@ -467,7 +620,9 @@
                 "C. Four weeks"
               ],
               "answer": "B",
-              "acceptedAnswers": ["B"],
+              "acceptedAnswers": [
+                "B"
+              ],
               "explanation": "Ben says: 'We only have lab access for three more weeks.' (তাদের ল্যাব ব্যবহারের সময় আর মাত্র তিন সপ্তাহ।)"
             }
           ]
@@ -492,7 +647,9 @@
               "type": "match",
               "prompt": "Sample Alpha (volcanic ash)",
               "answer": "E",
-              "acceptedAnswers": ["E"],
+              "acceptedAnswers": [
+                "E"
+              ],
               "explanation": "Chloe says Sample Alpha 'gives the slowest early setting time.' (Sample Alpha-র প্রাথমিক সেটিং সময় সবচেয়ে ধীর।)"
             },
             {
@@ -500,7 +657,9 @@
               "type": "match",
               "prompt": "Sample Beta (blast-furnace slag)",
               "answer": "F",
-              "acceptedAnswers": ["F"],
+              "acceptedAnswers": [
+                "F"
+              ],
               "explanation": "Ben notes Sample Beta 'achieved our highest 28-day strength.' (Sample Beta ২৮ দিনের সর্বোচ্চ শক্তি অর্জন করেছে।)"
             },
             {
@@ -508,7 +667,9 @@
               "type": "match",
               "prompt": "Sample Gamma (ground limestone)",
               "answer": "A",
-              "acceptedAnswers": ["A"],
+              "acceptedAnswers": [
+                "A"
+              ],
               "explanation": "Ben states Sample Gamma 'had the lowest mixing cost.' (Sample Gamma-র মিশ্রণ খরচ সবচেয়ে কম।)"
             },
             {
@@ -516,7 +677,9 @@
               "type": "match",
               "prompt": "Sample Delta (recycled glass powder)",
               "answer": "B",
-              "acceptedAnswers": ["B"],
+              "acceptedAnswers": [
+                "B"
+              ],
               "explanation": "Chloe reports Sample Delta showed 'the best resistance to chemical acids.' (Sample Delta অ্যাসিড প্রতিরোধে সেরা।)"
             },
             {
@@ -524,7 +687,9 @@
               "type": "match",
               "prompt": "Sample Epsilon (rice-husk ash)",
               "answer": "D",
-              "acceptedAnswers": ["D"],
+              "acceptedAnswers": [
+                "D"
+              ],
               "explanation": "Chloe says Sample Epsilon produced 'the lightest dry density.' (Sample Epsilon-এর শুষ্ক ঘনত্ব সবচেয়ে হালকা।)"
             }
           ]
@@ -595,7 +760,10 @@
               "type": "fill",
               "prompt": "Limestone is a sedimentary rock mainly made of the mineral ___.",
               "answer": "calcite",
-              "acceptedAnswers": ["calcite", "Calcite"],
+              "acceptedAnswers": [
+                "calcite",
+                "Calcite"
+              ],
               "explanation": "The professor states limestone is 'composed largely of calcite'. (সঠিক শব্দ: calcite।)"
             },
             {
@@ -603,7 +771,10 @@
               "type": "fill",
               "prompt": "It originated from the compressed ___ of ancient sea creatures.",
               "answer": "shells",
-              "acceptedAnswers": ["shells", "Shells"],
+              "acceptedAnswers": [
+                "shells",
+                "Shells"
+              ],
               "explanation": "Limestone formed 'from the compressed shells of ancient marine organisms.' (সঠিক শব্দ: shells।)"
             },
             {
@@ -611,7 +782,10 @@
               "type": "fill",
               "prompt": "Rainwater mixes with carbon dioxide from the air and soil to form a weak carbonic ___.",
               "answer": "acid",
-              "acceptedAnswers": ["acid", "Acid"],
+              "acceptedAnswers": [
+                "acid",
+                "Acid"
+              ],
               "explanation": "Rainwater absorbs carbon dioxide, 'creating a weak carbonic acid.' (সঠিক শব্দ: acid।)"
             },
             {
@@ -619,7 +793,10 @@
               "type": "fill",
               "prompt": "Acidic water trickles downward through small vertical ___ and dissolves the bedrock.",
               "answer": "fractures",
-              "acceptedAnswers": ["fractures", "Fractures"],
+              "acceptedAnswers": [
+                "fractures",
+                "Fractures"
+              ],
               "explanation": "The water 'seeps downward through tiny vertical fractures'. (সঠিক শব্দ: fractures।)"
             },
             {
@@ -627,7 +804,10 @@
               "type": "fill",
               "prompt": "Mineral drips create icicle-like ___ hanging down from cave ceilings.",
               "answer": "stalactites",
-              "acceptedAnswers": ["stalactites", "Stalactites"],
+              "acceptedAnswers": [
+                "stalactites",
+                "Stalactites"
+              ],
               "explanation": "Dripping water deposits 'icicle-shaped stalactites hanging from the ceiling'. (সঠিক শব্দ: stalactites।)"
             },
             {
@@ -635,7 +815,10 @@
               "type": "fill",
               "prompt": "Without sunlight, deep cave ecosystems depend on floodwater nutrients or droppings from roosting ___.",
               "answer": "bats",
-              "acceptedAnswers": ["bats", "Bats"],
+              "acceptedAnswers": [
+                "bats",
+                "Bats"
+              ],
               "explanation": "Underground food webs rely on nutrients 'washed in by floods or deposited by roosting bats.' (সঠিক শব্দ: bats।)"
             },
             {
@@ -643,7 +826,10 @@
               "type": "fill",
               "prompt": "Species that live permanently inside caves are scientifically called ___.",
               "answer": "troglobites",
-              "acceptedAnswers": ["troglobites", "Troglobites"],
+              "acceptedAnswers": [
+                "troglobites",
+                "Troglobites"
+              ],
               "explanation": "The professor notes: 'Permanent cave dwellers, known as troglobites'. (সঠিক শব্দ: troglobites।)"
             },
             {
@@ -651,7 +837,10 @@
               "type": "fill",
               "prompt": "Many cavefish save energy by losing both their eyes and their skin ___.",
               "answer": "pigment",
-              "acceptedAnswers": ["pigment", "Pigment"],
+              "acceptedAnswers": [
+                "pigment",
+                "Pigment"
+              ],
               "explanation": "Cavefish and blind salamanders 'lose their eyes and skin pigment to conserve scarce energy.' (সঠিক শব্দ: pigment।)"
             },
             {
@@ -659,7 +848,10 @@
               "type": "fill",
               "prompt": "To navigate in darkness, cave animals sense faint water ___ using specialised organs.",
               "answer": "vibrations",
-              "acceptedAnswers": ["vibrations", "Vibrations"],
+              "acceptedAnswers": [
+                "vibrations",
+                "Vibrations"
+              ],
               "explanation": "They develop sensitive lateral organs 'that detect faint water vibrations.' (সঠিক শব্দ: vibrations।)"
             },
             {
@@ -667,7 +859,10 @@
               "type": "fill",
               "prompt": "Agricultural runoff from the surface can quickly contaminate underground ___.",
               "answer": "aquifers",
-              "acceptedAnswers": ["aquifers", "Aquifers"],
+              "acceptedAnswers": [
+                "aquifers",
+                "Aquifers"
+              ],
               "explanation": "The professor warns that 'surface agricultural runoff rapidly pollutes underground aquifers.' (সঠিক শব্দ: aquifers।)"
             }
           ]

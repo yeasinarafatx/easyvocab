@@ -1,0 +1,688 @@
+{
+  "testId": "test-21",
+  "title": "Academic Mock Test 21",
+  "durationMinutes": 32,
+  "parts": [
+    {
+      "part": 1,
+      "title": "Community Bicycle Repair Workshop Registration",
+      "context": "You will hear a man phoning a community cycling centre in Bristol to register for a weekend bicycle repair workshop.",
+      "audioFile": "audio/ielts/test_21/part_1.mp3",
+      "transcript": [
+        {
+          "speaker": "Coordinator",
+          "voice": "gb-female",
+          "text": "Good morning, Avon Community Cycle Hub, Claire speaking. How can I help you today?"
+        },
+        {
+          "speaker": "Caller",
+          "voice": "gb-male",
+          "text": "Hi Claire, I'd like to sign up for your hands-on bicycle repair workshop next month. Could I register over the phone?"
+        },
+        {
+          "speaker": "Coordinator",
+          "voice": "gb-female",
+          "text": "Of course! Let me pull up the booking sheet. Could I take your full name and home street address first?"
+        },
+        {
+          "speaker": "Caller",
+          "voice": "gb-male",
+          "text": "Sure, it's Owen Gallagher — spelled G-A-L-L-A-G-H-E-R. I live at 27 Hawthorn Avenue."
+        },
+        {
+          "speaker": "Coordinator",
+          "voice": "gb-female",
+          "text": "Thank you, Owen. We run two weekend courses: Basic Puncture Care and Full Drivetrain Tuning. Which level are you aiming for?"
+        },
+        {
+          "speaker": "Caller",
+          "voice": "gb-male",
+          "text": "I can already patch a flat tyre, so Basic Puncture Care would be too simple. Put me down for Full Drivetrain Tuning, please."
+        },
+        {
+          "speaker": "Coordinator",
+          "voice": "gb-female",
+          "text": "Brilliant choice. Our Saturday 12 October group is already full, so the next available session is Sunday 19 October, starting at 9:30 a.m."
+        },
+        {
+          "speaker": "Caller",
+          "voice": "gb-male",
+          "text": "Sunday 19 October works well for me. How much is the registration fee, and do I need to bring my own tools?"
+        },
+        {
+          "speaker": "Coordinator",
+          "voice": "gb-female",
+          "text": "Standard tuition is 48 pounds, though local residents pay the subsidised rate of 35 pounds. We supply every wrench and bike stand, plus a printed maintenance manual."
+        },
+        {
+          "speaker": "Caller",
+          "voice": "gb-male",
+          "text": "That's great value. I'll bring my commuter bike—it has a squeaky chain. Where exactly is the workshop entrance?"
+        },
+        {
+          "speaker": "Coordinator",
+          "voice": "gb-female",
+          "text": "Use the courtyard gate behind the riverside bakery, not the main shopfront. Just remember to wear closed-toe boots and bring a pair of washable gloves."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p1-g1",
+          "rangeLabel": "Questions 1–10",
+          "instruction": "Complete the registration form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 1,
+              "type": "fill",
+              "prompt": "Participant's surname: Owen ___",
+              "answer": "Gallagher",
+              "acceptedAnswers": ["Gallagher", "gallagher"],
+              "explanation": "Owen spells his surname: G-A-L-L-A-G-H-E-R. (ওয়েন তার পদবি বানান করে বলেন: Gallagher।)"
+            },
+            {
+              "number": 2,
+              "type": "fill",
+              "prompt": "Street address: 27 ___ Avenue",
+              "answer": "Hawthorn",
+              "acceptedAnswers": ["Hawthorn", "hawthorn"],
+              "explanation": "Owen says he lives at '27 Hawthorn Avenue'. (তার ঠিকানা 27 Hawthorn Avenue।)"
+            },
+            {
+              "number": 3,
+              "type": "fill",
+              "prompt": "Selected course: Full ___ Tuning",
+              "answer": "Drivetrain",
+              "acceptedAnswers": ["Drivetrain", "drivetrain"],
+              "explanation": "He rejects Basic Puncture Care and selects 'Full Drivetrain Tuning'. (তিনি Full Drivetrain Tuning কোর্সটি বেছে নেন।)"
+            },
+            {
+              "number": 4,
+              "type": "fill",
+              "prompt": "Workshop date: Sunday ___ October",
+              "answer": "19",
+              "acceptedAnswers": ["19", "19th", "nineteenth"],
+              "explanation": "Saturday 12 October is full, so the available date is Sunday 19 October. (১২ অক্টোবর পূর্ণ থাকায় ১৯ অক্টোবর নির্ধারিত হয়।)"
+            },
+            {
+              "number": 5,
+              "type": "fill",
+              "prompt": "Start time: ___ a.m.",
+              "answer": "9:30",
+              "acceptedAnswers": ["9:30", "9.30", "nine thirty"],
+              "explanation": "Claire confirms the session starts at 9:30 a.m. (সেশনটি সকাল ৯:৩০ মিনিটে শুরু হবে।)"
+            },
+            {
+              "number": 6,
+              "type": "fill",
+              "prompt": "Subsidised fee for local residents: £___",
+              "answer": "35",
+              "acceptedAnswers": ["35", "£35"],
+              "explanation": "Standard tuition is £48, while local residents pay the subsidised rate of £35. (স্থানীয় বাসিন্দাদের জন্য ভর্তুকিযুক্ত ফি ৩৫ পাউন্ড।)"
+            },
+            {
+              "number": 7,
+              "type": "fill",
+              "prompt": "Workshop provides wrenches, bike stands, and a printed maintenance ___",
+              "answer": "manual",
+              "acceptedAnswers": ["manual"],
+              "explanation": "Claire mentions they supply every wrench and bike stand, 'plus a printed maintenance manual.' (টুলসের পাশাপাশি একটি প্রিন্টেড ম্যানুয়াল দেওয়া হবে।)"
+            },
+            {
+              "number": 8,
+              "type": "fill",
+              "prompt": "Specific issue on Owen's commuter bike: a squeaky ___",
+              "answer": "chain",
+              "acceptedAnswers": ["chain"],
+              "explanation": "Owen says his commuter bike 'has a squeaky chain'. (তার সাইকেলের চেইনে ক্যাঁচক্যাঁচ শব্দ হয়।)"
+            },
+            {
+              "number": 9,
+              "type": "fill",
+              "prompt": "Entrance location: courtyard gate behind the riverside ___",
+              "answer": "bakery",
+              "acceptedAnswers": ["bakery"],
+              "explanation": "Claire directs him to 'the courtyard gate behind the riverside bakery'. (নদীর ধারের বেকারির পেছনের গেট দিয়ে ঢুকতে হবে।)"
+            },
+            {
+              "number": 10,
+              "type": "fill",
+              "prompt": "Participants should wear closed-toe boots and bring washable ___",
+              "answer": "gloves",
+              "acceptedAnswers": ["gloves"],
+              "explanation": "Claire reminds him to wear closed-toe boots and 'bring a pair of washable gloves.' (ধোয়া যায় এমন গ্লাভস আনতে বলা হয়েছে।)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "title": "Regional Contemporary Art Gallery Audio Tour",
+      "context": "You will hear an Australian curator introducing visitors to the newly renovated Regional Contemporary Art Gallery.",
+      "audioFile": "audio/ielts/test_21/part_2.mp3",
+      "transcript": [
+        {
+          "speaker": "Curator",
+          "voice": "au-female",
+          "text": "Welcome to the Harbourview Regional Contemporary Art Gallery! I'm Tessa, your audio guide for today's visit."
+        },
+        {
+          "speaker": "Curator",
+          "voice": "au-female",
+          "text": "Many visitors assume this red-brick building was once a wool warehouse or a railway depot, when in fact it operated as a coastal power station from 1924 until 1986."
+        },
+        {
+          "speaker": "Curator",
+          "voice": "au-female",
+          "text": "Before you explore, please note one temporary schedule change: our rooftop sculpture terrace is closed this morning, not because of wet weather or private filming, but while technicians upgrade the wind-barrier glass."
+        },
+        {
+          "speaker": "Curator",
+          "voice": "au-female",
+          "text": "Photography for personal use is welcome in all permanent rooms, provided you switch off your camera flash, as bright bursts gradually fade natural textile pigments."
+        },
+        {
+          "speaker": "Curator",
+          "voice": "au-female",
+          "text": "If you're carrying a bulky backpack or wet umbrella, please leave it at the basement lockers rather than the gift shop counter; tokens are free at the information desk."
+        },
+        {
+          "speaker": "Curator",
+          "voice": "au-female",
+          "text": "Let's preview our five main exhibition wings. First, the Turbine Atrium displays a suspended kinetic mobile forged from salvaged harbour buoys that drifts gently with indoor air currents."
+        },
+        {
+          "speaker": "Curator",
+          "voice": "au-female",
+          "text": "Next door, the Pacific Textile Room showcases hand-woven barkcloth tapestries dyed with native eucalyptus leaves and mineral ochres."
+        },
+        {
+          "speaker": "Curator",
+          "voice": "au-female",
+          "text": "Upstairs, the Sound Vault invites you to step inside a darkened acoustic chamber playing underwater hydrophone recordings of migrating humpback whales."
+        },
+        {
+          "speaker": "Curator",
+          "voice": "au-female",
+          "text": "Across the landing, the Ceramic Pavilion houses minimalist stoneware vessels fired with volcanic ash from New Zealand."
+        },
+        {
+          "speaker": "Curator",
+          "voice": "au-female",
+          "text": "Finally, the Digital Print Studio lets visitors watch live risograph demonstrations and inspect interactive architectural projections. Enjoy your tour!"
+        }
+      ],
+      "groups": [
+        {
+          "id": "p2-g1",
+          "rangeLabel": "Questions 11–15",
+          "instruction": "Choose the correct letter, A, B or C.",
+          "type": "mcq",
+          "questions": [
+            {
+              "number": 11,
+              "type": "mcq",
+              "prompt": "What was the gallery building originally used for?",
+              "options": [
+                "A. A wool warehouse",
+                "B. A coastal power station",
+                "C. A railway depot"
+              ],
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "Tessa corrects the common assumption about a wool warehouse or railway depot, stating it operated as a coastal power station from 1924 to 1986. (ভবনটি আগে একটি উপকূলীয় বিদ্যুৎকেন্দ্র ছিল।)"
+            },
+            {
+              "number": 12,
+              "type": "mcq",
+              "prompt": "Why is the rooftop sculpture terrace closed this morning?",
+              "options": [
+                "A. Technicians are upgrading the wind-barrier glass.",
+                "B. Heavy rain has made the tiles slippery.",
+                "C. A film crew has booked the space privately."
+              ],
+              "answer": "A",
+              "acceptedAnswers": ["A"],
+              "explanation": "Tessa explicitly rules out wet weather and private filming, explaining technicians are upgrading the wind-barrier glass. (উইন্ড-ব্যারিয়ার গ্লাস আপগ্রেড করার কারণে ছাদটি বন্ধ আছে।)"
+            },
+            {
+              "number": 13,
+              "type": "mcq",
+              "prompt": "Why must visitors disable camera flash inside the permanent galleries?",
+              "options": [
+                "A. Flash triggers the overhead fire alarms.",
+                "B. Bright flashes gradually fade natural textile dyes.",
+                "C. Artists have banned all photography on site."
+              ],
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "Personal photography is welcome without flash 'as bright bursts gradually fade natural textile pigments.' (ফ্ল্যাশের তীব্র আলো টেক্সটাইলের প্রাকৃতিক রঙ ফিকে করে দেয়।)"
+            },
+            {
+              "number": 14,
+              "type": "mcq",
+              "prompt": "Where should visitors store large backpacks and wet umbrellas?",
+              "options": [
+                "A. At the gift shop counter",
+                "B. Inside the Turbine Atrium",
+                "C. In the basement lockers"
+              ],
+              "answer": "C",
+              "acceptedAnswers": ["C"],
+              "explanation": "Visitors are asked to leave bulky bags and wet umbrellas 'at the basement lockers rather than the gift shop counter'. (বেসমেন্ট লকারে বড় ব্যাগ ও ছাতা রাখতে হবে।)"
+            },
+            {
+              "number": 15,
+              "type": "mcq",
+              "prompt": "How can visitors obtain a locker token?",
+              "options": [
+                "A. Free of charge at the information desk",
+                "B. By paying a refundable coin deposit",
+                "C. By showing a gallery membership card"
+              ],
+              "answer": "A",
+              "acceptedAnswers": ["A"],
+              "explanation": "Tessa says 'tokens are free at the information desk.' (তথ্য ডেস্কে লকারের টোকেন বিনামূল্যে পাওয়া যায়।)"
+            }
+          ]
+        },
+        {
+          "id": "p2-g2",
+          "rangeLabel": "Questions 16–20",
+          "instruction": "What main feature is displayed in each gallery wing? Choose FIVE answers from the box and write the correct letter, A–G, next to Questions 16–20.",
+          "type": "match",
+          "sharedOptions": [
+            "A. Stoneware vessels glazed with volcanic ash",
+            "B. Underwater hydrophone recordings of whales",
+            "C. Restored nineteenth-century oil portraits",
+            "D. A hanging sculpture crafted from reclaimed harbour buoys",
+            "E. Live risograph printing and architectural projections",
+            "F. Hand-woven barkcloth tapestries using plant dyes",
+            "G. Marble busts imported from Mediterranean digs"
+          ],
+          "questions": [
+            {
+              "number": 16,
+              "type": "match",
+              "prompt": "Turbine Atrium",
+              "answer": "D",
+              "acceptedAnswers": ["D"],
+              "explanation": "The Turbine Atrium displays 'a suspended kinetic mobile forged from salvaged harbour buoys'. (Turbine Atrium-এ উদ্ধারকৃত হারবার বয়া দিয়ে তৈরি ঝুলন্ত ভাস্কর্য আছে।)"
+            },
+            {
+              "number": 17,
+              "type": "match",
+              "prompt": "Pacific Textile Room",
+              "answer": "F",
+              "acceptedAnswers": ["F"],
+              "explanation": "The Pacific Textile Room showcases 'hand-woven barkcloth tapestries dyed with native eucalyptus leaves and mineral ochres.' (এখানে ইউক্যালিপটাস পাতায় রঙ করা হাতে বোনা ট্যাপেস্ট্রি রয়েছে।)"
+            },
+            {
+              "number": 18,
+              "type": "match",
+              "prompt": "Sound Vault",
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "The Sound Vault plays 'underwater hydrophone recordings of migrating humpback whales.' (Sound Vault-এ তিমির জলতলের শব্দ রেকর্ডিং শোনা যায়।)"
+            },
+            {
+              "number": 19,
+              "type": "match",
+              "prompt": "Ceramic Pavilion",
+              "answer": "A",
+              "acceptedAnswers": ["A"],
+              "explanation": "The Ceramic Pavilion houses 'minimalist stoneware vessels fired with volcanic ash from New Zealand.' (এখানে আগ্নেয়গিরির ছাইয়ে পোড়ানো সিরামিক পাত্র আছে।)"
+            },
+            {
+              "number": 20,
+              "type": "match",
+              "prompt": "Digital Print Studio",
+              "answer": "E",
+              "acceptedAnswers": ["E"],
+              "explanation": "The Digital Print Studio features 'live risograph demonstrations and interactive architectural projections.' (এখানে লাইভ রিসোগ্রাফ প্রিন্টিং ও প্রজেকশন দেখানো হয়।)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "title": "Urban Constructed Wetland Stormwater Filtration Study",
+      "context": "You will hear two environmental engineering students, Hannah and Liam, discussing their urban constructed wetland research project with their tutor, Dr. Evans.",
+      "audioFile": "audio/ielts/test_21/part_3.mp3",
+      "transcript": [
+        {
+          "speaker": "Dr. Evans",
+          "voice": "gb-male",
+          "text": "Morning, Hannah and Liam. Let's review your draft report on the Willowbrook constructed wetland and its stormwater filtration performance."
+        },
+        {
+          "speaker": "Hannah",
+          "voice": "gb-female",
+          "text": "Thanks, Dr. Evans. Originally we wanted to measure heavy metals from highway runoff, but after checking lab turnaround times, we switched our main focus to nitrogen and phosphorus removal."
+        },
+        {
+          "speaker": "Liam",
+          "voice": "au-male",
+          "text": "Yeah, and our biggest surprise was winter performance. We assumed cold dormancy would stop filtration completely, yet microbial biofilms on submerged gravel kept removing forty percent of nitrates even in January."
+        },
+        {
+          "speaker": "Dr. Evans",
+          "voice": "gb-male",
+          "text": "That's a strong finding. Did you encounter any methodological glitches during field sampling?"
+        },
+        {
+          "speaker": "Hannah",
+          "voice": "gb-female",
+          "text": "One tricky issue: our automated inlet sampler clogged with fallen willow leaves after the November storm, so we had to discard two days of readings and add a mesh screen."
+        },
+        {
+          "speaker": "Liam",
+          "voice": "au-male",
+          "text": "We also noticed residents loved the new boardwalk, though several dog walkers complained about muddy overflow near the car park."
+        },
+        {
+          "speaker": "Dr. Evans",
+          "voice": "gb-male",
+          "text": "Good observation. Before submitting next Friday, trim the literature review slightly—it repeats too much textbook hydrology—and expand your cost-benefit comparison against concrete retention tanks."
+        },
+        {
+          "speaker": "Hannah",
+          "voice": "gb-female",
+          "text": "Got it. Now let's confirm which wetland zone handles each filtration stage in our diagram. The Forebay Basin slows incoming storm surges so coarse sand drops out first."
+        },
+        {
+          "speaker": "Liam",
+          "voice": "au-male",
+          "text": "Right, then the Reed Bed Terrace uses dense cattail roots to absorb dissolved nutrients, while the Biochar Trench captures trace motor oils and hydrocarbons."
+        },
+        {
+          "speaker": "Dr. Evans",
+          "voice": "gb-male",
+          "text": "And don't forget the Shallow Polishing Pond—sunlight there neutralises harmful bacteria—before the Overflow Weir regulates discharge speed into the main river."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p3-g1",
+          "rangeLabel": "Questions 21–25",
+          "instruction": "Choose the correct letter, A, B or C.",
+          "type": "mcq",
+          "questions": [
+            {
+              "number": 21,
+              "type": "mcq",
+              "prompt": "Why did the students change the main focus of their wetland study?",
+              "options": [
+                "A. The highway near Willowbrook was closed for repairs.",
+                "B. Laboratory testing for heavy metals took too long.",
+                "C. Local residents asked them to test drinking water instead."
+              ],
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "Hannah says they switched from heavy metals to nitrogen and phosphorus 'after checking lab turnaround times'. (ল্যাব টেস্টে বেশি সময় লাগায় তারা গবেষণার মূল বিষয় পরিবর্তন করেন।)"
+            },
+            {
+              "number": 22,
+              "type": "mcq",
+              "prompt": "What surprised Liam most about the wetland's winter data?",
+              "options": [
+                "A. Microbes on submerged gravel still removed significant nitrates in January.",
+                "B. Freezing ice cracked the concrete boardwalk pillars.",
+                "C. Cattails grew twice as fast in cold water."
+              ],
+              "answer": "A",
+              "acceptedAnswers": ["A"],
+              "explanation": "Liam expected winter dormancy to halt filtration, 'yet microbial biofilms on submerged gravel kept removing forty percent of nitrates even in January.' (শীতকালেও পাথরের জীবাণুস্তর ৪০% নাইট্রেট দূর করতে পেরেছিল।)"
+            },
+            {
+              "number": 23,
+              "type": "mcq",
+              "prompt": "Why did the students have to discard two days of November field data?",
+              "options": [
+                "A. The automated sampler battery ran flat overnight.",
+                "B. Fallen willow leaves blocked the inlet sampler after a storm.",
+                "C. Someone accidentally unplugged the river gauge."
+              ],
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "Hannah explains 'our automated inlet sampler clogged with fallen willow leaves after the November storm'. (ঝড়ে পড়া উইলো পাতায় স্যাম্পলার আটকে যাওয়ায় দুই দিনের তথ্য বাদ দিতে হয়।)"
+            },
+            {
+              "number": 24,
+              "type": "mcq",
+              "prompt": "What complaint did local residents raise about the wetland site?",
+              "options": [
+                "A. Increased mosquito noise near houses",
+                "B. Muddy water overflowing close to the car park",
+                "C. Lack of benches along the boardwalk"
+              ],
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "Liam mentions 'several dog walkers complained about muddy overflow near the car park.' (কার পার্কের কাছে কাদাযুক্ত পানি উপচে পড়া নিয়ে বাসিন্দারা অভিযোগ করেন।)"
+            },
+            {
+              "number": 25,
+              "type": "mcq",
+              "prompt": "What revision does Dr. Evans recommend before Friday's submission?",
+              "options": [
+                "A. Shorten the literature review and expand the cost-benefit comparison.",
+                "B. Replace the wetland diagram with satellite photographs.",
+                "C. Repeat the January sampling with a new group of students."
+              ],
+              "answer": "A",
+              "acceptedAnswers": ["A"],
+              "explanation": "Dr. Evans advises them to 'trim the literature review slightly... and expand your cost-benefit comparison against concrete retention tanks.' (লিটারেচার রিভিউ ছোট করে কস্ট-বেনিফিট তুলনা বাড়াতে বলা হয়েছে।)"
+            }
+          ]
+        },
+        {
+          "id": "p3-g2",
+          "rangeLabel": "Questions 26–30",
+          "instruction": "What primary function does each wetland zone perform? Choose FIVE answers from the box and write the correct letter, A–G, next to Questions 26–30.",
+          "type": "match",
+          "sharedOptions": [
+            "A. Absorbing dissolved nutrients through dense plant roots",
+            "B. Neutralising harmful bacteria using natural sunlight",
+            "C. Generating hydroelectric power for park lighting",
+            "D. Trapping trace motor oils and hydrocarbons",
+            "E. Slowing storm surges so coarse sand settles out",
+            "F. Controlling the rate of water released into the main river",
+            "G. Desalinating brackish tidal water"
+          ],
+          "questions": [
+            {
+              "number": 26,
+              "type": "match",
+              "prompt": "Forebay Basin",
+              "answer": "E",
+              "acceptedAnswers": ["E"],
+              "explanation": "Hannah states the Forebay Basin 'slows incoming storm surges so coarse sand drops out first.' (Forebay Basin জলের গতি কমিয়ে মোটা বালি থিতিয়ে দেয়।)"
+            },
+            {
+              "number": 27,
+              "type": "match",
+              "prompt": "Reed Bed Terrace",
+              "answer": "A",
+              "acceptedAnswers": ["A"],
+              "explanation": "Liam notes the Reed Bed Terrace 'uses dense cattail roots to absorb dissolved nutrients'. (ঘন শিকড়ের মাধ্যমে দ্রবীভূত পুষ্টি উপাদান শোষণ করে।)"
+            },
+            {
+              "number": 28,
+              "type": "match",
+              "prompt": "Biochar Trench",
+              "answer": "D",
+              "acceptedAnswers": ["D"],
+              "explanation": "Liam explains the Biochar Trench 'captures trace motor oils and hydrocarbons.' (এটি মোটর অয়েল ও হাইড্রোকার্বন আটকে দেয়।)"
+            },
+            {
+              "number": 29,
+              "type": "match",
+              "prompt": "Shallow Polishing Pond",
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "Dr. Evans notes that in the Shallow Polishing Pond, 'sunlight there neutralises harmful bacteria'. (সূর্যের আলোয় ক্ষতিকর ব্যাকটেরিয়া নিষ্ক্রিয় হয়।)"
+            },
+            {
+              "number": 30,
+              "type": "match",
+              "prompt": "Overflow Weir",
+              "answer": "F",
+              "acceptedAnswers": ["F"],
+              "explanation": "Dr. Evans explains the Overflow Weir 'regulates discharge speed into the main river.' (মূল নদীতে পানি ছাড়ার গতি নিয়ন্ত্রণ করে।)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 4,
+      "title": "Lecture: The History of Optical Glass Lenses and Early Telescopes",
+      "context": "You will hear part of a university history of science lecture on the development of optical glass lenses and early telescopes.",
+      "audioFile": "audio/ielts/test_21/part_4.mp3",
+      "transcript": [
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "Good afternoon. Today we trace how glassworking crafts transformed astronomy through precision optical lenses and early telescopes."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "Before clear optics existed, ancient artisans polished smooth discs of rock crystal—called reading stones—to magnify tiny inscriptions on clay tablets and parchment."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "The first true wearable spectacles emerged in northern Italy around 1286, when Venetian glassblowers on the island of Murano perfected transparent soda glass free from greenish iron tints."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "Early spectacles used convex lenses to assist older scholars with close reading; concave lenses capable of correcting nearsightedness appeared roughly a century later."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "A dramatic leap arrived in 1608 in the Dutch Republic, where spectacle-maker Hans Lippershey filed a patent for an instrument pairing two lenses inside a hollow brass tube."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "News of this Dutch spyglass reached Galileo Galilei in Padua the following year. Grinding superior lenses himself, Galileo boosted magnification twentyfold and observed jagged craters on the Moon and four orbiting moons around Jupiter."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "Yet seventeenth-century refracting telescopes suffered from chromatic aberration—rainbow halos caused because simple glass bends different colours of light at slightly different angles."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "To bypass this flaw, Isaac Newton built the first practical reflecting telescope in 1668, replacing the front glass lens with a curved metal mirror."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "Later, in the eighteenth century, English optician John Dollond solved colour distortion in refractors by cementing two different glass types—crown and flint—into a single compound doublet."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "From medieval workshops to modern orbital observatories, every advance in glass purity has steadily widened our window onto the universe."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p4-g1",
+          "rangeLabel": "Questions 31–40",
+          "instruction": "Complete the lecture notes below. Write ONE WORD ONLY for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 31,
+              "type": "fill",
+              "prompt": "Before clear glass optics existed, ancient craftspeople polished pieces of rock ___ to enlarge small text.",
+              "answer": "crystal",
+              "acceptedAnswers": ["crystal"],
+              "explanation": "The professor states ancient artisans polished smooth discs of 'rock crystal' as reading stones. (সঠিক শব্দ: crystal।)"
+            },
+            {
+              "number": 32,
+              "type": "fill",
+              "prompt": "Around 1286, glassblowers on Murano produced clear soda glass without greenish ___ tints.",
+              "answer": "iron",
+              "acceptedAnswers": ["iron"],
+              "explanation": "The lecture notes they perfected transparent soda glass 'free from greenish iron tints'. (সঠিক শব্দ: iron।)"
+            },
+            {
+              "number": 33,
+              "type": "fill",
+              "prompt": "The earliest wearable spectacles relied on ___ lenses to help scholars read close up.",
+              "answer": "convex",
+              "acceptedAnswers": ["convex"],
+              "explanation": "The professor explains 'Early spectacles used convex lenses to assist older scholars with close reading'. (সঠিক শব্দ: convex।)"
+            },
+            {
+              "number": 34,
+              "type": "fill",
+              "prompt": "In 1608, Hans Lippershey sought a patent for a two-lens device mounted inside a hollow ___ tube.",
+              "answer": "brass",
+              "acceptedAnswers": ["brass"],
+              "explanation": "Lippershey paired two lenses 'inside a hollow brass tube'. (সঠিক শব্দ: brass।)"
+            },
+            {
+              "number": 35,
+              "type": "fill",
+              "prompt": "Galileo improved the instrument's magnification and spotted jagged ___ across the lunar surface.",
+              "answer": "craters",
+              "acceptedAnswers": ["craters"],
+              "explanation": "Galileo 'observed jagged craters on the Moon'. (সঠিক শব্দ: craters।)"
+            },
+            {
+              "number": 36,
+              "type": "fill",
+              "prompt": "Galileo also discovered four moons orbiting the planet ___.",
+              "answer": "Jupiter",
+              "acceptedAnswers": ["Jupiter", "jupiter"],
+              "explanation": "The lecture mentions Galileo saw 'four orbiting moons around Jupiter'. (সঠিক শব্দ: Jupiter।)"
+            },
+            {
+              "number": 37,
+              "type": "fill",
+              "prompt": "Early refracting telescopes produced rainbow ___ around bright objects due to chromatic aberration.",
+              "answer": "halos",
+              "acceptedAnswers": ["halos"],
+              "explanation": "Chromatic aberration caused 'rainbow halos' because simple glass bends colours at different angles. (সঠিক শব্দ: halos।)"
+            },
+            {
+              "number": 38,
+              "type": "fill",
+              "prompt": "In 1668, Isaac Newton avoided colour distortion by using a curved metal ___ instead of a front lens.",
+              "answer": "mirror",
+              "acceptedAnswers": ["mirror"],
+              "explanation": "Newton replaced the front glass lens 'with a curved metal mirror'. (সঠিক শব্দ: mirror।)"
+            },
+            {
+              "number": 39,
+              "type": "fill",
+              "prompt": "John Dollond eliminated colour distortion in refractors by combining crown glass with ___ glass.",
+              "answer": "flint",
+              "acceptedAnswers": ["flint"],
+              "explanation": "Dollond cemented two glass types—'crown and flint'—into a compound doublet. (সঠিক শব্দ: flint।)"
+            },
+            {
+              "number": 40,
+              "type": "fill",
+              "prompt": "Historical gains in glass ___ have continually expanded humanity's view of the cosmos.",
+              "answer": "purity",
+              "acceptedAnswers": ["purity"],
+              "explanation": "The professor concludes that 'every advance in glass purity has steadily widened our window onto the universe.' (সঠিক শব্দ: purity।)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

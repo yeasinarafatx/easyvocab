@@ -1,0 +1,505 @@
+{
+  "testId": "test-27",
+  "title": "Academic Mock Test 27",
+  "durationMinutes": 60,
+  "passages": [
+    {
+      "part": 1,
+      "title": "Cross-Laminated Timber Skyscrapers: Sustainable High-Rise Construction",
+      "subtitle": "You should spend about 20 minutes on Questions 1–13, which are based on Reading Passage 1 below.",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "For more than a century, the urban skyline has been defined by reinforced concrete and structural steel. While these materials enabled architects to build unprecedented vertical cities, their environmental footprint is immense: cement manufacturing and steel smelting together generate roughly fifteen percent of global carbon dioxide emissions. In response to tightening climate targets, structural engineers have turned to an unexpected ancient material reimagined through modern manufacturing—cross-laminated timber, widely known as CLT. Rather than relying on single sawn beams, CLT panels are assembled by stacking kiln-dried softwood planks in perpendicular layers and bonding them under high hydraulic pressure with structural adhesives."
+        },
+        {
+          "label": "B",
+          "text": "This alternating grain orientation transforms ordinary spruce or pine into an engineered composite with extraordinary dimensional stability. Whereas conventional lumber warps, shrinks, or splits unevenly as indoor humidity fluctuates, cross-lamination locks opposing fibres together so that each panel resists bending in two directions simultaneously. Pound for pound, structural CLT achieves a strength-to-weight ratio comparable to reinforced concrete while weighing roughly one-fifth as much. Because a timber superstructure imposes far lighter gravity loads on the ground beneath it, developers can pour significantly shallower foundations, cutting excavation costs and enabling vertical extensions atop older buildings that could never support additional concrete storeys."
+        },
+        {
+          "label": "C",
+          "text": "Beyond material performance, CLT reshapes the logistics of high-rise construction through digital prefabrication. Before a single crane arrives on site, architects translate building models into computer-controlled cutting instructions at the sawmill. Wall panels, floor slabs, and lift shafts are milled to millimetre precision with window apertures and service channels already carved out, then delivered on flat-bed lorries in exact assembly sequence. On site, a compact crew of carpenters bolts panels together using concealed steel brackets and long self-tapping screws. Compared with pouring wet concrete that requires weeks to cure, modular timber towers routinely finish twenty to thirty percent faster while generating minimal dust and neighbourhood noise."
+        },
+        {
+          "label": "D",
+          "text": "When people first hear of eighteen-storey wooden towers, their immediate concern is almost always fire safety. Yet large-format mass timber behaves very differently from kindling or light-frame domestic studs. When exposed to intense flames, the outer surface of a thick CLT slab ignites briefly and forms a dense black insulating layer of char at a predictable rate of about 0.6 millimetres per minute. This protective crust shields the unburned structural core underneath from heat and oxygen, preserving load-bearing capacity for up to two or three hours—often longer than unprotected steel beams, which soften and buckle rapidly once temperatures exceed 550 degrees Celsius."
+        },
+        {
+          "label": "E",
+          "text": "From a carbon-accounting perspective, mass timber offers a rare double benefit. Growing trees absorb atmospheric carbon dioxide through photosynthesis, storing roughly one metric tonne of carbon per cubic metre of finished wood for the entire service life of the building. Substituting CLT for concrete therefore acts as both a carbon sink and an emissions avoidance strategy. Nevertheless, forest ecologists caution that these climate gains depend strictly on certified sustainable forestry. If surging urban demand triggers clear-cutting of old-growth woodlands or replaces biodiverse forests with monoculture plantations, the ecological ledger could quickly turn negative."
+        },
+        {
+          "label": "F",
+          "text": "Practical hurdles still limit how high pure timber skyscrapers can climb. High-rise towers experience significant horizontal wind sway, and because wood is lighter than concrete, tall timber frames can oscillate uncomfortably during gales unless stiffened with a concrete core or hybrid steel bracing. Moisture management during rainy construction phases also demands rigorous temporary weatherproofing, since trapped water can foster fungal decay inside enclosed joints. Even so, landmark projects in Norway, Austria, and North America—including Milwaukee's twenty-five-storey Ascent tower—have already prompted municipal authorities across Europe and North America to revise building codes, signalling that engineered wood has moved permanently from experimental niche to mainstream urban architecture."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p1-g1",
+          "rangeLabel": "Questions 1–6",
+          "instruction": "Do the following statements agree with the information given in Reading Passage 1? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+          "type": "tfng",
+          "questions": [
+            {
+              "number": 1,
+              "type": "tfng",
+              "prompt": "Cement production and steel smelting together account for around fifteen percent of worldwide carbon dioxide emissions.",
+              "answer": "TRUE",
+              "explanation": "Paragraph A states that 'cement manufacturing and steel smelting together generate roughly fifteen percent of global carbon dioxide emissions.' (প্যারাগ্রাফ A অনুযায়ী সিমেন্ট ও স্টিল উৎপাদন মিলে বৈশ্বিক কার্বন ডাই-অক্সাইড নিঃসরণের প্রায় ১৫% সৃষ্টি করে।)"
+            },
+            {
+              "number": 2,
+              "type": "tfng",
+              "prompt": "Cross-laminated timber panels are heavier than reinforced concrete slabs of comparable structural strength.",
+              "answer": "FALSE",
+              "explanation": "Paragraph B states that CLT achieves a comparable strength-to-weight ratio 'while weighing roughly one-fifth as much' as reinforced concrete. (CLT রিইনফোর্সড কংক্রিটের তুলনায় ভারী নয়, বরং প্রায় পাঁচ ভাগের এক ভাগ ওজনের।)"
+            },
+            {
+              "number": 3,
+              "type": "tfng",
+              "prompt": "Digital prefabrication of CLT components requires larger on-site workforces than conventional concrete pouring.",
+              "answer": "FALSE",
+              "explanation": "Paragraph C notes that 'a compact crew of carpenters bolts panels together' and modular timber towers finish faster than pouring wet concrete. (বড় কর্মীবাহিনী নয়, বরং ছোট একটি কার্পেন্টার দল দ্রুত প্যানেলগুলো যুক্ত করতে পারে।)"
+            },
+            {
+              "number": 4,
+              "type": "tfng",
+              "prompt": "Thick CLT panels can retain structural strength in a fire longer than unprotected steel beams.",
+              "answer": "TRUE",
+              "explanation": "Paragraph D explains that the char layer preserves load-bearing capacity for two to three hours, 'often longer than unprotected steel beams, which soften and buckle rapidly once temperatures exceed 550 degrees Celsius.' (সুরক্ষাহীন স্টিলের বিমের তুলনায় পুরু CLT প্যানেল আগুনে বেশি সময় কাঠামোগত শক্তি ধরে রাখতে পারে।)"
+            },
+            {
+              "number": 5,
+              "type": "tfng",
+              "prompt": "Austria currently has more certified sustainable timber sawmills than Norway.",
+              "answer": "NOT GIVEN",
+              "explanation": "Paragraph F mentions landmark projects in Norway and Austria, and Paragraph E mentions certified sustainable forestry, but no comparison of sawmill numbers between the two countries is given. (অস্ট্রিয়া ও নরওয়ের স-মিলের সংখ্যার কোনো তুলনা প্যাসেজে নেই।)"
+            },
+            {
+              "number": 6,
+              "type": "tfng",
+              "prompt": "Pure timber skyscrapers over twenty storeys are completely unaffected by strong horizontal winds.",
+              "answer": "FALSE",
+              "explanation": "Paragraph F states that because wood is lighter than concrete, 'tall timber frames can oscillate uncomfortably during gales unless stiffened with a concrete core or hybrid steel bracing.' (ঝোড়ো বাতাসে উঁচু কাঠের ভবন দুলতে পারে, তাই কংক্রিট কোর বা স্টিল ব্রেসিং প্রয়োজন হয়।)"
+            }
+          ]
+        },
+        {
+          "id": "p1-g2",
+          "rangeLabel": "Questions 7–13",
+          "instruction": "Complete the notes below. Choose ONE WORD ONLY from the passage for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 7,
+              "type": "fill",
+              "prompt": "CLT panels are made by gluing kiln-dried softwood planks in perpendicular layers using structural ___.",
+              "answer": "adhesives",
+              "explanation": "Paragraph A: 'bonding them under high hydraulic pressure with structural adhesives.' (সঠিক শব্দ: adhesives।)"
+            },
+            {
+              "number": 8,
+              "type": "fill",
+              "prompt": "Because timber structures exert lighter downward loads, builders can construct shallower ___.",
+              "answer": "foundations",
+              "explanation": "Paragraph B: 'developers can pour significantly shallower foundations, cutting excavation costs'. (সঠিক শব্দ: foundations।)"
+            },
+            {
+              "number": 9,
+              "type": "fill",
+              "prompt": "At the sawmill, computer-controlled machines cut panels accurately with service channels and window ___ already prepared.",
+              "answer": "apertures",
+              "explanation": "Paragraph C: 'milled to millimetre precision with window apertures and service channels already carved out'. (সঠিক শব্দ: apertures।)"
+            },
+            {
+              "number": 10,
+              "type": "fill",
+              "prompt": "During a fire, the outside of a thick CLT slab creates an insulating layer of ___ that protects the inner wood.",
+              "answer": "char",
+              "explanation": "Paragraph D: 'forms a dense black insulating layer of char at a predictable rate'. (সঠিক শব্দ: char।)"
+            },
+            {
+              "number": 11,
+              "type": "fill",
+              "prompt": "Ecologists warn that replacing diverse woodlands with single-species ___ could undo timber's climate advantages.",
+              "answer": "plantations",
+              "explanation": "Paragraph E: 'replaces biodiverse forests with monoculture plantations, the ecological ledger could quickly turn negative.' (সঠিক শব্দ: plantations।)"
+            },
+            {
+              "number": 12,
+              "type": "fill",
+              "prompt": "If moisture becomes trapped inside enclosed joints during wet weather, it can encourage fungal ___.",
+              "answer": "decay",
+              "explanation": "Paragraph F: 'since trapped water can foster fungal decay inside enclosed joints.' (সঠিক শব্দ: decay।)"
+            },
+            {
+              "number": 13,
+              "type": "fill",
+              "prompt": "Successful timber high-rises have persuaded city authorities in Europe and North America to update their building ___.",
+              "answer": "codes",
+              "explanation": "Paragraph F: 'prompted municipal authorities across Europe and North America to revise building codes'. (সঠিক শব্দ: codes।)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "title": "Medieval Craft Guilds and the Origins of Quality Standards",
+      "subtitle": "You should spend about 20 minutes on Questions 14–26, which are based on Reading Passage 2 below.",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Between the eleventh and sixteenth centuries, as European towns expanded into bustling commercial hubs, artisans working in the same trade increasingly banded together into self-governing associations known as craft guilds. Bakers, weavers, blacksmiths, goldsmiths, and stonemasons each maintained their own chartered organisation within cities such as Florence, Bruges, Nuremberg, and London. Far from functioning merely as social fraternities, these guilds operated as civic regulators that negotiated legal privileges with municipal councils, enforced fair weights and measures, and mediated disputes between workshops. For ordinary medieval buyers navigating crowded marketplaces without consumer protection agencies, a guild's seal offered one of the earliest reliable guarantees of honest workmanship."
+        },
+        {
+          "label": "B",
+          "text": "To uphold technical competence across generations, guilds established a structured three-tier career ladder: apprentice, journeyman, and master. A boy typically entered a master's workshop around the age of twelve under a formal contract called an indenture, receiving board, lodging, and hands-on instruction in exchange for unpaid labour over five to seven years. Upon completing this training, the artisan became a salaried journeyman—named after the French word journée, meaning a day's paid work—who often travelled between towns to absorb regional techniques. Only after accumulating years of experience and submitting a demanding examination piece, known as a masterpiece, to a jury of senior guild officers could a journeyman earn the rank of master and open an independent shop."
+        },
+        {
+          "label": "C",
+          "text": "Quality control lay at the heart of guild governance. Elected inspectors, often titled wardens or searchers, conducted unannounced visits to workshops and market stalls to verify raw materials and finished goods. Cloth guilds measured bolt lengths and checked that dyers used durable natural pigments rather than fugitive substitutes that faded in the rain; goldsmiths assayed precious metals to confirm alloy purity before stamping them with official hallmarks. Night-time manufacturing was widely banned, not solely out of fire hazards, but because dim candlelight made it easier for unscrupulous artisans to conceal flawed stitching or impure solder. Violators faced steep fines, public confiscation of shoddy wares, or even expulsion from the trade."
+        },
+        {
+          "label": "D",
+          "text": "Beyond technical standards, guilds functioned as early mutual-aid networks for their members' households. Regular membership dues and entry fees filled a communal treasury that funded medical care for injured craftsmen, burial expenses, and stipends for widows and orphans. Many guilds also built almshouses, endowed local chapels, and staged elaborate civic pageants on feast days to project collective prestige. Because membership tied an artisan's economic livelihood to his social standing within the neighbourhood, peer reputation acted as a powerful informal deterrent against fraud long before modern contract law matured."
+        },
+        {
+          "label": "E",
+          "text": "Economic historians, however, remain sharply divided over the long-term legacy of medieval guilds. Critics—echoing eighteenth-century philosopher Adam Smith—argue that guilds behaved like restrictive cartels, fixing prices artificially high, limiting the number of master workshops, and obstructing labour-saving inventions such as mechanical ribbon looms to protect incumbents' incomes. Women, religious minorities, and rural newcomers were frequently excluded from full mastership. Yet revisionist scholars such as Stephan Epstein have countered that by enforcing apprenticeship contracts and certifying product quality across distant export markets, guilds actually lowered transaction costs and encouraged the gradual diffusion of complex technical skills across Europe."
+        },
+        {
+          "label": "F",
+          "text": "The guild system gradually dissolved between the seventeenth and nineteenth centuries as rural cottage industries bypassed urban monopolies, sovereign states centralised commercial regulation, and industrial factories replaced small handcraft workshops. Revolutionary France formally abolished craft guilds in 1791, and similar laws soon swept across Germany and Italy. Nevertheless, the institutional DNA of the medieval guild survives vividly in contemporary life. Professional licensing boards for architects and surgeons, protected geographical food labels such as Champagne or Parmigiano-Reggiano, and modern industrial standards organisations like ISO all descend from the medieval conviction that collective oversight is essential to sustain public trust in skilled work."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p2-g1",
+          "rangeLabel": "Questions 14–18",
+          "instruction": "Reading Passage 2 has six paragraphs, A–F. Which paragraph contains the following information? Choose the correct letter, A–F, for each question.",
+          "type": "match",
+          "sharedOptions": ["A", "B", "C", "D", "E", "F"],
+          "questions": [
+            {
+              "number": 14,
+              "type": "match",
+              "prompt": "An explanation of why working after dark was prohibited in many medieval workshops.",
+              "answer": "C",
+              "explanation": "Paragraph C explains that night-time manufacturing was banned not only due to fire hazards, 'but because dim candlelight made it easier for unscrupulous artisans to conceal flawed stitching or impure solder.' (প্যারাগ্রাফ C-তে রাতে কাজ নিষিদ্ধ করার কারণ ব্যাখ্যা করা হয়েছে।)"
+            },
+            {
+              "number": 15,
+              "type": "match",
+              "prompt": "Details of the welfare support guilds provided to craftsmen's families during hardship.",
+              "answer": "D",
+              "explanation": "Paragraph D describes how communal treasuries funded medical care, burial expenses, almshouses, and stipends for widows and orphans. (প্যারাগ্রাফ D-তে কারিগরদের পরিবারের জন্য কল্যাণমূলক সহায়তার বিবরণ রয়েছে।)"
+            },
+            {
+              "number": 16,
+              "type": "match",
+              "prompt": "A debate among historians over whether guilds hindered innovation or helped spread expertise.",
+              "answer": "E",
+              "explanation": "Paragraph E contrasts Adam Smith's cartel critique with revisionist scholar Stephan Epstein's argument that guilds lowered transaction costs and diffused technical skills. (প্যারাগ্রাফ E-তে গিল্ডের অর্থনৈতিক প্রভাব নিয়ে ইতিহাসবিদদের বিতর্ক রয়েছে।)"
+            },
+            {
+              "number": 17,
+              "type": "match",
+              "prompt": "Examples of modern regulatory institutions that trace their principles back to medieval guilds.",
+              "answer": "F",
+              "explanation": "Paragraph F cites professional licensing boards, protected geographical food labels, and ISO as modern descendants of guild oversight. (প্যারাগ্রাফ F-তে আধুনিক লাইসেন্সিং বোর্ড ও ISO-এর মতো প্রতিষ্ঠানের উদাহরণ দেওয়া হয়েছে।)"
+            },
+            {
+              "number": 18,
+              "type": "match",
+              "prompt": "The sequential stages a young worker had to complete before running an independent workshop.",
+              "answer": "B",
+              "explanation": "Paragraph B outlines the three-tier progression from apprentice under an indenture, to salaried journeyman, to master after submitting a masterpiece. (প্যারাগ্রাফ B-তে অ্যাপ্রেন্টিস থেকে মাস্টার হওয়ার তিনটি ধাপ বর্ণনা করা হয়েছে।)"
+            }
+          ]
+        },
+        {
+          "id": "p2-g2",
+          "rangeLabel": "Questions 19–22",
+          "instruction": "Choose the correct letter, A, B, C or D.",
+          "type": "mcq",
+          "questions": [
+            {
+              "number": 19,
+              "type": "mcq",
+              "prompt": "What did a journeyman have to accomplish in order to qualify as a guild master?",
+              "options": [
+                "A. Pay a lifetime tax directly to the municipal mayor.",
+                "B. Present a high-standard examination piece to senior guild judges.",
+                "C. Train at least three apprentices without charging fees.",
+                "D. Travel to both Florence and Nuremberg to study local dyes."
+              ],
+              "answer": "B. Present a high-standard examination piece to senior guild judges.",
+              "explanation": "Paragraph B states that a journeyman had to submit 'a demanding examination piece, known as a masterpiece, to a jury of senior guild officers' to become a master. (সিনিয়র গিল্ড কর্মকর্তাদের জুরির কাছে একটি 'মাস্টারপিস' জমা দিতে হতো।)"
+            },
+            {
+              "number": 20,
+              "type": "mcq",
+              "prompt": "How did guild inspectors verify that goldsmiths were not cheating customers?",
+              "options": [
+                "A. By requiring all jewellery to be sold inside town halls.",
+                "B. By testing the purity of precious metals before applying official stamps.",
+                "C. By banning the import of foreign silver coins.",
+                "D. By confiscating candles used in metalworking shops."
+              ],
+              "answer": "B. By testing the purity of precious metals before applying official stamps.",
+              "explanation": "Paragraph C notes that 'goldsmiths assayed precious metals to confirm alloy purity before stamping them with official hallmarks.' (ধাতুর বিশুদ্ধতা পরীক্ষা করে অফিসিয়াল হলমার্ক ছাপ দেওয়া হতো।)"
+            },
+            {
+              "number": 21,
+              "type": "mcq",
+              "prompt": "Why does Paragraph E mention mechanical ribbon looms?",
+              "options": [
+                "A. As an example of labour-saving technology that some guilds resisted.",
+                "B. As an invention funded by guild treasuries in Florence.",
+                "C. As the primary tool used by rural women to enter mastership.",
+                "D. As proof that Adam Smith admired medieval cloth weavers."
+              ],
+              "answer": "A. As an example of labour-saving technology that some guilds resisted.",
+              "explanation": "Paragraph E cites mechanical ribbon looms as an example of critics arguing that guilds obstructed 'labour-saving inventions... to protect incumbents' incomes.' (শ্রম-সাশ্রয়ী প্রযুক্তিতে গিল্ডের বাধার উদাহরণ হিসেবে এর উল্লেখ রয়েছে।)"
+            },
+            {
+              "number": 22,
+              "type": "mcq",
+              "prompt": "According to Stephan Epstein, how did medieval guilds benefit long-distance trade?",
+              "options": [
+                "A. By abolishing customs duties between rival European cities.",
+                "B. By replacing small workshops with steam-powered factories.",
+                "C. By certifying product quality and reducing transaction costs.",
+                "D. By allowing rural newcomers to bypass urban apprenticeships."
+              ],
+              "answer": "C. By certifying product quality and reducing transaction costs.",
+              "explanation": "Paragraph E explains that Epstein argued 'by enforcing apprenticeship contracts and certifying product quality across distant export markets, guilds actually lowered transaction costs'. (পণ্যের মান নিশ্চিত করে এবং লেনদেন খরচ কমিয়ে গিল্ড দূরপাল্লার বাণিজ্যে সহায়তা করত।)"
+            }
+          ]
+        },
+        {
+          "id": "p2-g3",
+          "rangeLabel": "Questions 23–26",
+          "instruction": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 23,
+              "type": "fill",
+              "prompt": "Young apprentices joined a master's workshop under a legally binding agreement known as an ___.",
+              "answer": "indenture",
+              "explanation": "Paragraph B: 'under a formal contract called an indenture'. (সঠিক শব্দ: indenture।)"
+            },
+            {
+              "number": 24,
+              "type": "fill",
+              "prompt": "Cloth inspectors checked that dyers used lasting natural ___ instead of cheap substitutes that washed away.",
+              "answer": "pigments",
+              "explanation": "Paragraph C: 'checked that dyers used durable natural pigments rather than fugitive substitutes'. (সঠিক শব্দ: pigments।)"
+            },
+            {
+              "number": 25,
+              "type": "fill",
+              "prompt": "Membership fees built up a shared ___ that paid for medical help, funerals, and aid for widows.",
+              "answer": "treasury",
+              "explanation": "Paragraph D: 'Regular membership dues and entry fees filled a communal treasury'. (সঠিক শব্দ: treasury।)"
+            },
+            {
+              "number": 26,
+              "type": "fill",
+              "prompt": "In 1791, revolutionary ___ legally dismantled the craft guild system.",
+              "answer": "France",
+              "explanation": "Paragraph F: 'Revolutionary France formally abolished craft guilds in 1791'. (সঠিক শব্দ: France।)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "title": "The Psychology of Grit and Long-Term Achievement",
+      "subtitle": "You should spend about 20 minutes on Questions 27–40, which are based on Reading Passage 3 below.",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Why do some individuals with extraordinary raw aptitude abandon ambitious pursuits at the first setback, while others with more modest initial scores steadily climb to the top of demanding fields? In the mid-2000s, American psychologist Angela Duckworth and her colleagues proposed a deceptively simple answer: grit, defined as sustained passion and perseverance toward long-term goals. Drawing on longitudinal studies of cadets entering the United States Military Academy at West Point, finalists at the National Spelling Bee, and novice teachers in under-resourced schools, Duckworth's team reported that high scores on a brief self-report Grit Scale predicted retention and completion more accurately than standardised intelligence scores or physical fitness rankings."
+        },
+        {
+          "label": "B",
+          "text": "Crucially, Duckworth emphasised that grit consists of two distinct pillars rather than mere stubbornness. The first, perseverance of effort, reflects the capacity to keep working diligently despite fatigue, boredom, or repeated failure. The second, consistency of interest, captures the ability to stay committed to a single overarching compass over years rather than hopping enthusiastically from one short-lived hobby to another. Together, these qualities align closely with Anders Ericsson's concept of deliberate practice: structured, feedback-driven rehearsal aimed specifically at correcting personal weaknesses rather than mindlessly repeating comfortable routines. In Duckworth's well-known formulation, talent counts once when building skill, but effort counts twice—first converting talent into skill, and then converting skill into tangible achievement."
+        },
+        {
+          "label": "C",
+          "text": "Yet as grit captured headlines and inspired school curricula across dozens of countries, psychometric researchers began scrutinising the construct more sceptically. In a landmark 2017 meta-analysis pooling data from over sixty-six thousand participants, Marcus Credé and his colleagues found that grit overlapped heavily with conscientiousness—one of the established Big Five personality traits—sharing nearly eighty percent of its variance in some samples. Moreover, Credé's analysis revealed that the two sub-components did not predict performance equally: perseverance of effort showed a meaningful link to academic grades and workplace retention, whereas consistency of interest added almost no independent predictive power once conscientiousness was accounted for."
+        },
+        {
+          "label": "D",
+          "text": "Sociologists and educational critics have voiced a broader concern about how grit rhetoric is deployed in public policy. When schools celebrate individual tenacity as the decisive ingredient of upward mobility, critics warn, they risk subtly blaming disadvantaged students for structural barriers beyond their control—such as underfunded classrooms, housing instability, or chronic food insecurity. Empirical neuroscience supports this caution: severe early-life stress taxes the prefrontal cortex, making long-range planning and impulse control far harder to sustain without supportive environments. Treating grit as an isolated inner virtue that children can simply summon through motivational posters overlooks the institutional scaffolding that allows persistence to flourish."
+        },
+        {
+          "label": "E",
+          "text": "Psychologists have also begun examining the neglected flip side of perseverance: knowing when to quit. In dynamic careers and scientific research, clinging rigidly to a failing business model, an unpromising hypothesis, or an unhealthy goal—a trap behavioural economists call the sunk-cost fallacy—can waste years of finite energy. Studies of elite athletes and Olympic medallists frequently show that top performers did not specialise narrowly in childhood; instead, they sampled multiple sports during adolescence before concentrating intensely once they discovered a strong personal match. Adaptive persistence therefore requires strategic discernment, balancing steadfast commitment against the willingness to pivot when evidence reveals a dead end."
+        },
+        {
+          "label": "F",
+          "text": "Rather than discarding grit altogether, contemporary researchers increasingly frame it as a malleable set of habits shaped jointly by individual agency and social context. Longitudinal interventions indicate that adolescents develop deeper endurance when mentors connect daily practice to a broader sense of purpose, treat mistakes as diagnostic data rather than permanent verdicts on ability, and model realistic goal adjustment. Viewed through this balanced lens, grit is neither a magical substitute for equitable opportunity nor a redundant relabelling of willpower. It is one valuable thread within a much richer tapestry of human achievement, strongest when paired with curiosity, wise timing, and communities that reward sustained effort."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p3-g1",
+          "rangeLabel": "Questions 27–31",
+          "instruction": "Do the following statements agree with the views of the writer in Reading Passage 3? Choose YES if the statement agrees with the claims of the writer, NO if the statement contradicts the claims of the writer, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+          "type": "ynng",
+          "questions": [
+            {
+              "number": 27,
+              "type": "ynng",
+              "prompt": "In Duckworth's early studies, Grit Scale scores predicted whether West Point cadets would stay in the programme better than intelligence tests did.",
+              "answer": "YES",
+              "explanation": "Paragraph A reports that Grit Scale scores 'predicted retention and completion more accurately than standardised intelligence scores or physical fitness rankings.' (ডাকওয়ার্থের গবেষণায় গ্রিট স্কেল বুদ্ধিমত্তা পরীক্ষার চেয়েও ভালোভাবে ক্যাডেটদের টিকে থাকা অনুমান করতে পেরেছিল।)"
+            },
+            {
+              "number": 28,
+              "type": "ynng",
+              "prompt": "Deliberate practice primarily involves repeating familiar skills until they feel effortless.",
+              "answer": "NO",
+              "explanation": "Paragraph B defines deliberate practice as 'structured, feedback-driven rehearsal aimed specifically at correcting personal weaknesses rather than mindlessly repeating comfortable routines.' (ডেলিবারেট প্র্যাকটিস মানে সহজ কাজ বারবার করা নয়, বরং দুর্বলতা সংশোধনের লক্ষ্যে অনুশীলন।)"
+            },
+            {
+              "number": 29,
+              "type": "ynng",
+              "prompt": "Marcus Credé's meta-analysis concluded that consistency of interest was a stronger predictor of grades than perseverance of effort.",
+              "answer": "NO",
+              "explanation": "Paragraph C states the opposite: 'perseverance of effort showed a meaningful link to academic grades... whereas consistency of interest added almost no independent predictive power.' (ক্রেডের বিশ্লেষণে দেখা গেছে, কনসিস্টেন্সি অব ইন্টারেস্ট নয়, বরং পারসিভিয়ারেন্স অব এফোর্ট গ্রেডের সাথে বেশি সম্পর্কিত।)"
+            },
+            {
+              "number": 30,
+              "type": "ynng",
+              "prompt": "Most American secondary schools have now removed grit-based lessons from their official curricula.",
+              "answer": "NOT GIVEN",
+              "explanation": "Paragraphs C and D mention that grit inspired school curricula and drew criticism, but the passage never states whether most American secondary schools have removed it. (অধিকাংশ আমেরিকান স্কুল এটি বাদ দিয়েছে কিনা তা প্যাসেজে বলা হয়নি।)"
+            },
+            {
+              "number": 31,
+              "type": "ynng",
+              "prompt": "The writer believes grit works best when combined with supportive environments and the judgment to change direction when necessary.",
+              "answer": "YES",
+              "explanation": "Paragraphs E and F argue for 'adaptive persistence' balanced with willingness to pivot, and conclude that grit is 'strongest when paired with curiosity, wise timing, and communities that reward sustained effort.' (লেখকের মতে, সহায়ক পরিবেশ ও সঠিক সময়ে দিক পরিবর্তনের বিচারবুদ্ধির সাথে যুক্ত হলে গ্রিট সবচেয়ে কার্যকর হয়।)"
+            }
+          ]
+        },
+        {
+          "id": "p3-g2",
+          "rangeLabel": "Questions 32–36",
+          "instruction": "Choose the correct letter, A, B, C or D.",
+          "type": "mcq",
+          "questions": [
+            {
+              "number": 32,
+              "type": "mcq",
+              "prompt": "What was the main statistical criticism raised by Marcus Credé's 2017 meta-analysis?",
+              "options": [
+                "A. Duckworth's samples included too few military cadets.",
+                "B. Grit overlapped substantially with the existing personality trait of conscientiousness.",
+                "C. Self-report questionnaires cannot be used with adolescent students.",
+                "D. High grit scores were negatively correlated with workplace retention."
+              ],
+              "answer": "B. Grit overlapped substantially with the existing personality trait of conscientiousness.",
+              "explanation": "Paragraph C states that Credé found 'grit overlapped heavily with conscientiousness—one of the established Big Five personality traits—sharing nearly eighty percent of its variance in some samples.' (গ্রিট মূলত বিগ ফাইভ ব্যক্তিত্বের গুণ কনসায়েনশাসনেস-এর সাথে ব্যাপকভাবে মিলে যায়।)"
+            },
+            {
+              "number": 33,
+              "type": "mcq",
+              "prompt": "Why do sociologists caution against overemphasising grit in education policy?",
+              "options": [
+                "A. It discourages students from competing in national spelling contests.",
+                "B. It can unfairly shift responsibility for systemic inequalities onto individual students.",
+                "C. It lowers standardised intelligence scores among novice teachers.",
+                "D. It prevents schools from purchasing motivational classroom materials."
+              ],
+              "answer": "B. It can unfairly shift responsibility for systemic inequalities onto individual students.",
+              "explanation": "Paragraph D explains that critics warn celebrating individual tenacity risks 'subtly blaming disadvantaged students for structural barriers beyond their control'. (ব্যক্তিগত অধ্যবসায়ের ওপর অতিরিক্ত জোর দিলে কাঠামোগত বৈষম্যের দায় শিক্ষার্থীদের ওপর চাপিয়ে দেওয়ার ঝুঁকি তৈরি হয়।)"
+            },
+            {
+              "number": 34,
+              "type": "mcq",
+              "prompt": "What does neuroscience reveal about the effect of severe early-life stress on persistence?",
+              "options": [
+                "A. It permanently eliminates the capacity to learn new skills.",
+                "B. It strengthens impulse control during adolescence.",
+                "C. It burdens the prefrontal cortex, making long-term planning harder without support.",
+                "D. It increases a child's consistency of interest in school subjects."
+              ],
+              "answer": "C. It burdens the prefrontal cortex, making long-term planning harder without support.",
+              "explanation": "Paragraph D notes that 'severe early-life stress taxes the prefrontal cortex, making long-range planning and impulse control far harder to sustain without supportive environments.' (শৈশবের তীব্র মানসিক চাপ প্রিফ্রন্টাল কর্টেক্সের ওপর চাপ ফেলে, ফলে সহায়তা ছাড়া দীর্ঘমেয়াদি পরিকল্পনা কঠিন হয়।)"
+            },
+            {
+              "number": 35,
+              "type": "mcq",
+              "prompt": "Why does the writer cite research on Olympic medallists in Paragraph E?",
+              "options": [
+                "A. To demonstrate that early childhood specialisation is essential for elite success.",
+                "B. To show that exploring several activities before committing can lead to top performance.",
+                "C. To prove that physical fitness rankings are more reliable than grit.",
+                "D. To illustrate the financial cost of switching sports during adolescence."
+              ],
+              "answer": "B. To show that exploring several activities before committing can lead to top performance.",
+              "explanation": "Paragraph E notes that top athletes 'did not specialise narrowly in childhood; instead, they sampled multiple sports during adolescence before concentrating intensely once they discovered a strong personal match.' (শৈশবে একটিমাত্র বিষয়ে সীমাবদ্ধ না থেকে একাধিক খেলায় অভিজ্ঞতা নেওয়ার পর মনোনিবেশ করা শীর্ষ সাফল্যে সাহায্য করে।)"
+            },
+            {
+              "number": 36,
+              "type": "mcq",
+              "prompt": "According to Paragraph F, how can mentors effectively foster deeper endurance in adolescents?",
+              "options": [
+                "A. By linking everyday practice to a wider purpose and treating errors as useful feedback.",
+                "B. By forbidding students from modifying their original career goals.",
+                "C. By replacing academic grading with personality questionnaires.",
+                "D. By isolating highly talented learners from peer groups."
+              ],
+              "answer": "A. By linking everyday practice to a wider purpose and treating errors as useful feedback.",
+              "explanation": "Paragraph F states that adolescents develop deeper endurance when mentors 'connect daily practice to a broader sense of purpose, treat mistakes as diagnostic data... and model realistic goal adjustment.' (দৈনন্দিন অনুশীলনকে বৃহত্তর উদ্দেশ্যের সাথে যুক্ত করা এবং ভুলকে শিক্ষণীয় তথ্য হিসেবে দেখা।)"
+            }
+          ]
+        },
+        {
+          "id": "p3-g3",
+          "rangeLabel": "Questions 37–40",
+          "instruction": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 37,
+              "type": "fill",
+              "prompt": "In Duckworth's formula for achievement, effort first turns raw talent into ___ and then turns that into real results.",
+              "answer": "skill",
+              "explanation": "Paragraph B: 'first converting talent into skill, and then converting skill into tangible achievement.' (সঠিক শব্দ: skill।)"
+            },
+            {
+              "number": 38,
+              "type": "fill",
+              "prompt": "Critics argue that viewing grit purely as a personal trait ignores the institutional ___ needed for persistence to thrive.",
+              "answer": "scaffolding",
+              "explanation": "Paragraph D: 'overlooks the institutional scaffolding that allows persistence to flourish.' (সঠিক শব্দ: scaffolding।)"
+            },
+            {
+              "number": 39,
+              "type": "fill",
+              "prompt": "Behavioural economists describe refusing to abandon a clearly failing project as the sunk-cost ___.",
+              "answer": "fallacy",
+              "explanation": "Paragraph E: 'a trap behavioural economists call the sunk-cost fallacy'. (সঠিক শব্দ: fallacy।)"
+            },
+            {
+              "number": 40,
+              "type": "fill",
+              "prompt": "Contemporary psychologists increasingly view grit as a ___ collection of habits shaped by both personal choice and social surroundings.",
+              "answer": "malleable",
+              "explanation": "Paragraph F: 'increasingly frame it as a malleable set of habits shaped jointly by individual agency and social context.' (সঠিক শব্দ: malleable।)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

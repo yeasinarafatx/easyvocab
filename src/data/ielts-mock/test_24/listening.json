@@ -1,0 +1,673 @@
+{
+  "testId": "test-24",
+  "title": "Academic Mock Test 24",
+  "durationMinutes": 32,
+  "parts": [
+    {
+      "part": 1,
+      "title": "Autumn Independent Film Festival Volunteer Sign-up",
+      "context": "You will hear an American student phoning a British volunteer coordinator to sign up for the Autumn Independent Film Festival.",
+      "audioFile": "audio/ielts/test_24/part_1.mp3",
+      "transcript": [
+        {
+          "speaker": "Coordinator",
+          "voice": "gb-female",
+          "text": "Good morning, Autumn Independent Film Festival volunteer desk, Claire speaking. How can I help you?"
+        },
+        {
+          "speaker": "Nathan",
+          "voice": "us-male",
+          "text": "Hi Claire, I'm calling to sign up as a festival volunteer next month. I'm a postgraduate media student here in Bristol."
+        },
+        {
+          "speaker": "Coordinator",
+          "voice": "gb-female",
+          "text": "Brilliant, we'd love to have you! Let me open a volunteer profile. Could I take your full name and local street address?"
+        },
+        {
+          "speaker": "Nathan",
+          "voice": "us-male",
+          "text": "Sure, it's Nathan Gallagher — spelled G-A-L-L-A-G-H-E-R. I live at 29 Elmwood Terrace."
+        },
+        {
+          "speaker": "Coordinator",
+          "voice": "gb-female",
+          "text": "Thanks, Nathan. We have openings on three teams: Box Office, Guest Hospitality, and Projection Support. Which role appeals most to you?"
+        },
+        {
+          "speaker": "Nathan",
+          "voice": "us-male",
+          "text": "I worked on a campus box office last year, so I'd like to try something different. Guest Hospitality sounds ideal because I enjoy meeting visiting directors."
+        },
+        {
+          "speaker": "Coordinator",
+          "voice": "gb-female",
+          "text": "Lovely! Our festival runs from 14 October, though mandatory volunteer orientation takes place earlier on Saturday 11 October at the Harbourside Cinema."
+        },
+        {
+          "speaker": "Nathan",
+          "voice": "us-male",
+          "text": "Saturday 11 October works great. Do I need to bring a deposit for the uniform, and how many shifts do volunteers complete?"
+        },
+        {
+          "speaker": "Coordinator",
+          "voice": "gb-female",
+          "text": "There's a refundable deposit of 15 pounds for your festival lanyard and jacket—it used to be 20 pounds—and each volunteer commits to 4 shifts."
+        },
+        {
+          "speaker": "Nathan",
+          "voice": "us-male",
+          "text": "That's completely fine. What time does orientation start, and is there anything else I should bring along?"
+        },
+        {
+          "speaker": "Coordinator",
+          "voice": "gb-female",
+          "text": "Doors open at 9:30 a.m. for coffee, and the briefing begins at 10:15 a.m. Please bring a photo passport or student card, plus a reusable mug."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p1-g1",
+          "rangeLabel": "Questions 1–10",
+          "instruction": "Complete the volunteer registration notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 1,
+              "type": "fill",
+              "prompt": "Applicant's surname: Nathan ___",
+              "answer": "Gallagher",
+              "acceptedAnswers": ["Gallagher", "gallagher"],
+              "explanation": "Nathan spells his surname clearly: G-A-L-L-A-G-H-E-R. (নাথান তার পদবি বানান করে বলেন: Gallagher।)"
+            },
+            {
+              "number": 2,
+              "type": "fill",
+              "prompt": "Local street address: 29 ___ Terrace",
+              "answer": "Elmwood",
+              "acceptedAnswers": ["Elmwood", "elmwood"],
+              "explanation": "Nathan states he lives at '29 Elmwood Terrace'. (তার ঠিকানা 29 Elmwood Terrace।)"
+            },
+            {
+              "number": 3,
+              "type": "fill",
+              "prompt": "Preferred volunteer team: Guest ___",
+              "answer": "Hospitality",
+              "acceptedAnswers": ["Hospitality", "hospitality"],
+              "explanation": "Nathan skips Box Office and chooses 'Guest Hospitality' to meet visiting directors. (তিনি Guest Hospitality দলটি বেছে নেন।)"
+            },
+            {
+              "number": 4,
+              "type": "fill",
+              "prompt": "Festival opening date: ___ October",
+              "answer": "14",
+              "acceptedAnswers": ["14", "14th", "fourteenth"],
+              "explanation": "Claire says the festival runs from '14 October' (11 October is orientation). (উৎসব শুরু হবে ১৪ অক্টোবর।)"
+            },
+            {
+              "number": 5,
+              "type": "fill",
+              "prompt": "Mandatory orientation date: Saturday ___ October",
+              "answer": "11",
+              "acceptedAnswers": ["11", "11th", "eleventh"],
+              "explanation": "Claire confirms mandatory volunteer orientation takes place on 'Saturday 11 October'. (বাধ্যতামূলক ওরিয়েন্টেশন শনিবার ১১ অক্টোবর।)"
+            },
+            {
+              "number": 6,
+              "type": "fill",
+              "prompt": "Orientation venue: the ___ Cinema",
+              "answer": "Harbourside",
+              "acceptedAnswers": ["Harbourside", "harbourside"],
+              "explanation": "Orientation is held 'at the Harbourside Cinema'. (ভেন্যু হলো Harbourside Cinema।)"
+            },
+            {
+              "number": 7,
+              "type": "fill",
+              "prompt": "Refundable deposit for uniform and lanyard: £___",
+              "answer": "15",
+              "acceptedAnswers": ["15", "£15", "fifteen"],
+              "explanation": "Claire says there is a refundable deposit of '15 pounds' (20 pounds was the old amount). (ফেরতযোগ্য জামানত ১৫ পাউন্ড; ২০ পাউন্ড আগের নিয়ম ছিল।)"
+            },
+            {
+              "number": 8,
+              "type": "fill",
+              "prompt": "Minimum commitment per volunteer: ___ shifts",
+              "answer": "4",
+              "acceptedAnswers": ["4", "four"],
+              "explanation": "Claire states 'each volunteer commits to 4 shifts'. (প্রতিটি স্বেচ্ছাসেবককে ৪টি শিফট করতে হবে।)"
+            },
+            {
+              "number": 9,
+              "type": "fill",
+              "prompt": "Orientation briefing starts at: ___ a.m.",
+              "answer": "10:15",
+              "acceptedAnswers": ["10:15", "10.15", "ten fifteen"],
+              "explanation": "Doors open at 9:30 a.m. for coffee, 'and the briefing begins at 10:15 a.m.' (ব্রিফিং শুরু সকাল ১০:১৫-এ; ৯:৩০ কফির জন্য দরজা খোলার সময়।)"
+            },
+            {
+              "number": 10,
+              "type": "fill",
+              "prompt": "Personal item to bring to orientation: a reusable ___",
+              "answer": "mug",
+              "acceptedAnswers": ["mug"],
+              "explanation": "Claire asks Nathan to bring photo ID 'plus a reusable mug'. (সাথে একটি পুনর্ব্যবহারযোগ্য মগ আনতে বলা হয়েছে।)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "title": "Old Town Architectural Walking Trail Guide",
+      "context": "You will hear an Australian heritage guide briefing a group of visitors before an architectural walking tour of the Old Town.",
+      "audioFile": "audio/ielts/test_24/part_2.mp3",
+      "transcript": [
+        {
+          "speaker": "Guide",
+          "voice": "au-male",
+          "text": "Welcome everyone to the Old Town Architectural Walking Trail! I'm Lachlan, and over the next ninety minutes we'll explore three centuries of civic design."
+        },
+        {
+          "speaker": "Guide",
+          "voice": "au-male",
+          "text": "First, a quick schedule update: our original route ended at the Riverfront Customs House, but because road crews are repaving the quay, we'll finish at Market Square instead."
+        },
+        {
+          "speaker": "Guide",
+          "voice": "au-male",
+          "text": "Many brochures state the Old Town was rebuilt in 1842, yet archival plans show the great sandstone reconstruction actually commenced in 1856 following the harbour fire."
+        },
+        {
+          "speaker": "Guide",
+          "voice": "au-male",
+          "text": "For safety on the narrow cobbled lanes, please keep to the left-hand pavement and avoid stepping onto the tram tracks even when no bell is ringing."
+        },
+        {
+          "speaker": "Guide",
+          "voice": "au-male",
+          "text": "We'll pause halfway at the Botanical Courtyard for complimentary iced ginger tea—hot coffee and scones are sold inside the kiosk if you prefer."
+        },
+        {
+          "speaker": "Guide",
+          "voice": "au-male",
+          "text": "Before we depart, let me highlight the five landmark buildings on today's trail map so you know what architectural feature to spot at each stop."
+        },
+        {
+          "speaker": "Guide",
+          "voice": "au-male",
+          "text": "Stop one, the Wool Exchange, is celebrated for its cast-iron glass skylight imported from Glasgow. Next, St. Jude's Hall features hand-carved cedar acoustic panels along the gallery ceiling."
+        },
+        {
+          "speaker": "Guide",
+          "voice": "au-male",
+          "text": "Across the lane, the Maritime Bank displays a rare mosaic floor depicting southern constellations, while the Old Post Office boasts a four-faced Westminster chime clock tower."
+        },
+        {
+          "speaker": "Guide",
+          "voice": "au-male",
+          "text": "Finally, the Foundry Arcade showcases exposed red-brick vaulted arches recycled from an eighteenth-century shipyard warehouse. Let's head out!"
+        }
+      ],
+      "groups": [
+        {
+          "id": "p2-g1",
+          "rangeLabel": "Questions 11–15",
+          "instruction": "Choose the correct letter, A, B or C.",
+          "type": "mcq",
+          "questions": [
+            {
+              "number": 11,
+              "type": "mcq",
+              "prompt": "Why has the finishing point of today's walking trail been changed?",
+              "options": [
+                "A. The Customs House is closed for a private wedding.",
+                "B. Road crews are repaving the riverfront quay.",
+                "C. Heavy rain has flooded the lower steps."
+              ],
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "Lachlan explains that 'because road crews are repaving the quay, we'll finish at Market Square instead'. (কুই এলাকায় রাস্তা মেরামতের কাজ চলায় শেষ স্থান বদলে মার্কেট স্কয়ার করা হয়েছে।)"
+            },
+            {
+              "number": 12,
+              "type": "mcq",
+              "prompt": "When did the sandstone reconstruction of the Old Town actually begin?",
+              "options": [
+                "A. In 1842",
+                "B. In 1856",
+                "C. In 1890"
+              ],
+              "answer": "B",
+              "acceptedAnswers": ["B", "1856"],
+              "explanation": "Brochures often say 1842, but archival plans show the reconstruction 'actually commenced in 1856 following the harbour fire'. (ব্রোশারে ১৮৪২ থাকলেও প্রকৃত পুনর্নির্মাণ ১৮৫৬ সালে শুরু হয়।)"
+            },
+            {
+              "number": 13,
+              "type": "mcq",
+              "prompt": "What safety instruction does the guide give for walking through the cobbled lanes?",
+              "options": [
+                "A. Stay on the left pavement and keep off the tram tracks.",
+                "B. Walk in single file behind the tour flag.",
+                "C. Cross the road only when the tram bell sounds."
+              ],
+              "answer": "A",
+              "acceptedAnswers": ["A"],
+              "explanation": "Lachlan asks visitors to 'keep to the left-hand pavement and avoid stepping onto the tram tracks'. (বাম দিকের ফুটপাতে থাকতে এবং ট্রাম লাইনে পা না দিতে বলা হয়েছে।)"
+            },
+            {
+              "number": 14,
+              "type": "mcq",
+              "prompt": "What free refreshment is provided at the halfway break?",
+              "options": [
+                "A. Freshly baked scones",
+                "B. Hot filter coffee",
+                "C. Iced ginger tea"
+              ],
+              "answer": "C",
+              "acceptedAnswers": ["C"],
+              "explanation": "Iced ginger tea is complimentary, while coffee and scones are sold at the kiosk. (আদা দেওয়া ঠান্ডা চা বিনামূল্যে দেওয়া হবে; কফি ও স্কোনস কিনতে হবে।)"
+            },
+            {
+              "number": 15,
+              "type": "mcq",
+              "prompt": "How long will the entire architectural walking tour last?",
+              "options": [
+                "A. Sixty minutes",
+                "B. Ninety minutes",
+                "C. Two hours"
+              ],
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "Lachlan opens by saying 'over the next ninety minutes we'll explore three centuries of civic design'. (পুরো হাঁটা সফরটি ৯০ মিনিট স্থায়ী হবে।)"
+            }
+          ]
+        },
+        {
+          "id": "p2-g2",
+          "rangeLabel": "Questions 16–20",
+          "instruction": "Which architectural feature is each landmark building known for? Choose FIVE answers from the box and write the correct letter, A–G, next to Questions 16–20.",
+          "type": "match",
+          "sharedOptions": [
+            "A. Exposed red-brick vaulted arches",
+            "B. Hand-carved cedar acoustic panels",
+            "C. A marble spiral staircase",
+            "D. A cast-iron glass skylight from Glasgow",
+            "E. A four-faced chime clock tower",
+            "F. A mosaic floor of southern constellations",
+            "G. Stained-glass botanical windows"
+          ],
+          "questions": [
+            {
+              "number": 16,
+              "type": "match",
+              "prompt": "Wool Exchange",
+              "answer": "D",
+              "acceptedAnswers": ["D"],
+              "explanation": "The Wool Exchange is celebrated for its 'cast-iron glass skylight imported from Glasgow'. (Wool Exchange-এ গ্লাসগো থেকে আনা কাস্ট-আয়রন গ্লাস স্কাইলাইট রয়েছে।)"
+            },
+            {
+              "number": 17,
+              "type": "match",
+              "prompt": "St. Jude's Hall",
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "St. Jude's Hall features 'hand-carved cedar acoustic panels along the gallery ceiling'. (St. Jude's Hall-এ হাতে খোদাই করা সিডার অ্যাকুস্টিক প্যানেল আছে।)"
+            },
+            {
+              "number": 18,
+              "type": "match",
+              "prompt": "Maritime Bank",
+              "answer": "F",
+              "acceptedAnswers": ["F"],
+              "explanation": "The Maritime Bank displays 'a rare mosaic floor depicting southern constellations'. (Maritime Bank-এ দক্ষিণ আকাশের নক্ষত্রমণ্ডলীর মোজাইক মেঝে রয়েছে।)"
+            },
+            {
+              "number": 19,
+              "type": "match",
+              "prompt": "Old Post Office",
+              "answer": "E",
+              "acceptedAnswers": ["E"],
+              "explanation": "The Old Post Office boasts 'a four-faced Westminster chime clock tower'. (Old Post Office-এ চার মুখবিশিষ্ট ঘড়ি-টাওয়ার রয়েছে।)"
+            },
+            {
+              "number": 20,
+              "type": "match",
+              "prompt": "Foundry Arcade",
+              "answer": "A",
+              "acceptedAnswers": ["A"],
+              "explanation": "The Foundry Arcade showcases 'exposed red-brick vaulted arches recycled from an eighteenth-century shipyard warehouse'. (Foundry Arcade-এ লাল ইটের খিলান রয়েছে।)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "title": "Agricultural Soil Microplastics Research Seminar",
+      "context": "You will hear a British environmental science tutor discussing a soil microplastics research study with two postgraduate students, Priya and Hannah.",
+      "audioFile": "audio/ielts/test_24/part_3.mp3",
+      "transcript": [
+        {
+          "speaker": "Dr. Bennett",
+          "voice": "gb-male",
+          "text": "Morning, Priya and Hannah. Let's review your seminar paper on microplastic accumulation in agricultural soils. What surprised you most in your field sampling?"
+        },
+        {
+          "speaker": "Priya",
+          "voice": "gb-female",
+          "text": "Well, we assumed roadside tyre dust would dominate our plots, yet over sixty percent of the fragments came from degraded polyethylene mulch films used by vegetable growers."
+        },
+        {
+          "speaker": "Hannah",
+          "voice": "au-female",
+          "text": "Yes, and what worried us even more was how quickly earthworms dragged those tiny plastic fibres thirty centimetres underground, where sunlight can no longer break them down."
+        },
+        {
+          "speaker": "Dr. Bennett",
+          "voice": "gb-male",
+          "text": "Fascinating! Did you run into any methodological obstacles when extracting particles from clay-rich topsoil?"
+        },
+        {
+          "speaker": "Priya",
+          "voice": "gb-female",
+          "text": "Definitely. Ordinary salt water wasn't dense enough to float heavier PVC fragments, so we had to switch to a zinc chloride solution, which doubled our separation time."
+        },
+        {
+          "speaker": "Hannah",
+          "voice": "au-female",
+          "text": "We also realised our nylon laboratory coats were shedding stray fibres onto the microscope slides, so we switched to cotton lab coats and ran blank control dishes."
+        },
+        {
+          "speaker": "Dr. Bennett",
+          "voice": "gb-male",
+          "text": "Smart correction! Now, before Friday's seminar, let's finalise which analytical method you'll match to each research task in your appendix."
+        },
+        {
+          "speaker": "Priya",
+          "voice": "gb-female",
+          "text": "For polymer identification, FTIR spectroscopy gives the cleanest chemical fingerprint, while density flotation works best for separating plastics from mineral grit."
+        },
+        {
+          "speaker": "Hannah",
+          "voice": "au-female",
+          "text": "Agreed. We'll use fluorescence staining to count ultra-tiny nanoplastics, scanning electron microscopy to inspect surface weathering cracks, and soil-column leaching to track downward rainwater transport."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p3-g1",
+          "rangeLabel": "Questions 21–25",
+          "instruction": "Choose the correct letter, A, B or C.",
+          "type": "mcq",
+          "questions": [
+            {
+              "number": 21,
+              "type": "mcq",
+              "prompt": "What turned out to be the largest source of microplastics in the students' farm plots?",
+              "options": [
+                "A. Roadside tyre dust",
+                "B. Degraded polyethylene mulch films",
+                "C. Synthetic fertiliser pellets"
+              ],
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "Priya says they assumed tyre dust would dominate, 'yet over sixty percent of the fragments came from degraded polyethylene mulch films'. (৬০ শতাংশের বেশি কণা এসেছে পলিথিন মালচ ফিল্ম থেকে।)"
+            },
+            {
+              "number": 22,
+              "type": "mcq",
+              "prompt": "Why does Hannah find earthworm activity concerning in polluted fields?",
+              "options": [
+                "A. Earthworms eat crops faster when exposed to plastic.",
+                "B. Earthworms carry plastic fibres deep underground away from sunlight.",
+                "C. Earthworms block drainage channels in clay topsoil."
+              ],
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "Hannah notes earthworms dragged fibres 'thirty centimetres underground, where sunlight can no longer break them down'. (কেঁচো প্লাস্টিকের তন্তু মাটির ৩০ সেমি নিচে নিয়ে যায়, যেখানে সূর্যের আলো তা ভাঙতে পারে না।)"
+            },
+            {
+              "number": 23,
+              "type": "mcq",
+              "prompt": "Why did the students replace salt water with a zinc chloride solution?",
+              "options": [
+                "A. Salt water corroded their glass beakers.",
+                "B. Salt water was not dense enough to float heavier PVC pieces.",
+                "C. Zinc chloride cut their separation time in half."
+              ],
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "Priya explains 'Ordinary salt water wasn't dense enough to float heavier PVC fragments', and zinc chloride actually doubled separation time. (ভারী পিভিসি কণা ভাসাতে সাধারণ লবণ-পানির ঘনত্ব কম ছিল।)"
+            },
+            {
+              "number": 24,
+              "type": "mcq",
+              "prompt": "How did the team prevent their own clothing from contaminating microscope slides?",
+              "options": [
+                "A. By wearing cotton lab coats and running blank control dishes",
+                "B. By sealing the laboratory windows during extraction",
+                "C. By washing all nylon coats in distilled water"
+              ],
+              "answer": "A",
+              "acceptedAnswers": ["A"],
+              "explanation": "Hannah says 'we switched to cotton lab coats and ran blank control dishes'. (নাইলন কোট বাদ দিয়ে সুতির ল্যাব কোট পরা হয়েছে এবং ব্ল্যাঙ্ক কন্ট্রোল ডিশ রাখা হয়েছে।)"
+            },
+            {
+              "number": 25,
+              "type": "mcq",
+              "prompt": "When is the students' research seminar scheduled to take place?",
+              "options": [
+                "A. On Wednesday",
+                "B. On Thursday",
+                "C. On Friday"
+              ],
+              "answer": "C",
+              "acceptedAnswers": ["C"],
+              "explanation": "Dr. Bennett says 'Now, before Friday's seminar, let's finalise which analytical method you'll match'. (সেমিনারটি শুক্রবার অনুষ্ঠিত হবে।)"
+            }
+          ]
+        },
+        {
+          "id": "p3-g2",
+          "rangeLabel": "Questions 26–30",
+          "instruction": "Which analytical technique will the students use for each research task? Choose FIVE answers from the box and write the correct letter, A–G, next to Questions 26–30.",
+          "type": "match",
+          "sharedOptions": [
+            "A. Density flotation",
+            "B. Fluorescence staining",
+            "C. Gas chromatography",
+            "D. FTIR spectroscopy",
+            "E. Soil-column leaching",
+            "F. Scanning electron microscopy",
+            "G. Thermal incineration"
+          ],
+          "questions": [
+            {
+              "number": 26,
+              "type": "match",
+              "prompt": "Identifying specific plastic polymer types",
+              "answer": "D",
+              "acceptedAnswers": ["D"],
+              "explanation": "Priya states: 'For polymer identification, FTIR spectroscopy gives the cleanest chemical fingerprint.' (পলিমার শনাক্ত করতে FTIR spectroscopy ব্যবহার করা হবে।)"
+            },
+            {
+              "number": 27,
+              "type": "match",
+              "prompt": "Separating plastic particles from mineral grit",
+              "answer": "A",
+              "acceptedAnswers": ["A"],
+              "explanation": "Priya notes 'density flotation works best for separating plastics from mineral grit'. (খনিজ বালু থেকে প্লাস্টিক আলাদা করতে density flotation সেরা।)"
+            },
+            {
+              "number": 28,
+              "type": "match",
+              "prompt": "Counting ultra-tiny nanoplastic particles",
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "Hannah says 'We'll use fluorescence staining to count ultra-tiny nanoplastics'. (অতি-ক্ষুদ্র ন্যানোপ্লাস্টিক গুনতে fluorescence staining ব্যবহৃত হবে।)"
+            },
+            {
+              "number": 29,
+              "type": "match",
+              "prompt": "Inspecting microscopic weathering cracks on surfaces",
+              "answer": "F",
+              "acceptedAnswers": ["F"],
+              "explanation": "Hannah mentions using 'scanning electron microscopy to inspect surface weathering cracks'. (পৃষ্ঠের ক্ষুদ্র ফাটল দেখতে scanning electron microscopy ব্যবহৃত হবে।)"
+            },
+            {
+              "number": 30,
+              "type": "match",
+              "prompt": "Tracking downward movement carried by rainwater",
+              "answer": "E",
+              "acceptedAnswers": ["E"],
+              "explanation": "Hannah concludes with 'soil-column leaching to track downward rainwater transport'. (বৃষ্টির পানির সাথে নিচে নামা পর্যবেক্ষণ করতে soil-column leaching ব্যবহার করা হবে।)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 4,
+      "title": "Lecture: Gravity-Flow Hydraulics in Roman Aqueduct Engineering",
+      "context": "You will hear a British civil engineering professor giving a university lecture on gravity-flow hydraulics in ancient Roman aqueducts.",
+      "audioFile": "audio/ielts/test_24/part_4.mp3",
+      "transcript": [
+        {
+          "speaker": "Professor",
+          "voice": "gb-female",
+          "text": "Good afternoon, everyone. Today we're examining how Roman civil engineers supplied teeming cities with fresh water solely through gravity-flow hydraulics."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-female",
+          "text": "When people picture a Roman aqueduct, they usually imagine soaring stone arcades like the Pont du Gard, yet roughly eighty percent of most systems ran inside underground masonry tunnels."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-female",
+          "text": "Keeping water moving smoothly over fifty kilometres without electric pumps required maintaining a remarkably gentle gradient—often descending less than thirty centimetres per kilometre."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-female",
+          "text": "To survey such subtle slopes across hills, engineers relied on a weighted wooden sighting table called a chorobates, which used plumb lines and a water trough for horizontal levelling."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-female",
+          "text": "Inside the rectangular water channel, builders coated the stone floor with waterproof mortar mixed from lime and crushed terracotta to prevent seepage."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-female",
+          "text": "Whenever an aqueduct encountered a deep valley too wide for tall stone arches, Roman designers constructed an inverted siphon—sealing water inside pressurised lead pipes that plunged downhill and climbed the opposite slope."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-female",
+          "text": "Before entering urban distribution networks, incoming water slowed inside spacious settling basins so heavy sand and silt could sink to the bottom."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-female",
+          "text": "From a central distribution tank known as a castellum, water was divided into three priorities: public fountains first, imperial baths second, and private villas last."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-female",
+          "text": "Over decades of continuous flow, hard spring water deposited thick crusts of calcium carbonate sinter along the walls, requiring maintenance crews to descend vertical inspection shafts and chisel the channels clean."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p4-g1",
+          "rangeLabel": "Questions 31–40",
+          "instruction": "Complete the lecture notes below. Write ONE WORD ONLY for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 31,
+              "type": "fill",
+              "prompt": "Around eighty percent of most Roman aqueducts actually ran through underground ___.",
+              "answer": "tunnels",
+              "acceptedAnswers": ["tunnels"],
+              "explanation": "The professor states that 'roughly eighty percent of most systems ran inside underground masonry tunnels'. (সঠিক শব্দ: tunnels।)"
+            },
+            {
+              "number": 32,
+              "type": "fill",
+              "prompt": "Water flowed over long distances without pumps by keeping a very gentle ___.",
+              "answer": "gradient",
+              "acceptedAnswers": ["gradient"],
+              "explanation": "Engineers had to maintain 'a remarkably gentle gradient—often descending less than thirty centimetres per kilometre'. (সঠিক শব্দ: gradient।)"
+            },
+            {
+              "number": 33,
+              "type": "fill",
+              "prompt": "Surveyors levelled routes using a wooden instrument called a ___, fitted with plumb lines and a water trough.",
+              "answer": "chorobates",
+              "acceptedAnswers": ["chorobates"],
+              "explanation": "The professor names the sighting table as 'a chorobates'. (সঠিক শব্দ: chorobates।)"
+            },
+            {
+              "number": 34,
+              "type": "fill",
+              "prompt": "To stop leaks, channels were lined with waterproof mortar containing lime and crushed ___.",
+              "answer": "terracotta",
+              "acceptedAnswers": ["terracotta"],
+              "explanation": "Builders coated the floor with 'waterproof mortar mixed from lime and crushed terracotta'. (সঠিক শব্দ: terracotta।)"
+            },
+            {
+              "number": 35,
+              "type": "fill",
+              "prompt": "To cross deep valleys without tall arches, engineers built an inverted ___.",
+              "answer": "siphon",
+              "acceptedAnswers": ["siphon"],
+              "explanation": "Roman designers constructed 'an inverted siphon' for deep valleys. (সঠিক শব্দ: siphon।)"
+            },
+            {
+              "number": 36,
+              "type": "fill",
+              "prompt": "Pressurised ___ pipes carried water down one side of a valley and up the other.",
+              "answer": "lead",
+              "acceptedAnswers": ["lead"],
+              "explanation": "Water was sealed 'inside pressurised lead pipes that plunged downhill and climbed the opposite slope'. (সঠিক শব্দ: lead।)"
+            },
+            {
+              "number": 37,
+              "type": "fill",
+              "prompt": "Incoming water passed through settling basins so that heavy sand and ___ could drop out.",
+              "answer": "silt",
+              "acceptedAnswers": ["silt"],
+              "explanation": "Water slowed in settling basins 'so heavy sand and silt could sink to the bottom'. (সঠিক শব্দ: silt।)"
+            },
+            {
+              "number": 38,
+              "type": "fill",
+              "prompt": "A central distribution tank called a ___ divided water among urban users.",
+              "answer": "castellum",
+              "acceptedAnswers": ["castellum"],
+              "explanation": "The professor refers to 'a central distribution tank known as a castellum'. (সঠিক শব্দ: castellum।)"
+            },
+            {
+              "number": 39,
+              "type": "fill",
+              "prompt": "The highest supply priority went to public ___, followed by baths and private villas.",
+              "answer": "fountains",
+              "acceptedAnswers": ["fountains"],
+              "explanation": "Water was divided into 'public fountains first, imperial baths second, and private villas last'. (সঠিক শব্দ: fountains।)"
+            },
+            {
+              "number": 40,
+              "type": "fill",
+              "prompt": "Maintenance workers climbed down vertical inspection ___ to scrape mineral crusts from the walls.",
+              "answer": "shafts",
+              "acceptedAnswers": ["shafts"],
+              "explanation": "Crews had to 'descend vertical inspection shafts and chisel the channels clean'. (সঠিক শব্দ: shafts।)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

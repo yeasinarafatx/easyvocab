@@ -77,7 +77,10 @@
               "type": "fill",
               "prompt": "Participant's surname: Oliver ___",
               "answer": "Penrose",
-              "acceptedAnswers": ["Penrose", "penrose"],
+              "acceptedAnswers": [
+                "Penrose",
+                "penrose"
+              ],
               "explanation": "Oliver spells his surname clearly: P-E-N-R-O-S-E. (অলিভার তার পদবি বানান করে বলেন: P-E-N-R-O-S-E।)"
             },
             {
@@ -85,7 +88,10 @@
               "type": "fill",
               "prompt": "Contact phone number: ___",
               "answer": "07814 532906",
-              "acceptedAnswers": ["07814 532906", "07814532906"],
+              "acceptedAnswers": [
+                "07814 532906",
+                "07814532906"
+              ],
               "explanation": "Oliver gives his mobile number as 07814 532906. (অলিভারের মোবাইল নম্বর: 07814 532906।)"
             },
             {
@@ -93,7 +99,11 @@
               "type": "fill",
               "prompt": "Workshop date booked: May ___",
               "answer": "17",
-              "acceptedAnswers": ["17", "17th", "seventeenth"],
+              "acceptedAnswers": [
+                "17",
+                "17th",
+                "seventeenth"
+              ],
               "explanation": "May 10th is full, so Oliver books May 17th. (১০ মে পূর্ণ থাকায় ১৭ মে বুক করা হয়।)"
             },
             {
@@ -101,7 +111,10 @@
               "type": "fill",
               "prompt": "Selected course track: ___ Throwing",
               "answer": "Wheel",
-              "acceptedAnswers": ["Wheel", "wheel"],
+              "acceptedAnswers": [
+                "Wheel",
+                "wheel"
+              ],
               "explanation": "Oliver chooses the Wheel Throwing track instead of Botanical Watercolour. (অলিভার Wheel Throwing কোর্সটি বেছে নেন।)"
             },
             {
@@ -116,7 +129,11 @@
               "type": "fill",
               "prompt": "Discounted workshop fee (with library card): £___",
               "answer": "72",
-              "acceptedAnswers": ["72", "seventy-two", "seventy two"],
+              "acceptedAnswers": [
+                "72",
+                "seventy-two",
+                "seventy two"
+              ],
               "explanation": "Non-members pay £85, while library card holders pay £72. (লাইব্রেরি কার্ড থাকায় ফি ৭২ পাউন্ড।)"
             },
             {
@@ -138,7 +155,10 @@
               "type": "fill",
               "prompt": "Room location: the ___ Studio (starts at 9:30)",
               "answer": "Courtyard",
-              "acceptedAnswers": ["Courtyard", "courtyard"],
+              "acceptedAnswers": [
+                "Courtyard",
+                "courtyard"
+              ],
               "explanation": "Claire says sessions start at 9:30 in the Courtyard Studio. (সেশনটি Courtyard Studio-তে অনুষ্ঠিত হবে।)"
             },
             {
@@ -221,7 +241,10 @@
                 "C. 1928"
               ],
               "answer": "B",
-              "acceptedAnswers": ["B", "1836"],
+              "acceptedAnswers": [
+                "B",
+                "1836"
+              ],
               "explanation": "1794 was the first timber beacon and 1928 was electric lighting; the granite tower was completed in 1836. (বর্তমান গ্রানাইট টাওয়ারটি ১৮৩৬ সালে নির্মিত হয়।)"
             },
             {
@@ -234,7 +257,9 @@
                 "C. Engineers are repairing loose granite blocks."
               ],
               "answer": "B",
-              "acceptedAnswers": ["B"],
+              "acceptedAnswers": [
+                "B"
+              ],
               "explanation": "The guide rules out high tides and masonry repairs, explaining that wardens spotted nesting puffins beside the railing. (রেলিংয়ের পাশে পাফিন পাখি বাসা বাঁধায় পথটি বন্ধ রাখা হয়েছে।)"
             },
             {
@@ -247,7 +272,9 @@
                 "C. Change into hiking boots."
               ],
               "answer": "A",
-              "acceptedAnswers": ["A"],
+              "acceptedAnswers": [
+                "A"
+              ],
               "explanation": "Visitors are asked to leave large rucksacks in the free lockers downstairs; cameras and flat shoes are allowed. (বড় ব্যাকপ্যাক নিচের লকারে রেখে উঠতে বলা হয়েছে।)"
             },
             {
@@ -260,7 +287,11 @@
                 "C. 2:00 pm"
               ],
               "answer": "A",
-              "acceptedAnswers": ["A", "12:00", "midday"],
+              "acceptedAnswers": [
+                "A",
+                "12:00",
+                "midday"
+              ],
               "explanation": "Previously it ran at 2:00 pm, but today it takes place at midday (12:00 pm). (আগে দুপুর ২টায় হলেও আজ দুপুর ১২টায় প্রদর্শনী হবে।)"
             },
             {
@@ -273,7 +304,9 @@
                 "C. The boatman's kiosk"
               ],
               "answer": "C",
-              "acceptedAnswers": ["C"],
+              "acceptedAnswers": [
+                "C"
+              ],
               "explanation": "The guide specifies the boatman's kiosk, rather than the ticket desk or café. (বোটম্যানস কিয়স্ক থেকে ফ্রি স্যুভেনির বুকলেট সংগ্রহ করা যাবে।)"
             }
           ]
@@ -298,7 +331,9 @@
               "type": "match",
               "prompt": "The Keepers' Kitchen",
               "answer": "E",
-              "acceptedAnswers": ["E"],
+              "acceptedAnswers": [
+                "E"
+              ],
               "explanation": "The Keepers' Kitchen displays an original cast-iron cooking range. (Keepers' Kitchen-এ ঢালাই লোহার রান্নার চুলা রয়েছে।)"
             },
             {
@@ -306,7 +341,9 @@
               "type": "match",
               "prompt": "The Oil Store",
               "answer": "F",
-              "acceptedAnswers": ["F"],
+              "acceptedAnswers": [
+                "F"
+              ],
               "explanation": "The Oil Store houses brass fuel canisters. (Oil Store-এ পিতলের জ্বালানি ক্যানিস্টার রাখা আছে।)"
             },
             {
@@ -314,7 +351,9 @@
               "type": "match",
               "prompt": "The Watch Room",
               "answer": "A",
-              "acceptedAnswers": ["A"],
+              "acceptedAnswers": [
+                "A"
+              ],
               "explanation": "The Watch Room features handwritten weather logbooks dating back over a century. (Watch Room-এ হাতে লেখা আবহাওয়ার লগবুক রয়েছে।)"
             },
             {
@@ -322,7 +361,9 @@
               "type": "match",
               "prompt": "The Lantern Gallery",
               "answer": "B",
-              "acceptedAnswers": ["B"],
+              "acceptedAnswers": [
+                "B"
+              ],
               "explanation": "The Lantern Gallery showcases the rotating French glass lens. (Lantern Gallery-তে ঘূর্ণায়মান ফরাসি কাচের লেন্স রয়েছে।)"
             },
             {
@@ -330,10 +371,104 @@
               "type": "match",
               "prompt": "The Boathouse Annex",
               "answer": "C",
-              "acceptedAnswers": ["C"],
+              "acceptedAnswers": [
+                "C"
+              ],
               "explanation": "The Boathouse Annex displays a restored wooden rescue dinghy built in 1905. (Boathouse Annex-এ ১৯০৫ সালের কাঠের উদ্ধারকারী নৌকা রয়েছে।)"
             }
-          ]
+          ],
+          "mapDiagram": {
+            "title": "Historic Coastal Lighthouse — Site Map",
+            "kind": "map",
+            "compass": true,
+            "features": [
+              {
+                "label": "Visitor Car Park",
+                "x": 235,
+                "y": 292,
+                "w": 130,
+                "h": 32,
+                "style": "entrance"
+              },
+              {
+                "label": "Coastal Sea",
+                "x": 25,
+                "y": 20,
+                "w": 550,
+                "h": 65,
+                "style": "water"
+              },
+              {
+                "label": "Cliff Path",
+                "x": 40,
+                "y": 95,
+                "w": 520,
+                "h": 28,
+                "style": "road"
+              },
+              {
+                "label": "Lighthouse Tower",
+                "x": 250,
+                "y": 145,
+                "w": 100,
+                "h": 95,
+                "style": "building"
+              },
+              {
+                "label": "West Meadow",
+                "x": 45,
+                "y": 145,
+                "w": 175,
+                "h": 115,
+                "style": "park"
+              },
+              {
+                "label": "Keeper Cottages",
+                "x": 380,
+                "y": 145,
+                "w": 165,
+                "h": 115,
+                "style": "building"
+              }
+            ],
+            "pins": [
+              {
+                "letter": "A",
+                "x": 115,
+                "y": 95
+              },
+              {
+                "letter": "B",
+                "x": 255,
+                "y": 95
+              },
+              {
+                "letter": "C",
+                "x": 445,
+                "y": 95
+              },
+              {
+                "letter": "D",
+                "x": 115,
+                "y": 220
+              },
+              {
+                "letter": "E",
+                "x": 300,
+                "y": 215
+              },
+              {
+                "letter": "F",
+                "x": 465,
+                "y": 235
+              },
+              {
+                "letter": "G",
+                "x": 190,
+                "y": 265
+              }
+            ]
+          }
         }
       ]
     },
@@ -411,7 +546,9 @@
                 "C. Dr Evans instructed them to focus on bus lanes only."
               ],
               "answer": "A",
-              "acceptedAnswers": ["A"],
+              "acceptedAnswers": [
+                "A"
+              ],
               "explanation": "Hannah explains that modelling the entire ring road involved a massive dataset, so they narrowed the scope to six junctions. (রিং রোডের ডেটাসেট বিশাল হওয়ায় তারা ছয়টি মোড় বেছে নিয়েছে।)"
             },
             {
@@ -424,7 +561,9 @@
                 "C. Private car numbers fell during the evening rush hour."
               ],
               "answer": "B",
-              "acceptedAnswers": ["B"],
+              "acceptedAnswers": [
+                "B"
+              ],
               "explanation": "Priya says they expected delivery vans to be worst, 'yet uncoordinated crosswalk timers actually slowed bus speeds by eighteen per cent.' (অসমন্বিত পথচারী ক্রসিং টাইমার বাসের গতি ১৮% কমিয়ে দিয়েছে।)"
             },
             {
@@ -437,7 +576,9 @@
                 "C. Two road sensors failed during heavy rain."
               ],
               "answer": "C",
-              "acceptedAnswers": ["C"],
+              "acceptedAnswers": [
+                "C"
+              ],
               "explanation": "Hannah confirms file format and timestamps were fine, but two magnetic road loops dropped out during heavy rain. (ভারী বৃষ্টিতে দুটি ম্যাগনেটিক রোড সেন্সর কাজ করা বন্ধ করে দিয়েছিল।)"
             },
             {
@@ -450,7 +591,9 @@
                 "C. Exclude the station junctions from the final report."
               ],
               "answer": "B",
-              "acceptedAnswers": ["B"],
+              "acceptedAnswers": [
+                "B"
+              ],
               "explanation": "Dr Evans recommends requesting CCTV counts because last year's survey would distort current peak-hour comparisons. (ড. ইভান্স পরিবহন অফিস থেকে সিসিটিভি কাউন্ট সংগ্রহের পরামর্শ দেন।)"
             },
             {
@@ -463,7 +606,9 @@
                 "C. Run a live simulation during the talk."
               ],
               "answer": "A",
-              "acceptedAnswers": ["A"],
+              "acceptedAnswers": [
+                "A"
+              ],
               "explanation": "Dr Evans advises keeping slides 'focused on one clear map rather than crowded tables.' (ভরাট টেবিলের বদলে একটি স্পষ্ট মানচিত্রে মনোযোগ দিতে বলেছেন।)"
             }
           ]
@@ -488,7 +633,9 @@
               "type": "match",
               "prompt": "Signal Optimiser",
               "answer": "B",
-              "acceptedAnswers": ["B"],
+              "acceptedAnswers": [
+                "B"
+              ],
               "explanation": "Hannah says its green-wave timing currently favours private cars over trams and needs adjusting. (ট্রামের বদলে প্রাইভেট কারকে অগ্রাধিকার দেওয়ায় এর টাইমিং সমন্বয় করতে হবে।)"
             },
             {
@@ -496,7 +643,9 @@
               "type": "match",
               "prompt": "Bus Priority module",
               "answer": "A",
-              "acceptedAnswers": ["A"],
+              "acceptedAnswers": [
+                "A"
+              ],
               "explanation": "Priya confirms it is already validated against live timetables and can be left untouched. (এটি ইতিমধ্যেই যাচাই করা হয়েছে এবং অপরিবর্তিত রাখা যাবে।)"
             },
             {
@@ -504,7 +653,9 @@
               "type": "match",
               "prompt": "Emission Estimator",
               "answer": "C",
-              "acceptedAnswers": ["C"],
+              "acceptedAnswers": [
+                "C"
+              ],
               "explanation": "Priya notes it still lacks cold-start fuel data for hybrid taxis. (এতে হাইব্রিড ট্যাক্সির কোল্ড-স্টার্ট জ্বালানি ডেটা নেই।)"
             },
             {
@@ -512,7 +663,9 @@
               "type": "match",
               "prompt": "Cyclist Routing layer",
               "answer": "E",
-              "acceptedAnswers": ["E"],
+              "acceptedAnswers": [
+                "E"
+              ],
               "explanation": "Hannah says it runs too slowly on lab laptops, so she will simplify its mesh geometry. (এটি খুব ধীরগতিতে চলে, তাই এর জ্যামিতি সহজ করতে হবে।)"
             },
             {
@@ -520,7 +673,9 @@
               "type": "match",
               "prompt": "Emergency Override module",
               "answer": "D",
-              "acceptedAnswers": ["D"],
+              "acceptedAnswers": [
+                "D"
+              ],
               "explanation": "Hannah says it hasn't been tested with ambulance sirens yet and needs a fresh trial tomorrow. (অ্যাম্বুলেন্স সাইরেন দিয়ে এর নতুন পরীক্ষা প্রয়োজন।)"
             }
           ]
@@ -586,7 +741,10 @@
               "type": "fill",
               "prompt": "The bar-tailed godwit migrates non-stop from ___ to New Zealand each autumn.",
               "answer": "Alaska",
-              "acceptedAnswers": ["Alaska", "alaska"],
+              "acceptedAnswers": [
+                "Alaska",
+                "alaska"
+              ],
               "explanation": "The professor states the bar-tailed godwit flies over 11,000 km non-stop from Alaska to New Zealand. (সঠিক শব্দ: Alaska।)"
             },
             {

@@ -1,0 +1,505 @@
+{
+  "testId": "test-21",
+  "title": "Academic Mock Test 21",
+  "durationMinutes": 60,
+  "passages": [
+    {
+      "part": 1,
+      "title": "Kinetic Pavements: Harvesting Electricity from Urban Footsteps",
+      "subtitle": "You should spend about 20 minutes on Questions 1–13, which are based on Reading Passage 1 below.",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Every weekday morning, millions of commuters pour out of metropolitan railway terminals, shopping arcades, and university campuses, exerting tonnes of downward mechanical force on concrete footpaths. For decades, that everyday kinetic energy dissipated silently as heat and microscopic vibration. Over the past fifteen years, however, clean-technology engineers have developed modular paving tiles capable of converting pedestrian footsteps into usable electrical current. Rather than competing with utility-scale wind farms or solar parks, kinetic pavements aim to power localised street furniture—such as low-energy lighting, digital wayfinding signs, and air-quality sensors—directly at the point where crowds congregate."
+        },
+        {
+          "label": "B",
+          "text": "Commercial energy-harvesting tiles rely primarily on two physical mechanisms. The first uses piezoelectric ceramics, crystalline materials that generate a small voltage whenever mechanical stress deforms their internal lattice. Although piezoelectric pads contain no moving parts and respond instantaneously to pressure, their electrical output per step remains modest. The second approach employs electromagnetic induction. When a pedestrian steps onto a spring-mounted triangular tile, the surface depresses by roughly five millimetres, spinning an internal flywheel past copper coils and permanent magnets. Each footstep yields between two and five joules of energy—enough to illuminate a street-level LED strip for several seconds."
+        },
+        {
+          "label": "C",
+          "text": "Early field trials demonstrated both the appeal and the engineering demands of footstep power. In 2012, installers laid kinetic tiles along a busy pedestrian crossing near London's Olympic Park, where millions of spectators generated power for overhead floodlights. Subsequent permanent arrays appeared outside Bird Street in central London, inside Washington, D.C.'s Dupont Circle plaza, and along airport concourses in Japan and the Netherlands. Designers quickly learned that the top tread must be crafted from recycled rubber or textured polymer so that tiles remain slip-resistant in heavy rain while flexing smoothly without feeling unstable underfoot."
+        },
+        {
+          "label": "D",
+          "text": "Beneath the walking surface, durability poses an even steeper challenge. Urban pavements endure freezing winters, de-icing salts, spilled drinks, and the occasional heavy delivery trolley. To protect delicate electronics, manufacturers seal generators inside waterproof casings made from recycled aluminium and composite plastics. Even so, electricity arrives in erratic bursts that mirror rush-hour peaks rather than steady demand. Consequently, kinetic walkways are paired with compact lithium batteries or supercapacitors buried beneath the kerb, storing surplus charge during crowded afternoons so that pathway lamps stay lit throughout quiet midnight hours."
+        },
+        {
+          "label": "E",
+          "text": "Despite enthusiastic media coverage, independent lifecycle analysts urge city planners to scrutinise the economics carefully. Manufacturing and excavating space for kinetic tiles costs substantially more per kilowatt-hour than installing rooftop photovoltaic panels. Critics point out that a single square metre of solar glass in a sunny city can produce more electricity in one afternoon than a kinetic tile generates across an entire month of moderate foot traffic. Moreover, the embedded carbon footprint of magnets, copper wiring, and electronic inverters means that tiles placed on quiet residential lanes may never offset the emissions created during their own production."
+        },
+        {
+          "label": "F",
+          "text": "Advocates counter that judging kinetic pavements solely by raw kilowatt-hours overlooks their secondary value as smart-city infrastructure. Because every compressed tile registers the exact timing and weight of a footstep, walkways can transmit anonymous pedestrian-count data to municipal transport dashboards without relying on privacy-intrusive surveillance cameras. Retail districts use these live footfall metrics to optimise street cleaning, crowd routing, and shop opening hours. In high-density transit hubs where overhead roofs block sunlight and underground concourses lack wind, kinetic tiles may never power an entire metropolis, yet they offer an imaginative, self-sustaining bridge between human movement and urban data."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p1-g1",
+          "rangeLabel": "Questions 1–6",
+          "instruction": "Do the following statements agree with the information given in Reading Passage 1? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+          "type": "tfng",
+          "questions": [
+            {
+              "number": 1,
+              "type": "tfng",
+              "prompt": "Kinetic pavements are designed primarily to replace large wind farms and solar power stations.",
+              "answer": "FALSE",
+              "explanation": "Paragraph A explicitly states: 'Rather than competing with utility-scale wind farms or solar parks, kinetic pavements aim to power localised street furniture'. (প্যারাগ্রাফ A অনুযায়ী, এগুলো বড় বায়ু বা সৌর বিদ্যুৎকেন্দ্রের বিকল্প নয়, বরং স্থানীয় স্ট্রিট ফার্নিচারে বিদ্যুৎ দেওয়ার জন্য তৈরি।)"
+            },
+            {
+              "number": 2,
+              "type": "tfng",
+              "prompt": "Piezoelectric paving tiles produce electricity without relying on any moving mechanical parts.",
+              "answer": "TRUE",
+              "explanation": "Paragraph B notes that 'piezoelectric pads contain no moving parts and respond instantaneously to pressure'. (পিজোইলেকট্রিক প্যাডে কোনো চলমান যন্ত্রাংশ থাকে না।)"
+            },
+            {
+              "number": 3,
+              "type": "tfng",
+              "prompt": "The 2012 kinetic tile installation near London's Olympic Park is still in daily operation today.",
+              "answer": "NOT GIVEN",
+              "explanation": "Paragraph C mentions the 2012 trial near London's Olympic Park and subsequent permanent arrays elsewhere, but never states whether the 2012 installation is still operating today. (২০১২ সালের সেই টাইলসগুলো এখনো চালু আছে কি না তা প্যাসেজে বলা হয়নি।)"
+            },
+            {
+              "number": 4,
+              "type": "tfng",
+              "prompt": "Energy storage devices are needed alongside kinetic walkways because pedestrian electricity generation is uneven.",
+              "answer": "TRUE",
+              "explanation": "Paragraph D explains that electricity 'arrives in erratic bursts that mirror rush-hour peaks rather than steady demand,' so walkways are paired with batteries or supercapacitors. (বিদ্যুৎ উৎপাদন অসম হওয়ায় ব্যাটারি বা সুপারক্যাপাসিটর ব্যবহার করতে হয়।)"
+            },
+            {
+              "number": 5,
+              "type": "tfng",
+              "prompt": "Kinetic tiles installed on quiet residential streets always pay back their manufacturing carbon footprint within a year.",
+              "answer": "FALSE",
+              "explanation": "Paragraph E warns that 'tiles placed on quiet residential lanes may never offset the emissions created during their own production.' (নিরিবিলি আবাসিক রাস্তায় বসালে এগুলো নিজেদের উৎপাদনের কার্বন ফুটপ্রিন্ট কখনোই পূরণ না-ও করতে পারে।)"
+            },
+            {
+              "number": 6,
+              "type": "tfng",
+              "prompt": "Kinetic pavements can monitor pedestrian traffic volumes without using surveillance cameras.",
+              "answer": "TRUE",
+              "explanation": "Paragraph F states that walkways 'transmit anonymous pedestrian-count data to municipal transport dashboards without relying on privacy-intrusive surveillance cameras.' (সার্ভেইল্যান্স ক্যামেরা ছাড়াই এগুলো পথচারীর সংখ্যা পরিমাপ করতে পারে।)"
+            }
+          ]
+        },
+        {
+          "id": "p1-g2",
+          "rangeLabel": "Questions 7–13",
+          "instruction": "Complete the notes below. Choose ONE WORD ONLY from the passage for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 7,
+              "type": "fill",
+              "prompt": "Electromagnetic tiles depress slightly when stepped on, rotating an internal ___ past copper coils and magnets.",
+              "answer": "flywheel",
+              "explanation": "Paragraph B: 'the surface depresses by roughly five millimetres, spinning an internal flywheel past copper coils and permanent magnets.' (সঠিক শব্দ: flywheel।)"
+            },
+            {
+              "number": 8,
+              "type": "fill",
+              "prompt": "Each pedestrian step on an electromagnetic tile produces between two and five ___ of electrical energy.",
+              "answer": "joules",
+              "explanation": "Paragraph B: 'Each footstep yields between two and five joules of energy'. (সঠিক শব্দ: joules।)"
+            },
+            {
+              "number": 9,
+              "type": "fill",
+              "prompt": "To prevent pedestrians slipping in wet weather, tile treads are manufactured from recycled ___ or textured polymer.",
+              "answer": "rubber",
+              "explanation": "Paragraph C: 'the top tread must be crafted from recycled rubber or textured polymer so that tiles remain slip-resistant in heavy rain'. (সঠিক শব্দ: rubber।)"
+            },
+            {
+              "number": 10,
+              "type": "fill",
+              "prompt": "Manufacturers protect internal electronics from water and salt using sealed casings made of composite plastics and recycled ___.",
+              "answer": "aluminium",
+              "explanation": "Paragraph D: 'manufacturers seal generators inside waterproof casings made from recycled aluminium and composite plastics.' (সঠিক শব্দ: aluminium।)"
+            },
+            {
+              "number": 11,
+              "type": "fill",
+              "prompt": "Surplus afternoon electricity is stored in lithium batteries or ___ installed beneath the kerb.",
+              "answer": "supercapacitors",
+              "explanation": "Paragraph D: 'paired with compact lithium batteries or supercapacitors buried beneath the kerb'. (সঠিক শব্দ: supercapacitors।)"
+            },
+            {
+              "number": 12,
+              "type": "fill",
+              "prompt": "Critics argue that rooftop ___ panels deliver electricity at a much lower cost per kilowatt-hour than kinetic tiles.",
+              "answer": "photovoltaic",
+              "explanation": "Paragraph E: 'costs substantially more per kilowatt-hour than installing rooftop photovoltaic panels.' (সঠিক শব্দ: photovoltaic।)"
+            },
+            {
+              "number": 13,
+              "type": "fill",
+              "prompt": "Anonymous footstep timing and weight measurements help commercial districts manage crowd routing and street ___.",
+              "answer": "cleaning",
+              "explanation": "Paragraph F: 'Retail districts use these live footfall metrics to optimise street cleaning, crowd routing, and shop opening hours.' (সঠিক শব্দ: cleaning।)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "title": "Nabataean Water Engineering in the Desert City of Petra",
+      "subtitle": "You should spend about 20 minutes on Questions 14–26, which are based on Reading Passage 2 below.",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Carved into rose-red sandstone cliffs in southern Jordan, the ancient city of Petra flourished between the fourth century BCE and the second century CE as the wealthy capital of the Nabataean Kingdom. Situated at the crossroads of caravan routes carrying frankincense, myrrh, and spices from southern Arabia to the Mediterranean, Petra supported an estimated thirty thousand permanent residents alongside thousands of passing merchants and pack animals. Yet the surrounding basin receives less than one hundred millimetres of rainfall in an average year. How a thriving metropolis with bathhouses, ornamental pools, and irrigated orchards survived in such a hyper-arid landscape has long fascinated hydrologists and archaeologists alike."
+        },
+        {
+          "label": "B",
+          "text": "The Nabataeans' first triumph lay in taming the region's treacherous flash floods. Because bare sandstone slopes absorb very little rain, sudden winter cloudbursts send violent walls of muddy water roaring down the narrow entrance gorge known as the Siq, which stretches more than a kilometre between towering canyon cliffs. Rather than letting this seasonal deluge sweep away streets, shrines, and tombs, Nabataean engineers constructed an ingenious diversion dam at the mouth of the canyon. The barrier redirected torrential floodwaters through a hand-chiselled tunnel—roughly ninety metres long—into an adjacent valley, simultaneously protecting the urban centre and channelling runoff into terraced agricultural plots."
+        },
+        {
+          "label": "C",
+          "text": "To secure clean drinking water year-round, engineers tapped perennial hillside springs located several kilometres outside the city, notably Ain Musa to the east. From these high-elevation sources, they built gravity-fed stone aqueducts and recessed terracotta pipelines hugged tightly against the canyon walls. Recent hydraulic modelling by civil engineer Charles Ortloff revealed that the Nabataeans maintained an extraordinary pipe gradient of roughly four percent, matching modern engineering tolerances. They even fitted bell-and-spigot ceramic joints sealed with waterproof lime mortar, ensuring steady laminar flow that prevented air pockets from bursting the conduits."
+        },
+        {
+          "label": "D",
+          "text": "Water quality received as much attention as delivery volume. Along the main supply channels, builders carved deep rectangular settling basins directly into the bedrock. As spring water or captured rainwater entered each basin, its velocity dropped sharply, allowing heavy sand, silt, and limestone grit to sink to the floor before clarified water spilled over a raised weir into the next conduit. Periodic sluice gates enabled maintenance crews to flush accumulated sediment out of the tanks, keeping narrow distribution pipes inside the city free from blockages."
+        },
+        {
+          "label": "E",
+          "text": "Because desert rainfall is notoriously unpredictable from one year to the next, the Nabataeans hedged against prolonged drought through massive decentralized storage. Archaeologists have mapped more than two hundred rock-cut cisterns hidden across Petra's ravines and courtyards, collectively capable of holding an estimated forty million litres of water. Coated inside with hydraulic plaster made from crushed pottery and slaked lime, these underground vaults stayed cool and dark, dramatically reducing evaporation losses. Many cisterns were deliberately sited along cliff ledges or disguised behind natural boulders so that hostile armies could neither locate nor poison the kingdom's strategic reserves."
+        },
+        {
+          "label": "F",
+          "text": "Perhaps the most striking symbol of Nabataean hydraulic mastery stood in the very heart of the city: a monumental pleasure garden complete with an island pavilion surrounded by a forty-three-metre swimming pool. Far from being mere royal extravagance, historians interpret this shimmering oasis as a calculated display of political power designed to awe foreign diplomats and caravan leaders arriving from parched desert tracks. Even after a devastating earthquake in 363 CE fractured many aqueducts and accelerated Petra's economic decline, several Nabataean cisterns remained so watertight that local Bedouin herders continued drawing water from them nearly two millennia later."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p2-g1",
+          "rangeLabel": "Questions 14–18",
+          "instruction": "Reading Passage 2 has six paragraphs, A–F. Which paragraph contains the following information? Choose the correct letter, A–F, for each question.",
+          "type": "match",
+          "sharedOptions": ["A", "B", "C", "D", "E", "F"],
+          "questions": [
+            {
+              "number": 14,
+              "type": "match",
+              "prompt": "Evidence that Nabataean engineers achieved pipe-slope accuracy comparable to contemporary standards.",
+              "answer": "C",
+              "explanation": "Paragraph C cites Charles Ortloff's hydraulic modelling showing a four-percent pipe gradient 'matching modern engineering tolerances'. (প্যারাগ্রাফ C-তে চার্লস অর্টলফের গবেষণায় আধুনিক মানদণ্ডের সমতুল্য পাইপ ঢালের কথা বলা হয়েছে।)"
+            },
+            {
+              "number": 15,
+              "type": "match",
+              "prompt": "A method of removing solid impurities from flowing water before it reached urban pipes.",
+              "answer": "D",
+              "explanation": "Paragraph D describes bedrock settling basins where slower water flow allowed sand, silt, and grit to sink before clean water continued onward. (প্যারাগ্রাফ D-তে সেটলিং বেসিনের মাধ্যমে পলি ও বালি আলাদা করার পদ্ধতির বিবরণ আছে।)"
+            },
+            {
+              "number": 16,
+              "type": "match",
+              "prompt": "A reason why Petra's rulers built an extravagant water garden in the centre of the desert city.",
+              "answer": "F",
+              "explanation": "Paragraph F explains that historians interpret the oasis and swimming pool as 'a calculated display of political power designed to awe foreign diplomats and caravan leaders'. (প্যারাগ্রাফ F-তে বিদেশি কূটনীতিক ও বণিকদের মুগ্ধ করতে রাজনৈতিক শক্তির প্রদর্শনী হিসেবে বাগানটি নির্মাণের কথা বলা হয়েছে।)"
+            },
+            {
+              "number": 17,
+              "type": "match",
+              "prompt": "Defensive measures taken to keep Petra's emergency water supplies safe from invading forces.",
+              "answer": "E",
+              "explanation": "Paragraph E notes that cisterns were sited on cliff ledges or disguised behind boulders 'so that hostile armies could neither locate nor poison the kingdom's strategic reserves.' (প্যারাগ্রাফ E-তে শত্রু বাহিনীর হাত থেকে জলাধার লুকিয়ে রাখার কৌশলের কথা রয়েছে।)"
+            },
+            {
+              "number": 18,
+              "type": "match",
+              "prompt": "An explanation of how dangerous storm runoff was turned into a benefit for local farming.",
+              "answer": "B",
+              "explanation": "Paragraph B explains how a diversion dam and tunnel redirected flash floodwaters out of the Siq and channelled runoff into terraced agricultural plots. (প্যারাগ্রাফ B-তে আকস্মিক বন্যার পানি টানেল দিয়ে কৃষি জমিতে সরিয়ে নেওয়ার বর্ণনা আছে।)"
+            }
+          ]
+        },
+        {
+          "id": "p2-g2",
+          "rangeLabel": "Questions 19–22",
+          "instruction": "Choose the correct letter, A, B, C or D.",
+          "type": "mcq",
+          "questions": [
+            {
+              "number": 19,
+              "type": "mcq",
+              "prompt": "According to Paragraph A, what made Petra's survival especially remarkable to modern researchers?",
+              "options": [
+                "A. It had no access to trade routes across the Arabian Peninsula.",
+                "B. It sustained a large population and lavish water features despite extremely low annual rainfall.",
+                "C. Its sandstone cliffs prevented residents from digging underground foundations.",
+                "D. Its inhabitants relied exclusively on water transported by camel caravans."
+              ],
+              "answer": "B. It sustained a large population and lavish water features despite extremely low annual rainfall.",
+              "explanation": "Paragraph A contrasts Petra's 30,000 residents, bathhouses, pools, and orchards with its average annual rainfall of less than 100 millimetres. (বছরে ১০০ মিমি-এর কম বৃষ্টিপাত সত্ত্বেও বিশাল জনসংখ্যা ও জলাশয় টিকিয়ে রাখা গবেষকদের বিস্মিত করেছে।)"
+            },
+            {
+              "number": 20,
+              "type": "mcq",
+              "prompt": "Why did Nabataean builders seal their terracotta pipeline joints with waterproof lime mortar?",
+              "options": [
+                "A. To stop desert tree roots from cracking the canyon walls",
+                "B. To allow workers to dismantle the pipes during winter storms",
+                "C. To maintain smooth water flow and prevent pressure bursts caused by air pockets",
+                "D. To filter out salt minerals dissolved in hillside springs"
+              ],
+              "answer": "C. To maintain smooth water flow and prevent pressure bursts caused by air pockets",
+              "explanation": "Paragraph C states that sealed bell-and-spigot joints ensured 'steady laminar flow that prevented air pockets from bursting the conduits.' (মসৃণ প্রবাহ বজায় রাখতে এবং বাতাসের পকেট থেকে পাইপ ফাটা রোধ করতে চুনের মর্টার ব্যবহার করা হতো।)"
+            },
+            {
+              "number": 21,
+              "type": "mcq",
+              "prompt": "How did Nabataean underground cisterns minimise water loss in the desert heat?",
+              "options": [
+                "A. By keeping stored water cool and dark behind hydraulic plaster walls",
+                "B. By continuously pumping water back up to hillside springs",
+                "C. By covering open reservoirs with floating layers of olive oil",
+                "D. By shading reservoirs beneath dense groves of date palms"
+              ],
+              "answer": "A. By keeping stored water cool and dark behind hydraulic plaster walls",
+              "explanation": "Paragraph E explains that coated underground vaults 'stayed cool and dark, dramatically reducing evaporation losses.' (হাইড্রোলিক প্লাস্টার দেওয়া ভূগর্ভস্থ জলাধারগুলো ঠান্ডা ও অন্ধকার থাকায় বাষ্পীভবন অনেক কমে যেত।)"
+            },
+            {
+              "number": 22,
+              "type": "mcq",
+              "prompt": "What does Paragraph F suggest about the long-term durability of Petra's water infrastructure?",
+              "options": [
+                "A. Every aqueduct and cistern was completely destroyed by the 363 CE earthquake.",
+                "B. Roman engineers rebuilt the entire system using marble pipes after 363 CE.",
+                "C. Some rock-cut cisterns remained functional for local herders nearly two thousand years later.",
+                "D. The central swimming pool continued to operate as a public bathhouse until modern times."
+              ],
+              "answer": "C. Some rock-cut cisterns remained functional for local herders nearly two thousand years later.",
+              "explanation": "Paragraph F notes that even after the 363 CE earthquake, 'several Nabataean cisterns remained so watertight that local Bedouin herders continued drawing water from them nearly two millennia later.' (প্রায় দুই হাজার বছর পরেও স্থানীয় বেদুইনরা কয়েকটি জলাধার থেকে পানি সংগ্রহ করত।)"
+            }
+          ]
+        },
+        {
+          "id": "p2-g3",
+          "rangeLabel": "Questions 23–26",
+          "instruction": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 23,
+              "type": "fill",
+              "prompt": "To stop winter flash floods surging through the Siq, Nabataean engineers built a diversion dam and a ninety-metre ___ cut through rock.",
+              "answer": "tunnel",
+              "explanation": "Paragraph B: 'redirected torrential floodwaters through a hand-chiselled tunnel—roughly ninety metres long'. (সঠিক শব্দ: tunnel।)"
+            },
+            {
+              "number": 24,
+              "type": "fill",
+              "prompt": "Workers opened periodic sluice gates in bedrock settling basins to clear built-up ___ before it could clog urban conduits.",
+              "answer": "sediment",
+              "explanation": "Paragraph D: 'Periodic sluice gates enabled maintenance crews to flush accumulated sediment out of the tanks'. (সঠিক শব্দ: sediment।)"
+            },
+            {
+              "number": 25,
+              "type": "fill",
+              "prompt": "Underground cistern walls were lined with waterproof plaster blended from slaked lime and crushed ___.",
+              "answer": "pottery",
+              "explanation": "Paragraph E: 'Coated inside with hydraulic plaster made from crushed pottery and slaked lime'. (সঠিক শব্দ: pottery।)"
+            },
+            {
+              "number": 26,
+              "type": "fill",
+              "prompt": "Petra's water network suffered major damage when a severe ___ struck the region in 363 CE.",
+              "answer": "earthquake",
+              "explanation": "Paragraph F: 'Even after a devastating earthquake in 363 CE fractured many aqueducts'. (সঠিক শব্দ: earthquake।)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "title": "The Evolutionary Psychology and Neuroscience of Humour",
+      "subtitle": "You should spend about 20 minutes on Questions 27–40, which are based on Reading Passage 3 below.",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Laughter appears so effortless that we rarely pause to ask why natural selection preserved a noisy, convulsive behaviour that momentarily interrupts breathing and leaves an individual physically vulnerable. Yet humour is a human universal, documented across every known culture and emerging in infants as young as four months old—well before spoken language develops. Evolutionary psychologists argue that laughter did not originate as a response to clever wordplay. Instead, acoustic comparisons with great apes suggest that human laughter evolved from the rhythmic panting vocalisations young chimpanzees and orangutans produce during rough-and-tumble play, serving as an honest acoustic signal that mock aggression carries no hostile intent."
+        },
+        {
+          "label": "B",
+          "text": "To explain what actually makes a situation or joke funny, modern cognitive scientists draw heavily on two complementary frameworks: incongruity-resolution theory and benign-violation theory. According to incongruity-resolution theory, humour begins when a punchline abruptly shatters an expectation set up by the opening premise, forcing the listener to reinterpret the scenario through a hidden logical frame. Benign-violation theory, championed by psychologist Peter McGraw, adds a crucial emotional boundary. A violation of physical, linguistic, or social norms triggers amusement only when the brain simultaneously judges the breach to be harmless. If a mishap is too threatening, we feel fear or outrage; if no norm is broken at all, we feel mere boredom."
+        },
+        {
+          "label": "C",
+          "text": "Functional magnetic resonance imaging (fMRI) studies reveal that appreciating a joke recruits a remarkably rapid, two-stage neural cascade. First, regions in the temporal and prefrontal cortex—especially areas responsible for semantic integration and working memory—detect the unexpected conceptual clash and resolve the puzzle. Milliseconds later, the brain's mesolimbic reward circuitry lights up, releasing bursts of dopamine across the nucleus accumbens and triggering the pleasurable sensation of mirth. Intriguingly, neuroscientists have found that the brain distinguishes sharply between 'getting' a joke intellectually and finding it genuinely amusing: patients with specific frontal-lobe injuries can sometimes explain why a pun works logically without experiencing any urge to smile."
+        },
+        {
+          "label": "D",
+          "text": "Beyond individual pleasure, evolutionary theorists emphasise laughter's potent role as a social bonding mechanism. Anthropologist Robin Dunbar demonstrated that watching comedy clips with companions significantly elevates pain thresholds compared with watching identical material alone, a physiological shift driven by the release of endogenous opioids known as endorphins. Because primate social grooming can only occur between two individuals at a time, Dunbar proposes that chorused laughter evolved as a form of 'vocal grooming at a distance', allowing early human bands to reinforce trust and group cohesion across far larger communities without physical touch."
+        },
+        {
+          "label": "E",
+          "text": "Not all scholars agree, however, that humour evolved primarily to foster harmonious teamwork. Evolutionary psychologist Geoffrey Miller contends that quick-wittedness functions largely as a costly fitness indicator shaped by sexual selection. Crafting spontaneous, context-sensitive humour demands high verbal fluency, rapid pattern recognition, and acute social intelligence—traits that are notoriously difficult to fake. In this view, a sharp sense of humour advertises underlying neural efficiency to prospective mates and allies. Critics of Miller's hypothesis point out that people joke just as frequently among same-sex friends, siblings, and elderly relatives, suggesting that courtship displays represent only one facet of humour's adaptive repertoire."
+        },
+        {
+          "label": "F",
+          "text": "Understanding the mechanics of humour has also reshaped how researchers think about artificial intelligence and clinical therapy. While large language models can now remix familiar pun structures, they frequently miss subtle cultural timing because genuine wit depends on shared embodied experience and real-time reading of social risk. Meanwhile, clinical trials in geriatric wards and workplaces confirm that shared laughter lowers cortisol levels and buffers psychological stress, though therapists caution against 'humour prescriptions' that force cheerfulness during grief. Far from being a trivial evolutionary ornament, humour reflects the agile, social architecture of the human mind—a cognitive bridge linking surprise, safety, and collective belonging."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p3-g1",
+          "rangeLabel": "Questions 27–31",
+          "instruction": "Do the following statements agree with the views of the writer in Reading Passage 3? Choose YES if the statement agrees with the views of the writer, NO if the statement contradicts the views of the writer, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+          "type": "ynng",
+          "questions": [
+            {
+              "number": 27,
+              "type": "ynng",
+              "prompt": "Human infants begin to laugh only after they have mastered basic spoken vocabulary.",
+              "answer": "NO",
+              "explanation": "Paragraph A states that humour emerges 'in infants as young as four months old—well before spoken language develops.' (শিশুদের হাসি ভাষা শেখার অনেক আগেই, মাত্র চার মাস বয়স থেকে শুরু হয়।)"
+            },
+            {
+              "number": 28,
+              "type": "ynng",
+              "prompt": "According to benign-violation theory, a broken social rule is amusing only if the observer perceives it as safe.",
+              "answer": "YES",
+              "explanation": "Paragraph B states that a violation of norms 'triggers amusement only when the brain simultaneously judges the breach to be harmless.' (নিয়ম ভঙ্গটি ক্ষতিকর নয় বলে মস্তিষ্ক মনে করলেই কেবল তা হাস্যকর লাগে।)"
+            },
+            {
+              "number": 29,
+              "type": "ynng",
+              "prompt": "Understanding the logical structure of a joke automatically guarantees that a person will feel amused.",
+              "answer": "NO",
+              "explanation": "Paragraph C notes that the brain distinguishes between getting a joke intellectually and finding it amusing, citing frontal-lobe patients who can explain a pun logically 'without experiencing any urge to smile.' (কৌতুকের যুক্তি বুঝতে পারলেই যে হাসি পাবে, তা নয়।)"
+            },
+            {
+              "number": 30,
+              "type": "ynng",
+              "prompt": "Robin Dunbar's experiments proved that men experience a greater increase in pain tolerance from laughter than women.",
+              "answer": "NOT GIVEN",
+              "explanation": "Paragraph D discusses Dunbar's finding that watching comedy with companions raises pain thresholds via endorphins, but makes no comparison between men and women. (পুরুষ ও নারীর মধ্যে ব্যথা সহ্যক্ষমতার কোনো তুলনা প্যাসেজে নেই।)"
+            },
+            {
+              "number": 31,
+              "type": "ynng",
+              "prompt": "Current artificial intelligence systems can reliably match human comedians in judging delicate cultural timing.",
+              "answer": "NO",
+              "explanation": "Paragraph F states that while AI models can remix pun structures, 'they frequently miss subtle cultural timing because genuine wit depends on shared embodied experience and real-time reading of social risk.' (AI মডেলগুলো সূক্ষ্ম সাংস্কৃতিক সময়জ্ঞান প্রায়ই ধরতে পারে না।)"
+            }
+          ]
+        },
+        {
+          "id": "p3-g2",
+          "rangeLabel": "Questions 32–36",
+          "instruction": "Choose the correct letter, A, B, C or D.",
+          "type": "mcq",
+          "questions": [
+            {
+              "number": 32,
+              "type": "mcq",
+              "prompt": "What do acoustic comparisons with great apes suggest about the origins of human laughter?",
+              "options": [
+                "A. It began as an alarm call warning relatives of approaching predators.",
+                "B. It evolved from rhythmic panting sounds made during non-hostile physical play.",
+                "C. It developed after early humans learned to imitate songbirds.",
+                "D. It was originally used to intimidate rival groups over territory."
+              ],
+              "answer": "B. It evolved from rhythmic panting sounds made during non-hostile physical play.",
+              "explanation": "Paragraph A states that human laughter evolved from 'rhythmic panting vocalisations young chimpanzees and orangutans produce during rough-and-tumble play' signalling non-hostile intent. (এটি বনমানুষের খেলার সময়কার ছন্দময় হাঁপানোর শব্দ থেকে বিবর্তিত হয়েছে।)"
+            },
+            {
+              "number": 33,
+              "type": "mcq",
+              "prompt": "During the second stage of processing a funny joke, what happens inside the brain?",
+              "options": [
+                "A. Working memory shuts down to conserve metabolic energy.",
+                "B. The mesolimbic reward system releases dopamine, generating feelings of mirth.",
+                "C. The prefrontal cortex suppresses motor signals to the facial muscles.",
+                "D. Auditory regions replay the opening premise at double speed."
+              ],
+              "answer": "B. The mesolimbic reward system releases dopamine, generating feelings of mirth.",
+              "explanation": "Paragraph C explains that milliseconds after resolving the conceptual clash, 'the brain's mesolimbic reward circuitry lights up, releasing bursts of dopamine across the nucleus accumbens and triggering the pleasurable sensation of mirth.' (দ্বিতীয় ধাপে মেসোলিম্বিক রিওয়ার্ড সার্কিট ডোপামিন নিঃসরণ করে আনন্দ অনুভূতি তৈরি করে।)"
+            },
+            {
+              "number": 34,
+              "type": "mcq",
+              "prompt": "Why does Robin Dunbar describe chorused laughter as 'vocal grooming at a distance'?",
+              "options": [
+                "A. Because it allows early humans to strengthen bonds among many group members simultaneously without touching.",
+                "B. Because it replaces the need for verbal language during cooperative hunting.",
+                "C. Because primates use laughter primarily to clean parasites from their vocal cords.",
+                "D. Because loud laughter travels further through dense forests than singing."
+              ],
+              "answer": "A. Because it allows early humans to strengthen bonds among many group members simultaneously without touching.",
+              "explanation": "Paragraph D contrasts one-on-one physical grooming with chorused laughter, which allowed early human bands 'to reinforce trust and group cohesion across far larger communities without physical touch.' (শারীরিক স্পর্শ ছাড়াই বড় দলের মধ্যে পারস্পরিক আস্থা ও বন্ধন দৃঢ় করতে এটি সাহায্য করত।)"
+            },
+            {
+              "number": 35,
+              "type": "mcq",
+              "prompt": "How do critics challenge Geoffrey Miller's sexual-selection theory of humour?",
+              "options": [
+                "A. By showing that humorous individuals score lower on verbal fluency tests.",
+                "B. By noting that humour occurs just as often among relatives and same-sex friends where courtship is irrelevant.",
+                "C. By proving that great apes never display playful behaviour toward potential mates.",
+                "D. By arguing that spontaneous jokes are easy for anyone to memorise in advance."
+              ],
+              "answer": "B. By noting that humour occurs just as often among relatives and same-sex friends where courtship is irrelevant.",
+              "explanation": "Paragraph E notes that critics point out people joke just as frequently 'among same-sex friends, siblings, and elderly relatives, suggesting that courtship displays represent only one facet'. (সমালোচকেরা বলেন, মানুষ সমলিঙ্গের বন্ধু, ভাইবোন ও বয়স্ক আত্মীয়দের সঙ্গেও সমানভাবে রসিকতা করে।)"
+            },
+            {
+              "number": 36,
+              "type": "mcq",
+              "prompt": "What reservation do therapists express regarding the clinical use of humour?",
+              "options": [
+                "A. Shared laughter fails to reduce cortisol levels in hospital patients.",
+                "B. Elderly patients cannot understand modern puns during therapy.",
+                "C. Imposing forced cheerfulness on people experiencing grief can be inappropriate.",
+                "D. Workplace comedy sessions increase distraction and lower productivity."
+              ],
+              "answer": "C. Imposing forced cheerfulness on people experiencing grief can be inappropriate.",
+              "explanation": "Paragraph F states that therapists 'caution against \"humour prescriptions\" that force cheerfulness during grief.' (শোকের সময় জোর করে হাসিখুশি থাকতে বলার বিরুদ্ধে থেরাপিস্টরা সতর্ক করেন।)"
+            }
+          ]
+        },
+        {
+          "id": "p3-g3",
+          "rangeLabel": "Questions 37–40",
+          "instruction": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 37,
+              "type": "fill",
+              "prompt": "In incongruity-resolution theory, a joke's ___ overturns the listener's initial expectation and requires reinterpretation.",
+              "answer": "punchline",
+              "explanation": "Paragraph B: 'humour begins when a punchline abruptly shatters an expectation set up by the opening premise'. (সঠিক শব্দ: punchline।)"
+            },
+            {
+              "number": 38,
+              "type": "fill",
+              "prompt": "Neuroimaging shows that appreciating humour involves releasing ___ into the nucleus accumbens.",
+              "answer": "dopamine",
+              "explanation": "Paragraph C: 'releasing bursts of dopamine across the nucleus accumbens'. (সঠিক শব্দ: dopamine।)"
+            },
+            {
+              "number": 39,
+              "type": "fill",
+              "prompt": "Social laughter elevates pain tolerance by triggering the release of natural pain-relieving chemicals called ___.",
+              "answer": "endorphins",
+              "explanation": "Paragraph D: 'a physiological shift driven by the release of endogenous opioids known as endorphins.' (সঠিক শব্দ: endorphins।)"
+            },
+            {
+              "number": 40,
+              "type": "fill",
+              "prompt": "Clinical studies indicate that laughing with others buffers psychological stress and reduces levels of ___.",
+              "answer": "cortisol",
+              "explanation": "Paragraph F: 'confirm that shared laughter lowers cortisol levels and buffers psychological stress'. (সঠিক শব্দ: cortisol।)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

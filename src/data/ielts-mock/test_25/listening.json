@@ -1,0 +1,688 @@
+{
+  "testId": "test-25",
+  "title": "Academic Mock Test 25",
+  "durationMinutes": 32,
+  "parts": [
+    {
+      "part": 1,
+      "title": "Bayview Beginner Sailing Course Inquiry",
+      "context": "You will hear an Australian woman phoning a British sailing club administrator to register for a beginner sailing course.",
+      "audioFile": "audio/ielts/test_25/part_1.mp3",
+      "transcript": [
+        {
+          "speaker": "Administrator",
+          "voice": "gb-male",
+          "text": "Good morning, Bayview Sailing Club. Arthur speaking. How can I help you today?"
+        },
+        {
+          "speaker": "Hannah",
+          "voice": "au-female",
+          "text": "Hi Arthur, I'd like to book a place on your beginner dinghy sailing course next month."
+        },
+        {
+          "speaker": "Administrator",
+          "voice": "gb-male",
+          "text": "Certainly! Let me take down your details. Could I have your full name and local postcode?"
+        },
+        {
+          "speaker": "Hannah",
+          "voice": "au-female",
+          "text": "Yes, I'm Hannah Aldridge — that's A-L-D-R-I-D-G-E. I live at 24 Harbour Lane, postcode BH14 8QP."
+        },
+        {
+          "speaker": "Administrator",
+          "voice": "gb-male",
+          "text": "Got it. We run a weekday evening option and a weekend intensive course. Which one suits your schedule?"
+        },
+        {
+          "speaker": "Hannah",
+          "voice": "au-female",
+          "text": "I work late on Thursdays, so evenings won't work. I'll take the weekend intensive starting on Saturday 12 October."
+        },
+        {
+          "speaker": "Administrator",
+          "voice": "gb-male",
+          "text": "Lovely, there are two spots left for 12 October. The standard fee is 195 pounds, though club members pay 165 pounds. That includes wetsuit hire and a buoyancy jacket."
+        },
+        {
+          "speaker": "Hannah",
+          "voice": "au-female",
+          "text": "I'm not a member yet, so 195 pounds is fine. Do I need to bring any special footwear or equipment?"
+        },
+        {
+          "speaker": "Administrator",
+          "voice": "gb-male",
+          "text": "Just bring old trainers with non-slip soles and a warm fleece. Avoid heavy cotton jeans because they get freezing when wet. We provide helmets and waterproof gloves."
+        },
+        {
+          "speaker": "Hannah",
+          "voice": "au-female",
+          "text": "Great! Where exactly do we meet on Saturday morning, and is there parking nearby?"
+        },
+        {
+          "speaker": "Administrator",
+          "voice": "gb-male",
+          "text": "Meet your instructor, Liam, at the South Jetty boathouse by 9:15 a.m. You can park free in the Marina car park using code WAVE25."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p1-g1",
+          "rangeLabel": "Questions 1–10",
+          "instruction": "Complete the registration form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 1,
+              "type": "fill",
+              "prompt": "Applicant's surname: Hannah ___",
+              "answer": "Aldridge",
+              "acceptedAnswers": ["Aldridge", "aldridge"],
+              "explanation": "Hannah spells her surname clearly: A-L-D-R-I-D-G-E. (হানাহ তার পদবি বানান করে বলেন: Aldridge।)"
+            },
+            {
+              "number": 2,
+              "type": "fill",
+              "prompt": "Street address: 24 ___ Lane",
+              "answer": "Harbour",
+              "acceptedAnswers": ["Harbour", "harbour"],
+              "explanation": "Hannah says she lives at '24 Harbour Lane'. (তার ঠিকানা 24 Harbour Lane।)"
+            },
+            {
+              "number": 3,
+              "type": "fill",
+              "prompt": "Chosen course format: ___ intensive",
+              "answer": "weekend",
+              "acceptedAnswers": ["weekend", "Weekend"],
+              "explanation": "Hannah rejects weekday evenings and chooses 'the weekend intensive'. (তিনি উইকেন্ড ইনটেনসিভ কোর্সটি বেছে নেন।)"
+            },
+            {
+              "number": 4,
+              "type": "fill",
+              "prompt": "Course start date: Saturday ___ October",
+              "answer": "12",
+              "acceptedAnswers": ["12", "12th", "twelve", "twelfth"],
+              "explanation": "Hannah books the course starting on 'Saturday 12 October'. (কোর্স শুরু হবে ১২ অক্টোবর শনিবার।)"
+            },
+            {
+              "number": 5,
+              "type": "fill",
+              "prompt": "Total fee for non-members: £___",
+              "answer": "195",
+              "acceptedAnswers": ["195", "£195"],
+              "explanation": "Club members pay £165, whereas Hannah is not a member and confirms '195 pounds is fine'. (সদস্য না হওয়ায় তার ফি ১৯৫ পাউন্ড।)"
+            },
+            {
+              "number": 6,
+              "type": "fill",
+              "prompt": "Fee covers wetsuit hire and a buoyancy ___",
+              "answer": "jacket",
+              "acceptedAnswers": ["jacket"],
+              "explanation": "Arthur says the fee 'includes wetsuit hire and a buoyancy jacket'. (ফি-এর মধ্যে ওয়েটসুট ভাড়া ও একটি বয়েন্সি জ্যাকেট রয়েছে।)"
+            },
+            {
+              "number": 7,
+              "type": "fill",
+              "prompt": "Recommended clothing to bring: old trainers and a warm ___",
+              "answer": "fleece",
+              "acceptedAnswers": ["fleece"],
+              "explanation": "Arthur advises bringing 'old trainers with non-slip soles and a warm fleece'. (পুরনো ট্রেইনার্স ও একটি গরম ফ্লিস আনতে বলা হয়েছে।)"
+            },
+            {
+              "number": 8,
+              "type": "fill",
+              "prompt": "Item to avoid wearing on the water: cotton ___",
+              "answer": "jeans",
+              "acceptedAnswers": ["jeans"],
+              "explanation": "Arthur warns: 'Avoid heavy cotton jeans because they get freezing when wet.' (ভারী কটন জিন্স পরতে নিষেধ করা হয়েছে।)"
+            },
+            {
+              "number": 9,
+              "type": "fill",
+              "prompt": "Meeting location at 9:15 a.m.: South ___ boathouse",
+              "answer": "Jetty",
+              "acceptedAnswers": ["Jetty", "jetty"],
+              "explanation": "Arthur instructs her to meet Liam 'at the South Jetty boathouse by 9:15 a.m.' (সকাল ৯:১৫-এ সাউথ জেটি বোটহাউসে দেখা করতে হবে।)"
+            },
+            {
+              "number": 10,
+              "type": "fill",
+              "prompt": "Free parking access code: ___",
+              "answer": "WAVE25",
+              "acceptedAnswers": ["WAVE25", "wave25"],
+              "explanation": "Arthur gives the free Marina car park code as 'WAVE25'. (ফ্রি পার্কিংয়ের কোড হলো WAVE25।)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "title": "Tropical Botanical Spice House Audio Tour",
+      "context": "You will hear a British audio guide welcoming visitors to the Tropical Botanical Spice House and introducing its exhibition zones.",
+      "audioFile": "audio/ielts/test_25/part_2.mp3",
+      "transcript": [
+        {
+          "speaker": "Guide",
+          "voice": "gb-female",
+          "text": "Welcome to the Royal Botanical Spice House, built as a Victorian palm conservatory in 1882 and converted into our spice pavilion in 1996 after a storm damaged the glass roof."
+        },
+        {
+          "speaker": "Guide",
+          "voice": "gb-female",
+          "text": "Please note that the upper canopy walkway is closed this morning — not for structural repairs, as planned, but because botanists are hand-pollinating rare vanilla orchids."
+        },
+        {
+          "speaker": "Guide",
+          "voice": "gb-female",
+          "text": "Photography is welcome throughout the greenhouse, though please keep camera bags zipped tight so loose straps don't brush against delicate climbing vines."
+        },
+        {
+          "speaker": "Guide",
+          "voice": "gb-female",
+          "text": "At the courtyard cafe, ginger tea and cardamom biscuits are served daily, while today's autumn harvest menu features fresh nutmeg ice cream."
+        },
+        {
+          "speaker": "Guide",
+          "voice": "gb-female",
+          "text": "For a free printed scent-trail booklet, skip the busy gift shop and collect one from the wooden stand beside the main fountain."
+        },
+        {
+          "speaker": "Guide",
+          "voice": "gb-female",
+          "text": "Now let's preview our five main planting zones. First, the Malabar Terrace displays black pepper vines climbing tall support poles alongside glossy green cardamom bushes."
+        },
+        {
+          "speaker": "Guide",
+          "voice": "gb-female",
+          "text": "Just beyond the pond, the Ceylon Grove showcases slender cinnamon trees whose inner bark is harvested and rolled into fragrant quills."
+        },
+        {
+          "speaker": "Guide",
+          "voice": "gb-female",
+          "text": "In the warm central dome, the Molucca Pavilion houses our oldest clove trees and towering nutmeg specimens thriving in volcanic soil beds."
+        },
+        {
+          "speaker": "Guide",
+          "voice": "gb-female",
+          "text": "Along the sunny south wall, the Oaxaca Bed focuses on sun-loving chillies and trailing vanilla plants trained across cedar trellises."
+        },
+        {
+          "speaker": "Guide",
+          "voice": "gb-female",
+          "text": "Finally, the Aromatic Vault in the cool basement displays historic brass trading scales, apothecary jars, and dried spice samples you can safely smell."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p2-g1",
+          "rangeLabel": "Questions 11–15",
+          "instruction": "Choose the correct letter, A, B or C.",
+          "type": "mcq",
+          "questions": [
+            {
+              "number": 11,
+              "type": "mcq",
+              "prompt": "When was the conservatory converted into a specialist spice pavilion?",
+              "options": [
+                "A. In 1882",
+                "B. In 1996",
+                "C. After last winter's storm"
+              ],
+              "answer": "B",
+              "acceptedAnswers": ["B", "1996"],
+              "explanation": "It was built as a palm conservatory in 1882 and converted into the spice pavilion in 1996. (১৯৯৬ সালে এটি স্পাইস প্যাভিলিয়নে রূপান্তরিত হয়।)"
+            },
+            {
+              "number": 12,
+              "type": "mcq",
+              "prompt": "Why is the upper canopy walkway closed this morning?",
+              "options": [
+                "A. Engineers are repairing the glass roof.",
+                "B. Botanists are pollinating vanilla orchids by hand.",
+                "C. The wooden stairs are slippery after misting."
+              ],
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "The guide rules out structural repairs and explains that 'our botanists are hand-pollinating rare vanilla orchids'. (উদ্ভিদবিজ্ঞানীরা হাতে ভ্যানিলা অর্কিডের পরাগায়ন করছেন।)"
+            },
+            {
+              "number": 13,
+              "type": "mcq",
+              "prompt": "What rule applies to visitors carrying camera bags inside the greenhouse?",
+              "options": [
+                "A. Bags must be left in the entrance lockers.",
+                "B. Flash photography is strictly prohibited.",
+                "C. Bags must remain zipped so straps do not damage vines."
+              ],
+              "answer": "C",
+              "acceptedAnswers": ["C"],
+              "explanation": "Visitors are asked to 'keep camera bags zipped tight so loose straps don't brush against delicate climbing vines'. (লতাগাছের ক্ষতি এড়াতে ক্যামেরার ব্যাগ চেইন দিয়ে বন্ধ রাখতে বলা হয়েছে।)"
+            },
+            {
+              "number": 14,
+              "type": "mcq",
+              "prompt": "Which treat is part of today's special autumn harvest menu at the cafe?",
+              "options": [
+                "A. Nutmeg ice cream",
+                "B. Ginger tea",
+                "C. Cardamom biscuits"
+              ],
+              "answer": "A",
+              "acceptedAnswers": ["A"],
+              "explanation": "Ginger tea and cardamom biscuits are regular daily items, while 'fresh nutmeg ice cream' is today's autumn harvest special. (নাটমেগ আইসক্রিম আজকের বিশেষ মেনুতে রয়েছে।)"
+            },
+            {
+              "number": 15,
+              "type": "mcq",
+              "prompt": "Where can visitors pick up a free printed scent-trail booklet?",
+              "options": [
+                "A. At the gift shop counter",
+                "B. From the wooden stand next to the main fountain",
+                "C. Inside the courtyard cafe"
+              ],
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "The guide advises skipping the gift shop and picking one up 'from the wooden stand beside the main fountain'. (প্রধান ফোয়ারার পাশের কাঠের স্ট্যান্ড থেকে ফ্রি বুকলেট পাওয়া যাবে।)"
+            }
+          ]
+        },
+        {
+          "id": "p2-g2",
+          "rangeLabel": "Questions 16–20",
+          "instruction": "What is the main highlight of each exhibition zone? Choose FIVE answers from the box and write the correct letter, A–G, next to Questions 16–20.",
+          "type": "match",
+          "sharedOptions": [
+            "A. Cinnamon trees grown for inner bark",
+            "B. Historic brass scales and dried spice samples",
+            "C. Black pepper vines and green cardamom",
+            "D. Sun-loving chillies and trailing vanilla",
+            "E. Clove and nutmeg trees in volcanic soil",
+            "F. Tropical medicinal ferns and mosses",
+            "G. Interactive cooking demonstrations"
+          ],
+          "questions": [
+            {
+              "number": 16,
+              "type": "match",
+              "prompt": "Malabar Terrace",
+              "answer": "C",
+              "acceptedAnswers": ["C"],
+              "explanation": "The Malabar Terrace 'displays black pepper vines climbing tall support poles alongside glossy green cardamom bushes.' (মালাবার টেরেসে গোলমরিচ ও সবুজ এলাচ গাছ রয়েছে।)"
+            },
+            {
+              "number": 17,
+              "type": "match",
+              "prompt": "Ceylon Grove",
+              "answer": "A",
+              "acceptedAnswers": ["A"],
+              "explanation": "The Ceylon Grove 'showcases slender cinnamon trees whose inner bark is harvested and rolled into fragrant quills.' (সিলন গ্রোভে দারুচিনি গাছ রয়েছে।)"
+            },
+            {
+              "number": 18,
+              "type": "match",
+              "prompt": "Molucca Pavilion",
+              "answer": "E",
+              "acceptedAnswers": ["E"],
+              "explanation": "The Molucca Pavilion 'houses our oldest clove trees and towering nutmeg specimens thriving in volcanic soil beds.' (মলুকা প্যাভিলিয়নে আগ্নেয় মাটিতে লবঙ্গ ও জায়ফল গাছ রয়েছে।)"
+            },
+            {
+              "number": 19,
+              "type": "match",
+              "prompt": "Oaxaca Bed",
+              "answer": "D",
+              "acceptedAnswers": ["D"],
+              "explanation": "The Oaxaca Bed 'focuses on sun-loving chillies and trailing vanilla plants trained across cedar trellises.' (ওয়াক্সাকা বেডে মরিচ ও ভ্যানিলা গাছ রয়েছে।)"
+            },
+            {
+              "number": 20,
+              "type": "match",
+              "prompt": "Aromatic Vault",
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "The Aromatic Vault 'displays historic brass trading scales, apothecary jars, and dried spice samples you can safely smell.' (অ্যারোম্যাটিক ভল্টে ঐতিহাসিক পিতলের দাঁড়িপাল্লা ও শুকনো মসলার নমুনা রয়েছে।)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "title": "Vertical-Axis Wind Tunnel Aerodynamics Paper",
+      "context": "You will hear two engineering students, Callum and Priya, discussing their vertical-axis wind turbine aerodynamics research paper with their British tutor, Dr. Hollis.",
+      "audioFile": "audio/ielts/test_25/part_3.mp3",
+      "transcript": [
+        {
+          "speaker": "Tutor",
+          "voice": "gb-male",
+          "text": "Come in, Callum and Priya. I read your draft on vertical-axis wind turbines for rooftops. Why choose vertical rotors over horizontal ones?"
+        },
+        {
+          "speaker": "Priya",
+          "voice": "gb-female",
+          "text": "People assume they're quieter, though our acoustic logs were mixed. The decisive factor was capturing turbulent rooftop winds from any direction without a yaw motor."
+        },
+        {
+          "speaker": "Callum",
+          "voice": "au-male",
+          "text": "We initially tested straight three-bladed models in the wind tunnel, but torque fluctuated violently at low wind speeds, so we switched to helical twisted blades."
+        },
+        {
+          "speaker": "Tutor",
+          "voice": "gb-male",
+          "text": "Good call. However, your methodology worries me — your model blocked nearly eighteen percent of the tunnel's cross-section, which distorts airflow readings."
+        },
+        {
+          "speaker": "Priya",
+          "voice": "gb-female",
+          "text": "We spotted that blockage late! Rather than rebuilding a smaller rotor before Friday, we're applying Pope's mathematical correction factor to the velocity data."
+        },
+        {
+          "speaker": "Callum",
+          "voice": "au-male",
+          "text": "Our biggest surprise wasn't peak efficiency — it was wake recovery. Downstream air stabilised twice as fast behind the helical rotor as behind a horizontal model."
+        },
+        {
+          "speaker": "Tutor",
+          "voice": "gb-male",
+          "text": "Strong finding for city arrays! Now let's review your five draft sections before final submission."
+        },
+        {
+          "speaker": "Priya",
+          "voice": "gb-female",
+          "text": "For the Literature Review, I should trim the 1970s Darrieus history — it's far too long. And in the Tunnel Setup section, I'll add a labelled schematic of the pressure sensors."
+        },
+        {
+          "speaker": "Callum",
+          "voice": "au-male",
+          "text": "Right, I'll handle the Data Analysis by recalculating the error bars using the blockage correction. For the Discussion, we need to compare our wake figures with the Tokyo rooftop field study."
+        },
+        {
+          "speaker": "Tutor",
+          "voice": "gb-male",
+          "text": "Splendid. And in your Abstract, cut the technical jargon and state the wake recovery percentage plainly in the opening two sentences."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p3-g1",
+          "rangeLabel": "Questions 21–25",
+          "instruction": "Choose the correct letter, A, B or C.",
+          "type": "mcq",
+          "questions": [
+            {
+              "number": 21,
+              "type": "mcq",
+              "prompt": "What was the main reason the students chose vertical-axis turbines for their urban rooftop study?",
+              "options": [
+                "A. They consistently produced less noise than horizontal models.",
+                "B. They can harvest shifting winds from any angle without a yaw motor.",
+                "C. They are cheaper to manufacture from recycled aluminium."
+              ],
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "Priya says acoustic logs were mixed, and 'The decisive factor was that vertical blades capture turbulent rooftop winds from any direction without needing a yaw motor.' (যেকোনো দিকের বাতাস ধরার ক্ষমতাই ছিল মূল কারণ।)"
+            },
+            {
+              "number": 22,
+              "type": "mcq",
+              "prompt": "Why did the students replace straight blades with helical twisted blades?",
+              "options": [
+                "A. Straight blades caused severe torque fluctuations at low wind speeds.",
+                "B. Straight blades snapped during high-speed tunnel tests.",
+                "C. Helical blades were easier to 3D-print in the university lab."
+              ],
+              "answer": "A",
+              "acceptedAnswers": ["A"],
+              "explanation": "Callum explains that with straight models 'the torque fluctuated violently at low wind speeds, so we switched to helical twisted blades.' (কম বাতাসে টর্ক ওঠানামা করায় হেলিক্যাল ব্লেড নেওয়া হয়।)"
+            },
+            {
+              "number": 23,
+              "type": "mcq",
+              "prompt": "What concern does Dr. Hollis raise about the students' wind-tunnel methodology?",
+              "options": [
+                "A. The tunnel fan could not sustain steady wind speeds.",
+                "B. The test model took up too large a share of the tunnel cross-section.",
+                "C. The pressure sensors were not calibrated before testing."
+              ],
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "Dr. Hollis notes that 'your scaled model blocked nearly eighteen percent of the tunnel's cross-section, which can distort airflow readings.' (মডেলটি টানেলের প্রায় ১৮% জায়গা আটকে দিয়েছিল।)"
+            },
+            {
+              "number": 24,
+              "type": "mcq",
+              "prompt": "How do the students plan to address the blockage problem before Friday's deadline?",
+              "options": [
+                "A. By constructing a smaller rotor overnight.",
+                "B. By moving the experiment to an outdoor rooftop rig.",
+                "C. By applying a standard mathematical correction to their velocity data."
+              ],
+              "answer": "C",
+              "acceptedAnswers": ["C"],
+              "explanation": "Priya says rather than rebuilding a smaller rotor, 'we're applying Pope's mathematical correction factor to the velocity data.' (তারা পোপের গাণিতিক সংশোধন ফ্যাক্টর প্রয়োগ করবে।)"
+            },
+            {
+              "number": 25,
+              "type": "mcq",
+              "prompt": "What result surprised the students most during their tunnel experiments?",
+              "options": [
+                "A. The unusually high peak electrical efficiency.",
+                "B. How rapidly downstream airflow stabilised behind the helical rotor.",
+                "C. How much heat the generator produced under load."
+              ],
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "Callum states their biggest surprise was 'wake recovery. Downstream air stabilised twice as fast behind the helical rotor'. (হেলিক্যাল রোটরের পেছনে বাতাস দ্বিগুণ দ্রুত স্থিতিশীল হয়েছিল।)"
+            }
+          ]
+        },
+        {
+          "id": "p3-g2",
+          "rangeLabel": "Questions 26–30",
+          "instruction": "What revision is planned for each section of the research paper? Choose FIVE answers from the box and write the correct letter, A–G, next to Questions 26–30.",
+          "type": "match",
+          "sharedOptions": [
+            "A. Add a labelled diagram of the pressure sensors",
+            "B. Simplify technical terms and highlight wake recovery early",
+            "C. Shorten the historical background on 1970s turbines",
+            "D. Compare wake results with the Tokyo rooftop study",
+            "E. Recalculate error bars using the blockage correction",
+            "F. Replace all graphs with colour photographs",
+            "G. Include a cost-benefit table for commercial installers"
+          ],
+          "questions": [
+            {
+              "number": 26,
+              "type": "match",
+              "prompt": "Literature Review",
+              "answer": "C",
+              "acceptedAnswers": ["C"],
+              "explanation": "Priya says she should 'trim the 1970s Darrieus history — it's far too long.' (১৯৭০-এর দশকের ইতিহাস সংক্ষিপ্ত করা হবে।)"
+            },
+            {
+              "number": 27,
+              "type": "match",
+              "prompt": "Tunnel Setup",
+              "answer": "A",
+              "acceptedAnswers": ["A"],
+              "explanation": "Priya plans to 'add a labelled schematic of the pressure sensors.' (প্রেশার সেন্সরের চিহ্নিত চিত্র যুক্ত করা হবে।)"
+            },
+            {
+              "number": 28,
+              "type": "match",
+              "prompt": "Data Analysis",
+              "answer": "E",
+              "acceptedAnswers": ["E"],
+              "explanation": "Callum will handle Data Analysis 'by recalculating the error bars using the blockage correction.' (ব্লকেজ কারেকশন ব্যবহার করে এরর বার পুনরায় হিসাব করা হবে।)"
+            },
+            {
+              "number": 29,
+              "type": "match",
+              "prompt": "Discussion",
+              "answer": "D",
+              "acceptedAnswers": ["D"],
+              "explanation": "Callum says they need to 'compare our wake figures with the Tokyo rooftop field study.' (টোকিও রুফটপ স্টাডির সাথে তুলনা করা হবে।)"
+            },
+            {
+              "number": 30,
+              "type": "match",
+              "prompt": "Abstract",
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "Dr. Hollis advises: 'cut the technical jargon and state the wake recovery percentage plainly in the opening two sentences.' (জটিল পরিভাষা বাদ দিয়ে শুরুতেই ওয়েক রিকভারি শতাংশ উল্লেখ করতে হবে।)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 4,
+      "title": "Lecture: The Cellular Biology of Coral-Algae Symbiosis",
+      "context": "You will hear a British marine biology professor giving a university lecture on the cellular partnership between reef-building corals and microscopic algae.",
+      "audioFile": "audio/ielts/test_25/part_4.mp3",
+      "transcript": [
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "Good afternoon. Today we'll look beneath tropical coral reefs to examine the cellular partnership sustaining them in nutrient-poor oceans."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "Reef-building corals are colonial animals related to jellyfish, yet they thrive in clear seas with low levels of dissolved nitrogen and plankton."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "Their secret lies inside the coral's inner tissue layer, where millions of single-celled dinoflagellate algae — called zooxanthellae — live inside host cells."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "Each algal cell sits inside a host membrane called a symbiosome, which regulates two-way chemical exchange between animal and plant."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "Through photosynthesis powered by shallow sunlight, the algae convert carbon dioxide into sugars and amino acids, transferring up to ninety percent of this energy directly to the coral host."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "In return, the coral supplies shelter from grazing predators alongside metabolic waste products such as ammonium and phosphate that fuel algal growth."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "This abundant energy subsidy allows coral polyps to secrete calcium carbonate crystals rapidly, constructing massive limestone skeletons that shelter a quarter of all marine species."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "However, this finely balanced alliance breaks down when ocean temperatures rise just one or two degrees above normal summer maxima for several consecutive weeks."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "Excess heat damages the algae's photosynthetic machinery, generating toxic oxygen radicals that harm host tissues. To protect itself, the coral expels its algal partners, revealing its stark white skeleton — a crisis called bleaching."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "Encouragingly, researchers are now studying heat-tolerant algal strains and selective breeding of resilient coral larvae to help future reefs withstand warming seas."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p4-g1",
+          "rangeLabel": "Questions 31–40",
+          "instruction": "Complete the lecture notes below. Write ONE WORD ONLY for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 31,
+              "type": "fill",
+              "prompt": "Reef-building corals are colonial animals closely related to ___.",
+              "answer": "jellyfish",
+              "acceptedAnswers": ["jellyfish"],
+              "explanation": "The professor states that 'Reef-building corals are colonial animals related to jellyfish'. (সঠিক শব্দ: jellyfish।)"
+            },
+            {
+              "number": 32,
+              "type": "fill",
+              "prompt": "Tropical reef waters typically contain very low levels of dissolved ___ and plankton.",
+              "answer": "nitrogen",
+              "acceptedAnswers": ["nitrogen"],
+              "explanation": "The lecture notes that clear tropical seas 'contain surprisingly low concentrations of dissolved nitrogen and plankton'. (সঠিক শব্দ: nitrogen।)"
+            },
+            {
+              "number": 33,
+              "type": "fill",
+              "prompt": "Single-celled algae reside inside the coral's inner ___ layer.",
+              "answer": "tissue",
+              "acceptedAnswers": ["tissue"],
+              "explanation": "The professor explains: 'Their secret lies inside the coral's inner tissue layer'. (সঠিক শব্দ: tissue।)"
+            },
+            {
+              "number": 34,
+              "type": "fill",
+              "prompt": "Each algal cell is enclosed within a host membrane known as a ___.",
+              "answer": "symbiosome",
+              "acceptedAnswers": ["symbiosome"],
+              "explanation": "The professor states: 'wrapped inside a specialised host membrane called a symbiosome'. (সঠিক শব্দ: symbiosome।)"
+            },
+            {
+              "number": 35,
+              "type": "fill",
+              "prompt": "Using sunlight, the algae produce ___ and amino acids, transferring up to 90% of this energy to the coral.",
+              "answer": "sugars",
+              "acceptedAnswers": ["sugars"],
+              "explanation": "The lecture states: 'the algae convert carbon dioxide into sugars and amino acids'. (সঠিক শব্দ: sugars।)"
+            },
+            {
+              "number": 36,
+              "type": "fill",
+              "prompt": "In exchange, corals protect the algae from grazing ___ and supply nutrient-rich waste.",
+              "answer": "predators",
+              "acceptedAnswers": ["predators"],
+              "explanation": "The professor notes: 'the coral supplies shelter from grazing predators'. (সঠিক শব্দ: predators।)"
+            },
+            {
+              "number": 37,
+              "type": "fill",
+              "prompt": "Extra energy enables coral polyps to build vast ___ skeletons that support a quarter of marine biodiversity.",
+              "answer": "limestone",
+              "acceptedAnswers": ["limestone"],
+              "explanation": "The lecture mentions 'constructing massive limestone skeletons that shelter a quarter of all marine species'. (সঠিক শব্দ: limestone।)"
+            },
+            {
+              "number": 38,
+              "type": "fill",
+              "prompt": "Thermal stress impairs algal photosynthesis and creates harmful oxygen ___ inside host cells.",
+              "answer": "radicals",
+              "acceptedAnswers": ["radicals"],
+              "explanation": "The professor explains that excess heat generates 'toxic oxygen radicals that harm host tissues'. (সঠিক শব্দ: radicals।)"
+            },
+            {
+              "number": 39,
+              "type": "fill",
+              "prompt": "When stressed corals expel their algae and expose their white skeletons, the event is termed ___.",
+              "answer": "bleaching",
+              "acceptedAnswers": ["bleaching"],
+              "explanation": "The professor says: 'revealing its stark white skeleton — a crisis called bleaching.' (সঠিক শব্দ: bleaching।)"
+            },
+            {
+              "number": 40,
+              "type": "fill",
+              "prompt": "Conservation scientists are investigating heat-tolerant algal strains and selective breeding of resilient coral ___.",
+              "answer": "larvae",
+              "acceptedAnswers": ["larvae"],
+              "explanation": "The lecture concludes with 'selective breeding of resilient coral larvae to help future reefs withstand warming seas.' (সঠিক শব্দ: larvae।)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

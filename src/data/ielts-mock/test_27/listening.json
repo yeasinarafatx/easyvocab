@@ -1,0 +1,688 @@
+{
+  "testId": "test-27",
+  "title": "Academic Mock Test 27",
+  "durationMinutes": 32,
+  "parts": [
+    {
+      "part": 1,
+      "title": "Parkside Tennis Club Court Booking",
+      "context": "You will hear a British woman phoning a tennis club receptionist to book a court and inquire about equipment hire.",
+      "audioFile": "audio/ielts/test_27/part_1.mp3",
+      "transcript": [
+        {
+          "speaker": "Receptionist",
+          "voice": "gb-male",
+          "text": "Good afternoon, Parkside Tennis Club. David speaking. How can I help you?"
+        },
+        {
+          "speaker": "Claire",
+          "voice": "gb-female",
+          "text": "Hello David, I'd like to book an outdoor court for this Thursday evening, please."
+        },
+        {
+          "speaker": "Receptionist",
+          "voice": "gb-male",
+          "text": "Certainly. Are you an existing member, or would you like to book as a guest? Could I take your full name?"
+        },
+        {
+          "speaker": "Claire",
+          "voice": "gb-female",
+          "text": "I'm booking as a guest. My name is Claire Pemberton — that's P-E-M-B-E-R-T-O-N."
+        },
+        {
+          "speaker": "Receptionist",
+          "voice": "gb-male",
+          "text": "Thanks, Claire. We have clay courts and acrylic hard courts available on Thursday. Which surface do you prefer?"
+        },
+        {
+          "speaker": "Claire",
+          "voice": "gb-female",
+          "text": "We usually play on grass, but since that's not free, let's go with an acrylic court at 7:30 p.m. for ninety minutes."
+        },
+        {
+          "speaker": "Receptionist",
+          "voice": "gb-male",
+          "text": "I've reserved Court 6 for you from 7:30 to 9:00. The guest rate is 24 pounds per hour, so ninety minutes comes to 36 pounds, including floodlights."
+        },
+        {
+          "speaker": "Claire",
+          "voice": "gb-female",
+          "text": "That's reasonable. My partner forgot his racket in Manchester, so could we hire one racket and a tube of balls?"
+        },
+        {
+          "speaker": "Receptionist",
+          "voice": "gb-male",
+          "text": "Of course. Racket hire is 5 pounds, and a fresh tube of balls is 6 pounds. Please also remind your partner to wear non-marking trainers."
+        },
+        {
+          "speaker": "Claire",
+          "voice": "gb-female",
+          "text": "Will do. Where should we check in on Thursday, and is there a reference number?"
+        },
+        {
+          "speaker": "Receptionist",
+          "voice": "gb-male",
+          "text": "Check in at the Pavilion desk ten minutes early with reference ACE48. Free bicycle racks are right beside the south gate."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p1-g1",
+          "rangeLabel": "Questions 1–10",
+          "instruction": "Complete the booking notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 1,
+              "type": "fill",
+              "prompt": "Guest's surname: Claire ___",
+              "answer": "Pemberton",
+              "acceptedAnswers": ["Pemberton", "pemberton"],
+              "explanation": "Claire spells her surname clearly: P-E-M-B-E-R-T-O-N. (ক্লেয়ার তার পদবি বানান করে বলেন: Pemberton।)"
+            },
+            {
+              "number": 2,
+              "type": "fill",
+              "prompt": "Day of booking: ___ evening",
+              "answer": "Thursday",
+              "acceptedAnswers": ["Thursday", "thursday"],
+              "explanation": "Claire requests 'an outdoor court for this Thursday evening'. (তিনি বৃহস্পতিবার সন্ধ্যার জন্য কোর্ট বুক করেন।)"
+            },
+            {
+              "number": 3,
+              "type": "fill",
+              "prompt": "Selected court surface: ___",
+              "answer": "acrylic",
+              "acceptedAnswers": ["acrylic", "Acrylic"],
+              "explanation": "Claire mentions grass isn't free and chooses 'an acrylic court'. (ঘাসের কোর্ট খালি না থাকায় তিনি অ্যাক্রিলিক কোর্ট বেছে নেন।)"
+            },
+            {
+              "number": 4,
+              "type": "fill",
+              "prompt": "Reserved court number: Court ___",
+              "answer": "6",
+              "acceptedAnswers": ["6", "six"],
+              "explanation": "David confirms: 'I've reserved Court 6 for you from 7:30 to 9:00.' (তাঁর জন্য ৬ নম্বর কোর্ট সংরক্ষণ করা হয়েছে।)"
+            },
+            {
+              "number": 5,
+              "type": "fill",
+              "prompt": "Total court hire charge for 90 minutes: £___",
+              "answer": "36",
+              "acceptedAnswers": ["36", "£36", "thirty-six"],
+              "explanation": "The hourly rate is £24, so David says 'ninety minutes comes to 36 pounds'. (৯০ মিনিটের মোট কোর্ট ভাড়া ৩৬ পাউন্ড।)"
+            },
+            {
+              "number": 6,
+              "type": "fill",
+              "prompt": "Court fee already includes evening ___",
+              "answer": "floodlights",
+              "acceptedAnswers": ["floodlights"],
+              "explanation": "David states '36 pounds, including floodlights'. (কোর্ট ভাড়ার মধ্যে ফ্লাডলাইটের খরচ অন্তর্ভুক্ত।)"
+            },
+            {
+              "number": 7,
+              "type": "fill",
+              "prompt": "Cost of hiring one racket: £___",
+              "answer": "5",
+              "acceptedAnswers": ["5", "£5", "five"],
+              "explanation": "David says 'Racket hire is 5 pounds'. (একটি র‍্যাকেট ভাড়া ৫ পাউন্ড।)"
+            },
+            {
+              "number": 8,
+              "type": "fill",
+              "prompt": "Required footwear on court: non-marking ___",
+              "answer": "trainers",
+              "acceptedAnswers": ["trainers"],
+              "explanation": "David reminds her: 'please also remind your partner to wear non-marking trainers.' (নন-মার্কিং ট্রেইনার্স পরা বাধ্যতামূলক।)"
+            },
+            {
+              "number": 9,
+              "type": "fill",
+              "prompt": "Check-in location: the ___ desk",
+              "answer": "Pavilion",
+              "acceptedAnswers": ["Pavilion", "pavilion"],
+              "explanation": "David instructs her to 'Check in at the Pavilion desk ten minutes early'. (প্যাভিলিয়ন ডেস্কে চেক-ইন করতে হবে।)"
+            },
+            {
+              "number": 10,
+              "type": "fill",
+              "prompt": "Booking reference code: ___",
+              "answer": "ACE48",
+              "acceptedAnswers": ["ACE48", "ace48"],
+              "explanation": "David gives the booking reference code as 'ACE48'. (বুকিং রেফারেন্স কোড হলো ACE48।)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "title": "Industrial Heritage Textile Mill Floor Plan Tour",
+      "context": "You will hear a British museum guide introducing visitors to the restored Albion Textile Mill and describing the layout of its historic exhibition rooms.",
+      "audioFile": "audio/ielts/test_27/part_2.mp3",
+      "transcript": [
+        {
+          "speaker": "Guide",
+          "voice": "gb-female",
+          "text": "Welcome to Albion Mill, originally erected in 1848 to spin raw cotton before switching to woollen blankets in 1894 when international cotton prices surged."
+        },
+        {
+          "speaker": "Guide",
+          "voice": "gb-female",
+          "text": "Before we begin, please note that the rooftop chimney viewing deck is shut today — not because of high winds, as you might guess, but while conservators repaint the iron railings."
+        },
+        {
+          "speaker": "Guide",
+          "voice": "gb-female",
+          "text": "At 11:30 our engineers will fire up the original cast-iron steam loom for ten minutes; complimentary foam earplugs are available from any gallery steward."
+        },
+        {
+          "speaker": "Guide",
+          "voice": "gb-female",
+          "text": "For lunch, our canal-side tearoom offers sandwiches daily, while today's mill-worker special is traditional Lancashire hotpot served with pickled red cabbage."
+        },
+        {
+          "speaker": "Guide",
+          "voice": "gb-female",
+          "text": "If you need a tactile Braille floor map, bypass the crowded ticket desk and ask at the green information kiosk inside the main atrium."
+        },
+        {
+          "speaker": "Guide",
+          "voice": "gb-female",
+          "text": "Now let's walk through the five restored rooms on your floor plan. First, the Engine House at the north end houses our gleaming twin-cylinder beam engine and copper boiler gauges."
+        },
+        {
+          "speaker": "Guide",
+          "voice": "gb-female",
+          "text": "Moving east along the canal wall, the Carding Loft displays combed raw wool bales alongside giant wooden rollers that aligned fibres before spinning."
+        },
+        {
+          "speaker": "Guide",
+          "voice": "gb-female",
+          "text": "Directly beneath the skylight, the Weaving Shed holds twelve restored power looms and a soundproof booth playing recorded memories of former mill hands."
+        },
+        {
+          "speaker": "Guide",
+          "voice": "gb-female",
+          "text": "In the south-west corner, the Dyeing Vault exhibits nineteenth-century copper vats and glass jars of natural indigo and madder root."
+        },
+        {
+          "speaker": "Guide",
+          "voice": "gb-female",
+          "text": "Finally, the Counting House beside the courtyard gate recreates the Victorian manager's office, complete with handwritten wage ledgers and brass timekeeping clocks."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p2-g1",
+          "rangeLabel": "Questions 11–15",
+          "instruction": "Choose the correct letter, A, B or C.",
+          "type": "mcq",
+          "questions": [
+            {
+              "number": 11,
+              "type": "mcq",
+              "prompt": "Why did Albion Mill switch from spinning cotton to producing woollen blankets in 1894?",
+              "options": [
+                "A. A fire destroyed the original cotton machinery.",
+                "B. Global cotton prices rose sharply.",
+                "C. Local sheep farmers bought the building."
+              ],
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "The guide explains the mill switched to woollen blankets in 1894 'when international cotton prices surged'. (আন্তর্জাতিক বাজারে তুলার দাম বেড়ে যাওয়ায় মিলটি পশমি কম্বল তৈরিতে চলে যায়।)"
+            },
+            {
+              "number": 12,
+              "type": "mcq",
+              "prompt": "Why is the rooftop chimney viewing deck closed today?",
+              "options": [
+                "A. Strong winds make the platform unsafe.",
+                "B. Conservators are repainting the iron railings.",
+                "C. Brickwork near the chimney is being replaced."
+              ],
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "The guide rules out high winds and says it is closed 'while conservators repaint the iron railings'. (লোহার রেলিংয়ে নতুন রং করার কারণে এটি বন্ধ রয়েছে।)"
+            },
+            {
+              "number": 13,
+              "type": "mcq",
+              "prompt": "What free item can visitors collect from gallery stewards before the 11:30 steam loom demonstration?",
+              "options": [
+                "A. Foam earplugs",
+                "B. Safety goggles",
+                "C. Cotton yarn samples"
+              ],
+              "answer": "A",
+              "acceptedAnswers": ["A"],
+              "explanation": "The guide notes that 'complimentary foam earplugs are available from any gallery steward' before the steam loom runs. (গ্যালারি স্টুয়ার্ডদের কাছ থেকে ফ্রি ফোম ইয়ারপ্লাগ নেওয়া যাবে।)"
+            },
+            {
+              "number": 14,
+              "type": "mcq",
+              "prompt": "Which dish is featured as today's special at the canal-side tearoom?",
+              "options": [
+                "A. Toasted cheese sandwiches",
+                "B. Lancashire hotpot with pickled cabbage",
+                "C. Roasted vegetable soup"
+              ],
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "Sandwiches are served daily, while 'today's mill-worker special is traditional Lancashire hotpot served with pickled red cabbage.' (ল্যাঙ্কাশায়ার হটপট আজকের বিশেষ খাবার।)"
+            },
+            {
+              "number": 15,
+              "type": "mcq",
+              "prompt": "Where should visitors go to obtain a tactile Braille floor map?",
+              "options": [
+                "A. The main ticket desk",
+                "B. The canal-side tearoom",
+                "C. The green information kiosk in the atrium"
+              ],
+              "answer": "C",
+              "acceptedAnswers": ["C"],
+              "explanation": "The guide advises bypassing the ticket desk and asking 'at the green information kiosk inside the main atrium'. (প্রধান অ্যাট্রিয়ামের সবুজ তথ্য কিয়স্ক থেকে ব্রেইল ম্যাপ পাওয়া যাবে।)"
+            }
+          ]
+        },
+        {
+          "id": "p2-g2",
+          "rangeLabel": "Questions 16–20",
+          "instruction": "What is displayed in each restored room on the mill floor plan? Choose FIVE answers from the box and write the correct letter, A–G, next to Questions 16–20.",
+          "type": "match",
+          "sharedOptions": [
+            "A. Restored power looms and audio interviews with past workers",
+            "B. Copper vats and jars of natural plant dyes",
+            "C. A twin-cylinder beam engine and boiler gauges",
+            "D. Victorian wage ledgers and brass timekeeping clocks",
+            "E. Wool bales and large wooden fibre-aligning rollers",
+            "F. Interactive sewing workshops for schoolchildren",
+            "G. Historic canal barges and cargo cranes"
+          ],
+          "questions": [
+            {
+              "number": 16,
+              "type": "match",
+              "prompt": "Engine House",
+              "answer": "C",
+              "acceptedAnswers": ["C"],
+              "explanation": "The Engine House 'houses our gleaming twin-cylinder beam engine and copper boiler gauges.' (ইঞ্জিন হাউসে বিম ইঞ্জিন ও বয়লার গেজ রয়েছে।)"
+            },
+            {
+              "number": 17,
+              "type": "match",
+              "prompt": "Carding Loft",
+              "answer": "E",
+              "acceptedAnswers": ["E"],
+              "explanation": "The Carding Loft 'displays combed raw wool bales alongside giant wooden rollers that aligned fibres before spinning.' (কার্ডিং লফটে পশমের গাঁট ও কাঠের রোলার রয়েছে।)"
+            },
+            {
+              "number": 18,
+              "type": "match",
+              "prompt": "Weaving Shed",
+              "answer": "A",
+              "acceptedAnswers": ["A"],
+              "explanation": "The Weaving Shed 'holds twelve restored power looms and a soundproof booth playing recorded memories of former mill hands.' (উইভিং শেডে পাওয়ার লুম ও প্রাক্তন কর্মীদের রেকর্ড করা স্মৃতি রয়েছে।)"
+            },
+            {
+              "number": 19,
+              "type": "match",
+              "prompt": "Dyeing Vault",
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "The Dyeing Vault 'exhibits nineteenth-century copper vats and glass jars of natural indigo and madder root.' (ডাইং ভল্টে তামার ভ্যাট ও প্রাকৃতিক রঙের জার রয়েছে।)"
+            },
+            {
+              "number": 20,
+              "type": "match",
+              "prompt": "Counting House",
+              "answer": "D",
+              "acceptedAnswers": ["D"],
+              "explanation": "The Counting House recreates the manager's office 'with handwritten wage ledgers and brass timekeeping clocks.' (কাউন্টিং হাউসে মজুরির খাতা ও পিতলের ঘড়ি রয়েছে।)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "title": "Acoustic Bat Monitoring Urban Ecology Paper",
+      "context": "You will hear two ecology students, Sophie and Marcus, discussing their urban bat acoustic monitoring paper with their Australian tutor, Dr. Reid.",
+      "audioFile": "audio/ielts/test_27/part_3.mp3",
+      "transcript": [
+        {
+          "speaker": "Tutor",
+          "voice": "au-male",
+          "text": "Morning, Sophie and Marcus. I've reviewed your draft on urban bat activity. Why rely on ultrasonic detectors rather than thermal cameras?"
+        },
+        {
+          "speaker": "Sophie",
+          "voice": "gb-female",
+          "text": "Thermal cameras spot silhouettes well, but they can't separate closely related pipistrelle species. Ultrasonic recorders capture species-specific echolocation frequencies automatically all night."
+        },
+        {
+          "speaker": "Marcus",
+          "voice": "us-male",
+          "text": "We initially mounted detectors beside busy arterial roads, but heavy truck rumble masked low-frequency calls, so we relocated them to canal towpaths and pocket parks."
+        },
+        {
+          "speaker": "Tutor",
+          "voice": "au-male",
+          "text": "Smart adjustment. One methodological snag caught my eye, though — your automated classifier mislabelled almost twelve percent of bush-cricket chirps as bat feeding buzzes."
+        },
+        {
+          "speaker": "Sophie",
+          "voice": "gb-female",
+          "text": "Yes, that was frustrating! Instead of discarding July's recordings, we manually audited every spectrogram above forty kilohertz to remove insect false positives."
+        },
+        {
+          "speaker": "Marcus",
+          "voice": "us-male",
+          "text": "What surprised us most wasn't tree cover — it was street lighting. Warm amber LEDs attracted three times more foraging passes than harsh blue-white lamps."
+        },
+        {
+          "speaker": "Tutor",
+          "voice": "au-male",
+          "text": "Fascinating result for city planners. Let's quickly agree on revisions for your five paper sections before Monday."
+        },
+        {
+          "speaker": "Sophie",
+          "voice": "gb-female",
+          "text": "For the Introduction, I'll condense the European bat decline statistics so we reach our research question sooner. In Site Selection, I'll add a map showing streetlight wavelengths."
+        },
+        {
+          "speaker": "Marcus",
+          "voice": "us-male",
+          "text": "I'll update the Acoustic Processing section to explain our manual spectrogram check. For the Discussion, I'll link our LED findings to the Bristol urban lighting guidelines."
+        },
+        {
+          "speaker": "Tutor",
+          "voice": "au-male",
+          "text": "Great. And in your Conclusion, drop the speculative budget estimates and end with two concrete recommendations for municipal lighting engineers."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p3-g1",
+          "rangeLabel": "Questions 21–25",
+          "instruction": "Choose the correct letter, A, B or C.",
+          "type": "mcq",
+          "questions": [
+            {
+              "number": 21,
+              "type": "mcq",
+              "prompt": "Why did the students choose ultrasonic detectors instead of thermal cameras?",
+              "options": [
+                "A. Thermal cameras drained their batteries too quickly overnight.",
+                "B. Ultrasonic detectors can distinguish between similar bat species.",
+                "C. Ultrasonic detectors were cheaper to rent from the university."
+              ],
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "Sophie explains that thermal cameras 'can't separate closely related pipistrelle species', whereas ultrasonic recorders capture species-specific echolocation frequencies. (আল্ট্রাসনিক ডিটেক্টর কাছাকাছি প্রজাতির বাদুড় আলাদা করতে পারে।)"
+            },
+            {
+              "number": 22,
+              "type": "mcq",
+              "prompt": "Why did the students move their recording equipment away from main roads?",
+              "options": [
+                "A. Truck noise interfered with low-frequency bat calls.",
+                "B. City councils refused permission to use roadside lampposts.",
+                "C. Several detectors were damaged by passing cyclists."
+              ],
+              "answer": "A",
+              "acceptedAnswers": ["A"],
+              "explanation": "Marcus says 'heavy truck rumble masked low-frequency calls, so we relocated them to canal towpaths and pocket parks.' (ভারী ট্রাকের শব্দ কম-ফ্রিকোয়েন্সির বাদুড়ের ডাক ঢেকে দিচ্ছিল।)"
+            },
+            {
+              "number": 23,
+              "type": "mcq",
+              "prompt": "What problem did Dr. Reid identify in the students' data classification?",
+              "options": [
+                "A. Rainstorms erased almost twelve percent of the audio files.",
+                "B. The software mistook insect sounds for bat feeding calls.",
+                "C. The microphones failed to detect calls above forty kilohertz."
+              ],
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "Dr. Reid points out that 'your automated classifier mislabelled almost twelve percent of bush-cricket chirps as bat feeding buzzes.' (সফটওয়্যারটি পোকার ডাককে ভুল করে বাদুড়ের ডাক হিসেবে চিহ্নিত করেছিল।)"
+            },
+            {
+              "number": 24,
+              "type": "mcq",
+              "prompt": "How did Sophie and Marcus resolve the classification errors in July's dataset?",
+              "options": [
+                "A. They deleted all recordings collected during July.",
+                "B. They purchased a newer commercial software package.",
+                "C. They checked high-frequency spectrograms by hand to filter out insects."
+              ],
+              "answer": "C",
+              "acceptedAnswers": ["C"],
+              "explanation": "Sophie says 'we manually audited every spectrogram above forty kilohertz to remove insect false positives.' (তারা হাতে-কলমে স্পেকট্রোগ্রাম পরীক্ষা করে পোকার শব্দ বাদ দিয়েছে।)"
+            },
+            {
+              "number": 25,
+              "type": "mcq",
+              "prompt": "Which finding surprised the students most?",
+              "options": [
+                "A. Bats hunted far more actively near warm amber LED streetlights than blue-white ones.",
+                "B. Bats completely avoided canal towpaths during summer months.",
+                "C. Dense tree canopy reduced ultrasonic signal range by half."
+              ],
+              "answer": "A",
+              "acceptedAnswers": ["A"],
+              "explanation": "Marcus states their biggest surprise was street lighting: 'Warm amber LEDs attracted three times more foraging passes than harsh blue-white lamps.' (নীল-সাদা আলোর চেয়ে অ্যাম্বার এলইডি আলোর কাছে বাদুড় তিনগুণ বেশি শিকার করেছে।)"
+            }
+          ]
+        },
+        {
+          "id": "p3-g2",
+          "rangeLabel": "Questions 26–30",
+          "instruction": "What revision is planned for each section of the paper? Choose FIVE answers from the box and write the correct letter, A–G, next to Questions 26–30.",
+          "type": "match",
+          "sharedOptions": [
+            "A. Include a map displaying streetlight wavelengths",
+            "B. Connect LED results to the Bristol lighting guidelines",
+            "C. Trim European population statistics to introduce the research question faster",
+            "D. Remove budget guesses and give practical advice for city engineers",
+            "E. Describe the manual spectrogram verification procedure",
+            "F. Add photographs of each pipistrelle species",
+            "G. Expand the appendix with raw weather logs"
+          ],
+          "questions": [
+            {
+              "number": 26,
+              "type": "match",
+              "prompt": "Introduction",
+              "answer": "C",
+              "acceptedAnswers": ["C"],
+              "explanation": "Sophie will 'condense the European bat decline statistics so we reach our research question sooner.' (ইউরোপীয় পরিসংখ্যান সংক্ষিপ্ত করে দ্রুত মূল প্রশ্নে যাওয়া হবে।)"
+            },
+            {
+              "number": 27,
+              "type": "match",
+              "prompt": "Site Selection",
+              "answer": "A",
+              "acceptedAnswers": ["A"],
+              "explanation": "Sophie says 'In Site Selection, I'll add a map showing streetlight wavelengths.' (স্ট্রিটলাইটের তরঙ্গদৈর্ঘ্য দেখানো একটি মানচিত্র যুক্ত করা হবে।)"
+            },
+            {
+              "number": 28,
+              "type": "match",
+              "prompt": "Acoustic Processing",
+              "answer": "E",
+              "acceptedAnswers": ["E"],
+              "explanation": "Marcus will update Acoustic Processing 'to explain our manual spectrogram check.' (ম্যানুয়াল স্পেকট্রোগ্রাম যাচাই প্রক্রিয়া ব্যাখ্যা করা হবে।)"
+            },
+            {
+              "number": 29,
+              "type": "match",
+              "prompt": "Discussion",
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "Marcus will 'link our LED findings to the Bristol urban lighting guidelines.' (ব্রিস্টল আরবান লাইটিং নির্দেশিকার সাথে ফলাফল যুক্ত করা হবে।)"
+            },
+            {
+              "number": 30,
+              "type": "match",
+              "prompt": "Conclusion",
+              "answer": "D",
+              "acceptedAnswers": ["D"],
+              "explanation": "Dr. Reid advises: 'drop the speculative budget estimates and end with two concrete recommendations for municipal lighting engineers.' (অনুমাননির্ভর বাজেট বাদ দিয়ে প্রকৌশলীদের জন্য দুটি সুনির্দিষ্ট সুপারিশ দেওয়া হবে।)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 4,
+      "title": "Lecture: Reading Ancient Climates from Antarctic Ice Cores",
+      "context": "You will hear a British paleoclimatology professor giving a university lecture on how scientists reconstruct Earth's past atmosphere using deep Antarctic ice cores.",
+      "audioFile": "audio/ielts/test_27/part_4.mp3",
+      "transcript": [
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "Good morning, everyone. Today we'll explore how deep ice cores drilled in Antarctica serve as frozen time capsules of Earth's ancient climate."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "Across the interior Antarctic plateau, temperatures stay below freezing all year, so fresh snow never melts but accumulates steadily season after season."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "As new snowfall piles up, the weight compresses lower layers into a granular transitional stage called firn before sealing them into solid glacial ice."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "Crucially, this compression traps tiny pockets of ancient air as microscopic bubbles, preserving direct samples of greenhouse gases like methane and carbon dioxide."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "To retrieve these records intact, field teams operate electromechanical drills capable of cutting cylindrical ice columns more than three kilometres deep."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "Back in refrigerated laboratories, chemists measure ratios of heavy and light oxygen isotopes in the melted water to reconstruct past surface temperatures."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "Ice layers also capture windblown particles; spikes of mineral dust typically signal colder, drier ice ages when fierce winds swept exposed continents."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "Thin dark bands of volcanic ash and sulphate acid provide precise chronological markers, allowing researchers to synchronise ice cores drilled thousands of kilometres apart."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "The celebrated Dome C core extended our continuous atmospheric archive back eight hundred thousand years, revealing eight complete glacial cycles."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "Current international drilling projects aim to recover continuous ice dating back one point five million years to clarify why Earth's ice-age rhythm abruptly shifted."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p4-g1",
+          "rangeLabel": "Questions 31–40",
+          "instruction": "Complete the lecture notes below. Write ONE WORD ONLY for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 31,
+              "type": "fill",
+              "prompt": "On the interior Antarctic ___, year-round freezing temperatures prevent annual snowfall from melting.",
+              "answer": "plateau",
+              "acceptedAnswers": ["plateau"],
+              "explanation": "The professor states: 'Across the interior Antarctic plateau, temperatures stay below freezing all year'. (সঠিক শব্দ: plateau।)"
+            },
+            {
+              "number": 32,
+              "type": "fill",
+              "prompt": "Under pressure from fresh snow, buried layers first compact into a grainy stage known as ___.",
+              "answer": "firn",
+              "acceptedAnswers": ["firn"],
+              "explanation": "The lecture explains: 'compresses lower layers into a granular transitional stage called firn'. (সঠিক শব্দ: firn।)"
+            },
+            {
+              "number": 33,
+              "type": "fill",
+              "prompt": "Ancient atmospheric samples are preserved inside tiny sealed ___ within the glacial ice.",
+              "answer": "bubbles",
+              "acceptedAnswers": ["bubbles"],
+              "explanation": "The professor says: 'this compression traps tiny pockets of ancient air as microscopic bubbles'. (সঠিক শব্দ: bubbles।)"
+            },
+            {
+              "number": 34,
+              "type": "fill",
+              "prompt": "Trapped air allows scientists to measure historical levels of carbon dioxide and ___.",
+              "answer": "methane",
+              "acceptedAnswers": ["methane"],
+              "explanation": "The lecture mentions 'preserving direct samples of greenhouse gases like methane and carbon dioxide'. (সঠিক শব্দ: methane।)"
+            },
+            {
+              "number": 35,
+              "type": "fill",
+              "prompt": "Field engineers use electromechanical drills to extract cylindrical ice ___ over three kilometres long.",
+              "answer": "columns",
+              "acceptedAnswers": ["columns"],
+              "explanation": "The professor states: 'cutting cylindrical ice columns more than three kilometres deep'. (সঠিক শব্দ: columns।)"
+            },
+            {
+              "number": 36,
+              "type": "fill",
+              "prompt": "In cold laboratories, scientists analyse oxygen ___ in melted ice to calculate ancient temperatures.",
+              "answer": "isotopes",
+              "acceptedAnswers": ["isotopes"],
+              "explanation": "The lecture says: 'chemists measure ratios of heavy and light oxygen isotopes in the melted water'. (সঠিক শব্দ: isotopes।)"
+            },
+            {
+              "number": 37,
+              "type": "fill",
+              "prompt": "High concentrations of mineral ___ in an ice layer usually indicate colder, drier glacial periods.",
+              "answer": "dust",
+              "acceptedAnswers": ["dust"],
+              "explanation": "The professor notes: 'spikes of mineral dust typically signal colder, drier ice ages'. (সঠিক শব্দ: dust।)"
+            },
+            {
+              "number": 38,
+              "type": "fill",
+              "prompt": "Dark layers of volcanic ___ and sulphate acid help align timelines across distant drilling sites.",
+              "answer": "ash",
+              "acceptedAnswers": ["ash"],
+              "explanation": "The lecture states: 'Thin dark bands of volcanic ash and sulphate acid provide precise chronological markers'. (সঠিক শব্দ: ash।)"
+            },
+            {
+              "number": 39,
+              "type": "fill",
+              "prompt": "The Dome C ice core documented eight full glacial ___ spanning 800,000 years.",
+              "answer": "cycles",
+              "acceptedAnswers": ["cycles"],
+              "explanation": "The professor states: 'extended our continuous atmospheric archive back eight hundred thousand years, revealing eight complete glacial cycles.' (সঠিক শব্দ: cycles।)"
+            },
+            {
+              "number": 40,
+              "type": "fill",
+              "prompt": "New drilling missions seek 1.5-million-year-old ice to explain why Earth's ice-age ___ suddenly changed.",
+              "answer": "rhythm",
+              "acceptedAnswers": ["rhythm"],
+              "explanation": "The lecture concludes: 'to clarify why Earth's ice-age rhythm abruptly shifted.' (সঠিক শব্দ: rhythm।)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

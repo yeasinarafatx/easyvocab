@@ -1,0 +1,859 @@
+{
+  "testId": "test-22",
+  "title": "Academic Mock Test 22",
+  "durationMinutes": 32,
+  "parts": [
+    {
+      "part": 1,
+      "title": "Greenacre Community Garden Plot Application",
+      "context": "You will hear a British resident phoning an Australian community garden coordinator to apply for a vegetable plot at Greenacre Community Garden.",
+      "audioFile": "audio/ielts/test_22/part_1.mp3",
+      "transcript": [
+        {
+          "speaker": "Coordinator",
+          "voice": "au-female",
+          "text": "Good morning, Greenacre Community Garden. Chloe speaking. How can I help you today?"
+        },
+        {
+          "speaker": "Oliver",
+          "voice": "gb-male",
+          "text": "Hello Chloe, I'd like to apply for an allotment plot for the spring growing season. Do you still have spaces left?"
+        },
+        {
+          "speaker": "Coordinator",
+          "voice": "au-female",
+          "text": "Yes, we have three plots available right now. Let me take your details. Could I have your full name and street address?"
+        },
+        {
+          "speaker": "Oliver",
+          "voice": "gb-male",
+          "text": "Certainly. It's Oliver Finchley — spelled F-I-N-C-H-L-E-Y — and I live at 42 Bramble Lane."
+        },
+        {
+          "speaker": "Coordinator",
+          "voice": "au-female",
+          "text": "Thanks, Oliver. We offer two plot sizes: a half plot of 6 square metres, or a full raised bed of 12 square metres. Which would you prefer?"
+        },
+        {
+          "speaker": "Oliver",
+          "voice": "gb-male",
+          "text": "Since I'm growing tomatoes and runner beans for my family, I'll take the full 12-metre bed, please. What's the annual fee?"
+        },
+        {
+          "speaker": "Coordinator",
+          "voice": "au-female",
+          "text": "A half plot is 38 pounds, while a full plot is 65 pounds a year, plus a refundable 20-pound key deposit for the tool shed."
+        },
+        {
+          "speaker": "Oliver",
+          "voice": "gb-male",
+          "text": "That sounds very fair. Are tools and compost provided, or should I bring my own equipment?"
+        },
+        {
+          "speaker": "Coordinator",
+          "voice": "au-female",
+          "text": "We supply shared wheelbarrows, watering cans, and organic mulch, though members must bring their own gardening gloves. Also, we're strictly pesticide-free."
+        },
+        {
+          "speaker": "Oliver",
+          "voice": "gb-male",
+          "text": "Great, I prefer organic growing anyway. When is the next orientation session for new plot holders?"
+        },
+        {
+          "speaker": "Coordinator",
+          "voice": "au-female",
+          "text": "Orientation is this Saturday, 14 March, starting at 9:30 a.m. by the greenhouse gate. Please bring a utility bill as proof of local residency."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p1-g1",
+          "rangeLabel": "Questions 1–10",
+          "instruction": "Complete the application form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 1,
+              "type": "fill",
+              "prompt": "Applicant's surname: Oliver ___",
+              "answer": "Finchley",
+              "acceptedAnswers": [
+                "Finchley",
+                "finchley"
+              ],
+              "explanation": "Oliver spells his surname clearly: F-I-N-C-H-L-E-Y. (অলিভার তার পদবি বানান করে বলেন: Finchley।)"
+            },
+            {
+              "number": 2,
+              "type": "fill",
+              "prompt": "Home address: 42 ___ Lane",
+              "answer": "Bramble",
+              "acceptedAnswers": [
+                "Bramble",
+                "bramble"
+              ],
+              "explanation": "Oliver says he lives at '42 Bramble Lane'. (তার ঠিকানা 42 Bramble Lane।)"
+            },
+            {
+              "number": 3,
+              "type": "fill",
+              "prompt": "Chosen plot size: ___ square metres",
+              "answer": "12",
+              "acceptedAnswers": [
+                "12",
+                "twelve"
+              ],
+              "explanation": "Oliver chooses the full raised bed of 'twelve square metres' rather than the 6-square-metre half plot. (তিনি ১২ বর্গমিটারের পূর্ণ প্লটটি বেছে নেন।)"
+            },
+            {
+              "number": 4,
+              "type": "fill",
+              "prompt": "Annual fee for selected plot: £___",
+              "answer": "65",
+              "acceptedAnswers": [
+                "65",
+                "£65",
+                "sixty-five",
+                "sixty five"
+              ],
+              "explanation": "Chloe states that a half plot is £38, 'while a full plot is 65 pounds a year'. (পূর্ণ প্লটের বার্ষিক ফি ৬৫ পাউন্ড।)"
+            },
+            {
+              "number": 5,
+              "type": "fill",
+              "prompt": "Refundable £20 deposit covers a key for the tool ___",
+              "answer": "shed",
+              "acceptedAnswers": [
+                "shed"
+              ],
+              "explanation": "Chloe mentions 'a refundable 20-pound key deposit for the tool shed.' (টুল শেডের চাবির জন্য ২০ পাউন্ড ফেরতযোগ্য ডিপোজিট।)"
+            },
+            {
+              "number": 6,
+              "type": "fill",
+              "prompt": "Shared supplies include watering cans, wheelbarrows, and organic ___",
+              "answer": "mulch",
+              "acceptedAnswers": [
+                "mulch"
+              ],
+              "explanation": "Chloe says: 'We supply shared wheelbarrows, watering cans, and organic mulch'. (বাগান থেকে যৌথভাবে অর্গানিক মালচ সরবরাহ করা হয়।)"
+            },
+            {
+              "number": 7,
+              "type": "fill",
+              "prompt": "Members are required to bring their own gardening ___",
+              "answer": "gloves",
+              "acceptedAnswers": [
+                "gloves"
+              ],
+              "explanation": "Chloe notes: 'members must bring their own gardening gloves.' (সদস্যদের নিজস্ব গার্ডেনিং গ্লাভস আনতে হবে।)"
+            },
+            {
+              "number": 8,
+              "type": "fill",
+              "prompt": "Orientation date: Saturday, ___ March",
+              "answer": "14",
+              "acceptedAnswers": [
+                "14",
+                "14th",
+                "fourteenth"
+              ],
+              "explanation": "Chloe confirms orientation is 'this Saturday, 14 March'. (ওরিয়েন্টেশন শনিবার ১৪ মার্চ।)"
+            },
+            {
+              "number": 9,
+              "type": "fill",
+              "prompt": "Meeting point at 9:30 a.m.: beside the ___ gate",
+              "answer": "greenhouse",
+              "acceptedAnswers": [
+                "greenhouse"
+              ],
+              "explanation": "Chloe says it starts 'at 9:30 a.m. by the greenhouse gate.' (সকাল ৯:৩০-এ গ্রিনহাউস গেটের পাশে দেখা করতে হবে।)"
+            },
+            {
+              "number": 10,
+              "type": "fill",
+              "prompt": "Document needed to prove local residency: a ___ bill",
+              "answer": "utility",
+              "acceptedAnswers": [
+                "utility"
+              ],
+              "explanation": "Chloe asks Oliver to 'bring a utility bill as proof of local residency.' (স্থানীয় বাসিন্দার প্রমাণ হিসেবে ইউটিলিটি বিল আনতে বলা হয়েছে।)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "title": "Historic Harbour Steamship Museum Visitor Guide",
+      "context": "You will hear a British museum curator welcoming visitors aboard a restored Victorian steamship at the Historic Harbour Steamship Museum.",
+      "audioFile": "audio/ielts/test_22/part_2.mp3",
+      "transcript": [
+        {
+          "speaker": "Curator",
+          "voice": "gb-male",
+          "text": "Welcome aboard the SS Meridian at the Historic Harbour Steamship Museum. Launched in 1884 as a mail carrier, she retired in 1931 and opened as a floating museum in 1978."
+        },
+        {
+          "speaker": "Curator",
+          "voice": "gb-male",
+          "text": "Please note one closure: the upper funnel walkway is shut this morning—not for high winds or repainting, but while electricians replace historic brass navigation lamps."
+        },
+        {
+          "speaker": "Curator",
+          "voice": "gb-male",
+          "text": "Inside the timber cabins, photography is welcome, yet please switch off camera flashes, which accelerate fading in our original Victorian silk curtains and hand-tinted maritime maps."
+        },
+        {
+          "speaker": "Curator",
+          "voice": "gb-male",
+          "text": "The Quarterdeck Galley serves tea and scones daily, while today's Harbour Heritage Weekend features freshly baked Cornish pasties from the ship's coal-fired oven."
+        },
+        {
+          "speaker": "Curator",
+          "voice": "gb-male",
+          "text": "When leaving, kindly drop your printed deck map into the oak drop-box beside the gangway arch rather than the ticket kiosk or gift shop."
+        },
+        {
+          "speaker": "Curator",
+          "voice": "gb-male",
+          "text": "Now for five highlights on our ship trail. First, the Engine Room houses a twin-cylinder steam turbine that still turns on compressed air."
+        },
+        {
+          "speaker": "Curator",
+          "voice": "gb-male",
+          "text": "Next door, the Wireless Cabin displays an authentic 1912 Morse-code spark transmitter used to send Atlantic weather warnings."
+        },
+        {
+          "speaker": "Curator",
+          "voice": "gb-male",
+          "text": "On the Bridge, visitors can stand behind the mahogany helm and inspect an antique brass compass mounted in its protective binnacle."
+        },
+        {
+          "speaker": "Curator",
+          "voice": "gb-male",
+          "text": "Finally, the Cargo Hold shows a holographic projection of nineteenth-century spice crates, while the Captain's Salon exhibits hand-painted porcelain tableware from the maiden voyage."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p2-g1",
+          "rangeLabel": "Questions 11–15",
+          "instruction": "Choose the correct letter, A, B or C.",
+          "type": "mcq",
+          "questions": [
+            {
+              "number": 11,
+              "type": "mcq",
+              "prompt": "When did the SS Meridian officially open to the public as a museum?",
+              "options": [
+                "A. In 1884",
+                "B. In 1931",
+                "C. In 1978"
+              ],
+              "answer": "C",
+              "acceptedAnswers": [
+                "C",
+                "1978"
+              ],
+              "explanation": "1884 was her launch year and 1931 was her retirement; she 'opened here as a floating museum in 1978.' (১৯৭৮ সালে এটি ভাসমান জাদুঘর হিসেবে চালু হয়।)"
+            },
+            {
+              "number": 12,
+              "type": "mcq",
+              "prompt": "Why is the upper funnel walkway closed this morning?",
+              "options": [
+                "A. Strong harbour winds make the deck unsafe.",
+                "B. Electricians are replacing antique navigation lamps.",
+                "C. Maintenance staff are repainting the funnel."
+              ],
+              "answer": "B",
+              "acceptedAnswers": [
+                "B"
+              ],
+              "explanation": "The curator explicitly rules out high winds and repainting, explaining electricians are replacing historic brass navigation lamps. (নেভিগেশন ল্যাম্প বদলানোর কাজের জন্য ওয়াকওয়ে বন্ধ রয়েছে।)"
+            },
+            {
+              "number": 13,
+              "type": "mcq",
+              "prompt": "Why must visitors turn off camera flashes inside the ship's cabins?",
+              "options": [
+                "A. Flash light causes fragile fabrics and maps to fade.",
+                "B. Flashes disturb guided audio tours in adjacent rooms.",
+                "C. Reflections on glass cabinets ruin visitor photographs."
+              ],
+              "answer": "A",
+              "acceptedAnswers": [
+                "A"
+              ],
+              "explanation": "The curator states: 'Intense flash light accelerates fading in our original Victorian silk curtains and hand-tinted maritime maps.' (ফ্ল্যাশের তীব্র আলোয় পর্দা ও মানচিত্রের রঙ ফিকে হয়ে যায়।)"
+            },
+            {
+              "number": 14,
+              "type": "mcq",
+              "prompt": "What food item is being offered specially for today's Harbour Heritage Weekend?",
+              "options": [
+                "A. Afternoon tea",
+                "B. Fresh scones",
+                "C. Cornish pasties"
+              ],
+              "answer": "C",
+              "acceptedAnswers": [
+                "C"
+              ],
+              "explanation": "Tea and scones are served daily, whereas today's weekend event features 'freshly baked Cornish pasties'. (কর্নিশ প্যাস্টিজ শুধু আজকের হেরিটেজ উইকেন্ডের বিশেষ খাবার।)"
+            },
+            {
+              "number": 15,
+              "type": "mcq",
+              "prompt": "Where should visitors place their printed deck maps as they leave the ship?",
+              "options": [
+                "A. Inside the oak drop-box near the gangway arch",
+                "B. At the entrance ticket kiosk",
+                "C. On the counter of the museum gift shop"
+              ],
+              "answer": "A",
+              "acceptedAnswers": [
+                "A"
+              ],
+              "explanation": "Visitors are asked to return maps 'to the oak drop-box beside the gangway arch rather than the ticket kiosk or the gift shop.' (গ্যাংওয়ে আর্চের পাশের ওক ড্রপ-বক্সে ম্যাপ জমা দিতে হবে।)"
+            }
+          ]
+        },
+        {
+          "id": "p2-g2",
+          "rangeLabel": "Questions 16–20",
+          "instruction": "What feature can visitors see in each area of the ship? Choose FIVE answers from the box and write the correct letter, A–G, next to Questions 16–20.",
+          "type": "match",
+          "sharedOptions": [
+            "A. A brass compass mounted near a mahogany wheel",
+            "B. Hand-painted porcelain tableware from the maiden voyage",
+            "C. A 1912 Morse-code spark transmitter",
+            "D. Original crew hammocks and sea chests",
+            "E. A twin-cylinder steam turbine turned by compressed air",
+            "F. A holographic display of nineteenth-century spice crates",
+            "G. An interactive weather radar simulator"
+          ],
+          "questions": [
+            {
+              "number": 16,
+              "type": "match",
+              "prompt": "Engine Room",
+              "answer": "E",
+              "acceptedAnswers": [
+                "E"
+              ],
+              "explanation": "The Engine Room houses 'a gleaming twin-cylinder steam turbine that still turns slowly on compressed air.' (Engine Room-এ সংকুচিত বাতাসে চলা স্টিম টারবাইন রয়েছে।)"
+            },
+            {
+              "number": 17,
+              "type": "match",
+              "prompt": "Wireless Cabin",
+              "answer": "C",
+              "acceptedAnswers": [
+                "C"
+              ],
+              "explanation": "The Wireless Cabin displays 'an authentic 1912 Morse-code spark transmitter'. (Wireless Cabin-এ ১৯১২ সালের মোর্স-কোড ট্রান্সমিটার রয়েছে।)"
+            },
+            {
+              "number": 18,
+              "type": "match",
+              "prompt": "Bridge",
+              "answer": "A",
+              "acceptedAnswers": [
+                "A"
+              ],
+              "explanation": "On the Bridge, visitors stand behind the mahogany helm and inspect 'an antique brass compass mounted in a protective binnacle.' (Bridge-এ মেহগনি হেলম ও পিতলের কম্পাস রয়েছে।)"
+            },
+            {
+              "number": 19,
+              "type": "match",
+              "prompt": "Cargo Hold",
+              "answer": "F",
+              "acceptedAnswers": [
+                "F"
+              ],
+              "explanation": "The Cargo Hold presents 'a holographic projection of nineteenth-century spice crates'. (Cargo Hold-এ উনিশ শতকের মসলার ক্রেটের হলোগ্রাফিক প্রদর্শনী আছে।)"
+            },
+            {
+              "number": 20,
+              "type": "match",
+              "prompt": "Captain's Salon",
+              "answer": "B",
+              "acceptedAnswers": [
+                "B"
+              ],
+              "explanation": "The Captain's Salon displays 'hand-painted porcelain tableware commissioned for the ship's maiden voyage.' (Captain's Salon-এ প্রথম যাত্রার হাতে আঁকা চীনামাটির বাসন রয়েছে।)"
+            }
+          ],
+          "mapDiagram": {
+            "title": "Historic Steamship Museum — Site Plan",
+            "kind": "plan",
+            "compass": true,
+            "features": [
+              {
+                "label": "Ticket Desk",
+                "x": 240,
+                "y": 295,
+                "w": 120,
+                "h": 30,
+                "style": "entrance"
+              },
+              {
+                "label": "Dry Dock Basin",
+                "x": 40,
+                "y": 35,
+                "w": 520,
+                "h": 72,
+                "style": "water"
+              },
+              {
+                "label": "Boardwalk",
+                "x": 40,
+                "y": 120,
+                "w": 520,
+                "h": 28,
+                "style": "road"
+              },
+              {
+                "label": "Engine Hall",
+                "x": 55,
+                "y": 168,
+                "w": 175,
+                "h": 100,
+                "style": "building"
+              },
+              {
+                "label": "Shipyard Plaza",
+                "x": 255,
+                "y": 168,
+                "w": 110,
+                "h": 100,
+                "style": "park"
+              },
+              {
+                "label": "Archive Wing",
+                "x": 390,
+                "y": 168,
+                "w": 155,
+                "h": 100,
+                "style": "building"
+              }
+            ],
+            "pins": [
+              {
+                "letter": "A",
+                "x": 115,
+                "y": 95
+              },
+              {
+                "letter": "B",
+                "x": 255,
+                "y": 95
+              },
+              {
+                "letter": "C",
+                "x": 445,
+                "y": 95
+              },
+              {
+                "letter": "D",
+                "x": 115,
+                "y": 220
+              },
+              {
+                "letter": "E",
+                "x": 300,
+                "y": 215
+              },
+              {
+                "letter": "F",
+                "x": 465,
+                "y": 235
+              },
+              {
+                "letter": "G",
+                "x": 190,
+                "y": 265
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "title": "Smart Soil-Moisture Irrigation Sensors Field Trial",
+      "context": "You will hear a British agricultural engineering tutor discussing a field trial of smart soil-moisture irrigation sensors with two students, Ethan and Callum.",
+      "audioFile": "audio/ielts/test_22/part_3.mp3",
+      "transcript": [
+        {
+          "speaker": "Dr. Bennett",
+          "voice": "gb-female",
+          "text": "Morning, Ethan and Callum. Let's review your field trial comparing smart soil-moisture sensors with traditional timer-based drip irrigation."
+        },
+        {
+          "speaker": "Ethan",
+          "voice": "us-male",
+          "text": "Thanks, Dr. Bennett. We predicted sensor-guided plots would cut water use by about fifteen percent, yet over eight weeks they actually saved thirty-two percent without reducing tomato yields."
+        },
+        {
+          "speaker": "Callum",
+          "voice": "gb-male",
+          "text": "What frustrated us mid-trial wasn't battery life or software crashes—the solar nodes held charge fine—but heavy clay soil clumping around two probes and skewing capacitance readings."
+        },
+        {
+          "speaker": "Dr. Bennett",
+          "voice": "gb-female",
+          "text": "Clay shrinkage is a classic calibration headache. How did you validate whether the wireless probes matched true soil moisture?"
+        },
+        {
+          "speaker": "Ethan",
+          "voice": "us-male",
+          "text": "Rather than trusting factory charts, we collected core samples twice weekly, weighed them wet, oven-dried them overnight, and calculated gravimetric moisture directly."
+        },
+        {
+          "speaker": "Dr. Bennett",
+          "voice": "gb-female",
+          "text": "Sound methodology. Did the participating growers mention any barrier to adopting these kits commercially?"
+        },
+        {
+          "speaker": "Callum",
+          "voice": "gb-male",
+          "text": "Surprisingly, most farmers didn't object to the upfront hardware price; their biggest hesitation was paying recurring monthly cloud-subscription fees just to view their own field data."
+        },
+        {
+          "speaker": "Dr. Bennett",
+          "voice": "gb-female",
+          "text": "Good insight for your discussion section. Now, let's check how you'll structure the five report chapters."
+        },
+        {
+          "speaker": "Ethan",
+          "voice": "us-male",
+          "text": "The Literature Review will critique earlier desert drip-irrigation studies, the Sensor Calibration chapter will detail our oven-drying error curves, and Water Savings Analysis will compare weekly irrigation volumes."
+        },
+        {
+          "speaker": "Callum",
+          "voice": "gb-male",
+          "text": "Then Farmer Feedback will summarise our grower interviews on subscription costs, while Future Recommendations will propose open-source local gateways that eliminate monthly data charges."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p3-g1",
+          "rangeLabel": "Questions 21–25",
+          "instruction": "Choose the correct letter, A, B or C.",
+          "type": "mcq",
+          "questions": [
+            {
+              "number": 21,
+              "type": "mcq",
+              "prompt": "What surprised the students most about the sensor-guided irrigation plots?",
+              "options": [
+                "A. Water savings were more than double their initial estimate.",
+                "B. Tomato yields dropped slightly during dry weeks.",
+                "C. Timer-based drip plots used less water overall."
+              ],
+              "answer": "A",
+              "acceptedAnswers": [
+                "A"
+              ],
+              "explanation": "Ethan explains they predicted 15% water savings, 'yet over eight weeks they actually saved thirty-two percent without reducing tomato yields.' (১৫% অনুমান করলেও আসলে ৩২% পানি সাশ্রয় হয়েছে।)"
+            },
+            {
+              "number": 22,
+              "type": "mcq",
+              "prompt": "What technical problem disrupted the students' measurements halfway through the trial?",
+              "options": [
+                "A. Solar battery nodes ran out of power.",
+                "B. Logging software crashed repeatedly.",
+                "C. Dense clay clumped around two probes and distorted readings."
+              ],
+              "answer": "C",
+              "acceptedAnswers": [
+                "C"
+              ],
+              "explanation": "Callum rules out battery life and software crashes, explaining 'heavy clay soil clumping around two probes and skewing capacitance readings.' (ঘন এঁটেল মাটি প্রোবের চারপাশে জমে রিডিং বিকৃত করেছিল।)"
+            },
+            {
+              "number": 23,
+              "type": "mcq",
+              "prompt": "How did Ethan and Callum verify the accuracy of the wireless probes?",
+              "options": [
+                "A. By comparing them against factory calibration charts",
+                "B. By weighing and oven-drying soil core samples twice a week",
+                "C. By asking participating farmers to check soil dampness by hand"
+              ],
+              "answer": "B",
+              "acceptedAnswers": [
+                "B"
+              ],
+              "explanation": "Ethan says rather than trusting factory charts, 'we collected core samples twice weekly, weighed them wet, oven-dried them overnight, and calculated gravimetric moisture directly.' (সপ্তাহে দুবার মাটির নমুনা ওভেনে শুকিয়ে ওজন মেপে যাচাই করা হয়েছিল।)"
+            },
+            {
+              "number": 24,
+              "type": "mcq",
+              "prompt": "What was the farmers' main reservation about adopting the sensor kits commercially?",
+              "options": [
+                "A. Ongoing monthly cloud fees to access their own data",
+                "B. The high initial purchase price of the hardware",
+                "C. The time needed to bury probes in clay fields"
+              ],
+              "answer": "A",
+              "acceptedAnswers": [
+                "A"
+              ],
+              "explanation": "Callum notes farmers did not object to upfront hardware price; 'their biggest hesitation was paying recurring monthly cloud-subscription fees just to view their own field data.' (নিজেদের ডেটা দেখার জন্য মাসিক ক্লাউড সাবস্ক্রিপশন ফি দিতে কৃষকদের মূল আপত্তি ছিল।)"
+            },
+            {
+              "number": 25,
+              "type": "mcq",
+              "prompt": "What solution do the students plan to suggest to lower ongoing costs for growers?",
+              "options": [
+                "A. Government subsidies for commercial cloud platforms",
+                "B. Open-source local gateways that avoid monthly data fees",
+                "C. Returning to manual timers during autumn harvests"
+              ],
+              "answer": "B",
+              "acceptedAnswers": [
+                "B"
+              ],
+              "explanation": "Callum says Future Recommendations 'will propose open-source local gateways that eliminate monthly data charges.' (মাসিক ফি এড়াতে ওপেন-সোর্স লোকাল গেটওয়ে প্রস্তাব করা হবে।)"
+            }
+          ]
+        },
+        {
+          "id": "p3-g2",
+          "rangeLabel": "Questions 26–30",
+          "instruction": "What content will each chapter of the students' report focus on? Choose FIVE answers from the box and write the correct letter, A–G, next to Questions 26–30.",
+          "type": "match",
+          "sharedOptions": [
+            "A. Oven-drying error curves for probe accuracy",
+            "B. Interviews with farmers regarding subscription fees",
+            "C. Open-source local gateways to remove monthly charges",
+            "D. Critique of earlier desert drip-irrigation studies",
+            "E. Side-by-side comparison of weekly irrigation volumes",
+            "F. Chemical fertiliser runoff measurements",
+            "G. Satellite rainfall maps from the past decade"
+          ],
+          "questions": [
+            {
+              "number": 26,
+              "type": "match",
+              "prompt": "Literature Review",
+              "answer": "D",
+              "acceptedAnswers": [
+                "D"
+              ],
+              "explanation": "Ethan states: 'The Literature Review will critique earlier desert drip-irrigation studies'. (Literature Review-এ পূর্ববর্তী মরু অঞ্চলের ড্রিপ-সেচ গবেষণার পর্যালোচনা থাকবে।)"
+            },
+            {
+              "number": 27,
+              "type": "match",
+              "prompt": "Sensor Calibration",
+              "answer": "A",
+              "acceptedAnswers": [
+                "A"
+              ],
+              "explanation": "Ethan notes: 'the Sensor Calibration chapter will detail our oven-drying error curves'. (Sensor Calibration অধ্যায়ে ওভেন-ড্রাইং এরর কার্ভ থাকবে।)"
+            },
+            {
+              "number": 28,
+              "type": "match",
+              "prompt": "Water Savings Analysis",
+              "answer": "E",
+              "acceptedAnswers": [
+                "E"
+              ],
+              "explanation": "Ethan explains: 'Water Savings Analysis will compare weekly irrigation volumes.' (Water Savings Analysis-এ সাপ্তাহিক সেচের পানির পরিমাণের তুলনা থাকবে।)"
+            },
+            {
+              "number": 29,
+              "type": "match",
+              "prompt": "Farmer Feedback",
+              "answer": "B",
+              "acceptedAnswers": [
+                "B"
+              ],
+              "explanation": "Callum states: 'Farmer Feedback will summarise our grower interviews on subscription costs'. (Farmer Feedback-এ সাবস্ক্রিপশন খরচ নিয়ে কৃষকদের সাক্ষাৎকার থাকবে।)"
+            },
+            {
+              "number": 30,
+              "type": "match",
+              "prompt": "Future Recommendations",
+              "answer": "C",
+              "acceptedAnswers": [
+                "C"
+              ],
+              "explanation": "Callum notes: 'Future Recommendations will propose open-source local gateways that eliminate monthly data charges.' (Future Recommendations-এ ওপেন-সোর্স লোকাল গেটওয়ের প্রস্তাব থাকবে।)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 4,
+      "title": "Lecture: The Parallel Evolution of Early Human Writing Systems",
+      "context": "You will hear an Australian linguistics professor giving a university lecture on how early human writing systems emerged independently across ancient civilisations.",
+      "audioFile": "audio/ielts/test_22/part_4.mp3",
+      "transcript": [
+        {
+          "speaker": "Professor",
+          "voice": "au-male",
+          "text": "Today we examine one of humanity's greatest inventions: writing. Unlike speech, true writing emerged independently in only four regions—Mesopotamia, Egypt, China, and Mesoamerica."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "au-male",
+          "text": "Contrary to romantic myths, early scripts did not start as poetry. In Sumer around 3200 BCE, temple officials developed cuneiform mainly to track barley rations, livestock, and taxes."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "au-male",
+          "text": "Scribes pressed a cut reed stylus into damp clay tablets, leaving angular marks that baked hard in the sun—explaining why thousands of Sumerian ledgers still survive."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "au-male",
+          "text": "A key breakthrough arrived with the rebus principle, where a picture of a concrete object was borrowed to represent an abstract word with the same sound."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "au-male",
+          "text": "In ancient Egypt, sacred hieroglyphs adorned stone monuments, yet everyday clerks relied on a faster cursive script brushed in ink onto sheets of papyrus."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "au-male",
+          "text": "Meanwhile, China's earliest surviving inscriptions—from the Shang dynasty around 1200 BCE—were carved onto tortoise shells and ox bones for royal divination rituals."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "au-male",
+          "text": "In Mesoamerica, Maya scribes engineered a logosyllabic script recording dynastic histories, astronomical eclipses, and calendar cycles on folded bark books called codices."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "au-male",
+          "text": "Later, Phoenician traders condensed complex syllabaries into a compact twenty-two-letter consonant alphabet that merchants could learn in weeks."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "au-male",
+          "text": "When ancient Greeks adapted that script by adding dedicated symbols for vowels, literacy spread beyond palace elites, shaping modern alphabets worldwide."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p4-g1",
+          "rangeLabel": "Questions 31–40",
+          "instruction": "Complete the lecture notes below. Write ONE WORD ONLY for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 31,
+              "type": "fill",
+              "prompt": "Early Sumerian cuneiform was created by temple officials mainly to record livestock, taxes, and ___ rations.",
+              "answer": "barley",
+              "acceptedAnswers": [
+                "barley"
+              ],
+              "explanation": "The professor states cuneiform was developed 'primarily to track barley rations, livestock, and tax receipts.' (প্রাচীন সুমেরে যব বা barley রেশন হিসাব রাখতে কিউনিফর্ম তৈরি হয়।)"
+            },
+            {
+              "number": 32,
+              "type": "fill",
+              "prompt": "Sumerian scribes impressed angular marks into wet clay tablets using a sharpened ___ stylus.",
+              "answer": "reed",
+              "acceptedAnswers": [
+                "reed"
+              ],
+              "explanation": "The lecture notes: 'Scribes pressed a cut reed stylus into damp clay tablets'. (নলখাগড়া বা reed-এর কলম দিয়ে কাদামাটির ফলকে লেখা হতো।)"
+            },
+            {
+              "number": 33,
+              "type": "fill",
+              "prompt": "The ___ principle allowed an object's picture to stand for an abstract word with an identical sound.",
+              "answer": "rebus",
+              "acceptedAnswers": [
+                "rebus"
+              ],
+              "explanation": "The professor describes 'the rebus principle, where a picture representing a concrete object was borrowed to signify an abstract word sharing the same spoken sound.' (সঠিক শব্দ: rebus।)"
+            },
+            {
+              "number": 34,
+              "type": "fill",
+              "prompt": "While Egyptian hieroglyphs decorated monuments, daily clerks wrote a faster cursive script on ___.",
+              "answer": "papyrus",
+              "acceptedAnswers": [
+                "papyrus"
+              ],
+              "explanation": "The professor explains everyday clerks 'relied on a faster cursive script painted in ink onto sheets of papyrus.' (দৈনন্দিন কাজে প্যাপিরাসে লেখা হতো।)"
+            },
+            {
+              "number": 35,
+              "type": "fill",
+              "prompt": "Shang dynasty Chinese inscriptions were carved into ox bones and ___ shells.",
+              "answer": "tortoise",
+              "acceptedAnswers": [
+                "tortoise"
+              ],
+              "explanation": "The lecture states China's earliest inscriptions 'were carved onto tortoise shells and ox bones'. (কচ্ছপের খোলস বা tortoise shells-এ খোদাই করা হতো।)"
+            },
+            {
+              "number": 36,
+              "type": "fill",
+              "prompt": "Early Shang inscriptions were produced primarily for royal ___ rituals.",
+              "answer": "divination",
+              "acceptedAnswers": [
+                "divination"
+              ],
+              "explanation": "The professor says they were carved 'for royal divination rituals.' (রাজকীয় ভবিষ্যদ্বাণী বা divination আচারের জন্য ব্যবহৃত হতো।)"
+            },
+            {
+              "number": 37,
+              "type": "fill",
+              "prompt": "Maya scribes documented royal lineages, calendar cycles, and astronomical ___.",
+              "answer": "eclipses",
+              "acceptedAnswers": [
+                "eclipses"
+              ],
+              "explanation": "The lecture mentions recording 'dynastic histories, astronomical eclipses, and intricate calendar cycles'. (মায়া লিপিকাররা জ্যোতির্বৈজ্ঞানিক গ্রহণ বা eclipses নথিভুক্ত করতেন।)"
+            },
+            {
+              "number": 38,
+              "type": "fill",
+              "prompt": "Maya bark-paper folding books are referred to as ___.",
+              "answer": "codices",
+              "acceptedAnswers": [
+                "codices"
+              ],
+              "explanation": "The professor specifies 'on folded bark books called codices.' (গাছের ছালের ভাঁজ করা বইগুলোকে codices বলা হয়।)"
+            },
+            {
+              "number": 39,
+              "type": "fill",
+              "prompt": "Phoenician seafarers developed a streamlined twenty-two-letter ___ alphabet for rapid learning.",
+              "answer": "consonant",
+              "acceptedAnswers": [
+                "consonant"
+              ],
+              "explanation": "The lecture states Phoenician traders created 'a compact twenty-two-letter consonant alphabet'. (ফিনিশীয়রা ২২ অক্ষরের ব্যঞ্জনবর্ণ বা consonant বর্ণমালা তৈরি করে।)"
+            },
+            {
+              "number": 40,
+              "type": "fill",
+              "prompt": "Ancient Greeks broadened literacy by adding distinct letters for ___ to the Phoenician script.",
+              "answer": "vowels",
+              "acceptedAnswers": [
+                "vowels"
+              ],
+              "explanation": "The professor explains that Greeks adapted the script 'by assigning dedicated symbols to vowels'. (গ্রিকরা স্বরবর্ণ বা vowels-এর জন্য আলাদা প্রতীক যোগ করে।)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

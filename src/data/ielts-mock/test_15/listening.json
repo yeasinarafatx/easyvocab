@@ -77,7 +77,10 @@
               "type": "fill",
               "prompt": "Runner's surname: Chloe ___",
               "answer": "Maddison",
-              "acceptedAnswers": ["Maddison", "maddison"],
+              "acceptedAnswers": [
+                "Maddison",
+                "maddison"
+              ],
               "explanation": "Chloe spells her surname clearly: M-A-D-D-I-S-O-N. (ক্লোয়ি তার পদবি বানান করে বলেন: Maddison।)"
             },
             {
@@ -85,7 +88,10 @@
               "type": "fill",
               "prompt": "Local street address: 24 ___ Avenue",
               "answer": "Kingfisher",
-              "acceptedAnswers": ["Kingfisher", "kingfisher"],
+              "acceptedAnswers": [
+                "Kingfisher",
+                "kingfisher"
+              ],
               "explanation": "Chloe says she is staying at '24 Kingfisher Avenue'. (তার ঠিকানা 24 Kingfisher Avenue।)"
             },
             {
@@ -93,7 +99,10 @@
               "type": "fill",
               "prompt": "Selected race distance: ___ kilometres",
               "answer": "10",
-              "acceptedAnswers": ["10", "ten"],
+              "acceptedAnswers": [
+                "10",
+                "ten"
+              ],
               "explanation": "She mentions the half marathon as a distractor, then chooses the 10-kilometre event due to a recent ankle injury. (গোড়ালির চোটের কারণে তিনি 10 কিলোমিটার দৌড় বেছে নেন।)"
             },
             {
@@ -101,7 +110,10 @@
               "type": "fill",
               "prompt": "Current entry fee: £___",
               "answer": "32",
-              "acceptedAnswers": ["32", "£32"],
+              "acceptedAnswers": [
+                "32",
+                "£32"
+              ],
               "explanation": "Oliver says the fee was £28 last year, 'though this season it's 32 pounds'. (গত বছর ২৮ পাউন্ড ছিল, এ বছর ফি ৩২ পাউন্ড।)"
             },
             {
@@ -109,7 +121,9 @@
               "type": "fill",
               "prompt": "Fee includes a jersey and a timing ___",
               "answer": "chip",
-              "acceptedAnswers": ["chip"],
+              "acceptedAnswers": [
+                "chip"
+              ],
               "explanation": "Oliver explains the fee includes 'a timing chip and a breathable jersey'. (ফি-এর মধ্যে টাইমিং চিপ ও জার্সি অন্তর্ভুক্ত।)"
             },
             {
@@ -117,7 +131,10 @@
               "type": "fill",
               "prompt": "Chosen charity: Children's ___ Fund",
               "answer": "Hospital",
-              "acceptedAnswers": ["Hospital", "hospital"],
+              "acceptedAnswers": [
+                "Hospital",
+                "hospital"
+              ],
               "explanation": "Between Wildlife Rescue Trust and Children's Hospital Fund, Chloe chooses the 'Children's Hospital Fund'. (তিনি Children's Hospital Fund বেছে নেন।)"
             },
             {
@@ -125,7 +142,11 @@
               "type": "fill",
               "prompt": "Jersey size requested: ___",
               "answer": "medium",
-              "acceptedAnswers": ["medium", "Medium", "M"],
+              "acceptedAnswers": [
+                "medium",
+                "Medium",
+                "M"
+              ],
               "explanation": "Chloe requests 'a medium jersey'. (তিনি medium সাইজের জার্সি চান।)"
             },
             {
@@ -133,7 +154,11 @@
               "type": "fill",
               "prompt": "Race pack collection date: Saturday ___ October",
               "answer": "14",
-              "acceptedAnswers": ["14", "14th", "fourteenth"],
+              "acceptedAnswers": [
+                "14",
+                "14th",
+                "fourteenth"
+              ],
               "explanation": "Oliver states pack collection is on 'Saturday 14 October'. (রেস প্যাক সংগ্রহের তারিখ শনিবার ১৪ অক্টোবর।)"
             },
             {
@@ -141,7 +166,10 @@
               "type": "fill",
               "prompt": "Collection venue: the Civic ___",
               "answer": "Pavilion",
-              "acceptedAnswers": ["Pavilion", "pavilion"],
+              "acceptedAnswers": [
+                "Pavilion",
+                "pavilion"
+              ],
               "explanation": "Pack collection takes place 'at the Civic Pavilion, right beside the riverfront bridge'. (সংগ্রহের স্থান Civic Pavilion।)"
             },
             {
@@ -149,7 +177,11 @@
               "type": "fill",
               "prompt": "Sunday wave start time: ___ a.m.",
               "answer": "8:30",
-              "acceptedAnswers": ["8:30", "8.30", "eight thirty"],
+              "acceptedAnswers": [
+                "8:30",
+                "8.30",
+                "eight thirty"
+              ],
               "explanation": "Oliver confirms: 'your starting wave begins at 8:30 a.m. on Sunday.' (রবিবার সকাল ৮:৩০ মিনিটে দৌড় শুরু হবে।)"
             }
           ]
@@ -225,7 +257,10 @@
                 "C. In 1215"
               ],
               "answer": "B",
-              "acceptedAnswers": ["B", "1142"],
+              "acceptedAnswers": [
+                "B",
+                "1142"
+              ],
               "explanation": "Roman legends are mentioned as a distractor and 1215 was when the outer wall was added; the limestone fortress itself was built in 1142. (রোমান সময় ও ১২১৫ বিভ্রান্তিকর তথ্য; দুর্গটি ১১৪২ সালে নির্মিত হয়।)"
             },
             {
@@ -238,7 +273,9 @@
                 "C. Repair work is taking place on the courtyard stone."
               ],
               "answer": "C",
-              "acceptedAnswers": ["C"],
+              "acceptedAnswers": [
+                "C"
+              ],
               "explanation": "The guide rules out rain and bird illness, explaining that stonemasons are repairing the courtyard paving. (উঠোনের পাথর মেরামতের কাজ চলায় প্রদর্শনীটি স্থানান্তর করা হয়েছে।)"
             },
             {
@@ -251,7 +288,9 @@
                 "C. To allow rainwater to drain away quickly."
               ],
               "answer": "A",
-              "acceptedAnswers": ["A"],
+              "acceptedAnswers": [
+                "A"
+              ],
               "explanation": "The guide states the steps were 'deliberately built unevenly so medieval defenders could slow down armed attackers.' (শত্রু সৈন্যদের গতি কমানোর জন্য ইচ্ছাকৃতভাবে সিঁড়িগুলো অসমান বানানো হয়েছিল।)"
             },
             {
@@ -264,7 +303,9 @@
                 "C. An orchard cider stall"
               ],
               "answer": "C",
-              "acceptedAnswers": ["C"],
+              "acceptedAnswers": [
+                "C"
+              ],
               "explanation": "Scones and soups are served all year, whereas 'this summer we have launched a heritage orchard cider stall'. (অর্চার্ড সাইডার স্টলটি এই গ্রীষ্মে নতুন চালু হয়েছে।)"
             },
             {
@@ -277,7 +318,9 @@
                 "C. At the car park booth"
               ],
               "answer": "B",
-              "acceptedAnswers": ["B"],
+              "acceptedAnswers": [
+                "B"
+              ],
               "explanation": "Visitors are asked to return handsets 'to the wooden basket inside the Gift Shop rather than the ticket kiosk or the car park booth.' (গিফট শপের ভেতরের কাঠের ঝুড়িতে হ্যান্ডসেট জমা দিতে হবে।)"
             }
           ]
@@ -302,7 +345,9 @@
               "type": "match",
               "prompt": "Great Hall",
               "answer": "C",
-              "acceptedAnswers": ["C"],
+              "acceptedAnswers": [
+                "C"
+              ],
               "explanation": "The Great Hall houses an intact sixteenth-century oak banquet table carved from a single tree. (Great Hall-এ একটি গাছ থেকে খোদাই করা ১৬শ শতাব্দীর ওক টেবিল আছে।)"
             },
             {
@@ -310,7 +355,9 @@
               "type": "match",
               "prompt": "North Tower",
               "answer": "B",
-              "acceptedAnswers": ["B"],
+              "acceptedAnswers": [
+                "B"
+              ],
               "explanation": "The North Tower contains a working medieval iron clockwork mechanism. (North Tower-এ সচল মধ্যযুগীয় লোহার ঘড়ির যন্ত্রাংশ রয়েছে।)"
             },
             {
@@ -318,7 +365,9 @@
               "type": "match",
               "prompt": "Vaulted Cellar",
               "answer": "E",
-              "acceptedAnswers": ["E"],
+              "acceptedAnswers": [
+                "E"
+              ],
               "explanation": "The Vaulted Cellar displays rare French wine casks salvaged from a shipwreck. (Vaulted Cellar-এ জাহাজডুবি থেকে উদ্ধার করা ফরাসি ওয়াইনের পিপা আছে।)"
             },
             {
@@ -326,7 +375,9 @@
               "type": "match",
               "prompt": "Chapel Gallery",
               "answer": "F",
-              "acceptedAnswers": ["F"],
+              "acceptedAnswers": [
+                "F"
+              ],
               "explanation": "The Chapel Gallery showcases illuminated Latin manuscripts behind climate-controlled glass. (Chapel Gallery-তে সচিত্র ল্যাটিন পাণ্ডুলিপি প্রদর্শিত হচ্ছে।)"
             },
             {
@@ -334,10 +385,104 @@
               "type": "match",
               "prompt": "Armoury Room",
               "answer": "A",
-              "acceptedAnswers": ["A"],
+              "acceptedAnswers": [
+                "A"
+              ],
               "explanation": "The Armoury Room exhibits painted ceremonial shields used during royal tournaments. (Armoury Room-এ রাজকীয় টুর্নামেন্টে ব্যবহৃত রঙিন ঢাল রয়েছে।)"
             }
-          ]
+          ],
+          "mapDiagram": {
+            "title": "Historic Stone Castle — Grounds Plan",
+            "kind": "plan",
+            "compass": true,
+            "features": [
+              {
+                "label": "Gatehouse",
+                "x": 240,
+                "y": 295,
+                "w": 120,
+                "h": 30,
+                "style": "entrance"
+              },
+              {
+                "label": "Outer Moat",
+                "x": 30,
+                "y": 25,
+                "w": 540,
+                "h": 48,
+                "style": "water"
+              },
+              {
+                "label": "Courtyard Path",
+                "x": 278,
+                "y": 85,
+                "w": 44,
+                "h": 210,
+                "style": "road"
+              },
+              {
+                "label": "Great Keep",
+                "x": 55,
+                "y": 95,
+                "w": 185,
+                "h": 165,
+                "style": "building"
+              },
+              {
+                "label": "Herb Garden",
+                "x": 355,
+                "y": 95,
+                "w": 185,
+                "h": 80,
+                "style": "park"
+              },
+              {
+                "label": "Banquet Hall",
+                "x": 355,
+                "y": 190,
+                "w": 185,
+                "h": 75,
+                "style": "building"
+              }
+            ],
+            "pins": [
+              {
+                "letter": "A",
+                "x": 115,
+                "y": 95
+              },
+              {
+                "letter": "B",
+                "x": 255,
+                "y": 95
+              },
+              {
+                "letter": "C",
+                "x": 445,
+                "y": 95
+              },
+              {
+                "letter": "D",
+                "x": 115,
+                "y": 220
+              },
+              {
+                "letter": "E",
+                "x": 300,
+                "y": 215
+              },
+              {
+                "letter": "F",
+                "x": 465,
+                "y": 235
+              },
+              {
+                "letter": "G",
+                "x": 190,
+                "y": 265
+              }
+            ]
+          }
         }
       ]
     },
@@ -420,7 +565,9 @@
                 "C. Whale vocalisations were louder than commercial ship engines."
               ],
               "answer": "B",
-              "acceptedAnswers": ["B"],
+              "acceptedAnswers": [
+                "B"
+              ],
               "explanation": "Hannah says she was surprised that 'low-frequency container-ship engines mask humpback calls over forty kilometres away.' (৪০ কিলোমিটার দূর থেকেও জাহাজের শব্দ তিমির ডাক ঢেকে দেয় দেখে হানাহ অবাক হয়েছিলেন।)"
             },
             {
@@ -433,7 +580,9 @@
                 "C. The underwater batteries ran out ahead of schedule."
               ],
               "answer": "A",
-              "acceptedAnswers": ["A"],
+              "acceptedAnswers": [
+                "A"
+              ],
               "explanation": "Ben notes that 'two bottom-mounted buoys drifted slightly during last month's gale', while sensors and batteries remained fine. (ঝড়ে দুটি বয়া কিছুটা সরে গিয়েছিল, তবে সেন্সর ও ব্যাটারি অক্ষত ছিল।)"
             },
             {
@@ -446,7 +595,9 @@
                 "C. Fewer humpback whales migrated through the region in 1995."
               ],
               "answer": "B",
-              "acceptedAnswers": ["B"],
+              "acceptedAnswers": [
+                "B"
+              ],
               "explanation": "Dr. Patel warns that older tapes were analogue and instructs them to 'calibrate for background static first.' (১৯৯৫ সালের অ্যানালগ টেপের ব্যাকগ্রাউন্ড স্ট্যাটিক আগে ক্যালিব্রেট করতে হবে।)"
             },
             {
@@ -459,7 +610,9 @@
                 "C. To ask Dr. Patel for extra word-count allowance."
               ],
               "answer": "B",
-              "acceptedAnswers": ["B"],
+              "acceptedAnswers": [
+                "B"
+              ],
               "explanation": "Hannah wants to focus purely on baleen whales, and Ben agrees after checking the word limit that dolphin echolocation belongs in a separate paper. (শব্দসীমার কারণে তারা ডলফিনের শব্দ এই গবেষণাপত্র থেকে বাদ দেওয়ার সিদ্ধান্ত নেয়।)"
             },
             {
@@ -472,7 +625,9 @@
                 "C. He suggests revisiting the choice after fieldwork."
               ],
               "answer": "A",
-              "acceptedAnswers": ["A"],
+              "acceptedAnswers": [
+                "A"
+              ],
               "explanation": "Dr. Patel responds immediately with 'Wise decision.' (ড. প্যাটেল এটিকে বুদ্ধিমানের সিদ্ধান্ত বলে অনুমোদন করেন।)"
             }
           ]
@@ -497,7 +652,9 @@
               "type": "match",
               "prompt": "Literature Review",
               "answer": "B",
-              "acceptedAnswers": ["B"],
+              "acceptedAnswers": [
+                "B"
+              ],
               "explanation": "Dr. Patel says: 'you should add recent Arctic icebreaker studies' to the Literature Review. (লিটারেচার রিভিউতে সাম্প্রতিক আর্কটিক আইসব্রেকার গবেষণা যোগ করতে হবে।)"
             },
             {
@@ -505,7 +662,9 @@
               "type": "match",
               "prompt": "Methodology",
               "answer": "A",
-              "acceptedAnswers": ["A"],
+              "acceptedAnswers": [
+                "A"
+              ],
               "explanation": "Dr. Patel says the Methodology is clear, 'so leave it unchanged.' (মেথডোলজি অংশটি অপরিবর্তিত রাখতে বলা হয়েছে।)"
             },
             {
@@ -513,7 +672,9 @@
               "type": "match",
               "prompt": "Spectrogram Appendix",
               "answer": "E",
-              "acceptedAnswers": ["E"],
+              "acceptedAnswers": [
+                "E"
+              ],
               "explanation": "Dr. Patel advises that 'the Spectrogram Appendix needs clearer colour legends for non-specialists.' (স্পেকট্রোগ্রাম অ্যাপেন্ডিক্সে সাধারণ পাঠকদের জন্য স্পষ্ট কালার লিজেন্ড প্রয়োজন।)"
             },
             {
@@ -521,7 +682,9 @@
               "type": "match",
               "prompt": "Policy Recommendations",
               "answer": "F",
-              "acceptedAnswers": ["F"],
+              "acceptedAnswers": [
+                "F"
+              ],
               "explanation": "Dr. Patel says Policy Recommendations are too long and tells them to 'trim the shipping-lane table by half.' (শিপিং-লেন টেবিলটি অর্ধেক কমিয়ে আনতে বলা হয়েছে।)"
             },
             {
@@ -529,7 +692,9 @@
               "type": "match",
               "prompt": "Data Ethics Statement",
               "answer": "C",
-              "acceptedAnswers": ["C"],
+              "acceptedAnswers": [
+                "C"
+              ],
               "explanation": "Dr. Patel notes that 'the Data Ethics Statement must cite the maritime wildlife permit number before submission.' (ডেটা এথিক্স স্টেটমেন্টে মেরিটাইম ওয়াইল্ডলাইফ পারমিট নম্বর উল্লেখ করতে হবে।)"
             }
           ]
@@ -605,7 +770,9 @@
               "type": "fill",
               "prompt": "Crimson alizarin was traditionally extracted from madder ___.",
               "answer": "roots",
-              "acceptedAnswers": ["roots"],
+              "acceptedAnswers": [
+                "roots"
+              ],
               "explanation": "The professor mentions 'crimson alizarin extracted from madder roots'. (সঠিক শব্দ: roots।)"
             },
             {
@@ -613,7 +780,9 @@
               "type": "fill",
               "prompt": "Deep blue indigo was produced via the ___ of tropical plant leaves.",
               "answer": "fermentation",
-              "acceptedAnswers": ["fermentation"],
+              "acceptedAnswers": [
+                "fermentation"
+              ],
               "explanation": "The professor explains indigo was 'obtained through the fermentation of tropical leaves'. (সঠিক শব্দ: fermentation।)"
             },
             {
@@ -621,7 +790,9 @@
               "type": "fill",
               "prompt": "To stop water-soluble pigments from washing out of cotton, dyers use a binding agent known as a ___.",
               "answer": "mordant",
-              "acceptedAnswers": ["mordant"],
+              "acceptedAnswers": [
+                "mordant"
+              ],
               "explanation": "The professor states pigments wash out 'unless bound to the fibre by an intermediary compound called a mordant'. (সঠিক শব্দ: mordant।)"
             },
             {
@@ -629,7 +800,9 @@
               "type": "fill",
               "prompt": "Metallic salts link the dye molecule to the ___ fibre and increase resistance to sunlight.",
               "answer": "cellulose",
-              "acceptedAnswers": ["cellulose"],
+              "acceptedAnswers": [
+                "cellulose"
+              ],
               "explanation": "The professor says alum or iron forms 'a chemical bridge between the cellulose fibre and the dye molecule'. (সঠিক শব্দ: cellulose।)"
             },
             {
@@ -637,7 +810,9 @@
               "type": "fill",
               "prompt": "When madder root is combined with iron instead of alum, its colour shifts to muted ___.",
               "answer": "purple",
-              "acceptedAnswers": ["purple"],
+              "acceptedAnswers": [
+                "purple"
+              ],
               "explanation": "The professor notes madder yields scarlet with alum, 'yet shifts to muted purple when treated with iron'. (সঠিক শব্দ: purple।)"
             },
             {
@@ -645,7 +820,9 @@
               "type": "fill",
               "prompt": "In 1856, William Perkin created mauveine by accident while trying to manufacture ___.",
               "answer": "quinine",
-              "acceptedAnswers": ["quinine"],
+              "acceptedAnswers": [
+                "quinine"
+              ],
               "explanation": "The professor states Perkin synthesised mauveine 'while attempting to produce quinine'. (সঠিক শব্দ: quinine।)"
             },
             {
@@ -653,7 +830,9 @@
               "type": "fill",
               "prompt": "Wastewater from synthetic dye factories often pollutes nearby ___ with heavy metals.",
               "answer": "rivers",
-              "acceptedAnswers": ["rivers"],
+              "acceptedAnswers": [
+                "rivers"
+              ],
               "explanation": "The professor states 'synthetic dye wastewater frequently contaminates local rivers with toxic heavy metals'. (সঠিক শব্দ: rivers।)"
             },
             {
@@ -661,7 +840,9 @@
               "type": "fill",
               "prompt": "Modern eco-designers extract biodegradable pigments from agricultural waste such as onion skins, avocado pits, and ___ rinds.",
               "answer": "pomegranate",
-              "acceptedAnswers": ["pomegranate"],
+              "acceptedAnswers": [
+                "pomegranate"
+              ],
               "explanation": "The professor mentions 'discarded pomegranate rinds, onion skins, and avocado pits'. (সঠিক শব্দ: pomegranate।)"
             },
             {
@@ -669,7 +850,9 @@
               "type": "fill",
               "prompt": "A major hurdle to scaling botanical dyes is that dedicated dye crops require considerable ___.",
               "answer": "farmland",
-              "acceptedAnswers": ["farmland"],
+              "acceptedAnswers": [
+                "farmland"
+              ],
               "explanation": "The professor notes 'Cultivating dedicated dye crops requires substantial farmland'. (সঠিক শব্দ: farmland।)"
             },
             {
@@ -677,7 +860,9 @@
               "type": "fill",
               "prompt": "Bioengineers are using engineered ___ in steel bioreactors to produce pure natural indigo.",
               "answer": "bacteria",
-              "acceptedAnswers": ["bacteria"],
+              "acceptedAnswers": [
+                "bacteria"
+              ],
               "explanation": "The professor concludes that bioengineers are 'programming harmless bacteria inside steel bioreactors to secrete pure natural indigo'. (সঠিক শব্দ: bacteria।)"
             }
           ]

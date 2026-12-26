@@ -99,7 +99,9 @@
               "type": "fill",
               "prompt": "Postcode: ___",
               "answer": "OW4 7LP",
-              "acceptedAnswers": ["OW47LP"],
+              "acceptedAnswers": [
+                "OW47LP"
+              ],
               "explanation": "The agent gives the postcode as 'OW4 7LP'. এজেন্ট পোস্টকোড বলেছেন OW4 7LP।"
             },
             {
@@ -107,7 +109,11 @@
               "type": "fill",
               "prompt": "Current monthly rent: £___",
               "answer": "1180",
-              "acceptedAnswers": ["1,180", "£1180", "£1,180"],
+              "acceptedAnswers": [
+                "1,180",
+                "£1180",
+                "£1,180"
+              ],
               "explanation": "The rent was £1,250 last month, but the landlord reduced it to £1,180. ভাড়া কমিয়ে £1,180 করা হয়েছে।"
             },
             {
@@ -115,7 +121,11 @@
               "type": "fill",
               "prompt": "Refundable security deposit: £___",
               "answer": "1350",
-              "acceptedAnswers": ["1,350", "£1350", "£1,350"],
+              "acceptedAnswers": [
+                "1,350",
+                "£1350",
+                "£1,350"
+              ],
               "explanation": "The agent states 'The refundable security deposit is 1,350 pounds'. সিকিউরিটি ডিপোজিট £1,350।"
             },
             {
@@ -137,7 +147,10 @@
               "type": "fill",
               "prompt": "Earliest move-in date: ___ September",
               "answer": "14",
-              "acceptedAnswers": ["14th", "fourteenth"],
+              "acceptedAnswers": [
+                "14th",
+                "fourteenth"
+              ],
               "explanation": "The current tenant leaves on the 10th, and move-in is available 'from the fourteenth of September'. ১৪ সেপ্টেম্বর থেকে ওঠা যাবে।"
             },
             {
@@ -145,7 +158,9 @@
               "type": "fill",
               "prompt": "Minimum lease duration: ___ months",
               "answer": "12",
-              "acceptedAnswers": ["twelve"],
+              "acceptedAnswers": [
+                "twelve"
+              ],
               "explanation": "The landlord asks for 'a minimum twelve-month lease'. ন্যূনতম চুক্তি ১২ মাসের।"
             },
             {
@@ -311,7 +326,15 @@
               "number": 16,
               "type": "match",
               "prompt": "Roman Port Gallery",
-              "options": ["A", "B", "C", "D", "E", "F", "G"],
+              "options": [
+                "A",
+                "B",
+                "C",
+                "D",
+                "E",
+                "F",
+                "G"
+              ],
               "answer": "D",
               "explanation": "It features 'an interactive floor projection' showing ancient cargo ships docking. এখানে প্রাচীন জাহাজ দেখানো ইন্টারেক্টিভ ফ্লোর প্রজেকশন আছে।"
             },
@@ -319,7 +342,15 @@
               "number": 17,
               "type": "match",
               "prompt": "Medieval Guild Hall",
-              "options": ["A", "B", "C", "D", "E", "F", "G"],
+              "options": [
+                "A",
+                "B",
+                "C",
+                "D",
+                "E",
+                "F",
+                "G"
+              ],
               "answer": "E",
               "explanation": "It displays 'original carved oak benches and a rare collection of silver weights donated by local merchant families'. এখানে খোদাই করা বেঞ্চ ও দান করা রূপার বাটখারা আছে।"
             },
@@ -327,7 +358,15 @@
               "number": 18,
               "type": "match",
               "prompt": "Victorian Foundry Room",
-              "options": ["A", "B", "C", "D", "E", "F", "G"],
+              "options": [
+                "A",
+                "B",
+                "C",
+                "D",
+                "E",
+                "F",
+                "G"
+              ],
               "answer": "A",
               "explanation": "It has a working miniature steam engine with 'live demonstrations at eleven o'clock and two o'clock daily'. এখানে নির্দিষ্ট সময়ে স্টিম ইঞ্জিনের লাইভ ডেমো হয়।"
             },
@@ -335,7 +374,15 @@
               "number": 19,
               "type": "match",
               "prompt": "Wartime Listening Booths",
-              "options": ["A", "B", "C", "D", "E", "F", "G"],
+              "options": [
+                "A",
+                "B",
+                "C",
+                "D",
+                "E",
+                "F",
+                "G"
+              ],
               "answer": "B",
               "explanation": "Visitors hear 'oral-history recordings from citizens who lived through the harbour blitz'. এখানে স্থানীয় বাসিন্দাদের রেকর্ডকৃত অভিজ্ঞতা শোনা যায়।"
             },
@@ -343,11 +390,103 @@
               "number": 20,
               "type": "match",
               "prompt": "Modern Architecture Atrium",
-              "options": ["A", "B", "C", "D", "E", "F", "G"],
+              "options": [
+                "A",
+                "B",
+                "C",
+                "D",
+                "E",
+                "F",
+                "G"
+              ],
               "answer": "C",
               "explanation": "It includes 'tactile scale models designed especially for visitors with visual impairments'. এখানে দৃষ্টিপ্রতিবন্ধীদের জন্য স্পর্শযোগ্য মডেল রয়েছে।"
             }
-          ]
+          ],
+          "mapDiagram": {
+            "title": "City History Museum — Ground Floor Plan",
+            "kind": "plan",
+            "compass": true,
+            "features": [
+              {
+                "label": "Main Entrance",
+                "x": 240,
+                "y": 295,
+                "w": 120,
+                "h": 30,
+                "style": "entrance"
+              },
+              {
+                "label": "Central Atrium",
+                "x": 215,
+                "y": 125,
+                "w": 170,
+                "h": 115,
+                "style": "road"
+              },
+              {
+                "label": "West Gallery",
+                "x": 40,
+                "y": 70,
+                "w": 150,
+                "h": 190,
+                "style": "building"
+              },
+              {
+                "label": "East Wing",
+                "x": 410,
+                "y": 70,
+                "w": 150,
+                "h": 190,
+                "style": "building"
+              },
+              {
+                "label": "North Courtyard",
+                "x": 215,
+                "y": 30,
+                "w": 170,
+                "h": 75,
+                "style": "park"
+              }
+            ],
+            "pins": [
+              {
+                "letter": "A",
+                "x": 115,
+                "y": 95
+              },
+              {
+                "letter": "B",
+                "x": 255,
+                "y": 95
+              },
+              {
+                "letter": "C",
+                "x": 445,
+                "y": 95
+              },
+              {
+                "letter": "D",
+                "x": 115,
+                "y": 220
+              },
+              {
+                "letter": "E",
+                "x": 300,
+                "y": 215
+              },
+              {
+                "letter": "F",
+                "x": 465,
+                "y": 235
+              },
+              {
+                "letter": "G",
+                "x": 190,
+                "y": 265
+              }
+            ]
+          }
         }
       ]
     },
@@ -508,7 +647,12 @@
               "number": 26,
               "type": "match",
               "prompt": "Calibrating the twelve temperature sensors",
-              "options": ["A", "B", "C", "D"],
+              "options": [
+                "A",
+                "B",
+                "C",
+                "D"
+              ],
               "answer": "A",
               "explanation": "Dr. Patel assigns sensor calibration to Liam because he completed the electronics module. ইলেকট্রনিক্স মডিউল করার কারণে লিয়াম সেন্সর ক্যালিব্রেট করবে।"
             },
@@ -516,7 +660,12 @@
               "number": 27,
               "type": "match",
               "prompt": "Submitting the survey ethics approval form",
-              "options": ["A", "B", "C", "D"],
+              "options": [
+                "A",
+                "B",
+                "C",
+                "D"
+              ],
               "answer": "B",
               "explanation": "Hannah agrees to submit the ethics approval form by Friday. হান্না শুক্রবারের মধ্যে এথিকস অ্যাপ্রুভাল ফর্ম জমা দেবে।"
             },
@@ -524,7 +673,12 @@
               "number": 28,
               "type": "match",
               "prompt": "Requesting council permission to use lampposts",
-              "options": ["A", "B", "C", "D"],
+              "options": [
+                "A",
+                "B",
+                "C",
+                "D"
+              ],
               "answer": "C",
               "explanation": "Dr. Patel says 'I'll email the council's transport officer myself'. ড. প্যাটেল নিজেই কাউন্সিলের অনুমতি চাইবেন।"
             },
@@ -532,7 +686,12 @@
               "number": 29,
               "type": "match",
               "prompt": "Attending the GIS mapping workshop",
-              "options": ["A", "B", "C", "D"],
+              "options": [
+                "A",
+                "B",
+                "C",
+                "D"
+              ],
               "answer": "D",
               "explanation": "Dr. Patel says 'both of you should attend Tuesday's GIS mapping workshop together'. হান্না ও লিয়াম দুজনেই GIS ওয়ার্কশপে যাবে।"
             },
@@ -540,7 +699,12 @@
               "number": 30,
               "type": "match",
               "prompt": "Reviewing European studies on reflective roof coatings",
-              "options": ["A", "B", "C", "D"],
+              "options": [
+                "A",
+                "B",
+                "C",
+                "D"
+              ],
               "answer": "B",
               "explanation": "Liam corrects himself at the end: 'I'll build the Python chart template, and you [Hannah] take the roof-coating literature review'. শেষে লিয়াম সংশোধন করে জানায় হান্না রুফ-কোটিং স্টাডি রিভিউ করবে।"
             }

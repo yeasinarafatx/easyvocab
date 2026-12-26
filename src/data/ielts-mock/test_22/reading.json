@@ -1,0 +1,505 @@
+{
+  "testId": "test-22",
+  "title": "Academic Mock Test 22",
+  "durationMinutes": 60,
+  "passages": [
+    {
+      "part": 1,
+      "title": "Sand Batteries: Storing Renewable Heat for Northern Winters",
+      "subtitle": "You should spend about 20 minutes on Questions 1–13, which are based on Reading Passage 1 below.",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "As northern European nations accelerate the transition from fossil fuels to wind and solar power, energy planners face a stubborn seasonal mismatch. Wind turbines generate abundant electricity during autumn storms, and long summer days flood solar panels with surplus output, yet heating demand peaks sharply during freezing, windless winter weeks. Conventional lithium-ion batteries excel at stabilising electrical grids for several hours, but scaling them to store weeks of winter heating would require staggering quantities of mined lithium, cobalt, and nickel. In response, engineers in Finland have championed a deceptively humble alternative: storing surplus green electricity as high-temperature thermal energy inside ordinary sand."
+        },
+        {
+          "label": "B",
+          "text": "At first glance, sand appears an unlikely candidate for cutting-edge energy storage, yet its physical properties are remarkably well suited to the task. Unlike water, which boils at 100 degrees Celsius and demands heavy pressurised tanks to hold hotter fluids, dry silica sand remains chemically stable and solid at temperatures exceeding 600 degrees Celsius. Inside an insulated steel silo standing several metres tall, resistive electric heaters warm air that circulates through buried heat-exchange pipes. As the heated air transfers thermal energy to the surrounding grains, the sand bed absorbs megawatt-hours of heat and retains it with minimal leakage for weeks or even months."
+        },
+        {
+          "label": "C",
+          "text": "The world's first commercial sand battery began operating in 2022 in Kankaanpää, a small town in western Finland. Built by a start-up founded by young thermal engineers, the compact silo holds roughly one hundred tonnes of low-grade construction sand that had been rejected by builders for containing too much silt. When electricity prices drop during windy nights, the facility draws cheap power from the national grid and heats its core to around 500 degrees Celsius. Whenever residents need warmth, cooler air is pumped back through the silo, heated by the glowing sand, and directed into a heat exchanger feeding the town's district heating network."
+        },
+        {
+          "label": "D",
+          "text": "A decisive economic advantage of thermal sand storage lies in its material flexibility. Because the silo relies purely on sensible heat rather than delicate chemical reactions, operators do not need pristine beach sand or scarce industrial minerals. Subsequent installations have successfully tested crushed soapstone—a dense industrial byproduct from fireplace manufacturing—which conducts and retains thermal energy even more effectively than quartz sand. Moreover, the system contains few moving parts aside from standard industrial blowers and valves, allowing facilities to operate reliably for decades with modest maintenance budgets and negligible fire risk."
+        },
+        {
+          "label": "E",
+          "text": "Nevertheless, energy analysts emphasise clear thermodynamic boundaries to what sand batteries can accomplish. Converting electricity into heat and using that heat directly for district pipelines or industrial drying achieves round-trip efficiencies above eighty-five percent. Trying to convert stored sand heat back into electricity via steam turbines, however, incurs severe energy losses, typically wasting more than half of the original input. Consequently, sand batteries are poorly suited to powering electric vehicles or household electronics; their sweet spot lies squarely in decarbonising space heating, breweries, bakeries, and district water loops that already require steady thermal supply."
+        },
+        {
+          "label": "F",
+          "text": "Encouraged by the Kankaanpää pilot, Finnish municipalities and industrial parks have commissioned larger units capable of delivering megawatts of continuous heat while eliminating thousands of tonnes of annual oil and peat consumption. Researchers in Scotland, Canada, and northern Japan are now evaluating whether similar insulated silos could pair with offshore wind farms to heat greenhouses and coastal towns. While sand batteries will never replace chemical batteries or pumped hydroelectric dams, they illustrate a vital principle of climate engineering: sometimes the most practical breakthrough comes from pairing abundant everyday materials with clever thermal design."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p1-g1",
+          "rangeLabel": "Questions 1–6",
+          "instruction": "Do the following statements agree with the information given in Reading Passage 1? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+          "type": "tfng",
+          "questions": [
+            {
+              "number": 1,
+              "type": "tfng",
+              "prompt": "Lithium-ion batteries are well suited for storing several weeks of winter heating across northern European cities.",
+              "answer": "FALSE",
+              "explanation": "Paragraph A states that lithium-ion batteries excel for several hours, 'but scaling them to store weeks of winter heating would require staggering quantities of mined lithium, cobalt, and nickel.' (লিথিয়াম-আয়ন ব্যাটারি কয়েক ঘণ্টার জন্য ভালো, তবে কয়েক সপ্তাহের শীতকালীন হিটিং সংরক্ষণের জন্য উপযুক্ত নয়।)"
+            },
+            {
+              "number": 2,
+              "type": "tfng",
+              "prompt": "Dry silica sand can safely tolerate much higher storage temperatures than unpressurised water.",
+              "answer": "TRUE",
+              "explanation": "Paragraph B explains that unlike water, which boils at 100°C and needs pressurised tanks, 'dry silica sand remains chemically stable and solid at temperatures exceeding 600 degrees Celsius.' (শুষ্ক সিলিকা বালি ৬০০ ডিগ্রি সেলসিয়াসের বেশি তাপমাত্রাতেও স্থিতিশীল থাকে।)"
+            },
+            {
+              "number": 3,
+              "type": "tfng",
+              "prompt": "The Kankaanpää sand battery required specially purified beach sand imported from southern Europe.",
+              "answer": "FALSE",
+              "explanation": "Paragraph C notes that the Kankaanpää silo holds 'low-grade construction sand that had been rejected by builders', and Paragraph D confirms operators do not need pristine beach sand. (কানকানপা সাইলোতে সাধারণ নিম্নমানের নির্মাণ বালি ব্যবহৃত হয়েছে।)"
+            },
+            {
+              "number": 4,
+              "type": "tfng",
+              "prompt": "Crushed soapstone has proven more effective at retaining heat than standard quartz sand.",
+              "answer": "TRUE",
+              "explanation": "Paragraph D states that crushed soapstone 'conducts and retains thermal energy even more effectively than quartz sand.' (চূর্ণ সোপস্টোন কোয়ার্টজ বালির চেয়েও ভালোভাবে তাপ ধরে রাখে।)"
+            },
+            {
+              "number": 5,
+              "type": "tfng",
+              "prompt": "Scotland has already constructed more commercial sand batteries than Canada and Japan combined.",
+              "answer": "NOT GIVEN",
+              "explanation": "Paragraph F only mentions that researchers in Scotland, Canada, and northern Japan are evaluating similar silos, without stating how many have been built. (স্কটল্যান্ড, কানাডা বা জাপানে কতটি তৈরি হয়েছে তা প্যাসেজে বলা হয়নি।)"
+            },
+            {
+              "number": 6,
+              "type": "tfng",
+              "prompt": "Sand batteries lose over half of their stored energy if converted back into electricity through steam turbines.",
+              "answer": "TRUE",
+              "explanation": "Paragraph E explains that converting stored sand heat back into electricity via steam turbines 'incurs severe energy losses, typically wasting more than half of the original input.' (স্টিম টারবাইন দিয়ে আবার বিদ্যুতে রূপান্তর করলে অর্ধেকের বেশি শক্তি নষ্ট হয়।)"
+            }
+          ]
+        },
+        {
+          "id": "p1-g2",
+          "rangeLabel": "Questions 7–13",
+          "instruction": "Complete the notes below. Choose ONE WORD ONLY from the passage for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 7,
+              "type": "fill",
+              "prompt": "Inside a tall insulated steel ___, electric heaters warm circulating air to heat the sand core.",
+              "answer": "silo",
+              "explanation": "Paragraph B: 'Inside an insulated steel silo standing several metres tall, resistive electric heaters warm air'. (সঠিক শব্দ: silo।)"
+            },
+            {
+              "number": 8,
+              "type": "fill",
+              "prompt": "The construction sand used in Kankaanpää had originally been turned down by builders due to excess ___.",
+              "answer": "silt",
+              "explanation": "Paragraph C: 'low-grade construction sand that had been rejected by builders for containing too much silt.' (সঠিক শব্দ: silt।)"
+            },
+            {
+              "number": 9,
+              "type": "fill",
+              "prompt": "When warmth is required, air heated by the sand passes into a heat exchanger serving the town's ___ heating system.",
+              "answer": "district",
+              "explanation": "Paragraph C: 'directed into a heat exchanger feeding the town's district heating network.' (সঠিক শব্দ: district।)"
+            },
+            {
+              "number": 10,
+              "type": "fill",
+              "prompt": "Later thermal installations tested crushed ___ obtained as a byproduct of fireplace manufacturing.",
+              "answer": "soapstone",
+              "explanation": "Paragraph D: 'successfully tested crushed soapstone—a dense industrial byproduct from fireplace manufacturing'. (সঠিক শব্দ: soapstone।)"
+            },
+            {
+              "number": 11,
+              "type": "fill",
+              "prompt": "Apart from valves and industrial ___, sand batteries contain very few moving mechanical parts.",
+              "answer": "blowers",
+              "explanation": "Paragraph D: 'contains few moving parts aside from standard industrial blowers and valves'. (সঠিক শব্দ: blowers।)"
+            },
+            {
+              "number": 12,
+              "type": "fill",
+              "prompt": "Direct thermal uses such as space heating, bakeries, and ___ achieve high round-trip efficiency.",
+              "answer": "breweries",
+              "explanation": "Paragraph E: 'their sweet spot lies squarely in decarbonising space heating, breweries, bakeries, and district water loops'. (সঠিক শব্দ: breweries।)"
+            },
+            {
+              "number": 13,
+              "type": "fill",
+              "prompt": "Larger Finnish units help municipalities cut down annual reliance on oil and ___.",
+              "answer": "peat",
+              "explanation": "Paragraph F: 'eliminating thousands of tonnes of annual oil and peat consumption.' (সঠিক শব্দ: peat।)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "title": "The Rise of Paper Currency from Tang China to Modern Banking",
+      "subtitle": "You should spend about 20 minutes on Questions 14–26, which are based on Reading Passage 2 below.",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "For thousands of years, commerce depended on commodity money—objects whose value resided in their physical substance, such as gold ingots, silver shekels, or strings of copper coins. While durable, metallic currency imposed a severe logistical burden on long-distance trade. By the seventh century CE, merchants travelling across Tang dynasty China routinely needed ox-drawn carts to haul thousands of heavy bronze coins between regional markets. To avoid banditry and transport costs, wholesalers began depositing their metallic wealth with trusted provincial treasuries in exchange for lightweight handwritten receipts promising repayment in coin upon presentation in another city. Contemporaries affectionately dubbed these certificates 'flying cash' because a gust of wind could lift them out of a merchant's palm."
+        },
+        {
+          "label": "B",
+          "text": "Although Tang flying cash functioned primarily as a private credit draft rather than everyday money, it laid the conceptual foundation for true paper currency during the succeeding Song dynasty. In early eleventh-century Sichuan, an acute shortage of copper coincided with booming silk and tea commerce, forcing local iron coins into circulation. Because iron was far less valuable than copper, buying a single bolt of fine silk required hauling kilograms of metal. Sixteen wealthy merchant houses in Chengdu solved this crisis by issuing standardised promissory notes printed from carved woodblocks on mulberry-bark paper, known as jiaozi. By 1024, after several private issuers collapsed through reckless overprinting, the Song imperial government stepped in, nationalised the printing presses, and created the world's first state-backed paper currency."
+        },
+        {
+          "label": "C",
+          "text": "Under the Mongol-led Yuan dynasty in the thirteenth century, paper currency reached unprecedented scale. Emperor Kublai Khan mandated that mulberry-bark notes called chao be accepted as sole legal tender across his vast empire, imposing severe penalties on merchants who refused them. Visiting China in the 1270s, Venetian traveller Marco Polo expressed astonishment that subjects eagerly surrendered pearls, spices, and fine brocades in exchange for stamped sheets of tree bark. Polo realised that the notes derived their purchasing power not from intrinsic mineral worth, but from imperial authority, taxation rules, and collective public confidence—an early glimpse of what modern economists call fiat money."
+        },
+        {
+          "label": "D",
+          "text": "Europe arrived at paper currency centuries later, largely through the practices of seventeenth-century London goldsmiths and Swedish copper miners. In 1661, Stockholms Banco began issuing printed credit notes to spare Swedish merchants from transporting massive rectangular copper plates weighing nearly twenty kilograms each. Like their Song predecessors, the bank soon succumbed to temptation, printing far more notes than its vault reserves could redeem and triggering a financial panic within three years. Learning from such collapses, the Bank of England, chartered in 1694, gradually developed disciplined reserve management and standardised banknote designs, eventually inspiring central banks across Europe and North America."
+        },
+        {
+          "label": "E",
+          "text": "Throughout the nineteenth and early twentieth centuries, most industrialised economies anchored their paper notes to the gold standard, guaranteeing that any banknote could be exchanged at a fixed rate for physical gold bullion. This discipline restrained governments from printing money recklessly, thereby keeping long-term inflation low and stabilising international exchange rates. However, the gold standard proved dangerously rigid during severe economic shocks. During the Great Depression of the 1930s, central banks bound by gold reserves struggled to inject emergency liquidity into failing commercial banks, deepening unemployment until nations reluctantly abandoned gold convertibility."
+        },
+        {
+          "label": "F",
+          "text": "Following the 1971 collapse of the Bretton Woods system—which had linked global currencies indirectly to gold via the US dollar—virtually every major currency entered the era of pure fiat money. Today, paper notes and digital ledger entries alike retain value solely because citizens trust independent central banks to manage money supply responsibly and maintain price stability. Yet even as contactless cards and smartphone wallets steadily displace physical bills in everyday retail, the psychological revolution begun by Tang merchants endures: modern wealth rests not on heavy metal locked in chests, but on shared institutional trust."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p2-g1",
+          "rangeLabel": "Questions 14–18",
+          "instruction": "Reading Passage 2 has six paragraphs, A–F. Which paragraph contains the following information? Choose the correct letter, A–F, for each question.",
+          "type": "match",
+          "sharedOptions": ["A", "B", "C", "D", "E", "F"],
+          "questions": [
+            {
+              "number": 14,
+              "type": "match",
+              "prompt": "A European visitor's amazement at seeing valuable goods traded for stamped bark paper.",
+              "answer": "C",
+              "explanation": "Paragraph C describes how Venetian traveller Marco Polo was astonished that Yuan subjects exchanged pearls, spices, and brocades for stamped sheets of mulberry tree bark. (প্যারাগ্রাফ C-তে মার্কো পোলোর বিস্ময়ের কথা রয়েছে।)"
+            },
+            {
+              "number": 15,
+              "type": "match",
+              "prompt": "An explanation of why a metallic reserve rule worsened economic distress during a global downturn.",
+              "answer": "E",
+              "explanation": "Paragraph E explains that during the Great Depression of the 1930s, the rigid gold standard prevented central banks from injecting emergency liquidity, deepening unemployment. (প্যারাগ্রাফ E-তে গোল্ড স্ট্যান্ডার্ড কীভাবে মহামন্দায় সংকট বাড়িয়েছিল তা ব্যাখ্যা করা হয়েছে।)"
+            },
+            {
+              "number": 16,
+              "type": "match",
+              "prompt": "The reason early Chinese deposit receipts were given a poetic nickname.",
+              "answer": "A",
+              "explanation": "Paragraph A states that Tang receipts were dubbed 'flying cash' because a gust of wind could lift them out of a merchant's palm. (প্যারাগ্রাফ A-তে 'ফ্লাইং ক্যাশ' নামকরণের কারণ বলা হয়েছে।)"
+            },
+            {
+              "number": 17,
+              "type": "match",
+              "prompt": "How an early European bank failed after issuing more paper notes than its reserves could cover.",
+              "answer": "D",
+              "explanation": "Paragraph D describes how Stockholms Banco printed far more notes than its vault reserves could redeem, triggering a financial panic within three years. (প্যারাগ্রাফ D-তে স্টকহোমস ব্যাংকোর অতিরিক্ত নোট ছাপিয়ে পতনের ঘটনা আছে।)"
+            },
+            {
+              "number": 18,
+              "type": "match",
+              "prompt": "How state intervention replaced failing private note issuers in eleventh-century China.",
+              "answer": "B",
+              "explanation": "Paragraph B explains that in 1024, after several private merchant houses collapsed from overprinting jiaozi, the Song imperial government nationalised the presses. (প্যারাগ্রাফ B-তে ১০২৪ সালে সং সরকারের নোট ছাপানো জাতীয়করণের বিবরণ রয়েছে।)"
+            }
+          ]
+        },
+        {
+          "id": "p2-g2",
+          "rangeLabel": "Questions 19–22",
+          "instruction": "Choose the correct letter, A, B, C or D.",
+          "type": "mcq",
+          "questions": [
+            {
+              "number": 19,
+              "type": "mcq",
+              "prompt": "Why did Sichuan merchants in the early eleventh century turn to printed jiaozi notes?",
+              "options": [
+                "A. Imperial law forbade the transport of silk across provincial borders.",
+                "B. A copper shortage left them relying on heavy, low-value iron coins.",
+                "C. Foreign traders refused to accept bronze coins in tea markets.",
+                "D. Mulberry-bark paper was more valuable than silver bullion."
+              ],
+              "answer": "B. A copper shortage left them relying on heavy, low-value iron coins.",
+              "explanation": "Paragraph B notes an acute shortage of copper forced heavy, low-value iron coins into circulation, making purchases cumbersome until merchant houses issued jiaozi. (তামার অভাবে ভারী লোহার মুদ্রা ব্যবহার করতে হচ্ছিল বলে ব্যবসায়ীরা জিয়াওজি নোট চালু করে।)"
+            },
+            {
+              "number": 20,
+              "type": "mcq",
+              "prompt": "According to Paragraph C, what gave Yuan dynasty chao notes their purchasing power?",
+              "options": [
+                "A. Their high intrinsic value as rare mulberry timber",
+                "B. Direct backing by Venetian silver merchants",
+                "C. State legal mandates, tax rules, and collective public trust",
+                "D. Guarantees that every note could be traded for pearls"
+              ],
+              "answer": "C. State legal mandates, tax rules, and collective public trust",
+              "explanation": "Paragraph C states that the notes derived their value 'from imperial authority, taxation rules, and collective public confidence'. (সম্রাটের কর্তৃত্ব, কর ব্যবস্থা এবং জনগণের আস্থাই নোটের মূল্যের উৎস ছিল।)"
+            },
+            {
+              "number": 21,
+              "type": "mcq",
+              "prompt": "What primary advantage did the gold standard offer industrialised nations before the 1930s?",
+              "options": [
+                "A. It allowed central banks to print unlimited emergency funds during recessions.",
+                "B. It kept long-term inflation restrained and stabilised exchange rates.",
+                "C. It eliminated the need for commercial banks to hold vault reserves.",
+                "D. It made contactless retail payments possible across borders."
+              ],
+              "answer": "B. It kept long-term inflation restrained and stabilised exchange rates.",
+              "explanation": "Paragraph E explains that tying notes to gold restrained reckless printing, 'keeping long-term inflation low and stabilising international exchange rates.' (গোল্ড স্ট্যান্ডার্ড মুদ্রাস্ফীতি কম রাখত এবং বিনিময় হার স্থিতিশীল করত।)"
+            },
+            {
+              "number": 22,
+              "type": "mcq",
+              "prompt": "What point does the writer make in Paragraph F about modern digital payments?",
+              "options": [
+                "A. They have completely replaced paper currency in every country.",
+                "B. They depend on the same institutional trust that first enabled paper money.",
+                "C. They are backed indirectly by gold reserves under Bretton Woods.",
+                "D. They are safer from inflation than nineteenth-century gold coins."
+              ],
+              "answer": "B. They depend on the same institutional trust that first enabled paper money.",
+              "explanation": "Paragraph F concludes that even as cards and smartphone wallets displace bills, modern wealth still rests 'on shared institutional trust'—the revolution started by Tang merchants. (ডিজিটাল পেমেন্টও কাগজের টাকার মতোই প্রাতিষ্ঠানিক আস্থার ওপর নির্ভরশীল।)"
+            }
+          ]
+        },
+        {
+          "id": "p2-g3",
+          "rangeLabel": "Questions 23–26",
+          "instruction": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 23,
+              "type": "fill",
+              "prompt": "To avoid banditry while transporting bronze coins, Tang merchants deposited metal with regional ___ in exchange for paper receipts.",
+              "answer": "treasuries",
+              "explanation": "Paragraph A: 'depositing their metallic wealth with trusted provincial treasuries in exchange for lightweight handwritten receipts'. (সঠিক শব্দ: treasuries।)"
+            },
+            {
+              "number": 24,
+              "type": "fill",
+              "prompt": "In Chengdu, sixteen merchant houses printed standardised promissory notes using carved ___ on mulberry-bark paper.",
+              "answer": "woodblocks",
+              "explanation": "Paragraph B: 'issuing standardised promissory notes printed from carved woodblocks on mulberry-bark paper'. (সঠিক শব্দ: woodblocks।)"
+            },
+            {
+              "number": 25,
+              "type": "fill",
+              "prompt": "In 1661, Stockholms Banco introduced printed notes to free Swedish traders from carrying heavy rectangular ___ plates.",
+              "answer": "copper",
+              "explanation": "Paragraph D: 'spare Swedish merchants from transporting massive rectangular copper plates weighing nearly twenty kilograms each.' (সঠিক শব্দ: copper।)"
+            },
+            {
+              "number": 26,
+              "type": "fill",
+              "prompt": "After the 1971 breakdown of the Bretton Woods framework, major economies shifted fully to ___ money supported by central bank credibility.",
+              "answer": "fiat",
+              "explanation": "Paragraph F: 'virtually every major currency entered the era of pure fiat money.' (সঠিক শব্দ: fiat।)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "title": "Olfactory Memory: Why Scents Trigger Vivid Autobiographical Recall",
+      "subtitle": "You should spend about 20 minutes on Questions 27–40, which are based on Reading Passage 3 below.",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Few everyday sensory experiences feel as startlingly immediate as catching an unexpected whiff of damp chalk, roasted cardamom, or pine resin and finding oneself abruptly transported decades into the past. Literary scholars call this phenomenon the Proust effect, after French novelist Marcel Proust, whose narrator experienced a flood of childhood recollections upon tasting a tea-soaked madeleine biscuit. For much of the twentieth century, cognitive psychologists regarded smell as a minor, evolutionary leftover compared with vision and hearing. Over the past thirty years, however, neuroimaging and behavioural experiments have demonstrated that olfactory cues unlock autobiographical memories that are measurably more emotional, vivid, and temporally distant than recollections prompted by photographs or spoken words."
+        },
+        {
+          "label": "B",
+          "text": "The primary explanation for smell's extraordinary mnemonic power lies in the distinctive wiring of the human brain. Visual, auditory, and tactile signals all pass first through the thalamus—a central sensory relay station—before reaching specialised cortical areas for conscious analysis. Olfactory information bypasses this thalamic gatekeeper altogether. Airborne odour molecules bind to receptors inside the nasal cavity and transmit signals directly to the olfactory bulb, which sits merely two synapses away from the amygdala, the hub of emotional processing, and the hippocampus, the brain's chief architect of episodic memory. This anatomical shortcut allows a scent to ignite emotional circuits milliseconds before a person can even identify or name what they are smelling."
+        },
+        {
+          "label": "C",
+          "text": "Controlled laboratory studies consistently confirm that odour-evoked memories differ qualitatively from those triggered by other senses. Psychologist Rachel Herz and colleagues presented participants with identical everyday objects—such as popcorn, baby powder, or campfire smoke—either as visual images, verbal labels, or real scents. Although participants recalled roughly the same number of life events across all three conditions, memories summoned by real odours were rated far more emotionally intense and transported volunteers more strongly back to the original moment. Functional MRI scans recorded during these tasks revealed heightened activation in the amygdala and parahippocampal regions specifically when participants sniffed personally meaningful scents."
+        },
+        {
+          "label": "D",
+          "text": "Equally intriguing is the age distribution of scent-triggered recollections. When adults over sixty-five are asked to recall life memories in response to written words or photographs, their recollections typically cluster around adolescence and early adulthood—a pattern psychologists term the 'reminiscence bump' between ages fifteen and twenty-five. When prompted by odours, however, that peak shifts markedly earlier, clustering predominantly before age ten. Researchers attribute this childhood dominance to two factors: first, young children encounter countless novel smells for the first time, forming crisp initial associations; second, because olfactory memories rarely undergo frequent verbal rehearsal, they resist being overwritten by later experiences—a resilience known as retroactive interference resistance."
+        },
+        {
+          "label": "E",
+          "text": "Despite these compelling findings, neuroscientists caution against assuming that odour-triggered memories are factually infallible. Intense emotional certainty does not guarantee historical precision. Because the amygdala amplifies the subjective feeling of reliving an event, people often feel utterly convinced that a scent-prompted childhood memory is exact down to the wallpaper colour, even when family records prove certain details were conflated from separate occasions. Furthermore, smells do not carry universal biological meanings: wintergreen oil is perceived as pleasantly minty by many North American adults who associate it with confectionery, yet British participants—who often encounter the same compound in medicinal ointments—frequently rate it as harsh or clinical."
+        },
+        {
+          "label": "F",
+          "text": "Beyond basic science, clinicians are increasingly exploring practical therapeutic applications of olfactory memory. In geriatric care facilities, structured scent-reminiscence sessions using familiar culinary spices, garden herbs, or vintage soaps have helped patients with early-stage dementia retrieve personal narratives and experience temporary lifts in mood and social engagement. Conversely, trauma researchers recognise that combat veterans and accident survivors can suffer debilitating flashbacks triggered by diesel fumes or scorched plastic; exposure therapies that gradually pair those odours with calm environments are showing promise in dampening distress. Far from being a fading vestige of our animal ancestry, the sense of smell remains an intimate bridge between chemistry, emotion, and human identity."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p3-g1",
+          "rangeLabel": "Questions 27–31",
+          "instruction": "Do the following statements agree with the views of the writer in Reading Passage 3? Choose YES if the statement agrees with the views of the writer, NO if the statement contradicts the views of the writer, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+          "type": "ynng",
+          "questions": [
+            {
+              "number": 27,
+              "type": "ynng",
+              "prompt": "During much of the twentieth century, psychologists underestimated the importance of smell in human cognition.",
+              "answer": "YES",
+              "explanation": "Paragraph A states that for much of the twentieth century, cognitive psychologists regarded smell as 'a minor, evolutionary leftover compared with vision and hearing.' (বিংশ শতাব্দীর অধিকাংশ সময় মনোবিজ্ঞানীরা ঘ্রাণশক্তিকে গুরুত্বহীন মনে করতেন।)"
+            },
+            {
+              "number": 28,
+              "type": "ynng",
+              "prompt": "In Rachel Herz's experiments, real scents produced a far greater total number of memories than photographs or words.",
+              "answer": "NO",
+              "explanation": "Paragraph C explicitly notes that 'participants recalled roughly the same number of life events across all three conditions'—the difference was emotional intensity and vividness, not quantity. (মোট স্মৃতির সংখ্যা প্রায় সমান ছিল, পার্থক্য ছিল আবেগের তীব্রতায়।)"
+            },
+            {
+              "number": 29,
+              "type": "ynng",
+              "prompt": "Women consistently experience stronger odour-triggered autobiographical memories than men across all age groups.",
+              "answer": "NOT GIVEN",
+              "explanation": "The passage never compares men and women regarding the strength of odour-triggered memories. (নারী ও পুরুষের ঘ্রাণ-স্মৃতির তুলনার কোনো তথ্য প্যাসেজে নেই।)"
+            },
+            {
+              "number": 30,
+              "type": "ynng",
+              "prompt": "Strong emotional vividness makes scent-triggered childhood memories more factually accurate than visual memories.",
+              "answer": "NO",
+              "explanation": "Paragraph E warns that 'Intense emotional certainty does not guarantee historical precision' and details can be conflated from separate occasions. (তীব্র আবেগ থাকলেই ঘ্রাণ-স্মৃতি শতভাগ নির্ভুল হয় না।)"
+            },
+            {
+              "number": 31,
+              "type": "ynng",
+              "prompt": "Cultural experience plays a major role in whether people find a specific odour pleasant or unpleasant.",
+              "answer": "YES",
+              "explanation": "Paragraph E illustrates this with wintergreen oil—enjoyed as minty confectionery in North America but rated harsh or clinical in Britain due to medicinal ointments. (কোনো গন্ধ ভালো না খারাপ লাগবে তা সাংস্কৃতিক অভিজ্ঞতার ওপর নির্ভর করে।)"
+            }
+          ]
+        },
+        {
+          "id": "p3-g2",
+          "rangeLabel": "Questions 32–36",
+          "instruction": "Choose the correct letter, A, B, C or D.",
+          "type": "mcq",
+          "questions": [
+            {
+              "number": 32,
+              "type": "mcq",
+              "prompt": "Why can a familiar scent provoke an emotional reaction before a person identifies the smell?",
+              "options": [
+                "A. The thalamus speeds up olfactory signals relative to auditory input.",
+                "B. Olfactory signals bypass the thalamus and connect almost directly to the amygdala.",
+                "C. Nasal receptors store emotional memories before sending them to the cortex.",
+                "D. Visual centres shut down temporarily whenever an odour enters the nose."
+              ],
+              "answer": "B. Olfactory signals bypass the thalamus and connect almost directly to the amygdala.",
+              "explanation": "Paragraph B explains that olfactory information bypasses the thalamus and runs from the olfactory bulb just two synapses to the amygdala and hippocampus. (ঘ্রাণ-সংকেত থ্যালামাস এড়িয়ে সরাসরি অ্যামিগডালায় পৌঁছায়।)"
+            },
+            {
+              "number": 33,
+              "type": "mcq",
+              "prompt": "How does the age peak of odour-cued memories differ from that of word- or photo-cued memories in older adults?",
+              "options": [
+                "A. Odour-cued memories cluster mainly in childhood before age ten rather than ages fifteen to twenty-five.",
+                "B. Odour-cued memories come almost exclusively from the previous five years.",
+                "C. Word-cued memories peak before age ten whereas odour-cued memories peak in middle age.",
+                "D. Both types of cues show an identical reminiscence bump in early adulthood."
+              ],
+              "answer": "A. Odour-cued memories cluster mainly in childhood before age ten rather than ages fifteen to twenty-five.",
+              "explanation": "Paragraph D states that while word/photo memories cluster between ages 15 and 25, odour-prompted memories peak markedly earlier, predominantly before age ten. (শব্দ বা ছবির স্মৃতি ১৫–২৫ বছর বয়সের হলেও ঘ্রাণের স্মৃতি মূলত ১০ বছরের আগেকার।)"
+            },
+            {
+              "number": 34,
+              "type": "mcq",
+              "prompt": "Why do childhood odour associations resist being overwritten by later life experiences?",
+              "options": [
+                "A. Because children possess twice as many olfactory bulbs as adults.",
+                "B. Because olfactory memories are seldom rehearsed verbally, protecting them from retroactive interference.",
+                "C. Because the hippocampus stops encoding new smells after puberty.",
+                "D. Because verbal rehearsal permanently erases visual memories."
+              ],
+              "answer": "B. Because olfactory memories are seldom rehearsed verbally, protecting them from retroactive interference.",
+              "explanation": "Paragraph D explains that 'because olfactory memories rarely undergo frequent verbal rehearsal, they resist being overwritten by later experiences'. (মৌখিক পুনরাবৃত্তি কম হওয়ায় ঘ্রাণ-স্মৃতি পরবর্তী অভিজ্ঞতায় মুছে যায় না।)"
+            },
+            {
+              "number": 35,
+              "type": "mcq",
+              "prompt": "Why does the writer mention wintergreen oil in Paragraph E?",
+              "options": [
+                "A. To prove that medicinal ointments damage human nasal receptors.",
+                "B. To show that odour preferences are shaped by learned context rather than fixed biology.",
+                "C. To demonstrate that North American adults have keener smell sensitivity than British adults.",
+                "D. To argue that food aromas are remembered longer than chemical scents."
+              ],
+              "answer": "B. To show that odour preferences are shaped by learned context rather than fixed biology.",
+              "explanation": "Paragraph E introduces wintergreen oil immediately after stating 'smells do not carry universal biological meanings', contrasting North American candy with British medicinal ointments. (গন্ধের অনুভূতি জৈবিকভাবে নির্ধারিত নয়, বরং শেখা প্রেক্ষাপটের ওপর নির্ভরশীল তা বোঝাতে উইন্টারগ্রিন তেলের উদাহরণ দেওয়া হয়েছে।)"
+            },
+            {
+              "number": 36,
+              "type": "mcq",
+              "prompt": "How are trauma clinicians currently using knowledge of olfactory memory?",
+              "options": [
+                "A. By blocking nasal receptors surgically in combat veterans.",
+                "B. By pairing distressing trigger odours with calm settings during exposure therapy.",
+                "C. By replacing verbal counselling entirely with culinary spice workshops.",
+                "D. By training patients to forget childhood memories before age ten."
+              ],
+              "answer": "B. By pairing distressing trigger odours with calm settings during exposure therapy.",
+              "explanation": "Paragraph F explains that 'exposure therapies that gradually pair those odours with calm environments are showing promise in dampening distress.' (শান্ত পরিবেশে ধীরে ধীরে ট্রিগার গন্ধের সাথে মানিয়ে নেওয়ার এক্সপোজার থেরাপি ব্যবহার করা হচ্ছে।)"
+            }
+          ]
+        },
+        {
+          "id": "p3-g3",
+          "rangeLabel": "Questions 37–40",
+          "instruction": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 37,
+              "type": "fill",
+              "prompt": "Literary historians refer to sudden scent-induced memory recall as the ___ effect, named after a French novelist.",
+              "answer": "Proust",
+              "explanation": "Paragraph A: 'Literary scholars call this phenomenon the Proust effect, after French novelist Marcel Proust'. (সঠিক শব্দ: Proust।)"
+            },
+            {
+              "number": 38,
+              "type": "fill",
+              "prompt": "Unlike sight and sound, smell bypasses the ___ and travels straight from the olfactory bulb to emotion and memory centres.",
+              "answer": "thalamus",
+              "explanation": "Paragraph B: 'Visual, auditory, and tactile signals all pass first through the thalamus... Olfactory information bypasses this thalamic gatekeeper altogether.' (সঠিক শব্দ: thalamus।)"
+            },
+            {
+              "number": 39,
+              "type": "fill",
+              "prompt": "In geriatric clinics, scent-reminiscence programmes using spices, herbs, and vintage soaps support patients living with early-stage ___.",
+              "answer": "dementia",
+              "explanation": "Paragraph F: 'helped patients with early-stage dementia retrieve personal narratives'. (সঠিক শব্দ: dementia।)"
+            },
+            {
+              "number": 40,
+              "type": "fill",
+              "prompt": "For trauma survivors, distressing flashbacks can be sparked by everyday smells such as scorched plastic or diesel ___.",
+              "answer": "fumes",
+              "explanation": "Paragraph F: 'suffer debilitating flashbacks triggered by diesel fumes or scorched plastic'. (সঠিক শব্দ: fumes।)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -77,7 +77,10 @@
               "type": "fill",
               "prompt": "Applicant's surname: Nadia ___",
               "answer": "Beaumont",
-              "acceptedAnswers": ["Beaumont", "beaumont"],
+              "acceptedAnswers": [
+                "Beaumont",
+                "beaumont"
+              ],
               "explanation": "Nadia spells her surname clearly: B-E-A-U-M-O-N-T. (নাদিয়া তার পদবি বানান করে বলেন: Beaumont।)"
             },
             {
@@ -85,7 +88,10 @@
               "type": "fill",
               "prompt": "UK address: 19 ___ Crescent",
               "answer": "Meadows",
-              "acceptedAnswers": ["Meadows", "meadows"],
+              "acceptedAnswers": [
+                "Meadows",
+                "meadows"
+              ],
               "explanation": "Nadia says she will be living at '19 Meadows Crescent'. (তার ঠিকানা 19 Meadows Crescent।)"
             },
             {
@@ -93,7 +99,11 @@
               "type": "fill",
               "prompt": "Requested policy start date: ___ August",
               "answer": "24",
-              "acceptedAnswers": ["24", "24th", "twenty-four"],
+              "acceptedAnswers": [
+                "24",
+                "24th",
+                "twenty-four"
+              ],
               "explanation": "1 September is mentioned as a distractor; Nadia needs cover from '24 August'. (১ সেপ্টেম্বর নয়, তার পলিসি শুরু হবে ২৪ আগস্ট।)"
             },
             {
@@ -101,7 +111,10 @@
               "type": "fill",
               "prompt": "Selected cover tier: ___ plan",
               "answer": "Plus",
-              "acceptedAnswers": ["Plus", "plus"],
+              "acceptedAnswers": [
+                "Plus",
+                "plus"
+              ],
               "explanation": "Between Standard and Plus, Nadia says 'I'll take the Plus plan'. (তিনি Plus প্ল্যানটি বেছে নেন।)"
             },
             {
@@ -109,7 +122,10 @@
               "type": "fill",
               "prompt": "Annual premium for chosen plan: £___",
               "answer": "96",
-              "acceptedAnswers": ["96", "£96"],
+              "acceptedAnswers": [
+                "96",
+                "£96"
+              ],
               "explanation": "Daniel states the Standard plan is £74, while the Plus plan is '96 pounds'. (Plus প্ল্যানের বার্ষিক ফি ৯৬ পাউন্ড।)"
             },
             {
@@ -117,7 +133,10 @@
               "type": "fill",
               "prompt": "Valuable item student wants covered: ___",
               "answer": "laptop",
-              "acceptedAnswers": ["laptop", "Laptop"],
+              "acceptedAnswers": [
+                "laptop",
+                "Laptop"
+              ],
               "explanation": "Nadia says she chose Plus mainly because she is 'bringing an expensive laptop'. (তিনি দামি ল্যাপটপের সুরক্ষার জন্য এটি বেছে নিয়েছেন।)"
             },
             {
@@ -125,7 +144,10 @@
               "type": "fill",
               "prompt": "Emergency medical cover limit: £___ million",
               "answer": "five",
-              "acceptedAnswers": ["five", "5"],
+              "acceptedAnswers": [
+                "five",
+                "5"
+              ],
               "explanation": "Daniel confirms medical emergencies are covered 'up to five million pounds'. (জরুরি চিকিৎসা কভারের সীমা ৫ মিলিয়ন পাউন্ড।)"
             },
             {
@@ -133,7 +155,11 @@
               "type": "fill",
               "prompt": "Standard claim excess: £___",
               "answer": "50",
-              "acceptedAnswers": ["50", "fifty", "£50"],
+              "acceptedAnswers": [
+                "50",
+                "fifty",
+                "£50"
+              ],
               "explanation": "Daniel notes 'a standard excess of 50 pounds per claim'. (প্রতি ক্লেইমে স্ট্যান্ডার্ড এক্সেস ৫০ পাউন্ড।)"
             },
             {
@@ -141,7 +167,10 @@
               "type": "fill",
               "prompt": "Declared pre-existing medical condition: mild ___",
               "answer": "asthma",
-              "acceptedAnswers": ["asthma", "Asthma"],
+              "acceptedAnswers": [
+                "asthma",
+                "Asthma"
+              ],
               "explanation": "Nadia declares 'Just mild asthma'. (তার পূর্ববর্তী শারীরিক অবস্থা হলো মৃদু অ্যাজমা।)"
             },
             {
@@ -149,7 +178,12 @@
               "type": "fill",
               "prompt": "Quotation reference code: ___",
               "answer": "TR-482",
-              "acceptedAnswers": ["TR-482", "TR482", "tr-482", "tr482"],
+              "acceptedAnswers": [
+                "TR-482",
+                "TR482",
+                "tr-482",
+                "tr482"
+              ],
               "explanation": "Daniel concludes: 'Your reference code is TR-482.' (রেফারেন্স কোডটি হলো TR-482।)"
             }
           ]
@@ -225,7 +259,9 @@
                 "C. The Student Union Atrium"
               ],
               "answer": "C",
-              "acceptedAnswers": ["C"],
+              "acceptedAnswers": [
+                "C"
+              ],
               "explanation": "The guide explains that due to renovations, ID cards are collected from the Student Union Atrium rather than the Registry Annex or Sports Hall. (সংস্কারের কারণে আইডি কার্ড এখন Student Union Atrium থেকে সংগ্রহ করতে হবে।)"
             },
             {
@@ -238,7 +274,9 @@
                 "C. Every 30 minutes"
               ],
               "answer": "A",
-              "acceptedAnswers": ["A"],
+              "acceptedAnswers": [
+                "A"
+              ],
               "explanation": "Thirty minutes was printed in last year's brochure; the shuttle actually runs every fifteen minutes. (গত বছরের ব্রোশিওরে ৩০ মিনিট লেখা থাকলেও শাটলটি প্রতি ১৫ মিনিটে চলে।)"
             },
             {
@@ -251,7 +289,9 @@
                 "C. It is closer to the Science Block entrance."
               ],
               "answer": "B",
-              "acceptedAnswers": ["B"],
+              "acceptedAnswers": [
+                "B"
+              ],
               "explanation": "The guide notes that the covered racks behind the library 'are monitored by security cameras overnight.' (লাইব্রেরির পেছনের ছাউনিযুক্ত র‍্যাকগুলোতে রাতভর সিকিউরিটি ক্যামেরার নজরদারি থাকে।)"
             },
             {
@@ -264,7 +304,9 @@
                 "C. Every Friday evening"
               ],
               "answer": "B",
-              "acceptedAnswers": ["B"],
+              "acceptedAnswers": [
+                "B"
+              ],
               "explanation": "The Study Skills Centre offers free drop-in coaching 'every Wednesday afternoon, without needing an advance appointment.' (প্রতি বুধবার বিকেলে অ্যাপয়েন্টমেন্ট ছাড়াই সহায়তা পাওয়া যায়।)"
             },
             {
@@ -277,7 +319,9 @@
                 "C. The outdoor stage lighting broke down."
               ],
               "answer": "A",
-              "acceptedAnswers": ["A"],
+              "acceptedAnswers": [
+                "A"
+              ],
               "explanation": "The guide explains the concert moved indoors 'because heavy wind is forecast'. (তীব্র বাতাসের পূর্বাভাস থাকায় কনসার্টটি ভেতরে সরানো হয়েছে।)"
             }
           ]
@@ -302,7 +346,9 @@
               "type": "match",
               "prompt": "Founders' Library",
               "answer": "E",
-              "acceptedAnswers": ["E"],
+              "acceptedAnswers": [
+                "E"
+              ],
               "explanation": "The Founders' Library is open 24 hours a day and contains soundproof booths for group presentations. (Founders' Library ২৪ ঘণ্টা খোলা থাকে এবং এতে সাউন্ডপ্রুফ বুথ আছে।)"
             },
             {
@@ -310,7 +356,9 @@
               "type": "match",
               "prompt": "Kelvin Building",
               "answer": "B",
-              "acceptedAnswers": ["B"],
+              "acceptedAnswers": [
+                "B"
+              ],
               "explanation": "The Kelvin Building houses the robotics workshop and 3D-printing lab. (Kelvin Building-এ রোবোটিক্স ওয়ার্কশপ ও থ্রিডি-প্রিন্টিং ল্যাব রয়েছে।)"
             },
             {
@@ -318,7 +366,9 @@
               "type": "match",
               "prompt": "Ashworth Centre",
               "answer": "A",
-              "acceptedAnswers": ["A"],
+              "acceptedAnswers": [
+                "A"
+              ],
               "explanation": "The Ashworth Centre provides confidential counselling and medical appointments. (Ashworth Centre-এ গোপনীয় কাউন্সেলিং ও চিকিৎসা সেবা দেওয়া হয়।)"
             },
             {
@@ -326,7 +376,9 @@
               "type": "match",
               "prompt": "Pavilion Dining Hall",
               "answer": "F",
-              "acceptedAnswers": ["F"],
+              "acceptedAnswers": [
+                "F"
+              ],
               "explanation": "The Pavilion Dining Hall serves affordable vegetarian and halal hot meals until nine each evening. (Pavilion Dining Hall-এ রাত ৯টা পর্যন্ত নিরামিষ ও হালাল গরম খাবার পাওয়া যায়।)"
             },
             {
@@ -334,10 +386,104 @@
               "type": "match",
               "prompt": "Meadow Sports Complex",
               "answer": "C",
-              "acceptedAnswers": ["C"],
+              "acceptedAnswers": [
+                "C"
+              ],
               "explanation": "The Meadow Sports Complex features a heated Olympic swimming pool and climbing wall. (Meadow Sports Complex-এ অলিম্পিক সুইমিং পুল ও ক্লাইম্বিং ওয়াল আছে।)"
             }
-          ]
+          ],
+          "mapDiagram": {
+            "title": "Northgate University — Campus Map",
+            "kind": "map",
+            "compass": true,
+            "features": [
+              {
+                "label": "Main Gate",
+                "x": 240,
+                "y": 295,
+                "w": 120,
+                "h": 30,
+                "style": "entrance"
+              },
+              {
+                "label": "Campus Avenue",
+                "x": 50,
+                "y": 165,
+                "w": 500,
+                "h": 30,
+                "style": "road"
+              },
+              {
+                "label": "Science Block",
+                "x": 50,
+                "y": 50,
+                "w": 155,
+                "h": 95,
+                "style": "building"
+              },
+              {
+                "label": "Central Quad",
+                "x": 230,
+                "y": 50,
+                "w": 140,
+                "h": 95,
+                "style": "park"
+              },
+              {
+                "label": "Main Library",
+                "x": 395,
+                "y": 50,
+                "w": 145,
+                "h": 95,
+                "style": "building"
+              },
+              {
+                "label": "Campus Lake",
+                "x": 395,
+                "y": 210,
+                "w": 145,
+                "h": 68,
+                "style": "water"
+              }
+            ],
+            "pins": [
+              {
+                "letter": "A",
+                "x": 115,
+                "y": 95
+              },
+              {
+                "letter": "B",
+                "x": 255,
+                "y": 95
+              },
+              {
+                "letter": "C",
+                "x": 445,
+                "y": 95
+              },
+              {
+                "letter": "D",
+                "x": 115,
+                "y": 220
+              },
+              {
+                "letter": "E",
+                "x": 300,
+                "y": 215
+              },
+              {
+                "letter": "F",
+                "x": 465,
+                "y": 235
+              },
+              {
+                "letter": "G",
+                "x": 190,
+                "y": 265
+              }
+            ]
+          }
         }
       ]
     },
@@ -415,7 +561,9 @@
                 "C. Dr Patel told them twelve valleys were too many for one term."
               ],
               "answer": "B",
-              "acceptedAnswers": ["B"],
+              "acceptedAnswers": [
+                "B"
+              ],
               "explanation": "Hannah explains that 'high cloud cover ruined half the optical satellite images', prompting them to focus on five well-documented Khumbu valleys. (ঘন মেঘের কারণে অর্ধেক অপটিক্যাল স্যাটেলাইট ছবি নষ্ট হয়ে যাওয়ায় তারা ৫টি উপত্যকায় সীমাবদ্ধ থাকেন।)"
             },
             {
@@ -428,7 +576,9 @@
                 "C. Glaciers in the Khumbu region contain no surface dust."
               ],
               "answer": "A",
-              "acceptedAnswers": ["A"],
+              "acceptedAnswers": [
+                "A"
+              ],
               "explanation": "Liam notes that 'a thin dust layer accelerates melting by absorbing heat, whereas thick boulder cover insulates the ice underneath.' (পাতলা ধুলো গলন বাড়ায় কিন্তু পুরু পাথরের স্তর বরফকে অন্তরক হিসেবে রক্ষা করে।)"
             },
             {
@@ -441,7 +591,9 @@
                 "C. Using automated ultrasonic stream sensors from 2019"
               ],
               "answer": "C",
-              "acceptedAnswers": ["C"],
+              "acceptedAnswers": [
+                "C"
+              ],
               "explanation": "Hannah states that because older government gauges had seasonal gaps, they calibrated against 'automated ultrasonic stream sensors installed in 2019.' (২০১৯ সালে বসানো অটোমেটেড আল্ট্রাসনিক সেন্সর দিয়ে মডেলটি ক্যালিব্রেট করা হয়।)"
             },
             {
@@ -454,7 +606,9 @@
                 "C. Runoff will stay constant for the next century."
               ],
               "answer": "B",
-              "acceptedAnswers": ["B"],
+              "acceptedAnswers": [
+                "B"
+              ],
               "explanation": "Liam explains that 'peak summer runoff will increase over the next fifteen years before declining sharply once glacier volume shrinks past a tipping point'. (আগামী ১৫ বছর পানির প্রবাহ বাড়বে, তারপর হিমবাহ কমে যাওয়ায় দ্রুত হ্রাস পাবে।)"
             },
             {
@@ -467,7 +621,9 @@
                 "C. Extend the simulation period to 200 years."
               ],
               "answer": "A",
-              "acceptedAnswers": ["A"],
+              "acceptedAnswers": [
+                "A"
+              ],
               "explanation": "Dr Patel advises them to strengthen the sensitivity appendix 'by testing two separate monsoon rainfall scenarios rather than assuming constant precipitation.' (ড. প্যাটেল দুটি ভিন্ন মৌসুমি বৃষ্টিপাতের পরিস্থিতি পরীক্ষা করতে বলেন।)"
             }
           ]
@@ -492,7 +648,9 @@
               "type": "match",
               "prompt": "Satellite Dataset",
               "answer": "E",
-              "acceptedAnswers": ["E"],
+              "acceptedAnswers": [
+                "E"
+              ],
               "explanation": "Hannah says for the Satellite Dataset they will 'replace cloudy optical scenes with radar elevation maps.' (Satellite Dataset-এ মেঘাচ্ছন্ন ছবির বদলে রাডার এলিভেশন ম্যাপ ব্যবহার করা হবে।)"
             },
             {
@@ -500,7 +658,9 @@
               "type": "match",
               "prompt": "Debris Layer",
               "answer": "C",
-              "acceptedAnswers": ["C"],
+              "acceptedAnswers": [
+                "C"
+              ],
               "explanation": "Liam says in the Debris Layer section he will 'add a cross-sectional diagram comparing thin dust and thick boulders'. (Debris Layer অংশে পুরুত্বের তুলনামূলক ডায়াগ্রাম যোগ করা হবে।)"
             },
             {
@@ -508,7 +668,9 @@
               "type": "match",
               "prompt": "Runoff Forecast",
               "answer": "A",
-              "acceptedAnswers": ["A"],
+              "acceptedAnswers": [
+                "A"
+              ],
               "explanation": "Liam notes that for the Runoff Forecast they will 'plot error bars showing model uncertainty.' (Runoff Forecast অংশে অনিশ্চয়তা দেখাতে এরর বার যোগ করা হবে।)"
             },
             {
@@ -516,7 +678,9 @@
               "type": "match",
               "prompt": "Downstream Agriculture",
               "answer": "B",
-              "acceptedAnswers": ["B"],
+              "acceptedAnswers": [
+                "B"
+              ],
               "explanation": "Dr Patel instructs them to 'cite recent village canal surveys rather than national averages' in Downstream Agriculture. (Downstream Agriculture অংশে সাম্প্রতিক গ্রামের খাল জরিপ উদ্ধৃত করতে হবে।)"
             },
             {
@@ -524,7 +688,9 @@
               "type": "match",
               "prompt": "Policy Conclusion",
               "answer": "F",
-              "acceptedAnswers": ["F"],
+              "acceptedAnswers": [
+                "F"
+              ],
               "explanation": "Dr Patel advises them to 'recommend early-warning sensors for glacial lake outbursts' in the Policy Conclusion. (Policy Conclusion-এ হিমবাহ হ্রদ বিস্ফোরণের আগাম সতর্কতা সেন্সরের সুপারিশ করতে হবে।)"
             }
           ]
@@ -600,7 +766,10 @@
               "type": "fill",
               "prompt": "During the Han dynasty, artisans carved naturally magnetised ore known as ___ into a rotating spoon.",
               "answer": "lodestone",
-              "acceptedAnswers": ["lodestone", "Lodestone"],
+              "acceptedAnswers": [
+                "lodestone",
+                "Lodestone"
+              ],
               "explanation": "The professor states artisans carved 'naturally magnetised ore called lodestone into the shape of a spoon'. (সঠিক শব্দ: lodestone।)"
             },
             {
@@ -608,7 +777,10 @@
               "type": "fill",
               "prompt": "The carved magnetic spoon rotated on a smooth plate made of ___.",
               "answer": "bronze",
-              "acceptedAnswers": ["bronze", "Bronze"],
+              "acceptedAnswers": [
+                "bronze",
+                "Bronze"
+              ],
               "explanation": "The spoon 'rotated smoothly on a polished bronze plate.' (সঠিক শব্দ: bronze।)"
             },
             {
@@ -616,7 +788,10 @@
               "type": "fill",
               "prompt": "Initially, the Han device was used mainly for ___ and positioning buildings rather than navigation.",
               "answer": "divination",
-              "acceptedAnswers": ["divination", "Divination"],
+              "acceptedAnswers": [
+                "divination",
+                "Divination"
+              ],
               "explanation": "The professor explains it 'was used primarily for divination and aligning buildings harmoniously'. (সঠিক শব্দ: divination।)"
             },
             {
@@ -624,7 +799,10 @@
               "type": "fill",
               "prompt": "In the Song dynasty, magnetised iron needles were floated in water using a tiny piece of reed or ___.",
               "answer": "cork",
-              "acceptedAnswers": ["cork", "Cork"],
+              "acceptedAnswers": [
+                "cork",
+                "Cork"
+              ],
               "explanation": "Craftsmen floated needles 'using a sliver of reed or cork'. (সঠিক শব্দ: cork।)"
             },
             {
@@ -632,7 +810,10 @@
               "type": "fill",
               "prompt": "The wet compass enabled Song trading ships to navigate safely during overcast ___ seasons.",
               "answer": "monsoon",
-              "acceptedAnswers": ["monsoon", "Monsoon"],
+              "acceptedAnswers": [
+                "monsoon",
+                "Monsoon"
+              ],
               "explanation": "It allowed Song merchant vessels 'to sail confidently during cloudy monsoon seasons.' (সঠিক শব্দ: monsoon।)"
             },
             {
@@ -640,7 +821,10 @@
               "type": "fill",
               "prompt": "European sailors created the dry compass by balancing the needle on a vertical ___ above a wind rose.",
               "answer": "pin",
-              "acceptedAnswers": ["pin", "Pin"],
+              "acceptedAnswers": [
+                "pin",
+                "Pin"
+              ],
               "explanation": "European mariners 'mounted the needle on a vertical pin above a circular wind rose'. (সঠিক শব্দ: pin।)"
             },
             {
@@ -648,7 +832,10 @@
               "type": "fill",
               "prompt": "Longer Mediterranean sailing seasons encouraged the production of accurate coastal maps called ___.",
               "answer": "portolans",
-              "acceptedAnswers": ["portolans", "Portolans"],
+              "acceptedAnswers": [
+                "portolans",
+                "Portolans"
+              ],
               "explanation": "This sparked 'the rise of detailed coastal charts known as portolans.' (সঠিক শব্দ: portolans।)"
             },
             {
@@ -656,7 +843,10 @@
               "type": "fill",
               "prompt": "The angular gap between magnetic north and true geographic north is termed magnetic ___.",
               "answer": "declination",
-              "acceptedAnswers": ["declination", "Declination"],
+              "acceptedAnswers": [
+                "declination",
+                "Declination"
+              ],
               "explanation": "The professor defines this angle as 'magnetic declination'. (সঠিক শব্দ: declination।)"
             },
             {
@@ -664,7 +854,10 @@
               "type": "fill",
               "prompt": "On nineteenth-century iron steamships, engineers added compensating iron ___ next to the binnacle to correct interference.",
               "answer": "spheres",
-              "acceptedAnswers": ["spheres", "Spheres"],
+              "acceptedAnswers": [
+                "spheres",
+                "Spheres"
+              ],
               "explanation": "Engineers 'placed compensating iron spheres beside the binnacle housing.' (সঠিক শব্দ: spheres।)"
             },
             {
@@ -672,7 +865,10 @@
               "type": "fill",
               "prompt": "Despite modern GPS and gyrocompasses, maritime regulations still mandate a calibrated magnetic compass as a ___.",
               "answer": "backup",
-              "acceptedAnswers": ["backup", "Backup"],
+              "acceptedAnswers": [
+                "backup",
+                "Backup"
+              ],
               "explanation": "Maritime law still requires ships 'to carry a calibrated magnetic compass as a reliable backup.' (সঠিক শব্দ: backup।)"
             }
           ]

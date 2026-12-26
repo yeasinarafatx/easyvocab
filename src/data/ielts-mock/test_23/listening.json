@@ -1,0 +1,674 @@
+{
+  "testId": "test-23",
+  "title": "Academic Mock Test 23",
+  "durationMinutes": 32,
+  "parts": [
+    {
+      "part": 1,
+      "title": "Metro Chess Club Membership Registration",
+      "context": "You will hear a man phoning a British chess club secretary to register for adult membership.",
+      "audioFile": "audio/ielts/test_23/part_1.mp3",
+      "transcript": [
+        {
+          "speaker": "Secretary",
+          "voice": "gb-female",
+          "text": "Good evening, Metro Chess Club. Claire speaking. How can I help you?"
+        },
+        {
+          "speaker": "Daniel",
+          "voice": "gb-male",
+          "text": "Hi Claire, I'd like to join the club as an adult member. I've been playing online for years and want to try over-the-board games."
+        },
+        {
+          "speaker": "Secretary",
+          "voice": "gb-female",
+          "text": "You're very welcome! Let me open a registration form. Could I have your full name and current postcode, please?"
+        },
+        {
+          "speaker": "Daniel",
+          "voice": "gb-male",
+          "text": "Certainly. It's Daniel Bardsley — that's spelled B-A-R-D-S-L-E-Y. I live at 42 Millbrook Avenue."
+        },
+        {
+          "speaker": "Secretary",
+          "voice": "gb-female",
+          "text": "Got it. Now, we offer two membership tiers: Social for casual evenings, or League if you want rated weekend matches against other city clubs."
+        },
+        {
+          "speaker": "Daniel",
+          "voice": "gb-male",
+          "text": "I'd love to play rated fixtures eventually, so let's go with League membership. How much is the annual fee?"
+        },
+        {
+          "speaker": "Secretary",
+          "voice": "gb-female",
+          "text": "Standard League membership was 75 pounds last season, though this year it is 85 pounds, which covers county rating registration and a pocket notation notebook."
+        },
+        {
+          "speaker": "Daniel",
+          "voice": "gb-male",
+          "text": "That's fine by me. Which evening do the main club sessions take place, and where exactly do you meet?"
+        },
+        {
+          "speaker": "Secretary",
+          "voice": "gb-female",
+          "text": "We gather every Thursday from 7:15 p.m. in the upstairs Oak Room at the Civic Library. Our next beginner tactics workshop runs on Saturday 14 October."
+        },
+        {
+          "speaker": "Daniel",
+          "voice": "gb-male",
+          "text": "Brilliant! Do I need to bring my own board or digital clock on my first night?"
+        },
+        {
+          "speaker": "Secretary",
+          "voice": "gb-female",
+          "text": "We supply all wooden sets and clocks, though please bring a pen for recording your moves. Also, tell me if you prefer tea or filter coffee at the interval."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p1-g1",
+          "rangeLabel": "Questions 1–10",
+          "instruction": "Complete the registration form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 1,
+              "type": "fill",
+              "prompt": "Applicant's surname: Daniel ___",
+              "answer": "Bardsley",
+              "acceptedAnswers": ["Bardsley", "bardsley"],
+              "explanation": "Daniel spells his surname clearly: B-A-R-D-S-L-E-Y. (ড্যানিয়েল তার পদবি বানান করে বলেন: Bardsley।)"
+            },
+            {
+              "number": 2,
+              "type": "fill",
+              "prompt": "Street address: 42 ___ Avenue",
+              "answer": "Millbrook",
+              "acceptedAnswers": ["Millbrook", "millbrook"],
+              "explanation": "Daniel states his address as '42 Millbrook Avenue'. (তার ঠিকানা 42 Millbrook Avenue।)"
+            },
+            {
+              "number": 3,
+              "type": "fill",
+              "prompt": "Selected membership tier: ___",
+              "answer": "League",
+              "acceptedAnswers": ["League", "league"],
+              "explanation": "Between Social and League, Daniel chooses 'League membership'. (তিনি League মেম্বারশিপ বেছে নেন।)"
+            },
+            {
+              "number": 4,
+              "type": "fill",
+              "prompt": "Current annual membership fee: £___",
+              "answer": "85",
+              "acceptedAnswers": ["85", "£85"],
+              "explanation": "Last season it was £75, 'though this year it is 85 pounds'. (গত মৌসুমে ৭৫ পাউন্ড ছিল, এ বছর ৮৫ পাউন্ড।)"
+            },
+            {
+              "number": 5,
+              "type": "fill",
+              "prompt": "Fee includes rating registration and a pocket notation ___",
+              "answer": "notebook",
+              "acceptedAnswers": ["notebook"],
+              "explanation": "Claire notes the fee covers 'county rating registration and a pocket notation notebook'. (ফি-এর মধ্যে নোটেশন নোটবুক অন্তর্ভুক্ত।)"
+            },
+            {
+              "number": 6,
+              "type": "fill",
+              "prompt": "Main weekly club night: every ___",
+              "answer": "Thursday",
+              "acceptedAnswers": ["Thursday", "thursday"],
+              "explanation": "Claire says: 'We gather every Thursday from 7:15 p.m.' (প্রতি বৃহস্পতিবার সন্ধ্যায় ক্লাব বসে।)"
+            },
+            {
+              "number": 7,
+              "type": "fill",
+              "prompt": "Session start time: ___ p.m.",
+              "answer": "7:15",
+              "acceptedAnswers": ["7:15", "7.15"],
+              "explanation": "The weekly session begins at '7:15 p.m.'. (সেশন শুরু হয় সন্ধ্যা ৭:১৫-এ।)"
+            },
+            {
+              "number": 8,
+              "type": "fill",
+              "prompt": "Meeting room: upstairs ___ Room at the Civic Library",
+              "answer": "Oak",
+              "acceptedAnswers": ["Oak", "oak"],
+              "explanation": "Claire specifies 'the upstairs Oak Room at the Civic Library'. (সিভিক লাইব্রেরির ওপরতলার Oak Room-এ।)"
+            },
+            {
+              "number": 9,
+              "type": "fill",
+              "prompt": "Next tactics workshop date: Saturday ___ October",
+              "answer": "14",
+              "acceptedAnswers": ["14", "14th", "fourteenth"],
+              "explanation": "Claire states the workshop runs on 'Saturday 14 October'. (পরবর্তী ওয়ার্কশপ ১৪ অক্টোবর।)"
+            },
+            {
+              "number": 10,
+              "type": "fill",
+              "prompt": "Item new member should bring to record moves: a ___",
+              "answer": "pen",
+              "acceptedAnswers": ["pen"],
+              "explanation": "Wooden sets and clocks are supplied, 'though please bring a pen for recording your moves.' (চাল লিখে রাখার জন্য একটি কলম আনতে হবে।)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "title": "Cliffside Seabird Sanctuary Audio Briefing",
+      "context": "You will hear a coastal wildlife warden giving an orientation briefing to visitors arriving at the Cliffside Seabird Sanctuary.",
+      "audioFile": "audio/ielts/test_23/part_2.mp3",
+      "transcript": [
+        {
+          "speaker": "Warden",
+          "voice": "gb-female",
+          "text": "Good morning everyone, and welcome to the Cliffside Seabird Sanctuary. I'm Hannah, the head warden. Before you walk the coastal path, here are a few updates."
+        },
+        {
+          "speaker": "Warden",
+          "voice": "gb-female",
+          "text": "This headland was first surveyed in 1952, gained formal sanctuary protection in 1978, and our new timber visitor centre opened in 2019."
+        },
+        {
+          "speaker": "Warden",
+          "voice": "gb-female",
+          "text": "The lower beach staircase is closed today. It's not due to high tides or erosion, but because grey seals have hauled out with newborn pups."
+        },
+        {
+          "speaker": "Warden",
+          "voice": "gb-female",
+          "text": "Please keep camera drones packed away. Even silent hovering models look like birds of prey to nesting puffins, causing parents to abandon their burrows."
+        },
+        {
+          "speaker": "Warden",
+          "voice": "gb-female",
+          "text": "Our cafe serves sandwiches and soup daily, and specifically for this weekend's spring migration festival, local bakers supplied warm seaweed scones."
+        },
+        {
+          "speaker": "Warden",
+          "voice": "gb-female",
+          "text": "If you borrowed binoculars, please return them to the green locker beside the car park gate rather than the cafe or ticket desk."
+        },
+        {
+          "speaker": "Warden",
+          "voice": "gb-female",
+          "text": "Now for our five main viewing points along the loop. Start at North Stack, which is famous for dense ledges of nesting Atlantic puffins."
+        },
+        {
+          "speaker": "Warden",
+          "voice": "gb-female",
+          "text": "Continuing west, Lantern Point houses a restored Victorian foghorn station, while Sheltered Cove offers the clearest view of diving northern gannets plunging for mackerel."
+        },
+        {
+          "speaker": "Warden",
+          "voice": "gb-female",
+          "text": "Further along, Meadow Hide overlooks a freshwater marsh frequented by rare marsh harriers, and finally, Old Lighthouse Terrace features an interactive hydrophone listening post where you can hear passing dolphins."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p2-g1",
+          "rangeLabel": "Questions 11–15",
+          "instruction": "Choose the correct letter, A, B or C.",
+          "type": "mcq",
+          "questions": [
+            {
+              "number": 11,
+              "type": "mcq",
+              "prompt": "In which year did the headland officially receive sanctuary protection?",
+              "options": [
+                "A. 1952",
+                "B. 1978",
+                "C. 2019"
+              ],
+              "answer": "B",
+              "acceptedAnswers": ["B", "1978"],
+              "explanation": "1952 was the first survey and 2019 was when the timber visitor centre opened; formal sanctuary protection began in 1978. (১৯৭৮ সালে এটি আনুষ্ঠানিকভাবে অভয়ারণ্যের স্বীকৃতি পায়।)"
+            },
+            {
+              "number": 12,
+              "type": "mcq",
+              "prompt": "Why is the lower beach staircase closed today?",
+              "options": [
+                "A. High tides have flooded the steps.",
+                "B. Coastal erosion has made the wood unsafe.",
+                "C. Grey seals with young pups are resting there."
+              ],
+              "answer": "C",
+              "acceptedAnswers": ["C"],
+              "explanation": "Hannah rules out high tides and erosion, explaining that 'a colony of grey seals has hauled out with newborn pups.' (নবজাতক শাবকসহ গ্রে সিলদের অবস্থানের কারণে সিঁড়িটি বন্ধ।)"
+            },
+            {
+              "number": 13,
+              "type": "mcq",
+              "prompt": "Why are camera drones strictly prohibited along the cliff trail?",
+              "options": [
+                "A. Their noise disturbs hikers on narrow paths.",
+                "B. Nesting puffins mistake them for predators.",
+                "C. Strong coastal winds can blow them onto the cafe roof."
+              ],
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "Hannah explains that 'Even silent hovering models look like birds of prey to nesting puffins, causing parents to abandon their burrows.' (পাফিনরা ড্রোনকে শিকারি পাখি ভেবে বাসা ছেড়ে পালিয়ে যায়।)"
+            },
+            {
+              "number": 14,
+              "type": "mcq",
+              "prompt": "What food item is being offered specially for this weekend's festival?",
+              "options": [
+                "A. Seaweed scones",
+                "B. Homemade soup",
+                "C. Fresh sandwiches"
+              ],
+              "answer": "A",
+              "acceptedAnswers": ["A"],
+              "explanation": "Sandwiches and soup are served daily, while 'warm seaweed scones' are offered specifically for the spring migration festival. (সিউইড স্কোন কেবল এই সপ্তাহান্তের উৎসবের বিশেষ খাবার।)"
+            },
+            {
+              "number": 15,
+              "type": "mcq",
+              "prompt": "Where should visitors return borrowed binoculars?",
+              "options": [
+                "A. At the cafe counter",
+                "B. At the ticket desk",
+                "C. In the green locker by the car park gate"
+              ],
+              "answer": "C",
+              "acceptedAnswers": ["C"],
+              "explanation": "Hannah asks visitors to return binoculars 'to the green locker beside the car park gate rather than leaving them at the cafe or ticket desk.' (কার পার্কের গেটের পাশের সবুজ লকারে জমা দিতে হবে।)"
+            }
+          ]
+        },
+        {
+          "id": "p2-g2",
+          "rangeLabel": "Questions 16–20",
+          "instruction": "What main feature can visitors see or experience at each viewing point? Choose FIVE answers from the box and write the correct letter, A–G, next to Questions 16–20.",
+          "type": "match",
+          "sharedOptions": [
+            "A. A restored Victorian foghorn station",
+            "B. Diving northern gannets hunting fish",
+            "C. A shipwreck visible at low tide",
+            "D. Dense ledges of nesting Atlantic puffins",
+            "E. A freshwater marsh with rare marsh harriers",
+            "F. A hydrophone post for listening to dolphins",
+            "G. A wooden sculpture trail for children"
+          ],
+          "questions": [
+            {
+              "number": 16,
+              "type": "match",
+              "prompt": "North Stack",
+              "answer": "D",
+              "acceptedAnswers": ["D"],
+              "explanation": "Hannah notes North Stack 'is famous for dense ledges of nesting Atlantic puffins.' (North Stack-এ আটলান্টিক পাফিনদের বাসা দেখা যায়।)"
+            },
+            {
+              "number": 17,
+              "type": "match",
+              "prompt": "Lantern Point",
+              "answer": "A",
+              "acceptedAnswers": ["A"],
+              "explanation": "Lantern Point 'houses a restored Victorian foghorn station.' (Lantern Point-এ সংরক্ষিত ভিক্টোরিয়ান ফগহর্ন স্টেশন রয়েছে।)"
+            },
+            {
+              "number": 18,
+              "type": "match",
+              "prompt": "Sheltered Cove",
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "Sheltered Cove 'offers the clearest view of diving northern gannets plunging for mackerel.' (Sheltered Cove-এ গ্যানেট পাখির মাছ শিকার দেখা যায়।)"
+            },
+            {
+              "number": 19,
+              "type": "match",
+              "prompt": "Meadow Hide",
+              "answer": "E",
+              "acceptedAnswers": ["E"],
+              "explanation": "Meadow Hide 'overlooks a freshwater marsh frequented by rare marsh harriers.' (Meadow Hide থেকে বিরল মার্শ হ্যারিয়ার দেখা যায়।)"
+            },
+            {
+              "number": 20,
+              "type": "match",
+              "prompt": "Old Lighthouse Terrace",
+              "answer": "F",
+              "acceptedAnswers": ["F"],
+              "explanation": "Old Lighthouse Terrace 'features an interactive hydrophone listening post where you can hear passing dolphins.' (এখানে হাইড্রোফোনে ডলফিনের শব্দ শোনা যায়।)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "title": "Thermal Drone Nocturnal Wildlife Census Study",
+      "context": "You will hear an Australian ecology tutor discussing a fieldwork project on thermal-imaging drones with two postgraduate students, Oliver and Maya.",
+      "audioFile": "audio/ielts/test_23/part_3.mp3",
+      "transcript": [
+        {
+          "speaker": "Tutor",
+          "voice": "au-female",
+          "text": "Morning Oliver and Maya. I've read your draft on thermal drones counting nocturnal mammals in the pine reserve. How did fieldwork go?"
+        },
+        {
+          "speaker": "Oliver",
+          "voice": "gb-male",
+          "text": "Pretty well, Dr Evans, though flying right after sunset produced messy data because sun-warmed boulders glowed almost as brightly as deer."
+        },
+        {
+          "speaker": "Maya",
+          "voice": "us-female",
+          "text": "So we shifted flights to two hours before dawn when rocks had cooled down, making animal heat signatures stand out sharply."
+        },
+        {
+          "speaker": "Tutor",
+          "voice": "au-female",
+          "text": "Smart adjustment. What surprised me in your methodology section was your flying altitude of sixty metres. Why not lower for sharper resolution?"
+        },
+        {
+          "speaker": "Oliver",
+          "voice": "gb-male",
+          "text": "We tested thirty metres first, not because of tree branches, but because the rotor hum startled badgers into bolting underground before we could count them."
+        },
+        {
+          "speaker": "Maya",
+          "voice": "us-female",
+          "text": "At sixty metres, battery drain was manageable and the wildlife ignored the drone completely. Our biggest bottleneck now is manually tagging thousands of thermal frames."
+        },
+        {
+          "speaker": "Tutor",
+          "voice": "au-female",
+          "text": "Have you tried the automated detection algorithm from the computer science department? It's great for large species, though it sometimes confuses foxes with hares."
+        },
+        {
+          "speaker": "Oliver",
+          "voice": "gb-male",
+          "text": "Yes, we'll run the software first to flag candidates, then manually verify the ambiguous clips. Let's quickly confirm who is handling the final thesis chapters before Friday."
+        },
+        {
+          "speaker": "Maya",
+          "voice": "us-female",
+          "text": "Sure: I'll write the Literature Review on earlier spotlight surveys, and I'll also draft the Ethical Approval appendix covering night-flight permits."
+        },
+        {
+          "speaker": "Oliver",
+          "voice": "gb-male",
+          "text": "Great. I'll handle the Flight Calibration section explaining sensor angles, and also the Cost Comparison table contrasting drones with ground rangers. We can co-author the Species Detection Results together."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p3-g1",
+          "rangeLabel": "Questions 21–25",
+          "instruction": "Choose the correct letter, A, B or C.",
+          "type": "mcq",
+          "questions": [
+            {
+              "number": 21,
+              "type": "mcq",
+              "prompt": "Why did thermal flights right after sunset produce poor data?",
+              "options": [
+                "A. Nocturnal mammals had not yet left their dens.",
+                "B. Sun-warmed rocks looked similar to animal heat signatures.",
+                "C. Evening fog blocked the infrared camera lens."
+              ],
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "Oliver explains that 'sun-warmed boulders glowed almost as brightly as deer' right after sunset. (সূর্যাস্তের পর উষ্ণ পাথরগুলো হরিণের মতোই তাপ বিকিরণ করছিল।)"
+            },
+            {
+              "number": 22,
+              "type": "mcq",
+              "prompt": "When did the students schedule their flights to get clearer thermal images?",
+              "options": [
+                "A. Two hours before dawn",
+                "B. Exactly at midnight",
+                "C. One hour after sunset"
+              ],
+              "answer": "A",
+              "acceptedAnswers": ["A"],
+              "explanation": "Maya states: 'we shifted our flights to two hours before dawn when the rocks had cooled down.' (ভোরের দুই ঘণ্টা আগে ফ্লাইট চালানো হয়েছিল।)"
+            },
+            {
+              "number": 23,
+              "type": "mcq",
+              "prompt": "Why did the team stop flying the drone at an altitude of thirty metres?",
+              "options": [
+                "A. Pine tree branches risked damaging the propellers.",
+                "B. The camera field of view was too narrow.",
+                "C. The rotor noise frightened badgers underground."
+              ],
+              "answer": "C",
+              "acceptedAnswers": ["C"],
+              "explanation": "Oliver rules out tree branches and explains 'the rotor hum startled badgers into bolting underground before we could count them.' (ড্রোনের শব্দে ব্যাজারগুলো গর্তে ঢুকে যাচ্ছিল।)"
+            },
+            {
+              "number": 24,
+              "type": "mcq",
+              "prompt": "What limitation does Dr Evans mention about the automated detection algorithm?",
+              "options": [
+                "A. It requires an expensive commercial licence.",
+                "B. It occasionally mixes up foxes and hares.",
+                "C. It cannot process video recorded in cold weather."
+              ],
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "Dr Evans notes that 'it sometimes confuses foxes with hares.' (সফটওয়্যারটি মাঝে মাঝে শিয়াল ও খরগোশকে গুলিয়ে ফেলে।)"
+            },
+            {
+              "number": 25,
+              "type": "mcq",
+              "prompt": "How do Oliver and Maya plan to process their thermal footage?",
+              "options": [
+                "A. Tag every frame manually from scratch",
+                "B. Rely solely on the automated algorithm",
+                "C. Use software to flag clips and check unclear ones manually"
+              ],
+              "answer": "C",
+              "acceptedAnswers": ["C"],
+              "explanation": "Oliver says: 'we'll run the software first to flag candidates, then manually verify the ambiguous clips.' (প্রথমে সফটওয়্যার দিয়ে চিহ্নিত করে পরে অস্পষ্ট ক্লিপগুলো নিজেরা যাচাই করবেন।)"
+            }
+          ]
+        },
+        {
+          "id": "p3-g2",
+          "rangeLabel": "Questions 26–30",
+          "instruction": "Who is responsible for writing each part of the final report? Choose the correct letter, A, B or C, next to Questions 26–30.",
+          "type": "match",
+          "sharedOptions": [
+            "A. Maya only",
+            "B. Oliver only",
+            "C. Both Maya and Oliver"
+          ],
+          "questions": [
+            {
+              "number": 26,
+              "type": "match",
+              "prompt": "Literature Review",
+              "answer": "A",
+              "acceptedAnswers": ["A"],
+              "explanation": "Maya says: 'I'll write the Literature Review on earlier spotlight surveys'. (মায়া লিটারেচার রিভিউ লিখবেন।)"
+            },
+            {
+              "number": 27,
+              "type": "match",
+              "prompt": "Ethical Approval appendix",
+              "answer": "A",
+              "acceptedAnswers": ["A"],
+              "explanation": "Maya adds: 'I'll also draft the Ethical Approval appendix covering night-flight permits.' (মায়া এথিক্যাল অ্যাপ্রুভাল অংশটিও লিখবেন।)"
+            },
+            {
+              "number": 28,
+              "type": "match",
+              "prompt": "Flight Calibration section",
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "Oliver says: 'I'll handle the Flight Calibration section explaining sensor angles'. (অলিভার ফ্লাইট ক্যালিব্রেশন অংশটি করবেন।)"
+            },
+            {
+              "number": 29,
+              "type": "match",
+              "prompt": "Cost Comparison table",
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "Oliver states he will also write 'the Cost Comparison table contrasting drones with ground rangers.' (অলিভার খরচ তুলনার টেবিলটি তৈরি করবেন।)"
+            },
+            {
+              "number": 30,
+              "type": "match",
+              "prompt": "Species Detection Results",
+              "answer": "C",
+              "acceptedAnswers": ["C"],
+              "explanation": "Oliver concludes: 'We can co-author the Species Detection Results together.' (দুজন মিলে স্পিসিস ডিটেকশন রেজাল্ট লিখবেন।)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 4,
+      "title": "Lecture: Portolan Charts and the History of Maritime Navigation",
+      "context": "You will hear a university professor giving a lecture on medieval Portolan sea charts and how they transformed European navigation.",
+      "audioFile": "audio/ielts/test_23/part_4.mp3",
+      "transcript": [
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "Good afternoon. Today we examine a remarkable leap in cartography: the emergence of Portolan charts in the late thirteenth century."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "Unlike symbolic medieval maps centring Jerusalem, Portolan charts were practical sailing tools made in Italian and Catalan ports such as Genoa, Venice, and Majorca."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "The word 'portolan' derives from an Italian term for written harbour guides. To resist salt spray, craftsmen drew them on tough animal parchment, typically calfskin or sheepskin."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "Their most distinctive visual feature is a spiderweb of intersecting straight lines called rhumb lines, radiating from compass roses to show constant wind bearings across the Mediterranean and Black Sea."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "Place names were written perpendicular to the coastline so that crucial coastal features remained unobstructed. Colour coding also aided quick reading: standard ports appeared in black ink, while major harbours were highlighted in red."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "Submerged hazards were marked with simple symbols: tiny dots indicated shallow sandbanks, whereas small crosses warned captains of dangerous submerged rocks."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "Remarkably, early Portolan charts were drawn without latitude or longitude grids. Instead, mariners combined magnetic compass bearings with estimated distances measured by dead reckoning."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "Because they ignored the curvature of the Earth, Portolan charts worked brilliantly in enclosed seas but grew distorted on long Atlantic voyages—a flaw eventually solved by the Mercator projection in 1569."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "Even after printed atlases took over, surviving Portolan charts remain priceless historical records, revealing lost medieval ports and shifts in coastal trade."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p4-g1",
+          "rangeLabel": "Questions 31–40",
+          "instruction": "Complete the lecture notes below. Write ONE WORD ONLY for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 31,
+              "type": "fill",
+              "prompt": "Portolan charts emerged in the late thirteenth century in Italian and Catalan ___ such as Genoa and Venice.",
+              "answer": "ports",
+              "acceptedAnswers": ["ports"],
+              "explanation": "The professor states they were 'created in Italian and Catalan ports such as Genoa, Venice, and Majorca.' (সঠিক শব্দ: ports।)"
+            },
+            {
+              "number": 32,
+              "type": "fill",
+              "prompt": "The name comes from an Italian word referring to written ___ guides.",
+              "answer": "harbour",
+              "acceptedAnswers": ["harbour", "harbor"],
+              "explanation": "The lecture notes: 'derives from an Italian term for written harbour guides.' (সঠিক শব্দ: harbour।)"
+            },
+            {
+              "number": 33,
+              "type": "fill",
+              "prompt": "To resist salt spray at sea, charts were drawn on durable animal ___.",
+              "answer": "parchment",
+              "acceptedAnswers": ["parchment"],
+              "explanation": "Craftsmen drew the charts 'on tough animal parchment, typically made from calfskin or sheepskin.' (সঠিক শব্দ: parchment।)"
+            },
+            {
+              "number": 34,
+              "type": "fill",
+              "prompt": "Intersecting straight lines known as ___ lines radiated from compass roses to display wind bearings.",
+              "answer": "rhumb",
+              "acceptedAnswers": ["rhumb"],
+              "explanation": "The professor identifies them as 'intersecting straight lines called rhumb lines'. (সঠিক শব্দ: rhumb।)"
+            },
+            {
+              "number": 35,
+              "type": "fill",
+              "prompt": "Coastal place names were written ___ to the shoreline to keep the coast clear.",
+              "answer": "perpendicular",
+              "acceptedAnswers": ["perpendicular"],
+              "explanation": "The lecture states: 'Place names were written perpendicular to the coastline'. (সঠিক শব্দ: perpendicular।)"
+            },
+            {
+              "number": 36,
+              "type": "fill",
+              "prompt": "In the colour-coding system, major harbours were marked in ___ ink.",
+              "answer": "red",
+              "acceptedAnswers": ["red"],
+              "explanation": "Standard ports appeared in black ink, 'while major harbours were highlighted in red.' (সঠিক শব্দ: red।)"
+            },
+            {
+              "number": 37,
+              "type": "fill",
+              "prompt": "On the charts, small dots warned sailors about shallow ___.",
+              "answer": "sandbanks",
+              "acceptedAnswers": ["sandbanks"],
+              "explanation": "The professor explains: 'tiny dots indicated shallow sandbanks'. (সঠিক শব্দ: sandbanks।)"
+            },
+            {
+              "number": 38,
+              "type": "fill",
+              "prompt": "Small crosses were used to mark hazardous submerged ___.",
+              "answer": "rocks",
+              "acceptedAnswers": ["rocks"],
+              "explanation": "The lecture notes: 'small crosses warned captains of dangerous submerged rocks.' (সঠিক শব্দ: rocks।)"
+            },
+            {
+              "number": 39,
+              "type": "fill",
+              "prompt": "Without latitude or longitude grids, sailors relied on compass bearings and dead ___.",
+              "answer": "reckoning",
+              "acceptedAnswers": ["reckoning"],
+              "explanation": "Mariners combined 'magnetic compass bearings with estimated distances measured by dead reckoning.' (সঠিক শব্দ: reckoning।)"
+            },
+            {
+              "number": 40,
+              "type": "fill",
+              "prompt": "Because Portolan charts ignored the Earth's ___, they became distorted on long Atlantic crossings.",
+              "answer": "curvature",
+              "acceptedAnswers": ["curvature"],
+              "explanation": "The professor states: 'Because they ignored the curvature of the Earth, Portolan charts... grew distorted on long Atlantic voyages'. (সঠিক শব্দ: curvature।)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

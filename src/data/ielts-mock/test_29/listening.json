@@ -1,0 +1,683 @@
+{
+  "testId": "test-29",
+  "title": "Academic Mock Test 29",
+  "durationMinutes": 32,
+  "parts": [
+    {
+      "part": 1,
+      "title": "Clayworks Pottery Studio Membership Inquiry",
+      "context": "You will hear an Australian woman phoning a British pottery studio manager to inquire about joining as a member.",
+      "audioFile": "audio/ielts/test_29/part_1.mp3",
+      "transcript": [
+        {
+          "speaker": "Manager",
+          "voice": "gb-male",
+          "text": "Good afternoon, Clayworks Pottery Studio. Graham speaking. How can I help you?"
+        },
+        {
+          "speaker": "Claire",
+          "voice": "au-female",
+          "text": "Hi Graham, I've recently moved nearby and I'd love to sign up for an open-studio pottery membership."
+        },
+        {
+          "speaker": "Manager",
+          "voice": "gb-male",
+          "text": "Brilliant! I can set up your application now. Could I take your full name and home address?"
+        },
+        {
+          "speaker": "Claire",
+          "voice": "au-female",
+          "text": "Sure, it's Claire Bellamy — that's B-E-L-L-A-M-Y. I live at 18 Orchard Road, flat 3B."
+        },
+        {
+          "speaker": "Manager",
+          "voice": "gb-male",
+          "text": "Lovely. We have two tiers: Daytime access is 85 pounds a month, and Unlimited access is 125 pounds a month."
+        },
+        {
+          "speaker": "Claire",
+          "voice": "au-female",
+          "text": "I work nine to five on weekdays, so Daytime won't suit me. I'll go with the Unlimited plan for 125 pounds."
+        },
+        {
+          "speaker": "Manager",
+          "voice": "gb-male",
+          "text": "Great choice. That includes twelve wheel-throwing hours weekly, a personal storage shelf, and all house glazes. You just buy your stoneware clay bags here."
+        },
+        {
+          "speaker": "Claire",
+          "voice": "au-female",
+          "text": "Sounds fair. Are kiln firings included in the monthly fee, or are they billed separately?"
+        },
+        {
+          "speaker": "Manager",
+          "voice": "gb-male",
+          "text": "Bisque firings are free, while glaze firings cost 4 pounds per kilogram. Before starting, every new member attends a short safety induction."
+        },
+        {
+          "speaker": "Claire",
+          "voice": "au-female",
+          "text": "When is the next induction slot, and should I bring anything with me?"
+        },
+        {
+          "speaker": "Manager",
+          "voice": "gb-male",
+          "text": "Our next session is Thursday 19 November at 6:30 p.m. Just bring a cotton apron and a small towel; we supply basic trimming tools."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p1-g1",
+          "rangeLabel": "Questions 1–10",
+          "instruction": "Complete the membership form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 1,
+              "type": "fill",
+              "prompt": "Applicant's surname: Claire ___",
+              "answer": "Bellamy",
+              "acceptedAnswers": ["Bellamy", "bellamy"],
+              "explanation": "Claire spells her surname clearly: B-E-L-L-A-M-Y. (ক্লেয়ার তার পদবি বানান করে বলেন: Bellamy।)"
+            },
+            {
+              "number": 2,
+              "type": "fill",
+              "prompt": "Street address: 18 ___ Road",
+              "answer": "Orchard",
+              "acceptedAnswers": ["Orchard", "orchard"],
+              "explanation": "Claire gives her address as '18 Orchard Road, flat 3B'. (তার ঠিকানা 18 Orchard Road।)"
+            },
+            {
+              "number": 3,
+              "type": "fill",
+              "prompt": "Selected membership tier: ___ plan",
+              "answer": "Unlimited",
+              "acceptedAnswers": ["Unlimited", "unlimited"],
+              "explanation": "Because she works weekdays, Claire rejects Daytime access and selects 'the Unlimited plan'. (তিনি আনলিমিটেড প্ল্যানটি বেছে নেন।)"
+            },
+            {
+              "number": 4,
+              "type": "fill",
+              "prompt": "Monthly membership fee: £___",
+              "answer": "125",
+              "acceptedAnswers": ["125", "£125"],
+              "explanation": "Claire confirms she will take the Unlimited plan 'for 125 pounds'. (মাসিক ফি ১২৫ পাউন্ড।)"
+            },
+            {
+              "number": 5,
+              "type": "fill",
+              "prompt": "Membership includes a personal storage ___",
+              "answer": "shelf",
+              "acceptedAnswers": ["shelf"],
+              "explanation": "Graham says the plan includes 'a personal storage shelf, and all house glazes'. (সদস্যপদে একটি ব্যক্তিগত স্টোরেজ শেলফ রয়েছে।)"
+            },
+            {
+              "number": 6,
+              "type": "fill",
+              "prompt": "Members purchase their own bags of ___ clay on site.",
+              "answer": "stoneware",
+              "acceptedAnswers": ["stoneware"],
+              "explanation": "Graham notes: 'You just buy your stoneware clay bags here.' (স্টুডিও থেকে স্টোনওয়্যার ক্লে কিনতে হয়।)"
+            },
+            {
+              "number": 7,
+              "type": "fill",
+              "prompt": "Type of firing provided free of charge: ___ firings",
+              "answer": "Bisque",
+              "acceptedAnswers": ["Bisque", "bisque"],
+              "explanation": "Graham states: 'Bisque firings are free, while glaze firings cost four pounds per kilogram.' (বিস্ক ফায়ারিং সম্পূর্ণ ফ্রি।)"
+            },
+            {
+              "number": 8,
+              "type": "fill",
+              "prompt": "Glaze firing charge: £___ per kilogram",
+              "answer": "4",
+              "acceptedAnswers": ["4", "four", "£4"],
+              "explanation": "Graham says 'glaze firings cost four pounds per kilogram'. (গ্লেজ ফায়ারিংয়ের খরচ প্রতি কেজি ৪ পাউন্ড।)"
+            },
+            {
+              "number": 9,
+              "type": "fill",
+              "prompt": "Next safety induction date: Thursday ___ November",
+              "answer": "19",
+              "acceptedAnswers": ["19", "19th", "nineteen", "nineteenth"],
+              "explanation": "Graham schedules the induction for 'Thursday 19 November at 6:30 p.m.' (আগামী ইনডাকশন সেশন ১৯ নভেম্বর বৃহস্পতিবার।)"
+            },
+            {
+              "number": 10,
+              "type": "fill",
+              "prompt": "Items to bring to induction: a cotton ___ and a small towel",
+              "answer": "apron",
+              "acceptedAnswers": ["apron"],
+              "explanation": "Graham advises her to 'bring a cotton apron and a small towel'. (কটন অ্যাপ্রন ও ছোট তোয়ালে আনতে বলা হয়েছে।)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "title": "Historic Grand Canal Heritage Boat Tour",
+      "context": "You will hear a British tour guide welcoming passengers aboard a restored narrowboat for a heritage cruise along the Grand Canal.",
+      "audioFile": "audio/ielts/test_29/part_2.mp3",
+      "transcript": [
+        {
+          "speaker": "Guide",
+          "voice": "gb-male",
+          "text": "Welcome aboard the Kingfisher, everyone! Our narrowboat was originally built in 1912 to haul coal, before volunteers restored her for passenger cruises in 2004."
+        },
+        {
+          "speaker": "Guide",
+          "voice": "gb-male",
+          "text": "Before we cast off, a quick safety note: we will pass under three low brick bridges today, so please stay seated whenever our skipper sounds the brass bell."
+        },
+        {
+          "speaker": "Guide",
+          "voice": "gb-male",
+          "text": "You may have read online that we stop at Millers Wharf for lunch, though repair crews closed that jetty yesterday, so we'll moor beside the Old Granary instead."
+        },
+        {
+          "speaker": "Guide",
+          "voice": "gb-male",
+          "text": "Hot tea and biscuits are complimentary in the cabin, whereas freshly baked scones are sold at the counter for three pounds."
+        },
+        {
+          "speaker": "Guide",
+          "voice": "gb-male",
+          "text": "If you'd like to hear archival interviews with retired boatmen, borrow a free audio handset from the red basket beside the cabin door."
+        },
+        {
+          "speaker": "Guide",
+          "voice": "gb-male",
+          "text": "Let me highlight five landmarks along our route. First, Ironbridge Lock still operates manually with massive oak balance beams installed in the 1840s."
+        },
+        {
+          "speaker": "Guide",
+          "voice": "gb-male",
+          "text": "Ten minutes further east, Redbrick Warehouse now houses a community gallery exhibiting painted canal folk art and vintage horse harnesses."
+        },
+        {
+          "speaker": "Guide",
+          "voice": "gb-male",
+          "text": "Next, Willow Basin is a tranquil wildlife sanctuary where reed beds shelter nesting kingfishers and seasonal dragonflies."
+        },
+        {
+          "speaker": "Guide",
+          "voice": "gb-male",
+          "text": "As we curve north, Steam Pump House displays a working Victorian boiler engine that once refilled the upper canal during dry summers."
+        },
+        {
+          "speaker": "Guide",
+          "voice": "gb-male",
+          "text": "Finally, Tollkeeper's Cottage serves as our small maritime archive, where you can inspect nineteenth-century cargo ledgers and brass weight tokens."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p2-g1",
+          "rangeLabel": "Questions 11–15",
+          "instruction": "Choose the correct letter, A, B or C.",
+          "type": "mcq",
+          "questions": [
+            {
+              "number": 11,
+              "type": "mcq",
+              "prompt": "What was the Kingfisher originally built to transport in 1912?",
+              "options": [
+                "A. Coal",
+                "B. Grain",
+                "C. Tourists"
+              ],
+              "answer": "A",
+              "acceptedAnswers": ["A"],
+              "explanation": "The guide says the narrowboat 'was originally built in 1912 to haul coal'. (১৯১২ সালে নৌকাটি মূলত কয়লা পরিবহনের জন্য নির্মিত হয়েছিল।)"
+            },
+            {
+              "number": 12,
+              "type": "mcq",
+              "prompt": "What should passengers do when the skipper rings the brass bell?",
+              "options": [
+                "A. Move to the front deck for photographs.",
+                "B. Remain seated because of low bridges ahead.",
+                "C. Put on life jackets stored under the benches."
+              ],
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "The guide instructs: 'we will pass under three low brick bridges today, so please stay seated whenever our skipper sounds the brass bell.' (নিচু সেতুর নিচ দিয়ে যাওয়ার সময় বসে থাকতে বলা হয়েছে।)"
+            },
+            {
+              "number": 13,
+              "type": "mcq",
+              "prompt": "Why will the boat stop at the Old Granary for lunch today?",
+              "options": [
+                "A. Millers Wharf is closed for repairs.",
+                "B. The Old Granary has a larger cafe.",
+                "C. Water levels are too shallow at Millers Wharf."
+              ],
+              "answer": "A",
+              "acceptedAnswers": ["A"],
+              "explanation": "The guide explains that 'repair crews closed that jetty yesterday, so we'll moor beside the Old Granary instead.' (মেরামতের কারণে মিলার্স ওয়ার্ফ বন্ধ থাকায় ওল্ড গ্রানারিতে থামা হবে।)"
+            },
+            {
+              "number": 14,
+              "type": "mcq",
+              "prompt": "Which refreshment requires an extra payment on board?",
+              "options": [
+                "A. Hot tea",
+                "B. Biscuits",
+                "C. Freshly baked scones"
+              ],
+              "answer": "C",
+              "acceptedAnswers": ["C"],
+              "explanation": "Hot tea and biscuits are complimentary, 'whereas freshly baked scones are sold at the counter for three pounds.' (তাজা স্কোনস কিনতে বাড়তি ৩ পাউন্ড দিতে হয়।)"
+            },
+            {
+              "number": 15,
+              "type": "mcq",
+              "prompt": "Where can passengers pick up a free audio handset?",
+              "options": [
+                "A. At the refreshment counter",
+                "B. From the red basket beside the cabin door",
+                "C. From the skipper at the stern"
+              ],
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "Passengers can 'borrow a free audio handset from the red basket beside the cabin door.' (কেবিনের দরজার পাশের লাল ঝুড়ি থেকে ফ্রি অডিও হ্যান্ডসেট নেওয়া যাবে।)"
+            }
+          ]
+        },
+        {
+          "id": "p2-g2",
+          "rangeLabel": "Questions 16–20",
+          "instruction": "What is the main feature of each landmark along the canal? Choose FIVE answers from the box and write the correct letter, A–G, next to Questions 16–20.",
+          "type": "match",
+          "sharedOptions": [
+            "A. Nesting kingfishers and dragonflies in reed beds",
+            "B. Working Victorian boiler engine for refilling water",
+            "C. Nineteenth-century cargo ledgers and brass tokens",
+            "D. Manually operated oak balance beams from the 1840s",
+            "E. Canal folk art and vintage horse harnesses",
+            "F. Traditional wooden boat-building shipyard",
+            "G. Open-air sculpture garden"
+          ],
+          "questions": [
+            {
+              "number": 16,
+              "type": "match",
+              "prompt": "Ironbridge Lock",
+              "answer": "D",
+              "acceptedAnswers": ["D"],
+              "explanation": "Ironbridge Lock 'still operates manually with massive oak balance beams installed in the 1840s.' (আয়রনব্রিজ লকে ১৮৪০-এর দশকের ওক কাঠের ব্যালেন্স বিম রয়েছে।)"
+            },
+            {
+              "number": 17,
+              "type": "match",
+              "prompt": "Redbrick Warehouse",
+              "answer": "E",
+              "acceptedAnswers": ["E"],
+              "explanation": "Redbrick Warehouse houses a gallery 'exhibiting painted canal folk art and vintage horse harnesses.' (রেডব্রিক ওয়্যারহাউসে খালের লোকশিল্প ও ঘোড়ার সাজসজ্জা প্রদর্শিত হয়।)"
+            },
+            {
+              "number": 18,
+              "type": "match",
+              "prompt": "Willow Basin",
+              "answer": "A",
+              "acceptedAnswers": ["A"],
+              "explanation": "Willow Basin is a sanctuary 'where reed beds shelter nesting kingfishers and seasonal dragonflies.' (উইলো বেসিনে মাছরাঙা ও ফড়িংয়ের আবাস রয়েছে।)"
+            },
+            {
+              "number": 19,
+              "type": "match",
+              "prompt": "Steam Pump House",
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "Steam Pump House 'displays a working Victorian boiler engine that once refilled the upper canal'. (স্টিম পাম্প হাউসে সচল ভিক্টোরিয়ান বয়লার ইঞ্জিন রয়েছে।)"
+            },
+            {
+              "number": 20,
+              "type": "match",
+              "prompt": "Tollkeeper's Cottage",
+              "answer": "C",
+              "acceptedAnswers": ["C"],
+              "explanation": "Tollkeeper's Cottage lets visitors 'inspect nineteenth-century cargo ledgers and brass weight tokens.' (টোলকিপার্স কটেজে ঊনবিংশ শতাব্দীর কার্গো হিসাবের খাতা ও পিতলের টোকেন দেখা যায়।)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "title": "Urban Tree Canopy Microclimate Cooling Project",
+      "context": "You will hear two environmental science students, Maya and Chloe, discussing their urban tree canopy cooling research with their tutor, Dr Patel.",
+      "audioFile": "audio/ielts/test_29/part_3.mp3",
+      "transcript": [
+        {
+          "speaker": "Tutor",
+          "voice": "gb-male",
+          "text": "Morning, Maya and Chloe. How is the fieldwork going on your urban tree canopy cooling project?"
+        },
+        {
+          "speaker": "Maya",
+          "voice": "au-female",
+          "text": "Pretty well, Dr Patel. We finished placing wireless temperature loggers across six downtown streets, though two sensors on High Street were stolen overnight."
+        },
+        {
+          "speaker": "Chloe",
+          "voice": "gb-female",
+          "text": "Luckily we had spares, so we mounted the replacements higher up on lamppost brackets where pedestrians can't reach them."
+        },
+        {
+          "speaker": "Tutor",
+          "voice": "gb-male",
+          "text": "Smart fix. What surprised you most when you compared shaded boulevards against bare asphalt plazas?"
+        },
+        {
+          "speaker": "Maya",
+          "voice": "au-female",
+          "text": "I assumed daytime air temperatures would show the biggest gap, yet the sharpest contrast actually appeared after sunset, when bare pavement kept radiating stored heat."
+        },
+        {
+          "speaker": "Chloe",
+          "voice": "gb-female",
+          "text": "And tree species mattered hugely. Broad-leaved plane trees cooled pavements nearly twice as much as narrow ornamental conifers, even with identical watering."
+        },
+        {
+          "speaker": "Tutor",
+          "voice": "gb-male",
+          "text": "Excellent. Before submitting your draft, let's check each report section. Maya, your Literature Review is thorough, though you should trim those older 1990s citations."
+        },
+        {
+          "speaker": "Maya",
+          "voice": "au-female",
+          "text": "Understood—I'll focus on recent satellite studies. For Methodology, Chloe added a clear calibration table, so that part is already ready for submission."
+        },
+        {
+          "speaker": "Chloe",
+          "voice": "gb-female",
+          "text": "What about our Thermal Maps? The colour legend looks cluttered right now, so I need to simplify the temperature scale."
+        },
+        {
+          "speaker": "Tutor",
+          "voice": "gb-male",
+          "text": "Yes, definitely simplify that legend. In Statistical Analysis, please run a humidity check alongside air temperature, and for Policy Recommendations, add realistic planting cost estimates for the city council."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p3-g1",
+          "rangeLabel": "Questions 21–25",
+          "instruction": "Choose the correct letter, A, B or C.",
+          "type": "mcq",
+          "questions": [
+            {
+              "number": 21,
+              "type": "mcq",
+              "prompt": "What problem occurred with two temperature sensors on High Street?",
+              "options": [
+                "A. Their batteries failed in the heat.",
+                "B. They were stolen overnight.",
+                "C. Street cleaners accidentally damaged them."
+              ],
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "Maya reports that 'two sensors on High Street were stolen overnight.' (হাই স্ট্রিটের দুটি সেন্সর রাতে চুরি হয়ে গিয়েছিল।)"
+            },
+            {
+              "number": 22,
+              "type": "mcq",
+              "prompt": "How did the students protect the replacement sensors?",
+              "options": [
+                "A. By locking them inside metal boxes at ground level.",
+                "B. By attaching them higher up on lamppost brackets.",
+                "C. By moving them into private gardens."
+              ],
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "Chloe explains they 'mounted the replacements higher up on lamppost brackets where pedestrians can't reach them.' (ল্যাম্পপোস্টের ওপরে বসানো হয়েছিল যাতে পথচারীরা নাগাল না পায়।)"
+            },
+            {
+              "number": 23,
+              "type": "mcq",
+              "prompt": "What surprised Maya most about the temperature readings?",
+              "options": [
+                "A. The largest cooling difference appeared after sunset.",
+                "B. Daytime humidity was higher on bare plazas.",
+                "C. Shaded streets were warmer than expected at noon."
+              ],
+              "answer": "A",
+              "acceptedAnswers": ["A"],
+              "explanation": "Maya notes that 'the sharpest contrast actually appeared after sunset, when bare pavement kept radiating stored heat.' (সূর্যাস্তের পর তাপমাত্রার পার্থক্য সবচেয়ে বেশি ছিল।)"
+            },
+            {
+              "number": 24,
+              "type": "mcq",
+              "prompt": "According to Chloe, which type of tree provided nearly double the pavement cooling?",
+              "options": [
+                "A. Narrow ornamental conifers",
+                "B. Broad-leaved plane trees",
+                "C. Drought-resistant palms"
+              ],
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "Chloe states that 'Broad-leaved plane trees cooled pavements nearly twice as much as narrow ornamental conifers'. (চওড়া পাতার প্লেন ট্রি প্রায় দ্বিগুণ শীতলতা দিয়েছে।)"
+            },
+            {
+              "number": 25,
+              "type": "mcq",
+              "prompt": "Why does Dr Patel ask the students to include planting cost estimates?",
+              "options": [
+                "A. To compare private nurseries with university greenhouses.",
+                "B. To make their policy recommendations practical for the city council.",
+                "C. To justify buying more wireless sensors."
+              ],
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "Dr Patel advises: 'for Policy Recommendations, add realistic planting cost estimates for the city council.' (সিটি কাউন্সিলের জন্য বাস্তবসম্মত খরচের হিসাব যোগ করতে বলা হয়েছে।)"
+            }
+          ]
+        },
+        {
+          "id": "p3-g2",
+          "rangeLabel": "Questions 26–30",
+          "instruction": "What action is agreed for each section of the report? Choose FIVE answers from the box and write the correct letter, A–G, next to Questions 26–30.",
+          "type": "match",
+          "sharedOptions": [
+            "A. Simplify the cluttered colour legend",
+            "B. Add realistic planting cost estimates",
+            "C. Remove older citations from the 1990s",
+            "D. Leave unchanged as it is ready to submit",
+            "E. Include a humidity check with air temperature",
+            "F. Translate interviews with local residents",
+            "G. Rewrite the abstract in plain language"
+          ],
+          "questions": [
+            {
+              "number": 26,
+              "type": "match",
+              "prompt": "Literature Review",
+              "answer": "C",
+              "acceptedAnswers": ["C"],
+              "explanation": "Dr Patel advises Maya to 'trim those older 1990s citations'. (১৯৯০-এর দশকের পুরনো রেফারেন্সগুলো কমাতে বলা হয়েছে।)"
+            },
+            {
+              "number": 27,
+              "type": "match",
+              "prompt": "Methodology",
+              "answer": "D",
+              "acceptedAnswers": ["D"],
+              "explanation": "Maya confirms that Chloe added a clear calibration table, 'so that part is already ready for submission.' (মেথডোলজি অংশটি ইতিমধ্যে জমা দেওয়ার জন্য প্রস্তুত।)"
+            },
+            {
+              "number": 28,
+              "type": "match",
+              "prompt": "Thermal Maps",
+              "answer": "A",
+              "acceptedAnswers": ["A"],
+              "explanation": "Chloe and Dr Patel agree to 'simplify that legend' because the colour legend looks cluttered. (থার্মাল ম্যাপের রঙের লিজেন্ড সহজ করতে হবে।)"
+            },
+            {
+              "number": 29,
+              "type": "match",
+              "prompt": "Statistical Analysis",
+              "answer": "E",
+              "acceptedAnswers": ["E"],
+              "explanation": "Dr Patel requests: 'In Statistical Analysis, please run a humidity check alongside air temperature'. (তাপমাত্রার পাশাপাশি আর্দ্রতার বিশ্লেষণ যোগ করতে হবে।)"
+            },
+            {
+              "number": 30,
+              "type": "match",
+              "prompt": "Policy Recommendations",
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "Dr Patel says: 'for Policy Recommendations, add realistic planting cost estimates for the city council.' (গাছ লাগানোর বাস্তবসম্মত খরচের অনুমান যোগ করতে হবে।)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 4,
+      "title": "Lecture: Structural Load Distribution in Architectural Arches",
+      "context": "You will hear an Australian architecture professor giving a lecture on how architectural arches evolved to distribute structural loads.",
+      "audioFile": "audio/ielts/test_29/part_4.mp3",
+      "transcript": [
+        {
+          "speaker": "Professor",
+          "voice": "au-male",
+          "text": "Good morning, everyone. Today we examine why the architectural arch remains one of the most efficient load-bearing forms ever devised by structural engineers."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "au-male",
+          "text": "Before true arches became widespread, ancient builders spanned doorways using a flat horizontal stone beam called a lintel, which cracks easily under bending tension."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "au-male",
+          "text": "A true masonry arch overcomes this weakness by arranging wedge-shaped blocks—known as voussoirs—along a curve that channels vertical weight downward as pure compression."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "au-male",
+          "text": "During assembly, carpenters erect a temporary timber framework called centering to support the stones until the central keystone is dropped tightly into place."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "au-male",
+          "text": "Roman engineers perfected the semicircular arch to build multi-tiered aqueducts, though this round profile exerts substantial outward horizontal thrust against supporting piers."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "au-male",
+          "text": "In medieval Europe, Gothic masons adopted the pointed arch, directing loads more steeply downward and allowing taller walls pierced by expansive stained glass windows."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "au-male",
+          "text": "To resist any remaining sideways push at high elevations, cathedral builders added external flying buttresses that transferred forces safely into grounded foundations."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "au-male",
+          "text": "Later, seventeenth-century scientist Robert Hooke discovered that an ideal arch follows the inverted curve of a hanging chain, a geometry known as a catenary."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "au-male",
+          "text": "Modern long-span bridges now combine parabolic arch geometry with reinforced concrete and high-strength steel, enabling graceful crossings over wide river gorges with minimal material waste."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p4-g1",
+          "rangeLabel": "Questions 31–40",
+          "instruction": "Complete the lecture notes below. Write ONE WORD ONLY for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 31,
+              "type": "fill",
+              "prompt": "A flat horizontal stone beam across an opening is known as a ___.",
+              "answer": "lintel",
+              "acceptedAnswers": ["lintel"],
+              "explanation": "The professor says ancient builders used 'a flat horizontal stone beam called a lintel'. (সঠিক শব্দ: lintel।)"
+            },
+            {
+              "number": 32,
+              "type": "fill",
+              "prompt": "Flat stone beams tend to crack under bending ___.",
+              "answer": "tension",
+              "acceptedAnswers": ["tension"],
+              "explanation": "The professor explains that a lintel 'cracks easily under bending tension.' (সঠিক শব্দ: tension।)"
+            },
+            {
+              "number": 33,
+              "type": "fill",
+              "prompt": "Curved arches convert vertical weight into pure ___ along wedge-shaped blocks.",
+              "answer": "compression",
+              "acceptedAnswers": ["compression"],
+              "explanation": "A true arch 'channels vertical weight downward as pure compression.' (সঠিক শব্দ: compression।)"
+            },
+            {
+              "number": 34,
+              "type": "fill",
+              "prompt": "Builders support arch stones during construction using a temporary wooden frame called ___.",
+              "answer": "centering",
+              "acceptedAnswers": ["centering"],
+              "explanation": "Carpenters erect 'a temporary timber framework called centering'. (সঠিক শব্দ: centering।)"
+            },
+            {
+              "number": 35,
+              "type": "fill",
+              "prompt": "The arch becomes self-supporting once the central ___ is fitted at the top.",
+              "answer": "keystone",
+              "acceptedAnswers": ["keystone"],
+              "explanation": "The frame supports the stones 'until the central keystone is dropped tightly into place.' (সঠিক শব্দ: keystone।)"
+            },
+            {
+              "number": 36,
+              "type": "fill",
+              "prompt": "Roman semicircular arches created strong outward horizontal ___ on their supporting piers.",
+              "answer": "thrust",
+              "acceptedAnswers": ["thrust"],
+              "explanation": "The round profile 'exerts substantial outward horizontal thrust against supporting piers.' (সঠিক শব্দ: thrust।)"
+            },
+            {
+              "number": 37,
+              "type": "fill",
+              "prompt": "Gothic pointed arches enabled taller walls fitted with large stained ___ windows.",
+              "answer": "glass",
+              "acceptedAnswers": ["glass"],
+              "explanation": "Pointed arches allowed 'taller walls pierced by expansive stained glass windows.' (সঠিক শব্দ: glass।)"
+            },
+            {
+              "number": 38,
+              "type": "fill",
+              "prompt": "External flying ___ carried high-level lateral forces down to the foundations.",
+              "answer": "buttresses",
+              "acceptedAnswers": ["buttresses"],
+              "explanation": "Cathedral builders added 'external flying buttresses that transferred forces safely into grounded foundations.' (সঠিক শব্দ: buttresses।)"
+            },
+            {
+              "number": 39,
+              "type": "fill",
+              "prompt": "Robert Hooke showed that an inverted hanging chain forms an ideal arch curve called a ___.",
+              "answer": "catenary",
+              "acceptedAnswers": ["catenary"],
+              "explanation": "Hooke discovered 'a geometry known as a catenary.' (সঠিক শব্দ: catenary।)"
+            },
+            {
+              "number": 40,
+              "type": "fill",
+              "prompt": "Contemporary long-span bridges pair parabolic arches with reinforced ___ and steel.",
+              "answer": "concrete",
+              "acceptedAnswers": ["concrete"],
+              "explanation": "Modern bridges 'combine parabolic arch geometry with reinforced concrete and high-strength steel'. (সঠিক শব্দ: concrete।)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

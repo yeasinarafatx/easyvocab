@@ -1,0 +1,506 @@
+{
+  "testId": "test-24",
+  "title": "Academic Mock Test 24",
+  "durationMinutes": 60,
+  "passages": [
+    {
+      "part": 1,
+      "title": "Transparent Wood: A Shatterproof, Insulating Alternative to Glass",
+      "subtitle": "You should spend about 20 minutes on Questions 1–13, which are based on Reading Passage 1 below.",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Modern glass windows flood buildings with daylight, yet they are among the weakest thermal barriers in residential and commercial architecture. Across temperate climates, poorly insulated glazing accounts for a substantial share of winter heating losses and summer cooling loads. Furthermore, flat glass is heavy, energy-intensive to smelt at temperatures exceeding 1,500 degrees Celsius, and prone to dangerous shattering under impact. Seeking a renewable substitute that combines optical clarity with structural resilience, materials researchers in Sweden and the United States have engineered an unexpected contender: transparent wood, a bio-based composite that transmits soft natural light while outperforming glass in both strength and thermal insulation."
+        },
+        {
+          "label": "B",
+          "text": "Natural timber appears opaque primarily because of two features: a dark organic polymer called lignin, which binds wood cells together and absorbs visible light, and millions of microscopic air-filled channels that scatter incoming rays in every direction. Early laboratory methods developed in 2016 solved the problem in two chemical stages. First, thin slices of fast-growing balsa wood were boiled in a caustic bath of sodium hydroxide and sodium sulfite to strip away the lignin, leaving behind a bleached, porous skeleton of cellulose fibres. Next, scientists infiltrated this delicate scaffold with a synthetic epoxy resin whose refractive index closely matched that of cellulose, eliminating internal light scattering."
+        },
+        {
+          "label": "C",
+          "text": "Although the resulting panels achieved optical transmittance above eighty-five percent, early delignification had serious drawbacks. Boiling away lignin consumed large volumes of water, generated hazardous liquid waste, and weakened the wood's natural cellular framework before resin could be added. In 2021, a team at the University of Maryland introduced a far cleaner technique known as solar-assisted bleaching. Rather than dissolving lignin entirely, researchers brushed thin sheets of wood with hydrogen peroxide and exposed them to ultraviolet light. This gentle reaction modified only the light-absorbing chromophores inside the lignin molecules, turning the timber snow-white while keeping its reinforcing polymer network intact."
+        },
+        {
+          "label": "D",
+          "text": "Compared with standard architectural glass, transparent wood offers several compelling physical advantages. Because its aligned cellulose fibres deflect cracks rather than allowing fractures to race across a pane, the composite can bend slightly under stress and resists sudden impacts without splintering into sharp shards. Its thermal conductivity is roughly five times lower than that of ordinary window glass, meaning buildings fitted with wood-based skylights or facade panels require considerably less energy for climate control. Equally appealing to architects is its optical haze: instead of casting harsh glare across offices, transparent wood diffuses sunlight evenly throughout an interior room, enhancing visual comfort and daytime privacy."
+        },
+        {
+          "label": "E",
+          "text": "Beyond windows, engineers are exploring functional upgrades that turn transparent wood into an active smart material. By incorporating phase-change polymers into the cellulose pores, researchers at the KTH Royal Institute of Technology in Stockholm created panels capable of absorbing excess solar heat during the afternoon and releasing stored warmth after sunset. Other laboratory groups have embedded luminescent nanoparticles or conductive coatings to prototype shatterproof smartphone screens, flexible solar-cell substrates that trap incoming photons more efficiently, and glowing ceiling tiles that reduce reliance on artificial fixtures."
+        },
+        {
+          "label": "F",
+          "text": "Despite rapid scientific progress, transparent wood is unlikely to replace conventional float glass on skyscraper facades overnight. Most current prototypes still rely on petroleum-derived epoxy or acrylic resins to achieve clarity, which complicates end-of-life recycling and diminishes the material's carbon advantage. Scaling up production from hand-sized laboratory samples to meter-wide architectural sheets also demands uniform chemical penetration and stringent weathering tests against humidity, yellowing, and fungal decay. Nevertheless, as chemists perfect fully bio-based resins made from citrus peel or pine oils, transparent wood is poised to carve out a durable niche in low-energy skylights, greenhouses, and lightweight urban retrofits."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p1-g1",
+          "rangeLabel": "Questions 1–6",
+          "instruction": "Do the following statements agree with the information given in Reading Passage 1? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+          "type": "tfng",
+          "questions": [
+            {
+              "number": 1,
+              "type": "tfng",
+              "prompt": "Manufacturing conventional flat glass requires furnace temperatures higher than 1,500 degrees Celsius.",
+              "answer": "TRUE",
+              "explanation": "Paragraph A states that flat glass is 'energy-intensive to smelt at temperatures exceeding 1,500 degrees Celsius'. (প্যারাগ্রাফ A অনুযায়ী, ফ্ল্যাট গ্লাস গলাতে ১,৫০০ ডিগ্রি সেলসিয়াসের বেশি তাপমাত্রা লাগে।)"
+            },
+            {
+              "number": 2,
+              "type": "tfng",
+              "prompt": "The 2021 University of Maryland process completely removes lignin from wood sheets before adding resin.",
+              "answer": "FALSE",
+              "explanation": "Paragraph C explains that rather than dissolving lignin entirely, the 2021 method modified only the light-absorbing chromophores, 'keeping its reinforcing polymer network intact'. (২০২১ সালের পদ্ধতিতে লিগনিন পুরোপুরি সরানো হয় না, বরং এর নেটওয়ার্ক অক্ষুণ্ণ রাখা হয়।)"
+            },
+            {
+              "number": 3,
+              "type": "tfng",
+              "prompt": "Ordinary window glass conducts heat approximately five times more readily than transparent wood.",
+              "answer": "TRUE",
+              "explanation": "Paragraph D notes that transparent wood's 'thermal conductivity is roughly five times lower than that of ordinary window glass'. (স্বচ্ছ কাঠের তাপ পরিবাহিতা সাধারণ কাঁচের তুলনায় প্রায় পাঁচ গুণ কম।)"
+            },
+            {
+              "number": 4,
+              "type": "tfng",
+              "prompt": "Transparent wood produces sharper indoor glare than clear glass during bright afternoon sunlight.",
+              "answer": "FALSE",
+              "explanation": "Paragraph D states that 'instead of casting harsh glare across offices, transparent wood diffuses sunlight evenly throughout an interior room'. (তীব্র ঝলক তৈরি না করে স্বচ্ছ কাঠ আলো সমানভাবে ছড়িয়ে দেয়।)"
+            },
+            {
+              "number": 5,
+              "type": "tfng",
+              "prompt": "Several major smartphone manufacturers have already begun mass-producing transparent wood screens.",
+              "answer": "NOT GIVEN",
+              "explanation": "Paragraph E mentions that laboratory groups have prototyped shatterproof smartphone screens, but does not say whether major manufacturers have begun mass production. (বড় স্মার্টফোন নির্মাতারা বাণিজ্যিক উৎপাদন শুরু করেছে কিনা তা প্যাসেজে বলা হয়নি।)"
+            },
+            {
+              "number": 6,
+              "type": "tfng",
+              "prompt": "Using petroleum-based resins in transparent wood makes the finished material harder to recycle.",
+              "answer": "TRUE",
+              "explanation": "Paragraph F states that most prototypes still rely on petroleum-derived epoxy or acrylic resins, 'which complicates end-of-life recycling'. (পেট্রোলিয়াম-ভিত্তিক রেজিন ব্যবহারের ফলে পুনর্ব্যবহার বা রিসাইক্লিং জটিল হয়ে পড়ে।)"
+            }
+          ]
+        },
+        {
+          "id": "p1-g2",
+          "rangeLabel": "Questions 7–13",
+          "instruction": "Complete the notes below. Choose ONE WORD ONLY from the passage for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 7,
+              "type": "fill",
+              "prompt": "Natural timber blocks light partly because of a dark polymer called ___ and tiny air-filled channels.",
+              "answer": "lignin",
+              "explanation": "Paragraph B: 'a dark organic polymer called lignin, which binds wood cells together and absorbs visible light'. (সঠিক শব্দ: lignin।)"
+            },
+            {
+              "number": 8,
+              "type": "fill",
+              "prompt": "In early 2016 experiments, chemical boiling left behind a porous framework made of ___ fibres.",
+              "answer": "cellulose",
+              "explanation": "Paragraph B: 'leaving behind a bleached, porous skeleton of cellulose fibres.' (সঠিক শব্দ: cellulose।)"
+            },
+            {
+              "number": 9,
+              "type": "fill",
+              "prompt": "The 2021 solar-assisted method brushed wood with hydrogen peroxide and exposed it to ___ light.",
+              "answer": "ultraviolet",
+              "explanation": "Paragraph C: 'brushed thin sheets of wood with hydrogen peroxide and exposed them to ultraviolet light.' (সঠিক শব্দ: ultraviolet।)"
+            },
+            {
+              "number": 10,
+              "type": "fill",
+              "prompt": "Because aligned wood fibres stop cracks from spreading, transparent wood does not break into dangerous ___ on impact.",
+              "answer": "shards",
+              "explanation": "Paragraph D: 'resists sudden impacts without splintering into sharp shards.' (সঠিক শব্দ: shards।)"
+            },
+            {
+              "number": 11,
+              "type": "fill",
+              "prompt": "Panels developed in Stockholm use phase-change polymers to store afternoon heat and release ___ at night.",
+              "answer": "warmth",
+              "explanation": "Paragraph E: 'absorbing excess solar heat during the afternoon and releasing stored warmth after sunset.' (সঠিক শব্দ: warmth।)"
+            },
+            {
+              "number": 12,
+              "type": "fill",
+              "prompt": "Meter-wide architectural panels must pass durability tests for yellowing, humidity, and ___ decay.",
+              "answer": "fungal",
+              "explanation": "Paragraph F: 'stringent weathering tests against humidity, yellowing, and fungal decay.' (সঠিক শব্দ: fungal।)"
+            },
+            {
+              "number": 13,
+              "type": "fill",
+              "prompt": "Chemists are developing greener bio-based resins derived from pine oils or ___ peel.",
+              "answer": "citrus",
+              "explanation": "Paragraph F: 'fully bio-based resins made from citrus peel or pine oils'. (সঠিক শব্দ: citrus।)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "title": "Quarrying and Raising Ancient Egyptian Granite Obelisks",
+      "subtitle": "You should spend about 20 minutes on Questions 14–26, which are based on Reading Passage 2 below.",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Towering over temple courtyards at Karnak and Luxor, ancient Egyptian obelisks were carved as single monolithic needles of pink granite, tapering gracefully toward a gilded pyramidion at the summit. Erected in pairs to flank sacred entrances, these monuments symbolised petrified rays of the sun god Ra. What continues to astonish modern structural engineers is not merely their aesthetic precision, but their sheer scale: the standing obelisk of Queen Hatshepsut at Karnak rises nearly thirty metres and weighs roughly 320 metric tons, all extracted, transported hundreds of kilometres downstream, and raised upright without iron chisels, steel cables, or mechanical cranes."
+        },
+        {
+          "label": "B",
+          "text": "Nearly all royal obelisks originated in the red granite quarries of Aswan, near the First Cataract of the Nile. Because New Kingdom metalworkers possessed only relatively soft copper and bronze tools—far too malleable to cut crystalline igneous granite—quarrymen relied instead on fist-sized balls of dolerite, an exceptionally dense greenish-black volcanic rock. Working in cramped, rhythmic teams, labourers pounded trenches around the perimeter of a flawless granite seam, pulverising the bedrock into fine dust millimetre by millimetre. Experimental archaeology suggests that a team of dozens of pounders could deepen a trench by only a few centimetres per day, requiring months of relentless percussion."
+        },
+        {
+          "label": "C",
+          "text": "The most revealing witness to this gruelling process still lies half-attached to the bedrock at Aswan: the famous Unfinished Obelisk, commissioned during the fifteenth century BCE. Had it been completed, this colossus would have measured nearly forty-two metres in length and tipped the scales at roughly 1,100 metric tons—heavier than any monolith ever moved in antiquity. Deep diagonal cracks appeared across its upper flank just as workers were beginning to undercut the underside, forcing royal overseers to abandon the project permanently. Ironically, that structural disaster preserved an invaluable open-air textbook, complete with ochre layout lines, test pits, and smooth concave scoop marks left by dolerite pounders."
+        },
+        {
+          "label": "D",
+          "text": "Once a sound obelisk was successfully separated from the quarry floor, moving it to Thebes or Heliopolis demanded extraordinary logistical coordination. Reliefs carved on the walls of Hatshepsut's mortuary temple at Deir el-Bahari depict two enormous obelisks resting end-to-end aboard a reinforced cedar barge towed by twenty-seven oared galleys arranged in three parallel rows. Engineers calculate that such a vessel must have exceeded sixty metres in length and required careful ballasting with limestone blocks so it would not capsize as the massive stone was dragged sideways onto its deck during the annual Nile inundation, when floodwaters reached the edge of the quarry loading embankments."
+        },
+        {
+          "label": "E",
+          "text": "Raising a 300-ton needle from a horizontal sledge onto a narrow granite pedestal was arguably the most perilous phase of the enterprise, since a sudden slip would snap the brittle stone in half. Because no complete ancient blueprint survives, Egyptologists long debated how erection was accomplished. A widely supported model—tested successfully in 1999 with a thirty-five-ton replica in Massachusetts—combines an earthen ramp with a deep sand-filled funnel pit positioned directly above the pedestal. Workers hauled the obelisk base-first up the ramp until its lower end tilted into the pit; as labourers gradually scooped dry sand out through bottom access tunnels, gravity lowered the monolith smoothly into vertical alignment."
+        },
+        {
+          "label": "F",
+          "text": "Final seating required startling geometric accuracy. Carved into the top of each granite pedestal was a shallow rectangular turning groove that caught the bottom edge of the descending shaft, acting like a stone hinge so the obelisk rotated cleanly onto its centre of gravity. Remarkably, Egyptian builders never bolted or cemented an obelisk to its base: the monument stood solely through its own dead weight and perfectly level contact surfaces. That engineering discipline explains why several Aswan obelisks—including those later shipped to Rome, Paris, and London—have survived earthquakes and three millennia of weathering with their crisp hieroglyphic inscriptions still legible."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p2-g1",
+          "rangeLabel": "Questions 14–18",
+          "instruction": "Reading Passage 2 has six paragraphs, A–F. Which paragraph contains the following information? Choose the correct letter, A–F, for each question.",
+          "type": "match",
+          "sharedOptions": ["A", "B", "C", "D", "E", "F"],
+          "questions": [
+            {
+              "number": 14,
+              "type": "match",
+              "prompt": "Evidence from temple wall carvings showing how obelisks were transported along the Nile.",
+              "answer": "D",
+              "explanation": "Paragraph D describes reliefs on Hatshepsut's mortuary temple at Deir el-Bahari depicting two obelisks aboard a cedar barge towed by oared galleys. (প্যারাগ্রাফ D-তে মন্দিরের দেয়ালের খোদাইচিত্রে নীল নদ দিয়ে ওবেলিস্ক পরিবহনের বিবরণ আছে।)"
+            },
+            {
+              "number": 15,
+              "type": "match",
+              "prompt": "The reason why an abandoned monument at Aswan became a valuable source of historical knowledge.",
+              "answer": "C",
+              "explanation": "Paragraph C explains that cracks forced workers to abandon the Unfinished Obelisk, preserving an 'invaluable open-air textbook' with layout lines and tool marks. (প্যারাগ্রাফ C-তে অসমাপ্ত ওবেলিস্ক পরিত্যক্ত হওয়ার পর কীভাবে তা গবেষণার মূল্যবান উৎসে পরিণত হয়েছে তা বলা হয়েছে।)"
+            },
+            {
+              "number": 16,
+              "type": "match",
+              "prompt": "A practical experiment conducted in the late twentieth century to test an erection theory.",
+              "answer": "E",
+              "explanation": "Paragraph E mentions the sand-pit model 'tested successfully in 1999 with a thirty-five-ton replica in Massachusetts'. (প্যারাগ্রাফ E-তে ১৯৯৯ সালে ম্যাসাচুসেটসে ৩৫ টনের রেপ্লিকা দিয়ে পরীক্ষার কথা রয়েছে।)"
+            },
+            {
+              "number": 17,
+              "type": "match",
+              "prompt": "Why ancient Egyptian metal tools were unsuitable for cutting granite bedrock.",
+              "answer": "B",
+              "explanation": "Paragraph B notes that New Kingdom copper and bronze tools were 'far too malleable to cut crystalline igneous granite'. (প্যারাগ্রাফ B-তে তামা ও ব্রোঞ্জের যন্ত্রপাতি গ্রানাইট কাটার জন্য কেন অনুপযুক্ত ছিল তা ব্যাখ্যা করা হয়েছে।)"
+            },
+            {
+              "number": 18,
+              "type": "match",
+              "prompt": "An explanation of what keeps a finished obelisk stable on its pedestal without fasteners or mortar.",
+              "answer": "F",
+              "explanation": "Paragraph F explains that builders never bolted or cemented an obelisk; it stood solely through 'its own dead weight and perfectly level contact surfaces'. (প্যারাগ্রাফ F-তে কোনো বোল্ট বা সিমেন্ট ছাড়াই শুধু নিজস্ব ওজন ও সমতল পৃষ্ঠের ওপর ওবেলিস্ক দাঁড়িয়ে থাকার কথা বলা হয়েছে।)"
+            }
+          ]
+        },
+        {
+          "id": "p2-g2",
+          "rangeLabel": "Questions 19–22",
+          "instruction": "Choose the correct letter, A, B, C or D.",
+          "type": "mcq",
+          "questions": [
+            {
+              "number": 19,
+              "type": "mcq",
+              "prompt": "Why did Aswan quarrymen use dolerite balls instead of metal chisels to excavate granite?",
+              "options": [
+                "A. Dolerite was easier to sharpen during long shifts.",
+                "B. Copper and bronze tools were too soft to cut dense granite.",
+                "C. Iron chisels were reserved exclusively for royal sculptors.",
+                "D. Dolerite prevented cracks from forming in the quarry floor."
+              ],
+              "answer": "B. Copper and bronze tools were too soft to cut dense granite.",
+              "explanation": "Paragraph B states that New Kingdom copper and bronze tools were 'far too malleable to cut crystalline igneous granite', so workers pounded the rock with dense dolerite balls. (তামা ও ব্রোঞ্জের যন্ত্রপাতি খুব নরম ছিল বলে গ্রানাইট কাটতে ডলেরাইট পাথর ব্যবহার করা হতো।)"
+            },
+            {
+              "number": 20,
+              "type": "mcq",
+              "prompt": "What caused royal overseers to halt work on the Unfinished Obelisk?",
+              "options": [
+                "A. The Nile floodwaters failed to reach the loading bank.",
+                "B. A shortage of skilled dolerite pounders halted trenching.",
+                "C. Serious cracks developed in the stone during undercutting.",
+                "D. The death of the pharaoh cancelled the temple expansion."
+              ],
+              "answer": "C. Serious cracks developed in the stone during undercutting.",
+              "explanation": "Paragraph C notes that 'Deep diagonal cracks appeared across its upper flank just as workers were beginning to undercut the underside, forcing royal overseers to abandon the project'. (নিচের অংশ কাটার সময় বড় ফাটল দেখা দেওয়ায় কাজটি পরিত্যক্ত হয়।)"
+            },
+            {
+              "number": 21,
+              "type": "mcq",
+              "prompt": "Why was the annual Nile inundation crucial for loading obelisks onto barges?",
+              "options": [
+                "A. It washed away granite dust accumulated in the quarry.",
+                "B. It raised river levels right up to the quarry loading banks.",
+                "C. It slowed the current so galleys could row upstream.",
+                "D. It softened the cedar timber used to construct the hull."
+              ],
+              "answer": "B. It raised river levels right up to the quarry loading banks.",
+              "explanation": "Paragraph D explains that the stone was loaded 'during the annual Nile inundation, when floodwaters reached the edge of the quarry loading embankments'. (বার্ষিক বন্যার সময় নদীর পানি কোয়ারির লোডিং বাঁধের কিনারায় পৌঁছে যেত।)"
+            },
+            {
+              "number": 22,
+              "type": "mcq",
+              "prompt": "In the sand-filled pit method of raising an obelisk, what controlled the monolith's descent into an upright position?",
+              "options": [
+                "A. Wooden counterweights suspended from cedar scaffolding",
+                "B. Teams of oxen pulling leather ropes from the opposite side",
+                "C. The gradual removal of dry sand through lower tunnels",
+                "D. Flooding the pit with Nile water to float the stone base"
+              ],
+              "answer": "C. The gradual removal of dry sand through lower tunnels",
+              "explanation": "Paragraph E states that 'as labourers gradually scooped dry sand out through bottom access tunnels, gravity lowered the monolith smoothly into vertical alignment.' (নিচের সুড়ঙ্গ দিয়ে ধীরে ধীরে শুকনো বালি সরানোর ফলে মাধ্যাকর্ষণের সাহায্যে ওবেলিস্ক সোজা হয়ে দাঁড়াত।)"
+            }
+          ]
+        },
+        {
+          "id": "p2-g3",
+          "rangeLabel": "Questions 23–26",
+          "instruction": "Complete the summary below. Choose ONE WORD AND/OR A NUMBER from the passage for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 23,
+              "type": "fill",
+              "prompt": "Each Egyptian obelisk tapered toward a gilded ___ at its top and represented rays of the sun god Ra.",
+              "answer": "pyramidion",
+              "explanation": "Paragraph A: 'tapering gracefully toward a gilded pyramidion at the summit.' (সঠিক শব্দ: pyramidion।)"
+            },
+            {
+              "number": 24,
+              "type": "fill",
+              "prompt": "If finished, the giant monolith abandoned at Aswan would have weighed approximately ___ metric tons.",
+              "answer": "1,100",
+              "acceptedAnswers": ["1,100", "1100"],
+              "explanation": "Paragraph C: 'tipped the scales at roughly 1,100 metric tons'. (সঠিক সংখ্যা: 1,100।)"
+            },
+            {
+              "number": 25,
+              "type": "fill",
+              "prompt": "Heavy cedar barges had to be balanced with ___ blocks to stop them overturning while loading.",
+              "answer": "limestone",
+              "explanation": "Paragraph D: 'required careful ballasting with limestone blocks so it would not capsize'. (সঠিক শব্দ: limestone।)"
+            },
+            {
+              "number": 26,
+              "type": "fill",
+              "prompt": "A rectangular turning ___ cut into the pedestal guided the base of the obelisk as it rotated upright.",
+              "answer": "groove",
+              "explanation": "Paragraph F: 'Carved into the top of each granite pedestal was a shallow rectangular turning groove'. (সঠিক শব্দ: groove।)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "title": "Instrumental Music Training and Spatial-Temporal Reasoning",
+      "subtitle": "You should spend about 20 minutes on Questions 27–40, which are based on Reading Passage 3 below.",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Few headlines in developmental psychology have sparked as much public enthusiasm—or commercial opportunism—as the 1993 report that college students scored marginally higher on paper-folding puzzles immediately after listening to ten minutes of a Mozart sonata. Within years, the so-called 'Mozart effect' spawned a booming industry of classical CDs marketed to expectant parents, alongside state policies distributing symphonic recordings to maternity wards. Yet subsequent meta-analyses swiftly dismantled the myth of passive musical genius: the fleeting boost observed in 1993 reflected heightened alertness and mood arousal rather than lasting cognitive enhancement, and listening to an engaging audiobook produced virtually identical short-term gains."
+        },
+        {
+          "label": "B",
+          "text": "Once the hype around passive listening subsided, cognitive neuroscientists turned their attention to a far more demanding question: does years of active instrumental music training genuinely reshape spatial-temporal reasoning? Unlike passive listening, learning to play a violin, piano, or flute requires the brain to coordinate rapid bimanual motor sequences, decode two-dimensional notation into real-time auditory pitch and duration, and monitor subtle rhythmic proportions simultaneously. Spatial-temporal reasoning—the mental capacity to transform, rotate, and recombine geometric shapes across time without physical props—lies at the heart of architecture, proportional mathematics, and mechanical engineering."
+        },
+        {
+          "label": "C",
+          "text": "Early classroom trials offered tantalising hints of a causal connection. In a landmark 1997 study by Frances Rauscher and Gordon Shaw, preschool children who received weekly individual keyboard lessons for eight months outperformed classmates assigned to singing sessions, computer training, or no extra instruction on standardised object-assembly tasks that demanded mental rotation. Neuroimaging studies of adult orchestral musicians later revealed compelling structural correlates: compared with non-musicians, trained instrumentalists exhibited thicker grey matter in auditory-motor integration zones and a larger anterior corpus callosum—the dense bundle of nerve fibres linking the left and right cerebral hemispheres—especially among those who began practising intensively before age seven."
+        },
+        {
+          "label": "D",
+          "text": "Nevertheless, methodological sceptics led by psychologist Glenn Schellenberg have rightly warned against mistaking correlation for causation. In cross-sectional comparisons, children who persist with private music lessons rarely represent a random slice of the population: they are disproportionately raised in affluent, highly educated households with abundant academic resources and often display superior baseline conscientiousness and openness to experience before ever touching an instrument. When researchers control rigorously for family socioeconomic status, parental education, and initial intelligence scores, the apparent spatial advantage of young musicians frequently shrinks from dramatic to modest, suggesting that pre-existing traits account for much of the observed gap."
+        },
+        {
+          "label": "E",
+          "text": "To untangle genetic predispositions from genuine training effects, longitudinal randomised controlled trials have proved indispensable. A comprehensive 2020 meta-analysis by Giovanni Sala and Fernand Gobet examined fifty-four experimental studies involving nearly 7,000 schoolchildren and reached a sobering verdict: when music lessons were compared against active control activities such as drama or visual arts—rather than doing nothing—the average 'far transfer' gain to general mathematics or spatial intelligence approached zero. Critics of that verdict, however, point out that most randomised trials last only six to twelve months, far too brief to mirror the neuroplastic remodelling triggered by five or more years of deliberate instrumental practice."
+        },
+        {
+          "label": "F",
+          "text": "Today, most cognitive scientists adopt a balanced middle ground that avoids both exaggerated promises and blanket dismissal. Active instrumental training clearly sharpens 'near transfer' skills—such as auditory working memory, fine bimanual dexterity, and sustained executive attention—and may yield modest spatial-temporal benefits when sustained intensively over several formative years. Yet justifying school music programmes solely as a shortcut to higher geometry scores misses their deepest value. Just as physical education needs no mathematical excuse to belong in a curriculum, learning an instrument cultivates emotional expression, collaborative discipline, and aesthetic joy that stand on their own merits—regardless of whether a child ever solves a mental-rotation puzzle any faster."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p3-g1",
+          "rangeLabel": "Questions 27–31",
+          "instruction": "Do the following statements agree with the views of the writer in Reading Passage 3? Choose YES if the statement agrees with the views of the writer, NO if the statement contradicts the views of the writer, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+          "type": "ynng",
+          "questions": [
+            {
+              "number": 27,
+              "type": "ynng",
+              "prompt": "The 1993 'Mozart effect' study proved that passive listening to classical music permanently increases human intelligence.",
+              "answer": "NO",
+              "explanation": "Paragraph A states that meta-analyses 'swiftly dismantled the myth of passive musical genius', showing the boost was fleeting and reflected mood arousal rather than lasting cognitive enhancement. (১৯৯৩ সালের গবেষণায় স্থায়ী বুদ্ধিবৃত্তিক উন্নতির প্রমাণ মেলেনি; এটি সাময়িক সতর্কতা ও মেজাজের প্রভাব ছিল।)"
+            },
+            {
+              "number": 28,
+              "type": "ynng",
+              "prompt": "Glenn Schellenberg's concern about confusing correlation with causation in music studies is justified.",
+              "answer": "YES",
+              "explanation": "Paragraph D explicitly says sceptics led by Glenn Schellenberg 'have rightly warned against mistaking correlation for causation'. (লেখকের মতে শেলেনবার্গের এই সতর্কবার্তা যথার্থ।)"
+            },
+            {
+              "number": 29,
+              "type": "ynng",
+              "prompt": "String instruments such as the violin produce stronger spatial-temporal gains than wind instruments like the flute.",
+              "answer": "NOT GIVEN",
+              "explanation": "Paragraph B mentions violin, piano, and flute as examples of instruments requiring complex coordination, but never compares their relative spatial-temporal effects. (বেহালা বাঁশির চেয়ে বেশি স্থানিক দক্ষতা বাড়ায় কিনা তা প্যাসেজে বলা হয়নি।)"
+            },
+            {
+              "number": 30,
+              "type": "ynng",
+              "prompt": "School music classes should be valued primarily for their ability to boost students' geometry test results.",
+              "answer": "NO",
+              "explanation": "Paragraph F argues that 'justifying school music programmes solely as a shortcut to higher geometry scores misses their deepest value'. (শুধু জ্যামিতির নম্বর বাড়ানোর জন্য সংগীত শিক্ষাকে মূল্যায়ন করা ঠিক নয়।)"
+            },
+            {
+              "number": 31,
+              "type": "ynng",
+              "prompt": "Like physical education, instrumental music deserves a place in schools for its own intrinsic benefits.",
+              "answer": "YES",
+              "explanation": "Paragraph F states: 'Just as physical education needs no mathematical excuse to belong in a curriculum, learning an instrument cultivates emotional expression, collaborative discipline, and aesthetic joy that stand on their own merits'. (শারীরিক শিক্ষার মতোই সংগীত শিক্ষা নিজস্ব গুণেই পাঠ্যক্রমে স্থান পাওয়ার যোগ্য।)"
+            }
+          ]
+        },
+        {
+          "id": "p3-g2",
+          "rangeLabel": "Questions 32–36",
+          "instruction": "Choose the correct letter, A, B, C or D.",
+          "type": "mcq",
+          "questions": [
+            {
+              "number": 32,
+              "type": "mcq",
+              "prompt": "According to Paragraph A, what best explains the temporary improvement seen in the 1993 Mozart study?",
+              "options": [
+                "A. Classical harmonies directly stimulated spatial nerve pathways.",
+                "B. Participants experienced higher alertness and positive mood arousal.",
+                "C. The college students had previously studied piano as children.",
+                "D. Paper-folding puzzles were easier than standard geometry tests."
+              ],
+              "answer": "B. Participants experienced higher alertness and positive mood arousal.",
+              "explanation": "Paragraph A notes that 'the fleeting boost observed in 1993 reflected heightened alertness and mood arousal rather than lasting cognitive enhancement'. (১৯৯৩ সালের সাময়িক উন্নতি মূলত বর্ধিত সতর্কতা ও মেজাজের উদ্দীপনার কারণে হয়েছিল।)"
+            },
+            {
+              "number": 33,
+              "type": "mcq",
+              "prompt": "In the 1997 Rauscher and Shaw study, which group of preschoolers achieved the highest scores on object-assembly tasks?",
+              "options": [
+                "A. Children enrolled in weekly individual keyboard lessons",
+                "B. Children who attended group singing sessions",
+                "C. Children given structured computer training",
+                "D. Children who listened to orchestral recordings daily"
+              ],
+              "answer": "A. Children enrolled in weekly individual keyboard lessons",
+              "explanation": "Paragraph C states that preschoolers 'who received weekly individual keyboard lessons for eight months outperformed classmates assigned to singing sessions, computer training, or no extra instruction'. (যারা সাপ্তাহিক ব্যক্তিগত কিবোর্ড ক্লাস করেছিল তারাই সেরা ফল করেছিল।)"
+            },
+            {
+              "number": 34,
+              "type": "mcq",
+              "prompt": "Why do cross-sectional studies often exaggerate the cognitive advantages of young musicians?",
+              "options": [
+                "A. Musicians tend to practise spatial puzzles during rehearsals.",
+                "B. Children who stick with music lessons often come from wealthier backgrounds with high baseline traits.",
+                "C. Non-musicians are rarely tested under quiet laboratory conditions.",
+                "D. Brain scanners cannot accurately measure grey matter in children."
+              ],
+              "answer": "B. Children who stick with music lessons often come from wealthier backgrounds with high baseline traits.",
+              "explanation": "Paragraph D explains that children who persist with private music lessons are 'disproportionately raised in affluent, highly educated households and often display superior baseline conscientiousness'. (সচ্ছল পরিবার ও প্রাথমিক ব্যক্তিগত গুণের কারণে এই ব্যবধান অতিরঞ্জিত দেখায়।)"
+            },
+            {
+              "number": 35,
+              "type": "mcq",
+              "prompt": "What key finding emerged from Sala and Gobet's 2020 meta-analysis?",
+              "options": [
+                "A. Visual arts training improved mathematics more than music did.",
+                "B. Music lessons produced near-zero far-transfer gains compared with active control activities.",
+                "C. Schoolchildren needed at least three hours of daily practice to benefit.",
+                "D. Drama classes damaged students' auditory working memory."
+              ],
+              "answer": "B. Music lessons produced near-zero far-transfer gains compared with active control activities.",
+              "explanation": "Paragraph E reports that when music lessons were compared against active control activities like drama or visual arts, 'the average far transfer gain to general mathematics or spatial intelligence approached zero'. (সক্রিয় কন্ট্রোল গ্রুপের সাথে তুলনায় সাধারণ গণিত বা স্থানিক বুদ্ধিমত্তায় বাড়তি লাভ প্রায় শূন্য।)"
+            },
+            {
+              "number": 36,
+              "type": "mcq",
+              "prompt": "How do critics challenge the conclusions of the 2020 meta-analysis?",
+              "options": [
+                "A. By arguing that the sample size of 7,000 children was too small",
+                "B. By claiming that drama classes were excluded from the comparison",
+                "C. By pointing out that most randomised trials are too short to capture long-term brain changes",
+                "D. By showing that older teenagers respond better than preschoolers"
+              ],
+              "answer": "C. By pointing out that most randomised trials are too short to capture long-term brain changes",
+              "explanation": "Paragraph E states that critics point out 'most randomised trials last only six to twelve months, far too brief to mirror the neuroplastic remodelling triggered by five or more years of deliberate instrumental practice.' (অধিকাংশ ট্রায়াল মাত্র ৬ থেকে ১২ মাসের, যা দীর্ঘমেয়াদি নিউরোপ্লাস্টিক পরিবর্তনের জন্য যথেষ্ট নয়।)"
+            }
+          ]
+        },
+        {
+          "id": "p3-g3",
+          "rangeLabel": "Questions 37–40",
+          "instruction": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 37,
+              "type": "fill",
+              "prompt": "Follow-up research showed that listening to an engaging ___ produced short-term puzzle gains similar to listening to Mozart.",
+              "answer": "audiobook",
+              "explanation": "Paragraph A: 'listening to an engaging audiobook produced virtually identical short-term gains.' (সঠিক শব্দ: audiobook।)"
+            },
+            {
+              "number": 38,
+              "type": "fill",
+              "prompt": "Adult orchestral players who started before age seven showed a larger anterior corpus ___, linking the brain's two hemispheres.",
+              "answer": "callosum",
+              "explanation": "Paragraph C: 'a larger anterior corpus callosum—the dense bundle of nerve fibres linking the left and right cerebral hemispheres'. (সঠিক শব্দ: callosum।)"
+            },
+            {
+              "number": 39,
+              "type": "fill",
+              "prompt": "Children who continue private lessons often already possess higher baseline ___ and openness to experience.",
+              "answer": "conscientiousness",
+              "explanation": "Paragraph D: 'often display superior baseline conscientiousness and openness to experience'. (সঠিক শব্দ: conscientiousness।)"
+            },
+            {
+              "number": 40,
+              "type": "fill",
+              "prompt": "Cognitive scientists agree that active music practice reliably strengthens near-transfer abilities like auditory working memory and bimanual ___.",
+              "answer": "dexterity",
+              "explanation": "Paragraph F: 'sharpens near transfer skills—such as auditory working memory, fine bimanual dexterity, and sustained executive attention'. (সঠিক শব্দ: dexterity।)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

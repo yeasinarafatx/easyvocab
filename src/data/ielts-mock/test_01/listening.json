@@ -107,7 +107,10 @@
               "type": "fill",
               "prompt": "Applicant's surname: Daniel ___",
               "answer": "Aldridge",
-              "acceptedAnswers": ["Aldridge", "aldridge"],
+              "acceptedAnswers": [
+                "Aldridge",
+                "aldridge"
+              ],
               "explanation": "Daniel spells his surname clearly: A-L-D-R-I-D-G-E. (ড্যানিয়েল তার পদবি বানান করে বলেন: A-L-D-R-I-D-G-E।)"
             },
             {
@@ -115,7 +118,10 @@
               "type": "fill",
               "prompt": "Address: Flat ___, 48 Maple Avenue",
               "answer": "14",
-              "acceptedAnswers": ["14", "fourteen"],
+              "acceptedAnswers": [
+                "14",
+                "fourteen"
+              ],
               "explanation": "Daniel first mentions Flat 12 as a distractor, then corrects himself: 'We moved upstairs to Flat 14 last month.' (প্রথমে Flat 12 বললেও পরে সংশোধন করে Flat 14 বলেন।)"
             },
             {
@@ -123,7 +129,10 @@
               "type": "fill",
               "prompt": "Postcode: ___ 6LP",
               "answer": "CB2",
-              "acceptedAnswers": ["CB2", "cb2"],
+              "acceptedAnswers": [
+                "CB2",
+                "cb2"
+              ],
               "explanation": "He rejects CB4 and confirms the correct postcode is CB2 6LP. (CB4 নয়, চিঠি দেখে সঠিক পোস্টকোড CB2 6LP নিশ্চিত করেন।)"
             },
             {
@@ -131,7 +140,10 @@
               "type": "fill",
               "prompt": "Contact telephone: 07700 ___",
               "answer": "948210",
-              "acceptedAnswers": ["948210", "948 210"],
+              "acceptedAnswers": [
+                "948210",
+                "948 210"
+              ],
               "explanation": "Both Daniel and the librarian confirm the number as 07700 948210. (ড্যানিয়েল ও লাইব্রেরিয়ান দুজনেই 07700 948210 নম্বরটি নিশ্চিত করেন।)"
             },
             {
@@ -139,7 +151,10 @@
               "type": "fill",
               "prompt": "Preferred membership plan: ___ Reader",
               "answer": "Digital",
-              "acceptedAnswers": ["Digital", "digital"],
+              "acceptedAnswers": [
+                "Digital",
+                "digital"
+              ],
               "explanation": "He considered Standard, but chooses the 'Digital Reader' option for tablet reading. (ট্যাবলেটে পড়ার জন্য তিনি 'Digital Reader' প্ল্যানটি বেছে নেন।)"
             },
             {
@@ -147,7 +162,12 @@
               "type": "fill",
               "prompt": "Annual fee for chosen plan: £___",
               "answer": "24",
-              "acceptedAnswers": ["24", "twenty-four", "twenty four", "£24"],
+              "acceptedAnswers": [
+                "24",
+                "twenty-four",
+                "twenty four",
+                "£24"
+              ],
               "explanation": "£30 was last year's price; the council reduced it to £24 this April. (আগের বছরের £30 ফি কমিয়ে এ বছর £24 করা হয়েছে।)"
             },
             {
@@ -155,7 +175,10 @@
               "type": "fill",
               "prompt": "Maximum items borrowed at one time: ___",
               "answer": "12",
-              "acceptedAnswers": ["12", "twelve"],
+              "acceptedAnswers": [
+                "12",
+                "twelve"
+              ],
               "explanation": "Standard allows 8 items, whereas his Digital plan allows up to 12 items. (তার প্ল্যানে একবারে সর্বোচ্চ ১২টি আইটেম ধার নেওয়া যায়।)"
             },
             {
@@ -163,7 +186,10 @@
               "type": "fill",
               "prompt": "Proof of address to bring: a recent ___ bill",
               "answer": "electricity",
-              "acceptedAnswers": ["electricity", "Electricity"],
+              "acceptedAnswers": [
+                "electricity",
+                "Electricity"
+              ],
               "explanation": "Driving licence is rejected; he confirms he will bring a recent electricity bill. (ড্রাইভিং লাইসেন্সের বদলে সাম্প্রতিক electricity bill আনতে হবে।)"
             },
             {
@@ -171,7 +197,10 @@
               "type": "fill",
               "prompt": "Induction workshop day: ___ morning",
               "answer": "Thursday",
-              "acceptedAnswers": ["Thursday", "thursday"],
+              "acceptedAnswers": [
+                "Thursday",
+                "thursday"
+              ],
               "explanation": "Tuesday is fully booked, so the librarian books him for Thursday morning. (মঙ্গলবার পূর্ণ থাকায় বৃহস্পতিবার সকালের সেশন বুক করা হয়।)"
             },
             {
@@ -179,7 +208,10 @@
               "type": "fill",
               "prompt": "Workshop meeting point: near the ___ desk",
               "answer": "archives",
-              "acceptedAnswers": ["archives", "Archives"],
+              "acceptedAnswers": [
+                "archives",
+                "Archives"
+              ],
               "explanation": "She tells him to skip main reception and wait near the archives desk on the first floor. (মূল রিসেপশন বাদ দিয়ে প্রথম তলার archives desk-এর কাছে অপেক্ষা করতে বলা হয়।)"
             }
           ]
@@ -255,7 +287,10 @@
                 "C. 1874"
               ],
               "answer": "B",
-              "acceptedAnswers": ["B", "1859"],
+              "acceptedAnswers": [
+                "B",
+                "1859"
+              ],
               "explanation": "1842 was when the estate was acquired privately; the gates opened to the general public in 1859. (১৮৪২ সালে ব্যক্তিগতভাবে কেনা হয়, আর ১৮৫৯ সালে সাধারণ দর্শনার্থীদের জন্য উন্মুক্ত করা হয়।)"
             },
             {
@@ -268,7 +303,9 @@
                 "C. A school tour has booked the space."
               ],
               "answer": "B",
-              "acceptedAnswers": ["B"],
+              "acceptedAnswers": [
+                "B"
+              ],
               "explanation": "The guide rules out school tours and repotting, stating engineers are fixing a faulty valve in the misting system. (মিস্টিং সিস্টেমের ত্রুটিপূর্ণ ভালভ মেরামতের কারণেই এটি দুপুর পর্যন্ত বন্ধ।)"
             },
             {
@@ -281,7 +318,9 @@
                 "C. Download the offline audio notes."
               ],
               "answer": "C",
-              "acceptedAnswers": ["C"],
+              "acceptedAnswers": [
+                "C"
+              ],
               "explanation": "She advises downloading the offline audio notes while Wi-Fi is available because signal drops on the trail. (ট্রেইলে মোবাইল নেটওয়ার্ক থাকে না বলে অফলাইন অডিও নোট ডাউনলোড করতে বলা হয়েছে।)"
             },
             {
@@ -294,7 +333,9 @@
                 "C. Gluten-free sourdough pastries"
               ],
               "answer": "B",
-              "acceptedAnswers": ["B"],
+              "acceptedAnswers": [
+                "B"
+              ],
               "explanation": "Coffee and pastries are usual items; herbal teas grown on site are newly introduced this season. (কফি ও পেস্ট্রি আগে থেকেই ছিল; বাগানে উৎপাদিত হার্বাল টি এই সিজনে নতুন।)"
             },
             {
@@ -307,7 +348,9 @@
                 "C. The gift shop counter"
               ],
               "answer": "A",
-              "acceptedAnswers": ["A"],
+              "acceptedAnswers": [
+                "A"
+              ],
               "explanation": "Visitors are asked not to use the gift shop or Visitor Centre, but to return headsets at the South Gate kiosk. (হেডসেট South Gate kiosk-এর রিটার্ন বিনে জমা দিতে বলা হয়েছে।)"
             }
           ]
@@ -332,7 +375,9 @@
               "type": "match",
               "prompt": "The Conservatory Pond",
               "answer": "F",
-              "acceptedAnswers": ["F"],
+              "acceptedAnswers": [
+                "F"
+              ],
               "explanation": "The Conservatory Pond features giant floating water lilies. (Conservatory Pond-এ বিশাল ভাসমান শাপলা বা water lilies রয়েছে।)"
             },
             {
@@ -340,7 +385,9 @@
               "type": "match",
               "prompt": "The Cedar Canopy",
               "answer": "A",
-              "acceptedAnswers": ["A"],
+              "acceptedAnswers": [
+                "A"
+              ],
               "explanation": "The Cedar Canopy has a suspended timber walkway 18 metres above the ground. (Cedar Canopy-তে মাটির ১৮ মিটার উপরে ঝুলন্ত কাঠের হাঁটাপথ আছে।)"
             },
             {
@@ -348,7 +395,9 @@
               "type": "match",
               "prompt": "The Arid Dome",
               "answer": "B",
-              "acceptedAnswers": ["B"],
+              "acceptedAnswers": [
+                "B"
+              ],
               "explanation": "The Arid Dome houses endangered desert succulents rescued from illegal trade. (Arid Dome-এ বিপন্ন মরুভূমির সাকুলেন্ট উদ্ভিদ সংরক্ষিত আছে।)"
             },
             {
@@ -356,7 +405,9 @@
               "type": "match",
               "prompt": "The Orchard Meadow",
               "answer": "G",
-              "acceptedAnswers": ["G"],
+              "acceptedAnswers": [
+                "G"
+              ],
               "explanation": "The Orchard Meadow is known for its seasonal wildflower beehives. (Orchard Meadow তার মৌসুমি বুনোফুলের মৌচাকের জন্য পরিচিত।)"
             },
             {
@@ -364,10 +415,104 @@
               "type": "match",
               "prompt": "The East Terrace",
               "answer": "C",
-              "acceptedAnswers": ["C"],
+              "acceptedAnswers": [
+                "C"
+              ],
               "explanation": "The East Terrace displays a restored Victorian bronze sundial from 1888. (East Terrace-এ ১৮৮৮ সালের পুনরুদ্ধারকৃত ভিক্টোরিয়ান সানডায়াল রয়েছে।)"
             }
-          ]
+          ],
+          "mapDiagram": {
+            "title": "Kew Heritage Botanical Garden — Site Map",
+            "kind": "map",
+            "compass": true,
+            "features": [
+              {
+                "label": "Main Gate",
+                "x": 240,
+                "y": 295,
+                "w": 120,
+                "h": 30,
+                "style": "entrance"
+              },
+              {
+                "label": "Central Walkway",
+                "x": 280,
+                "y": 80,
+                "w": 40,
+                "h": 215,
+                "style": "road"
+              },
+              {
+                "label": "East-West Path",
+                "x": 60,
+                "y": 175,
+                "w": 480,
+                "h": 28,
+                "style": "road"
+              },
+              {
+                "label": "Ornamental Lake",
+                "x": 400,
+                "y": 215,
+                "w": 150,
+                "h": 75,
+                "style": "water"
+              },
+              {
+                "label": "Woodland Lawn",
+                "x": 45,
+                "y": 55,
+                "w": 195,
+                "h": 105,
+                "style": "park"
+              },
+              {
+                "label": "Glasshouse Wing",
+                "x": 355,
+                "y": 55,
+                "w": 165,
+                "h": 95,
+                "style": "building"
+              }
+            ],
+            "pins": [
+              {
+                "letter": "A",
+                "x": 115,
+                "y": 95
+              },
+              {
+                "letter": "B",
+                "x": 255,
+                "y": 95
+              },
+              {
+                "letter": "C",
+                "x": 445,
+                "y": 95
+              },
+              {
+                "letter": "D",
+                "x": 115,
+                "y": 220
+              },
+              {
+                "letter": "E",
+                "x": 300,
+                "y": 215
+              },
+              {
+                "letter": "F",
+                "x": 465,
+                "y": 235
+              },
+              {
+                "letter": "G",
+                "x": 190,
+                "y": 265
+              }
+            ]
+          }
         }
       ]
     },
@@ -470,7 +615,9 @@
                 "C. Previous university data was already available."
               ],
               "answer": "B",
-              "acceptedAnswers": ["B"],
+              "acceptedAnswers": [
+                "B"
+              ],
               "explanation": "Boat costs were covered by a grant; Maya explains synthetic fibres accumulate much more densely in estuary mud. (নৌকার খরচ গ্রান্ট দিয়ে মেটানো যেত; মূল কারণ হলো মোহনার কাদায় প্লাস্টিক ফাইবার বেশি ঘনত্বে জমা হয়।)"
             },
             {
@@ -483,7 +630,9 @@
                 "C. High tide cut their collection window short."
               ],
               "answer": "B",
-              "acceptedAnswers": ["B"],
+              "acceptedAnswers": [
+                "B"
+              ],
               "explanation": "Tide and mesh were fine, but their own synthetic fleece jackets shed fibres into the sample jars. (তাদের নিজেদের সিন্থেটিক ফ্লিস জ্যাকেট থেকে ফাইবার পড়ে স্যাম্পল জার দূষিত হয়েছিল।)"
             },
             {
@@ -496,7 +645,9 @@
                 "C. By drying samples at a lower temperature"
               ],
               "answer": "A",
-              "acceptedAnswers": ["A"],
+              "acceptedAnswers": [
+                "A"
+              ],
               "explanation": "Dr. Bennett rules out extra cores and oven changes, advising infrared spectroscopy to detect transparent polymers. (স্বচ্ছ পলিমার শনাক্ত করতে ড. বেনেট ইনফ্রারেড স্পেকট্রোস্কোপি ব্যবহারের পরামর্শ দেন।)"
             },
             {
@@ -509,7 +660,9 @@
                 "C. Rural streams contained more plastic than urban docks."
               ],
               "answer": "A",
-              "acceptedAnswers": ["A"],
+              "acceptedAnswers": [
+                "A"
+              ],
               "explanation": "Maya was surprised that tyre-wear rubber particles outnumbered packaging fragments nearly three to one. (প্যাকেজিংয়ের চেয়ে টায়ারের রাবার কণা প্রায় তিন গুণ বেশি পাওয়া গিয়েছিল, যা মায়াকে অবাক করে।)"
             },
             {
@@ -522,7 +675,9 @@
                 "C. The methodology diagram"
               ],
               "answer": "C",
-              "acceptedAnswers": ["C"],
+              "acceptedAnswers": [
+                "C"
+              ],
               "explanation": "They agree the literature review and charts are good, but the methodology diagram is cluttered and must be redrawn. (তারা দুজনেই একমত হন যে মেথডোলজি ডায়াগ্রামটি অগোছালো এবং পুনরায় আঁকতে হবে।)"
             }
           ]
@@ -547,7 +702,9 @@
               "type": "match",
               "prompt": "Re-running the control blank tests",
               "answer": "C",
-              "acceptedAnswers": ["C"],
+              "acceptedAnswers": [
+                "C"
+              ],
               "explanation": "Maya says she is already booked into the clean room and will handle them herself. (মায়া একাই কন্ট্রোল ব্ল্যাংক টেস্টগুলো পুনরায় করবেন।)"
             },
             {
@@ -555,7 +712,9 @@
               "type": "match",
               "prompt": "Interviewing local harbour authorities",
               "answer": "D",
-              "acceptedAnswers": ["D"],
+              "acceptedAnswers": [
+                "D"
+              ],
               "explanation": "Liam knows the harbour master and volunteers to do the interviews himself. (লিয়াম হারবার মাস্টারকে চেনেন বলে একাই ইন্টারভিউগুলো নেবেন।)"
             },
             {
@@ -563,7 +722,9 @@
               "type": "match",
               "prompt": "Testing heavy-metal toxicity on shellfish",
               "answer": "E",
-              "acceptedAnswers": ["E"],
+              "acceptedAnswers": [
+                "E"
+              ],
               "explanation": "Dr. Bennett says it is outside their scope and tells them to remove it from the final paper. (গবেষণার পরিধির বাইরে হওয়ায় এটি চূড়ান্ত পেপার থেকে বাদ দিতে বলা হয়।)"
             },
             {
@@ -571,7 +732,9 @@
               "type": "match",
               "prompt": "Calibrating the spectrometer",
               "answer": "A",
-              "acceptedAnswers": ["A"],
+              "acceptedAnswers": [
+                "A"
+              ],
               "explanation": "Because the students aren't certified, Dr. Bennett advises asking the chemistry lab technicians for assistance. (কেমিস্ট্রি ল্যাবের টেকনিশিয়ানদের সাহায্য নিতে বলা হয়েছে।)"
             },
             {
@@ -579,7 +742,9 @@
               "type": "match",
               "prompt": "Preparing the presentation slides",
               "answer": "G",
-              "acceptedAnswers": ["G"],
+              "acceptedAnswers": [
+                "G"
+              ],
               "explanation": "Maya proposes completing the slides together before next Wednesday's seminar. (সেমিনারের আগে তারা দুজনে মিলে স্লাইডগুলো তৈরি করবেন।)"
             }
           ]
@@ -655,7 +820,10 @@
               "type": "fill",
               "prompt": "Early medieval water clocks often froze during harsh European ___.",
               "answer": "winters",
-              "acceptedAnswers": ["winters", "Winters"],
+              "acceptedAnswers": [
+                "winters",
+                "Winters"
+              ],
               "explanation": "The professor notes that water froze solid during harsh European winters. (ইউরোপের তীব্র শীতকালে বা winters-এ ওয়াটার ক্লকের পানি জমে যেত।)"
             },
             {
@@ -663,7 +831,10 @@
               "type": "fill",
               "prompt": "In the late 13th century, monasteries needed reliable bells to regulate daily ___.",
               "answer": "prayers",
-              "acceptedAnswers": ["prayers", "Prayers"],
+              "acceptedAnswers": [
+                "prayers",
+                "Prayers"
+              ],
               "explanation": "Monks depended on punctual bells to regulate their daily prayers. (সন্ন্যাসীদের দৈনিক প্রার্থনা বা prayers নিয়ন্ত্রণের জন্য সঠিক সময়ে ঘণ্টা বাজানো জরুরি ছিল।)"
             },
             {
@@ -671,7 +842,10 @@
               "type": "fill",
               "prompt": "The verge escapement controlled energy released by a falling ___.",
               "answer": "weight",
-              "acceptedAnswers": ["weight", "Weight"],
+              "acceptedAnswers": [
+                "weight",
+                "Weight"
+              ],
               "explanation": "The mechanism regulated energy released by a heavy falling weight. (ভারী falling weight থেকে নির্গত শক্তি নিয়ন্ত্রণ করত verge escapement।)"
             },
             {
@@ -679,7 +853,10 @@
               "type": "fill",
               "prompt": "Early turret clocks had no hands and communicated the hour only through ___.",
               "answer": "sound",
-              "acceptedAnswers": ["sound", "Sound"],
+              "acceptedAnswers": [
+                "sound",
+                "Sound"
+              ],
               "explanation": "With no dial or hands, turret clocks communicated time solely through sound. (কাঁটা ছাড়া এই ঘড়িগুলো কেবল শব্দ বা sound-এর মাধ্যমে সময় জানাত।)"
             },
             {
@@ -687,7 +864,10 @@
               "type": "fill",
               "prompt": "In 1656, Christiaan Huygens built the first accurate clock using a swinging ___.",
               "answer": "pendulum",
-              "acceptedAnswers": ["pendulum", "Pendulum"],
+              "acceptedAnswers": [
+                "pendulum",
+                "Pendulum"
+              ],
               "explanation": "Huygens built the first practical clock regulated by a swinging pendulum. (হাইগেনস দুলতে থাকা pendulum ব্যবহার করে প্রথম নির্ভুল ঘড়ি তৈরি করেন।)"
             },
             {
@@ -695,7 +875,10 @@
               "type": "fill",
               "prompt": "Huygens's design reduced daily timing errors to fewer than fifteen ___.",
               "answer": "seconds",
-              "acceptedAnswers": ["seconds", "Seconds"],
+              "acceptedAnswers": [
+                "seconds",
+                "Seconds"
+              ],
               "explanation": "Daily errors shrank from around fifteen minutes to fewer than fifteen seconds. (দৈনিক সময়ের ত্রুটি কমে ১৫ সেকেন্ডের নিচে নেমে আসে।)"
             },
             {
@@ -703,7 +886,10 @@
               "type": "fill",
               "prompt": "At sea, ship motion and shifts in ___ caused pendulum clocks to lose accuracy.",
               "answer": "temperature",
-              "acceptedAnswers": ["temperature", "Temperature"],
+              "acceptedAnswers": [
+                "temperature",
+                "Temperature"
+              ],
               "explanation": "Ship motion combined with shifts in temperature caused metal parts to expand and contract. (জাহাজের দুলুনি এবং তাপমাত্রার বা temperature-এর পরিবর্তনে ঘড়ি ভুল সময় দিত।)"
             },
             {
@@ -711,7 +897,10 @@
               "type": "fill",
               "prompt": "John Harrison perfected a marine chronometer to help sailors calculate ___.",
               "answer": "longitude",
-              "acceptedAnswers": ["longitude", "Longitude"],
+              "acceptedAnswers": [
+                "longitude",
+                "Longitude"
+              ],
               "explanation": "Harrison's marine chronometer allowed sailors to calculate longitude accurately. (হ্যারিসনের মেরিন ক্রোনোমিটার নাবিকদের দ্রাঘিমাংশ বা longitude নির্ণয় করতে সাহায্য করত।)"
             },
             {
@@ -719,7 +908,11 @@
               "type": "fill",
               "prompt": "In the 19th century, expanding ___ networks forced towns to adopt standardised time.",
               "answer": "railway",
-              "acceptedAnswers": ["railway", "Railway", "railroad"],
+              "acceptedAnswers": [
+                "railway",
+                "Railway",
+                "railroad"
+              ],
               "explanation": "Expanding railway networks made conflicting local timetables dangerous, driving standardisation. (রেলওয়ে নেটওয়ার্ক সম্প্রসারণের ফলে অভিন্ন সময় বা স্ট্যান্ডার্ড টাইম চালু করতে হয়।)"
             },
             {
@@ -727,7 +920,10 @@
               "type": "fill",
               "prompt": "By 1927, vibrating ___ crystals replaced mechanical gears in precision laboratories.",
               "answer": "quartz",
-              "acceptedAnswers": ["quartz", "Quartz"],
+              "acceptedAnswers": [
+                "quartz",
+                "Quartz"
+              ],
               "explanation": "In 1927, Bell Labs showed that vibrating quartz crystals could replace mechanical gears. (১৯২৭ সালে কম্পনশীল quartz ক্রিস্টাল যান্ত্রিক গিয়ারের জায়গা নেয়।)"
             }
           ]

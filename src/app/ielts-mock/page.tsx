@@ -5,6 +5,7 @@ import { useRouter } from "next/navigation";
 import { useEffect, useMemo, useState } from "react";
 import {
   formatBand,
+  IELTS_MAP_TEST_IDS,
   IELTS_MOCK_TESTS,
 } from "@/lib/ieltsMock";
 import {
@@ -126,7 +127,7 @@ export default function IeltsMockLobbyPage() {
           {premiumReady && !isPremium ? (
             <div className="mt-4 flex flex-wrap items-center justify-between gap-2.5 rounded-xl border border-amber-300/35 bg-gradient-to-r from-amber-400/12 via-cyan-400/10 to-emerald-400/10 px-4 py-3">
               <p className="text-xs font-bold text-amber-100 sm:text-sm">
-                🎁 Test 01 সবার জন্য ফ্রি! Test 02–20 সহ ২০টি ফুল কম্পিউটার-বেসড মক টেস্ট লাইফটাইম ফ্রি পেতে প্রিমিয়াম নিন।
+                🎁 Test 01 সবার জন্য ফ্রি! Test 02–30 সহ ৩০টি ফুল কম্পিউটার-বেসড মক টেস্ট লাইফটাইম ফ্রি পেতে প্রিমিয়াম নিন।
               </p>
               <Link
                 href="/payment"
@@ -141,7 +142,7 @@ export default function IeltsMockLobbyPage() {
           {/* Filter Bar */}
           <div className="mt-5 flex flex-wrap items-center justify-between gap-2">
             <p className="text-xs font-bold text-slate-300 sm:text-sm">
-              মোট {IELTS_MOCK_TESTS.length}টি পূর্ণাঙ্গ Academic Mock Test (১,৬০০ প্রশ্ন)
+              মোট {IELTS_MOCK_TESTS.length}টি পূর্ণাঙ্গ Academic Mock Test (২,৪০০ প্রশ্ন)
             </p>
             <div className="flex items-center gap-1.5">
               {(
@@ -192,17 +193,24 @@ export default function IeltsMockLobbyPage() {
                 >
                   <div>
                     <div className="flex items-center justify-between gap-2">
-                      <span
-                        className={`rounded-full border px-2.5 py-0.5 text-[10.5px] font-extrabold uppercase tracking-wider ${
-                          test.isFree
-                            ? "border-emerald-300/50 bg-emerald-400/20 text-emerald-200"
-                            : locked
-                              ? "border-amber-300/45 bg-amber-400/15 text-amber-200"
-                              : "border-cyan-300/45 bg-cyan-400/15 text-cyan-100"
-                        }`}
-                      >
-                        {test.isFree ? "FREE DEMO" : locked ? "👑 PREMIUM" : "UNLOCKED"}
-                      </span>
+                      <div className="flex flex-wrap items-center gap-1.5">
+                        <span
+                          className={`rounded-full border px-2.5 py-0.5 text-[10.5px] font-extrabold uppercase tracking-wider ${
+                            test.isFree
+                              ? "border-emerald-300/50 bg-emerald-400/20 text-emerald-200"
+                              : locked
+                                ? "border-amber-300/45 bg-amber-400/15 text-amber-200"
+                                : "border-cyan-300/45 bg-cyan-400/15 text-cyan-100"
+                          }`}
+                        >
+                          {test.isFree ? "FREE DEMO" : locked ? "👑 PREMIUM" : "UNLOCKED"}
+                        </span>
+                        {IELTS_MAP_TEST_IDS.has(test.id) ? (
+                          <span className="rounded-full border border-violet-300/45 bg-violet-400/18 px-2 py-0.5 text-[10px] font-extrabold text-violet-100">
+                            🗺️ Map
+                          </span>
+                        ) : null}
+                      </div>
 
                       <div className="flex items-center gap-1.5">
                         {bestL !== null ? (

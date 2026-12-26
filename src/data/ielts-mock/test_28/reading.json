@@ -1,0 +1,505 @@
+{
+  "testId": "test-28",
+  "title": "Academic Mock Test 28",
+  "durationMinutes": 60,
+  "passages": [
+    {
+      "part": 1,
+      "title": "Direct Air Carbon Capture: Engineering Negative Emissions",
+      "subtitle": "You should spend about 20 minutes on Questions 1–13, which are based on Reading Passage 1 below.",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Even if global power grids transition rapidly to wind and solar electricity, several heavy industries—including aviation, long-haul shipping, and steelmaking—will remain exceptionally difficult to decarbonise completely. Climate modellers therefore argue that achieving net-zero targets by mid-century will require not only drastic emission cuts, but also engineered carbon removal capable of extracting legacy greenhouse gases directly from ambient air. Direct air capture, commonly abbreviated as DAC, uses large arrays of industrial fans to draw outdoor air across chemical media that selectively bind carbon dioxide while allowing nitrogen and oxygen to pass through untouched."
+        },
+        {
+          "label": "B",
+          "text": "The fundamental engineering challenge of DAC lies in simple atmospheric dilution. Exhaust flues at coal-fired power stations typically contain between ten and fifteen percent carbon dioxide, whereas open air holds only about 0.04 percent—roughly four hundred parts per million. Separating such a trace gas requires moving enormous volumes of air and applying strong chemical affinity, which in turn demands substantial thermal or electrical energy when the captured gas is later released. Critics contend that spending clean electricity on air capture makes little sense if that same power could instead displace fossil fuel generation directly."
+        },
+        {
+          "label": "C",
+          "text": "Two principal capture architectures currently dominate commercial demonstration plants. Liquid solvent systems circulate an alkaline hydroxide solution through tall cooling towers, reacting with airborne carbon dioxide to form carbonate pellets that are subsequently heated in a high-temperature kiln to yield a pure gas stream. Solid sorbent systems, by contrast, pass air across porous filter beds coated with amine compounds. Once saturated, the filters are sealed inside a vacuum chamber and warmed to roughly one hundred degrees Celsius—far lower than the nine hundred degrees required by liquid kilns—enabling them to run on waste heat from neighbouring factories or geothermal wells."
+        },
+        {
+          "label": "D",
+          "text": "Once concentrated into a nearly pure stream, captured carbon dioxide must be prevented from re-entering the atmosphere. In one permanent geological approach piloted in Iceland, engineers dissolve the gas in fresh water and inject the carbonated fluid deep into porous basalt formations. Within two years, chemical reactions with calcium and magnesium minerals convert the dissolved carbon into solid carbonate rock, locking it underground indefinitely. Alternative pathways repurpose captured gas as a feedstock for synthetic jet fuel or carbonated building aggregates, though fuel reuse merely delays emissions unless paired with long-term geological storage."
+        },
+        {
+          "label": "E",
+          "text": "At present, cost remains the decisive barrier to gigatonne-scale deployment. Early commercial facilities capture carbon at roughly six hundred to one thousand dollars per tonne—far above the one hundred dollar benchmark many economists view as viable for broad industrial adoption. Developers attribute these steep figures to bespoke equipment fabrication, high sorbent replacement rates, and the expense of firm, round-the-clock renewable energy. Proponents nevertheless point to the historical cost collapse of solar photovoltaics and lithium batteries, arguing that modular factory manufacturing and next-generation electro-swing adsorbents could slash DAC expenses by more than half within a decade."
+        },
+        {
+          "label": "F",
+          "text": "Policy frameworks are increasingly shaping where and how fast the sector grows. Government tax credits in North America and corporate advance market commitments from major technology firms have provided early developers with guaranteed revenue streams needed to finance multi-million-dollar plants. Environmental scientists, however, emphasise that rigorous independent verification is essential so that purchased carbon removals represent genuine, permanent reductions rather than accounting loopholes. Treated responsibly as a complement to rapid fossil-fuel phaseouts rather than an excuse to postpone them, direct air capture could serve as an indispensable safety valve for global climate stability."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p1-g1",
+          "rangeLabel": "Questions 1–6",
+          "instruction": "Do the following statements agree with the information given in Reading Passage 1? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+          "type": "tfng",
+          "questions": [
+            {
+              "number": 1,
+              "type": "tfng",
+              "prompt": "Climate modellers believe that shifting power grids to renewables alone will be sufficient to reach net-zero emissions.",
+              "answer": "FALSE",
+              "explanation": "Paragraph A states that achieving net-zero targets will require 'not only drastic emission cuts, but also engineered carbon removal' because sectors like aviation and steelmaking are hard to decarbonise. (শুধু নবায়নযোগ্য বিদ্যুৎই যথেষ্ট নয়, বরং কার্বন রিমুভালও প্রয়োজন।)"
+            },
+            {
+              "number": 2,
+              "type": "tfng",
+              "prompt": "Carbon dioxide is far less concentrated in open air than in the exhaust gases of coal-fired power stations.",
+              "answer": "TRUE",
+              "explanation": "Paragraph B contrasts coal-fired exhaust flues (10–15% CO2) with open air (only about 0.04% CO2). (কয়লা বিদ্যুৎকেন্দ্রের ধোঁয়ার তুলনায় খোলা বাতাসে কার্বন ডাই অক্সাইডের ঘনত্ব অনেক কম।)"
+            },
+            {
+              "number": 3,
+              "type": "tfng",
+              "prompt": "Solid sorbent DAC systems require higher regeneration temperatures than liquid solvent kilns.",
+              "answer": "FALSE",
+              "explanation": "Paragraph C explains that solid sorbent filters are warmed to roughly 100°C, 'far lower than the nine hundred degrees required by liquid kilns.' (সলিড সরবেন্ট সিস্টেমে লিকুইড কিলনের তুলনায় অনেক কম তাপমাত্রা লাগে।)"
+            },
+            {
+              "number": 4,
+              "type": "tfng",
+              "prompt": "Iceland currently operates more direct air capture plants than any country in North America.",
+              "answer": "NOT GIVEN",
+              "explanation": "Paragraph D mentions a geological storage approach piloted in Iceland and Paragraph F mentions tax credits in North America, but no comparison of plant numbers is given. (আইসল্যান্ড ও উত্তর আমেরিকায় প্ল্যান্টের সংখ্যার তুলনা প্যাসেজে নেই।)"
+            },
+            {
+              "number": 5,
+              "type": "tfng",
+              "prompt": "Turning captured carbon dioxide into synthetic jet fuel guarantees permanent removal of that carbon from the atmosphere.",
+              "answer": "FALSE",
+              "explanation": "Paragraph D notes that 'fuel reuse merely delays emissions unless paired with long-term geological storage.' (সিন্থেটিক জেট ফুয়েলে ব্যবহার স্থায়ী অপসারণ নয়, বরং নির্গমনকে কেবল বিলম্বিত করে।)"
+            },
+            {
+              "number": 6,
+              "type": "tfng",
+              "prompt": "Corporate advance market commitments have been more profitable for DAC developers than government tax credits.",
+              "answer": "NOT GIVEN",
+              "explanation": "Paragraph F states that both tax credits and corporate commitments provide guaranteed revenue streams, without comparing which is more profitable. (দুটির মধ্যে কোনটি বেশি লাভজনক তা প্যাসেজে উল্লেখ নেই।)"
+            }
+          ]
+        },
+        {
+          "id": "p1-g2",
+          "rangeLabel": "Questions 7–13",
+          "instruction": "Complete the notes below. Choose ONE WORD ONLY from the passage for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 7,
+              "type": "fill",
+              "prompt": "Direct air capture plants use industrial ___ to pull outdoor air across chemical capture media.",
+              "answer": "fans",
+              "explanation": "Paragraph A: 'uses large arrays of industrial fans to draw outdoor air across chemical media'. (সঠিক শব্দ: fans।)"
+            },
+            {
+              "number": 8,
+              "type": "fill",
+              "prompt": "In liquid solvent systems, carbonate ___ are heated in a high-temperature kiln to release pure carbon dioxide.",
+              "answer": "pellets",
+              "explanation": "Paragraph C: 'reacting with airborne carbon dioxide to form carbonate pellets that are subsequently heated in a high-temperature kiln'. (সঠিক শব্দ: pellets।)"
+            },
+            {
+              "number": 9,
+              "type": "fill",
+              "prompt": "Solid sorbent filters are sealed inside a ___ chamber and warmed to about 100°C to release captured gas.",
+              "answer": "vacuum",
+              "explanation": "Paragraph C: 'the filters are sealed inside a vacuum chamber and warmed to roughly one hundred degrees Celsius'. (সঠিক শব্দ: vacuum।)"
+            },
+            {
+              "number": 10,
+              "type": "fill",
+              "prompt": "In Iceland, dissolved carbon dioxide is injected into underground ___ formations where it turns into stone.",
+              "answer": "basalt",
+              "explanation": "Paragraph D: 'inject the carbonated fluid deep into porous basalt formations.' (সঠিক শব্দ: basalt।)"
+            },
+            {
+              "number": 11,
+              "type": "fill",
+              "prompt": "Current capture costs remain far above the $100 per tonne ___ considered commercially viable by many economists.",
+              "answer": "benchmark",
+              "explanation": "Paragraph E: 'far above the one hundred dollar benchmark many economists view as viable for broad industrial adoption.' (সঠিক শব্দ: benchmark।)"
+            },
+            {
+              "number": 12,
+              "type": "fill",
+              "prompt": "Supporters believe that ___ manufacturing in factories could cut DAC costs dramatically within ten years.",
+              "answer": "modular",
+              "explanation": "Paragraph E: 'arguing that modular factory manufacturing and next-generation electro-swing adsorbents could slash DAC expenses by more than half within a decade.' (সঠিক শব্দ: modular।)"
+            },
+            {
+              "number": 13,
+              "type": "fill",
+              "prompt": "Environmental scientists stress the need for independent ___ so carbon removals do not become accounting loopholes.",
+              "answer": "verification",
+              "explanation": "Paragraph F: 'emphasise that rigorous independent verification is essential so that purchased carbon removals represent genuine, permanent reductions'. (সঠিক শব্দ: verification।)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "title": "The Acoustic Geometry of Ancient Greek Amphitheatres",
+      "subtitle": "You should spend about 20 minutes on Questions 14–26, which are based on Reading Passage 2 below.",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Built in the fourth century BCE on a wooded Peloponnesian hillside, the ancient theatre of Epidaurus has long astonished visitors with its acoustic clarity. Without microphones, amplifiers, or overhead roofs, an actor speaking in a conversational voice at the centre of the circular orchestra can be heard distinctly by fourteen thousand spectators seated nearly sixty metres away. Tour guides routinely demonstrate the phenomenon by dropping a coin or striking a match at centre stage while listeners at the uppermost limestone tier hear the faint click effortlessly. For centuries, travellers attributed this uncanny projection to favourable valley breezes or theatrical masks functioning as miniature megaphones."
+        },
+        {
+          "label": "B",
+          "text": "Systematic physical investigations in the late twentieth and early twenty-first centuries gradually dismantled those romantic myths. Wind-tunnel measurements revealed that breezes moving across the hillside actually scatter high-frequency sound waves rather than carrying them cleanly upward, while acoustic tests on replica terracotta masks showed that they slightly muffled speech instead of amplifying it. Attention therefore shifted toward the architecture itself—specifically the steep, concentric semicircular seating bowl, known as the koilon, carved directly into the natural slope at an incline exceeding twenty-six degrees. This steep rake provides unobstructed direct sightlines and minimises sound absorption by the audience's bodies."
+        },
+        {
+          "label": "C",
+          "text": "A breakthrough came in 2007 when acoustic physicist Nico Declercq and colleague Cindy Dekeyser analysed the corrugated limestone seating rows of Epidaurus using diffraction models. They discovered that the regular, stepped geometry of the stone benches behaves like a giant acoustic filter known as a corrugated trap. As sound waves radiate outward from the stage, low-frequency background noise—such as rustling leaves, distant chatter, and wind rumble below five hundred hertz—is strongly suppressed by destructive interference across the stepped ridges. Meanwhile, higher-frequency vocal harmonics crucial for consonant intelligibility reflect cleanly toward spectators' ears."
+        },
+        {
+          "label": "D",
+          "text": "Crucially, human auditory perception completes the acoustic illusion through a psychoacoustic mechanism called virtual pitch. Even though the limestone steps filter out the lowest fundamental frequencies of an actor's voice, the human brain automatically reconstructs the missing bass tone from the surviving upper harmonics. Consequently, speech sounds both crisp and naturally full-bodied rather than thin or tinny. Subsequent field measurements by Dutch acoustician Constant Hak and his team refined this picture further, demonstrating that the hard, flat marble floor of the orchestra also produces a strong early reflection that reinforces direct speech within milliseconds."
+        },
+        {
+          "label": "E",
+          "text": "Yet whether the original architect, Polykleitos the Younger, consciously calculated acoustic diffraction remains a subject of lively scholarly debate. Classical Roman writer Vitruvius later described placing tuned bronze vessels beneath theatre seats to enhance resonance, suggesting ancient builders possessed sophisticated empirical intuition about sound. However, historians note that later Hellenistic and Roman theatres that altered the steepness of the seating bowl or constructed tall marble stage backdrops often failed to match Epidaurus's clarity. This inconsistency implies that Epidaurus's acoustic perfection arose from a fortunate convergence of geometric proportions, local limestone density, and quiet rural surroundings."
+        },
+        {
+          "label": "F",
+          "text": "Modern stadium and concert-hall architects now study Epidaurus closely when designing open-air performance venues where electronic reinforcement is restricted or aesthetically undesirable. Computer simulations inspired by corrugated limestone seating have led to experimental stepped concrete diffusers capable of dampening low-frequency traffic rumble around urban amphitheatres without erecting unsightly perimeter walls. Researchers in acoustic engineering have also tested modular stepped barriers along coastal promenades and civic plazas to preserve vocal clarity during public lectures. At Epidaurus itself, conservationists restrict modern summer drama festivals to lightweight stage props and prohibit upholstered seat cushions, recognising that altering the exposed stone geometry would instantly degrade the delicate acoustic balance preserved for more than two millennia."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p2-g1",
+          "rangeLabel": "Questions 14–18",
+          "instruction": "Reading Passage 2 has six paragraphs, A–F. Which paragraph contains the following information? Choose the correct letter, A–F, for each question.",
+          "type": "match",
+          "sharedOptions": ["A", "B", "C", "D", "E", "F"],
+          "questions": [
+            {
+              "number": 14,
+              "type": "match",
+              "prompt": "An explanation of how the human brain compensates for low vocal frequencies removed by the stone steps.",
+              "answer": "D",
+              "explanation": "Paragraph D explains the psychoacoustic mechanism of 'virtual pitch', whereby the brain reconstructs missing bass tones from surviving upper harmonics. (প্যারাগ্রাফ D-তে 'virtual pitch' প্রক্রিয়ায় মস্তিষ্ক কীভাবে হারানো বেস টোন পুনর্গঠন করে তা ব্যাখ্যা করা হয়েছে।)"
+            },
+            {
+              "number": 15,
+              "type": "match",
+              "prompt": "Modern conservation rules designed to protect the original acoustic properties of Epidaurus during performances.",
+              "answer": "F",
+              "explanation": "Paragraph F notes that conservationists restrict summer festivals to lightweight props and prohibit upholstered seat cushions to preserve the stone geometry. (প্যারাগ্রাফ F-তে সংরক্ষণের আধুনিক নিয়মাবলি উল্লেখ আছে।)"
+            },
+            {
+              "number": 16,
+              "type": "match",
+              "prompt": "Experimental evidence that disproved traditional beliefs about valley winds and theatrical masks.",
+              "answer": "B",
+              "explanation": "Paragraph B describes wind-tunnel measurements and tests on replica terracotta masks that disproved those earlier myths. (প্যারাগ্রাফ B-তে বাতাস ও মুখোশ নিয়ে প্রচলিত ধারণা ভুল প্রমাণিত হওয়ার পরীক্ষাগুলো রয়েছে।)"
+            },
+            {
+              "number": 17,
+              "type": "match",
+              "prompt": "Debate among scholars over whether the theatre's acoustic excellence was deliberately engineered or partly accidental.",
+              "answer": "E",
+              "explanation": "Paragraph E discusses whether Polykleitos the Younger consciously calculated acoustic diffraction or whether it resulted from a fortunate convergence of factors. (প্যারাগ্রাফ E-তে স্থপতি ইচ্ছাকৃতভাবে এটি করেছিলেন কিনা তা নিয়ে গবেষকদের বিতর্ক রয়েছে।)"
+            },
+            {
+              "number": 18,
+              "type": "match",
+              "prompt": "A description of informal demonstrations used to show visitors how clearly faint sounds carry across the theatre.",
+              "answer": "A",
+              "explanation": "Paragraph A mentions tour guides dropping a coin or striking a match at centre stage so listeners at the top tier can hear the click. (প্যারাগ্রাফ A-তে কয়েন ফেলা বা ম্যাচ জ্বালানোর প্রদর্শনীর কথা বলা হয়েছে।)"
+            }
+          ]
+        },
+        {
+          "id": "p2-g2",
+          "rangeLabel": "Questions 19–22",
+          "instruction": "Choose the correct letter, A, B, C or D.",
+          "type": "mcq",
+          "questions": [
+            {
+              "number": 19,
+              "type": "mcq",
+              "prompt": "What did acoustic tests on replica terracotta masks reveal?",
+              "options": [
+                "A. They directed speech toward the highest rows of the theatre.",
+                "B. They slightly reduced the clarity of an actor's voice.",
+                "C. They filtered out background wind below 500 hertz.",
+                "D. They produced strong early reflections off the marble floor."
+              ],
+              "answer": "B. They slightly reduced the clarity of an actor's voice.",
+              "explanation": "Paragraph B states that tests on replica terracotta masks 'showed that they slightly muffled speech instead of amplifying it.' (মুখোশগুলো কণ্ঠস্বর বাড়ানোর বদলে কিছুটা অস্পষ্ট বা চাপা করে দিত।)"
+            },
+            {
+              "number": 20,
+              "type": "mcq",
+              "prompt": "According to Declercq and Dekeyser's 2007 study, how do the stepped limestone benches improve listening conditions?",
+              "options": [
+                "A. By blocking low-frequency ambient noise while reflecting clearer vocal harmonics.",
+                "B. By absorbing high-frequency echoes before they reach the upper tiers.",
+                "C. By channelling warm valley breezes upward behind the audience.",
+                "D. By vibrating in resonance with bronze vessels placed underneath."
+              ],
+              "answer": "A. By blocking low-frequency ambient noise while reflecting clearer vocal harmonics.",
+              "explanation": "Paragraph C explains that the stepped rows suppress low-frequency background noise below 500 Hz via destructive interference while reflecting higher-frequency vocal harmonics cleanly. (সিঁড়ির মতো ধাপগুলো নিম্ন-কম্পাঙ্কের কোলাহল কমিয়ে উচ্চ-কম্পাঙ্কের স্পষ্ট কণ্ঠস্বর প্রতিফলিত করে।)"
+            },
+            {
+              "number": 21,
+              "type": "mcq",
+              "prompt": "Why does Paragraph E mention later Hellenistic and Roman theatres?",
+              "options": [
+                "A. To prove that Vitruvius designed the acoustic layout of Epidaurus.",
+                "B. To show that taller marble backdrops consistently improved speech projection.",
+                "C. To suggest that Epidaurus's acoustics may not have been easily replicated by formula.",
+                "D. To argue that Roman builders abandoned open-air performance spaces."
+              ],
+              "answer": "C. To suggest that Epidaurus's acoustics may not have been easily replicated by formula.",
+              "explanation": "Paragraph E notes that later theatres altering the bowl or adding tall backdrops often failed to match Epidaurus, implying its acoustics came from a fortunate convergence of factors. (পরবর্তী থিয়েটারগুলো এপিডোরাসের মতো নিখুঁত শব্দমান অর্জন করতে পারেনি, যা ইঙ্গিত করে এটি কোনো বাঁধাধরা সূত্র দিয়ে সহজে পুনরুৎপাদন করা যেত না।)"
+            },
+            {
+              "number": 22,
+              "type": "mcq",
+              "prompt": "How are modern architects applying lessons from Epidaurus in urban open-air venues?",
+              "options": [
+                "A. By installing hidden electronic amplifiers beneath limestone benches.",
+                "B. By designing stepped concrete diffusers that reduce low-frequency traffic noise.",
+                "C. By replacing open seating bowls with domed glass roofs.",
+                "D. By covering stone seating with upholstered cushions to stop echoes."
+              ],
+              "answer": "B. By designing stepped concrete diffusers that reduce low-frequency traffic noise.",
+              "explanation": "Paragraph F states that simulations inspired by corrugated seating have led to 'stepped concrete diffusers capable of dampening low-frequency traffic rumble around urban amphitheatres'. (ধাপযুক্ত কংক্রিট ডিফিউজার শহরের যানবাহনের নিম্ন-কম্পাঙ্কের শব্দ কমাতে ব্যবহৃত হচ্ছে।)"
+            }
+          ]
+        },
+        {
+          "id": "p2-g3",
+          "rangeLabel": "Questions 23–26",
+          "instruction": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 23,
+              "type": "fill",
+              "prompt": "The steeply sloped semicircular seating bowl of a Greek theatre is called the ___.",
+              "answer": "koilon",
+              "explanation": "Paragraph B: 'the steep, concentric semicircular seating bowl, known as the koilon'. (সঠিক শব্দ: koilon।)"
+            },
+            {
+              "number": 24,
+              "type": "fill",
+              "prompt": "Constant Hak's measurements showed that the hard ___ floor of the orchestra provides an early reflection that strengthens speech.",
+              "answer": "marble",
+              "explanation": "Paragraph D: 'the hard, flat marble floor of the orchestra also produces a strong early reflection that reinforces direct speech'. (সঠিক শব্দ: marble।)"
+            },
+            {
+              "number": 25,
+              "type": "fill",
+              "prompt": "The Roman writer Vitruvius recorded the use of tuned ___ vessels beneath seating tiers to boost resonance.",
+              "answer": "bronze",
+              "explanation": "Paragraph E: 'Vitruvius later described placing tuned bronze vessels beneath theatre seats to enhance resonance'. (সঠিক শব্দ: bronze।)"
+            },
+            {
+              "number": 26,
+              "type": "fill",
+              "prompt": "To preserve Epidaurus's natural acoustics, festival organisers ban upholstered seat ___ during summer performances.",
+              "answer": "cushions",
+              "explanation": "Paragraph F: 'conservationists restrict modern summer drama festivals to lightweight stage props and prohibit upholstered seat cushions'. (সঠিক শব্দ: cushions।)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "title": "Gamification in Higher Education: Engagement Versus Intrinsic Motivation",
+      "subtitle": "You should spend about 20 minutes on Questions 27–40, which are based on Reading Passage 3 below.",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Over the past decade, universities worldwide have enthusiastically embedded game-design mechanics—such as experience points, digital badges, progress bars, and competitive leaderboards—into online learning platforms and large-enrolment lecture courses. Advocates of this trend, known as gamification, argue that traditional university curricula rely too heavily on delayed, high-stakes examinations that leave students anxious and disconnected for weeks at a time. By breaking complex syllabi into bite-sized quests accompanied by immediate visual feedback and clear milestone markers, gamified courses aim to replicate the absorbing momentum of video games, sustain regular study habits across an entire semester, and reduce first-year attrition rates."
+        },
+        {
+          "label": "B",
+          "text": "Initial empirical evaluations appeared to vindicate that optimism. Meta-analyses pooling dozens of undergraduate trials across computer science, medicine, and foreign-language departments reported measurable gains in lecture attendance, online forum participation, and timely assignment completion. Students frequently remarked that visible progress bars reduced procrastination by making incremental mastery tangible rather than abstract. Yet educational psychologists soon noticed a troubling temporal pattern across multi-month cohorts: enthusiasm peaked sharply during the opening three or four weeks of a term before tapering off steeply once the initial excitement wore away—a predictable decline researchers now term the novelty effect."
+        },
+        {
+          "label": "C",
+          "text": "A deeper theoretical critique comes from Self-Determination Theory, formulated by psychologists Edward Deci and Richard Ryan. According to this influential framework, enduring academic motivation flourishes when learners experience autonomy, competence, and genuine social relatedness within their academic community. Critics warn that superficial gamification—often derided as 'pointsification'—merely bolts extrinsic rewards onto routine drills without enriching intellectual curiosity or conceptual depth. Worse still, decades of laboratory studies on the overjustification effect demonstrate that offering tangible tokens or points for activities people already find stimulating can paradoxically erode intrinsic interest once those external rewards are withdrawn."
+        },
+        {
+          "label": "D",
+          "text": "Public leaderboards have drawn particular scrutiny from classroom researchers investigating motivational psychology. While top-performing undergraduates often relish seeing their names near the summit of a weekly ranking, longitudinal surveys across multiple institutions indicate that students in the lower half of a cohort frequently experience embarrassment, social-comparison anxiety, and premature withdrawal from optional exercises. In a notable 2021 study of introductory engineering modules, introducing mandatory ranked leaderboards lifted quiz submission rates slightly among the highest-scoring quartile while depressing voluntary practice among struggling peers. Replacing global rankings with personal-best tracking or cooperative team milestones eliminated much of that demoralising fallout and encouraged steadier participation across the entire class."
+        },
+        {
+          "label": "E",
+          "text": "More recent instructional design research therefore distinguishes sharply between shallow reward layers and meaningful structural gamification. In well-crafted implementations, game mechanics mirror authentic disciplinary challenges rather than distracting from them with unrelated point totals. Medical faculties, for instance, use branching clinical simulations in which trainees unlock advanced diagnostic tools by justifying hypotheses with peer-reviewed evidence, while history seminars employ role-playing archives where students negotiate historical treaties under realistic diplomatic constraints. When progression hinges on conceptual reasoning rather than mechanical clicking, learners consistently report stronger self-efficacy, deeper analytical engagement, and superior long-term retention months after final grades are posted."
+        },
+        {
+          "label": "F",
+          "text": "Ultimately, gamification is neither a pedagogical panacea nor an inherently trivialising gimmick. Its educational value depends almost entirely on whether instructors design interactive mechanics that nurture curiosity, critical reflection, and learner agency instead of mere behavioural compliance. Universities investing heavily in gamified learning management systems would do well to audit not merely short-term click metrics or badge completion tallies, but whether students continue exploring challenging material independently after the digital rewards disappear. Only when playful structure serves genuine intellectual inquiry—rather than substituting for it—does gamification fulfil its promise in higher education."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p3-g1",
+          "rangeLabel": "Questions 27–31",
+          "instruction": "Do the following statements agree with the claims of the writer in Reading Passage 3? Choose YES if the statement agrees with the claims of the writer, NO if the statement contradicts the claims of the writer, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+          "type": "ynng",
+          "questions": [
+            {
+              "number": 27,
+              "type": "ynng",
+              "prompt": "Supporters of gamification believe that infrequent, high-stakes university exams can leave students feeling detached from their studies.",
+              "answer": "YES",
+              "explanation": "Paragraph A notes that advocates argue traditional curricula 'rely too heavily on delayed, high-stakes examinations that leave students anxious and disconnected'. (সমর্থকদের মতে, দেরিতে হওয়া বড় পরীক্ষা শিক্ষার্থীদের বিচ্ছিন্ন ও উদ্বিগ্ন করে তোলে।)"
+            },
+            {
+              "number": 28,
+              "type": "ynng",
+              "prompt": "Early meta-analyses showed that gamification produced larger attendance gains in medicine than in computer science.",
+              "answer": "NOT GIVEN",
+              "explanation": "Paragraph B mentions trials across computer science, medicine, and foreign languages, but never compares which discipline achieved larger attendance gains. (কোন বিষয়ে উপস্থিতি বেশি বেড়েছে তার তুলনা প্যাসেজে নেই।)"
+            },
+            {
+              "number": 29,
+              "type": "ynng",
+              "prompt": "Awarding external points for an already enjoyable task can weaken a student's internal motivation after the rewards stop.",
+              "answer": "YES",
+              "explanation": "Paragraph C explains the overjustification effect: offering tokens or points for stimulating activities 'can paradoxically erode intrinsic interest once those external rewards are withdrawn.' (বাহ্যিক পয়েন্ট বা পুরস্কার বন্ধ হয়ে গেলে অভ্যন্তরীণ আগ্রহ কমে যেতে পারে।)"
+            },
+            {
+              "number": 30,
+              "type": "ynng",
+              "prompt": "Mandatory ranked leaderboards improved voluntary practice across all performance levels in the 2021 engineering study.",
+              "answer": "NO",
+              "explanation": "Paragraph D states that ranked leaderboards lifted quiz submissions among the top quartile 'while depressing voluntary practice among struggling peers.' (দুর্বল শিক্ষার্থীদের ক্ষেত্রে স্বেচ্ছায় অনুশীলন বরং কমে গিয়েছিল।)"
+            },
+            {
+              "number": 31,
+              "type": "ynng",
+              "prompt": "The writer concludes that gamification should be judged primarily by how many clicks it generates on a learning platform.",
+              "answer": "NO",
+              "explanation": "Paragraph F explicitly argues that universities should 'audit not merely short-term click metrics, but whether students continue exploring challenging material after the badges disappear.' (লেখক শুধু ক্লিক মেট্রিকস দিয়ে বিচার করার বিপক্ষে মত দিয়েছেন।)"
+            }
+          ]
+        },
+        {
+          "id": "p3-g2",
+          "rangeLabel": "Questions 32–36",
+          "instruction": "Choose the correct letter, A, B, C or D.",
+          "type": "mcq",
+          "questions": [
+            {
+              "number": 32,
+              "type": "mcq",
+              "prompt": "What limitation did educational psychologists identify in early gamified university courses?",
+              "options": [
+                "A. Digital badges failed to display properly on mobile devices.",
+                "B. Student engagement dropped sharply after the initial few weeks.",
+                "C. Lecturers spent too much time grading weekly forum posts.",
+                "D. Progress bars caused higher procrastination among undergraduates."
+              ],
+              "answer": "B. Student engagement dropped sharply after the initial few weeks.",
+              "explanation": "Paragraph B describes the novelty effect: 'enthusiasm peaked sharply during the opening three or four weeks of a term before tapering off steeply once the novelty wore away'. (প্রথম তিন-চার সপ্তাহ পর শিক্ষার্থীদের আগ্রহ দ্রুত কমে যায়।)"
+            },
+            {
+              "number": 33,
+              "type": "mcq",
+              "prompt": "What do critics mean when they refer to superficial gamification as 'pointsification'?",
+              "options": [
+                "A. Assigning numerical grades instead of written feedback on essays.",
+                "B. Attaching extrinsic rewards to routine tasks without deepening intellectual interest.",
+                "C. Allowing students to exchange digital badges for extra exam time.",
+                "D. Removing collaborative group projects from online modules."
+              ],
+              "answer": "B. Attaching extrinsic rewards to routine tasks without deepening intellectual interest.",
+              "explanation": "Paragraph C defines 'pointsification' as bolting 'extrinsic rewards onto routine drills without enriching intellectual curiosity.' (বুদ্ধিবৃত্তিক কৌতূহল না বাড়িয়ে শুধু বাহ্যিক পুরস্কার জুড়ে দেওয়া।)"
+            },
+            {
+              "number": 34,
+              "type": "mcq",
+              "prompt": "According to Paragraph D, how did researchers reduce the negative emotional impact of leaderboards?",
+              "options": [
+                "A. By hiding scores until the end of the academic year.",
+                "B. By awarding bonus marks to students in the bottom half.",
+                "C. By switching to personal-best tracking or cooperative team goals.",
+                "D. By making all weekly quizzes optional for engineering majors."
+              ],
+              "answer": "C. By switching to personal-best tracking or cooperative team goals.",
+              "explanation": "Paragraph D states: 'Replacing global rankings with personal-best tracking or cooperative team milestones eliminated much of that demoralising fallout.' (গ্লোবাল র‍্যাঙ্কিং বাদ দিয়ে ব্যক্তিগত উন্নতি বা দলগত লক্ষ্য নির্ধারণ করায় নেতিবাচক প্রভাব কমেছে।)"
+            },
+            {
+              "number": 35,
+              "type": "mcq",
+              "prompt": "Why does the writer cite medical simulations and history role-playing archives in Paragraph E?",
+              "options": [
+                "A. To illustrate structural gamification rooted in authentic academic reasoning.",
+                "B. To argue that humanities subjects benefit more from games than sciences.",
+                "C. To show that digital simulations are cheaper than traditional lectures.",
+                "D. To demonstrate that peer-reviewed articles are unnecessary in gamified courses."
+              ],
+              "answer": "A. To illustrate structural gamification rooted in authentic academic reasoning.",
+              "explanation": "Paragraph E uses both examples to show well-crafted structural gamification where 'game mechanics mirror authentic disciplinary challenges' and progression hinges on conceptual reasoning. (এগুলো প্রকৃত একাডেমিক যুক্তিনির্ভর কাঠামোগত গেমিফিকেশনের উদাহরণ।)"
+            },
+            {
+              "number": 36,
+              "type": "mcq",
+              "prompt": "Which statement best summarises the writer's overall attitude toward gamification in higher education?",
+              "options": [
+                "A. It should be banned from universities because it undermines academic rigour.",
+                "B. It guarantees higher grades regardless of how a course is designed.",
+                "C. Its effectiveness depends on whether it supports genuine curiosity and learner agency.",
+                "D. It is useful solely for introductory language and computing classes."
+              ],
+              "answer": "C. Its effectiveness depends on whether it supports genuine curiosity and learner agency.",
+              "explanation": "Paragraph F concludes that gamification's value 'depends almost entirely on whether instructors design mechanics that nurture curiosity and agency instead of behavioural compliance.' (এর কার্যকারিতা নির্ভর করে এটি কৌতূহল ও শিক্ষার্থীর স্বায়ত্তশাসনকে সহায়তা করে কিনা তার ওপর।)"
+            }
+          ]
+        },
+        {
+          "id": "p3-g3",
+          "rangeLabel": "Questions 37–40",
+          "instruction": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 37,
+              "type": "fill",
+              "prompt": "Undergraduates reported that visible progress bars helped curb ___ by showing steady improvement.",
+              "answer": "procrastination",
+              "explanation": "Paragraph B: 'visible progress bars reduced procrastination by making incremental mastery tangible.' (সঠিক শব্দ: procrastination।)"
+            },
+            {
+              "number": 38,
+              "type": "fill",
+              "prompt": "Self-Determination Theory identifies autonomy, ___, and social relatedness as the pillars of lasting motivation.",
+              "answer": "competence",
+              "explanation": "Paragraph C: 'enduring academic motivation flourishes when learners experience autonomy, competence, and genuine social relatedness.' (সঠিক শব্দ: competence।)"
+            },
+            {
+              "number": 39,
+              "type": "fill",
+              "prompt": "In history seminars, students negotiate historical ___ inside role-playing archives under realistic constraints.",
+              "answer": "treaties",
+              "explanation": "Paragraph E: 'history seminars employ role-playing archives where students negotiate historical treaties under realistic constraints.' (সঠিক শব্দ: treaties।)"
+            },
+            {
+              "number": 40,
+              "type": "fill",
+              "prompt": "The writer warns that gamification fails when it promotes mere behavioural ___ instead of intellectual inquiry.",
+              "answer": "compliance",
+              "explanation": "Paragraph F: 'nurture curiosity and agency instead of behavioural compliance.' (সঠিক শব্দ: compliance।)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

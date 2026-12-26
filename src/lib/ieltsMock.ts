@@ -18,6 +18,29 @@ export type IeltsQuestion = {
   explanation: string;
 };
 
+export type IeltsMapFeature = {
+  label: string;
+  x: number;
+  y: number;
+  w: number;
+  h: number;
+  style?: "road" | "water" | "park" | "building" | "entrance";
+};
+
+export type IeltsMapPin = {
+  letter: string;
+  x: number;
+  y: number;
+};
+
+export type IeltsMapDiagramData = {
+  title: string;
+  kind?: "map" | "plan" | "diagram";
+  compass?: boolean;
+  features: IeltsMapFeature[];
+  pins: IeltsMapPin[];
+};
+
 export type IeltsQuestionGroup = {
   id: string;
   /** e.g. "Questions 1–6" */
@@ -27,6 +50,8 @@ export type IeltsQuestionGroup = {
   type: IeltsQuestionType;
   /** Optional shared option box for MATCH groups (e.g. List of Headings A–G) */
   sharedOptions?: string[];
+  /** Optional authentic Cambridge-style Visual Map / Floor Plan / Diagram */
+  mapDiagram?: IeltsMapDiagramData;
   questions: IeltsQuestion[];
 };
 
@@ -73,14 +98,17 @@ export type IeltsListeningTest = {
 
 export type IeltsMockTestMeta = {
   id: number;
-  slug: string; // "test-1" .. "test-5"
-  fileKey: string; // "test_01" .. "test_05"
+  slug: string; // "test-1" .. "test-30"
+  fileKey: string; // "test_01" .. "test_30"
   title: string;
   banglaSubtitle: string;
   isFree: boolean;
+  hasMap?: boolean;
   readingTopics: string[];
   listeningTopics: string[];
 };
+
+export const IELTS_MAP_TEST_IDS = new Set([1, 3, 6, 9, 12, 15, 18, 22, 26, 28, 30]);
 
 export const IELTS_MOCK_TESTS: IeltsMockTestMeta[] = [
   {
@@ -282,6 +310,106 @@ export const IELTS_MOCK_TESTS: IeltsMockTestMeta[] = [
     isFree: false,
     readingTopics: ["Carbon Capture Concrete", "History of Cryptography", "Future of Human Longevity"],
     listeningTopics: ["Summer Camp Enrollment", "Planetarium Show Guide", "Seagrass Carbon Sink Study", "Architecture of Domes"],
+  },
+  {
+    id: 21,
+    slug: "test-21",
+    fileKey: "test_21",
+    title: "Academic Mock Test 21",
+    banglaSubtitle: "ক্যামব্রিজ ১৬–২০ স্ট্যান্ডার্ড · একাডেমিক",
+    isFree: false,
+    readingTopics: ["Kinetic Pavements", "Nabataean Water Engineering", "Science of Humour"],
+    listeningTopics: ["Bicycle Repair Workshop", "Regional Art Gallery Tour", "Urban Wetland Filtration", "History of Glass Lenses"],
+  },
+  {
+    id: 22,
+    slug: "test-22",
+    fileKey: "test_22",
+    title: "Academic Mock Test 22",
+    banglaSubtitle: "ক্যামব্রিজ ১৬–২০ স্ট্যান্ডার্ড · একাডেমিক",
+    isFree: false,
+    readingTopics: ["Sand Batteries", "History of Paper Currency", "Olfactory Memory Science"],
+    listeningTopics: ["Community Garden Plot", "Historic Steamship Museum", "Smart Irrigation Sensors", "Evolution of Writing Systems"],
+  },
+  {
+    id: 23,
+    slug: "test-23",
+    fileKey: "test_23",
+    title: "Academic Mock Test 23",
+    banglaSubtitle: "ক্যামব্রিজ ১৬–২০ স্ট্যান্ডার্ড · একাডেমিক",
+    isFree: false,
+    readingTopics: ["Bio-Concrete Cracks", "Silk Road Caravanserais", "Psychology of Risk Taking"],
+    listeningTopics: ["Chess Club Membership", "Cliffside Bird Sanctuary", "Thermal Drone Wildlife Study", "History of Navigation Charts"],
+  },
+  {
+    id: 24,
+    slug: "test-24",
+    fileKey: "test_24",
+    title: "Academic Mock Test 24",
+    banglaSubtitle: "ক্যামব্রিজ ১৬–২০ স্ট্যান্ডার্ড · একাডেমিক",
+    isFree: false,
+    readingTopics: ["Transparent Wood", "Ancient Egyptian Obelisks", "Music & Spatial Reasoning"],
+    listeningTopics: ["Film Festival Volunteering", "Old Town Walking Trail", "Microplastics in Soil Study", "Engineering of Aqueducts"],
+  },
+  {
+    id: 25,
+    slug: "test-25",
+    fileKey: "test_25",
+    title: "Academic Mock Test 25",
+    banglaSubtitle: "ক্যামব্রিজ ১৬–২০ স্ট্যান্ডার্ড · একাডেমিক",
+    isFree: false,
+    readingTopics: ["Wave Energy Converters", "History of Mechanical Looms", "Confirmation Bias Research"],
+    listeningTopics: ["Sailing Course Inquiry", "Botanical Spice House Tour", "Vertical Wind Tunnel Paper", "Biology of Coral Symbiosis"],
+  },
+  {
+    id: 26,
+    slug: "test-26",
+    fileKey: "test_26",
+    title: "Academic Mock Test 26",
+    banglaSubtitle: "ক্যামব্রিজ ১৬–২০ স্ট্যান্ডার্ড · একাডেমিক",
+    isFree: false,
+    readingTopics: ["Perovskite Solar Cells", "Phoenician Shipwrecks", "Sleep Deprivation & Judgment"],
+    listeningTopics: ["Bookshop Reading Group", "Geological Park Visitor Guide", "Biochar Soil Carbon Study", "History of Time Zones"],
+  },
+  {
+    id: 27,
+    slug: "test-27",
+    fileKey: "test_27",
+    title: "Academic Mock Test 27",
+    banglaSubtitle: "ক্যামব্রিজ ১৬–২০ স্ট্যান্ডার্ড · একাডেমিক",
+    isFree: false,
+    readingTopics: ["Modular Timber Skyscrapers", "Medieval Guild Systems", "Psychology of Grit"],
+    listeningTopics: ["Tennis Court Booking", "Industrial Heritage Mill Tour", "Acoustic Bat Monitoring", "Science of Ice Cores"],
+  },
+  {
+    id: 28,
+    slug: "test-28",
+    fileKey: "test_28",
+    title: "Academic Mock Test 28",
+    banglaSubtitle: "ক্যামব্রিজ ১৬–২০ স্ট্যান্ডার্ড · একাডেমিক",
+    isFree: false,
+    readingTopics: ["Direct Air Carbon Capture", "Ancient Greek Theatre Acoustics", "Gamification in Education"],
+    listeningTopics: ["Theatre Ticket Subscription", "Island Nature Reserve Guide", "Smart Grid Demand Study", "History of Clocks & Pendulums"],
+  },
+  {
+    id: 29,
+    slug: "test-29",
+    fileKey: "test_29",
+    title: "Academic Mock Test 29",
+    banglaSubtitle: "ক্যামব্রিজ ১৬–২০ স্ট্যান্ডার্ড · একাডেমিক",
+    isFree: false,
+    readingTopics: ["Precision Fermentation Food", "Inca Quipu Knot Records", "Empathy in Healthcare AI"],
+    listeningTopics: ["Pottery Studio Membership", "Historic Canal Boat Tour", "Urban Tree Canopy Cooling", "Evolution of Architectural Arches"],
+  },
+  {
+    id: 30,
+    slug: "test-30",
+    fileKey: "test_30",
+    title: "Academic Mock Test 30",
+    banglaSubtitle: "ক্যামব্রিজ ১৬–২০ স্ট্যান্ডার্ড · একাডেমিক",
+    isFree: false,
+    readingTopics: ["Solid-State Batteries", "History of Botanical Illustration", "Collective Intelligence"],
+    listeningTopics: ["Evening Astronomy Course", "National Science Archive Tour", "Mangrove Coastal Defense", "Physics of Musical Strings"],
   },
 ];
 

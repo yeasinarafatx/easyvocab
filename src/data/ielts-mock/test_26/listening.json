@@ -1,0 +1,744 @@
+{
+  "testId": "test-26",
+  "title": "Academic Mock Test 26",
+  "durationMinutes": 32,
+  "parts": [
+    {
+      "part": 1,
+      "title": "Independent Bookshop Monthly Reading Group",
+      "context": "You will hear a woman phoning an independent bookshop manager to sign up for a monthly evening reading group.",
+      "audioFile": "audio/ielts/test_26/part_1.mp3",
+      "transcript": [
+        {
+          "speaker": "Manager",
+          "voice": "gb-male",
+          "text": "Good afternoon, Lantern Independent Bookshop, Oliver speaking. How can I help you?"
+        },
+        {
+          "speaker": "Clara",
+          "voice": "gb-female",
+          "text": "Hello Oliver. I saw a poster in your window about the monthly reading group and I'd love to join."
+        },
+        {
+          "speaker": "Manager",
+          "voice": "gb-male",
+          "text": "Wonderful! We still have three spaces left. Could I take your full name and email address first?"
+        },
+        {
+          "speaker": "Clara",
+          "voice": "gb-female",
+          "text": "Of course. It's Clara Whitaker — spelled W-H-I-T-A-K-E-R. My email is clara.w@elmmail.co.uk."
+        },
+        {
+          "speaker": "Manager",
+          "voice": "gb-male",
+          "text": "Lovely. We run a daytime history circle on Tuesdays, and our main fiction reading group meets on the third Thursday of each month at 7:15 p.m."
+        },
+        {
+          "speaker": "Clara",
+          "voice": "gb-female",
+          "text": "Definitely the fiction group on Thursdays, since I'm at work during the day. What's the membership fee?"
+        },
+        {
+          "speaker": "Manager",
+          "voice": "gb-male",
+          "text": "It's 18 pounds per quarter, or 65 pounds for a full year. That covers herbal tea, homemade cake, and a 15 percent discount on each monthly book."
+        },
+        {
+          "speaker": "Clara",
+          "voice": "gb-female",
+          "text": "I'll start with the quarterly plan for 18 pounds, please. Which title are you discussing at the next meeting?"
+        },
+        {
+          "speaker": "Manager",
+          "voice": "gb-male",
+          "text": "Next month we're reading The Glass Orchard by Helen Vance. We've reserved paperback copies at the front counter, and the author is joining us by video call."
+        },
+        {
+          "speaker": "Clara",
+          "voice": "gb-female",
+          "text": "That sounds brilliant! Where inside the shop do you hold the sessions, and should I bring anything?"
+        },
+        {
+          "speaker": "Manager",
+          "voice": "gb-male",
+          "text": "We meet upstairs in the attic lounge — just bring a notebook for your thoughts. Use the side door on Millgate Alley after 7 p.m."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p1-g1",
+          "rangeLabel": "Questions 1–10",
+          "instruction": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 1,
+              "type": "fill",
+              "prompt": "Applicant's surname: Clara ___",
+              "answer": "Whitaker",
+              "acceptedAnswers": ["Whitaker", "whitaker"],
+              "explanation": "Clara spells her surname: W-H-I-T-A-K-E-R. (ক্লারা তার পদবি বানান করেন: Whitaker।)"
+            },
+            {
+              "number": 2,
+              "type": "fill",
+              "prompt": "Chosen reading circle: evening ___ group",
+              "answer": "fiction",
+              "acceptedAnswers": ["fiction"],
+              "explanation": "Clara chooses 'the fiction group on Thursdays' rather than the daytime history circle. (তিনি বৃহস্পতিবারের ফিকশন গ্রুপটি বেছে নেন।)"
+            },
+            {
+              "number": 3,
+              "type": "fill",
+              "prompt": "Meeting schedule: third ___ of each month",
+              "answer": "Thursday",
+              "acceptedAnswers": ["Thursday", "thursday"],
+              "explanation": "Oliver says the fiction reading group 'meets on the third Thursday of each month'. (প্রতি মাসের তৃতীয় বৃহস্পতিবার মিটিং হয়।)"
+            },
+            {
+              "number": 4,
+              "type": "fill",
+              "prompt": "Session start time: ___ p.m.",
+              "answer": "7:15",
+              "acceptedAnswers": ["7:15", "7.15"],
+              "explanation": "Oliver states the meeting starts 'at 7:15 p.m.' (সেশন সন্ধ্যা ৭:১৫ মিনিটে শুরু হয়।)"
+            },
+            {
+              "number": 5,
+              "type": "fill",
+              "prompt": "Selected quarterly membership fee: £___",
+              "answer": "18",
+              "acceptedAnswers": ["18", "£18", "eighteen"],
+              "explanation": "Clara selects the quarterly plan for '18 pounds' instead of the £65 annual plan. (তিনি ১৮ পাউন্ডের ত্রৈমাসিক প্ল্যান নেন।)"
+            },
+            {
+              "number": 6,
+              "type": "fill",
+              "prompt": "Discount on monthly selected books: ___ percent",
+              "answer": "15",
+              "acceptedAnswers": ["15", "15%", "fifteen"],
+              "explanation": "Oliver mentions 'a 15 percent discount on each monthly book'. (মাসিক বইয়ের ওপর ১৫ শতাংশ ছাড় রয়েছে।)"
+            },
+            {
+              "number": 7,
+              "type": "fill",
+              "prompt": "Next month's book title: The Glass ___",
+              "answer": "Orchard",
+              "acceptedAnswers": ["Orchard", "orchard"],
+              "explanation": "Oliver says: 'Next month we're reading The Glass Orchard by Helen Vance.' (পরবর্তী মাসের বই হলো The Glass Orchard।)"
+            },
+            {
+              "number": 8,
+              "type": "fill",
+              "prompt": "Meeting room location: upstairs in the ___ lounge",
+              "answer": "attic",
+              "acceptedAnswers": ["attic"],
+              "explanation": "Oliver explains: 'We meet upstairs in the attic lounge'. (তারা উপরের অ্যাটিক লাউঞ্জে মিলিত হন।)"
+            },
+            {
+              "number": 9,
+              "type": "fill",
+              "prompt": "Item recommended to bring: a ___",
+              "answer": "notebook",
+              "acceptedAnswers": ["notebook"],
+              "explanation": "Oliver advises: 'just bring a notebook for your thoughts.' (মতামত লেখার জন্য একটি নোটবুক আনতে বলা হয়েছে।)"
+            },
+            {
+              "number": 10,
+              "type": "fill",
+              "prompt": "Evening entrance after 7 p.m.: side door on ___ Alley",
+              "answer": "Millgate",
+              "acceptedAnswers": ["Millgate", "millgate"],
+              "explanation": "Oliver instructs her to 'Use the side door on Millgate Alley after 7 p.m.' (সন্ধ্যা ৭টার পর মিলগেট অ্যালির পাশের দরজা ব্যবহার করতে হবে।)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "title": "Redrock Geological Park Visitor Map Briefing",
+      "context": "You will hear an Australian park ranger welcoming visitors to Redrock Geological Park and explaining the park map.",
+      "audioFile": "audio/ielts/test_26/part_2.mp3",
+      "transcript": [
+        {
+          "speaker": "Ranger",
+          "voice": "au-female",
+          "text": "Welcome to Redrock Geological Park. Carved over twelve million years, our gorge became a protected reserve in 1978 after local geologists halted quarry blasting."
+        },
+        {
+          "speaker": "Ranger",
+          "voice": "au-female",
+          "text": "Note that the upper cliff ladder is closed today—not due to rockfalls like last winter, but because peregrine falcons are nesting along the ledge."
+        },
+        {
+          "speaker": "Ranger",
+          "voice": "au-female",
+          "text": "You're welcome to photograph the strata, though please keep drones packed away since their noise disturbs wildlife."
+        },
+        {
+          "speaker": "Ranger",
+          "voice": "au-female",
+          "text": "Free chilled refill taps stand outside the Visitor Centre; we no longer sell plastic bottles anywhere in the park."
+        },
+        {
+          "speaker": "Ranger",
+          "voice": "au-female",
+          "text": "To join our free midday geology walk, write your name on the clipboard beside the information desk rather than booking online."
+        },
+        {
+          "speaker": "Ranger",
+          "voice": "au-female",
+          "text": "Now look at your Redrock Geological Park map. From the Main Entrance, walk north to the Visitor Centre—our Fossil Gallery sits immediately to its west, beside the path from the Car Park."
+        },
+        {
+          "speaker": "Ranger",
+          "voice": "au-female",
+          "text": "Cross the Canyon Trail heading north to find the Rock Core Laboratory, standing just east of the Sandstone Reserve."
+        },
+        {
+          "speaker": "Ranger",
+          "voice": "au-female",
+          "text": "Our shaded Picnic Shelter sits south of the Canyon Trail, tucked between the Visitor Centre and the western bank of Redrock River."
+        },
+        {
+          "speaker": "Ranger",
+          "voice": "au-female",
+          "text": "Follow the Canyon Trail east and cross Redrock River—the Canyon Lookout Platform is directly opposite the trail's eastern end on the far bank."
+        },
+        {
+          "speaker": "Ranger",
+          "voice": "au-female",
+          "text": "Finally, our Guided Shuttle Stop waits at the western end of Canyon Trail, halfway between the Car Park and Sandstone Reserve."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p2-g1",
+          "rangeLabel": "Questions 11–15",
+          "instruction": "Choose the correct letter, A, B or C.",
+          "type": "mcq",
+          "questions": [
+            {
+              "number": 11,
+              "type": "mcq",
+              "prompt": "Why was Redrock Geological Park given protected reserve status in 1978?",
+              "options": [
+                "A. Local geologists campaigned to stop quarry blasting.",
+                "B. Rare desert plants were discovered inside the gorge.",
+                "C. A major flood exposed prehistoric footprints."
+              ],
+              "answer": "A",
+              "acceptedAnswers": ["A"],
+              "explanation": "The ranger says it became a protected reserve in 1978 'after local geologists halted quarry blasting'. (স্থানীয় ভূতত্ত্ববিদরা পাথর কোয়ারির বিস্ফোরণ বন্ধ করার পর এটি সংরক্ষিত এলাকা হয়।)"
+            },
+            {
+              "number": 12,
+              "type": "mcq",
+              "prompt": "Why is the upper cliff ladder closed to visitors today?",
+              "options": [
+                "A. Recent rockfalls damaged the metal steps.",
+                "B. Peregrine falcons are nesting near the ledge.",
+                "C. Rangers are repainting the safety railings."
+              ],
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "The ranger rules out rockfalls and explains 'peregrine falcons are nesting along the ledge'. (পেরেগ্রিন ফ্যালকন পাখি বাসা বেঁধেছে বলে মইটি বন্ধ রাখা হয়েছে।)"
+            },
+            {
+              "number": 13,
+              "type": "mcq",
+              "prompt": "What rule applies to photography equipment inside the park?",
+              "options": [
+                "A. Tripods are restricted to paved paths only.",
+                "B. Visitors must pay a fee for commercial lenses.",
+                "C. Drones are not allowed because they disturb wildlife."
+              ],
+              "answer": "C",
+              "acceptedAnswers": ["C"],
+              "explanation": "The ranger asks visitors to 'keep drones packed away since their noise disturbs wildlife'. (ড্রোনের শব্দ বন্যপ্রাণীকে বিরক্ত করে বলে এটি নিষিদ্ধ।)"
+            },
+            {
+              "number": 14,
+              "type": "mcq",
+              "prompt": "How can visitors obtain drinking water inside the park?",
+              "options": [
+                "A. By using free chilled refill taps outside the Visitor Centre",
+                "B. By purchasing bottled water at the park kiosk",
+                "C. By collecting filtered water from Redrock River"
+              ],
+              "answer": "A",
+              "acceptedAnswers": ["A"],
+              "explanation": "The ranger notes 'free chilled refill taps are fitted outside the Visitor Centre' and plastic bottles are no longer sold. (ভিজিটর সেন্টারের বাইরে বিনামূল্যে ঠান্ডা পানির রিফিল ট্যাপ আছে।)"
+            },
+            {
+              "number": 15,
+              "type": "mcq",
+              "prompt": "How should visitors sign up for the midday geology walk?",
+              "options": [
+                "A. By registering on the park website",
+                "B. By writing their name on the clipboard at the information desk",
+                "C. By meeting the ranger directly at the Car Park"
+              ],
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "The ranger instructs visitors to 'put your name down on the clipboard beside the information desk rather than booking online'. (তথ্য ডেস্কের পাশের ক্লিপবোর্ডে নাম লিখতে হবে।)"
+            }
+          ]
+        },
+        {
+          "id": "p2-g2",
+          "rangeLabel": "Questions 16–20",
+          "instruction": "Label the map below. Write the correct letter, A–G, next to Questions 16–20.",
+          "type": "match",
+          "sharedOptions": ["A", "B", "C", "D", "E", "F", "G"],
+          "mapDiagram": {
+            "title": "Redrock Geological Park Map",
+            "kind": "map",
+            "compass": true,
+            "features": [
+              {
+                "label": "Sandstone Reserve",
+                "x": 24,
+                "y": 24,
+                "w": 170,
+                "h": 86,
+                "style": "park"
+              },
+              {
+                "label": "Canyon Trail",
+                "x": 150,
+                "y": 148,
+                "w": 310,
+                "h": 26,
+                "style": "road"
+              },
+              {
+                "label": "Visitor Centre",
+                "x": 235,
+                "y": 218,
+                "w": 130,
+                "h": 42,
+                "style": "building"
+              },
+              {
+                "label": "Main Entrance",
+                "x": 235,
+                "y": 298,
+                "w": 130,
+                "h": 30,
+                "style": "entrance"
+              },
+              {
+                "label": "Car Park",
+                "x": 24,
+                "y": 272,
+                "w": 118,
+                "h": 54,
+                "style": "road"
+              },
+              {
+                "label": "Redrock River",
+                "x": 474,
+                "y": 96,
+                "w": 46,
+                "h": 226,
+                "style": "water"
+              }
+            ],
+            "pins": [
+              { "letter": "A", "x": 80, "y": 158 },
+              { "letter": "B", "x": 190, "y": 240 },
+              { "letter": "C", "x": 260, "y": 82 },
+              { "letter": "D", "x": 395, "y": 82 },
+              { "letter": "E", "x": 418, "y": 224 },
+              { "letter": "F", "x": 556, "y": 162 },
+              { "letter": "G", "x": 556, "y": 278 }
+            ]
+          },
+          "questions": [
+            {
+              "number": 16,
+              "type": "match",
+              "prompt": "Fossil Gallery",
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "The Fossil Gallery sits 'immediately to its [the Visitor Centre's] west, right beside the path from the Car Park', which is pin B. (ভিজিটর সেন্টারের ঠিক পশ্চিমে পিন B-তে ফসিল গ্যালারি অবস্থিত।)"
+            },
+            {
+              "number": 17,
+              "type": "match",
+              "prompt": "Rock Core Laboratory",
+              "answer": "C",
+              "acceptedAnswers": ["C"],
+              "explanation": "North of Canyon Trail and 'just east of the Sandstone Reserve' corresponds to pin C. (ক্যানিয়ন ট্রেইলের উত্তরে ও স্যান্ডস্টোন রিজার্ভের ঠিক পূর্বে পিন C।)"
+            },
+            {
+              "number": 18,
+              "type": "match",
+              "prompt": "Picnic Shelter",
+              "answer": "E",
+              "acceptedAnswers": ["E"],
+              "explanation": "On the south side of Canyon Trail, 'between the Visitor Centre and the western bank of Redrock River', which is pin E. (ভিজিটর সেন্টার ও রেডরক নদীর পশ্চিম তীরের মাঝে পিন E।)"
+            },
+            {
+              "number": 19,
+              "type": "match",
+              "prompt": "Canyon Lookout Platform",
+              "answer": "F",
+              "acceptedAnswers": ["F"],
+              "explanation": "Across Redrock River on the far eastern bank, 'directly opposite the trail's eastern end', which is pin F. (নদীর পূর্ব তীরে ক্যানিয়ন ট্রেইলের পূর্ব প্রান্তের ঠিক বিপরীতে পিন F।)"
+            },
+            {
+              "number": 20,
+              "type": "match",
+              "prompt": "Guided Shuttle Stop",
+              "answer": "A",
+              "acceptedAnswers": ["A"],
+              "explanation": "Located 'at the western end of the Canyon Trail, halfway between the Car Park and the Sandstone Reserve', which is pin A. (কার পার্ক ও স্যান্ডস্টোন রিজার্ভের মাঝামাঝি পিন A।)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "title": "Biochar Soil Carbon Sequestration Study",
+      "context": "You will hear two agricultural science students, Maya and Toby, discussing their biochar soil carbon research project with their tutor, Dr Patel.",
+      "audioFile": "audio/ielts/test_26/part_3.mp3",
+      "transcript": [
+        {
+          "speaker": "Tutor",
+          "voice": "gb-male",
+          "text": "Come in, Maya and Toby. How is your field trial on biochar carbon sequestration progressing?"
+        },
+        {
+          "speaker": "Maya",
+          "voice": "gb-female",
+          "text": "Pretty well, Dr Patel. We finished harvesting the barley plots last Friday, and the porous charcoal made from orchard prunings boosted soil moisture retention by nearly twelve percent."
+        },
+        {
+          "speaker": "Toby",
+          "voice": "au-male",
+          "text": "What surprised me most wasn't the water retention, though—it was how quickly beneficial soil microbes colonised the biochar pores once we blended it with compost beforehand."
+        },
+        {
+          "speaker": "Tutor",
+          "voice": "gb-male",
+          "text": "Good observation. Remember that raw, uncharged biochar can temporarily lock up nitrogen and stunt young seedlings. Did you encounter any issues with your control plots?"
+        },
+        {
+          "speaker": "Maya",
+          "voice": "gb-female",
+          "text": "Yes—heavy spring winds blew fine biochar dust across one boundary strip, so we had to exclude two outer rows from our statistical average."
+        },
+        {
+          "speaker": "Toby",
+          "voice": "au-male",
+          "text": "We also realised that farmers care less about hundred-year carbon stability than about whether biochar lowers their annual fertiliser bill enough to pay back the pyrolysis cost."
+        },
+        {
+          "speaker": "Tutor",
+          "voice": "gb-male",
+          "text": "That's a sharp commercial insight. Let's review the five sections of your final report so you divide the editing cleanly."
+        },
+        {
+          "speaker": "Maya",
+          "voice": "gb-female",
+          "text": "For the Literature Review, let's cut the 1990s Amazonian studies since it's over the word limit. In Methodology, we'll add a diagram of the kiln temperature curve."
+        },
+        {
+          "speaker": "Toby",
+          "voice": "au-male",
+          "text": "For Soil Chemistry Data, we must re-check week-six pH calibration figures—one probe drifted. In Economic Analysis, let's compare expenses with local lime application costs."
+        },
+        {
+          "speaker": "Tutor",
+          "voice": "gb-male",
+          "text": "Good. For the Conclusion, focus your policy recommendations on regional agricultural cooperatives rather than national ministries."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p3-g1",
+          "rangeLabel": "Questions 21–25",
+          "instruction": "Choose the correct letter, A, B or C.",
+          "type": "mcq",
+          "questions": [
+            {
+              "number": 21,
+              "type": "mcq",
+              "prompt": "What raw material was used to produce the biochar in Maya and Toby's trial?",
+              "options": [
+                "A. Harvested barley straw",
+                "B. Orchard prunings",
+                "C. Sawdust from timber mills"
+              ],
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "Maya mentions 'the porous charcoal made from orchard prunings'. (ফলের বাগানের ছাঁটা ডালপালা থেকে বায়োচার তৈরি করা হয়েছিল।)"
+            },
+            {
+              "number": 22,
+              "type": "mcq",
+              "prompt": "What surprised Toby most about the trial results?",
+              "options": [
+                "A. The rapid colonisation of biochar pores by soil microbes",
+                "B. The twelve percent rise in soil moisture retention",
+                "C. The higher weight of the harvested barley grain"
+              ],
+              "answer": "A",
+              "acceptedAnswers": ["A"],
+              "explanation": "Toby says what surprised him most was 'how quickly beneficial soil microbes colonised the biochar pores'. (উপকারী অণুজীবগুলো কত দ্রুত বায়োচারের ছিদ্রে ছড়িয়ে পড়েছে তা টবিকে সবচেয়ে বেশি অবাক করেছে।)"
+            },
+            {
+              "number": 23,
+              "type": "mcq",
+              "prompt": "Why does Dr Patel warn against applying raw, uncharged biochar directly to soil?",
+              "options": [
+                "A. It makes the soil too acidic for barley roots.",
+                "B. It washes away during heavy autumn rainfall.",
+                "C. It can temporarily lock up nitrogen needed by young plants."
+              ],
+              "answer": "C",
+              "acceptedAnswers": ["C"],
+              "explanation": "Dr Patel explains that 'raw, uncharged biochar can temporarily lock up nitrogen and stunt young seedlings'. (কাঁচা বায়োচার সাময়িকভাবে নাইট্রোজেন আটকে দিয়ে চারার বৃদ্ধি ব্যাহত করতে পারে।)"
+            },
+            {
+              "number": 24,
+              "type": "mcq",
+              "prompt": "Why did the students exclude two outer rows from their statistical analysis?",
+              "options": [
+                "A. Spring winds carried biochar dust into the control boundary.",
+                "B. Rabbits damaged the seedlings along the fence line.",
+                "C. The irrigation pipes leaked near the edge of the field."
+              ],
+              "answer": "A",
+              "acceptedAnswers": ["A"],
+              "explanation": "Maya explains that 'heavy spring winds blew fine biochar dust across one boundary strip'. (বসন্তের ঝোড়ো বাতাসে বায়োচারের ধুলা কন্ট্রোল প্লটের সীমানায় চলে গিয়েছিল।)"
+            },
+            {
+              "number": 25,
+              "type": "mcq",
+              "prompt": "According to Toby, what is farmers' primary concern when considering biochar?",
+              "options": [
+                "A. Whether carbon remains locked underground for a century",
+                "B. Whether fertiliser savings offset the cost of producing biochar",
+                "C. Whether consumers will pay extra for carbon-neutral barley"
+              ],
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "Toby notes farmers care about 'whether biochar lowers their annual fertiliser bill enough to pay back the pyrolysis cost'. (সারের খরচ কমিয়ে উৎপাদন ব্যয় তুলে আনা যাবে কিনা সেটাই কৃষকদের মূল ভাবনা।)"
+            }
+          ]
+        },
+        {
+          "id": "p3-g2",
+          "rangeLabel": "Questions 26–30",
+          "instruction": "What revision do the students and tutor decide to make to each section of the report? Choose FIVE answers from the box and write the correct letter, A–G, next to Questions 26–30.",
+          "type": "match",
+          "sharedOptions": [
+            "A. Add a graph of kiln temperatures",
+            "B. Compare expenses with local lime treatments",
+            "C. Translate data tables into metric units",
+            "D. Remove older 1990s background studies",
+            "E. Direct recommendations toward regional cooperatives",
+            "F. Verify week-six pH calibration readings",
+            "G. Interview additional orchard growers"
+          ],
+          "questions": [
+            {
+              "number": 26,
+              "type": "match",
+              "prompt": "Literature Review",
+              "answer": "D",
+              "acceptedAnswers": ["D"],
+              "explanation": "Maya says they need to 'cut the older 1990s Amazonian dark-earth studies' because it exceeds the word limit. (১৯৯০-এর দশকের পুরনো গবেষণাগুলো বাদ দিতে হবে।)"
+            },
+            {
+              "number": 27,
+              "type": "match",
+              "prompt": "Methodology",
+              "answer": "A",
+              "acceptedAnswers": ["A"],
+              "explanation": "Maya suggests adding 'a clear diagram of the kiln temperature curve'. (কিল্নের তাপমাত্রার কার্ভের একটি ডায়াগ্রাম যোগ করতে হবে।)"
+            },
+            {
+              "number": 28,
+              "type": "match",
+              "prompt": "Soil Chemistry Data",
+              "answer": "F",
+              "acceptedAnswers": ["F"],
+              "explanation": "Toby says they must 're-check the pH calibration figures from week six' after a probe drifted. (ষষ্ঠ সপ্তাহের pH ক্যালিব্রেশন তথ্য পুনরায় যাচাই করতে হবে।)"
+            },
+            {
+              "number": 29,
+              "type": "match",
+              "prompt": "Economic Analysis",
+              "answer": "B",
+              "acceptedAnswers": ["B"],
+              "explanation": "Toby proposes adding 'a comparison with local lime application costs'. (স্থানীয় চুন প্রয়োগের খরচের সাথে তুলনা যোগ করা হবে।)"
+            },
+            {
+              "number": 30,
+              "type": "match",
+              "prompt": "Conclusion",
+              "answer": "E",
+              "acceptedAnswers": ["E"],
+              "explanation": "Dr Patel advises tightening policy recommendations so they 'speak directly to regional agricultural cooperatives'. (সুপারিশগুলো আঞ্চলিক কৃষি সমবায়গুলোর উদ্দেশ্যে লিখতে হবে।)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 4,
+      "title": "Lecture: Railways and the Global Standardisation of Time Zones",
+      "context": "You will hear a British history professor giving a lecture on how nineteenth-century railways drove the creation of global standard time zones.",
+      "audioFile": "audio/ielts/test_26/part_4.mp3",
+      "transcript": [
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "Today we examine how nineteenth-century railways transformed timekeeping. Previously, towns set their church bells by solar noon, leaving Bristol ten minutes behind London."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "While slow stagecoaches ignored those gaps, fast express trains turned mismatched town clocks into timetable chaos and fatal head-on collisions."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "In 1840, Britain's Great Western Railway pioneered 'railway time' synced to Greenwich, instructing stationmasters to carry portable chronometers along the line."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "Adoption accelerated once electric telegraph wires ran beside tracks, flashing time signals instantaneously from London to distant junctions."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "North America faced an even bigger puzzle: by 1880, over three hundred local times forced travellers to adjust pocket watches at every depot."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "Canadian engineer Sandford Fleming proposed twenty-four global hourly bands, each spanning fifteen degrees of longitude."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "Without waiting for federal legislation, American and Canadian rail companies switched their networks to four continental zones on 18 November 1883."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "A year later, the Washington Prime Meridian Conference chose Greenwich as zero degrees because over seventy percent of ships used British nautical charts."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "Still, local resistance persisted: mayors in Detroit and Paris defended solar tradition as a symbol of civic autonomy, delaying national laws."
+        },
+        {
+          "speaker": "Professor",
+          "voice": "gb-male",
+          "text": "Today, aviation and satellite navigation depend on Coordinated Universal Time, yet every boarding pass still echoes Victorian railway timetables."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p4-g1",
+          "rangeLabel": "Questions 31–40",
+          "instruction": "Complete the lecture notes below. Write ONE WORD ONLY for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 31,
+              "type": "fill",
+              "prompt": "Prior to railways, towns set their church ___ according to local solar noon.",
+              "answer": "bells",
+              "acceptedAnswers": ["bells"],
+              "explanation": "The professor states: 'every town set its church bells by solar noon'. (সঠিক শব্দ: bells।)"
+            },
+            {
+              "number": 32,
+              "type": "fill",
+              "prompt": "Conflicting town clocks made fast express trains vulnerable to timetable confusion and deadly ___.",
+              "answer": "collisions",
+              "acceptedAnswers": ["collisions"],
+              "explanation": "The professor warns mismatched clocks were 'a recipe for timetable chaos and fatal head-on collisions'. (সঠিক শব্দ: collisions।)"
+            },
+            {
+              "number": 33,
+              "type": "fill",
+              "prompt": "In 1840, Great Western Railway stationmasters carried portable ___ set to Greenwich time.",
+              "answer": "chronometers",
+              "acceptedAnswers": ["chronometers"],
+              "explanation": "The professor says stationmasters were instructed 'to carry portable chronometers along the line'. (সঠিক শব্দ: chronometers।)"
+            },
+            {
+              "number": 34,
+              "type": "fill",
+              "prompt": "Time signals spread quickly once electric ___ lines were installed alongside railway tracks.",
+              "answer": "telegraph",
+              "acceptedAnswers": ["telegraph"],
+              "explanation": "The professor explains: 'once electric telegraph wires were strung beside railway tracks'. (সঠিক শব্দ: telegraph।)"
+            },
+            {
+              "number": 35,
+              "type": "fill",
+              "prompt": "By 1880 in North America, passengers had to reset their pocket ___ at every station.",
+              "answer": "watches",
+              "acceptedAnswers": ["watches"],
+              "explanation": "The professor notes it was 'forcing travellers to adjust pocket watches at every depot'. (সঠিক শব্দ: watches।)"
+            },
+            {
+              "number": 36,
+              "type": "fill",
+              "prompt": "Sandford Fleming proposed twenty-four global time zones, each covering fifteen degrees of ___.",
+              "answer": "longitude",
+              "acceptedAnswers": ["longitude"],
+              "explanation": "The professor states: 'each spanning fifteen degrees of longitude'. (সঠিক শব্দ: longitude।)"
+            },
+            {
+              "number": 37,
+              "type": "fill",
+              "prompt": "North American rail firms adopted four continental zones in 1883 without waiting for federal ___.",
+              "answer": "legislation",
+              "acceptedAnswers": ["legislation"],
+              "explanation": "The professor notes: 'American and Canadian rail companies did not wait for federal legislation'. (সঠিক শব্দ: legislation।)"
+            },
+            {
+              "number": 38,
+              "type": "fill",
+              "prompt": "Greenwich became the prime meridian partly because most ships already relied on British nautical ___.",
+              "answer": "charts",
+              "acceptedAnswers": ["charts"],
+              "explanation": "The professor explains: 'over seventy percent of world shipping already used British nautical charts'. (সঠিক শব্দ: charts।)"
+            },
+            {
+              "number": 39,
+              "type": "fill",
+              "prompt": "Mayors in Detroit and Paris resisted standard time in order to preserve civic ___.",
+              "answer": "autonomy",
+              "acceptedAnswers": ["autonomy"],
+              "explanation": "The professor says mayors 'defended solar tradition as a symbol of civic autonomy'. (সঠিক শব্দ: autonomy।)"
+            },
+            {
+              "number": 40,
+              "type": "fill",
+              "prompt": "Today, aviation and ___ navigation depend on Coordinated Universal Time.",
+              "answer": "satellite",
+              "acceptedAnswers": ["satellite"],
+              "explanation": "The professor states: 'modern telecommunications, aviation, and satellite navigation rely on Coordinated Universal Time'. (সঠিক শব্দ: satellite।)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

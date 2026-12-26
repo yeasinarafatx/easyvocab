@@ -1,0 +1,513 @@
+{
+  "testId": "test-23",
+  "title": "Academic Mock Test 23",
+  "durationMinutes": 60,
+  "passages": [
+    {
+      "part": 1,
+      "title": "Bacteria-Infused Bio-Concrete That Seals Its Own Cracks",
+      "subtitle": "You should spend about 20 minutes on Questions 1–13, which are based on Reading Passage 1 below.",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Concrete is prized by civil engineers for its remarkable compressive strength, yet it suffers from a notorious structural weakness: under tension, thermal expansion, or ground settlement, it inevitably develops microscopic fractures. On their own, hairline cracks rarely threaten a bridge or tunnel immediately. The real danger begins when rainwater and road salt seep through these fissures and reach the embedded steel reinforcement bars. Once moisture triggers corrosion, the rusting steel swells, forcing the surrounding concrete to spall and fracture further. Across Europe and North America, governments spend billions of dollars annually inspecting, patching, and prematurely replacing concrete infrastructure damaged by water ingress."
+        },
+        {
+          "label": "B",
+          "text": "To break this costly cycle of decay, microbiologist Henk Jonkers at Delft University of Technology pioneered a living building material known as self-healing bio-concrete. Rather than relying on human crews to inject synthetic sealants after damage appears, Jonkers embedded dormant bacterial spores directly into the wet concrete mix. Selecting a suitable microbe was far from straightforward: freshly poured concrete is intensely alkaline, fiercely dry once cured, and almost devoid of organic food. After screening dozens of candidates, his team identified alkaliphilic strains from the genus Bacillus, hardy soil bacteria capable of surviving in a dormant state inside solid stone for up to two centuries."
+        },
+        {
+          "label": "C",
+          "text": "Dormant spores alone cannot mend a fracture without a nutrient source, so the researchers paired the bacteria with biodegradable capsules filled with calcium lactate. During routine mixing, these tiny clay pellets disperse evenly throughout the concrete matrix while shielding their contents from the crushing forces of mechanical mixers. As long as the structure remains intact, both the spores and their food supply stay completely inactive. When a crack eventually forms and splits open the embedded pellets, incoming rainwater dissolves the calcium lactate and awakens the sleeping microbes."
+        },
+        {
+          "label": "D",
+          "text": "Once revived, the bacteria metabolise the lactate and precipitate solid calcite—the primary mineral component of natural limestone—directly along the walls of the fissure. Laboratory trials at Delft demonstrated that bio-concrete can completely seal cracks up to 0.8 millimetres wide within three weeks, restoring the slab's watertight barrier and halting steel corrosion. Crucially, the bacteria consume oxygen during this chemical process, which provides a secondary benefit: lower oxygen levels around the steel reinforcement bars further suppress rust formation even before the crack is fully closed."
+        },
+        {
+          "label": "E",
+          "text": "Field trials have moved the technology well beyond university laboratories. In the Netherlands, a lifeguard station constructed near a recreational lake used bio-concrete panels exposed to harsh coastal humidity, while irrigation canals in Ecuador were lined with bacterial mortar to prevent water leakage in earthquake-prone terrain. Engineers have also formulated a liquid repair spray containing the same bacterial spores and nutrients, allowing maintenance teams to treat existing car parks and viaducts without demolishing them. Nevertheless, bio-concrete currently costs roughly twice as much per cubic metre as standard Portland cement concrete, largely because producing and encapsulating pure bacterial cultures at industrial scale remains expensive."
+        },
+        {
+          "label": "F",
+          "text": "Despite this upfront price premium, lifecycle assessments suggest that self-healing concrete can deliver substantial long-term savings in hard-to-reach structures such as underwater tunnels, nuclear containment walls, and offshore wind foundations, where routine repair work is hazardous or prohibitively costly. Researchers are now experimenting with cheaper nutrient carriers derived from agricultural waste and recycled expanded glass to bring manufacturing expenses closer to conventional mixes. If commercial production scales successfully, living concrete could extend the service life of critical civil infrastructure by decades while reducing the carbon footprint associated with constant reconstruction."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p1-g1",
+          "rangeLabel": "Questions 1–6",
+          "instruction": "Do the following statements agree with the information given in Reading Passage 1? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+          "type": "tfng",
+          "questions": [
+            {
+              "number": 1,
+              "type": "tfng",
+              "prompt": "Hairline cracks in concrete usually cause bridges and tunnels to collapse as soon as they appear.",
+              "answer": "FALSE",
+              "explanation": "Paragraph A states that 'On their own, hairline cracks rarely threaten a bridge or tunnel immediately'; the real danger is water and salt reaching the steel bars. (প্যারাগ্রাফ A অনুযায়ী, সূক্ষ্ম ফাটলগুলো সাথে সাথেই সেতু বা টানেলের জন্য বড় হুমকি তৈরি করে না।)"
+            },
+            {
+              "number": 2,
+              "type": "tfng",
+              "prompt": "The Bacillus bacteria chosen by Jonkers's team can survive inside hardened concrete for up to 200 years.",
+              "answer": "TRUE",
+              "explanation": "Paragraph B notes that these alkaliphilic Bacillus strains are 'capable of surviving in a dormant state inside solid stone for up to two centuries.' (দুই শতাব্দী অর্থাৎ ২০০ বছর পর্যন্ত এগুলো সুপ্ত অবস্থায় টিকে থাকতে পারে।)"
+            },
+            {
+              "number": 3,
+              "type": "tfng",
+              "prompt": "The bacterial spores begin producing limestone immediately after the concrete is poured.",
+              "answer": "FALSE",
+              "explanation": "Paragraph C explains that 'As long as the structure remains intact, both the spores and their food supply stay completely inactive' until a crack lets rainwater in. (ফাটল ধরে বৃষ্টির পানি না ঢোকা পর্যন্ত স্পোরগুলো সম্পূর্ণ নিষ্ক্রিয় থাকে।)"
+            },
+            {
+              "number": 4,
+              "type": "tfng",
+              "prompt": "The oxygen consumed by the reviving bacteria helps slow down rusting of the steel bars.",
+              "answer": "TRUE",
+              "explanation": "Paragraph D explains that as the bacteria consume oxygen, 'lower oxygen levels around the steel reinforcement bars further suppress rust formation'. (ব্যাকটেরিয়া অক্সিজেন গ্রহণ করায় স্টিলের মরিচা পড়া আরও কমে যায়।)"
+            },
+            {
+              "number": 5,
+              "type": "tfng",
+              "prompt": "The Ecuadorian irrigation canals lined with bacterial mortar suffered zero structural damage during a recent major earthquake.",
+              "answer": "NOT GIVEN",
+              "explanation": "Paragraph E mentions that irrigation canals in Ecuador were lined with bacterial mortar in earthquake-prone terrain, but says nothing about a recent major earthquake or damage results. (সাম্প্রতিক কোনো ভূমিকম্পে ক্ষয়ক্ষতি হয়েছে কিনা তা প্যাসেজে বলা হয়নি।)"
+            },
+            {
+              "number": 6,
+              "type": "tfng",
+              "prompt": "Bio-concrete is currently about twice as expensive per cubic metre as conventional concrete.",
+              "answer": "TRUE",
+              "explanation": "Paragraph E states that 'bio-concrete currently costs roughly twice as much per cubic metre as standard Portland cement concrete'. (বর্তমানে বায়ো-কংক্রিটের খরচ সাধারণ কংক্রিটের প্রায় দ্বিগুণ।)"
+            }
+          ]
+        },
+        {
+          "id": "p1-g2",
+          "rangeLabel": "Questions 7–13",
+          "instruction": "Complete the notes below. Choose ONE WORD ONLY from the passage for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 7,
+              "type": "fill",
+              "prompt": "When moisture reaches internal steel bars, ___ causes the metal to expand and break the surrounding concrete.",
+              "answer": "corrosion",
+              "explanation": "Paragraph A: 'Once moisture triggers corrosion, the rusting steel swells, forcing the surrounding concrete to spall'. (সঠিক শব্দ: corrosion।)"
+            },
+            {
+              "number": 8,
+              "type": "fill",
+              "prompt": "Freshly mixed concrete is a difficult environment for microbes because it is highly ___ and lacks organic nutrients.",
+              "answer": "alkaline",
+              "explanation": "Paragraph B: 'freshly poured concrete is intensely alkaline, fiercely dry once cured, and almost devoid of organic food.' (সঠিক শব্দ: alkaline।)"
+            },
+            {
+              "number": 9,
+              "type": "fill",
+              "prompt": "Bacterial spores are paired with calcium lactate stored inside small ___ pellets to protect them during mixing.",
+              "answer": "clay",
+              "explanation": "Paragraph C: 'these tiny clay pellets disperse evenly throughout the concrete matrix while shielding their contents'. (সঠিক শব্দ: clay।)"
+            },
+            {
+              "number": 10,
+              "type": "fill",
+              "prompt": "Active bacteria convert the nutrient into solid ___, a mineral that seals cracks up to 0.8 mm wide.",
+              "answer": "calcite",
+              "explanation": "Paragraph D: 'the bacteria metabolise the lactate and precipitate solid calcite'. (সঠিক শব্দ: calcite।)"
+            },
+            {
+              "number": 11,
+              "type": "fill",
+              "prompt": "In the Netherlands, bio-concrete panels were tested on a ___ station exposed to damp coastal air.",
+              "answer": "lifeguard",
+              "explanation": "Paragraph E: 'a lifeguard station constructed near a recreational lake used bio-concrete panels exposed to harsh coastal humidity'. (সঠিক শব্দ: lifeguard।)"
+            },
+            {
+              "number": 12,
+              "type": "fill",
+              "prompt": "To repair older structures like viaducts, engineers developed a liquid bacterial ___.",
+              "answer": "spray",
+              "explanation": "Paragraph E: 'Engineers have also formulated a liquid repair spray containing the same bacterial spores and nutrients'. (সঠিক শব্দ: spray।)"
+            },
+            {
+              "number": 13,
+              "type": "fill",
+              "prompt": "To cut production costs, scientists are testing alternative nutrient carriers made from recycled glass and agricultural ___.",
+              "answer": "waste",
+              "explanation": "Paragraph F: 'cheaper nutrient carriers derived from agricultural waste and recycled expanded glass'. (সঠিক শব্দ: waste।)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "title": "Silk Road Caravanserais: Roadside Inns That Connected Civilisations",
+      "subtitle": "You should spend about 20 minutes on Questions 14–26, which are based on Reading Passage 2 below.",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Long before motorways and container ports knitted Eurasia together, overland merchants travelling between China, Central Asia, Persia, and the Mediterranean relied on an extraordinary network of fortified roadside inns known as caravanserais. Positioned roughly thirty kilometres apart—the distance a heavily laden camel caravan could comfortably cover between dawn and dusk—these monumental complexes offered shelter from desert sandstorms, freezing mountain nights, and roving bandits. Stretching from eastern Anatolia through Iran and Uzbekistan to the western borders of China, thousands of caravanserais transformed hazardous wilderness tracks into a dependable commercial artery where pack animals could rest and traders could safely store precious cargo overnight."
+        },
+        {
+          "label": "B",
+          "text": "Although regional materials varied from baked brick in Persia to dressed limestone in Anatolia, most caravanserais adhered to a remarkably consistent architectural blueprint. A single massive wooden gate, tall enough to admit a loaded camel and its rider, pierced windowless outer walls reinforced by corner watchtowers. Inside, travellers entered a spacious open courtyard framed by vaulted arcades. Ground-floor bays housed livestock, bales of raw silk, spices, and ceramics, while upper-storey chambers provided sleeping quarters for merchants, muleteers, and diplomatic envoys. A central fountain or sunken cistern supplied fresh drinking water, often channelled from distant springs via underground aqueducts."
+        },
+        {
+          "label": "C",
+          "text": "Maintaining this vast hospitality network was not left to private innkeepers alone; medieval rulers regarded caravanserais as vital instruments of statecraft and fiscal policy. During the thirteenth century, the Seljuk sultans of Anatolia and later the Safavid shahs of Persia financed hundreds of grand inns directly from royal treasuries. Many state-sponsored caravanserais granted travellers free lodging, bread, and animal fodder for up to three days regardless of religion or nationality. In return, monarchs collected customs duties at city gates and profited from booming transit trade, while also using the fortified compounds as relay posts for imperial couriers and military garrisons."
+        },
+        {
+          "label": "D",
+          "text": "Beyond physical protection, caravanserais functioned as cosmopolitan clearinghouses for information, finance, and ideas. Around evening braziers, Venetian glassmakers, Sogdian brokers, Indian textile dealers, and Chinese scribes compared commodity prices, negotiated letters of credit, and exchanged warnings about washed-out bridges or political unrest ahead. Translators, moneychangers, blacksmiths, and physicians routinely set up stalls inside the larger compounds, turning each stopover into a miniature bazaar. Historians credit these nightly encounters with accelerating the cross-cultural transmission of papermaking techniques, astronomical tables, musical instruments, and medical treatises across continents, linking distant intellectual traditions long before the printing press."
+        },
+        {
+          "label": "E",
+          "text": "The golden age of the caravanserai began to wane in the sixteenth and seventeenth centuries as European mariners perfected ocean-going caravels capable of rounding southern Africa and reaching Asian spice ports directly by sea. Maritime shipping could transport far heavier bulk cargoes at a fraction of the overland cost, gradually siphoning high-value traffic away from desert caravan trails. By the nineteenth century, the arrival of steamships and transcontinental railways rendered camel convoys largely obsolete, leaving hundreds of once-bustling stone inns abandoned to wind erosion and scavenging for building stone."
+        },
+        {
+          "label": "F",
+          "text": "In recent decades, however, archaeologists and heritage agencies have launched ambitious efforts to document and revive surviving caravanserais. In 2023, UNESCO inscribed fifty-four historic Persian caravanserais onto the World Heritage List, recognising their collective architectural ingenuity and cultural legacy. Across Turkey, Azerbaijan, and Uzbekistan, carefully restored compounds now operate as boutique hotels, artisan workshops, and museums, enabling modern travellers to experience the acoustics and geometry of medieval hospitality. Conservationists caution that commercial conversions must respect original brickwork and drainage systems, yet adaptive reuse has proven one of the most effective ways to safeguard these silent monuments of early globalisation."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p2-g1",
+          "rangeLabel": "Questions 14–18",
+          "instruction": "Reading Passage 2 has six paragraphs, A–F. Which paragraph contains the following information? Choose the correct letter, A–F.",
+          "type": "match",
+          "sharedOptions": [
+            "A. Paragraph A",
+            "B. Paragraph B",
+            "C. Paragraph C",
+            "D. Paragraph D",
+            "E. Paragraph E",
+            "F. Paragraph F"
+          ],
+          "questions": [
+            {
+              "number": 14,
+              "type": "match",
+              "prompt": "An explanation of why caravanserais were spaced at a specific distance along trade routes.",
+              "answer": "A",
+              "explanation": "Paragraph A explains they were positioned roughly thirty kilometres apart—the distance a heavily laden camel caravan could cover in a single day between dawn and dusk. (প্যারাগ্রাফ A-তে ৩০ কিলোমিটার দূরত্বের কারণ ব্যাখ্যা করা হয়েছে।)"
+            },
+            {
+              "number": 15,
+              "type": "match",
+              "prompt": "Reasons why rulers were willing to offer travellers free food and accommodation.",
+              "answer": "C",
+              "explanation": "Paragraph C notes that monarchs funded free lodging and fodder for up to three days because they gained customs duties, thriving trade, and relay posts for couriers and troops. (প্যারাগ্রাফ C-তে শাসকদের ফ্রি আতিথেয়তা দেওয়ার অর্থনৈতিক ও রাষ্ট্রীয় কারণ বলা হয়েছে।)"
+            },
+            {
+              "number": 16,
+              "type": "match",
+              "prompt": "A warning about preserving historic structures when turning them into modern tourist venues.",
+              "answer": "F",
+              "explanation": "Paragraph F states that 'Conservationists caution that commercial conversions must respect original brickwork and drainage systems'. (প্যারাগ্রাফ F-তে আধুনিক রূপান্তরের সময় মূল ইটের গাঁথুনি ও নিষ্কাশন ব্যবস্থা রক্ষার সতর্কবার্তা দেওয়া হয়েছে।)"
+            },
+            {
+              "number": 17,
+              "type": "match",
+              "prompt": "Examples of specialised professionals who offered services within major roadside inns.",
+              "answer": "D",
+              "explanation": "Paragraph D mentions that 'Translators, moneychangers, blacksmiths, and physicians routinely set up stalls inside the larger compounds.' (প্যারাগ্রাফ D-তে অনুবাদক, মুদ্রা বিনিময়কারী, কামার ও চিকিৎসকদের সেবার উদাহরণ আছে।)"
+            },
+            {
+              "number": 18,
+              "type": "match",
+              "prompt": "The impact of ocean shipping and later mechanical transport on overland caravan networks.",
+              "answer": "E",
+              "explanation": "Paragraph E describes how European caravels, followed by steamships and railways, siphoned traffic away and rendered camel convoys obsolete. (প্যারাগ্রাফ E-তে সমুদ্রপথ ও রেলপথের প্রভাবে ক্যারাভানসেরাইয়ের পতনের বিবরণ রয়েছে।)"
+            }
+          ]
+        },
+        {
+          "id": "p2-g2",
+          "rangeLabel": "Questions 19–22",
+          "instruction": "Choose the correct letter, A, B, C or D.",
+          "type": "mcq",
+          "questions": [
+            {
+              "number": 19,
+              "type": "mcq",
+              "prompt": "What architectural feature helped protect caravanserais from external attack?",
+              "options": [
+                "A. Multiple small entrances positioned on every side of the building",
+                "B. Windowless outer walls strengthened by watchtowers at the corners",
+                "C. Underground sleeping rooms hidden beneath the central courtyard",
+                "D. Wide wooden balconies overlooking the surrounding desert road"
+              ],
+              "answer": "B. Windowless outer walls strengthened by watchtowers at the corners",
+              "explanation": "Paragraph B describes 'A single massive wooden gate... pierced windowless outer walls reinforced by corner watchtowers.' (জানালাবিহীন বাইরের দেয়াল এবং কোণার ওয়াচটাওয়ার নিরাপত্তা দিত।)"
+            },
+            {
+              "number": 20,
+              "type": "mcq",
+              "prompt": "Inside a typical caravanserai, how was space divided between the two levels?",
+              "options": [
+                "A. Animals and goods were kept on the ground floor, while guests slept upstairs.",
+                "B. Royal couriers occupied the ground floor, while merchants stayed on the roof.",
+                "C. Food markets filled the upper storey, while water cisterns lined the ground floor.",
+                "D. Both floors were reserved strictly for storing high-value silk and spices."
+              ],
+              "answer": "A. Animals and goods were kept on the ground floor, while guests slept upstairs.",
+              "explanation": "Paragraph B states: 'Ground-floor bays housed livestock, bales of raw silk, spices, and ceramics, while upper-storey chambers provided sleeping quarters'. (নিচতলায় পশু ও পণ্য, এবং ওপরের তলায় অতিথিদের ঘুমানোর কক্ষ থাকত।)"
+            },
+            {
+              "number": 21,
+              "type": "mcq",
+              "prompt": "According to Paragraph D, how did caravanserais contribute to cultural exchange?",
+              "options": [
+                "A. By requiring every visiting merchant to donate a book to a central library",
+                "B. By hosting formal university debates sponsored by medieval sultans",
+                "C. By bringing travellers from different regions together to share skills and knowledge",
+                "D. By banning regional languages so merchants had to learn a single common tongue"
+              ],
+              "answer": "C. By bringing travellers from different regions together to share skills and knowledge",
+              "explanation": "Paragraph D explains that nightly encounters among diverse merchants accelerated 'the cross-cultural transmission of papermaking techniques, astronomical tables, musical instruments, and medical treatises'. (বিভিন্ন অঞ্চলের ভ্রমণকারীদের রাতের আড্ডায় জ্ঞান ও প্রযুক্তির বিনিময় হতো।)"
+            },
+            {
+              "number": 22,
+              "type": "mcq",
+              "prompt": "Why did overland trade through caravanserais decline from the sixteenth century onward?",
+              "options": [
+                "A. Desert water springs dried up across Persia and Anatolia.",
+                "B. Ocean-going ships could carry larger loads more cheaply by sea.",
+                "C. Seljuk rulers outlawed foreign merchants from entering royal inns.",
+                "D. Bandit attacks made all mountain passes permanently impassable."
+              ],
+              "answer": "B. Ocean-going ships could carry larger loads more cheaply by sea.",
+              "explanation": "Paragraph E explains that 'Maritime shipping could transport far heavier bulk cargoes at a fraction of the overland cost'. (সমুদ্রপথে অনেক বেশি পণ্য কম খরচে পরিবহন করা সম্ভব হওয়ায় স্থলপথের বাণিজ্য কমে যায়।)"
+            }
+          ]
+        },
+        {
+          "id": "p2-g3",
+          "rangeLabel": "Questions 23–26",
+          "instruction": "Complete the summary below. Choose ONE WORD AND/OR A NUMBER from the passage for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 23,
+              "type": "fill",
+              "prompt": "Fresh water in a caravanserai courtyard was frequently brought from distant springs through underground ___.",
+              "answer": "aqueducts",
+              "explanation": "Paragraph B: 'often channelled from distant springs via underground aqueducts.' (সঠিক শব্দ: aqueducts।)"
+            },
+            {
+              "number": 24,
+              "type": "fill",
+              "prompt": "Many royal caravanserais provided free accommodation, bread, and animal ___ for up to three days.",
+              "answer": "fodder",
+              "explanation": "Paragraph C: 'granted travellers free lodging, bread, and animal fodder for up to three days'. (সঠিক শব্দ: fodder।)"
+            },
+            {
+              "number": 25,
+              "type": "fill",
+              "prompt": "Merchants gathered around evening ___ to compare prices and negotiate credit arrangements.",
+              "answer": "braziers",
+              "explanation": "Paragraph D: 'Around evening braziers, Venetian glassmakers, Sogdian brokers... compared commodity prices'. (সঠিক শব্দ: braziers।)"
+            },
+            {
+              "number": 26,
+              "type": "fill",
+              "prompt": "In 2023, UNESCO added ___ historic Persian caravanserais to the World Heritage List.",
+              "answer": "fifty-four",
+              "acceptedAnswers": ["fifty-four", "54", "fifty four"],
+              "explanation": "Paragraph F: 'In 2023, UNESCO inscribed fifty-four historic Persian caravanserais onto the World Heritage List'. (সঠিক উত্তর: fifty-four বা 54।)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "title": "The Behavioural Psychology of Financial and Everyday Risk Taking",
+      "subtitle": "You should spend about 20 minutes on Questions 27–40, which are based on Reading Passage 3 below.",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Classical economics long portrayed human decision-makers as cool-headed calculators who weigh potential gains against objective probabilities before choosing a course of action. According to this traditional expected-utility model, rational individuals consistently select whichever option offers the highest mathematical payoff. In everyday life, however, people routinely defy this tidy mathematical portrait. The same commuter who buys expensive extended warranties for a kitchen appliance may simultaneously ignore retirement savings or invest heavily in a speculative stock based on a friend's casual tip. Rather than reflecting simple ignorance, behavioural psychologists argue that such contradictions reveal deep-seated cognitive shortcuts evolved to navigate uncertain environments under time pressure."
+        },
+        {
+          "label": "B",
+          "text": "A landmark breakthrough came in 1979 when psychologists Daniel Kahneman and Amos Tversky introduced prospect theory, reshaping modern economics. Through controlled laboratory gambles, they demonstrated that people do not evaluate financial outcomes in absolute terms, but relative to a personal reference point—usually their current wealth or recent expectations. Crucially, losses loom roughly twice as large as equivalent gains, a phenomenon termed loss aversion. Losing five hundred dollars triggers far sharper emotional distress than the pleasure of winning the same amount. Paradoxically, this asymmetry can encourage reckless behaviour: investors facing a painful paper loss often refuse to sell declining shares, taking bigger gambles in a desperate attempt to break even and avoid locking in defeat."
+        },
+        {
+          "label": "C",
+          "text": "How a choice is described—known as the framing effect—also exerts a powerful pull on risk appetite. In famous medical experiments, patients and even experienced physicians responded very differently to identical statistics depending on whether a surgical procedure was presented as having a ninety percent survival rate or a ten percent mortality rate. The survival frame consistently prompted more people to consent, even though the underlying probability remained unchanged. Financial marketers, insurers, and public policy designers frequently harness framing, knowing that highlighting potential missed savings motivates action very differently from advertising a routine discount or bonus."
+        },
+        {
+          "label": "D",
+          "text": "Emotional states and vivid memories further distort how accurately we judge danger. Psychologists refer to the availability heuristic—our tendency to estimate the likelihood of an event by how effortlessly examples spring to mind. After dramatic news coverage of a rare aviation accident, travellers often cancel flights and drive long distances instead, even though highway travel carries a markedly higher statistical fatality rate per kilometre. Similarly, periods of prolonged economic calm can breed an illusion of control, leading borrowers and fund managers to underestimate the probability of sudden market crashes simply because none have occurred recently."
+        },
+        {
+          "label": "E",
+          "text": "Risk tolerance is also far from a fixed personality trait; it shifts markedly across domains, life stages, and social contexts. Researchers using domain-specific risk scales have found that an individual who eagerly pursues physical thrills such as rock climbing or paragliding may be remarkably cautious with personal finances, while an aggressive equity trader may dread social confrontation or medical procedures. Moreover, neuroscience studies using brain imaging indicate that adolescent risk taking spikes sharply in the presence of peers, as heightened activity in the brain's reward centres temporarily outweighs cautious signals from the still-maturing prefrontal cortex."
+        },
+        {
+          "label": "F",
+          "text": "Recognising that human judgment is predictably biased does not mean people are doomed to poor choices. Behavioural economists advocate practical 'choice architecture'—small structural safeguards that work with human psychology rather than against it. Automatic enrolment in workplace pension plans leverages inertia for good, while mandatory cooling-off periods before high-interest loans allow initial emotional impulses to subside before a contract is signed. Ultimately, sound risk management requires neither eliminating emotion nor trusting intuition blindly, but building simple decision rules and transparent defaults that protect us when uncertainty is highest."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p3-g1",
+          "rangeLabel": "Questions 27–31",
+          "instruction": "Do the following statements agree with the claims of the writer in Reading Passage 3? Choose YES if the statement agrees with the claims of the writer, NO if the statement contradicts the claims of the writer, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+          "type": "ynng",
+          "questions": [
+            {
+              "number": 27,
+              "type": "ynng",
+              "prompt": "Inconsistent everyday risk choices usually happen simply because people lack basic education.",
+              "answer": "NO",
+              "explanation": "Paragraph A states: 'Rather than reflecting simple ignorance, behavioural psychologists argue that such contradictions reveal deep-seated cognitive shortcuts'. (লেখকের মতে, এগুলো কেবল অজ্ঞতার কারণে নয়, বরং মানসিক শর্টকাটের ফলে ঘটে।)"
+            },
+            {
+              "number": 28,
+              "type": "ynng",
+              "prompt": "Loss aversion can ironically push investors to take larger risks when they are already losing money.",
+              "answer": "YES",
+              "explanation": "Paragraph B states: 'Paradoxically, this asymmetry can encourage reckless behaviour: investors facing a painful paper loss often refuse to sell declining shares, taking bigger gambles in a desperate attempt to break even.' (ক্ষতি পুষিয়ে নেওয়ার আশায় বিনিয়োগকারীরা অনেক সময় আরও বড় ঝুঁকি নিয়ে ফেলেন।)"
+            },
+            {
+              "number": 29,
+              "type": "ynng",
+              "prompt": "Experienced doctors are immune to the framing effect when evaluating surgical statistics.",
+              "answer": "NO",
+              "explanation": "Paragraph C explicitly says that 'patients and even experienced physicians responded very differently to identical statistics' depending on how they were framed. (অভিজ্ঞ চিকিৎসকরাও ফ্রেমিং ইফেক্ট দ্বারা প্রভাবিত হন।)"
+            },
+            {
+              "number": 30,
+              "type": "ynng",
+              "prompt": "News organisations deliberately exaggerate aviation accidents to increase television viewership.",
+              "answer": "NOT GIVEN",
+              "explanation": "Paragraph D mentions dramatic news coverage of rare aviation accidents influencing travellers, but never claims news outlets deliberately exaggerate them for viewership. (সংবাদমাধ্যম দর্শক বাড়াতে ইচ্ছাকৃতভাবে অতিরঞ্জিত করে কিনা তা প্যাসেজে বলা হয়নি।)"
+            },
+            {
+              "number": 31,
+              "type": "ynng",
+              "prompt": "People who enjoy physically risky hobbies are consistently reckless with their financial investments as well.",
+              "answer": "NO",
+              "explanation": "Paragraph E notes that 'an individual who eagerly pursues physical thrills such as rock climbing may be remarkably cautious with personal finances'. (শারীরিক ঝুঁকি পছন্দ করা ব্যক্তিরা আর্থিক ক্ষেত্রে অনেক সময় বেশ সতর্ক হন।)"
+            }
+          ]
+        },
+        {
+          "id": "p3-g2",
+          "rangeLabel": "Questions 32–36",
+          "instruction": "Choose the correct letter, A, B, C or D.",
+          "type": "mcq",
+          "questions": [
+            {
+              "number": 32,
+              "type": "mcq",
+              "prompt": "According to prospect theory, how do people judge financial gains and losses?",
+              "options": [
+                "A. By comparing them against a personal reference point such as current wealth",
+                "B. By calculating the long-term average return across a ten-year period",
+                "C. By ignoring small losses and focusing exclusively on large windfalls",
+                "D. By consulting objective mathematical probability tables before deciding"
+              ],
+              "answer": "A. By comparing them against a personal reference point such as current wealth",
+              "explanation": "Paragraph B states that people evaluate outcomes 'relative to a personal reference point—usually their current wealth.' (মানুষ বর্তমান সম্পদের মতো ব্যক্তিগত রেফারেন্স পয়েন্টের সাপেক্ষে লাভ-ক্ষতি বিচার করে।)"
+            },
+            {
+              "number": 33,
+              "type": "mcq",
+              "prompt": "What does the example of travellers switching from flying to driving after an air crash illustrate?",
+              "options": [
+                "A. That road travel has become statistically safer than commercial aviation",
+                "B. That vivid, easily recalled events can distort our perception of real risk",
+                "C. That airline ticket prices rise steeply immediately after major accidents",
+                "D. That most commuters prefer driving whenever long journeys are involved"
+              ],
+              "answer": "B. That vivid, easily recalled events can distort our perception of real risk",
+              "explanation": "Paragraph D uses this example to illustrate the availability heuristic—judging danger by how effortlessly vivid examples come to mind despite highway travel having a higher fatality rate. (সহজে মনে পড়া নাটকীয় ঘটনা আমাদের প্রকৃত ঝুঁকির ধারণা বিকৃত করে।)"
+            },
+            {
+              "number": 34,
+              "type": "mcq",
+              "prompt": "What risk can emerge after an extended period of economic stability?",
+              "options": [
+                "A. Savers stop enrolling in workplace retirement programmes.",
+                "B. Regulators abolish cooling-off periods for consumer loans.",
+                "C. Borrowers and fund managers underestimate the chance of a sudden crash.",
+                "D. Investors sell their profitable shares too quickly out of fear."
+              ],
+              "answer": "C. Borrowers and fund managers underestimate the chance of a sudden crash.",
+              "explanation": "Paragraph D notes that prolonged economic calm breeds an illusion of control, leading borrowers and fund managers to underestimate sudden market crashes. (দীর্ঘ অর্থনৈতিক স্থিতিশীলতায় আকস্মিক ধসের ঝুঁকি কম করে দেখার প্রবণতা তৈরি হয়।)"
+            },
+            {
+              "number": 35,
+              "type": "mcq",
+              "prompt": "Why does adolescent risk taking increase noticeably when teenagers are with peers?",
+              "options": [
+                "A. Peer groups teach teenagers to ignore basic mathematical rules.",
+                "B. Heightened reward-centre activity temporarily overrides cautious prefrontal signals.",
+                "C. Adolescents experience stronger loss aversion than older adults.",
+                "D. Teenagers lack exposure to dramatic media coverage of accidents."
+              ],
+              "answer": "B. Heightened reward-centre activity temporarily overrides cautious prefrontal signals.",
+              "explanation": "Paragraph E explains that in the presence of peers, 'heightened activity in the brain's reward centres temporarily outweighs cautious signals from the still-maturing prefrontal cortex.' (বন্ধুদের উপস্থিতিতে মস্তিষ্কের রিওয়ার্ড সেন্টারের সক্রিয়তা প্রিফ্রন্টাল কর্টেক্সের সতর্ক সংকেতকে ছাপিয়ে যায়।)"
+            },
+            {
+              "number": 36,
+              "type": "mcq",
+              "prompt": "What is the writer's overall conclusion about managing human bias in risk decisions?",
+              "options": [
+                "A. Emotion should be completely removed from all personal and financial choices.",
+                "B. People should trust their gut instinct whenever statistical data is complex.",
+                "C. Simple structural rules and safeguards can help offset predictable biases.",
+                "D. Behavioural psychology has shown that poor financial decisions are unavoidable."
+              ],
+              "answer": "C. Simple structural rules and safeguards can help offset predictable biases.",
+              "explanation": "Paragraph F concludes that sound risk management requires 'building simple decision rules that protect us when uncertainty is highest' alongside choice architecture safeguards. (সহজ কাঠামোগত নিয়ম ও সুরক্ষা ব্যবস্থা আমাদের পক্ষপাত কমাতে সাহায্য করে।)"
+            }
+          ]
+        },
+        {
+          "id": "p3-g3",
+          "rangeLabel": "Questions 37–40",
+          "instruction": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 37,
+              "type": "fill",
+              "prompt": "In medical studies, describing a surgery using a ninety percent ___ rate made patients more willing to agree than citing a ten percent mortality rate.",
+              "answer": "survival",
+              "explanation": "Paragraph C: 'presented as having a ninety percent survival rate or a ten percent mortality rate.' (সঠিক শব্দ: survival।)"
+            },
+            {
+              "number": 38,
+              "type": "fill",
+              "prompt": "Long stretches of market calm can foster an illusion of ___, causing investors to downplay sudden downturns.",
+              "answer": "control",
+              "explanation": "Paragraph D: 'periods of prolonged economic calm can breed an illusion of control'. (সঠিক শব্দ: control।)"
+            },
+            {
+              "number": 39,
+              "type": "fill",
+              "prompt": "Workplace pension schemes that enrol staff automatically turn human ___ into a positive savings habit.",
+              "answer": "inertia",
+              "explanation": "Paragraph F: 'Automatic enrolment in workplace pension plans leverages inertia for good'. (সঠিক শব্দ: inertia।)"
+            },
+            {
+              "number": 40,
+              "type": "fill",
+              "prompt": "Requiring cooling-off periods before high-interest loans gives emotional ___ time to fade.",
+              "answer": "impulses",
+              "explanation": "Paragraph F: 'cooling-off periods before high-interest loans allow initial emotional impulses to subside.' (সঠিক শব্দ: impulses।)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

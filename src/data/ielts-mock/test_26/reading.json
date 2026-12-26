@@ -1,0 +1,505 @@
+{
+  "testId": "test-26",
+  "title": "Academic Mock Test 26",
+  "durationMinutes": 60,
+  "passages": [
+    {
+      "part": 1,
+      "title": "Perovskite Solar Cells: Next-Generation Photovoltaic Efficiency",
+      "subtitle": "You should spend about 20 minutes on Questions 1–13, which are based on Reading Passage 1 below.",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "For more than half a century, crystalline silicon has dominated the global photovoltaic industry, accounting for over ninety percent of installed solar panels across residential rooftops and utility-scale desert arrays. While manufacturing economies of scale have driven silicon module prices down dramatically since the 1990s, the material faces a fundamental physical ceiling known as the Shockley–Queisser limit, which caps single-junction silicon cells at roughly twenty-nine percent power conversion efficiency. Furthermore, refining metallurgical quartz into ultra-pure silicon wafers demands arc furnaces heated above 1,400 degrees Celsius, an energy-intensive industrial process that consumes substantial electricity and leaves a measurable carbon footprint before a panel ever generates its first kilowatt-hour."
+        },
+        {
+          "label": "B",
+          "text": "In the search for cheaper, lighter alternatives, materials scientists have focused intensely on synthetic halide perovskites—crystalline compounds sharing the geometric lattice of the naturally occurring mineral calcium titanium oxide, first discovered in Russia's Ural Mountains in 1839. First adapted for solar harvesting in 2009 by Japanese chemist Tsutomu Miyasaka, early perovskite prototypes converted less than four percent of incident sunlight into electricity and degraded within minutes when exposed to ambient air. Yet within fifteen years of intensive global research, laboratory perovskite cells surged past twenty-six percent efficiency, matching the best commercial silicon panels at a fraction of the historical development time."
+        },
+        {
+          "label": "C",
+          "text": "Unlike rigid silicon ingots that must be sliced with diamond wire saws into thick wafers, perovskite precursors can be dissolved into liquid inks and printed onto flexible plastic or glass sheets at temperatures below 150 degrees Celsius. Because perovskites absorb light far more strongly than silicon, an active layer thinner than a single micrometre—less than one-hundredth the width of a human hair—captures nearly all incoming photons. This minimal thickness makes high-speed roll-to-roll manufacturing feasible, opening practical possibilities for semi-transparent solar windows, curved vehicle roofs, and lightweight panels mounted on agricultural greenhouses incapable of supporting heavy glass arrays."
+        },
+        {
+          "label": "D",
+          "text": "Even greater gains emerge when engineers stack a thin perovskite top layer directly onto a conventional silicon base to build a tandem cell. Silicon absorbs red and infrared wavelengths efficiently, whereas a tuned perovskite layer captures high-energy blue and green photons that silicon normally wastes as heat. By dividing the solar spectrum between two complementary absorbers, commercial tandem prototypes have already surpassed thirty-three percent efficiency in independent tests, promising substantially more electricity from the same rooftop footprint."
+        },
+        {
+          "label": "E",
+          "text": "Despite these breakthroughs, durability remains the chief barrier to widespread commercial adoption. Silicon panels routinely carry twenty-five-year performance warranties, whereas unprotected perovskite crystals break down rapidly when exposed to ambient moisture, oxygen, and ultraviolet radiation. Chemists have countered this fragility by inserting hydrophobic polymer coatings between layers and sealing finished cells inside edge-bonded glass encapsulation. Accelerated ageing trials now demonstrate operational lifespans exceeding ten years, though utility investors still demand multi-decade field verification."
+        },
+        {
+          "label": "F",
+          "text": "Environmental regulators also scrutinise the trace quantities of water-soluble lead present in most high-efficiency perovskite formulations. Although a square metre of perovskite film contains less lead than a single traditional solder joint, damaged panels in hailstorms could theoretically leach heavy metals into surrounding soil. Researchers are addressing this concern along two parallel tracks: developing tin-based lead-free crystals and embedding phosphonate resins inside the encapsulation that chemically trap lead ions if the glass cracks. If both stability and safe recycling protocols prove reliable at factory scale, perovskites could reshape global renewable energy within the coming decade."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p1-g1",
+          "rangeLabel": "Questions 1–6",
+          "instruction": "Do the following statements agree with the information given in Reading Passage 1? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+          "type": "tfng",
+          "questions": [
+            {
+              "number": 1,
+              "type": "tfng",
+              "prompt": "Producing ultra-pure silicon wafers requires very high furnace temperatures.",
+              "answer": "TRUE",
+              "explanation": "Paragraph A states that refining quartz into ultra-pure silicon wafers 'demands furnaces heated above 1,400 degrees Celsius'. (অতি-বিশুদ্ধ সিলিকন ওয়েফার তৈরিতে ১,৪০০ ডিগ্রি সেলসিয়াসের বেশি তাপমাত্রা প্রয়োজন হয়।)"
+            },
+            {
+              "number": 2,
+              "type": "tfng",
+              "prompt": "Tsutomu Miyasaka's 2009 perovskite prototypes were immediately stable enough for outdoor rooftop trials.",
+              "answer": "FALSE",
+              "explanation": "Paragraph B explains that early 2009 prototypes 'degraded within minutes', contradicting the claim that they were stable for rooftop trials. (২০০৯ সালের প্রাথমিক প্রোটোটাইপগুলো কয়েক মিনিটের মধ্যেই নষ্ট হয়ে যেত।)"
+            },
+            {
+              "number": 3,
+              "type": "tfng",
+              "prompt": "Perovskite solar films must be thicker than crystalline silicon wafers to absorb the same amount of sunlight.",
+              "answer": "FALSE",
+              "explanation": "Paragraph C notes that perovskites absorb light far more strongly than silicon, so an active layer 'thinner than a single micrometre' captures nearly all incoming photons. (পেরোভস্কাইট স্তর এক মাইক্রোমিটারেরও কম পুরু হয়ে প্রায় সব ফোটন শোষণ করতে পারে।)"
+            },
+            {
+              "number": 4,
+              "type": "tfng",
+              "prompt": "European carmakers have already begun mass-producing vehicles fitted with curved perovskite roofs.",
+              "answer": "NOT GIVEN",
+              "explanation": "Paragraph C mentions 'curved vehicle roofs' as a future possibility, without stating whether European carmakers have begun mass-producing them. (ইউরোপীয় গাড়ি নির্মাতারা এটি গণ-উৎপাদন শুরু করেছে কিনা তা প্যাসেজে বলা হয়নি।)"
+            },
+            {
+              "number": 5,
+              "type": "tfng",
+              "prompt": "Tandem cells achieve higher efficiency by letting silicon and perovskite layers harvest different parts of the solar spectrum.",
+              "answer": "TRUE",
+              "explanation": "Paragraph D explains that silicon absorbs red and infrared wavelengths while perovskite captures blue and green photons, 'dividing the solar spectrum between two complementary absorbers'. (ট্যান্ডেম সেল সৌর বর্ণালীর ভিন্ন অংশ শোষণ করে বেশি দক্ষতা অর্জন করে।)"
+            },
+            {
+              "number": 6,
+              "type": "tfng",
+              "prompt": "Tin-based lead-free perovskites have already surpassed thirty-three percent efficiency in independent tests.",
+              "answer": "NOT GIVEN",
+              "explanation": "Paragraph D attributes 33% efficiency to commercial tandem prototypes, while Paragraph F mentions tin-based crystals without stating their efficiency figure. (টিন-ভিত্তিক সীসামুক্ত পেরোভস্কাইটের দক্ষতা ৩৩% ছাড়িয়েছে কিনা তা উল্লেখ নেই।)"
+            }
+          ]
+        },
+        {
+          "id": "p1-g2",
+          "rangeLabel": "Questions 7–13",
+          "instruction": "Complete the notes below. Choose ONE WORD ONLY from the passage for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 7,
+              "type": "fill",
+              "prompt": "Single-junction silicon cells cannot exceed a theoretical efficiency cap called the Shockley–Queisser ___.",
+              "answer": "limit",
+              "explanation": "Paragraph A: 'a fundamental physical ceiling known as the Shockley–Queisser limit'. (সঠিক শব্দ: limit।)"
+            },
+            {
+              "number": 8,
+              "type": "fill",
+              "prompt": "Synthetic halide perovskites share the crystal structure of a natural ___.",
+              "answer": "mineral",
+              "explanation": "Paragraph B: 'sharing the geometric lattice of the naturally occurring mineral calcium titanium oxide'. (সঠিক শব্দ: mineral।)"
+            },
+            {
+              "number": 9,
+              "type": "fill",
+              "prompt": "Perovskite compounds can be turned into liquid ___ and printed onto flexible surfaces at low heat.",
+              "answer": "inks",
+              "explanation": "Paragraph C: 'perovskite precursors can be dissolved into liquid inks and printed onto flexible plastic or glass sheets'. (সঠিক শব্দ: inks।)"
+            },
+            {
+              "number": 10,
+              "type": "fill",
+              "prompt": "Lightweight perovskite modules are suitable for agricultural ___ that cannot support heavy glass panels.",
+              "answer": "greenhouses",
+              "explanation": "Paragraph C: 'lightweight panels mounted on agricultural greenhouses incapable of supporting heavy glass arrays'. (সঠিক শব্দ: greenhouses।)"
+            },
+            {
+              "number": 11,
+              "type": "fill",
+              "prompt": "In a silicon-only panel, high-energy blue and green light is typically lost as ___.",
+              "answer": "heat",
+              "explanation": "Paragraph D: 'captures high-energy blue and green photons that silicon normally wastes as heat'. (সঠিক শব্দ: heat।)"
+            },
+            {
+              "number": 12,
+              "type": "fill",
+              "prompt": "Unprotected perovskite crystals deteriorate quickly when exposed to oxygen, ultraviolet light, and ambient ___.",
+              "answer": "moisture",
+              "explanation": "Paragraph E: 'break down rapidly when exposed to ambient moisture, oxygen, and ultraviolet radiation'. (সঠিক শব্দ: moisture।)"
+            },
+            {
+              "number": 13,
+              "type": "fill",
+              "prompt": "Special phosphonate ___ placed inside glass encapsulation can capture lead ions if a panel breaks.",
+              "answer": "resins",
+              "explanation": "Paragraph F: 'embedding phosphonate resins inside the encapsulation that chemically trap lead ions if the glass cracks'. (সঠিক শব্দ: resins।)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "title": "Phoenician Shipwrecks and Ancient Mediterranean Trade",
+      "subtitle": "You should spend about 20 minutes on Questions 14–26, which are based on Reading Passage 2 below.",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Between 1200 and 500 BCE, the maritime city-states of Phoenicia—centred along the narrow coastal plain of modern Lebanon and Syria—knitted the entire Mediterranean basin into a single interconnected commercial network. Operating from fortified harbours such as Tyre, Sidon, and Byblos, Phoenician merchants linked Levantine textile and metalwork workshops with rich silver mines in southern Iberia and bustling trading colonies across North Africa, Sicily, and Sardinia. For centuries, however, historians relied almost exclusively on biased Greek and Roman chronicles to reconstruct this seafaring civilisation, because damp coastal soils erased most Phoenician papyrus records and royal commercial ledgers."
+        },
+        {
+          "label": "B",
+          "text": "Over the past three decades, deep-water marine archaeology has transformed that incomplete picture. Using remotely operated vehicles equipped with side-scan sonar, sub-bottom profilers, and high-resolution cameras, expeditions have located remarkably intact Phoenician merchant vessels resting more than 400 metres beneath the surface. In 1999, oceanographer Robert Ballard and archaeologist Lawrence Stager documented two eighth-century BCE wrecks—nicknamed Tanit and Elissa—roughly thirty miles off the coast of Ashkelon. Because wood-boring shipworms cannot survive in oxygen-poor deep mud and surface storm waves never disturb the abyssal floor, their cargoes remained arranged exactly as dockside loaders had stacked them nearly three millennia earlier."
+        },
+        {
+          "label": "C",
+          "text": "The Ashkelon wrecks swiftly dismantled a long-standing scholarly assumption that early Iron Age sailors hugged shorelines strictly during daylight hours and anchored every evening. Both hulls lay along a direct open-sea corridor stretching from Tyre toward Egypt and Carthage, far beyond sight of coastal landmarks, proving that navigators steered confidently by prevailing winds and nocturnal star patterns. Alongside nearly four hundred torpedo-shaped ceramic amphorae filled with resinated wine, divers recorded heavy limestone anchors, clay cooking braziers, wine decanters, and a miniature terracotta figurine of a maritime deity placed near the stern to guard the crew during hazardous crossings."
+        },
+        {
+          "label": "D",
+          "text": "Further west, shallow-water excavations at Bajo de la Campana off southeastern Spain revealed a markedly different cargo dating from roughly 625 BCE. Rather than bulk agricultural staples, the vessel carried raw luxury materials bound for aristocratic workshops in the eastern Mediterranean: over fifty elephant tusks bearing incised Phoenician inscriptions, two tonnes of unrefined tin ingots, translucent amber originating from the Baltic coast, and raw lumps of galena ore used to extract silver and lead. Chemical isotope testing of the tin confirmed that Phoenician middlemen were sourcing metals from Atlantic Iberia and possibly Cornwall, illustrating the extraordinary continental reach of their commercial supply chains."
+        },
+        {
+          "label": "E",
+          "text": "Recovered hull fragments also clarify how Phoenician shipwrights achieved such remarkable oceanic endurance across treacherous seasonal currents. Rather than nailing exterior planks onto a pre-built internal skeleton, master craftsmen constructed ships shell-first using tightly fitted mortise-and-tenon joints locked securely with tapered hardwood pegs and reinforced with curved internal frames. Cedar harvested from the mountain slopes of Mount Lebanon provided straight, rot-resistant planking, while heated pine resin mixed with beeswax waterproofed the seams against saltwater seepage. This labour-intensive joinery produced flexible, extraordinarily watertight hulls capable of carrying up to thirty tonnes of dense cargo through steep autumn swells."
+        },
+        {
+          "label": "F",
+          "text": "Modern shipwreck preservation, however, faces urgent threats from industrial bottom-trawling fishing fleets and illicit treasure hunting across deeper shelves. Heavy weighted trawl nets dragged repeatedly across the continental shelf can shatter three-thousand-year-old amphora mounds in seconds, erasing delicate stratigraphic context that archaeologists need to date voyages accurately and reconstruct ancient trade routes. In response, several Mediterranean nations have ratified international underwater heritage conventions and deployed autonomous acoustic buoys to monitor protected wreck zones around the clock, ensuring that these sunken time capsules continue illuminating the earliest chapter of globalised maritime commerce."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p2-g1",
+          "rangeLabel": "Questions 14–18",
+          "instruction": "Reading Passage 2 has six paragraphs, A–F. Which paragraph contains the following information? Choose the correct letter, A–F.",
+          "type": "match",
+          "sharedOptions": ["A", "B", "C", "D", "E", "F"],
+          "questions": [
+            {
+              "number": 14,
+              "type": "match",
+              "prompt": "Evidence that ancient Phoenician sailors crossed open water rather than staying close to the coast",
+              "answer": "C",
+              "explanation": "Paragraph C explains that the Ashkelon wrecks lay along 'a direct open-sea corridor... far beyond sight of coastal landmarks', disproving the shoreline-hugging assumption. (প্যারাগ্রাফ C-তে খোলা সমুদ্রে জাহাজ চালানোর প্রমাণ রয়েছে।)"
+            },
+            {
+              "number": 15,
+              "type": "match",
+              "prompt": "A technical explanation of how shipbuilders joined wooden hull planks together",
+              "answer": "E",
+              "explanation": "Paragraph E describes the shell-first method using 'tightly fitted mortise-and-tenon joints locked with hardwood pegs' and resin waterproofing. (প্যারাগ্রাফ E-তে জাহাজের তক্তা জোড়া দেওয়ার কৌশল ব্যাখ্যা করা হয়েছে।)"
+            },
+            {
+              "number": 16,
+              "type": "match",
+              "prompt": "Reasons why historians previously had very few surviving written sources from Phoenicia itself",
+              "answer": "A",
+              "explanation": "Paragraph A notes that 'damp coastal soils erased most Phoenician papyrus records', forcing reliance on Greek and Roman chronicles. (প্যারাগ্রাফ A-তে প্যাপিরাস নথি নষ্ট হয়ে যাওয়ার কারণ বলা হয়েছে।)"
+            },
+            {
+              "number": 17,
+              "type": "match",
+              "prompt": "Modern commercial activities that physically endanger ancient underwater archaeological sites",
+              "answer": "F",
+              "explanation": "Paragraph F highlights threats from 'bottom-trawling fishing fleets and illicit treasure hunting' dragging weighted nets across wrecks. (প্যারাগ্রাফ F-এ বটম-ট্রলিং ও চোরাই খননের ঝুঁকির কথা বলা হয়েছে।)"
+            },
+            {
+              "number": 18,
+              "type": "match",
+              "prompt": "Scientific analysis used to trace the geographic origin of metal cargo found off Spain",
+              "answer": "D",
+              "explanation": "Paragraph D states that 'Chemical isotope testing of the tin confirmed that Phoenician middlemen were sourcing metals from Atlantic Iberia and possibly Cornwall'. (প্যারাগ্রাফ D-তে টিনের উৎস শনাক্ত করতে আইসোটোপ পরীক্ষার কথা বলা হয়েছে।)"
+            }
+          ]
+        },
+        {
+          "id": "p2-g2",
+          "rangeLabel": "Questions 19–22",
+          "instruction": "Choose the correct letter, A, B, C or D.",
+          "type": "mcq",
+          "questions": [
+            {
+              "number": 19,
+              "type": "mcq",
+              "prompt": "Why were the cargoes of the Tanit and Elissa wrecks found in their original stacked positions?",
+              "options": [
+                "A. They were sealed inside stone vaults on the seabed.",
+                "B. Deep-sea conditions prevented both wave disturbance and wood-eating organisms.",
+                "C. Local fishermen protected the site from treasure hunters for centuries.",
+                "D. The ships sank upright inside a sheltered Levantine harbour."
+              ],
+              "answer": "B",
+              "explanation": "Paragraph B states that 'shipworms cannot survive in oxygen-poor deep mud and storm waves never disturb the abyssal floor'. (গভীর সমুদ্রের কাদায় শিপওয়ার্ম বাঁচে না এবং ঝড়ের ঢেউ সেখানে পৌঁছায় না।)"
+            },
+            {
+              "number": 20,
+              "type": "mcq",
+              "prompt": "What distinguished the Bajo de la Campana shipwreck from the Ashkelon wrecks?",
+              "options": [
+                "A. It sank at a much greater depth beneath the Mediterranean.",
+                "B. It was carrying everyday agricultural food supplies for soldiers.",
+                "C. It transported high-value raw materials destined for elite craftsmen.",
+                "D. It was built by Roman shipwrights rather than Phoenician ones."
+              ],
+              "answer": "C",
+              "explanation": "Paragraph D contrasts it with agricultural staples, noting it 'carried raw luxury materials bound for aristocratic workshops' such as ivory tusks, tin, and amber. (এতে অভিজাত কারিগরদের জন্য বিলাসবহুল কাঁচামাল বহন করা হচ্ছিল।)"
+            },
+            {
+              "number": 21,
+              "type": "mcq",
+              "prompt": "According to Paragraph E, why was cedar from Mount Lebanon favoured for hull planking?",
+              "options": [
+                "A. It grew faster than coastal pine trees.",
+                "B. It was naturally straight and resisted decay.",
+                "C. It required no beeswax or resin sealing.",
+                "D. It was lighter than imported hardwood pegs."
+              ],
+              "answer": "B",
+              "explanation": "Paragraph E specifies that 'Cedar harvested from Mount Lebanon provided straight, rot-resistant planking'. (লেবাননের সিডার কাঠ ছিল সোজা এবং পচন-প্রতিরোধী।)"
+            },
+            {
+              "number": 22,
+              "type": "mcq",
+              "prompt": "How are several Mediterranean countries currently protecting underwater wreck zones?",
+              "options": [
+                "A. By raising every intact hull to coastal museums immediately",
+                "B. By banning all commercial shipping across the eastern Mediterranean",
+                "C. By signing heritage treaties and installing acoustic monitoring buoys",
+                "D. By covering exposed amphora mounds with concrete barriers"
+              ],
+              "answer": "C",
+              "explanation": "Paragraph F reports that nations 'have ratified underwater heritage conventions and deployed autonomous acoustic buoys to monitor protected wreck zones'. (তারা ঐতিহ্য চুক্তি অনুমোদন করেছে এবং অ্যাকুস্টিক বয়া বসিয়েছে।)"
+            }
+          ]
+        },
+        {
+          "id": "p2-g3",
+          "rangeLabel": "Questions 23–26",
+          "instruction": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 23,
+              "type": "fill",
+              "prompt": "The Tanit and Elissa wrecks carried nearly four hundred ceramic amphorae containing resinated ___.",
+              "answer": "wine",
+              "explanation": "Paragraph C: 'nearly four hundred torpedo-shaped ceramic amphorae filled with resinated wine'. (সঠিক শব্দ: wine।)"
+            },
+            {
+              "number": 24,
+              "type": "fill",
+              "prompt": "A small terracotta ___ of a sea deity was positioned near the stern for protection.",
+              "answer": "figurine",
+              "explanation": "Paragraph C: 'a miniature terracotta figurine of a maritime deity placed near the stern'. (সঠিক শব্দ: figurine।)"
+            },
+            {
+              "number": 25,
+              "type": "fill",
+              "prompt": "Among the luxury goods at Bajo de la Campana were over fifty inscribed elephant ___.",
+              "answer": "tusks",
+              "explanation": "Paragraph D: 'over fifty elephant tusks bearing Phoenician inscriptions'. (সঠিক শব্দ: tusks।)"
+            },
+            {
+              "number": 26,
+              "type": "fill",
+              "prompt": "Phoenician shipwrights sealed hull seams with a waterproof blend of pine resin and ___.",
+              "answer": "beeswax",
+              "explanation": "Paragraph E: 'pine resin mixed with beeswax waterproofed the seams'. (সঠিক শব্দ: beeswax।)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "title": "Sleep Deprivation and Executive Judgment in High-Stakes Professions",
+      "subtitle": "You should spend about 20 minutes on Questions 27–40, which are based on Reading Passage 3 below.",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "In hospital emergency wards, commercial aviation cockpits, and air-traffic control towers, endurance through sleepless nights was historically treated as a badge of professional dedication and resilience. Senior practitioners often argued that rigorous training and clinical experience insulated seasoned specialists from ordinary fatigue. Over the past two decades, however, cognitive neuroscience has systematically dismantled that comforting myth. Functional neuroimaging reveals that even twenty-four hours of continuous wakefulness suppresses metabolic activity in the prefrontal cortex—the neural region governing risk assessment, impulse inhibition, and flexible problem-solving—to a degree comparable with legal alcohol intoxication, regardless of an individual's years on the job."
+        },
+        {
+          "label": "B",
+          "text": "What makes sleep loss especially hazardous in high-stakes environments is not merely slowed reaction time or brief lapses in attention, but a subtle distortion of metacognition: the brain's ability to evaluate its own accuracy and performance limits. In a landmark laboratory trial at the University of Pennsylvania, healthy adult participants restricted to six hours of sleep per night for two consecutive weeks exhibited cognitive deficits identical to volunteers kept awake for forty-eight hours straight. Yet when asked to rate their own alertness on daily self-assessment questionnaires, the chronically restricted group reported feeling only mildly tired, genuinely convinced that they had adapted smoothly to the shorter schedule."
+        },
+        {
+          "label": "C",
+          "text": "This metacognitive blind spot carries severe operational consequences when seconds matter. When fatigued professionals confront rapidly evolving emergencies, they tend to suffer from cognitive tunnelling—fixating rigidly on an initial diagnosis, alarm, or instrument reading while overlooking contradictory cues from teammates or secondary displays. Equally troubling, sleep deprivation alters neural reward circuits, shifting decision-making toward heightened optimism regarding potential gains and blunted sensitivity to catastrophic losses. In controlled simulated trading and surgical triage exercises, sleep-deprived participants took markedly riskier shortcuts than rested peers, yet expressed equal or greater confidence in their flawed choices."
+        },
+        {
+          "label": "D",
+          "text": "Institutional reforms aimed at curbing exhaustion have produced unexpectedly nuanced outcomes across modern healthcare and transport sectors. When medical accrediting boards in North America and Europe capped resident physicians' consecutive shift lengths and mandated minimum recovery windows between rotations, diagnostic and prescribing error rates linked directly to individual fatigue declined significantly. Critics quickly pointed out, however, that shorter shifts inevitably multiplied the frequency of patient handovers between outgoing and incoming clinical teams. Unless handover communication is rigorously structured using standardised checklists and protected briefing time, vital clinical details can slip through the cracks, partially offsetting the cognitive benefits of extra rest."
+        },
+        {
+          "label": "E",
+          "text": "Consequently, progressive safety organisations are moving beyond blunt hour-limit rules toward dynamic fatigue risk management systems grounded in human circadian biology. Rather than treating every work hour on a roster as biologically equivalent, these evidence-based schedules recognise that alertness plunges sharply between two and five o'clock in the morning, regardless of total hours worked beforehand or prior caffeine consumption. Airlines operating ultra-long-haul routes now integrate scheduled in-flight bunk naps, strategic cabin lighting tuned to suppress or permit melatonin release, and wearable actigraphy sensors that flag cumulative sleep debt before a crew member ever steps onto the flight deck."
+        },
+        {
+          "label": "F",
+          "text": "Still, sophisticated biomathematical models and automated scheduling software cannot succeed unless workplace culture evolves alongside them. As long as junior doctors, commercial pilots, or maritime watch officers fear subtle career penalties, peer judgment, or lost promotions for declaring themselves unfit for duty, formal fatigue reporting protocols will remain decorative paperwork rather than genuine safeguards. Building truly resilient high-reliability organisations requires senior leaders to model adequate rest openly, reward transparent safety reporting, and treat a candid admission of exhaustion not as a personal weakness, but as an essential act of professional integrity."
+        }
+      ],
+      "groups": [
+        {
+          "id": "p3-g1",
+          "rangeLabel": "Questions 27–31",
+          "instruction": "Do the following statements agree with the claims of the writer in Reading Passage 3? Choose YES if the statement agrees with the claims of the writer, NO if the statement contradicts the claims of the writer, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+          "type": "ynng",
+          "questions": [
+            {
+              "number": 27,
+              "type": "ynng",
+              "prompt": "Extensive professional training reliably protects experienced specialists against the cognitive effects of sleep loss.",
+              "answer": "NO",
+              "explanation": "Paragraph A calls this belief a 'comforting myth' that cognitive neuroscience has 'systematically dismantled'. (অভিজ্ঞ প্রশিক্ষণ ঘুমের অভাবজনিত ক্ষতি থেকে রক্ষা করে—এই ধারণাটি একটি ভ্রান্তি।)"
+            },
+            {
+              "number": 28,
+              "type": "ynng",
+              "prompt": "People who regularly sleep six hours a night are usually accurate judges of how impaired their alertness has become.",
+              "answer": "NO",
+              "explanation": "Paragraph B shows that participants sleeping six hours per night had severe deficits yet 'reported feeling only mildly tired, genuinely convinced that they had adapted'. (তারা নিজেদের ক্লান্তির মাত্রা সঠিকভাবে বুঝতে পারেন না।)"
+            },
+            {
+              "number": 29,
+              "type": "ynng",
+              "prompt": "Female surgeons experience less cognitive tunnelling during overnight shifts than male surgeons.",
+              "answer": "NOT GIVEN",
+              "explanation": "The passage discusses surgical triage exercises in Paragraph C but makes no comparison between male and female surgeons. (নারী ও পুরুষ সার্জনদের মধ্যে কোনো তুলনা প্যাসেজে নেই।)"
+            },
+            {
+              "number": 30,
+              "type": "ynng",
+              "prompt": "Shorter hospital shifts automatically eliminate all communication-related medical errors.",
+              "answer": "NO",
+              "explanation": "Paragraph D warns that shorter shifts multiply patient handovers and, without standardised checklists, 'vital clinical details can slip through the cracks'. (ছোট শিফটে হ্যান্ডওভার বেড়ে যায়, ফলে স্ট্যান্ডার্ড চেকলিস্ট না থাকলে তথ্য বাদ পড়তে পারে।)"
+            },
+            {
+              "number": 31,
+              "type": "ynng",
+              "prompt": "Fatigue reporting systems will fail if staff worry that admitting exhaustion could harm their careers.",
+              "answer": "YES",
+              "explanation": "Paragraph F states that as long as staff 'fear subtle career penalties for declaring themselves unfit for duty, fatigue reporting protocols will remain decorative paperwork'. (ক্যারিয়ারের ক্ষতির ভয় থাকলে ফ্যাটিগ রিপোর্টিং কার্যকর হবে না।)"
+            }
+          ]
+        },
+        {
+          "id": "p3-g2",
+          "rangeLabel": "Questions 32–36",
+          "instruction": "Choose the correct letter, A, B, C or D.",
+          "type": "mcq",
+          "questions": [
+            {
+              "number": 32,
+              "type": "mcq",
+              "prompt": "What does functional neuroimaging demonstrate after twenty-four hours without sleep?",
+              "options": [
+                "A. Metabolic activity increases in the prefrontal cortex to compensate for fatigue.",
+                "B. Prefrontal cortex activity drops to a level similar to legal alcohol intoxication.",
+                "C. Impulse inhibition remains intact even though reaction speed declines.",
+                "D. Only untrained beginners show measurable reductions in brain metabolism."
+              ],
+              "answer": "B",
+              "explanation": "Paragraph A notes that 24 hours of wakefulness suppresses prefrontal cortex activity 'to a degree comparable with legal alcohol intoxication'. (২৪ ঘণ্টা না ঘুমালে প্রিফ্রন্টাল কর্টেক্সের কার্যকারিতা অ্যালকোহল গ্রহণের মতো কমে যায়।)"
+            },
+            {
+              "number": 33,
+              "type": "mcq",
+              "prompt": "In Paragraph C, what is meant by 'cognitive tunnelling'?",
+              "options": [
+                "A. Focusing exclusively on one initial idea while ignoring conflicting evidence",
+                "B. Forgetting how to operate routine cockpit or surgical instruments",
+                "C. Refusing to make any decision during a rapidly changing crisis",
+                "D. Losing peripheral eyesight under bright hospital lighting"
+              ],
+              "answer": "A",
+              "explanation": "Paragraph C defines cognitive tunnelling as 'fixating rigidly on an initial diagnosis or instrument reading while overlooking contradictory cues'. (প্রাথমিক ধারণায় আটকে থেকে বিপরীত সংকেত উপেক্ষা করা।)"
+            },
+            {
+              "number": 34,
+              "type": "mcq",
+              "prompt": "How did sleep deprivation affect participants in simulated trading and surgical triage exercises?",
+              "options": [
+                "A. They became overly cautious and delayed urgent decisions.",
+                "B. They took riskier shortcuts while remaining highly confident in their choices.",
+                "C. They delegated complex judgments to rested colleagues.",
+                "D. They recognised their mistakes immediately after finishing each round."
+              ],
+              "answer": "B",
+              "explanation": "Paragraph C reports that they 'took markedly riskier shortcuts than rested peers, yet expressed equal or greater confidence in their flawed choices'. (তারা ঝুঁকিপূর্ণ শর্টকাট নিয়েছিল এবং তবুও আত্মবিশ্বাসী ছিল।)"
+            },
+            {
+              "number": 35,
+              "type": "mcq",
+              "prompt": "Why do progressive safety organisations favour circadian-based scheduling over simple hour limits?",
+              "options": [
+                "A. Hour limits are illegal in commercial aviation.",
+                "B. Alertness drops sharply during early-morning hours regardless of shift length.",
+                "C. Circadian schedules allow organisations to extend total working hours.",
+                "D. Wearable sensors replace the need for in-flight rest breaks."
+              ],
+              "answer": "B",
+              "explanation": "Paragraph E explains that 'alertness plunges sharply between two and five o'clock in the morning, regardless of total hours worked'. (ভোর ২টা থেকে ৫টার মধ্যে সতর্কতা তীব্রভাবে কমে যায়।)"
+            },
+            {
+              "number": 36,
+              "type": "mcq",
+              "prompt": "What is the writer's main conclusion in Paragraph F?",
+              "options": [
+                "A. Automated sensors are more reliable than human judgment in detecting fatigue.",
+                "B. Junior officers should be excluded from overnight emergency rosters.",
+                "C. Leadership and workplace culture must support honest admissions of fatigue.",
+                "D. High-reliability organisations have already solved cultural resistance to rest."
+              ],
+              "answer": "C",
+              "explanation": "Paragraph F concludes that leaders must 'model rest openly and treat a candid admission of exhaustion... as an essential act of professional integrity'. (কর্মক্ষেত্রে ক্লান্তি স্বীকার করার নিরাপদ সংস্কৃতি গড়ে তোলা জরুরি।)"
+            }
+          ]
+        },
+        {
+          "id": "p3-g3",
+          "rangeLabel": "Questions 37–40",
+          "instruction": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+          "type": "fill",
+          "questions": [
+            {
+              "number": 37,
+              "type": "fill",
+              "prompt": "Sleep loss impairs ___, preventing people from accurately judging their own mental sharpness.",
+              "answer": "metacognition",
+              "explanation": "Paragraph B: 'a subtle distortion of metacognition: the brain's ability to evaluate its own accuracy'. (সঠিক শব্দ: metacognition।)"
+            },
+            {
+              "number": 38,
+              "type": "fill",
+              "prompt": "When shift lengths are reduced in hospitals, standardised ___ are needed to prevent details from being lost during handovers.",
+              "answer": "checklists",
+              "explanation": "Paragraph D: 'rigorously structured using standardised checklists'. (সঠিক শব্দ: checklists।)"
+            },
+            {
+              "number": 39,
+              "type": "fill",
+              "prompt": "On ultra-long-haul flights, cabin lighting is adjusted to control the body's release of ___.",
+              "answer": "melatonin",
+              "explanation": "Paragraph E: 'strategic cabin lighting tuned to suppress or permit melatonin release'. (সঠিক শব্দ: melatonin।)"
+            },
+            {
+              "number": 40,
+              "type": "fill",
+              "prompt": "Airlines also use wearable ___ sensors to identify cumulative sleep debt before departure.",
+              "answer": "actigraphy",
+              "explanation": "Paragraph E: 'wearable actigraphy sensors that flag cumulative sleep debt'. (সঠিক শব্দ: actigraphy।)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
