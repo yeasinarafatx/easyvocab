@@ -751,50 +751,52 @@ export default function PlayGameLevelPage() {
                     )}
                   </div>
 
-                  {/* Shuffled Word Tile Bank */}
-                  <div className="flex flex-wrap items-center justify-center gap-2 py-1">
-                    {(activeRound.shuffledTokens ?? []).map((tile) => {
-                      const isUsed = placedIds.has(tile.id);
-                      return (
-                        <button
-                          key={tile.id}
-                          type="button"
-                          disabled={isUsed || Boolean(feedback)}
-                          onClick={() => handleTapTileFromBank(tile)}
-                          className={`rounded-xl border border-b-2 px-3.5 py-2 text-sm font-extrabold transition-colors sm:px-4 sm:py-2.5 sm:text-base ${
-                            isUsed
-                              ? "border-white/10 bg-white/[0.03] text-transparent cursor-default select-none"
-                              : "cursor-pointer border-white/25 border-b-cyan-300/45 bg-slate-800/90 text-white shadow-md hover:border-cyan-200/60 hover:bg-slate-700/90"
-                          }`}
-                        >
-                          {tile.text}
-                        </button>
-                      );
-                    })}
-                  </div>
-
+                  {/* Shuffled Word Tile Bank & Check Row (swaps cleanly with Feedback card so height never grows) */}
                   {!feedback ? (
-                    <div className="flex items-center justify-between gap-2.5 pt-1">
-                      <button
-                        type="button"
-                        disabled={placedTiles.length === 0}
-                        onClick={() => {
-                          playSound("prev");
-                          setPlacedTiles([]);
-                        }}
-                        className="cursor-pointer rounded-xl border border-white/15 bg-white/8 px-4 py-3 text-xs font-bold text-slate-200 transition-colors hover:bg-white/15 disabled:cursor-not-allowed disabled:opacity-35 sm:text-sm"
-                      >
-                        মুছুন
-                      </button>
-                      <button
-                        type="button"
-                        disabled={placedTiles.length < (activeRound.correctTokens?.length ?? 1)}
-                        onClick={handleCheckTiles}
-                        className="flex-1 cursor-pointer rounded-2xl bg-gradient-to-r from-cyan-300 to-emerald-300 px-5 py-3 text-sm font-extrabold text-[#0f0f1a] shadow-lg transition hover:brightness-110 disabled:cursor-not-allowed disabled:opacity-35 sm:text-base"
-                      >
-                        যাচাই করুন ✓
-                      </button>
-                    </div>
+                    <>
+                      <div className="flex flex-wrap items-center justify-center gap-2 py-1">
+                        {(activeRound.shuffledTokens ?? []).map((tile) => {
+                          const isUsed = placedIds.has(tile.id);
+                          return (
+                            <button
+                              key={tile.id}
+                              type="button"
+                              disabled={isUsed}
+                              onClick={() => handleTapTileFromBank(tile)}
+                              className={`rounded-xl border border-b-2 px-3.5 py-2 text-sm font-extrabold transition-colors sm:px-4 sm:py-2.5 sm:text-base ${
+                                isUsed
+                                  ? "border-white/10 bg-white/[0.03] text-transparent cursor-default select-none"
+                                  : "cursor-pointer border-white/25 border-b-cyan-300/45 bg-slate-800/90 text-white shadow-md hover:border-cyan-200/60 hover:bg-slate-700/90"
+                              }`}
+                            >
+                              {tile.text}
+                            </button>
+                          );
+                        })}
+                      </div>
+
+                      <div className="flex items-center justify-between gap-2.5 pt-1">
+                        <button
+                          type="button"
+                          disabled={placedTiles.length === 0}
+                          onClick={() => {
+                            playSound("prev");
+                            setPlacedTiles([]);
+                          }}
+                          className="cursor-pointer rounded-xl border border-white/15 bg-white/8 px-4 py-3 text-xs font-bold text-slate-200 transition-colors hover:bg-white/15 disabled:cursor-not-allowed disabled:opacity-35 sm:text-sm"
+                        >
+                          মুছুন
+                        </button>
+                        <button
+                          type="button"
+                          disabled={placedTiles.length < (activeRound.correctTokens?.length ?? 1)}
+                          onClick={handleCheckTiles}
+                          className="flex-1 cursor-pointer rounded-2xl bg-gradient-to-r from-cyan-300 to-emerald-300 px-5 py-3 text-sm font-extrabold text-[#0f0f1a] shadow-lg transition hover:brightness-110 disabled:cursor-not-allowed disabled:opacity-35 sm:text-base"
+                        >
+                          যাচাই করুন ✓
+                        </button>
+                      </div>
+                    </>
                   ) : null}
                 </div>
               ) : null}
@@ -883,29 +885,15 @@ export default function PlayGameLevelPage() {
                     )}
                   </div>
 
-                  {/* 3 Clean Tappable Reply Cards */}
-                  <div className="space-y-2">
-                    {(activeRound.chatOptions ?? []).map((opt) => {
-                      const isPicked = selectedChoice === opt.text;
-                      let btnClass =
-                        "border-white/15 bg-slate-800/80 hover:border-cyan-300/50 hover:bg-slate-800";
-                      if (feedback) {
-                        if (opt.isCorrect) {
-                          btnClass = "border-emerald-300/75 bg-emerald-400/20";
-                        } else if (isPicked && !opt.isCorrect) {
-                          btnClass = "border-rose-400/75 bg-rose-500/20";
-                        } else {
-                          btnClass = "border-white/10 bg-white/[0.03] opacity-45";
-                        }
-                      }
-
-                      return (
+                  {/* 3 Clean Tappable Reply Cards (hidden once answered so Feedback + Next fits in-place with zero scroll) */}
+                  {!feedback ? (
+                    <div className="space-y-2">
+                      {(activeRound.chatOptions ?? []).map((opt) => (
                         <button
                           key={opt.text}
                           type="button"
-                          disabled={Boolean(feedback)}
                           onClick={() => handlePickChatOption(opt)}
-                          className={`flex w-full cursor-pointer items-center justify-between gap-2.5 rounded-2xl border border-b-2 px-3.5 py-2.5 text-left transition-colors disabled:cursor-default sm:px-4 sm:py-3 ${btnClass}`}
+                          className="flex w-full cursor-pointer items-center justify-between gap-2.5 rounded-2xl border border-b-2 border-white/15 bg-slate-800/80 px-3.5 py-2.5 text-left transition-colors hover:border-cyan-300/50 hover:bg-slate-800 sm:px-4 sm:py-3"
                         >
                           <div className="min-w-0 flex-1">
                             <p className="text-sm font-extrabold leading-snug text-white sm:text-base">
@@ -915,19 +903,13 @@ export default function PlayGameLevelPage() {
                               {opt.bangla}
                             </p>
                           </div>
-                          {feedback && opt.isCorrect ? (
-                            <span className="shrink-0 text-base sm:text-lg">✅</span>
-                          ) : feedback && isPicked && !opt.isCorrect ? (
-                            <span className="shrink-0 text-base sm:text-lg">❌</span>
-                          ) : (
-                            <span className="shrink-0 rounded-lg border border-cyan-300/30 bg-cyan-400/10 px-2 py-1 text-[11px] font-bold text-cyan-200 sm:text-xs">
-                              <span className="hidden sm:inline">পাঠান </span>→
-                            </span>
-                          )}
+                          <span className="shrink-0 rounded-lg border border-cyan-300/30 bg-cyan-400/10 px-2 py-1 text-[11px] font-bold text-cyan-200 sm:text-xs">
+                            <span className="hidden sm:inline">পাঠান </span>→
+                          </span>
                         </button>
-                      );
-                    })}
-                  </div>
+                      ))}
+                    </div>
+                  ) : null}
                 </div>
               ) : null}
 
@@ -969,48 +951,30 @@ export default function PlayGameLevelPage() {
                     </div>
                   </div>
 
-                  {/* 3 Big Choice Pills */}
-                  <div className="grid grid-cols-3 gap-2 sm:gap-3">
-                    {(activeRound.fillChoices ?? []).map((choice) => {
-                      const isRight =
-                        choice.toLowerCase().trim() ===
-                        (activeRound.fillAnswer || "").toLowerCase().trim();
-                      const isPicked = selectedChoice === choice;
-
-                      let cls =
-                        "border-white/25 border-b-cyan-300/45 bg-slate-800/90 text-white hover:border-cyan-200/70 hover:bg-slate-700/90";
-                      if (feedback) {
-                        if (isRight) {
-                          cls = "border-emerald-300 bg-emerald-400/25 text-emerald-100";
-                        } else if (isPicked) {
-                          cls = "border-rose-400 bg-rose-500/25 text-rose-100";
-                        } else {
-                          cls = "border-white/10 bg-white/[0.03] text-slate-400 opacity-50";
-                        }
-                      }
-
-                      return (
+                  {/* 3 Big Choice Pills (swaps cleanly with Feedback card once answered) */}
+                  {!feedback ? (
+                    <div className="grid grid-cols-3 gap-2 sm:gap-3">
+                      {(activeRound.fillChoices ?? []).map((choice) => (
                         <button
                           key={choice}
                           type="button"
-                          disabled={Boolean(feedback)}
                           onClick={() => handlePickFillChoice(choice)}
-                          className={`cursor-pointer break-words rounded-2xl border border-b-2 px-2 py-3 text-center text-xs font-black transition-colors disabled:cursor-default sm:px-3 sm:py-4 sm:text-base ${cls}`}
+                          className="cursor-pointer break-words rounded-2xl border border-b-2 border-white/25 border-b-cyan-300/45 bg-slate-800/90 px-2 py-3 text-center text-xs font-black text-white transition-colors hover:border-cyan-200/70 hover:bg-slate-700/90 sm:px-3 sm:py-4 sm:text-base"
                         >
                           {choice}
                         </button>
-                      );
-                    })}
-                  </div>
+                      ))}
+                    </div>
+                  ) : null}
                 </div>
               ) : null}
 
               {/* ============================================================
-                  BOTTOM FEEDBACK & CONTINUE BAR (DUOLINGO STYLE)
+                  BOTTOM FEEDBACK & CONTINUE BAR (IN-PLACE, ZERO SCROLL)
                  ============================================================ */}
               {feedback ? (
                 <div
-                  className={`mt-4 rounded-2xl border p-3.5 sm:p-4 ${
+                  className={`mt-3 rounded-2xl border p-3 sm:p-4 ${
                     feedback.correct
                       ? "border-emerald-300/50 bg-emerald-400/15"
                       : "border-rose-400/50 bg-rose-500/15"
