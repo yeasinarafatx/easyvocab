@@ -109,8 +109,8 @@ export async function GET(request: Request) {
     } else {
       list = Array.from(profileMap.entries()).map(([id, prof]) => ({
         id,
-        name: prof.full_name?.trim() || "Learner",
-        email: "",
+        name: prof.full_name?.trim() || (id === verified.user.id ? verified.user.email?.split("@")[0] || "Admin" : "Learner"),
+        email: id === verified.user.id ? verified.user.email ?? "" : "",
         mobile: mobileMap.get(id) || "",
         isPremium: Boolean(prof.is_premium),
         premiumUnlockedAt: prof.premium_unlocked_at ?? null,
@@ -124,7 +124,12 @@ export async function GET(request: Request) {
       return Date.parse(b.createdAt || "0") - Date.parse(a.createdAt || "0");
     });
 
-    return NextResponse.json({ ok: true, users: list });
+    return NextResponse.json({
+      ok: true,
+      users: list,
+      localFallback: !hasAdminClient,
+      adminEmail: verified.user.email ?? "",
+    });
   } catch (err: unknown) {
     const message = err instanceof Error ? err.message : "Failed to load users";
     return NextResponse.json({ ok: false, error: message }, { status: 500 });

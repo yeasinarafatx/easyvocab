@@ -8,6 +8,8 @@ type PersonalNote = {
   title: string;
   message: string;
   bannerText: string;
+  popupEnabled?: boolean;
+  popupMode?: "once" | "every_visit";
   updatedAt: string;
 };
 
@@ -40,11 +42,15 @@ export default function PersonalNoteBannerAndModal({
 
         setNote(payload.note);
 
-        if (showPopup && typeof window !== "undefined") {
+        const isPopupEnabled = payload.note.popupEnabled !== false;
+        const mode = payload.note.popupMode === "once" ? "once" : "every_visit";
+
+        if (showPopup && isPopupEnabled && typeof window !== "undefined") {
           const seenKey = `vocabspeak_personal_note_seen_${payload.note.updatedAt}`;
-          if (!window.sessionStorage.getItem(seenKey)) {
+          const storage = mode === "once" ? window.localStorage : window.sessionStorage;
+          if (!storage.getItem(seenKey)) {
             setModalOpen(true);
-            window.sessionStorage.setItem(seenKey, "1");
+            storage.setItem(seenKey, "1");
           }
         }
       } catch {

@@ -16,6 +16,8 @@ export type PersonalUserNoteRecord = {
   title: string;
   message: string;
   bannerText: string;
+  popupEnabled: boolean;
+  popupMode: "once" | "every_visit";
   updatedAt: string;
 };
 
@@ -89,26 +91,32 @@ export async function POST(request: Request) {
       title?: string;
       message?: string;
       bannerText?: string;
+      popupEnabled?: boolean;
+      popupMode?: "once" | "every_visit";
     };
 
     const email = (body.email || "").trim().toLowerCase();
     const message = (body.message || "").trim();
     const title = (body.title || "তোমার জন্য একটি স্পেশাল নোট 💛").trim();
     const bannerText = (body.bannerText || message).trim();
+    const popupEnabled = typeof body.popupEnabled === "boolean" ? body.popupEnabled : true;
+    const popupMode: "once" | "every_visit" = body.popupMode === "once" ? "once" : "every_visit";
 
     if (!email || !email.includes("@")) {
       return NextResponse.json({ ok: false, error: "সঠিক ইমেইল অ্যাড্রেস দিন।" }, { status: 400 });
     }
-    if (!message) {
-      return NextResponse.json({ ok: false, error: "মেসেজ লিখুন।" }, { status: 400 });
+    if (!message && !bannerText) {
+      return NextResponse.json({ ok: false, error: "মেসেজ বা ড্যাশবোর্ড নোট লিখুন।" }, { status: 400 });
     }
 
     const map = await readNotesMap(verified.admin);
     const record: PersonalUserNoteRecord = {
       email,
       title,
-      message,
+      message: message || bannerText,
       bannerText,
+      popupEnabled,
+      popupMode,
       updatedAt: new Date().toISOString(),
     };
     map[email] = record;

@@ -22,6 +22,8 @@ type PersonalNoteItem = {
   title: string;
   message: string;
   bannerText: string;
+  popupEnabled?: boolean;
+  popupMode?: "once" | "every_visit";
   updatedAt: string;
 };
 
@@ -30,6 +32,8 @@ export default function AdminUsersPage() {
   const [loading, setLoading] = useState(true);
   const [isAdmin, setIsAdmin] = useState(false);
   const [users, setUsers] = useState<AdminUserItem[]>([]);
+  const [localFallback, setLocalFallback] = useState(false);
+  const [adminEmail, setAdminEmail] = useState("");
   const [searchQuery, setSearchQuery] = useState("");
   const [filterTab, setFilterTab] = useState<FilterTab>("all");
   const [busyUserId, setBusyUserId] = useState<string | null>(null);
@@ -42,6 +46,9 @@ export default function AdminUsersPage() {
   const [noteTitle, setNoteTitle] = useState("তোমার জন্য একটি স্পেশাল নোট 💛");
   const [noteBanner, setNoteBanner] = useState("");
   const [noteMessage, setNoteMessage] = useState("");
+  const [notePopupEnabled, setNotePopupEnabled] = useState(true);
+  const [notePopupMode, setNotePopupMode] = useState<"once" | "every_visit">("every_visit");
+  const [previewOpen, setPreviewOpen] = useState(false);
   const [savingNote, setSavingNote] = useState(false);
 
   const loadPersonalNotes = useCallback(async (token: string) => {
@@ -81,6 +88,8 @@ export default function AdminUsersPage() {
     const payload = (await res.json()) as {
       ok?: boolean;
       users?: AdminUserItem[];
+      localFallback?: boolean;
+      adminEmail?: string;
       error?: string;
     };
 
@@ -94,6 +103,8 @@ export default function AdminUsersPage() {
 
     setIsAdmin(true);
     setUsers(payload.users ?? []);
+    setLocalFallback(Boolean(payload.localFallback));
+    if (payload.adminEmail) setAdminEmail(payload.adminEmail);
     void loadPersonalNotes(token);
     setLoading(false);
   }, [router, loadPersonalNotes]);
@@ -130,6 +141,8 @@ export default function AdminUsersPage() {
           title: noteTitle.trim() || "তোমার জন্য একটি স্পেশাল নোট 💛",
           bannerText: noteBanner.trim() || noteMessage.trim(),
           message: noteMessage.trim(),
+          popupEnabled: notePopupEnabled,
+          popupMode: notePopupMode,
         }),
       });
       const payload = (await res.json()) as { ok?: boolean; error?: string };
@@ -137,10 +150,40 @@ export default function AdminUsersPage() {
         setError(payload.error || "নোট সেভ করা যায়নি।");
         return;
       }
-      setNotice(`💌 ${cleanEmail}-এর জন্য সারাজীবনের স্পেশাল নোট সেভ হয়েছে! অ্যাপ খুললেই পপআপ + ড্যাশবোর্ডে দেখাবে।`);
+      setNotice(
+        `💌 ${cleanEmail}-এর নোট সেভ হয়েছে! (ড্যাশবোর্ড টেক্সট: পার্মানেন্ট · পপআপ: ${
+          notePopupEnabled ? (notePopupMode === "once" ? "একবার" : "প্রতিবার") : "অফ"
+        })`
+      );
       await loadPersonalNotes(token);
     } finally {
       setSavingNote(false);
+    }
+  };
+
+  const handleQuickTogglePopup = async (pn: PersonalNoteItem) => {
+    const { data: sessionData } = await supabase.auth.getSession();
+    const token = sessionData.session?.access_token;
+    if (!token) return;
+    const nextEnabled = pn.popupEnabled === false ? true : false;
+    const res = await fetch("/api/admin/user-notes", {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+        Authorization: `Bearer ${token}`,
+      },
+      body: JSON.stringify({
+        email: pn.email,
+        title: pn.title,
+        bannerText: pn.bannerText,
+        message: pn.message,
+        popupEnabled: nextEnabled,
+        popupMode: pn.popupMode ?? "every_visit",
+      }),
+    });
+    if (res.ok) {
+      setNotice(`${pn.email}-এর পপআপ ${nextEnabled ? "চালু (ON)" : "বন্ধ (OFF)"} করা হয়েছে। (ড্যাশবোর্ড টেক্সট পার্মানেন্ট থাকবে)`);
+      await loadPersonalNotes(token);
     }
   };
 
@@ -369,14 +412,72 @@ export default function AdminUsersPage() {
               />
             </div>
 
+            {/* Popup ON/OFF & Frequency Controls */}
+            <div className="mt-3 flex flex-wrap items-center gap-3 rounded-xl border border-white/10 bg-black/25 px-3 py-2.5">
+              <label className="inline-flex cursor-pointer items-center gap-2 text-xs font-bold text-slate-200">
+                <input
+                  type="checkbox"
+                  checked={notePopupEnabled}
+                  onChange={(e) => setNotePopupEnabled(e.target.checked)}
+                  className="h-4 w-4 accent-amber-400"
+                />
+                <span>পপআপ চালু রাখুন (চাইলে যেকোনো সময় অফ করতে পারবেন)</span>
+              </label>
+
+              {notePopupEnabled ? (
+                <div className="flex items-center gap-1.5">
+                  <button
+                    type="button"
+                    onClick={() => setNotePopupMode("every_visit")}
+                    className={`cursor-pointer rounded-lg border px-2.5 py-1 text-[11px] font-bold transition ${
+                      notePopupMode === "every_visit"
+                        ? "border-amber-300/60 bg-amber-400/20 text-amber-100"
+                        : "border-white/15 bg-white/5 text-slate-300 hover:bg-white/10"
+                    }`}
+                  >
+                    প্রতিবার অ্যাপ খুললে
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => setNotePopupMode("once")}
+                    className={`cursor-pointer rounded-lg border px-2.5 py-1 text-[11px] font-bold transition ${
+                      notePopupMode === "once"
+                        ? "border-cyan-300/60 bg-cyan-400/20 text-cyan-100"
+                        : "border-white/15 bg-white/5 text-slate-300 hover:bg-white/10"
+                    }`}
+                  >
+                    শুধু একবার
+                  </button>
+                </div>
+              ) : null}
+            </div>
+
             <div className="mt-3 flex flex-wrap items-center justify-between gap-2">
-              <button
-                type="submit"
-                disabled={savingNote}
-                className="cursor-pointer rounded-xl bg-gradient-to-r from-amber-300 to-orange-400 px-4 py-2 text-xs font-black text-[#0f0f1a] shadow-md shadow-amber-500/20 transition hover:brightness-110 disabled:opacity-50 sm:text-sm"
-              >
-                {savingNote ? "সেভ হচ্ছে..." : "💌 পার্মানেন্ট নোট সেভ করুন"}
-              </button>
+              <div className="flex flex-wrap items-center gap-2">
+                <button
+                  type="submit"
+                  disabled={savingNote}
+                  className="cursor-pointer rounded-xl bg-gradient-to-r from-amber-300 to-orange-400 px-4 py-2 text-xs font-black text-[#0f0f1a] shadow-md shadow-amber-500/20 transition hover:brightness-110 disabled:opacity-50 sm:text-sm"
+                >
+                  {savingNote ? "সেভ হচ্ছে..." : "💌 পার্মানেন্ট নোট সেভ করুন"}
+                </button>
+                <button
+                  type="button"
+                  onClick={() => setPreviewOpen(true)}
+                  className="cursor-pointer rounded-xl border border-cyan-300/40 bg-cyan-400/15 px-3.5 py-2 text-xs font-bold text-cyan-100 transition hover:bg-cyan-400/25"
+                >
+                  👁️ পপআপ প্রিভিউ
+                </button>
+                {adminEmail ? (
+                  <button
+                    type="button"
+                    onClick={() => setNoteEmail(adminEmail)}
+                    className="cursor-pointer rounded-xl border border-emerald-300/40 bg-emerald-400/15 px-3.5 py-2 text-xs font-bold text-emerald-100 transition hover:bg-emerald-400/25"
+                  >
+                    🧪 নিজের ইমেইলে ট্রাই
+                  </button>
+                ) : null}
+              </div>
               {personalNotes.length > 0 ? (
                 <span className="text-[11px] font-bold text-amber-200/90">
                   অ্যাক্টিভ নোট: {personalNotes.length}টি
@@ -386,41 +487,74 @@ export default function AdminUsersPage() {
 
             {personalNotes.length > 0 ? (
               <div className="mt-3.5 space-y-2 border-t border-white/10 pt-3">
-                {personalNotes.map((pn) => (
-                  <div
-                    key={pn.email}
-                    className="flex flex-wrap items-center justify-between gap-2 rounded-xl border border-amber-300/20 bg-black/30 px-3 py-2"
-                  >
-                    <div className="min-w-0 flex-1">
-                      <p className="truncate text-xs font-extrabold text-amber-200">{pn.email}</p>
-                      <p className="truncate text-[11px] text-slate-300">{pn.bannerText || pn.message}</p>
+                {personalNotes.map((pn) => {
+                  const popOn = pn.popupEnabled !== false;
+                  return (
+                    <div
+                      key={pn.email}
+                      className="flex flex-wrap items-center justify-between gap-2 rounded-xl border border-amber-300/20 bg-black/30 px-3 py-2"
+                    >
+                      <div className="min-w-0 flex-1">
+                        <div className="flex flex-wrap items-center gap-1.5">
+                          <p className="truncate text-xs font-extrabold text-amber-200">{pn.email}</p>
+                          <span
+                            className={`rounded-full border px-2 py-0.5 text-[9.5px] font-bold ${
+                              popOn
+                                ? "border-emerald-300/40 bg-emerald-400/15 text-emerald-200"
+                                : "border-slate-500/40 bg-slate-700/30 text-slate-300"
+                            }`}
+                          >
+                            {popOn ? `Popup: ${pn.popupMode === "once" ? "একবার" : "প্রতিবার"}` : "Popup: OFF"}
+                          </span>
+                        </div>
+                        <p className="truncate text-[11px] text-slate-300">{pn.bannerText || pn.message}</p>
+                      </div>
+                      <div className="flex items-center gap-1.5">
+                        <button
+                          type="button"
+                          onClick={() => void handleQuickTogglePopup(pn)}
+                          className={`cursor-pointer rounded-lg border px-2.5 py-1 text-[11px] font-bold ${
+                            popOn
+                              ? "border-amber-300/35 bg-amber-400/15 text-amber-200 hover:bg-amber-400/25"
+                              : "border-emerald-300/35 bg-emerald-400/15 text-emerald-200 hover:bg-emerald-400/25"
+                          }`}
+                        >
+                          {popOn ? "Popup Off" : "Popup On"}
+                        </button>
+                        <button
+                          type="button"
+                          onClick={() => {
+                            setNoteEmail(pn.email);
+                            setNoteTitle(pn.title);
+                            setNoteBanner(pn.bannerText);
+                            setNoteMessage(pn.message);
+                            setNotePopupEnabled(pn.popupEnabled !== false);
+                            setNotePopupMode(pn.popupMode === "once" ? "once" : "every_visit");
+                          }}
+                          className="cursor-pointer rounded-lg border border-cyan-300/35 bg-cyan-400/15 px-2.5 py-1 text-[11px] font-bold text-cyan-100 hover:bg-cyan-400/25"
+                        >
+                          Edit
+                        </button>
+                        <button
+                          type="button"
+                          onClick={() => void handleDeletePersonalNote(pn.email)}
+                          className="cursor-pointer rounded-lg border border-rose-400/35 bg-rose-500/15 px-2.5 py-1 text-[11px] font-bold text-rose-200 hover:bg-rose-500/25"
+                        >
+                          Delete
+                        </button>
+                      </div>
                     </div>
-                    <div className="flex items-center gap-1.5">
-                      <button
-                        type="button"
-                        onClick={() => {
-                          setNoteEmail(pn.email);
-                          setNoteTitle(pn.title);
-                          setNoteBanner(pn.bannerText);
-                          setNoteMessage(pn.message);
-                        }}
-                        className="cursor-pointer rounded-lg border border-cyan-300/35 bg-cyan-400/15 px-2.5 py-1 text-[11px] font-bold text-cyan-100 hover:bg-cyan-400/25"
-                      >
-                        Edit
-                      </button>
-                      <button
-                        type="button"
-                        onClick={() => void handleDeletePersonalNote(pn.email)}
-                        className="cursor-pointer rounded-lg border border-rose-400/35 bg-rose-500/15 px-2.5 py-1 text-[11px] font-bold text-rose-200 hover:bg-rose-500/25"
-                      >
-                        Delete
-                      </button>
-                    </div>
-                  </div>
-                ))}
+                  );
+                })}
               </div>
             ) : null}
           </form>
+
+          {localFallback ? (
+            <div className="mt-4 rounded-xl border border-cyan-300/30 bg-cyan-400/10 px-3.5 py-2.5 text-xs font-semibold text-cyan-100">
+              ℹ️ লোকালহোস্টে `SUPABASE_SERVICE_ROLE_KEY` না থাকায় শুধু আপনার নিজের অ্যাকাউন্ট দেখাচ্ছে। লাইভ সাইট (<strong>vocabspeak.me/admin/users</strong>)-এ সব ইউজারের নাম, ইমেইল ও প্রিমিয়াম/ফ্রি লিস্ট একসাথে দেখা যাবে।
+            </div>
+          ) : null}
 
           {/* Search & Filter Tabs */}
           <div className="mt-5 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
@@ -548,6 +682,55 @@ export default function AdminUsersPage() {
           </div>
         </section>
       </main>
+
+      {/* Admin Live Popup Preview Modal */}
+      {previewOpen ? (
+        <div
+          className="fixed inset-0 z-50 flex items-center justify-center bg-black/75 p-2.5 backdrop-blur-sm sm:p-4"
+          onClick={() => setPreviewOpen(false)}
+        >
+          <div
+            role="dialog"
+            aria-modal="true"
+            onClick={(e) => e.stopPropagation()}
+            className="flex max-h-[92dvh] w-full max-w-md flex-col overflow-hidden rounded-2xl border border-amber-300/40 bg-gradient-to-b from-[#161224] via-[#0d1322] to-[#060912] text-slate-100 shadow-2xl shadow-black/80 shadow-[inset_0_1px_0_rgba(255,255,255,0.14)]"
+          >
+            <div className="flex shrink-0 items-center justify-between gap-2 border-b border-white/10 px-4 py-3">
+              <div className="flex min-w-0 items-center gap-2">
+                <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-xl border border-amber-300/40 bg-amber-400/15 text-base">
+                  💌
+                </span>
+                <h3 className="truncate text-sm font-black text-amber-200 sm:text-base">
+                  {noteTitle.trim() || "তোমার জন্য একটি স্পেশাল নোট 💛"}
+                </h3>
+              </div>
+              <button
+                type="button"
+                onClick={() => setPreviewOpen(false)}
+                className="flex h-8 w-8 shrink-0 cursor-pointer items-center justify-center rounded-lg border border-white/15 bg-white/10 text-xs font-bold text-slate-200 hover:bg-white/20"
+              >
+                ✕
+              </button>
+            </div>
+            <div className="overflow-y-auto px-4 py-4 sm:px-5 sm:py-5">
+              <div className="rounded-xl border border-amber-300/20 bg-white/[0.04] p-3.5 sm:p-4">
+                <p className="whitespace-pre-line break-words text-sm font-semibold leading-relaxed text-slate-100 sm:text-[15px]">
+                  {noteMessage.trim() || "এখানে আপনার লেখা স্পেশাল মেসেজটি দেখাবে..."}
+                </p>
+              </div>
+            </div>
+            <div className="shrink-0 border-t border-white/10 bg-black/25 px-4 py-3">
+              <button
+                type="button"
+                onClick={() => setPreviewOpen(false)}
+                className="w-full cursor-pointer rounded-xl bg-gradient-to-r from-amber-300 to-orange-400 px-4 py-2.5 text-sm font-black text-[#0f0f1a] shadow-lg shadow-amber-500/20 transition hover:brightness-110"
+              >
+                ধন্যবাদ 💛
+              </button>
+            </div>
+          </div>
+        </div>
+      ) : null}
     </div>
   );
 }
