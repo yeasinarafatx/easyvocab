@@ -402,7 +402,7 @@ export default function IeltsReadingExamPage() {
 
   return (
     <div
-      className={`flex min-h-[100dvh] flex-col font-[Arial,Helvetica,sans-serif] lg:h-[100dvh] lg:overflow-hidden ${theme.pageBg}`}
+      className={`flex min-h-[100dvh] w-full max-w-full flex-col overflow-x-hidden font-[Arial,Helvetica,sans-serif] lg:h-[100dvh] lg:overflow-hidden ${theme.pageBg}`}
     >
       {/* 1. OFFICIAL IDP / BRITISH COUNCIL TOP EXAM HEADER */}
       <header className={`sticky top-0 z-30 shrink-0 border-b px-3 py-2 sm:px-5 ${theme.headerBg}`}>

@@ -15,15 +15,33 @@ import {
   type IeltsMockAttempt,
 } from "@/lib/ieltsMockProgress";
 import { fetchPremiumSnapshot, getCachedPremiumSnapshotSync } from "@/lib/premium";
+import { supabase } from "@/lib/supabase";
 import { trackMetaEvent } from "@/lib/metaPixel";
+
+const ADMIN_SHOWCASE_SCORES: Array<{ listening: number; reading: number }> = [
+  { listening: 5.5, reading: 5.0 },
+  { listening: 5.0, reading: 5.5 },
+  { listening: 6.0, reading: 5.5 },
+  { listening: 6.0, reading: 6.0 },
+  { listening: 6.5, reading: 6.0 },
+  { listening: 6.5, reading: 6.5 },
+  { listening: 7.0, reading: 6.0 },
+  { listening: 7.0, reading: 6.5 },
+  { listening: 7.5, reading: 7.0 },
+  { listening: 7.0, reading: 7.0 },
+  { listening: 7.5, reading: 7.0 },
+  { listening: 8.0, reading: 7.5 },
+  { listening: 7.5, reading: 7.5 },
+];
 
 export default function IeltsMockLobbyPage() {
   const router = useRouter();
   const initialPremium = getCachedPremiumSnapshotSync();
   const [hasSession, setHasSession] = useState(() => Boolean(initialPremium?.hasSession));
   const [isPremium, setIsPremium] = useState(() => Boolean(initialPremium?.isPremium));
+  const [isAdmin, setIsAdmin] = useState(false);
   const [premiumReady, setPremiumReady] = useState(() => Boolean(initialPremium?.hasSession));
-  const [attempts, setAttempts] = useState<IeltsMockAttempt[]>(() => getLocalIeltsAttemptsSync());
+  const [rawAttempts, setRawAttempts] = useState<IeltsMockAttempt[]>(() => getLocalIeltsAttemptsSync());
   const [filter, setFilter] = useState<"all" | "done" | "pending">("all");
 
   // Interleave tests cleanly: Free Demo (#1) first, then 2 Normal + 1 Map rhythm across all 30 tests
@@ -58,7 +76,20 @@ export default function IeltsMockLobbyPage() {
     });
 
     void syncIeltsAttemptsWithCloud().then((merged) => {
-      if (active) setAttempts(merged);
+      if (active) setRawAttempts(merged);
+    });
+
+    void supabase.auth.getSession().then(async ({ data }) => {
+      const uid = data.session?.user?.id;
+      if (!uid || !active) return;
+      const { data: adminRow } = await supabase
+        .from("admin_users")
+        .select("user_id")
+        .eq("user_id", uid)
+        .maybeSingle();
+      if (active && adminRow?.user_id) {
+        setIsAdmin(true);
+      }
     });
 
     return () => {
@@ -66,10 +97,45 @@ export default function IeltsMockLobbyPage() {
     };
   }, [router]);
 
+  const attempts = useMemo(() => {
+    if (!isAdmin) return rawAttempts;
+    const showcase: IeltsMockAttempt[] = [];
+    const now = Date.now();
+    orderedTests.slice(0, ADMIN_SHOWCASE_SCORES.length).forEach((test, i) => {
+      const pair = ADMIN_SHOWCASE_SCORES[i];
+      const baseTime = new Date(now - (ADMIN_SHOWCASE_SCORES.length - i) * 86400000).toISOString();
+      showcase.push({
+        id: `admin-showcase-${test.slug}-l`,
+        testSlug: test.slug,
+        module: "listening",
+        correctCount: Math.round((pair.listening / 9) * 40),
+        totalQuestions: 40,
+        bandScore: pair.listening,
+        partScores: [9, 9, 9, 8],
+        timeSpentSeconds: 1800,
+        completedAt: baseTime,
+      });
+      showcase.push({
+        id: `admin-showcase-${test.slug}-r`,
+        testSlug: test.slug,
+        module: "reading",
+        correctCount: Math.round((pair.reading / 9) * 40),
+        totalQuestions: 40,
+        bandScore: pair.reading,
+        partScores: [11, 11, 11],
+        timeSpentSeconds: 3200,
+        completedAt: baseTime,
+      });
+    });
+    return [...showcase, ...rawAttempts];
+  }, [isAdmin, rawAttempts, orderedTests]);
+
   const summary = useMemo(() => {
     let bestListening: number | null = null;
     let bestReading: number | null = null;
+    const completedTestSlugs = new Set<string>();
     for (const a of attempts) {
+      completedTestSlugs.add(a.testSlug);
       if (a.module === "listening") {
         bestListening = bestListening === null ? a.bandScore : Math.max(bestListening, a.bandScore);
       } else {
@@ -77,11 +143,11 @@ export default function IeltsMockLobbyPage() {
       }
     }
     return {
-      totalAttempts: attempts.length,
+      totalAttempts: isAdmin ? completedTestSlugs.size : attempts.length,
       bestListening,
       bestReading,
     };
-  }, [attempts]);
+  }, [attempts, isAdmin]);
 
   if (!hasSession) {
     return <div className="min-h-screen bg-[#0f0f1a]" />;

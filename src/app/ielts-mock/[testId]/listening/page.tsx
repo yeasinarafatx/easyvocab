@@ -364,7 +364,7 @@ export default function IeltsListeningExamPage() {
   const audioSrc = `/api/audio/ielts?test=${encodeURIComponent(meta.fileKey)}&part=${currentPart.part}`;
 
   return (
-    <div className={`flex min-h-[100dvh] flex-col font-[Arial,Helvetica,sans-serif] ${theme.pageBg}`}>
+    <div className={`flex min-h-[100dvh] w-full max-w-full flex-col overflow-x-hidden font-[Arial,Helvetica,sans-serif] ${theme.pageBg}`}>
       {/* 1. OFFICIAL IDP / BRITISH COUNCIL TOP EXAM HEADER */}
       <header className={`sticky top-0 z-30 shrink-0 border-b px-3 py-2 sm:px-5 ${theme.headerBg}`}>
         <div className="flex flex-wrap items-center justify-between gap-2">
