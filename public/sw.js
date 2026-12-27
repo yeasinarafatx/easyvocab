@@ -1,4 +1,4 @@
-const CACHE_VERSION = "vocab-speak-offline-v2";
+const CACHE_VERSION = "vocab-speak-offline-v3";
 const SHELL_CACHE = `${CACHE_VERSION}-shell`;
 const RUNTIME_CACHE = `${CACHE_VERSION}-runtime`;
 const OFFLINE_URL = "/offline.html";
@@ -14,12 +14,13 @@ const STATIC_ASSET_PATTERNS = [
   /^\/icons\//,
   /^\/og\//,
   /^\/logos\//,
+  /^\/sounds\//,
   /^\/resources\//,
   /^\/data\//,
-  /^\/demo\//,
-  /^\/learn\//,
-  /^\/flashcard\//,
-  /^\/speak\//,
+  /^\/api\/audio\/(en|bn)\b/,
+  /^\/api\/ielts-vocab\//,
+  /^\/api\/bd-exam-vocab\/(?!mock\b)/,
+  /^\/api\/ielts-mock\//,
 ];
 
 const CAN_CACHE_GET = (request) => request.method === "GET";

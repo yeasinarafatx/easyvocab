@@ -4,8 +4,11 @@ import { NextResponse } from "next/server";
 import {
   getIeltsVocabPackMeta,
   parseIeltsVocabPackId,
+  type IeltsVocabModule,
   type IeltsVocabPackData,
 } from "@/lib/ieltsVocab";
+
+const ieltsModuleCache = new Map<IeltsVocabModule, IeltsVocabPackData[]>();
 
 export async function GET(
   _request: Request,
@@ -18,16 +21,20 @@ export async function GET(
       return NextResponse.json({ error: "Invalid IELTS vocab pack ID" }, { status: 400 });
     }
 
-    const filePath = path.join(
-      process.cwd(),
-      "src",
-      "data",
-      "ielts-vocab",
-      `${parsed.module}.json`
-    );
+    let allPacks = ieltsModuleCache.get(parsed.module);
+    if (!allPacks) {
+      const filePath = path.join(
+        process.cwd(),
+        "src",
+        "data",
+        "ielts-vocab",
+        `${parsed.module}.json`
+      );
+      const raw = await fs.readFile(filePath, "utf8");
+      allPacks = JSON.parse(raw) as IeltsVocabPackData[];
+      ieltsModuleCache.set(parsed.module, allPacks);
+    }
 
-    const raw = await fs.readFile(filePath, "utf8");
-    const allPacks = JSON.parse(raw) as IeltsVocabPackData[];
     const found = allPacks.find((p) => p.packNumber === parsed.packNumber);
 
     if (!found) {

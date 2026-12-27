@@ -186,8 +186,10 @@ export default function DashboardPage() {
         setOnboardingOpen(true);
       }
 
-      await refreshStatus(nextUserId);
+      // Render dashboard immediately from local session/cache (0ms perceived wait),
+      // then refresh premium/payment/admin status in the background.
       setAuthChecked(true);
+      void refreshStatus(nextUserId);
     };
 
     verifySession();
@@ -225,18 +227,39 @@ export default function DashboardPage() {
     return () => window.clearTimeout(timer);
   }, [authChecked, premiumState, latestPaymentState, onboardingOpen]);
 
+  // Prefetch flagship routes once dashboard is ready so every card tap is instantaneous
   useEffect(() => {
     if (!authChecked) return;
+    const routesToWarm = [
+      "/stage/spoken",
+      "/ielts",
+      "/ielts-mock",
+      "/ielts-vocab",
+      "/bd-exam-vocab",
+      "/review",
+      "/saved",
+      "/profile",
+    ];
+    const timer = window.setTimeout(() => {
+      for (const route of routesToWarm) {
+        router.prefetch(route);
+      }
+    }, 300);
+    return () => window.clearTimeout(timer);
+  }, [authChecked, router]);
+
+  useEffect(() => {
+    if (!authChecked || premiumState === "premium") return;
 
     const timer = window.setInterval(async () => {
       const { data } = await supabase.auth.getSession();
       const userId = data.session?.user?.id;
       if (!userId) return;
       await refreshStatus(userId);
-    }, 30000); // Increased from 15000 to 30000 to reduce server load on free tier
+    }, 30000);
 
     return () => window.clearInterval(timer);
-  }, [authChecked]);
+  }, [authChecked, premiumState]);
 
   useEffect(() => {
     if (!authChecked || typeof window === "undefined") return;

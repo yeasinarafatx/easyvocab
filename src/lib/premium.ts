@@ -6,8 +6,8 @@ export type PremiumSnapshot = {
   isPremium: boolean;
 };
 
-const CACHE_TTL_MS = 2 * 60 * 1000; // 2 minutes
-const SESSION_STORAGE_KEY = "vocabspeak_premium_snapshot_v1";
+const CACHE_TTL_MS = 10 * 60 * 1000; // 10 minutes
+const STORAGE_KEY = "vocabspeak_premium_snapshot_v1";
 
 let memorySnapshot: { data: PremiumSnapshot; expiresAt: number } | null = null;
 let inFlightPromise: Promise<PremiumSnapshot> | null = null;
@@ -25,7 +25,8 @@ export function clearPremiumSnapshotCache() {
   memorySnapshot = null;
   if (typeof window !== "undefined") {
     try {
-      window.sessionStorage.removeItem(SESSION_STORAGE_KEY);
+      window.localStorage.removeItem(STORAGE_KEY);
+      window.sessionStorage.removeItem(STORAGE_KEY);
     } catch {
       // ignore storage errors
     }
@@ -38,7 +39,9 @@ function readStoredSnapshot(): PremiumSnapshot | null {
   }
   if (typeof window === "undefined") return null;
   try {
-    const raw = window.sessionStorage.getItem(SESSION_STORAGE_KEY);
+    const raw =
+      window.localStorage.getItem(STORAGE_KEY) ||
+      window.sessionStorage.getItem(STORAGE_KEY);
     if (!raw) return null;
     const parsed = JSON.parse(raw) as { data: PremiumSnapshot; expiresAt: number };
     if (parsed && parsed.expiresAt > Date.now() && parsed.data) {
@@ -56,7 +59,7 @@ function writeStoredSnapshot(data: PremiumSnapshot) {
   memorySnapshot = entry;
   if (typeof window !== "undefined") {
     try {
-      window.sessionStorage.setItem(SESSION_STORAGE_KEY, JSON.stringify(entry));
+      window.localStorage.setItem(STORAGE_KEY, JSON.stringify(entry));
     } catch {
       // ignore quota errors
     }

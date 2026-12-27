@@ -3,6 +3,8 @@ import path from "path";
 import { NextResponse } from "next/server";
 import { getIeltsMockMetaBySlug } from "@/lib/ieltsMock";
 
+const mockDataCache = new Map<string, unknown>();
+
 export async function GET(
   request: Request,
   context: { params: Promise<{ testId: string }> }
@@ -16,18 +18,22 @@ export async function GET(
 
     const { searchParams } = new URL(request.url);
     const mod = searchParams.get("module") === "listening" ? "listening" : "reading";
+    const cacheKey = `${meta.fileKey}:${mod}`;
 
-    const filePath = path.join(
-      process.cwd(),
-      "src",
-      "data",
-      "ielts-mock",
-      meta.fileKey,
-      `${mod}.json`
-    );
-
-    const raw = await fs.readFile(filePath, "utf8");
-    const data = JSON.parse(raw);
+    let data = mockDataCache.get(cacheKey);
+    if (!data) {
+      const filePath = path.join(
+        process.cwd(),
+        "src",
+        "data",
+        "ielts-mock",
+        meta.fileKey,
+        `${mod}.json`
+      );
+      const raw = await fs.readFile(filePath, "utf8");
+      data = JSON.parse(raw);
+      mockDataCache.set(cacheKey, data);
+    }
 
     return NextResponse.json(data, {
       status: 200,
