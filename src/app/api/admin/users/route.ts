@@ -1,6 +1,10 @@
 import { NextResponse } from "next/server";
 import { createSupabaseAdminClient, createSupabaseTokenClient } from "@/lib/supabaseServer";
 
+function hasServiceRoleKey() {
+  return Boolean(process.env.SUPABASE_SERVICE_ROLE_KEY && process.env.NEXT_PUBLIC_SUPABASE_URL);
+}
+
 async function verifyAdminCaller(request: Request) {
   const authHeader = request.headers.get("authorization") || "";
   const token = authHeader.replace(/^Bearer\s+/i, "").trim();
@@ -14,15 +18,15 @@ async function verifyAdminCaller(request: Request) {
 
   if (userError || !user) return null;
 
-  const admin = createSupabaseAdminClient();
-  const { data: adminRow } = await admin
+  const db = hasServiceRoleKey() ? createSupabaseAdminClient() : userClient;
+  const { data: adminRow } = await db
     .from("admin_users")
     .select("user_id")
     .eq("user_id", user.id)
     .maybeSingle();
 
   if (!adminRow?.user_id) return null;
-  return { user, admin };
+  return { user, db, hasAdminClient: hasServiceRoleKey() };
 }
 
 export async function GET(request: Request) {
@@ -32,23 +36,18 @@ export async function GET(request: Request) {
       return NextResponse.json({ ok: false, error: "Forbidden" }, { status: 403 });
     }
 
-    const { admin } = verified;
+    const { db, hasAdminClient } = verified;
 
-    const [usersRes, profilesRes, paymentsRes] = await Promise.all([
-      admin.auth.admin.listUsers({ page: 1, perPage: 1000 }),
-      admin
+    const [profilesRes, paymentsRes] = await Promise.all([
+      db
         .from("profiles")
         .select("id, full_name, is_premium, premium_unlocked_at"),
-      admin
+      db
         .from("payment_requests")
         .select("user_id, sender_mobile, status, created_at")
         .order("created_at", { ascending: false })
         .limit(2000),
     ]);
-
-    if (usersRes.error) {
-      return NextResponse.json({ ok: false, error: usersRes.error.message }, { status: 500 });
-    }
 
     const profileMap = new Map<
       string,
@@ -73,25 +72,51 @@ export async function GET(request: Request) {
       }
     }
 
-    const list = (usersRes.data?.users ?? []).map((u) => {
-      const prof = profileMap.get(u.id);
-      const metaName =
-        (typeof u.user_metadata?.full_name === "string" && u.user_metadata.full_name.trim()) ||
-        (typeof u.user_metadata?.name === "string" && u.user_metadata.name.trim()) ||
-        "";
-      const displayName =
-        prof?.full_name?.trim() || metaName || u.email?.split("@")[0] || "Learner";
+    let list: Array<{
+      id: string;
+      name: string;
+      email: string;
+      mobile: string;
+      isPremium: boolean;
+      premiumUnlockedAt: string | null;
+      createdAt: string;
+    }> = [];
 
-      return {
-        id: u.id,
-        name: displayName,
-        email: u.email ?? "",
-        mobile: mobileMap.get(u.id) || u.phone || "",
-        isPremium: Boolean(prof?.is_premium),
-        premiumUnlockedAt: prof?.premium_unlocked_at ?? null,
-        createdAt: u.created_at,
-      };
-    });
+    if (hasAdminClient) {
+      const usersRes = await db.auth.admin.listUsers({ page: 1, perPage: 1000 });
+      if (usersRes.error) {
+        return NextResponse.json({ ok: false, error: usersRes.error.message }, { status: 500 });
+      }
+      list = (usersRes.data?.users ?? []).map((u) => {
+        const prof = profileMap.get(u.id);
+        const metaName =
+          (typeof u.user_metadata?.full_name === "string" && u.user_metadata.full_name.trim()) ||
+          (typeof u.user_metadata?.name === "string" && u.user_metadata.name.trim()) ||
+          "";
+        const displayName =
+          prof?.full_name?.trim() || metaName || u.email?.split("@")[0] || "Learner";
+
+        return {
+          id: u.id,
+          name: displayName,
+          email: u.email ?? "",
+          mobile: mobileMap.get(u.id) || u.phone || "",
+          isPremium: Boolean(prof?.is_premium),
+          premiumUnlockedAt: prof?.premium_unlocked_at ?? null,
+          createdAt: u.created_at,
+        };
+      });
+    } else {
+      list = Array.from(profileMap.entries()).map(([id, prof]) => ({
+        id,
+        name: prof.full_name?.trim() || "Learner",
+        email: "",
+        mobile: mobileMap.get(id) || "",
+        isPremium: Boolean(prof.is_premium),
+        premiumUnlockedAt: prof.premium_unlocked_at ?? null,
+        createdAt: prof.premium_unlocked_at ?? "",
+      }));
+    }
 
     // Sort: Premium first, then newest joined
     list.sort((a, b) => {
@@ -113,7 +138,7 @@ export async function PATCH(request: Request) {
       return NextResponse.json({ ok: false, error: "Forbidden" }, { status: 403 });
     }
 
-    const { user: actor, admin } = verified;
+    const { user: actor, db } = verified;
     const body = (await request.json()) as {
       userId?: string;
       isPremium?: boolean;
@@ -125,7 +150,7 @@ export async function PATCH(request: Request) {
       return NextResponse.json({ ok: false, error: "Invalid payload" }, { status: 400 });
     }
 
-    const { error: upsertError } = await admin.from("profiles").upsert(
+    const { error: upsertError } = await db.from("profiles").upsert(
       {
         id: targetUserId,
         is_premium: body.isPremium,
@@ -140,7 +165,7 @@ export async function PATCH(request: Request) {
     }
 
     // Record admin audit log (non-blocking if table schema varies)
-    await admin.from("admin_actions").insert({
+    await db.from("admin_actions").insert({
       actor_user_id: actor.id,
       action: body.isPremium ? "grant_premium_access" : "revoke_premium_access",
       target_table: "profiles",

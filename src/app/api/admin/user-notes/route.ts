@@ -1,7 +1,15 @@
 import { NextResponse } from "next/server";
+import type { SupabaseClient } from "@supabase/supabase-js";
 import { createSupabaseAdminClient, createSupabaseTokenClient } from "@/lib/supabaseServer";
 
 const SETTINGS_KEY = "personal_user_notes_v1";
+
+function getDbClient(token: string): SupabaseClient {
+  if (process.env.SUPABASE_SERVICE_ROLE_KEY && process.env.NEXT_PUBLIC_SUPABASE_URL) {
+    return createSupabaseAdminClient();
+  }
+  return createSupabaseTokenClient(token);
+}
 
 export type PersonalUserNoteRecord = {
   email: string;
@@ -26,7 +34,7 @@ async function verifyAdminCaller(request: Request) {
 
   if (userError || !user) return null;
 
-  const admin = createSupabaseAdminClient();
+  const admin = getDbClient(token);
   const { data: adminRow } = await admin
     .from("admin_users")
     .select("user_id")
@@ -37,7 +45,7 @@ async function verifyAdminCaller(request: Request) {
   return { user, admin };
 }
 
-async function readNotesMap(admin: ReturnType<typeof createSupabaseAdminClient>): Promise<NotesMap> {
+async function readNotesMap(admin: SupabaseClient): Promise<NotesMap> {
   const { data } = await admin
     .from("site_settings")
     .select("value")

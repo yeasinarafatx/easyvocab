@@ -85,7 +85,9 @@ export default function AdminUsersPage() {
     };
 
     if (!res.ok || !payload.ok) {
+      setIsAdmin(true);
       setError(payload.error || "ইউজার লিস্ট লোড করা যায়নি।");
+      void loadPersonalNotes(token);
       setLoading(false);
       return;
     }

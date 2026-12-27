@@ -30,8 +30,11 @@ export async function GET(request: Request) {
     }
 
     const emailKey = user.email.trim().toLowerCase();
-    const admin = createSupabaseAdminClient();
-    const { data } = await admin
+    const db =
+      process.env.SUPABASE_SERVICE_ROLE_KEY && process.env.NEXT_PUBLIC_SUPABASE_URL
+        ? createSupabaseAdminClient()
+        : userClient;
+    const { data } = await db
       .from("site_settings")
       .select("value")
       .eq("key", SETTINGS_KEY)
