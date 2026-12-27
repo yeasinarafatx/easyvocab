@@ -324,63 +324,73 @@ export default function WeakWordsReviewPage() {
         : { label: "⌨️ Typing Review", cls: "border-cyan-300/45 bg-cyan-400/15 text-cyan-100" };
 
   return (
-    <div className="relative min-h-screen overflow-hidden bg-[#0f0f1a] text-slate-100">
+    <div className="relative min-h-[100dvh] overflow-x-hidden bg-[#0f0f1a] text-slate-100">
       <div className="pointer-events-none absolute -left-20 top-8 h-72 w-72 rounded-full bg-amber-400/15 blur-3xl" />
       <div className="pointer-events-none absolute -right-24 bottom-0 h-80 w-80 rounded-full bg-cyan-400/15 blur-3xl" />
 
       <main
-        className={`relative z-10 mx-auto flex min-h-screen w-full max-w-3xl flex-col justify-center px-3 py-6 sm:px-6 sm:py-10 ${
+        className={`relative z-10 mx-auto flex min-h-[100dvh] w-full max-w-3xl flex-col justify-center px-2.5 py-3 sm:px-6 sm:py-8 ${
           isTouchDevice && showCustomKeyboard ? "pb-64" : ""
         }`}
       >
-        <section className="mx-auto w-full rounded-3xl border border-amber-300/30 bg-gradient-to-b from-amber-400/14 via-[#151824]/95 to-[#070b14]/98 p-4 shadow-2xl shadow-black/55 shadow-[inset_0_1px_0_rgba(255,255,255,0.14)] backdrop-blur-xl sm:p-8">
-          <div className="flex flex-wrap items-center justify-between gap-3 border-b border-white/10 pb-4">
+        <section className="mx-auto w-full min-w-0 rounded-2xl border border-amber-300/30 bg-gradient-to-b from-amber-400/12 via-[#101524]/96 to-[#050811]/98 p-3.5 shadow-2xl shadow-black/65 shadow-[inset_0_1px_0_rgba(255,255,255,0.14)] backdrop-blur-xl sm:rounded-3xl sm:p-7">
+          <div className="flex items-center justify-between gap-2.5 border-b border-white/10 pb-3.5">
             <div className="min-w-0">
-              <p className="text-[11px] font-bold uppercase tracking-[0.2em] text-amber-300">
+              <p className="text-[10px] font-extrabold uppercase tracking-[0.2em] text-amber-300 sm:text-[11px]">
                 Smart Mistake Review
               </p>
-              <h1 className="mt-0.5 text-xl font-extrabold text-white sm:text-2xl">
-                দুর্বল শব্দ প্র্যাকটিস
+              <h1 className="mt-0.5 truncate text-lg font-black text-white sm:text-2xl">
+                দুর্বল শব্দ ও ভুল রিভিউ
               </h1>
             </div>
             <Link
               href="/dashboard"
-              className="rounded-xl border border-white/20 bg-white/10 px-4 py-2 text-xs font-semibold text-slate-100 transition hover:bg-white/20 sm:text-sm touch-feedback"
+              className="shrink-0 rounded-xl border border-white/20 bg-white/10 px-3 py-1.5 text-xs font-bold text-slate-100 transition hover:bg-white/20 sm:px-4 sm:py-2 sm:text-sm touch-feedback"
             >
-              ← Dashboard
+              ← ড্যাশবোর্ড
             </Link>
           </div>
 
-          {/* Module Category Filter Tabs */}
-          {queue.length > 0 ? (
-            <div className="mt-4 flex flex-wrap gap-1.5">
-              {(["all", "ielts", "bdexam", "spoken", "core"] as WeakWordCategory[]).map((cat) => {
-                const count = categoryCounts[cat];
-                if (cat !== "all" && count === 0) return null;
-                const isSelected = activeCategory === cat;
-                return (
-                  <button
-                    key={cat}
-                    type="button"
-                    onClick={() => {
-                      setActiveCategory(cat);
-                      setTypedValue("");
-                      setShowHint(false);
-                      setCardFlipped(false);
-                      setSpeakStatus("idle");
-                    }}
-                    className={`cursor-pointer rounded-xl border px-3 py-1.5 text-xs font-extrabold transition ${
+          {/* Always-visible Module Category Filter Tabs (Spoken, IELTS, Admission & Job, Core) */}
+          <div className="mt-3.5 grid grid-cols-2 gap-1.5 sm:flex sm:flex-wrap sm:gap-2">
+            {(["all", "spoken", "ielts", "bdexam", "core"] as WeakWordCategory[]).map((cat) => {
+              const count = categoryCounts[cat];
+              const isSelected = activeCategory === cat;
+              return (
+                <button
+                  key={cat}
+                  type="button"
+                  onClick={() => {
+                    setActiveCategory(cat);
+                    setTypedValue("");
+                    setShowHint(false);
+                    setCardFlipped(false);
+                    setSpeakStatus("idle");
+                  }}
+                  className={`flex cursor-pointer items-center justify-between gap-1.5 rounded-xl border px-2.5 py-1.5 text-[11px] font-extrabold transition sm:px-3 sm:py-2 sm:text-xs ${
+                    cat === "all" ? "col-span-2 sm:col-span-1" : ""
+                  } ${
+                    isSelected
+                      ? "border-amber-300/70 bg-gradient-to-r from-amber-400 to-orange-400 text-[#090d16] shadow-md shadow-amber-500/20"
+                      : "border-white/12 bg-white/[0.04] text-slate-200 hover:border-white/30 hover:bg-white/10"
+                  }`}
+                >
+                  <span className="truncate">{getWeakWordCategoryLabel(cat)}</span>
+                  <span
+                    className={`shrink-0 rounded-full px-1.5 py-0.5 text-[10px] font-black ${
                       isSelected
-                        ? "border-amber-300/60 bg-amber-400 text-[#090d16]"
-                        : "border-white/15 bg-white/[0.06] text-slate-200 hover:border-white/30 hover:bg-white/10"
+                        ? "bg-black/20 text-[#090d16]"
+                        : count > 0
+                          ? "bg-amber-400/20 text-amber-200"
+                          : "bg-white/10 text-slate-400"
                     }`}
                   >
-                    {getWeakWordCategoryLabel(cat)} ({count})
-                  </button>
-                );
-              })}
-            </div>
-          ) : null}
+                    {count}
+                  </span>
+                </button>
+              );
+            })}
+          </div>
 
           {totalSession > 0 ? (
             <div className="mt-4">
@@ -398,22 +408,38 @@ export default function WeakWordsReviewPage() {
           ) : null}
 
           {!activeWord ? (
-            <div className="mt-6 rounded-2xl border border-emerald-300/30 bg-emerald-400/10 p-8 text-center">
-              <p className="text-4xl">🎉</p>
-              <h2 className="mt-3 text-2xl font-extrabold text-emerald-200">
-                {clearedCount > 0 ? "অসাধারণ! সব দুর্বল শব্দ ক্লিয়ার!" : "কোনো দুর্বল শব্দ বাকি নেই!"}
+            <div className="mt-5 rounded-2xl border border-emerald-300/30 bg-gradient-to-b from-emerald-400/12 to-[#070b14]/95 p-6 text-center sm:p-8">
+              <p className="text-3xl sm:text-4xl">🎉</p>
+              <h2 className="mt-2.5 text-lg font-extrabold text-emerald-200 sm:text-2xl">
+                {activeCategory !== "all"
+                  ? `${getWeakWordCategoryLabel(activeCategory)}-এ কোনো ভুল বাকি নেই!`
+                  : clearedCount > 0
+                    ? "অসাধারণ! সব দুর্বল শব্দ ক্লিয়ার!"
+                    : "কোনো দুর্বল শব্দ বাকি নেই!"}
               </h2>
-              <p className="mt-2 text-sm text-slate-300">
-                {clearedCount > 0
-                  ? `আপনি আজ ${clearedCount}টি কঠিন শব্দ সফলভাবে আয়ত্ত করেছেন।`
-                  : "প্র্যাকটিস করার সময় যেসব শব্দে ভুল হবে, সেগুলো নিজে থেকেই তার নিজস্ব মোডে এখানে জমা হবে।"}
+              <p className="mt-1.5 text-xs text-slate-300 sm:text-sm">
+                {activeCategory !== "all" && queue.length > 0
+                  ? "অন্যান্য মডিউলের ভুলগুলো দেখতে উপরের ট্যাব পরিবর্তন করুন।"
+                  : clearedCount > 0
+                    ? `আপনি আজ ${clearedCount}টি কঠিন শব্দ সফলভাবে আয়ত্ত করেছেন।`
+                    : "Spoken, IELTS বা Admission/Job প্র্যাকটিস করার সময় যেসব প্রশ্নে ভুল হবে, সেগুলো নিজে থেকেই এখানে জমা হবে।"}
               </p>
-              <Link
-                href="/dashboard"
-                className="mt-6 inline-flex rounded-xl bg-gradient-to-r from-cyan-300 to-emerald-300 px-6 py-3 text-sm font-extrabold text-[#0f0f1a] transition hover:brightness-110"
-              >
-                Dashboard-এ ফিরে যান
-              </Link>
+              {activeCategory !== "all" && queue.length > 0 ? (
+                <button
+                  type="button"
+                  onClick={() => setActiveCategory("all")}
+                  className="mt-5 inline-flex cursor-pointer rounded-xl bg-gradient-to-r from-amber-300 to-orange-400 px-5 py-2.5 text-xs font-extrabold text-[#0f0f1a] transition hover:brightness-110 sm:text-sm"
+                >
+                  সব ভুল দেখুন ({queue.length}) →
+                </button>
+              ) : (
+                <Link
+                  href="/dashboard"
+                  className="mt-5 inline-flex rounded-xl bg-gradient-to-r from-cyan-300 to-emerald-300 px-5 py-2.5 text-xs font-extrabold text-[#0f0f1a] transition hover:brightness-110 sm:text-sm"
+                >
+                  ড্যাশবোর্ডে ফিরে যান
+                </Link>
+              )}
             </div>
           ) : (
             <div className="mx-auto mt-6 w-full max-w-2xl">

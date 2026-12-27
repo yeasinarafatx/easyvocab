@@ -6,7 +6,7 @@ export type WeakWordCategory = "all" | "ielts" | "bdexam" | "spoken" | "core";
 export function getWeakWordCategory(stage: string): Exclude<WeakWordCategory, "all"> {
   const s = (stage || "").toLowerCase();
   if (s.startsWith("ielts")) return "ielts";
-  if (s.startsWith("bdexam")) return "bdexam";
+  if (s.startsWith("bd")) return "bdexam";
   if (s === "spoken" || s === "patterns" || s === "mission" || s === "missions") return "spoken";
   return "core";
 }
@@ -18,9 +18,9 @@ export function getWeakWordCategoryLabel(cat: WeakWordCategory): string {
     case "bdexam":
       return "Admission & Job";
     case "spoken":
-      return "Spoken";
+      return "Spoken English";
     case "core":
-      return "Core & GRE";
+      return "Core Vocab";
     default:
       return "সব ভুল";
   }
@@ -86,7 +86,7 @@ export function buildWeakWordKey(stage: string, file: string, wordIndex: number)
 export function getActiveWeakWordsSync(): WeakWordItem[] {
   const map = readMap();
   return Object.values(map)
-    .filter((item) => !item.mastered && item.word && item.bangla)
+    .filter((item) => !item.mastered && Boolean(item.word?.trim()))
     .sort((a, b) => {
       if (b.mistake_count !== a.mistake_count) return b.mistake_count - a.mistake_count;
       return Date.parse(b.last_missed_at || "0") - Date.parse(a.last_missed_at || "0");
