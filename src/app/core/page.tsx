@@ -233,12 +233,20 @@ export default function CorePage() {
                   আসল কম্পিউটার-বেসড পরীক্ষার মতো Split-Screen, Highlight, Notes, টাইমার ও ইনস্ট্যান্ট Band Score — Test 01 সবার জন্য ফ্রি!
                 </p>
               </div>
-              <Link
-                href="/ielts-mock"
-                className="shrink-0 rounded-xl bg-gradient-to-r from-cyan-300 to-emerald-300 px-5 py-3 text-center text-xs font-extrabold text-[#0f0f1a] shadow-md transition hover:brightness-110 sm:text-sm"
-              >
-                মক টেস্ট শুরু করুন →
-              </Link>
+              <div className="flex shrink-0 flex-col gap-2 sm:flex-row">
+                <Link
+                  href="/ielts-vocab"
+                  className="rounded-xl border border-emerald-300/45 bg-emerald-400/18 px-4 py-3 text-center text-xs font-extrabold text-emerald-100 transition hover:bg-emerald-400/28 sm:text-sm"
+                >
+                  🎯 IELTS 1000 Vocab →
+                </Link>
+                <Link
+                  href="/ielts-mock"
+                  className="rounded-xl bg-gradient-to-r from-cyan-300 to-emerald-300 px-5 py-3 text-center text-xs font-extrabold text-[#0f0f1a] shadow-md transition hover:brightness-110 sm:text-sm"
+                >
+                  মক টেস্ট শুরু করুন →
+                </Link>
+              </div>
             </div>
           </div>
         </section>

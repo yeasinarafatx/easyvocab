@@ -1,0 +1,2977 @@
+[
+  {
+    "packId": "listening-1",
+    "module": "listening",
+    "packNumber": 1,
+    "title": "Accommodation & Renting",
+    "banglaSubtitle": "বাসা ভাড়া ও আবাসন",
+    "words": [
+      {
+        "word": "accommodation",
+        "phonetic": "/əˌkɒm.əˈdeɪ.ʃən/",
+        "pos": "noun",
+        "bangla": "আবাসন বা থাকার ব্যবস্থা",
+        "band6": "place to live",
+        "collocation": "student accommodation",
+        "example": "First-year students are guaranteed university accommodation on campus.",
+        "exampleBn": "প্রথম বর্ষের শিক্ষার্থীদের ক্যাম্পাসে বিশ্ববিদ্যালয়ের আবাসন নিশ্চিত করা হয়।",
+        "upgradePrompt": "The college provides a clean **place to live** for overseas students."
+      },
+      {
+        "word": "tenancy",
+        "phonetic": "/ˈten.ən.si/",
+        "pos": "noun",
+        "bangla": "ভাড়াটিয়া চুক্তি বা মেয়াদ",
+        "band6": "renting period",
+        "collocation": "tenancy agreement",
+        "example": "Please read the tenancy agreement carefully before signing it.",
+        "exampleBn": "স্বাক্ষর করার আগে অনুগ্রহ করে ভাড়াটিয়া চুক্তিটি মন দিয়ে পড়ুন।",
+        "upgradePrompt": "You must sign the **renting period** contract before moving in."
+      },
+      {
+        "word": "landlord",
+        "phonetic": "/ˈlænd.lɔːd/",
+        "pos": "noun",
+        "bangla": "বাড়িওয়ালা",
+        "band6": "house owner",
+        "collocation": "contact the landlord",
+        "example": "You should inform the landlord immediately if the heating stops working.",
+        "exampleBn": "হিটিং কাজ করা বন্ধ করলে আপনার অবিলম্বে বাড়িওয়ালাকে জানানো উচিত।",
+        "upgradePrompt": "Call the **house owner** if there is a leak in the kitchen."
+      },
+      {
+        "word": "deposit",
+        "phonetic": "/dɪˈpɒz.ɪt/",
+        "pos": "noun",
+        "bangla": "জামানত বা অগ্রিম টাকা",
+        "band6": "security money",
+        "collocation": "refundable deposit",
+        "example": "A refundable deposit of four hundred pounds is required in advance.",
+        "exampleBn": "অগ্রিম হিসেবে চারশ পাউন্ডের একটি ফেরতযোগ্য জামানত প্রয়োজন।",
+        "upgradePrompt": "Tenants pay one month of rent as **security money**."
+      },
+      {
+        "word": "utility",
+        "phonetic": "/juːˈtɪl.ə.ti/",
+        "pos": "noun",
+        "bangla": "গ্যাস, পানি ও বিদ্যুৎ সেবা",
+        "band6": "basic bill service",
+        "collocation": "utility bills included",
+        "example": "The monthly rent is five hundred pounds with all utility bills included.",
+        "exampleBn": "সকল ইউটিলিটি বিলসহ মাসিক ভাড়া পাঁচশ পাউন্ড।",
+        "upgradePrompt": "Gas and electricity are covered in the **basic bill service** fee."
+      },
+      {
+        "word": "furnished",
+        "phonetic": "/ˈfɜː.nɪʃt/",
+        "pos": "adj",
+        "bangla": "আসবাবপত্রসহ সজ্জিত",
+        "band6": "with furniture",
+        "collocation": "fully furnished flat",
+        "example": "She rented a fully furnished flat close to the train station.",
+        "exampleBn": "তিনি ট্রেন স্টেশনের কাছে সম্পূর্ণ আসবাবপত্রসহ একটি ফ্ল্যাট ভাড়া নিয়েছেন।",
+        "upgradePrompt": "The studio apartment comes completely **with furniture**."
+      },
+      {
+        "word": "studio",
+        "phonetic": "/ˈstjuː.di.əʊ/",
+        "pos": "noun",
+        "bangla": "এক কক্ষের ছোট ফ্ল্যাট",
+        "band6": "one-room flat",
+        "collocation": "modern studio apartment",
+        "example": "A modern studio apartment is ideal for a postgraduate living alone.",
+        "exampleBn": "একা বসবাসকারী স্নাতকোত্তর শিক্ষার্থীর জন্য একটি আধুনিক স্টুডিও অ্যাপার্টমেন্ট আদর্শ।",
+        "upgradePrompt": "He prefers a quiet **one-room flat** near the library."
+      },
+      {
+        "word": "dormitory",
+        "phonetic": "/ˈdɔː.mɪ.tər.i/",
+        "pos": "noun",
+        "bangla": "ছাত্রাবাস বা যৌথ শয়নকক্ষ",
+        "band6": "shared student hall",
+        "collocation": "campus dormitory",
+        "example": "Each campus dormitory has a shared kitchen on the ground floor.",
+        "exampleBn": "প্রতিটি ক্যাম্পাস ডরমিটরির নিচতলায় একটি যৌথ রান্নাঘর রয়েছে।",
+        "upgradePrompt": "Many freshmen choose to live in a **shared student hall**."
+      },
+      {
+        "word": "suburban",
+        "phonetic": "/səˈbɜː.bən/",
+        "pos": "adj",
+        "bangla": "শহরতলির বা উপশহরীয়",
+        "band6": "outside city centre",
+        "collocation": "quiet suburban area",
+        "example": "Rent is noticeably cheaper in a quiet suburban area than downtown.",
+        "exampleBn": "শহরের কেন্দ্রের তুলনায় শান্ত শহরতলি এলাকায় ভাড়া উল্লেখযোগ্যভাবে কম।",
+        "upgradePrompt": "They moved to a peaceful **outside city centre** neighbourhood."
+      },
+      {
+        "word": "lease",
+        "phonetic": "/liːs/",
+        "pos": "noun",
+        "bangla": "ইজারা বা ভাড়ার চুক্তিপত্র",
+        "band6": "rental contract",
+        "collocation": "twelve-month lease",
+        "example": "The agency requires tenants to commit to a twelve-month lease.",
+        "exampleBn": "এজেন্সিটি ভাড়াটিয়াদের বারো মাসের ভাড়ার চুক্তিতে আবদ্ধ হতে বলে।",
+        "upgradePrompt": "We decided to renew our **rental contract** for another year."
+      }
+    ]
+  },
+  {
+    "packId": "listening-2",
+    "module": "listening",
+    "packNumber": 2,
+    "title": "University Campus & Admin",
+    "banglaSubtitle": "বিশ্ববিদ্যালয় ও ভর্তি",
+    "words": [
+      {
+        "word": "curriculum",
+        "phonetic": "/kəˈrɪk.jə.ləm/",
+        "pos": "noun",
+        "bangla": "পাঠ্যক্রম",
+        "band6": "course subjects",
+        "collocation": "core curriculum",
+        "example": "Data analysis has recently been added to the core curriculum.",
+        "exampleBn": "ডেটা অ্যানালাইসিস সম্প্রতি মূল পাঠ্যক্রমে যুক্ত করা হয়েছে।",
+        "upgradePrompt": "The department updated its **course subjects** for next semester."
+      },
+      {
+        "word": "enrolment",
+        "phonetic": "/ɪnˈrəʊl.mənt/",
+        "pos": "noun",
+        "bangla": "ভর্তি বা নাম নিবন্ধন",
+        "band6": "official sign-up",
+        "collocation": "online enrolment",
+        "example": "Online enrolment for autumn modules closes this Friday at noon.",
+        "exampleBn": "শরৎকালীন মডিউলের জন্য অনলাইন ভর্তি এই শুক্রবার দুপুর বারোটায় বন্ধ হবে।",
+        "upgradePrompt": "Please bring your passport to complete your **official sign-up**."
+      },
+      {
+        "word": "tuition",
+        "phonetic": "/tjuːˈɪʃ.ən/",
+        "pos": "noun",
+        "bangla": "শিক্ষাদান ফি বা টিউশন",
+        "band6": "study fees",
+        "collocation": "annual tuition fees",
+        "example": "International students can pay their annual tuition fees in two stages.",
+        "exampleBn": "আন্তর্জাতিক শিক্ষার্থীরা তাদের বার্ষিক টিউশন ফি দুই কিস্তিতে পরিশোধ করতে পারে।",
+        "upgradePrompt": "The grant covers half of her yearly **study fees**."
+      },
+      {
+        "word": "orientation",
+        "phonetic": "/ˌɔː.ri.enˈteɪ.ʃən/",
+        "pos": "noun",
+        "bangla": "নবীনবরণ বা পরিচিতি সভা",
+        "band6": "welcome session",
+        "collocation": "orientation week",
+        "example": "Campus tours are organised every morning during orientation week.",
+        "exampleBn": "ওরিয়েন্টেশন সপ্তাহে প্রতিদিন সকালে ক্যাম্পাস ট্যুরের আয়োজন করা হয়।",
+        "upgradePrompt": "All new students must attend the **welcome session** on Monday."
+      },
+      {
+        "word": "auditorium",
+        "phonetic": "/ˌɔː.dɪˈtɔː.ri.əm/",
+        "pos": "noun",
+        "bangla": "মিলনায়তন বা বড় লেকচার হল",
+        "band6": "large lecture hall",
+        "collocation": "main auditorium",
+        "example": "The keynote speech will take place in the main auditorium at two.",
+        "exampleBn": "মূল বক্তৃতাটি দুপুর দুইটায় প্রধান মিলনায়তনে অনুষ্ঠিত হবে।",
+        "upgradePrompt": "Three hundred students gathered inside the **large lecture hall**."
+      },
+      {
+        "word": "faculty",
+        "phonetic": "/ˈfæk.əl.ti/",
+        "pos": "noun",
+        "bangla": "অনুষদ বা শিক্ষকবৃন্দ",
+        "band6": "university department",
+        "collocation": "faculty of engineering",
+        "example": "The faculty of engineering has opened a brand-new robotics wing.",
+        "exampleBn": "প্রকৌশল অনুষদ একটি একদম নতুন রোবোটিক্স শাখা চালু করেছে।",
+        "upgradePrompt": "She submitted her form to the **university department** office."
+      },
+      {
+        "word": "undergraduate",
+        "phonetic": "/ˌʌn.dəˈɡrædʒ.u.ət/",
+        "pos": "noun",
+        "bangla": "স্নাতক পর্যায়ের শিক্ষার্থী",
+        "band6": "first-degree student",
+        "collocation": "undergraduate degree",
+        "example": "Every undergraduate is assigned a personal academic tutor.",
+        "exampleBn": "প্রতিটি স্নাতক শিক্ষার্থীকে একজন ব্যক্তিগত একাডেমিক টিউটর দেওয়া হয়।",
+        "upgradePrompt": "This workshop is specially designed for a **first-degree student**."
+      },
+      {
+        "word": "postgraduate",
+        "phonetic": "/ˌpəʊstˈɡrædʒ.u.ət/",
+        "pos": "noun",
+        "bangla": "স্নাতকোত্তর শিক্ষার্থী",
+        "band6": "master's student",
+        "collocation": "postgraduate research",
+        "example": "The quiet study room on floor four is reserved for postgraduates.",
+        "exampleBn": "চারতলার নিরিবিলি পড়ার কক্ষটি স্নাতকোত্তর শিক্ষার্থীদের জন্য সংরক্ষিত।",
+        "upgradePrompt": "As a **master's student**, he has 24-hour lab access."
+      },
+      {
+        "word": "scholarship",
+        "phonetic": "/ˈskɒl.ə.ʃɪp/",
+        "pos": "noun",
+        "bangla": "শিক্ষাবৃত্তি",
+        "band6": "study grant",
+        "collocation": "merit scholarship",
+        "example": "Applications for the merit scholarship require two academic references.",
+        "exampleBn": "মেধাবৃত্তির আবেদনের জন্য দুটি একাডেমিক সুপারিশপত্র প্রয়োজন।",
+        "upgradePrompt": "She won a full **study grant** to study environmental science."
+      },
+      {
+        "word": "transcript",
+        "phonetic": "/ˈtræn.skrɪpt/",
+        "pos": "noun",
+        "bangla": "নম্বরপত্র বা ফলাফলের সনদ",
+        "band6": "official grade record",
+        "collocation": "academic transcript",
+        "example": "You can request an official academic transcript from the registry.",
+        "exampleBn": "আপনি রেজিস্ট্রি অফিস থেকে একটি অফিসিয়াল একাডেমিক ট্রান্সক্রিপ্টের আবেদন করতে পারেন।",
+        "upgradePrompt": "Upload a scanned copy of your **official grade record**."
+      }
+    ]
+  },
+  {
+    "packId": "listening-3",
+    "module": "listening",
+    "packNumber": 3,
+    "title": "Library & Study Resources",
+    "banglaSubtitle": "লাইব্রেরি ও রিসোর্স",
+    "words": [
+      {
+        "word": "bibliography",
+        "phonetic": "/ˌbɪb.liˈɒɡ.rə.fi/",
+        "pos": "noun",
+        "bangla": "গ্রন্থপঞ্জি বা তথ্যসূত্রের তালিকা",
+        "band6": "list of sources",
+        "collocation": "complete bibliography",
+        "example": "Do not forget to attach a complete bibliography to your essay.",
+        "exampleBn": "আপনার প্রবন্ধের সাথে সম্পূর্ণ গ্রন্থপঞ্জি যুক্ত করতে ভুলবেন না।",
+        "upgradePrompt": "Every research paper needs a **list of sources** at the end."
+      },
+      {
+        "word": "periodical",
+        "phonetic": "/ˌpɪə.riˈɒd.ɪ.kəl/",
+        "pos": "noun",
+        "bangla": "সাময়িকী বা নিয়মিত প্রকাশনা",
+        "band6": "regular magazine",
+        "collocation": "academic periodical",
+        "example": "Current issues of each academic periodical are kept on the second floor.",
+        "exampleBn": "প্রতিটি একাডেমিক সাময়িকীর বর্তমান সংখ্যা দোতলায় রাখা আছে।",
+        "upgradePrompt": "You cannot borrow a **regular magazine** overnight from the library."
+      },
+      {
+        "word": "archive",
+        "phonetic": "/ˈɑː.kaɪv/",
+        "pos": "noun",
+        "bangla": "সংরক্ষণাগার বা পুরোনো নথি",
+        "band6": "historical records",
+        "collocation": "digital archive",
+        "example": "Historians can access nineteenth-century newspapers in the digital archive.",
+        "exampleBn": "ইতিহাসবিদরা ডিজিটাল আর্কাইভে উনিশ শতকের সংবাদপত্র দেখতে পারেন।",
+        "upgradePrompt": "The basement holds the town's **historical records**."
+      },
+      {
+        "word": "catalogue",
+        "phonetic": "/ˈkæt.əl.ɒɡ/",
+        "pos": "noun",
+        "bangla": "তালিকা বা সূচিপত্র",
+        "band6": "searchable book list",
+        "collocation": "online library catalogue",
+        "example": "Type the author's surname into the online library catalogue to locate the book.",
+        "exampleBn": "বইটি খুঁজে পেতে অনলাইন লাইব্রেরি ক্যাটালগে লেখকের পদবি লিখুন।",
+        "upgradePrompt": "Check the **searchable book list** to see if the copy is available."
+      },
+      {
+        "word": "dissertation",
+        "phonetic": "/ˌdɪs.əˈteɪ.ʃən/",
+        "pos": "noun",
+        "bangla": "গবেষণা অভিসন্দর্ভ বা থিসিস",
+        "band6": "long final thesis",
+        "collocation": "submit a dissertation",
+        "example": "Final-year students must submit a dissertation of ten thousand words.",
+        "exampleBn": "শেষ বর্ষের শিক্ষার্থীদের দশ হাজার শব্দের একটি গবেষণাপত্র জমা দিতে হবে।",
+        "upgradePrompt": "She spent the summer writing her **long final thesis**."
+      },
+      {
+        "word": "photocopy",
+        "phonetic": "/ˈfəʊ.təʊˌkɒp.i/",
+        "pos": "noun",
+        "bangla": "ফটোকপি বা প্রতিলিপি",
+        "band6": "printed copy",
+        "collocation": "colour photocopy",
+        "example": "A colour photocopy costs twenty pence per page at the print desk.",
+        "exampleBn": "প্রিন্ট ডেস্কে প্রতি পৃষ্ঠা রঙিন ফটোকপির খরচ বিশ পেন্স।",
+        "upgradePrompt": "Make a **printed copy** of the chapter before returning the book."
+      },
+      {
+        "word": "overdue",
+        "phonetic": "/ˌəʊ.vəˈdjuː/",
+        "pos": "adj",
+        "bangla": "মেয়াদোত্তীর্ণ বা বিলম্বিত",
+        "band6": "returned late",
+        "collocation": "overdue library book",
+        "example": "The library charges a small daily fine for every overdue book.",
+        "exampleBn": "লাইব্রেরি প্রতিটি মেয়াদোত্তীর্ণ বইয়ের জন্য সামান্য দৈনিক জরিমানা ধার্য করে।",
+        "upgradePrompt": "You must pay the fine for your **returned late** items."
+      },
+      {
+        "word": "reference",
+        "phonetic": "/ˈref.ər.əns/",
+        "pos": "noun",
+        "bangla": "তথ্যসূত্র বা রেফারেন্স বিভাগ",
+        "band6": "info-only section",
+        "collocation": "reference section",
+        "example": "Dictionaries in the reference section may only be read inside the library.",
+        "exampleBn": "রেফারেন্স বিভাগের অভিধানগুলো কেবল লাইব্রেরির ভেতরেই পড়া যাবে।",
+        "upgradePrompt": "Encyclopaedias are kept in the **info-only section**."
+      },
+      {
+        "word": "journal",
+        "phonetic": "/ˈdʒɜː.nəl/",
+        "pos": "noun",
+        "bangla": "গবেষণা পত্রিকা বা জার্নাল",
+        "band6": "research publication",
+        "collocation": "peer-reviewed journal",
+        "example": "Her article was accepted by a leading peer-reviewed journal.",
+        "exampleBn": "তার প্রবন্ধটি একটি শীর্ষস্থানীয় পিয়ার-রিভিউড জার্নালে গৃহীত হয়েছে।",
+        "upgradePrompt": "Always cite recent studies from a scientific **research publication**."
+      },
+      {
+        "word": "manuscript",
+        "phonetic": "/ˈmæn.jʊ.skrɪpt/",
+        "pos": "noun",
+        "bangla": "পাণ্ডুলিপি",
+        "band6": "handwritten text",
+        "collocation": "rare manuscript",
+        "example": "Visitors need white gloves to examine the rare medieval manuscript.",
+        "exampleBn": "বিরল মধ্যযুগীয় পাণ্ডুলিপি পরীক্ষা করার জন্য দর্শনার্থীদের সাদা গ্লাভস পরতে হয়।",
+        "upgradePrompt": "The museum restored the fragile **handwritten text**."
+      }
+    ]
+  },
+  {
+    "packId": "listening-4",
+    "module": "listening",
+    "packNumber": 4,
+    "title": "Travel, Hotels & Booking",
+    "banglaSubtitle": "ভ্রমণ ও বুকিং",
+    "words": [
+      {
+        "word": "itinerary",
+        "phonetic": "/aɪˈtɪn.ər.ər.i/",
+        "pos": "noun",
+        "bangla": "ভ্রমণসূচি বা যাত্রাপথের পরিকল্পনা",
+        "band6": "travel schedule",
+        "collocation": "detailed itinerary",
+        "example": "The travel agent emailed us a detailed itinerary for the five-day trip.",
+        "exampleBn": "ট্রাভেল এজেন্ট পাঁচ দিনের ভ্রমণের জন্য আমাদের একটি বিস্তারিত ভ্রমণসূচি ইমেইল করেছেন।",
+        "upgradePrompt": "We added a harbour cruise to our **travel schedule**."
+      },
+      {
+        "word": "brochure",
+        "phonetic": "/ˈbrəʊ.ʃər/",
+        "pos": "noun",
+        "bangla": "তথ্যপুস্তিকা বা ব্রোশিওর",
+        "band6": "info booklet",
+        "collocation": "holiday brochure",
+        "example": "All hotel prices are clearly listed at the back of the holiday brochure.",
+        "exampleBn": "সকল হোটেলের মূল্য তালিকা হলিডে ব্রোশিওরের পেছনে স্পষ্টভাবে দেওয়া আছে।",
+        "upgradePrompt": "Pick up a free **info booklet** at the tourist desk."
+      },
+      {
+        "word": "reservation",
+        "phonetic": "/ˌrez.əˈveɪ.ʃən/",
+        "pos": "noun",
+        "bangla": "আগাম বুকিং বা সংরক্ষণ",
+        "band6": "advance booking",
+        "collocation": "confirm a reservation",
+        "example": "Please quote your reference number to confirm your hotel reservation.",
+        "exampleBn": "আপনার হোটেল রিজার্ভেশন নিশ্চিত করতে অনুগ্রহ করে রেফারেন্স নম্বরটি বলুন।",
+        "upgradePrompt": "You should make an **advance booking** for the coastal train."
+      },
+      {
+        "word": "departure",
+        "phonetic": "/dɪˈpɑː.tʃər/",
+        "pos": "noun",
+        "bangla": "প্রস্থান বা যাত্রা শুরু",
+        "band6": "leaving time",
+        "collocation": "departure lounge",
+        "example": "Passengers should arrive at the coach station twenty minutes before departure.",
+        "exampleBn": "যাত্রীদের যাত্রা শুরুর বিশ মিনিট আগে কোচ স্টেশনে পৌঁছানো উচিত।",
+        "upgradePrompt": "Check the board for any changes to your **leaving time**."
+      },
+      {
+        "word": "luggage",
+        "phonetic": "/ˈlʌɡ.ɪdʒ/",
+        "pos": "noun",
+        "bangla": "ভ্রমণের মালপত্র বা ব্যাগ",
+        "band6": "travel bags",
+        "collocation": "luggage allowance",
+        "example": "The ticket includes a twenty-kilogram checked luggage allowance.",
+        "exampleBn": "টিকিটের সাথে বিশ কেজি চেক-ইন লাগেজ নেওয়ার অনুমতি রয়েছে।",
+        "upgradePrompt": "You can store your **travel bags** at reception until check-in."
+      },
+      {
+        "word": "excursion",
+        "phonetic": "/ɪkˈskɜː.ʃən/",
+        "pos": "noun",
+        "bangla": "সংক্ষিপ্ত আনন্দভ্রমণ",
+        "band6": "short day trip",
+        "collocation": "guided excursion",
+        "example": "The resort organises a guided excursion to the lighthouse every Tuesday.",
+        "exampleBn": "রিসোর্টটি প্রতি মঙ্গলবার বাতিঘরে একটি গাইডেড ভ্রমণের আয়োজন করে।",
+        "upgradePrompt": "We signed up for an afternoon **short day trip** to the island."
+      },
+      {
+        "word": "hostel",
+        "phonetic": "/ˈhɒs.təl/",
+        "pos": "noun",
+        "bangla": "সাশ্রয়ী অতিথিশালা বা হোস্টেল",
+        "band6": "budget stay",
+        "collocation": "youth hostel",
+        "example": "Staying at a youth hostel is a sociable way to keep costs low.",
+        "exampleBn": "ইয়ুথ হোস্টেলে থাকা খরচ কম রাখার একটি বন্ধুত্বপূর্ণ উপায়।",
+        "upgradePrompt": "Backpackers often book a bed in a **budget stay**."
+      },
+      {
+        "word": "shuttle",
+        "phonetic": "/ˈʃʌt.əl/",
+        "pos": "noun",
+        "bangla": "নিয়মিত যাতায়াতকারী বাস বা যান",
+        "band6": "regular link bus",
+        "collocation": "airport shuttle",
+        "example": "A complimentary airport shuttle runs from the hotel every half hour.",
+        "exampleBn": "হোটেল থেকে প্রতি আধা ঘণ্টা পরপর একটি ফ্রি এয়ারপোর্ট শাটল চলে।",
+        "upgradePrompt": "Take the free **regular link bus** from Terminal Two."
+      },
+      {
+        "word": "souvenir",
+        "phonetic": "/ˌsuː.vənˈɪər/",
+        "pos": "noun",
+        "bangla": "স্মারক উপহার",
+        "band6": "trip keepsake",
+        "collocation": "buy a souvenir",
+        "example": "She bought a hand-painted mug as a souvenir of Edinburgh.",
+        "exampleBn": "তিনি এডিনবার্গের স্মারক হিসেবে হাতে আঁকা একটি মগ কিনেছেন।",
+        "upgradePrompt": "The gift shop sells a local **trip keepsake** for visitors."
+      },
+      {
+        "word": "cancellation",
+        "phonetic": "/ˌkæn.səlˈeɪ.ʃən/",
+        "pos": "noun",
+        "bangla": "বাতিলকরণ",
+        "band6": "calling off",
+        "collocation": "free cancellation",
+        "example": "The hotel offers free cancellation up to forty-eight hours before arrival.",
+        "exampleBn": "হোটেলটি পৌঁছানোর আটচল্লিশ ঘণ্টা আগ পর্যন্ত বিনামূল্যে বাতিলের সুবিধা দেয়।",
+        "upgradePrompt": "There is no fee for **calling off** your booking early."
+      }
+    ]
+  },
+  {
+    "packId": "listening-5",
+    "module": "listening",
+    "packNumber": 5,
+    "title": "Maps & Directions",
+    "banglaSubtitle": "ম্যাপ ও দিকনির্দেশনা",
+    "words": [
+      {
+        "word": "intersection",
+        "phonetic": "/ˌɪn.təˈsek.ʃən/",
+        "pos": "noun",
+        "bangla": "রাস্তার মোড় বা সংযোগস্থল",
+        "band6": "road crossing",
+        "collocation": "busy intersection",
+        "example": "Turn left at the busy intersection just past the post office.",
+        "exampleBn": "পোস্ট অফিস পার হয়ে ব্যস্ত মোড় থেকে বামে ঘুরুন।",
+        "upgradePrompt": "New traffic lights were installed at the **road crossing**."
+      },
+      {
+        "word": "roundabout",
+        "phonetic": "/ˈraʊnd.ə.baʊt/",
+        "pos": "noun",
+        "bangla": "গোলচত্বর",
+        "band6": "traffic circle",
+        "collocation": "take the second exit",
+        "example": "Go straight ahead and take the second exit at the roundabout.",
+        "exampleBn": "সোজা এগিয়ে যান এবং গোলচত্বর থেকে দ্বিতীয় নির্গমন পথটি নিন।",
+        "upgradePrompt": "The museum stands just beyond the large **traffic circle**."
+      },
+      {
+        "word": "corridor",
+        "phonetic": "/ˈkɒr.ɪ.dɔːr/",
+        "pos": "noun",
+        "bangla": "বারান্দা বা ভেতরের সরু পথ",
+        "band6": "indoor hallway",
+        "collocation": "down the corridor",
+        "example": "Walk straight down the corridor and the science lab is on your right.",
+        "exampleBn": "করিডোর দিয়ে সোজা হাঁটুন, বিজ্ঞানের ল্যাবটি আপনার ডানদিকে পড়বে।",
+        "upgradePrompt": "The lockers line both sides of the **indoor hallway**."
+      },
+      {
+        "word": "pedestrian",
+        "phonetic": "/pəˈdes.tri.ən/",
+        "pos": "noun",
+        "bangla": "পথচারী",
+        "band6": "person on foot",
+        "collocation": "pedestrian crossing",
+        "example": "The high street is now reserved exclusively for pedestrians.",
+        "exampleBn": "প্রধান সড়কটি এখন সম্পূর্ণভাবে পথচারীদের জন্য সংরক্ষিত।",
+        "upgradePrompt": "Drivers must slow down whenever a **person on foot** crosses."
+      },
+      {
+        "word": "foyer",
+        "phonetic": "/ˈfɔɪ.eɪ/",
+        "pos": "noun",
+        "bangla": "প্রবেশ লবি বা অভ্যর্থনা কক্ষ",
+        "band6": "entrance lobby",
+        "collocation": "main foyer",
+        "example": "Please meet your tour guide in the main foyer beside the ticket desk.",
+        "exampleBn": "টিকিট ডেস্কের পাশে প্রধান লবিতে আপনার ট্যুর গাইডের সাথে দেখা করুন।",
+        "upgradePrompt": "Information maps are displayed in the **entrance lobby**."
+      },
+      {
+        "word": "adjacent",
+        "phonetic": "/əˈdʒeɪ.sənt/",
+        "pos": "adj",
+        "bangla": "সংলগ্ন বা একেবারে পাশে",
+        "band6": "right next to",
+        "collocation": "adjacent to the café",
+        "example": "The new children's playground is located adjacent to the café.",
+        "exampleBn": "নতুন শিশুদের খেলার মাঠটি ক্যাফের ঠিক পাশেই অবস্থিত।",
+        "upgradePrompt": "The car park is situated **right next to** the sports centre."
+      },
+      {
+        "word": "opposite",
+        "phonetic": "/ˈɒp.ə.zɪt/",
+        "pos": "adj",
+        "bangla": "বিপরীত পাশে",
+        "band6": "directly across",
+        "collocation": "directly opposite",
+        "example": "The pharmacy is on the opposite side of the square from the bank.",
+        "exampleBn": "ফার্মেসিটি ব্যাংকের ঠিক বিপরীত পাশে চত্বরের ওপারে অবস্থিত।",
+        "upgradePrompt": "The bus stop is on the **directly across** side of the road."
+      },
+      {
+        "word": "courtyard",
+        "phonetic": "/ˈkɔːt.jɑːd/",
+        "pos": "noun",
+        "bangla": "আঙিনা বা উন্মুক্ত উঠান",
+        "band6": "open inner yard",
+        "collocation": "central courtyard",
+        "example": "Students often eat lunch around the fountain in the central courtyard.",
+        "exampleBn": "শিক্ষার্থীরা প্রায়ই কেন্দ্রীয় আঙিনার ঝরনার পাশে দুপুরের খাবার খায়।",
+        "upgradePrompt": "All four wings of the building face an **open inner yard**."
+      },
+      {
+        "word": "entrance",
+        "phonetic": "/ˈen.trəns/",
+        "pos": "noun",
+        "bangla": "প্রবেশপথ",
+        "band6": "main doorway",
+        "collocation": "side entrance",
+        "example": "Wheelchair users can enter easily through the step-free side entrance.",
+        "exampleBn": "হুইলচেয়ার ব্যবহারকারীরা সিঁড়িমুক্ত পাশের প্রবেশপথ দিয়ে সহজেই ঢুকতে পারেন।",
+        "upgradePrompt": "The reception desk sits right inside the **main doorway**."
+      },
+      {
+        "word": "staircase",
+        "phonetic": "/ˈsteə.keɪs/",
+        "pos": "noun",
+        "bangla": "সিঁড়িঘর বা সিঁড়ি",
+        "band6": "set of stairs",
+        "collocation": "spiral staircase",
+        "example": "Climb the spiral staircase in the north tower to reach the viewpoint.",
+        "exampleBn": "ভিউপয়েন্টে পৌঁছাতে উত্তর টাওয়ারের ঘোরানো সিঁড়ি বেয়ে উঠুন।",
+        "upgradePrompt": "The gallery is at the top of the grand **set of stairs**."
+      }
+    ]
+  },
+  {
+    "packId": "listening-6",
+    "module": "listening",
+    "packNumber": 6,
+    "title": "Sports, Fitness & Clubs",
+    "banglaSubtitle": "খেলাধুলা ও ক্লাব",
+    "words": [
+      {
+        "word": "gymnasium",
+        "phonetic": "/dʒɪmˈneɪ.zi.əm/",
+        "pos": "noun",
+        "bangla": "ব্যায়ামাগার বা জিম",
+        "band6": "indoor sports gym",
+        "collocation": "modern gymnasium",
+        "example": "The renovated gymnasium now stays open until ten o'clock every evening.",
+        "exampleBn": "সংস্কারকৃত ব্যায়ামাগারটি এখন প্রতিদিন সন্ধ্যা দশটা পর্যন্ত খোলা থাকে।",
+        "upgradePrompt": "Members have unlimited access to the **indoor sports gym**."
+      },
+      {
+        "word": "membership",
+        "phonetic": "/ˈmem.bə.ʃɪp/",
+        "pos": "noun",
+        "bangla": "সদস্যপদ",
+        "band6": "club pass",
+        "collocation": "off-peak membership",
+        "example": "Students receive a thirty percent discount on off-peak membership.",
+        "exampleBn": "শিক্ষার্থীরা অফ-পিক সদস্যপদে ত্রিশ শতাংশ ছাড় পায়।",
+        "upgradePrompt": "Renew your annual **club pass** before the end of April."
+      },
+      {
+        "word": "tournament",
+        "phonetic": "/ˈtʊə.nə.mənt/",
+        "pos": "noun",
+        "bangla": "প্রতিযোগিতা বা টুর্নামেন্ট",
+        "band6": "sports contest",
+        "collocation": "regional tournament",
+        "example": "Sixteen local teams have registered for the regional tennis tournament.",
+        "exampleBn": "ষোলটি স্থানীয় দল আঞ্চলিক টেনিস প্রতিযোগিতার জন্য নিবন্ধন করেছে।",
+        "upgradePrompt": "Our club is hosting a weekend **sports contest** in June."
+      },
+      {
+        "word": "stamina",
+        "phonetic": "/ˈstæm.ɪ.nə/",
+        "pos": "noun",
+        "bangla": "সহনশক্তি বা দম",
+        "band6": "physical staying power",
+        "collocation": "build stamina",
+        "example": "Long-distance swimming is an excellent way to build stamina safely.",
+        "exampleBn": "দীর্ঘ দূরত্বের সাঁতার নিরাপদে সহনশক্তি বাড়ানোর একটি চমৎকার উপায়।",
+        "upgradePrompt": "Regular cycling helps runners improve their **physical staying power**."
+      },
+      {
+        "word": "referee",
+        "phonetic": "/ˌref.əˈriː/",
+        "pos": "noun",
+        "bangla": "খেলার বিচারক বা রেফারি",
+        "band6": "match judge",
+        "collocation": "qualified referee",
+        "example": "The club is looking for a qualified referee for Sunday league matches.",
+        "exampleBn": "রবিবারের লিগ ম্যাচগুলোর জন্য ক্লাবটি একজন যোগ্য রেফারি খুঁজছে।",
+        "upgradePrompt": "The **match judge** blew the whistle to stop play."
+      },
+      {
+        "word": "leisure",
+        "phonetic": "/ˈleʒ.ər/",
+        "pos": "noun",
+        "bangla": "অবসর বা বিনোদন",
+        "band6": "free-time activity",
+        "collocation": "leisure centre",
+        "example": "A new indoor climbing wall has been added to the town leisure centre.",
+        "exampleBn": "শহরের লেজার সেন্টারে একটি নতুন ইনডোর ক্লাইম্বিং ওয়াল যুক্ত করা হয়েছে।",
+        "upgradePrompt": "Families enjoy weekend swimming at the **free-time activity** complex."
+      },
+      {
+        "word": "athletics",
+        "phonetic": "/æθˈlet.ɪks/",
+        "pos": "noun",
+        "bangla": "দৌড়ঝাঁপ ও ট্র্যাক খেলাধুলা",
+        "band6": "track and field",
+        "collocation": "athletics track",
+        "example": "Junior training sessions take place on the outdoor athletics track.",
+        "exampleBn": "জুনিয়রদের প্রশিক্ষণ সেশনগুলো আউটডোর অ্যাথলেটিক্স ট্র্যাকে অনুষ্ঠিত হয়।",
+        "upgradePrompt": "She joined the university **track and field** squad."
+      },
+      {
+        "word": "swimming",
+        "phonetic": "/ˈswɪm.ɪŋ/",
+        "pos": "noun",
+        "bangla": "সাঁতার",
+        "band6": "pool exercise",
+        "collocation": "lane swimming",
+        "example": "Early-morning lane swimming is reserved for adults from six to eight.",
+        "exampleBn": "সকাল ছয়টা থেকে আটটা পর্যন্ত লেন সুইমিং প্রাপ্তবয়স্কদের জন্য সংরক্ষিত।",
+        "upgradePrompt": "The doctor recommended gentle **pool exercise** for his back."
+      },
+      {
+        "word": "badminton",
+        "phonetic": "/ˈbæd.mɪn.tən/",
+        "pos": "noun",
+        "bangla": "ব্যাডমিন্টন খেলা",
+        "band6": "racket court game",
+        "collocation": "badminton court",
+        "example": "You can book a badminton court up to seven days in advance.",
+        "exampleBn": "আপনি সাত দিন আগ পর্যন্ত একটি ব্যাডমিন্টন কোর্ট বুক করতে পারেন।",
+        "upgradePrompt": "Equipment for the **racket court game** can be hired at reception."
+      },
+      {
+        "word": "instructor",
+        "phonetic": "/ɪnˈstrʌk.tər/",
+        "pos": "noun",
+        "bangla": "প্রশিক্ষক",
+        "band6": "fitness trainer",
+        "collocation": "certified instructor",
+        "example": "A certified instructor will demonstrate how to use the rowing machine.",
+        "exampleBn": "একজন সনদপ্রাপ্ত প্রশিক্ষক রোয়িং মেশিন ব্যবহারের নিয়ম দেখিয়ে দেবেন।",
+        "upgradePrompt": "Ask the **fitness trainer** if you need help with your posture."
+      }
+    ]
+  },
+  {
+    "packId": "listening-7",
+    "module": "listening",
+    "packNumber": 7,
+    "title": "Health, Clinic & Diet",
+    "banglaSubtitle": "ক্লিনিক ও স্বাস্থ্য",
+    "words": [
+      {
+        "word": "vegetarian",
+        "phonetic": "/ˌvedʒ.ɪˈteə.ri.ən/",
+        "pos": "adj",
+        "bangla": "নিরামিষভোজী বা নিরামিষ",
+        "band6": "meat-free",
+        "collocation": "vegetarian option",
+        "example": "Please tick the box on the form if you prefer a vegetarian meal.",
+        "exampleBn": "আপনি নিরামিষ খাবার পছন্দ করলে ফর্মের বক্সে টিক দিন।",
+        "upgradePrompt": "The conference buffet includes several **meat-free** dishes."
+      },
+      {
+        "word": "prescription",
+        "phonetic": "/prɪˈskrɪp.ʃən/",
+        "pos": "noun",
+        "bangla": "ডাক্তারের ব্যবস্থাপত্র",
+        "band6": "medicine order",
+        "collocation": "repeat prescription",
+        "example": "Patients can request a repeat prescription online through the clinic portal.",
+        "exampleBn": "রোগীরা ক্লিনিক পোর্টালের মাধ্যমে অনলাইনে পুনরায় প্রেসক্রিপশনের আবেদন করতে পারেন।",
+        "upgradePrompt": "Take this **medicine order** to the chemist next door."
+      },
+      {
+        "word": "allergy",
+        "phonetic": "/ˈæl.ə.dʒi/",
+        "pos": "noun",
+        "bangla": "অ্যালার্জি বা অতিসংবেদনশীলতা",
+        "band6": "bad body reaction",
+        "collocation": "severe food allergy",
+        "example": "Let the catering staff know if any guest has a nut allergy.",
+        "exampleBn": "কোনো অতিথির বাদামে অ্যালার্জি থাকলে ক্যাটারিং কর্মীদের জানিয়ে দিন।",
+        "upgradePrompt": "He takes daily tablets for his pollen **bad body reaction**."
+      },
+      {
+        "word": "nutrition",
+        "phonetic": "/njuːˈtrɪʃ.ən/",
+        "pos": "noun",
+        "bangla": "পুষ্টি বা পুষ্টিবিজ্ঞান",
+        "band6": "healthy nourishment",
+        "collocation": "balanced nutrition",
+        "example": "The workshop focuses on affordable balanced nutrition for busy students.",
+        "exampleBn": "কর্মশালাটি ব্যস্ত শিক্ষার্থীদের জন্য সাশ্রয়ী সুষম পুষ্টির ওপর গুরুত্ব দেয়।",
+        "upgradePrompt": "Good **healthy nourishment** improves focus during exams."
+      },
+      {
+        "word": "symptom",
+        "phonetic": "/ˈsɪmp.təm/",
+        "pos": "noun",
+        "bangla": "রোগের উপসর্গ বা লক্ষণ",
+        "band6": "sign of illness",
+        "collocation": "mild symptom",
+        "example": "Book a nurse appointment if your symptoms persist for over a week.",
+        "exampleBn": "আপনার উপসর্গ এক সপ্তাহের বেশি স্থায়ী হলে নার্সের অ্যাপয়েন্টমেন্ট নিন।",
+        "upgradePrompt": "A persistent cough is a common **sign of illness**."
+      },
+      {
+        "word": "vaccination",
+        "phonetic": "/ˌvæk.sɪˈneɪ.ʃən/",
+        "pos": "noun",
+        "bangla": "টিকাদান বা ভ্যাকসিন",
+        "band6": "protective jab",
+        "collocation": "travel vaccination",
+        "example": "The campus health centre provides free flu vaccinations every October.",
+        "exampleBn": "ক্যাম্পাস স্বাস্থ্যকেন্দ্র প্রতি অক্টোবরে বিনামূল্যে ফ্লু টিকা প্রদান করে।",
+        "upgradePrompt": "Check whether you need a **protective jab** before travelling."
+      },
+      {
+        "word": "dentist",
+        "phonetic": "/ˈden.tɪst/",
+        "pos": "noun",
+        "bangla": "দন্তচিকিৎসক",
+        "band6": "tooth doctor",
+        "collocation": "register with a dentist",
+        "example": "New residents are advised to register with a local dentist early.",
+        "exampleBn": "নতুন বাসিন্দাদের আগেভাগেই স্থানীয় দন্তচিকিৎসকের কাছে নিবন্ধন করার পরামর্শ দেওয়া হয়।",
+        "upgradePrompt": "She booked a routine check-up with the **tooth doctor**."
+      },
+      {
+        "word": "pharmacy",
+        "phonetic": "/ˈfɑː.mə.si/",
+        "pos": "noun",
+        "bangla": "ওষুধের দোকান বা ফার্মেসি",
+        "band6": "medicine shop",
+        "collocation": "late-night pharmacy",
+        "example": "The nearest late-night pharmacy is located opposite the bus terminal.",
+        "exampleBn": "নিকটতম গভীর রাত পর্যন্ত খোলা ফার্মেসিটি বাস টার্মিনালের বিপরীতে অবস্থিত।",
+        "upgradePrompt": "You can buy cold remedies at the **medicine shop**."
+      },
+      {
+        "word": "fatigue",
+        "phonetic": "/fəˈtiːɡ/",
+        "pos": "noun",
+        "bangla": "অতিরিক্ত ক্লান্তি বা অবসাদ",
+        "band6": "extreme tiredness",
+        "collocation": "chronic fatigue",
+        "example": "Iron deficiency is a frequent cause of unexplained fatigue.",
+        "exampleBn": "আয়রনের ঘাটতি অকারণ ক্লান্তির একটি সাধারণ কারণ।",
+        "upgradePrompt": "Lack of deep sleep quickly leads to **extreme tiredness**."
+      },
+      {
+        "word": "protein",
+        "phonetic": "/ˈprəʊ.tiːn/",
+        "pos": "noun",
+        "bangla": "আমিষ বা প্রোটিন",
+        "band6": "body-building nutrient",
+        "collocation": "plant-based protein",
+        "example": "Lentils and chickpeas are rich sources of plant-based protein.",
+        "exampleBn": "মসুর ডাল এবং ছোলা উদ্ভিজ্জ প্রোটিনের সমৃদ্ধ উৎস।",
+        "upgradePrompt": "Athletes include extra **body-building nutrient** in their breakfast."
+      }
+    ]
+  },
+  {
+    "packId": "listening-8",
+    "module": "listening",
+    "packNumber": 8,
+    "title": "Shopping, Fees & Banking",
+    "banglaSubtitle": "ফি, পেমেন্ট ও ব্যাংকিং",
+    "words": [
+      {
+        "word": "instalment",
+        "phonetic": "/ɪnˈstɔːl.mənt/",
+        "pos": "noun",
+        "bangla": "কিস্তি",
+        "band6": "part payment",
+        "collocation": "monthly instalment",
+        "example": "You can spread the course fee across three monthly instalments.",
+        "exampleBn": "আপনি কোর্স ফি তিনটি মাসিক কিস্তিতে ভাগ করে পরিশোধ করতে পারেন।",
+        "upgradePrompt": "Each **part payment** is deducted automatically on the first."
+      },
+      {
+        "word": "refund",
+        "phonetic": "/ˈriː.fʌnd/",
+        "pos": "noun",
+        "bangla": "টাকা ফেরত",
+        "band6": "money back",
+        "collocation": "full refund",
+        "example": "Customers are entitled to a full refund if the item arrives damaged.",
+        "exampleBn": "পণ্য ক্ষতিগ্রস্ত অবস্থায় পৌঁছালে গ্রাহকরা সম্পূর্ণ টাকা ফেরত পাওয়ার অধিকারী।",
+        "upgradePrompt": "Keep your slip if you want your **money back**."
+      },
+      {
+        "word": "voucher",
+        "phonetic": "/ˈvaʊ.tʃər/",
+        "pos": "noun",
+        "bangla": "ছাড়ের কুপন বা ভাউচার",
+        "band6": "gift token",
+        "collocation": "bookshop voucher",
+        "example": "Survey participants will be entered to win a fifty-pound bookshop voucher.",
+        "exampleBn": "জরিপে অংশগ্রহণকারীদের পঞ্চাশ পাউন্ডের বুকশপ ভাউচার জেতার সুযোগ থাকবে।",
+        "upgradePrompt": "She used her **gift token** to buy a new kettle."
+      },
+      {
+        "word": "discount",
+        "phonetic": "/ˈdɪs.kaʊnt/",
+        "pos": "noun",
+        "bangla": "মূল্যছাড়",
+        "band6": "price cut",
+        "collocation": "student discount",
+        "example": "Show your valid university ID card to claim a ten percent student discount.",
+        "exampleBn": "দশ শতাংশ শিক্ষার্থী ছাড় পেতে আপনার বৈধ বিশ্ববিদ্যালয় আইডি কার্ড দেখান।",
+        "upgradePrompt": "Group bookings of ten or more receive a generous **price cut**."
+      },
+      {
+        "word": "currency",
+        "phonetic": "/ˈkʌr.ən.si/",
+        "pos": "noun",
+        "bangla": "মুদ্রা",
+        "band6": "national money",
+        "collocation": "foreign currency",
+        "example": "The bank charges zero commission when exchanging foreign currency.",
+        "exampleBn": "বৈদেশিক মুদ্রা বিনিময়ের সময় ব্যাংক কোনো কমিশন কাটে না।",
+        "upgradePrompt": "Order your **national money** online before flying abroad."
+      },
+      {
+        "word": "overdraft",
+        "phonetic": "/ˈəʊ.və.drɑːft/",
+        "pos": "noun",
+        "bangla": "জমার অতিরিক্ত ঋণসুবিধা",
+        "band6": "extra bank credit",
+        "collocation": "interest-free overdraft",
+        "example": "This student account includes an interest-free overdraft of five hundred pounds.",
+        "exampleBn": "এই স্টুডেন্ট অ্যাকাউন্টে পাঁচশ পাউন্ডের সুদমুক্ত ওভারড্রাফ্ট সুবিধা রয়েছে।",
+        "upgradePrompt": "Avoid exceeding your agreed **extra bank credit** limit."
+      },
+      {
+        "word": "budget",
+        "phonetic": "/ˈbʌdʒ.ɪt/",
+        "pos": "noun",
+        "bangla": "বাজেট বা আয়-ব্যয়ের হিসাব",
+        "band6": "spending plan",
+        "collocation": "tight budget",
+        "example": "Cooking in batches is essential when living on a tight budget.",
+        "exampleBn": "সীমিত বাজেটে চলার সময় একসাথে বেশি রান্না করা অত্যন্ত জরুরি।",
+        "upgradePrompt": "The committee stayed strictly within its **spending plan**."
+      },
+      {
+        "word": "invoice",
+        "phonetic": "/ˈɪn.vɔɪs/",
+        "pos": "noun",
+        "bangla": "চালান বা বিলের কাগজ",
+        "band6": "itemised bill",
+        "collocation": "issue an invoice",
+        "example": "The finance office will issue an invoice within five working days.",
+        "exampleBn": "ফিন্যান্স অফিস পাঁচ কর্মদিবসের মধ্যে একটি চালান ইস্যু করবে।",
+        "upgradePrompt": "Please email the **itemised bill** directly to our treasurer."
+      },
+      {
+        "word": "subsidy",
+        "phonetic": "/ˈsʌb.sɪ.di/",
+        "pos": "noun",
+        "bangla": "ভর্তুকি বা আর্থিক সহায়তা",
+        "band6": "public money help",
+        "collocation": "government subsidy",
+        "example": "Local bus fares remain affordable thanks to a council subsidy.",
+        "exampleBn": "কাউন্সিলের ভর্তুকির কারণে স্থানীয় বাস ভাড়া সাশ্রয়ী রয়েছে।",
+        "upgradePrompt": "Farmers applied for a **public money help** to install solar pumps."
+      },
+      {
+        "word": "surcharge",
+        "phonetic": "/ˈsɜː.tʃɑːdʒ/",
+        "pos": "noun",
+        "bangla": "অতিরিক্ত মাশুল বা চার্জ",
+        "band6": "extra fee",
+        "collocation": "credit card surcharge",
+        "example": "There is a small surcharge for weekend parcel deliveries.",
+        "exampleBn": "সাপ্তাহিক ছুটির দিনে পার্সেল ডেলিভারির জন্য সামান্য অতিরিক্ত চার্জ রয়েছে।",
+        "upgradePrompt": "Passengers pay an **extra fee** for oversized sports gear."
+      }
+    ]
+  },
+  {
+    "packId": "listening-9",
+    "module": "listening",
+    "packNumber": 9,
+    "title": "Events, Museums & Tours",
+    "banglaSubtitle": "ট্যুর, জাদুঘর ও ইভেন্ট",
+    "words": [
+      {
+        "word": "exhibition",
+        "phonetic": "/ˌek.sɪˈbɪʃ.ən/",
+        "pos": "noun",
+        "bangla": "প্রদর্শনী",
+        "band6": "public display",
+        "collocation": "temporary exhibition",
+        "example": "The photography exhibition runs until the end of September.",
+        "exampleBn": "আলোকচিত্র প্রদর্শনীটি সেপ্টেম্বরের শেষ পর্যন্ত চলবে।",
+        "upgradePrompt": "Entry to the **public display** of ancient coins is free."
+      },
+      {
+        "word": "gallery",
+        "phonetic": "/ˈɡæl.ər.i/",
+        "pos": "noun",
+        "bangla": "শিল্পকলা প্রদর্শনী কক্ষ",
+        "band6": "art room",
+        "collocation": "modern art gallery",
+        "example": "Flash photography is strictly prohibited inside the main gallery.",
+        "exampleBn": "মূল গ্যালারির ভেতরে ফ্ল্যাশ দিয়ে ছবি তোলা কঠোরভাবে নিষিদ্ধ।",
+        "upgradePrompt": "Local painters showcase their work in the **art room**."
+      },
+      {
+        "word": "curator",
+        "phonetic": "/kjʊəˈreɪ.tər/",
+        "pos": "noun",
+        "bangla": "জাদুঘরের তত্ত্বাবধায়ক",
+        "band6": "museum manager",
+        "collocation": "chief curator",
+        "example": "The chief curator will give a short talk on Roman pottery at three.",
+        "exampleBn": "প্রধান কিউরেটর বিকেল তিনটায় রোমান মৃৎশিল্পের ওপর সংক্ষিপ্ত বক্তৃতা দেবেন।",
+        "upgradePrompt": "The **museum manager** selected forty rare items for the show."
+      },
+      {
+        "word": "admission",
+        "phonetic": "/ədˈmɪʃ.ən/",
+        "pos": "noun",
+        "bangla": "প্রবেশমূল্য বা প্রবেশাধিকার",
+        "band6": "entry fee",
+        "collocation": "free admission",
+        "example": "Children under twelve enjoy free admission to the botanical gardens.",
+        "exampleBn": "বারো বছরের কম বয়সী শিশুরা বোটানিক্যাল গার্ডেনে বিনামূল্যে প্রবেশ করতে পারে।",
+        "upgradePrompt": "Standard **entry fee** includes an audio headset."
+      },
+      {
+        "word": "festival",
+        "phonetic": "/ˈfes.tɪ.vəl/",
+        "pos": "noun",
+        "bangla": "উৎসব",
+        "band6": "cultural celebration",
+        "collocation": "annual arts festival",
+        "example": "The annual arts festival attracts performers from over twenty countries.",
+        "exampleBn": "বার্ষিক শিল্প উৎসবটি বিশটিরও বেশি দেশের শিল্পীদের আকর্ষণ করে।",
+        "upgradePrompt": "Street food stalls line the river during the **cultural celebration**."
+      },
+      {
+        "word": "pavilion",
+        "phonetic": "/pəˈvɪl.jən/",
+        "pos": "noun",
+        "bangla": "মণ্ডপ বা অস্থায়ী প্রদর্শনী ভবন",
+        "band6": "park hall",
+        "collocation": "glass pavilion",
+        "example": "Afternoon tea is served inside the glass pavilion overlooking the lake.",
+        "exampleBn": "লেকের দিকে মুখ করা কাচের প্যাভিলিয়নের ভেতরে বিকেলের চা পরিবেশন করা হয়।",
+        "upgradePrompt": "The acoustic concert was moved into the wooden **park hall**."
+      },
+      {
+        "word": "heritage",
+        "phonetic": "/ˈher.ɪ.tɪdʒ/",
+        "pos": "noun",
+        "bangla": "ঐতিহ্য",
+        "band6": "cultural past",
+        "collocation": "industrial heritage",
+        "example": "The canal walk highlights the city's rich industrial heritage.",
+        "exampleBn": "খালের ধারের হাঁটার পথটি শহরের সমৃদ্ধ শিল্প ঐতিহ্য তুলে ধরে।",
+        "upgradePrompt": "Volunteers work to protect the region's **cultural past**."
+      },
+      {
+        "word": "sculpture",
+        "phonetic": "/ˈskʌlp.tʃər/",
+        "pos": "noun",
+        "bangla": "ভাস্কর্য",
+        "band6": "carved statue",
+        "collocation": "bronze sculpture",
+        "example": "A giant bronze sculpture stands at the centre of the garden trail.",
+        "exampleBn": "বাগানের পথের মাঝখানে একটি বিশাল ব্রোঞ্জের ভাস্কর্য দাঁড়িয়ে আছে।",
+        "upgradePrompt": "Visitors can walk right around the stone **carved statue**."
+      },
+      {
+        "word": "amphitheatre",
+        "phonetic": "/ˈæm.fɪˌθɪə.tər/",
+        "pos": "noun",
+        "bangla": "উন্মুক্ত গোলাকার রঙ্গমঞ্চ",
+        "band6": "open-air theatre",
+        "collocation": "outdoor amphitheatre",
+        "example": "Summer Shakespeare plays are staged in the outdoor amphitheatre.",
+        "exampleBn": "গ্রীষ্মকালীন শেক্সপিয়ার নাটকগুলো উন্মুক্ত অ্যাম্ফিথিয়েটারে মঞ্চস্থ হয়।",
+        "upgradePrompt": "Stone seats surround the grass **open-air theatre**."
+      },
+      {
+        "word": "refreshments",
+        "phonetic": "/rɪˈfreʃ.mənts/",
+        "pos": "noun",
+        "bangla": "হালকা খাবার ও পানীয়",
+        "band6": "snacks and drinks",
+        "collocation": "light refreshments",
+        "example": "Light refreshments will be provided during the twenty-minute interval.",
+        "exampleBn": "বিশ মিনিটের বিরতির সময় হালকা খাবার ও পানীয় পরিবেশন করা হবে।",
+        "upgradePrompt": "Please enjoy **snacks and drinks** in the lounge after the talk."
+      }
+    ]
+  },
+  {
+    "packId": "listening-10",
+    "module": "listening",
+    "packNumber": 10,
+    "title": "Jobs, Internships & HR",
+    "banglaSubtitle": "চাকরি ও ইন্টার্নশিপ",
+    "words": [
+      {
+        "word": "internship",
+        "phonetic": "/ˈɪn.tɜːn.ʃɪp/",
+        "pos": "noun",
+        "bangla": "শিক্ষানবিশ বা ইন্টার্নশিপ",
+        "band6": "work training",
+        "collocation": "paid summer internship",
+        "example": "She secured a paid summer internship with an architectural firm.",
+        "exampleBn": "তিনি একটি স্থাপত্য প্রতিষ্ঠানে বেতনভুক্ত গ্রীষ্মকালীন ইন্টার্নশিপ পেয়েছেন।",
+        "upgradePrompt": "A short **work training** period strengthens your CV."
+      },
+      {
+        "word": "applicant",
+        "phonetic": "/ˈæp.lɪ.kənt/",
+        "pos": "noun",
+        "bangla": "আবেদনকারী",
+        "band6": "job seeker",
+        "collocation": "successful applicant",
+        "example": "Every shortlisted applicant will be invited for a panel interview.",
+        "exampleBn": "প্রাথমিকভাবে বাছাইকৃত প্রতিটি আবেদনকারীকে প্যানেল সাক্ষাৎকারের জন্য আমন্ত্রণ জানানো হবে।",
+        "upgradePrompt": "Each **job seeker** must attach a cover letter."
+      },
+      {
+        "word": "vacancy",
+        "phonetic": "/ˈveɪ.kən.si/",
+        "pos": "noun",
+        "bangla": "শূন্য পদ",
+        "band6": "open job",
+        "collocation": "part-time vacancy",
+        "example": "There is currently a part-time vacancy at the campus bookshop.",
+        "exampleBn": "ক্যাম্পাস বুকশপে বর্তমানে একটি খণ্ডকালীন শূন্য পদ রয়েছে।",
+        "upgradePrompt": "Check the noticeboard weekly for any new **open job**."
+      },
+      {
+        "word": "salary",
+        "phonetic": "/ˈsæl.ər.i/",
+        "pos": "noun",
+        "bangla": "বেতন",
+        "band6": "monthly pay",
+        "collocation": "starting salary",
+        "example": "The starting salary for graduate trainees is twenty-eight thousand pounds.",
+        "exampleBn": "স্নাতক প্রশিক্ষণার্থীদের প্রারম্ভিক বেতন আটাশ হাজার পাউন্ড।",
+        "upgradePrompt": "They offered a competitive **monthly pay** plus travel benefits."
+      },
+      {
+        "word": "probation",
+        "phonetic": "/prəˈbeɪ.ʃən/",
+        "pos": "noun",
+        "bangla": "শিক্ষানবিশ বা পরীক্ষামূলক সময়কাল",
+        "band6": "trial work period",
+        "collocation": "probation period",
+        "example": "New staff complete a three-month probation period before full confirmation.",
+        "exampleBn": "নতুন কর্মীরা স্থায়ী হওয়ার আগে তিন মাসের পরীক্ষামূলক সময়কাল সম্পন্ন করেন।",
+        "upgradePrompt": "Your manager reviews your progress after the **trial work period**."
+      },
+      {
+        "word": "employer",
+        "phonetic": "/ɪmˈplɔɪ.ər/",
+        "pos": "noun",
+        "bangla": "নিয়োগকর্তা",
+        "band6": "hiring company",
+        "collocation": "prospective employer",
+        "example": "Always ask your previous employer before listing them as a referee.",
+        "exampleBn": "পূর্ববর্তী নিয়োগকর্তাকে রেফারি হিসেবে উল্লেখ করার আগে সর্বদা অনুমতি নিন।",
+        "upgradePrompt": "A good **hiring company** invests in staff development."
+      },
+      {
+        "word": "colleague",
+        "phonetic": "/ˈkɒl.iːɡ/",
+        "pos": "noun",
+        "bangla": "সহকর্মী",
+        "band6": "work partner",
+        "collocation": "senior colleague",
+        "example": "A senior colleague will shadow you during your first week at reception.",
+        "exampleBn": "রিসেপশনে আপনার প্রথম সপ্তাহে একজন জ্যেষ্ঠ সহকর্মী আপনাকে সাহায্য করবেন।",
+        "upgradePrompt": "She swapped shifts with a helpful **work partner**."
+      },
+      {
+        "word": "overtime",
+        "phonetic": "/ˈəʊ.və.taɪm/",
+        "pos": "noun",
+        "bangla": "অতিরিক্ত কর্মঘণ্টা বা ওভারটাইম",
+        "band6": "extra work hours",
+        "collocation": "paid overtime",
+        "example": "Staff who work bank holidays receive paid overtime at double rate.",
+        "exampleBn": "সরকারি ছুটির দিনে কাজ করা কর্মীরা দ্বিগুণ হারে ওভারটাইম পান।",
+        "upgradePrompt": "You are not expected to do unpaid **extra work hours**."
+      },
+      {
+        "word": "qualification",
+        "phonetic": "/ˌkwɒl.ɪ.fɪˈkeɪ.ʃən/",
+        "pos": "noun",
+        "bangla": "যোগ্যতা বা সনদ",
+        "band6": "official skill proof",
+        "collocation": "professional qualification",
+        "example": "A first-aid qualification is desirable for all summer camp leaders.",
+        "exampleBn": "সকল সামার ক্যাম্প লিডারের জন্য প্রাথমিক চিকিৎসার যোগ্যতা থাকা কাম্য।",
+        "upgradePrompt": "No prior **official skill proof** is needed for this entry role."
+      },
+      {
+        "word": "placement",
+        "phonetic": "/ˈpleɪs.mənt/",
+        "pos": "noun",
+        "bangla": "কর্মস্থলে প্রশিক্ষণ বা নিয়োগ",
+        "band6": "industry stay",
+        "collocation": "work placement",
+        "example": "Engineering students spend their third year on an industrial work placement.",
+        "exampleBn": "ইঞ্জিনিয়ারিং শিক্ষার্থীরা তাদের তৃতীয় বর্ষ ইন্ডাস্ট্রিয়াল ওয়ার্ক প্লেসমেন্টে কাটায়।",
+        "upgradePrompt": "The careers team helps arrange a six-month **industry stay**."
+      }
+    ]
+  },
+  {
+    "packId": "listening-11",
+    "module": "listening",
+    "packNumber": 11,
+    "title": "Academic Research Methods",
+    "banglaSubtitle": "গবেষণা পদ্ধতি",
+    "words": [
+      {
+        "word": "questionnaire",
+        "phonetic": "/ˌkwes.tʃəˈneər/",
+        "pos": "noun",
+        "bangla": "প্রশ্নমালা বা জরিপ ফর্ম",
+        "band6": "survey form",
+        "collocation": "online questionnaire",
+        "example": "We distributed an online questionnaire to two hundred commuters.",
+        "exampleBn": "আমরা দুইশ নিত্যযাত্রীর মধ্যে একটি অনলাইন প্রশ্নমালা বিতরণ করেছি।",
+        "upgradePrompt": "Keep your **survey form** short so people finish answering it."
+      },
+      {
+        "word": "hypothesis",
+        "phonetic": "/haɪˈpɒθ.ə.sɪs/",
+        "pos": "noun",
+        "bangla": "অনুমান বা প্রাথমিক তত্ত্ব",
+        "band6": "testable idea",
+        "collocation": "test a hypothesis",
+        "example": "The lab trial was designed to test a clear hypothesis about sleep.",
+        "exampleBn": "ল্যাব পরীক্ষাটি ঘুম সম্পর্কে একটি স্পষ্ট অনুমান যাচাই করার জন্য তৈরি করা হয়েছিল।",
+        "upgradePrompt": "Our final data contradicted the original **testable idea**."
+      },
+      {
+        "word": "laboratory",
+        "phonetic": "/ləˈbɒr.ə.tər.i/",
+        "pos": "noun",
+        "bangla": "পরীক্ষাগার বা ল্যাব",
+        "band6": "science test room",
+        "collocation": "chemistry laboratory",
+        "example": "Safety goggles must be worn at all times inside the chemistry laboratory.",
+        "exampleBn": "রসায়ন পরীক্ষাগারের ভেতরে সর্বদা নিরাপত্তা চশমা পরতে হবে।",
+        "upgradePrompt": "Soil samples were analysed back in the **science test room**."
+      },
+      {
+        "word": "methodology",
+        "phonetic": "/ˌmeθ.əˈdɒl.ə.dʒi/",
+        "pos": "noun",
+        "bangla": "গবেষণা পদ্ধতি",
+        "band6": "research approach",
+        "collocation": "research methodology",
+        "example": "Your tutor asked you to simplify the research methodology section.",
+        "exampleBn": "আপনার টিউটর গবেষণা পদ্ধতির অংশটি আরও সহজ করতে বলেছেন।",
+        "upgradePrompt": "Explain your **research approach** clearly before showing results."
+      },
+      {
+        "word": "participant",
+        "phonetic": "/pɑːˈtɪs.ɪ.pənt/",
+        "pos": "noun",
+        "bangla": "অংশগ্রহণকারী",
+        "band6": "study volunteer",
+        "collocation": "recruit participants",
+        "example": "Each participant signed a consent form before the memory test began.",
+        "exampleBn": "স্মৃতি পরীক্ষা শুরু হওয়ার আগে প্রতিটি অংশগ্রহণকারী একটি সম্মতিপত্রে স্বাক্ষর করেছেন।",
+        "upgradePrompt": "We needed thirty more **study volunteer** subjects for the trial."
+      },
+      {
+        "word": "statistic",
+        "phonetic": "/stəˈtɪs.tɪk/",
+        "pos": "noun",
+        "bangla": "পরিসংখ্যানগত তথ্য",
+        "band6": "number fact",
+        "collocation": "official statistic",
+        "example": "Check the date of every official statistic you include in your slides.",
+        "exampleBn": "আপনার স্লাইডে যুক্ত প্রতিটি সরকারি পরিসংখ্যানের তারিখ যাচাই করুন।",
+        "upgradePrompt": "That **number fact** comes from the latest census report."
+      },
+      {
+        "word": "interview",
+        "phonetic": "/ˈɪn.tə.vjuː/",
+        "pos": "noun",
+        "bangla": "সাক্ষাৎকার",
+        "band6": "recorded talk",
+        "collocation": "structured interview",
+        "example": "Conducting a structured interview gave us deeper insights than tick-boxes.",
+        "exampleBn": "একটি কাঠামোবদ্ধ সাক্ষাৎকার নেওয়া টিক-বক্সের চেয়ে আমাদের গভীরতর ধারণা দিয়েছে।",
+        "upgradePrompt": "She transcribed every **recorded talk** with local shopkeepers."
+      },
+      {
+        "word": "variable",
+        "phonetic": "/ˈveə.ri.ə.bəl/",
+        "pos": "noun",
+        "bangla": "পরিবর্তনশীল উপাদান বা চলক",
+        "band6": "changing factor",
+        "collocation": "control a variable",
+        "example": "Room temperature was a key variable in the plant growth experiment.",
+        "exampleBn": "উদ্ভিদের বৃদ্ধির পরীক্ষায় কক্ষের তাপমাত্রা ছিল একটি গুরুত্বপূর্ণ চলক।",
+        "upgradePrompt": "Researchers tried to limit every **changing factor** except light."
+      },
+      {
+        "word": "qualitative",
+        "phonetic": "/ˈkwɒl.ɪ.tə.tɪv/",
+        "pos": "adj",
+        "bangla": "গুণগত বা বর্ণনামূলক",
+        "band6": "word-based data",
+        "collocation": "qualitative data",
+        "example": "The study combined numerical scores with qualitative data from diaries.",
+        "exampleBn": "গবেষণাটি সংখ্যাসূচক স্কোরের সাথে ডায়েরি থেকে পাওয়া গুণগত তথ্য একত্রিত করেছে।",
+        "upgradePrompt": "Open questions produce rich **word-based data** for analysis."
+      },
+      {
+        "word": "observation",
+        "phonetic": "/ˌɒb.zəˈveɪ.ʃən/",
+        "pos": "noun",
+        "bangla": "পর্যবেক্ষণ",
+        "band6": "careful watching",
+        "collocation": "field observation",
+        "example": "Direct field observation revealed how birds react to urban noise.",
+        "exampleBn": "সরাসরি মাঠ পর্যবেক্ষণে দেখা গেছে পাখিরা শহরের শব্দের প্রতি কীভাবে সাড়া দেয়।",
+        "upgradePrompt": "Keep a dated log during every classroom **careful watching** session."
+      }
+    ]
+  },
+  {
+    "packId": "listening-12",
+    "module": "listening",
+    "packNumber": 12,
+    "title": "Lectures: Environment",
+    "banglaSubtitle": "লেকচার: পরিবেশ",
+    "words": [
+      {
+        "word": "biodiversity",
+        "phonetic": "/ˌbaɪ.əʊ.daɪˈvɜː.sə.ti/",
+        "pos": "noun",
+        "bangla": "জীববৈচিত্র্য",
+        "band6": "variety of life",
+        "collocation": "protect biodiversity",
+        "example": "Planting native hedgerows can rapidly restore local biodiversity.",
+        "exampleBn": "দেশীয় ঝোপঝাড় লাগানো দ্রুত স্থানীয় জীববৈচিত্র্য পুনরুদ্ধার করতে পারে।",
+        "upgradePrompt": "Tropical forests contain the world's richest **variety of life**."
+      },
+      {
+        "word": "deforestation",
+        "phonetic": "/diːˌfɒr.ɪˈsteɪ.ʃən/",
+        "pos": "noun",
+        "bangla": "বন উজাড়করণ",
+        "band6": "clearing of forests",
+        "collocation": "rapid deforestation",
+        "example": "Satellite imagery helps scientists monitor rapid deforestation in real time.",
+        "exampleBn": "স্যাটেলাইট ছবি বিজ্ঞানীদের দ্রুত বন উজাড় রিয়েল টাইমে পর্যবেক্ষণ করতে সাহায্য করে।",
+        "upgradePrompt": "Cattle ranching is a major driver of **clearing of forests**."
+      },
+      {
+        "word": "erosion",
+        "phonetic": "/ɪˈrəʊ.ʒən/",
+        "pos": "noun",
+        "bangla": "ভূমিক্ষয় বা ক্ষয়",
+        "band6": "wearing away",
+        "collocation": "coastal erosion",
+        "example": "Stronger winter storms have accelerated coastal erosion along the cliffs.",
+        "exampleBn": "শক্তিশালী শীতকালীন ঝড় খাড়া পাহাড়ের ধার বরাবর উপকূলীয় ক্ষয় ত্বরান্বিত করেছে।",
+        "upgradePrompt": "Tree roots hold topsoil together and prevent **wearing away**."
+      },
+      {
+        "word": "ecosystem",
+        "phonetic": "/ˈiː.kəʊˌsɪs.təm/",
+        "pos": "noun",
+        "bangla": "বাস্তুতন্ত্র",
+        "band6": "natural web",
+        "collocation": "fragile ecosystem",
+        "example": "Even a slight rise in water temperature can disrupt a fragile ecosystem.",
+        "exampleBn": "পানির তাপমাত্রা সামান্য বাড়লেও একটি ভঙ্গুর বাস্তুতন্ত্র ব্যাহত হতে পারে।",
+        "upgradePrompt": "Insects play a vital role inside every forest **natural web**."
+      },
+      {
+        "word": "pollution",
+        "phonetic": "/pəˈluː.ʃən/",
+        "pos": "noun",
+        "bangla": "দূষণ",
+        "band6": "harmful waste",
+        "collocation": "noise pollution",
+        "example": "Green corridors help reduce both air and noise pollution near motorways.",
+        "exampleBn": "সবুজ করিডোর মহাসড়কের কাছে বায়ু ও শব্দ উভয় দূষণ কমাতে সাহায্য করে।",
+        "upgradePrompt": "Factories were fined for releasing **harmful waste** into the river."
+      },
+      {
+        "word": "conservation",
+        "phonetic": "/ˌkɒn.səˈveɪ.ʃən/",
+        "pos": "noun",
+        "bangla": "সংরক্ষণ",
+        "band6": "nature protection",
+        "collocation": "wildlife conservation",
+        "example": "Volunteers spent the weekend assisting with moorland conservation work.",
+        "exampleBn": "স্বেচ্ছাসেবকরা সপ্তাহান্তে প্রান্তর সংরক্ষণের কাজে সহায়তা করেছেন।",
+        "upgradePrompt": "The charity funds **nature protection** projects across Africa."
+      },
+      {
+        "word": "habitat",
+        "phonetic": "/ˈhæb.ɪ.tæt/",
+        "pos": "noun",
+        "bangla": "প্রাকৃতিক আবাসস্থল",
+        "band6": "animal home",
+        "collocation": "natural habitat",
+        "example": "Urban expansion has fragmented the frogs' natural breeding habitat.",
+        "exampleBn": "নগরের বিস্তৃতি ব্যাঙের প্রাকৃতিক প্রজনন আবাসস্থলকে খণ্ডিত করেছে।",
+        "upgradePrompt": "Reeds provide an ideal **animal home** for nesting ducks."
+      },
+      {
+        "word": "drought",
+        "phonetic": "/draʊt/",
+        "pos": "noun",
+        "bangla": "খরা",
+        "band6": "long dry spell",
+        "collocation": "severe drought",
+        "example": "Three consecutive years of severe drought depleted regional water tables.",
+        "exampleBn": "টানা তিন বছরের তীব্র খরা আঞ্চলিক ভূগর্ভস্থ পানির স্তর কমিয়ে দিয়েছে।",
+        "upgradePrompt": "Farmers planted hardy crops that can survive a **long dry spell**."
+      },
+      {
+        "word": "wetland",
+        "phonetic": "/ˈwet.lənd/",
+        "pos": "noun",
+        "bangla": "জলাভূমি",
+        "band6": "marshy land",
+        "collocation": "restore wetlands",
+        "example": "Restoring coastal wetlands acts as a natural sponge against flooding.",
+        "exampleBn": "উপকূলীয় জলাভূমি পুনরুদ্ধার বন্যার বিরুদ্ধে প্রাকৃতিক স্পঞ্জের মতো কাজ করে।",
+        "upgradePrompt": "Migratory birds stop to feed in the protected **marshy land**."
+      },
+      {
+        "word": "landfill",
+        "phonetic": "/ˈlænd.fɪl/",
+        "pos": "noun",
+        "bangla": "আবর্জনা ফেলার ভাগাড়",
+        "band6": "rubbish dump",
+        "collocation": "landfill site",
+        "example": "Composting food scraps keeps tonnes of waste out of the landfill.",
+        "exampleBn": "খাবারের উচ্ছিষ্ট থেকে সার তৈরি করলে টন টন বর্জ্য ভাগাড়ের বাইরে থাকে।",
+        "upgradePrompt": "Plastic packaging can sit in a **rubbish dump** for centuries."
+      }
+    ]
+  },
+  {
+    "packId": "listening-13",
+    "module": "listening",
+    "packNumber": 13,
+    "title": "Lectures: Marine & Wildlife",
+    "banglaSubtitle": "লেকচার: বন্যপ্রাণী ও সমুদ্র",
+    "words": [
+      {
+        "word": "predator",
+        "phonetic": "/ˈpred.ə.tər/",
+        "pos": "noun",
+        "bangla": "শিকারি প্রাণী",
+        "band6": "hunting animal",
+        "collocation": "natural predator",
+        "example": "Without a natural predator, the invasive crab population exploded.",
+        "exampleBn": "প্রাকৃতিক শিকারি না থাকায় আগ্রাসী কাঁকড়ার সংখ্যা দ্রুত বেড়ে গেছে।",
+        "upgradePrompt": "Camouflage helps small fish hide from a larger **hunting animal**."
+      },
+      {
+        "word": "migration",
+        "phonetic": "/maɪˈɡreɪ.ʃən/",
+        "pos": "noun",
+        "bangla": "পরিযান বা মৌসুমি স্থানান্তর",
+        "band6": "seasonal travel",
+        "collocation": "annual migration",
+        "example": "Whales follow warm ocean currents during their annual migration.",
+        "exampleBn": "তিমিরা তাদের বার্ষিক পরিযানের সময় উষ্ণ সমুদ্রস্রোত অনুসরণ করে।",
+        "upgradePrompt": "Light pollution can confuse birds during night **seasonal travel**."
+      },
+      {
+        "word": "mammal",
+        "phonetic": "/ˈmæm.əl/",
+        "pos": "noun",
+        "bangla": "স্তন্যপায়ী প্রাণী",
+        "band6": "warm-blooded animal",
+        "collocation": "marine mammal",
+        "example": "Dolphins are intelligent marine mammals that communicate using clicks.",
+        "exampleBn": "ডলফিন বুদ্ধিমান সামুদ্রিক স্তন্যপায়ী প্রাণী যারা ক্লিক শব্দের মাধ্যমে যোগাযোগ করে।",
+        "upgradePrompt": "The blue whale is the largest **warm-blooded animal** ever known."
+      },
+      {
+        "word": "amphibian",
+        "phonetic": "/æmˈfɪb.i.ən/",
+        "pos": "noun",
+        "bangla": "উভচর প্রাণী",
+        "band6": "land-water animal",
+        "collocation": "rare amphibian",
+        "example": "Because they absorb water through their skin, amphibians are sensitive to toxins.",
+        "exampleBn": "ত্বকের মাধ্যমে পানি শোষণ করে বলে উভচর প্রাণীরা বিষক্রিয়ার প্রতি সংবেদনশীল।",
+        "upgradePrompt": "Frogs and newts are common examples of a **land-water animal**."
+      },
+      {
+        "word": "nocturnal",
+        "phonetic": "/nɒkˈtɜː.nəl/",
+        "pos": "adj",
+        "bangla": "নিশাচর",
+        "band6": "active at night",
+        "collocation": "nocturnal species",
+        "example": "Owls and badgers are nocturnal creatures rarely spotted in daylight.",
+        "exampleBn": "পেঁচা এবং ব্যাজার নিশাচর প্রাণী যাদের দিনের আলোয় খুব কমই দেখা যায়।",
+        "upgradePrompt": "Infrared cameras let biologists film **active at night** wildlife."
+      },
+      {
+        "word": "coral",
+        "phonetic": "/ˈkɒr.əl/",
+        "pos": "noun",
+        "bangla": "প্রবাল",
+        "band6": "sea reef rock",
+        "collocation": "coral reef",
+        "example": "Ocean acidification weakens the calcium skeletons of tropical coral.",
+        "exampleBn": "সমুদ্রের অম্লতা ক্রান্তীয় প্রবালের ক্যালসিয়াম কাঠামোকে দুর্বল করে দেয়।",
+        "upgradePrompt": "Colourful fish shelter inside the shallow **sea reef rock**."
+      },
+      {
+        "word": "sanctuary",
+        "phonetic": "/ˈsæŋk.tʃu.ə.ri/",
+        "pos": "noun",
+        "bangla": "অভয়ারণ্য বা নিরাপদ আশ্রয়",
+        "band6": "safe wildlife reserve",
+        "collocation": "bird sanctuary",
+        "example": "Injured seabirds are rehabilitated at the coastal wildlife sanctuary.",
+        "exampleBn": "আহত সামুদ্রিক পাখিদের উপকূলীয় বন্যপ্রাণী অভয়ারণ্যে সুস্থ করে তোলা হয়।",
+        "upgradePrompt": "Fishing boats are banned from entering the marine **safe wildlife reserve**."
+      },
+      {
+        "word": "plumage",
+        "phonetic": "/ˈpluː.mɪdʒ/",
+        "pos": "noun",
+        "bangla": "পাখির পালকসমূহ",
+        "band6": "bird feathers",
+        "collocation": "bright plumage",
+        "example": "Male peacocks display iridescent plumage to attract a mate.",
+        "exampleBn": "পুরুষ ময়ূর সঙ্গী আকর্ষণ করার জন্য উজ্জ্বল পালক প্রদর্শন করে।",
+        "upgradePrompt": "Winter turns the Arctic fox's coat and the ptarmigan's **bird feathers** white."
+      },
+      {
+        "word": "hibernation",
+        "phonetic": "/ˌhaɪ.bəˈneɪ.ʃən/",
+        "pos": "noun",
+        "bangla": "শীতনিদ্রা",
+        "band6": "winter sleep",
+        "collocation": "deep hibernation",
+        "example": "Hedgehogs store body fat in autumn to survive winter hibernation.",
+        "exampleBn": "শজারুরা শীতনিদ্রায় টিকে থাকার জন্য শরতে শরীরে চর্বি জমা করে।",
+        "upgradePrompt": "A bear's heart rate drops sharply during **winter sleep**."
+      },
+      {
+        "word": "endangered",
+        "phonetic": "/ɪnˈdeɪn.dʒəd/",
+        "pos": "adj",
+        "bangla": "বিপন্ন বা বিলুপ্তপ্রায়",
+        "band6": "at risk of dying",
+        "collocation": "endangered species",
+        "example": "Strict anti-poaching patrols helped several endangered species recover.",
+        "exampleBn": "কঠোর চোরাশিকারবিরোধী টহল বেশ কিছু বিপন্ন প্রজাতিকে ঘুরে দাঁড়াতে সাহায্য করেছে।",
+        "upgradePrompt": "The zoo runs breeding programmes for **at risk of dying** turtles."
+      }
+    ]
+  },
+  {
+    "packId": "listening-14",
+    "module": "listening",
+    "packNumber": 14,
+    "title": "Lectures: Architecture",
+    "banglaSubtitle": "লেকচার: স্থাপত্য",
+    "words": [
+      {
+        "word": "skyscraper",
+        "phonetic": "/ˈskaɪˌskreɪ.pər/",
+        "pos": "noun",
+        "bangla": "আকাশচুম্বী ভবন",
+        "band6": "very tall tower",
+        "collocation": "glass skyscraper",
+        "example": "Steel-frame construction made the modern skyscraper possible in the 1880s.",
+        "exampleBn": "ইস্পাতের কাঠামো ১৮৮০-এর দশকে আধুনিক আকাশচুম্বী ভবন নির্মাণ সম্ভব করেছিল।",
+        "upgradePrompt": "Wind tunnels test how a **very tall tower** sways in storms."
+      },
+      {
+        "word": "ventilation",
+        "phonetic": "/ˌven.tɪˈleɪ.ʃən/",
+        "pos": "noun",
+        "bangla": "বায়ু চলাচল ব্যবস্থা",
+        "band6": "fresh air flow",
+        "collocation": "natural ventilation",
+        "example": "Ancient desert houses used wind towers to achieve natural ventilation.",
+        "exampleBn": "প্রাচীন মরুভূমির বাড়িগুলোতে প্রাকৃতিক বায়ু চলাচলের জন্য উইন্ড টাওয়ার ব্যবহার করা হতো।",
+        "upgradePrompt": "Good **fresh air flow** cuts the need for air conditioning."
+      },
+      {
+        "word": "insulation",
+        "phonetic": "/ˌɪn.sjʊˈleɪ.ʃən/",
+        "pos": "noun",
+        "bangla": "তাপ বা শব্দ নিরোধক ব্যবস্থা",
+        "band6": "heat-saving layer",
+        "collocation": "thermal insulation",
+        "example": "Upgrading roof insulation can reduce household heating bills by a third.",
+        "exampleBn": "ছাদের তাপ নিরোধক ব্যবস্থা উন্নত করলে বাড়ির হিটিং বিল এক-তৃতীয়াংশ কমে যেতে পারে।",
+        "upgradePrompt": "Wool panels provide eco-friendly **heat-saving layer** inside walls."
+      },
+      {
+        "word": "concrete",
+        "phonetic": "/ˈkɒŋ.kriːt/",
+        "pos": "noun",
+        "bangla": "কংক্রিট বা সিমেন্ট-বালির ঢালাই",
+        "band6": "hard building mix",
+        "collocation": "reinforced concrete",
+        "example": "Roman builders mixed volcanic ash to create remarkably durable concrete.",
+        "exampleBn": "রোমান নির্মাতারা অসাধারণ টেকসই কংক্রিট তৈরি করতে আগ্নেয়গিরির ছাই মেশাতেন।",
+        "upgradePrompt": "Bridges rely on steel-strengthened **hard building mix**."
+      },
+      {
+        "word": "facade",
+        "phonetic": "/fəˈsɑːd/",
+        "pos": "noun",
+        "bangla": "ভবনের সম্মুখভাগ",
+        "band6": "building front wall",
+        "collocation": "historic facade",
+        "example": "Planners preserved the Georgian facade while rebuilding the interior.",
+        "exampleBn": "পরিকল্পনাকারীরা ভেতরের অংশ পুনর্নির্মাণ করলেও জর্জিয়ান সম্মুখভাগটি সংরক্ষণ করেছেন।",
+        "upgradePrompt": "Solar glass panels now cover the office's **building front wall**."
+      },
+      {
+        "word": "foundation",
+        "phonetic": "/faʊnˈdeɪ.ʃən/",
+        "pos": "noun",
+        "bangla": "ভবনের ভিত্তি",
+        "band6": "underground base",
+        "collocation": "deep foundation",
+        "example": "Engineers sank deep foundations into bedrock to stabilise the bridge.",
+        "exampleBn": "প্রকৌশলীরা সেতুটিকে স্থিতিশীল করতে পাথরের স্তর পর্যন্ত গভীর ভিত্তি স্থাপন করেছেন।",
+        "upgradePrompt": "Soft clay soil requires a reinforced **underground base**."
+      },
+      {
+        "word": "cathedral",
+        "phonetic": "/kəˈθiː.drəl/",
+        "pos": "noun",
+        "bangla": "বৃহৎ গির্জা বা ক্যাথেড্রাল",
+        "band6": "grand main church",
+        "collocation": "Gothic cathedral",
+        "example": "Flying buttresses allowed Gothic cathedrals to support huge stained-glass windows.",
+        "exampleBn": "ফ্লাইং বাট্রেস গথিক ক্যাথেড্রালগুলোতে বিশাল রঙিন কাচের জানালা ধরে রাখা সম্ভব করেছিল।",
+        "upgradePrompt": "Master masons took decades to complete the stone **grand main church**."
+      },
+      {
+        "word": "blueprint",
+        "phonetic": "/ˈbluː.prɪnt/",
+        "pos": "noun",
+        "bangla": "ভবনের নকশা বা ব্লুপ্রিন্ট",
+        "band6": "technical drawing",
+        "collocation": "architectural blueprint",
+        "example": "The original architectural blueprint was discovered in the town archive.",
+        "exampleBn": "মূল স্থাপত্য নকশাটি শহরের সংরক্ষণাগারে আবিষ্কৃত হয়েছিল।",
+        "upgradePrompt": "Builders follow every measurement on the **technical drawing**."
+      },
+      {
+        "word": "renovation",
+        "phonetic": "/ˌren.əˈveɪ.ʃən/",
+        "pos": "noun",
+        "bangla": "সংস্কার বা নবায়ন",
+        "band6": "building repair",
+        "collocation": "major renovation",
+        "example": "The Victorian railway station reopened after a two-year renovation.",
+        "exampleBn": "দুই বছরের সংস্কারের পর ভিক্টোরিয়ান রেলস্টেশনটি পুনরায় চালু হয়েছে।",
+        "upgradePrompt": "The library closed temporarily for **building repair** work."
+      },
+      {
+        "word": "acoustic",
+        "phonetic": "/əˈkuː.stɪk/",
+        "pos": "adj",
+        "bangla": "শব্দবিজ্ঞান সংক্রান্ত বা ধ্বনি-উপযোগী",
+        "band6": "sound-related",
+        "collocation": "acoustic design",
+        "example": "Curved timber panels dramatically improved the hall's acoustic quality.",
+        "exampleBn": "বাঁকানো কাঠের প্যানেল হলের ধ্বনি মান নাটকীয়ভাবে উন্নত করেছে।",
+        "upgradePrompt": "Concert halls need careful **sound-related** planning to prevent echoes."
+      }
+    ]
+  },
+  {
+    "packId": "listening-15",
+    "module": "listening",
+    "packNumber": 15,
+    "title": "Lectures: History & Trade",
+    "banglaSubtitle": "লেকচার: ইতিহাস",
+    "words": [
+      {
+        "word": "archaeology",
+        "phonetic": "/ˌɑː.kiˈɒl.ə.dʒi/",
+        "pos": "noun",
+        "bangla": "প্রত্নতত্ত্ব",
+        "band6": "study of ruins",
+        "collocation": "underwater archaeology",
+        "example": "Advances in sonar scanning have transformed underwater archaeology.",
+        "exampleBn": "সোনার স্ক্যানিংয়ের অগ্রগতি পানির নিচের প্রত্নতত্ত্বকে বদলে দিয়েছে।",
+        "upgradePrompt": "She studied **study of ruins** to learn about Bronze Age towns."
+      },
+      {
+        "word": "merchant",
+        "phonetic": "/ˈmɜː.tʃənt/",
+        "pos": "noun",
+        "bangla": "বণিক বা ব্যবসায়ী",
+        "band6": "goods trader",
+        "collocation": "silk merchant",
+        "example": "Medieval merchants transported spices and textiles across the desert.",
+        "exampleBn": "মধ্যযুগীয় বণিকরা মরুভূমির মধ্য দিয়ে মসলা ও বস্ত্র পরিবহন করতেন।",
+        "upgradePrompt": "Wealthy **goods trader** guilds built the town's first harbour."
+      },
+      {
+        "word": "dynasty",
+        "phonetic": "/ˈdɪn.ə.sti/",
+        "pos": "noun",
+        "bangla": "রাজবংশ",
+        "band6": "ruling family line",
+        "collocation": "imperial dynasty",
+        "example": "Porcelain techniques reached their peak during the Ming dynasty.",
+        "exampleBn": "মিং রাজবংশের সময় চীনামাটির শিল্পকৌশল তার শীর্ষে পৌঁছেছিল।",
+        "upgradePrompt": "That **ruling family line** governed the kingdom for three centuries."
+      },
+      {
+        "word": "artefact",
+        "phonetic": "/ˈɑː.tə.fækt/",
+        "pos": "noun",
+        "bangla": "প্রাচীন নিদর্শন বা প্রত্নবস্তু",
+        "band6": "ancient object",
+        "collocation": "bronze artefact",
+        "example": "Every fragile artefact was catalogued before leaving the dig site.",
+        "exampleBn": "খননস্থল ছাড়ার আগে প্রতিটি ভঙ্গুর প্রত্নবস্তু তালিকাভুক্ত করা হয়েছিল।",
+        "upgradePrompt": "Radiocarbon dating reveals the age of an **ancient object**."
+      },
+      {
+        "word": "colony",
+        "phonetic": "/ˈkɒl.ə.ni/",
+        "pos": "noun",
+        "bangla": "উপনিবেশ বা বসতি",
+        "band6": "settled territory",
+        "collocation": "trading colony",
+        "example": "Greek sailors established a flourishing trading colony along the coast.",
+        "exampleBn": "গ্রিক নাবিকরা উপকূল বরাবর একটি সমৃদ্ধ বাণিজ্য উপনিবেশ গড়ে তুলেছিলেন।",
+        "upgradePrompt": "Ships carried timber back from the overseas **settled territory**."
+      },
+      {
+        "word": "fortress",
+        "phonetic": "/ˈfɔː.trəs/",
+        "pos": "noun",
+        "bangla": "দুর্গ বা কেল্লা",
+        "band6": "stone stronghold",
+        "collocation": "hilltop fortress",
+        "example": "The hilltop fortress guarded the narrow river valley for four hundred years.",
+        "exampleBn": "পাহাড়ের চূড়ার দুর্গটি চারশ বছর ধরে সরু নদী উপত্যকা পাহারা দিয়েছে।",
+        "upgradePrompt": "Thick walls protected the coastal **stone stronghold** from raids."
+      },
+      {
+        "word": "expedition",
+        "phonetic": "/ˌek.spəˈdɪʃ.ən/",
+        "pos": "noun",
+        "bangla": "অভিযান",
+        "band6": "organised journey",
+        "collocation": "polar expedition",
+        "example": "The 1911 polar expedition mapped vast stretches of unrecorded ice.",
+        "exampleBn": "১৯১১ সালের মেরু অভিযান বিশাল অনাবিষ্কৃত বরফ অঞ্চলের মানচিত্র তৈরি করেছিল।",
+        "upgradePrompt": "Botanists joined the **organised journey** to collect rare seeds."
+      },
+      {
+        "word": "civilisation",
+        "phonetic": "/ˌsɪv.əl.aɪˈzeɪ.ʃən/",
+        "pos": "noun",
+        "bangla": "সভ্যতা",
+        "band6": "advanced society",
+        "collocation": "ancient civilisation",
+        "example": "Irrigation canals sustained the earliest Mesopotamian civilisation.",
+        "exampleBn": "সেচ খালগুলো প্রাচীনতম মেসোপটেমীয় সভ্যতাকে টিকিয়ে রেখেছিল।",
+        "upgradePrompt": "Written records help us understand how an **advanced society** functioned."
+      },
+      {
+        "word": "excavation",
+        "phonetic": "/ˌek.skəˈveɪ.ʃən/",
+        "pos": "noun",
+        "bangla": "প্রত্নতাত্ত্বিক খননকাজ",
+        "band6": "careful digging",
+        "collocation": "archaeological excavation",
+        "example": "Last summer's excavation uncovered the foundations of a Roman bathhouse.",
+        "exampleBn": "গত গ্রীষ্মের খননকাজে একটি রোমান স্নানাগারের ভিত্তি উন্মোচিত হয়েছে।",
+        "upgradePrompt": "Students volunteered for a four-week **careful digging** project."
+      },
+      {
+        "word": "maritime",
+        "phonetic": "/ˈmær.ɪ.taɪm/",
+        "pos": "adj",
+        "bangla": "সমুদ্র বা নৌবাণিজ্য সংক্রান্ত",
+        "band6": "sea-related",
+        "collocation": "maritime trade",
+        "example": "Reliable compasses revolutionised long-distance maritime trade.",
+        "exampleBn": "নির্ভরযোগ্য কম্পাস দূরপাল্লার সমুদ্রবাণিজ্যে বিপ্লব ঘটিয়েছিল।",
+        "upgradePrompt": "The port museum celebrates centuries of **sea-related** history."
+      }
+    ]
+  },
+  {
+    "packId": "listening-16",
+    "module": "listening",
+    "packNumber": 16,
+    "title": "Lectures: Materials & Tech",
+    "banglaSubtitle": "লেকচার: প্রযুক্তি ও উপাদান",
+    "words": [
+      {
+        "word": "aluminium",
+        "phonetic": "/ˌæl.jəˈmɪn.i.əm/",
+        "pos": "noun",
+        "bangla": "অ্যালুমিনিয়াম ধাতু",
+        "band6": "light silver metal",
+        "collocation": "recycled aluminium",
+        "example": "Aircraft frames rely on aluminium because it is both light and strong.",
+        "exampleBn": "বিমানের কাঠামো অ্যালুমিনিয়ামের ওপর নির্ভর করে কারণ এটি হালকা ও মজবুত।",
+        "upgradePrompt": "Recycling drinks cans saves ninety percent of the energy used for **light silver metal**."
+      },
+      {
+        "word": "synthetic",
+        "phonetic": "/sɪnˈθet.ɪk/",
+        "pos": "adj",
+        "bangla": "কৃত্রিম বা রাসায়নিকভাবে তৈরি",
+        "band6": "man-made",
+        "collocation": "synthetic fabric",
+        "example": "Washing synthetic clothing releases microscopic plastic threads into water.",
+        "exampleBn": "কৃত্রিম পোশাক ধুলে পানিতে অতি ক্ষুদ্র প্লাস্টিকের তন্তু ছড়িয়ে পড়ে।",
+        "upgradePrompt": "Nylon was the first widely used **man-made** textile."
+      },
+      {
+        "word": "fibre",
+        "phonetic": "/ˈfaɪ.bər/",
+        "pos": "noun",
+        "bangla": "তন্তু বা আঁশ",
+        "band6": "thin thread",
+        "collocation": "carbon fibre",
+        "example": "Racing bicycles are moulded from carbon fibre to cut weight.",
+        "exampleBn": "ওজন কমানোর জন্য রেসিং সাইকেল কার্বন ফাইবার দিয়ে তৈরি করা হয়।",
+        "upgradePrompt": "Optical **thin thread** cables transmit data at the speed of light."
+      },
+      {
+        "word": "prototype",
+        "phonetic": "/ˈprəʊ.tə.taɪp/",
+        "pos": "noun",
+        "bangla": "আদি নমুনা বা পরীক্ষামূলক মডেল",
+        "band6": "first test model",
+        "collocation": "working prototype",
+        "example": "The engineering team built a working prototype using a 3D printer.",
+        "exampleBn": "প্রকৌশল দলটি থ্রিডি প্রিন্টার ব্যবহার করে একটি কার্যকরী প্রোটোটাইপ তৈরি করেছে।",
+        "upgradePrompt": "Designers tested the **first test model** before mass production."
+      },
+      {
+        "word": "biodegradable",
+        "phonetic": "/ˌbaɪ.əʊ.dɪˈɡreɪ.də.bəl/",
+        "pos": "adj",
+        "bangla": "জৈব-পচনশীল",
+        "band6": "breaks down naturally",
+        "collocation": "biodegradable packaging",
+        "example": "Seaweed films offer a promising source of biodegradable packaging.",
+        "exampleBn": "সামুদ্রিক শৈবালের আবরণ জৈব-পচনশীল প্যাকেজিংয়ের একটি সম্ভাবনাময় উৎস।",
+        "upgradePrompt": "Cafés are switching to coffee cups that **breaks down naturally**."
+      },
+      {
+        "word": "ceramic",
+        "phonetic": "/səˈræm.ɪk/",
+        "pos": "noun",
+        "bangla": "চিনামাটি বা সিরামিক",
+        "band6": "baked clay material",
+        "collocation": "heat-resistant ceramic",
+        "example": "Spacecraft shields use advanced ceramics that withstand extreme heat.",
+        "exampleBn": "মহাকাশযানের ঢালে উন্নত সিরামিক ব্যবহার করা হয় যা তীব্র তাপ সহ্য করতে পারে।",
+        "upgradePrompt": "Kilns fire the **baked clay material** at over one thousand degrees."
+      },
+      {
+        "word": "microchip",
+        "phonetic": "/ˈmaɪ.krəʊ.tʃɪp/",
+        "pos": "noun",
+        "bangla": "মাইক্রোচিপ বা ক্ষুদ্র সার্কিট",
+        "band6": "tiny silicon brain",
+        "collocation": "silicon microchip",
+        "example": "A single modern microchip contains billions of microscopic transistors.",
+        "exampleBn": "একটি আধুনিক মাইক্রোচিপে কোটি কোটি ক্ষুদ্র ট্রানজিস্টর থাকে।",
+        "upgradePrompt": "Every smartphone depends on a fast **tiny silicon brain**."
+      },
+      {
+        "word": "polymer",
+        "phonetic": "/ˈpɒl.ɪ.mər/",
+        "pos": "noun",
+        "bangla": "পলিমার বা বহুমাত্রিক অণুযৌগ",
+        "band6": "plastic chain material",
+        "collocation": "natural polymer",
+        "example": "Chemists are developing a plant-derived polymer to replace petroleum plastic.",
+        "exampleBn": "রসায়নবিদরা পেট্রোলিয়াম প্লাস্টিকের বিকল্প হিসেবে উদ্ভিজ্জ পলিমার তৈরি করছেন।",
+        "upgradePrompt": "Banknotes are now printed on a waterproof **plastic chain material**."
+      },
+      {
+        "word": "alloy",
+        "phonetic": "/ˈæl.ɔɪ/",
+        "pos": "noun",
+        "bangla": "সংকর ধাতু",
+        "band6": "mixed metal",
+        "collocation": "metal alloy",
+        "example": "Bronze is an early metal alloy formed by blending copper with tin.",
+        "exampleBn": "ব্রোঞ্জ হলো তামা ও টিনের মিশ্রণে তৈরি একটি প্রাচীন সংকর ধাতু।",
+        "upgradePrompt": "Jet engines require a heat-proof **mixed metal**."
+      },
+      {
+        "word": "durable",
+        "phonetic": "/ˈdjʊə.rə.bəl/",
+        "pos": "adj",
+        "bangla": "টেকসই বা দীর্ঘস্থায়ী",
+        "band6": "long-lasting",
+        "collocation": "highly durable",
+        "example": "Bamboo flooring is surprisingly durable and regenerates rapidly.",
+        "exampleBn": "বাঁশের মেঝে আশ্চর্যজনকভাবে টেকসই এবং দ্রুত পুনরায় জন্মায়।",
+        "upgradePrompt": "Hikers need waterproof and **long-lasting** boots."
+      }
+    ]
+  },
+  {
+    "packId": "listening-17",
+    "module": "listening",
+    "packNumber": 17,
+    "title": "Lectures: Energy & Climate",
+    "banglaSubtitle": "লেকচার: শক্তি ও জলবায়ু",
+    "words": [
+      {
+        "word": "renewable",
+        "phonetic": "/rɪˈnjuː.ə.bəl/",
+        "pos": "adj",
+        "bangla": "নবায়নযোগ্য",
+        "band6": "never runs out",
+        "collocation": "renewable energy",
+        "example": "Scotland now generates most of its electricity from renewable sources.",
+        "exampleBn": "স্কটল্যান্ড এখন তার অধিকাংশ বিদ্যুৎ নবায়নযোগ্য উৎস থেকে উৎপাদন করে।",
+        "upgradePrompt": "Wind and sunlight are clean **never runs out** power sources."
+      },
+      {
+        "word": "glacier",
+        "phonetic": "/ˈɡlæs.i.ər/",
+        "pos": "noun",
+        "bangla": "হিমবাহ",
+        "band6": "slow ice river",
+        "collocation": "melting glacier",
+        "example": "Alpine glaciers have retreated significantly over the past fifty years.",
+        "exampleBn": "গত পঞ্চাশ বছরে আল্পাইন হিমবাহগুলো উল্লেখযোগ্যভাবে সরে গেছে।",
+        "upgradePrompt": "Millions of villagers depend on water from a mountain **slow ice river**."
+      },
+      {
+        "word": "reservoir",
+        "phonetic": "/ˈrez.ə.vwɑːr/",
+        "pos": "noun",
+        "bangla": "জলাধার",
+        "band6": "water storage lake",
+        "collocation": "hydroelectric reservoir",
+        "example": "Water released from the upland reservoir spins the power-station turbines.",
+        "exampleBn": "উঁচু জলাধার থেকে ছাড়া পানি বিদ্যুৎকেন্দ্রের টারবাইন ঘোরায়।",
+        "upgradePrompt": "Dry summers lowered levels in the city's main **water storage lake**."
+      },
+      {
+        "word": "turbine",
+        "phonetic": "/ˈtɜː.baɪn/",
+        "pos": "noun",
+        "bangla": "টারবাইন বা ঘূর্ণনযন্ত্র",
+        "band6": "spinning power blades",
+        "collocation": "offshore wind turbine",
+        "example": "Each offshore wind turbine can power thousands of coastal homes.",
+        "exampleBn": "প্রতিটি সমুদ্রতীরবর্তী উইন্ড টারবাইন হাজার হাজার উপকূলীয় বাড়িতে বিদ্যুৎ দিতে পারে।",
+        "upgradePrompt": "Engineers inspected the gearbox inside the **spinning power blades**."
+      },
+      {
+        "word": "geothermal",
+        "phonetic": "/ˌdʒiː.əʊˈθɜː.məl/",
+        "pos": "adj",
+        "bangla": "ভূ-তাপীয়",
+        "band6": "earth-heat powered",
+        "collocation": "geothermal energy",
+        "example": "Iceland heats nearly ninety percent of its homes using geothermal energy.",
+        "exampleBn": "আইসল্যান্ড ভূ-তাপীয় শক্তি ব্যবহার করে তার প্রায় নব্বই শতাংশ বাড়ি গরম রাখে।",
+        "upgradePrompt": "Volcanic regions have abundant **earth-heat powered** steam."
+      },
+      {
+        "word": "emission",
+        "phonetic": "/ɪˈmɪʃ.ən/",
+        "pos": "noun",
+        "bangla": "নির্গমন বা গ্যাস নিঃসরণ",
+        "band6": "released gas",
+        "collocation": "carbon emissions",
+        "example": "Electric buses have sharply lowered urban carbon emissions.",
+        "exampleBn": "বৈদ্যুতিক বাস শহরের কার্বন নির্গমন তীব্রভাবে কমিয়ে দিয়েছে।",
+        "upgradePrompt": "The treaty aims to halve industrial **released gas** by 2035."
+      },
+      {
+        "word": "atmosphere",
+        "phonetic": "/ˈæt.mə.sfɪər/",
+        "pos": "noun",
+        "bangla": "বায়ুমণ্ডল",
+        "band6": "layer of air",
+        "collocation": "upper atmosphere",
+        "example": "Greenhouse gases trap outgoing heat within the lower atmosphere.",
+        "exampleBn": "গ্রিনহাউস গ্যাসগুলো নিম্ন বায়ুমণ্ডলের ভেতরে বহির্গামী তাপ আটকে রাখে।",
+        "upgradePrompt": "Weather balloons collect temperature readings from the **layer of air**."
+      },
+      {
+        "word": "solar",
+        "phonetic": "/ˈsəʊ.lər/",
+        "pos": "adj",
+        "bangla": "সৌর বা সূর্যসম্পর্কিত",
+        "band6": "sun-powered",
+        "collocation": "solar panel",
+        "example": "Falling battery prices have made rooftop solar panels far more practical.",
+        "exampleBn": "ব্যাটারির দাম কমায় ছাদের সোলার প্যানেল অনেক বেশি বাস্তবসম্মত হয়ে উঠেছে।",
+        "upgradePrompt": "Desert farms capture intense **sun-powered** electricity all year."
+      },
+      {
+        "word": "tidal",
+        "phonetic": "/ˈtaɪ.dəl/",
+        "pos": "adj",
+        "bangla": "জোয়ার-ভাটা সংক্রান্ত",
+        "band6": "sea-tide driven",
+        "collocation": "tidal power",
+        "example": "Unlike wind, tidal power is completely predictable months in advance.",
+        "exampleBn": "বাতাসের বিপরীতে, জোয়ার-ভাটার বিদ্যুৎ কয়েক মাস আগেই পুরোপুরি অনুমান করা যায়।",
+        "upgradePrompt": "Underwater generators harness strong **sea-tide driven** currents."
+      },
+      {
+        "word": "methane",
+        "phonetic": "/ˈmiː.θeɪn/",
+        "pos": "noun",
+        "bangla": "মিথেন গ্যাস",
+        "band6": "potent warming gas",
+        "collocation": "methane leak",
+        "example": "Thawing permafrost releases stored methane directly into the air.",
+        "exampleBn": "গলতে থাকা পার্মাফ্রস্ট জমে থাকা মিথেন সরাসরি বাতাসে ছেড়ে দেয়।",
+        "upgradePrompt": "Sensors detect any **potent warming gas** escaping from pipelines."
+      }
+    ]
+  },
+  {
+    "packId": "listening-18",
+    "module": "listening",
+    "packNumber": 18,
+    "title": "Lectures: Food & Farming",
+    "banglaSubtitle": "লেকচার: কৃষি ও খাদ্য",
+    "words": [
+      {
+        "word": "irrigation",
+        "phonetic": "/ˌɪr.ɪˈɡeɪ.ʃən/",
+        "pos": "noun",
+        "bangla": "সেচ ব্যবস্থা",
+        "band6": "crop watering",
+        "collocation": "drip irrigation",
+        "example": "Drip irrigation delivers water directly to plant roots with minimal waste.",
+        "exampleBn": "ড্রিপ সেচ ন্যূনতম অপচয়ে সরাসরি গাছের শিকড়ে পানি পৌঁছে দেয়।",
+        "upgradePrompt": "Ancient canals provided reliable **crop watering** across dry plains."
+      },
+      {
+        "word": "pesticide",
+        "phonetic": "/ˈpes.tɪ.saɪd/",
+        "pos": "noun",
+        "bangla": "কীটনাশক",
+        "band6": "bug spray chemical",
+        "collocation": "chemical pesticide",
+        "example": "Excessive pesticide use can harm beneficial pollinators such as bees.",
+        "exampleBn": "অতিরিক্ত কীটনাশক ব্যবহার মৌমাছির মতো উপকারী পরাগায়নকারীদের ক্ষতি করতে পারে।",
+        "upgradePrompt": "Ladybirds offer a natural alternative to **bug spray chemical**."
+      },
+      {
+        "word": "organic",
+        "phonetic": "/ɔːˈɡæn.ɪk/",
+        "pos": "adj",
+        "bangla": "জৈব বা রাসায়নিকমুক্ত",
+        "band6": "naturally grown",
+        "collocation": "organic produce",
+        "example": "Supermarket demand for certified organic vegetables has doubled.",
+        "exampleBn": "সনদপ্রাপ্ত জৈব শাকসবজির প্রতি সুপারমার্কেটের চাহিদা দ্বিগুণ হয়েছে।",
+        "upgradePrompt": "The farm sells **naturally grown** apples at the Saturday market."
+      },
+      {
+        "word": "harvest",
+        "phonetic": "/ˈhɑː.vɪst/",
+        "pos": "noun",
+        "bangla": "ফসল কাটা বা ফলন",
+        "band6": "crop gathering",
+        "collocation": "autumn harvest",
+        "example": "Unusually wet weather delayed the wheat harvest by two weeks.",
+        "exampleBn": "অস্বাভাবিক বৃষ্টিপাত গম কাটা দুই সপ্তাহ পিছিয়ে দিয়েছে।",
+        "upgradePrompt": "Seasonal workers arrive every September for the grape **crop gathering**."
+      },
+      {
+        "word": "livestock",
+        "phonetic": "/ˈlaɪv.stɒk/",
+        "pos": "noun",
+        "bangla": "গবাদিপশু",
+        "band6": "farm animals",
+        "collocation": "grazing livestock",
+        "example": "Rotational grazing keeps pastures healthy for dairy livestock.",
+        "exampleBn": "পালাক্রমে চারণ দুগ্ধবতী গবাদিপশুর জন্য চারণভূমিকে সতেজ রাখে।",
+        "upgradePrompt": "Veterinarians regularly check the health of all **farm animals**."
+      },
+      {
+        "word": "fertiliser",
+        "phonetic": "/ˈfɜː.tɪ.laɪ.zər/",
+        "pos": "noun",
+        "bangla": "সার",
+        "band6": "plant food mix",
+        "collocation": "nitrogen fertiliser",
+        "example": "Runoff from nitrogen fertiliser can trigger algae blooms in lakes.",
+        "exampleBn": "নাইট্রোজেন সারের গড়িয়ে পড়া পানি হ্রদে শৈবালের অতিরিক্ত বৃদ্ধি ঘটাতে পারে।",
+        "upgradePrompt": "Compost acts as a safe **plant food mix** for garden soil."
+      },
+      {
+        "word": "greenhouse",
+        "phonetic": "/ˈɡriːn.haʊs/",
+        "pos": "noun",
+        "bangla": "গ্রিনহাউস বা কাচঘর",
+        "band6": "glass plant house",
+        "collocation": "heated greenhouse",
+        "example": "Dutch growers produce tomatoes year-round inside high-tech greenhouses.",
+        "exampleBn": "ডাচ চাষিরা উচ্চ প্রযুক্তির গ্রিনহাউসের ভেতরে সারা বছর টমেটো উৎপাদন করেন।",
+        "upgradePrompt": "Seedlings stay safe from frost inside the **glass plant house**."
+      },
+      {
+        "word": "dairy",
+        "phonetic": "/ˈdeə.ri/",
+        "pos": "adj",
+        "bangla": "দুগ্ধজাত বা দুগ্ধখামার সংক্রান্ত",
+        "band6": "milk-based",
+        "collocation": "dairy farming",
+        "example": "Modern dairy farms use automated sensors to monitor milk yields.",
+        "exampleBn": "আধুনিক দুগ্ধখামারগুলো দুধের উৎপাদন পর্যবেক্ষণের জন্য স্বয়ংক্রিয় সেন্সর ব্যবহার করে।",
+        "upgradePrompt": "Cheese and yoghurt are popular **milk-based** foods."
+      },
+      {
+        "word": "cereal",
+        "phonetic": "/ˈsɪə.ri.əl/",
+        "pos": "noun",
+        "bangla": "খাদ্যশস্য বা দানাশস্য",
+        "band6": "grain crop",
+        "collocation": "cereal crop",
+        "example": "Oats and barley are resilient cereal crops suited to cooler climates.",
+        "exampleBn": "ওটস ও বার্লি শীতল জলবায়ুর উপযোগী সহনশীল খাদ্যশস্য।",
+        "upgradePrompt": "Wheat remains the world's most traded **grain crop**."
+      },
+      {
+        "word": "orchard",
+        "phonetic": "/ˈɔː.tʃəd/",
+        "pos": "noun",
+        "bangla": "ফলের বাগান",
+        "band6": "fruit-tree farm",
+        "collocation": "apple orchard",
+        "example": "The community restored a century-old apple orchard outside the village.",
+        "exampleBn": "স্থানীয়রা গ্রামের বাইরে একশ বছরের পুরোনো একটি আপেল বাগান পুনরুদ্ধার করেছে।",
+        "upgradePrompt": "Bees pollinate thousands of blossoms across the **fruit-tree farm**."
+      }
+    ]
+  },
+  {
+    "packId": "listening-19",
+    "module": "listening",
+    "packNumber": 19,
+    "title": "Lectures: Psychology",
+    "banglaSubtitle": "লেকচার: মনোবিজ্ঞান",
+    "words": [
+      {
+        "word": "psychology",
+        "phonetic": "/saɪˈkɒl.ə.dʒi/",
+        "pos": "noun",
+        "bangla": "মনোবিজ্ঞান",
+        "band6": "study of mind",
+        "collocation": "developmental psychology",
+        "example": "Developmental psychology examines how language skills emerge in toddlers.",
+        "exampleBn": "বিকাশমূলক মনোবিজ্ঞান পরীক্ষা করে কীভাবে ছোট শিশুদের ভাষার দক্ষতা গড়ে ওঠে।",
+        "upgradePrompt": "She chose **study of mind** as her main undergraduate major."
+      },
+      {
+        "word": "perception",
+        "phonetic": "/pəˈsep.ʃən/",
+        "pos": "noun",
+        "bangla": "উপলব্ধি বা ইন্দ্রিয়গ্রাহ্য ধারণা",
+        "band6": "way of sensing",
+        "collocation": "visual perception",
+        "example": "Optical illusions reveal the shortcuts our brain takes in visual perception.",
+        "exampleBn": "দৃষ্টিভ্রম প্রকাশ করে যে আমাদের মস্তিষ্ক দেখার ক্ষেত্রে কী কী শর্টকাট নেয়।",
+        "upgradePrompt": "Background music can subtly alter a shopper's **way of sensing** time."
+      },
+      {
+        "word": "cognitive",
+        "phonetic": "/ˈkɒɡ.nə.tɪv/",
+        "pos": "adj",
+        "bangla": "জ্ঞানীয় বা মানসিক প্রক্রিয়া সংক্রান্ত",
+        "band6": "thinking-related",
+        "collocation": "cognitive load",
+        "example": "Too many pop-up alerts increase cognitive load and slow reading.",
+        "exampleBn": "অতিরিক্ত পপ-আপ নোটিফিকেশন মানসিক চাপ বাড়ায় এবং পড়ার গতি কমিয়ে দেয়।",
+        "upgradePrompt": "Learning a second language boosts **thinking-related** flexibility."
+      },
+      {
+        "word": "motivation",
+        "phonetic": "/ˌməʊ.tɪˈveɪ.ʃən/",
+        "pos": "noun",
+        "bangla": "অনুপ্রেরণা বা প্রেষণা",
+        "band6": "inner drive",
+        "collocation": "intrinsic motivation",
+        "example": "Clear feedback strengthens intrinsic motivation more than cash prizes.",
+        "exampleBn": "স্পষ্ট ফিডব্যাক নগদ পুরস্কারের চেয়ে অভ্যন্তরীণ অনুপ্রেরণা বেশি শক্তিশালী করে।",
+        "upgradePrompt": "Setting small weekly targets keeps student **inner drive** high."
+      },
+      {
+        "word": "behaviour",
+        "phonetic": "/bɪˈheɪ.vjər/",
+        "pos": "noun",
+        "bangla": "আচরণ",
+        "band6": "way of acting",
+        "collocation": "consumer behaviour",
+        "example": "The lecture analyses how product placement shapes consumer behaviour.",
+        "exampleBn": "লেকচারটি বিশ্লেষণ করে কীভাবে পণ্যের অবস্থান ভোক্তার আচরণকে প্রভাবিত করে।",
+        "upgradePrompt": "Stress often triggers noticeable changes in sleep **way of acting**."
+      },
+      {
+        "word": "memory",
+        "phonetic": "/ˈmem.ər.i/",
+        "pos": "noun",
+        "bangla": "স্মৃতিশক্তি",
+        "band6": "ability to recall",
+        "collocation": "short-term memory",
+        "example": "Chunking digits into pairs makes phone numbers easier for short-term memory.",
+        "exampleBn": "সংখ্যাগুলোকে জোড়ায় ভাগ করলে স্বল্পমেয়াদি স্মৃতিতে ফোন নম্বর মনে রাখা সহজ হয়।",
+        "upgradePrompt": "Deep sleep helps the brain lock facts into long-term **ability to recall**."
+      },
+      {
+        "word": "anxiety",
+        "phonetic": "/æŋˈzaɪ.ə.ti/",
+        "pos": "noun",
+        "bangla": "উদ্বেগ বা দুশ্চিন্তা",
+        "band6": "strong worry",
+        "collocation": "exam anxiety",
+        "example": "Controlled breathing exercises can significantly ease pre-exam anxiety.",
+        "exampleBn": "নিয়ন্ত্রিত শ্বাস-প্রশ্বাসের ব্যায়াম পরীক্ষার আগের উদ্বেগ অনেকটা কমাতে পারে।",
+        "upgradePrompt": "Practising in front of friends lowered his public-speaking **strong worry**."
+      },
+      {
+        "word": "stimulus",
+        "phonetic": "/ˈstɪm.jə.ləs/",
+        "pos": "noun",
+        "bangla": "উদ্দীপক",
+        "band6": "trigger signal",
+        "collocation": "external stimulus",
+        "example": "Participants pressed a button whenever a bright visual stimulus appeared.",
+        "exampleBn": "যখনই একটি উজ্জ্বল দৃশ্যমান উদ্দীপক দেখা যেত, অংশগ্রহণকারীরা বোতাম টিপতেন।",
+        "upgradePrompt": "A sudden loud noise is an instinctive **trigger signal**."
+      },
+      {
+        "word": "adolescent",
+        "phonetic": "/ˌæd.əˈles.ənt/",
+        "pos": "noun",
+        "bangla": "কিশোর বা কিশোরী",
+        "band6": "teenage person",
+        "collocation": "adolescent brain",
+        "example": "Sleep researchers found that adolescents naturally feel sleepy later at night.",
+        "exampleBn": "ঘুম গবেষকরা দেখেছেন যে কিশোর-কিশোরীদের স্বাভাবিকভাবেই রাতে দেরিতে ঘুম আসে।",
+        "upgradePrompt": "Peer approval strongly influences decisions made by a **teenage person**."
+      },
+      {
+        "word": "empathy",
+        "phonetic": "/ˈem.pə.θi/",
+        "pos": "noun",
+        "bangla": "সহমর্মিতা বা অন্যের অনুভূতি বোঝা",
+        "band6": "sharing feelings",
+        "collocation": "develop empathy",
+        "example": "Reading literary fiction has been linked to higher scores in empathy.",
+        "exampleBn": "সাহিত্যিক গল্প পড়া উচ্চতর সহমর্মিতার স্কোরের সাথে সম্পর্কিত।",
+        "upgradePrompt": "Group storytelling helps young children build **sharing feelings**."
+      }
+    ]
+  },
+  {
+    "packId": "listening-20",
+    "module": "listening",
+    "packNumber": 20,
+    "title": "Lectures: Arts & Music",
+    "banglaSubtitle": "লেকচার: শিল্প ও সংগীত",
+    "words": [
+      {
+        "word": "orchestra",
+        "phonetic": "/ˈɔː.kɪ.strə/",
+        "pos": "noun",
+        "bangla": "বৃহৎ বাদ্যযন্ত্রদল বা অর্কেস্ট্রা",
+        "band6": "large music group",
+        "collocation": "symphony orchestra",
+        "example": "The youth symphony orchestra will perform free concerts in the park.",
+        "exampleBn": "যুব সিম্ফনি অর্কেস্ট্রা পার্কে বিনামূল্যে কনসার্ট পরিবেশন করবে।",
+        "upgradePrompt": "Over seventy musicians play together in the city **large music group**."
+      },
+      {
+        "word": "symphony",
+        "phonetic": "/ˈsɪm.fə.ni/",
+        "pos": "noun",
+        "bangla": "বৃহৎ ঐকতান সংগীতরচনা",
+        "band6": "long orchestral piece",
+        "collocation": "classical symphony",
+        "example": "Beethoven completed his ninth symphony despite being profoundly deaf.",
+        "exampleBn": "গভীরভাবে বধির হওয়া সত্ত্বেও বিঠোফেন তাঁর নবম সিম্ফনি সম্পন্ন করেছিলেন।",
+        "upgradePrompt": "The evening programme ends with Mozart's final **long orchestral piece**."
+      },
+      {
+        "word": "portrait",
+        "phonetic": "/ˈpɔː.trət/",
+        "pos": "noun",
+        "bangla": "প্রতিকৃতি বা মানুষের ছবি",
+        "band6": "painted face picture",
+        "collocation": "oil portrait",
+        "example": "Before cameras existed, royal families commissioned formal oil portraits.",
+        "exampleBn": "ক্যামেরা আবিষ্কারের আগে রাজপরিবারগুলো আনুষ্ঠানিক তৈলচিত্র প্রতিকৃতি আঁকাতো।",
+        "upgradePrompt": "The artist captured her expression in a lifelike **painted face picture**."
+      },
+      {
+        "word": "rehearsal",
+        "phonetic": "/rɪˈhɜː.səl/",
+        "pos": "noun",
+        "bangla": "মহড়া",
+        "band6": "practice run",
+        "collocation": "dress rehearsal",
+        "example": "The full dress rehearsal starts at six o'clock on Thursday evening.",
+        "exampleBn": "পূর্ণাঙ্গ ড্রেস রিহার্সাল বৃহস্পতিবার সন্ধ্যা ছয়টায় শুরু হবে।",
+        "upgradePrompt": "Actors reviewed their lighting cues during the final **practice run**."
+      },
+      {
+        "word": "choreography",
+        "phonetic": "/ˌkɒr.iˈɒɡ.rə.fi/",
+        "pos": "noun",
+        "bangla": "নৃত্যপরিকল্পনা বা কোরিওগ্রাফি",
+        "band6": "dance step design",
+        "collocation": "modern choreography",
+        "example": "The critic praised the show's energetic choreography and bold costumes.",
+        "exampleBn": "সমালোচক প্রদর্শনীটির প্রাণবন্ত কোরিওগ্রাফি এবং সাহসী পোশাকের প্রশংসা করেছেন।",
+        "upgradePrompt": "She spent three months creating the **dance step design** for the ballet."
+      },
+      {
+        "word": "composition",
+        "phonetic": "/ˌkɒm.pəˈzɪʃ.ən/",
+        "pos": "noun",
+        "bangla": "শিল্প বা সংগীতের বিন্যাস ও রচনা",
+        "band6": "creative arrangement",
+        "collocation": "musical composition",
+        "example": "Strong diagonal lines give the painting a balanced composition.",
+        "exampleBn": "শক্তিশালী তির্যক রেখা চিত্রকর্মটিকে একটি ভারসাম্যপূর্ণ বিন্যাস দিয়েছে।",
+        "upgradePrompt": "His prize-winning **creative arrangement** blended jazz with folk strings."
+      },
+      {
+        "word": "conductor",
+        "phonetic": "/kənˈdʌk.tər/",
+        "pos": "noun",
+        "bangla": "সংগীত পরিচালক বা কন্ডাক্টর",
+        "band6": "orchestra leader",
+        "collocation": "principal conductor",
+        "example": "Every musician watches the conductor closely for changes in tempo.",
+        "exampleBn": "লয়ের পরিবর্তনের জন্য প্রতিটি বাদ্যযন্ত্রী কন্ডাক্টরকে নিবিড়ভাবে অনুসরণ করেন।",
+        "upgradePrompt": "The **orchestra leader** raised her baton as the hall fell silent."
+      },
+      {
+        "word": "percussion",
+        "phonetic": "/pəˈkʌʃ.ən/",
+        "pos": "noun",
+        "bangla": "তালবাদ্য যন্ত্র (ড্রাম, তবলা ইত্যাদি)",
+        "band6": "drum instruments",
+        "collocation": "percussion section",
+        "example": "Drums and xylophones sit at the rear of the percussion section.",
+        "exampleBn": "ড্রাম এবং জাইলোফোন তালবাদ্য বিভাগের পেছনের দিকে থাকে।",
+        "upgradePrompt": "West African music is famous for its complex **drum instruments**."
+      },
+      {
+        "word": "playwright",
+        "phonetic": "/ˈpleɪ.raɪt/",
+        "pos": "noun",
+        "bangla": "নাট্যকার",
+        "band6": "theatre writer",
+        "collocation": "renowned playwright",
+        "example": "The festival invited a renowned playwright to mentor student writers.",
+        "exampleBn": "উৎসবটি শিক্ষার্থী লেখকদের পরামর্শ দেওয়ার জন্য একজন খ্যাতনামা নাট্যকারকে আমন্ত্রণ জানিয়েছে।",
+        "upgradePrompt": "A local **theatre writer** adapted the novel for the stage."
+      },
+      {
+        "word": "canvas",
+        "phonetic": "/ˈkæn.vəs/",
+        "pos": "noun",
+        "bangla": "ছবি আঁকার পট বা ক্যানভাস",
+        "band6": "painting cloth",
+        "collocation": "stretched canvas",
+        "example": "Impressionist painters carried portable canvases outdoors to capture light.",
+        "exampleBn": "ইমপ্রেশনিস্ট চিত্রশিল্পীরা আলো ধরার জন্য বহনযোগ্য ক্যানভাস বাইরে নিয়ে যেতেন।",
+        "upgradePrompt": "She applied thick layers of oil paint directly onto the **painting cloth**."
+      }
+    ]
+  },
+  {
+    "packId": "listening-21",
+    "module": "listening",
+    "packNumber": 21,
+    "title": "Signposting & Distractors",
+    "banglaSubtitle": "সাইনপোস্ট ও ট্র্যাপ শব্দ",
+    "words": [
+      {
+        "word": "however",
+        "phonetic": "/haʊˈev.ər/",
+        "pos": "adv",
+        "bangla": "তবে বা যাই হোক",
+        "band6": "but on contrast",
+        "collocation": "however, please note",
+        "example": "The tour usually leaves at nine; however, today it departs at ten.",
+        "exampleBn": "ট্যুরটি সাধারণত নয়টায় ছাড়ে; তবে আজ এটি দশটায় ছাড়বে।",
+        "upgradePrompt": "Parking is free on Sunday; **but on contrast**, weekday spaces require permits."
+      },
+      {
+        "word": "originally",
+        "phonetic": "/əˈrɪdʒ.ən.əl.i/",
+        "pos": "adv",
+        "bangla": "মূলত বা শুরুতে",
+        "band6": "at the start",
+        "collocation": "originally planned",
+        "example": "We originally planned to meet in Room 4, before moving to the hall.",
+        "exampleBn": "হলে যাওয়ার আগে আমরা শুরুতে ৪ নম্বর কক্ষে দেখা করার পরিকল্পনা করেছিলাম।",
+        "upgradePrompt": "The bridge was **at the start** built for horse carriages."
+      },
+      {
+        "word": "actually",
+        "phonetic": "/ˈæk.tʃu.ə.li/",
+        "pos": "adv",
+        "bangla": "আসলে বা প্রকৃতপক্ষে",
+        "band6": "in real fact",
+        "collocation": "actually, sorry",
+        "example": "I thought the fee was twelve pounds—actually, it has gone up to fifteen.",
+        "exampleBn": "আমি ভেবেছিলাম ফি বারো পাউন্ড—আসলে এটি বেড়ে পনেরো হয়েছে।",
+        "upgradePrompt": "Oh wait, **in real fact**, the train leaves from Platform Six."
+      },
+      {
+        "word": "nevertheless",
+        "phonetic": "/ˌnev.ə.ðəˈles/",
+        "pos": "adv",
+        "bangla": "তবুও বা তা সত্ত্বেও",
+        "band6": "even so",
+        "collocation": "nevertheless, the team",
+        "example": "The forecast predicted rain; nevertheless, the outdoor concert went ahead.",
+        "exampleBn": "পূর্বাভাসে বৃষ্টির কথা বলা হয়েছিল; তবুও উন্মুক্ত কনসার্টটি অনুষ্ঠিত হয়েছে।",
+        "upgradePrompt": "The sample size was small; **even so**, the findings proved useful."
+      },
+      {
+        "word": "instead",
+        "phonetic": "/ɪnˈsted/",
+        "pos": "adv",
+        "bangla": "পরিবর্তে",
+        "band6": "in its place",
+        "collocation": "instead of Tuesday",
+        "example": "The seminar will now take place on Wednesday instead of Tuesday.",
+        "exampleBn": "সেমিনারটি এখন মঙ্গলবারের পরিবর্তে বুধবার অনুষ্ঠিত হবে।",
+        "upgradePrompt": "They cancelled the boat trip and booked a coach **in its place**."
+      },
+      {
+        "word": "postponed",
+        "phonetic": "/pəʊstˈpəʊnd/",
+        "pos": "adj",
+        "bangla": "স্থগিত বা পিছিয়ে দেওয়া",
+        "band6": "pushed back later",
+        "collocation": "postponed until May",
+        "example": "The laboratory inspection has been postponed until next Thursday.",
+        "exampleBn": "পরীক্ষাগার পরিদর্শন আগামী বৃহস্পতিবার পর্যন্ত স্থগিত করা হয়েছে।",
+        "upgradePrompt": "The charity race is **pushed back later** due to icy roads."
+      },
+      {
+        "word": "revised",
+        "phonetic": "/rɪˈvaɪzd/",
+        "pos": "adj",
+        "bangla": "সংশোধিত বা পরিবর্তিত",
+        "band6": "updated version",
+        "collocation": "revised timetable",
+        "example": "Please check the revised timetable posted on the student portal.",
+        "exampleBn": "অনুগ্রহ করে স্টুডেন্ট পোর্টালে দেওয়া সংশোধিত সময়সূচি দেখে নিন।",
+        "upgradePrompt": "We followed the **updated version** of the reading list."
+      },
+      {
+        "word": "temporarily",
+        "phonetic": "/ˌtem.pərˈer.ə.li/",
+        "pos": "adv",
+        "bangla": "সাময়িকভাবে",
+        "band6": "for a short time",
+        "collocation": "temporarily closed",
+        "example": "The main swimming pool is temporarily closed for tile repairs.",
+        "exampleBn": "টাইলস মেরামতের জন্য প্রধান সুইমিং পুলটি সাময়িকভাবে বন্ধ রয়েছে।",
+        "upgradePrompt": "The reading room has moved **for a short time** to Wing B."
+      },
+      {
+        "word": "previously",
+        "phonetic": "/ˈpriː.vi.əs.li/",
+        "pos": "adv",
+        "bangla": "পূর্বে বা আগে",
+        "band6": "before now",
+        "collocation": "previously known as",
+        "example": "The new café occupies the building previously used as a bookshop.",
+        "exampleBn": "নতুন ক্যাফেটি সেই ভবনে বসেছে যা আগে বুকশপ হিসেবে ব্যবহৃত হতো।",
+        "upgradePrompt": "Members **before now** paid a separate fee for lockers."
+      },
+      {
+        "word": "unfortunately",
+        "phonetic": "/ʌnˈfɔː.tʃən.ət.li/",
+        "pos": "adv",
+        "bangla": "দুর্ভাগ্যবশত",
+        "band6": "sadly to say",
+        "collocation": "unfortunately, fully booked",
+        "example": "Unfortunately, the morning pottery workshop is already fully booked.",
+        "exampleBn": "দুর্ভাগ্যবশত, সকালের মৃৎশিল্প কর্মশালাটি ইতিমধ্যেই সম্পূর্ণ বুক হয়ে গেছে।",
+        "upgradePrompt": "We hoped to invite Dr Patel; **sadly to say**, she is abroad."
+      }
+    ]
+  },
+  {
+    "packId": "listening-22",
+    "module": "listening",
+    "packNumber": 22,
+    "title": "Tricky Double-Letter Spelling",
+    "banglaSubtitle": "কঠিন ডাবল-লেটার বানান",
+    "words": [
+      {
+        "word": "committee",
+        "phonetic": "/kəˈmɪt.i/",
+        "pos": "noun",
+        "bangla": "কমিটি বা পরিষদ",
+        "band6": "decision group",
+        "collocation": "organising committee",
+        "example": "The organising committee meets every Monday to finalise festival stalls.",
+        "exampleBn": "উৎসবের স্টল চূড়ান্ত করতে আয়োজক কমিটি প্রতি সোমবার বৈঠকে বসে।",
+        "upgradePrompt": "Proposals must be approved by the ethics **decision group**."
+      },
+      {
+        "word": "millennium",
+        "phonetic": "/mɪˈlen.i.əm/",
+        "pos": "noun",
+        "bangla": "সহস্রাব্দ বা এক হাজার বছর",
+        "band6": "thousand-year span",
+        "collocation": "new millennium",
+        "example": "The pedestrian bridge was constructed to celebrate the new millennium.",
+        "exampleBn": "নতুন সহস্রাব্দ উদযাপন করতে পথচারী সেতুটি নির্মাণ করা হয়েছিল।",
+        "upgradePrompt": "Those olive trees have stood for over a **thousand-year span**."
+      },
+      {
+        "word": "necessary",
+        "phonetic": "/ˈnes.ə.ser.i/",
+        "pos": "adj",
+        "bangla": "প্রয়োজনীয় বা আবশ্যক",
+        "band6": "truly needed",
+        "collocation": "strictly necessary",
+        "example": "Bring your passport only if a visa check is strictly necessary.",
+        "exampleBn": "ভিসা যাচাই একান্ত প্রয়োজনীয় হলেই কেবল আপনার পাসপোর্ট সাথে আনুন।",
+        "upgradePrompt": "Protective gloves are **truly needed** when handling chemicals."
+      },
+      {
+        "word": "recommend",
+        "phonetic": "/ˌrek.əˈmend/",
+        "pos": "verb",
+        "bangla": "সুপারিশ করা বা পরামর্শ দেওয়া",
+        "band6": "strongly suggest",
+        "collocation": "highly recommend",
+        "example": "I highly recommend booking seats early for the evening river cruise.",
+        "exampleBn": "সন্ধ্যার নদী ভ্রমণের জন্য আগেভাগে আসন বুক করার জোর পরামর্শ দিচ্ছি।",
+        "upgradePrompt": "Tutors **strongly suggest** reading the summary chapter first."
+      },
+      {
+        "word": "satellite",
+        "phonetic": "/ˈsæt.əl.aɪt/",
+        "pos": "noun",
+        "bangla": "কৃত্রিম উপগ্রহ বা স্যাটেলাইট",
+        "band6": "orbiting space tracker",
+        "collocation": "weather satellite",
+        "example": "Data from the weather satellite improved cyclone warnings by two days.",
+        "exampleBn": "আবহাওয়া উপগ্রহের তথ্য ঘূর্ণিঝড়ের পূর্বাভাস দুই দিন এগিয়ে এনেছে।",
+        "upgradePrompt": "Biologists fitted a **orbiting space tracker** tag onto the turtle."
+      },
+      {
+        "word": "broccoli",
+        "phonetic": "/ˈbrɒk.əl.i/",
+        "pos": "noun",
+        "bangla": "সবুজ ফুলকপি বা ব্রকলি",
+        "band6": "green tree vegetable",
+        "collocation": "steamed broccoli",
+        "example": "Freshly harvested broccoli retains more vitamin C when lightly steamed.",
+        "exampleBn": "সদ্য তোলা ব্রকলি হালকা ভাপ দিলে বেশি ভিটামিন সি অক্ষুণ্ণ থাকে।",
+        "upgradePrompt": "The nutritionist recommended adding **green tree vegetable** to lunches."
+      },
+      {
+        "word": "parallel",
+        "phonetic": "/ˈpær.ə.lel/",
+        "pos": "adj",
+        "bangla": "সমান্তরাল",
+        "band6": "side by side",
+        "collocation": "run parallel to",
+        "example": "The cycling path runs parallel to the old railway line for six miles.",
+        "exampleBn": "সাইকেল পথটি পুরোনো রেললাইনের সমান্তরালভাবে ছয় মাইল গেছে।",
+        "upgradePrompt": "Park your car **side by side** with the kerb."
+      },
+      {
+        "word": "dilemma",
+        "phonetic": "/daɪˈlem.ə/",
+        "pos": "noun",
+        "bangla": "উভয়সংকট বা দ্বিধা",
+        "band6": "tough choice",
+        "collocation": "ethical dilemma",
+        "example": "City planners face a real dilemma between preserving parks and building homes.",
+        "exampleBn": "নগর পরিকল্পনাকারীরা পার্ক রক্ষা বনাম বাড়ি নির্মাণের বাস্তব উভয়সংকটে আছেন।",
+        "upgradePrompt": "The case study examined a classic medical **tough choice**."
+      },
+      {
+        "word": "exaggerate",
+        "phonetic": "/ɪɡˈzædʒ.ə.reɪt/",
+        "pos": "verb",
+        "bangla": "অতিরঞ্জিত করা",
+        "band6": "overstate badly",
+        "collocation": "tend to exaggerate",
+        "example": "Some travel brochures tend to exaggerate how close hotels are to the beach.",
+        "exampleBn": "কিছু ভ্রমণ পুস্তিকা সমুদ্রসৈকত থেকে হোটেলের দূরত্ব অতিরঞ্জিত করে দেখায়।",
+        "upgradePrompt": "Headlines often **overstate badly** the risks of minor studies."
+      },
+      {
+        "word": "occurrence",
+        "phonetic": "/əˈkʌr.əns/",
+        "pos": "noun",
+        "bangla": "ঘটনা বা সংঘটন",
+        "band6": "happening event",
+        "collocation": "common occurrence",
+        "example": "Power cuts used to be a common occurrence during winter gales.",
+        "exampleBn": "শীতকালীন ঝড়ো বাতাসে বিদ্যুৎ বিভ্রাট আগে সাধারণ ঘটনা ছিল।",
+        "upgradePrompt": "Flash floods are now a frequent **happening event** in the valley."
+      }
+    ]
+  },
+  {
+    "packId": "listening-23",
+    "module": "listening",
+    "packNumber": 23,
+    "title": "Silent-Letter Spelling Traps",
+    "banglaSubtitle": "সাইলেন্ট লেটার বানান",
+    "words": [
+      {
+        "word": "receipt",
+        "phonetic": "/rɪˈsiːt/",
+        "pos": "noun",
+        "bangla": "রসিদ বা ক্রয়ের প্রমাণপত্র",
+        "band6": "payment slip",
+        "collocation": "keep your receipt",
+        "example": "Always keep your receipt if you need to claim travel expenses.",
+        "exampleBn": "ভ্রমণ ব্যয় দাবি করার প্রয়োজন হলে সর্বদা আপনার রসিদ সংরক্ষণ করুন।",
+        "upgradePrompt": "The cashier handed me a printed **payment slip**."
+      },
+      {
+        "word": "autumn",
+        "phonetic": "/ˈɔː.təm/",
+        "pos": "noun",
+        "bangla": "শরৎকাল বা হেমন্তকাল",
+        "band6": "fall season",
+        "collocation": "autumn term",
+        "example": "The new engineering block will open at the start of the autumn term.",
+        "exampleBn": "নতুন ইঞ্জিনিয়ারিং ব্লকটি অটাম টার্মের শুরুতে চালু হবে।",
+        "upgradePrompt": "Leaves turn golden across the park during the **fall season**."
+      },
+      {
+        "word": "column",
+        "phonetic": "/ˈkɒl.əm/",
+        "pos": "noun",
+        "bangla": "স্তম্ভ বা সারণির কলাম",
+        "band6": "tall stone pillar",
+        "collocation": "marble column",
+        "example": "Write the total cost in the right-hand column of the spreadsheet.",
+        "exampleBn": "স্প্রেডশিটের ডান দিকের কলামে মোট খরচ লিখুন।",
+        "upgradePrompt": "Carved reliefs decorate each ancient **tall stone pillar**."
+      },
+      {
+        "word": "subtle",
+        "phonetic": "/ˈsʌt.əl/",
+        "pos": "adj",
+        "bangla": "সূক্ষ্ম বা মৃদু",
+        "band6": "hard to notice",
+        "collocation": "subtle difference",
+        "example": "Trained tasters could detect a subtle difference between the two coffees.",
+        "exampleBn": "প্রশিক্ষিত স্বাদপরীক্ষকরা দুটি কফির মধ্যে সূক্ষ্ম পার্থক্য ধরতে পেরেছিলেন।",
+        "upgradePrompt": "Lighting creates a **hard to notice** change in mood."
+      },
+      {
+        "word": "pneumonia",
+        "phonetic": "/njuːˈməʊ.ni.ə/",
+        "pos": "noun",
+        "bangla": "নিউমোনিয়া বা ফুসফুসের প্রদাহ",
+        "band6": "serious lung illness",
+        "collocation": "recover from pneumonia",
+        "example": "Early antibiotic treatment greatly lowered deaths from pneumonia.",
+        "exampleBn": "প্রাথমিক অ্যান্টিবায়োটিক চিকিৎসা নিউমোনিয়ায় মৃত্যু অনেক কমিয়ে দিয়েছে।",
+        "upgradePrompt": "Elderly patients are offered a vaccine against **serious lung illness**."
+      },
+      {
+        "word": "whistle",
+        "phonetic": "/ˈwɪs.əl/",
+        "pos": "noun",
+        "bangla": "বাঁশি বা শিস",
+        "band6": "loud safety blower",
+        "collocation": "emergency whistle",
+        "example": "Mountain walkers should always pack a torch and an emergency whistle.",
+        "exampleBn": "পাহাড়ে ভ্রমণকারীদের সর্বদা একটি টর্চ ও জরুরি বাঁশি সাথে রাখা উচিত।",
+        "upgradePrompt": "Lifeguards use a **loud safety blower** to warn swimmers."
+      },
+      {
+        "word": "plumber",
+        "phonetic": "/ˈplʌm.ər/",
+        "pos": "noun",
+        "bangla": "পানির মিস্ত্রি বা প্লাম্বার",
+        "band6": "pipe repair worker",
+        "collocation": "call a plumber",
+        "example": "The agency sent a plumber on Monday morning to fix the dripping tap.",
+        "exampleBn": "ফোঁটা ফোঁটা পড়া কলটি ঠিক করতে এজেন্সি সোমবার সকালে একজন প্লাম্বার পাঠিয়েছিল।",
+        "upgradePrompt": "We hired a local **pipe repair worker** to fit the new boiler."
+      },
+      {
+        "word": "mortgage",
+        "phonetic": "/ˈmɔː.ɡɪdʒ/",
+        "pos": "noun",
+        "bangla": "গৃহঋণ বা বন্ধকী ঋণ",
+        "band6": "home bank loan",
+        "collocation": "fixed-rate mortgage",
+        "example": "Rising interest rates made it harder for young couples to get a mortgage.",
+        "exampleBn": "সুদের হার বাড়ায় তরুণ দম্পতিদের জন্য গৃহঋণ পাওয়া কঠিন হয়ে পড়েছে।",
+        "upgradePrompt": "They saved for five years before applying for a **home bank loan**."
+      },
+      {
+        "word": "aisle",
+        "phonetic": "/aɪl/",
+        "pos": "noun",
+        "bangla": "সারির মাঝখানের চলাচলের পথ",
+        "band6": "seat walkway",
+        "collocation": "aisle seat",
+        "example": "Please keep suitcases out of the aisle during the coach journey.",
+        "exampleBn": "কোচ ভ্রমণের সময় অনুগ্রহ করে স্যুটকেস চলাচলের পথের বাইরে রাখুন।",
+        "upgradePrompt": "He prefers an **seat walkway** spot on long flights."
+      },
+      {
+        "word": "debris",
+        "phonetic": "/ˈdeb.riː/",
+        "pos": "noun",
+        "bangla": "ধ্বংসাবশেষ বা ছড়িয়ে থাকা আবর্জনা",
+        "band6": "scattered rubble",
+        "collocation": "marine debris",
+        "example": "Volunteers collected over eighty bags of plastic marine debris from the cove.",
+        "exampleBn": "স্বেচ্ছাসেবকরা উপসাগর থেকে আশি ব্যাগের বেশি সামুদ্রিক প্লাস্টিক বর্জ্য সংগ্রহ করেছেন।",
+        "upgradePrompt": "Crews cleared fallen branches and **scattered rubble** after the storm."
+      }
+    ]
+  },
+  {
+    "packId": "listening-24",
+    "module": "listening",
+    "packNumber": 24,
+    "title": "Dates, Facilities & Equipment",
+    "banglaSubtitle": "যন্ত্রপাতি ও সুবিধাদি",
+    "words": [
+      {
+        "word": "Wednesday",
+        "phonetic": "/ˈwenz.deɪ/",
+        "pos": "noun",
+        "bangla": "বুধবার",
+        "band6": "midweek day",
+        "collocation": "every Wednesday afternoon",
+        "example": "University sports fixtures are traditionally held every Wednesday afternoon.",
+        "exampleBn": "বিশ্ববিদ্যালয়ের খেলাধুলার ম্যাচগুলো ঐতিহ্যগতভাবে প্রতি বুধবার বিকেলে অনুষ্ঠিত হয়।",
+        "upgradePrompt": "The drop-in writing clinic runs on **midweek day** from two to four."
+      },
+      {
+        "word": "February",
+        "phonetic": "/ˈfeb.ru.ər.i/",
+        "pos": "noun",
+        "bangla": "ফেব্রুয়ারি মাস",
+        "band6": "second calendar month",
+        "collocation": "mid-February deadline",
+        "example": "Applications for the summer field trip close on the fourteenth of February.",
+        "exampleBn": "গ্রীষ্মকালীন ফিল্ড ট্রিপের আবেদন চৌদ্দই ফেব্রুয়ারি বন্ধ হবে।",
+        "upgradePrompt": "Snow is most likely during the **second calendar month**."
+      },
+      {
+        "word": "equipment",
+        "phonetic": "/ɪˈkwɪp.mənt/",
+        "pos": "noun",
+        "bangla": "যন্ত্রপাতি বা সরঞ্জাম",
+        "band6": "needed gear",
+        "collocation": "safety equipment",
+        "example": "All kayaking safety equipment is included in the club hire fee.",
+        "exampleBn": "কায়াকিংয়ের সকল নিরাপত্তা সরঞ্জাম ক্লাবের ভাড়া ফির অন্তর্ভুক্ত।",
+        "upgradePrompt": "Students can borrow audio **needed gear** from the media desk."
+      },
+      {
+        "word": "cafeteria",
+        "phonetic": "/ˌkæf.əˈtɪə.ri.ə/",
+        "pos": "noun",
+        "bangla": "ক্যাফেটেরিয়া বা স্ব-সেবা ভোজনালয়",
+        "band6": "self-service canteen",
+        "collocation": "campus cafeteria",
+        "example": "Hot soup and sandwiches are served daily in the campus cafeteria.",
+        "exampleBn": "ক্যাম্পাস ক্যাফেটেরিয়ায় প্রতিদিন গরম স্যুপ ও স্যান্ডউইচ পরিবেশন করা হয়।",
+        "upgradePrompt": "We met for coffee inside the hospital **self-service canteen**."
+      },
+      {
+        "word": "projector",
+        "phonetic": "/prəˈdʒek.tər/",
+        "pos": "noun",
+        "bangla": "প্রজেক্টর বা পর্দায় ছবি প্রদর্শন যন্ত্র",
+        "band6": "slide screen device",
+        "collocation": "overhead projector",
+        "example": "Test your laptop connection with the seminar room projector beforehand.",
+        "exampleBn": "আগে থেকেই সেমিনার কক্ষের প্রজেক্টরের সাথে আপনার ল্যাপটপের সংযোগ পরীক্ষা করে নিন।",
+        "upgradePrompt": "The technician replaced a bulb inside the **slide screen device**."
+      },
+      {
+        "word": "microphone",
+        "phonetic": "/ˈmaɪ.krə.fəʊn/",
+        "pos": "noun",
+        "bangla": "মাইক্রোফোন",
+        "band6": "voice pickup tool",
+        "collocation": "wireless microphone",
+        "example": "Please speak directly into the wireless microphone during the Q&A.",
+        "exampleBn": "প্রশ্নোত্তর পর্বের সময় অনুগ্রহ করে ওয়্যারলেস মাইক্রোফোনের সামনে স্পষ্ট করে বলুন।",
+        "upgradePrompt": "She clipped a tiny **voice pickup tool** onto her jacket."
+      },
+      {
+        "word": "wheelchair",
+        "phonetic": "/ˈwiːl.tʃeər/",
+        "pos": "noun",
+        "bangla": "হুইলচেয়ার",
+        "band6": "mobility chair",
+        "collocation": "wheelchair access",
+        "example": "The renovated theatre provides step-free wheelchair access to every level.",
+        "exampleBn": "সংস্কারকৃত থিয়েটারটি প্রতিটি তলায় সিঁড়িমুক্ত হুইলচেয়ার প্রবেশের সুবিধা দেয়।",
+        "upgradePrompt": "A complimentary **mobility chair** can be reserved at the museum entrance."
+      },
+      {
+        "word": "locker",
+        "phonetic": "/ˈlɒk.ər/",
+        "pos": "noun",
+        "bangla": "তালাবদ্ধ আলমারি বা লকার",
+        "band6": "storage cabinet",
+        "collocation": "changing-room locker",
+        "example": "Leave heavy backpacks inside a coin-operated locker near the entrance.",
+        "exampleBn": "ভারী ব্যাকপ্যাকগুলো প্রবেশপথের কাছে কয়েন-চালিত লকারে রেখে দিন।",
+        "upgradePrompt": "You need a one-pound coin to use a gym **storage cabinet**."
+      },
+      {
+        "word": "kettle",
+        "phonetic": "/ˈket.əl/",
+        "pos": "noun",
+        "bangla": "কেটলি বা পানি গরম করার পাত্র",
+        "band6": "water boiler jug",
+        "collocation": "electric kettle",
+        "example": "Each guest room is equipped with an electric kettle and herbal teas.",
+        "exampleBn": "প্রতিটি অতিথি কক্ষে একটি বৈদ্যুতিক কেটলি ও ভেষজ চা রাখা আছে।",
+        "upgradePrompt": "Only boil as much water in the **water boiler jug** as you need."
+      },
+      {
+        "word": "stationery",
+        "phonetic": "/ˈsteɪ.ʃən.ər.i/",
+        "pos": "noun",
+        "bangla": "লেখার সামগ্রী বা স্টেশনারি",
+        "band6": "pens and paper",
+        "collocation": "office stationery",
+        "example": "Notebooks, highlighters, and other stationery are sold at the union shop.",
+        "exampleBn": "নোটবুক, হাইলাইটার এবং অন্যান্য স্টেশনারি ইউনিয়ন শপে বিক্রি হয়।",
+        "upgradePrompt": "The department ordered recycled **pens and paper** for the new term."
+      }
+    ]
+  },
+  {
+    "packId": "listening-25",
+    "module": "listening",
+    "packNumber": 25,
+    "title": "Academic Seminar Debates",
+    "banglaSubtitle": "সেমিনার আলোচনা",
+    "words": [
+      {
+        "word": "consensus",
+        "phonetic": "/kənˈsen.səs/",
+        "pos": "noun",
+        "bangla": "সর্বসম্মতি বা ঐকমত্য",
+        "band6": "general agreement",
+        "collocation": "reach a consensus",
+        "example": "After an hour of debate, the group reached a consensus on the topic.",
+        "exampleBn": "এক ঘণ্টা বিতর্কের পর দলটি বিষয়টি নিয়ে ঐকমত্যে পৌঁছেছে।",
+        "upgradePrompt": "There is broad **general agreement** among climatologists on warming trends."
+      },
+      {
+        "word": "perspective",
+        "phonetic": "/pəˈspek.tɪv/",
+        "pos": "noun",
+        "bangla": "দৃষ্টিভঙ্গি বা দৃষ্টিকোণ",
+        "band6": "point of view",
+        "collocation": "historical perspective",
+        "example": "Looking at the policy from an economic perspective changed our conclusion.",
+        "exampleBn": "অর্থনৈতিক দৃষ্টিকোণ থেকে নীতিটি দেখায় আমাদের সিদ্ধান্ত বদলে গেছে।",
+        "upgradePrompt": "Try examining the conflict from a local **point of view**."
+      },
+      {
+        "word": "argument",
+        "phonetic": "/ˈɑːɡ.jə.mənt/",
+        "pos": "noun",
+        "bangla": "যুক্তি বা তর্ক",
+        "band6": "reasoned claim",
+        "collocation": "convincing argument",
+        "example": "The speaker presented a convincing argument for investing in rail freight.",
+        "exampleBn": "বক্তা রেলপথে পণ্য পরিবহনে বিনিয়োগের পক্ষে একটি জোরালো যুক্তি উপস্থাপন করেছেন।",
+        "upgradePrompt": "Back up your main **reasoned claim** with recent case studies."
+      },
+      {
+        "word": "drawback",
+        "phonetic": "/ˈdrɔː.bæk/",
+        "pos": "noun",
+        "bangla": "অসুবিধা বা সীমাবদ্ধতা",
+        "band6": "main downside",
+        "collocation": "major drawback",
+        "example": "The major drawback of telephone surveys is the low response rate.",
+        "exampleBn": "টেলিফোন জরিপের প্রধান অসুবিধা হলো সাড়া দেওয়ার নিম্ন হার।",
+        "upgradePrompt": "High maintenance cost is the only **main downside** of the system."
+      },
+      {
+        "word": "assumption",
+        "phonetic": "/əˈsʌmp.ʃən/",
+        "pos": "noun",
+        "bangla": "পূর্বানুমান বা ধরে নেওয়া ধারণা",
+        "band6": "unproved belief",
+        "collocation": "challenge an assumption",
+        "example": "The seminar challenged the common assumption that taller buildings cost less.",
+        "exampleBn": "সেমিনারটি এই প্রচলিত ধারণাকে চ্যালেঞ্জ করেছে যে উঁচু ভবনে খরচ কম হয়।",
+        "upgradePrompt": "Their forecast rested on a flawed **unproved belief** about growth."
+      },
+      {
+        "word": "evidence",
+        "phonetic": "/ˈev.ɪ.dəns/",
+        "pos": "noun",
+        "bangla": "প্রমাণ বা সাক্ষ্য",
+        "band6": "supporting proof",
+        "collocation": "empirical evidence",
+        "example": "There is strong empirical evidence linking green space to lower stress.",
+        "exampleBn": "সবুজ স্থানের সাথে কম মানসিক চাপের সম্পর্কের জোরালো বাস্তব প্রমাণ রয়েছে।",
+        "upgradePrompt": "Include concrete **supporting proof** in every slide of your presentation."
+      },
+      {
+        "word": "critique",
+        "phonetic": "/krɪˈtiːk/",
+        "pos": "noun",
+        "bangla": "বিশ্লেষণাত্মক সমালোচনা",
+        "band6": "detailed review",
+        "collocation": "constructive critique",
+        "example": "Peers offered a constructive critique of our draft presentation slides.",
+        "exampleBn": "সহপাঠীরা আমাদের খসড়া প্রেজেন্টেশন স্লাইডের গঠনমূলক সমালোচনা করেছেন।",
+        "upgradePrompt": "Write a five-hundred-word **detailed review** of the journal article."
+      },
+      {
+        "word": "relevance",
+        "phonetic": "/ˈrel.ə.vəns/",
+        "pos": "noun",
+        "bangla": "প্রাসঙ্গিকতা",
+        "band6": "direct connection",
+        "collocation": "direct relevance",
+        "example": "Cut any background statistics that lack direct relevance to your question.",
+        "exampleBn": "আপনার প্রশ্নের সাথে সরাসরি প্রাসঙ্গিক নয় এমন যেকোনো পরিসংখ্যান বাদ দিন।",
+        "upgradePrompt": "Explain the **direct connection** of that 1990 study to today."
+      },
+      {
+        "word": "summarise",
+        "phonetic": "/ˈsʌm.ə.raɪz/",
+        "pos": "verb",
+        "bangla": "সারসংক্ষেপ করা",
+        "band6": "sum up briefly",
+        "collocation": "summarise key findings",
+        "example": "Use the final two minutes to summarise your key findings clearly.",
+        "exampleBn": "শেষ দুই মিনিট ব্যবহার করে আপনার মূল ফলাফলগুলো স্পষ্টভাবে সারসংক্ষেপ করুন।",
+        "upgradePrompt": "Each team member will **sum up briefly** one chapter in class."
+      },
+      {
+        "word": "clarify",
+        "phonetic": "/ˈklær.ə.faɪ/",
+        "pos": "verb",
+        "bangla": "স্পষ্ট করা বা ব্যাখ্যা করা",
+        "band6": "make fully clear",
+        "collocation": "clarify a point",
+        "example": "Could you clarify whether the deadline applies to group reports as well?",
+        "exampleBn": "আপনি কি স্পষ্ট করবেন যে সময়সীমাটি দলগত প্রতিবেদনের ক্ষেত্রেও প্রযোজ্য কি না?",
+        "upgradePrompt": "A simple diagram will **make fully clear** how the pump works."
+      }
+    ]
+  }
+]

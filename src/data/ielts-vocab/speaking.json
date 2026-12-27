@@ -1,0 +1,2977 @@
+[
+  {
+    "packId": "speaking-1",
+    "module": "speaking",
+    "packNumber": 1,
+    "title": "Hometown & Neighbourhood",
+    "banglaSubtitle": "নিজের শহর ও এলাকা",
+    "words": [
+      {
+        "word": "bustling",
+        "phonetic": "/ˈbʌs.lɪŋ/",
+        "pos": "adj",
+        "bangla": "কোলাহলপূর্ণ ও প্রাণবন্ত",
+        "band6": "very busy",
+        "collocation": "a bustling city centre",
+        "example": "I grew up in a bustling neighbourhood where shops stay open late.",
+        "exampleBn": "আমি এমন একটি কোলাহলপূর্ণ এলাকায় বড় হয়েছি যেখানে দোকানপাট রাত পর্যন্ত খোলা থাকে।",
+        "upgradePrompt": "I grew up in a **very busy** neighbourhood where shops stay open late."
+      },
+      {
+        "word": "picturesque",
+        "phonetic": "/ˌpɪk.tʃərˈesk/",
+        "pos": "adj",
+        "bangla": "ছবির মতো সুন্দর",
+        "band6": "very pretty",
+        "collocation": "a picturesque riverside town",
+        "example": "My grandparents live in a picturesque village surrounded by green hills.",
+        "exampleBn": "আমার দাদা-দাদি সবুজ পাহাড়ে ঘেরা ছবির মতো সুন্দর একটি গ্রামে থাকেন।",
+        "upgradePrompt": "My grandparents live in a **very pretty** village surrounded by green hills."
+      },
+      {
+        "word": "close-knit",
+        "phonetic": "/ˌkləʊsˈnɪt/",
+        "pos": "adj",
+        "bangla": "ঘনিষ্ঠ ও একতাবদ্ধ",
+        "band6": "very close together",
+        "collocation": "a close-knit community",
+        "example": "We have a close-knit community where neighbours always help each other out.",
+        "exampleBn": "আমাদের একটি ঘনিষ্ঠ সমাজ আছে যেখানে প্রতিবেশীরা সবসময় একে অপরকে সাহায্য করে।",
+        "upgradePrompt": "We have a **very close together** community where neighbours always help each other out."
+      },
+      {
+        "word": "residential",
+        "phonetic": "/ˌrez.ɪˈden.ʃəl/",
+        "pos": "adj",
+        "bangla": "আবাসিক",
+        "band6": "only for houses",
+        "collocation": "a quiet residential area",
+        "example": "I live in a peaceful residential area about twenty minutes from downtown.",
+        "exampleBn": "আমি শহরের কেন্দ্র থেকে প্রায় বিশ মিনিট দূরে একটি শান্ত আবাসিক এলাকায় থাকি।",
+        "upgradePrompt": "I live in a peaceful area **only for houses** about twenty minutes from downtown."
+      },
+      {
+        "word": "well-connected",
+        "phonetic": "/ˌwel.kəˈnek.tɪd/",
+        "pos": "adj",
+        "bangla": "ভালো যোগাযোগব্যবস্থাযুক্ত",
+        "band6": "easy to travel from",
+        "collocation": "well-connected by public transport",
+        "example": "My district is well-connected by metro and buses, so commuting is effortless.",
+        "exampleBn": "আমার এলাকাটি মেট্রো ও বাসের সাথে ভালোভাবে সংযুক্ত, তাই যাতায়াত খুব সহজ।",
+        "upgradePrompt": "My district is **easy to travel from** by metro and buses, so commuting is effortless."
+      },
+      {
+        "word": "rundown",
+        "phonetic": "/ˌrʌnˈdaʊn/",
+        "pos": "adj",
+        "bangla": "জরাজীর্ণ বা অযত্নে থাকা",
+        "band6": "old and broken",
+        "collocation": "a rundown neighbourhood",
+        "example": "That part of town used to look rundown, but recent renovations transformed it.",
+        "exampleBn": "শহরের ওই অংশটি আগে জরাজীর্ণ দেখাত, কিন্তু সাম্প্রতিক সংস্কারে এটি বদলে গেছে।",
+        "upgradePrompt": "That part of town used to look **old and broken**, but recent renovations transformed it."
+      },
+      {
+        "word": "cosmopolitan",
+        "phonetic": "/ˌkɒz.məˈpɒl.ɪ.tən/",
+        "pos": "adj",
+        "bangla": "বহুসংস্কৃতিময় ও আধুনিক",
+        "band6": "with many cultures",
+        "collocation": "a cosmopolitan metropolis",
+        "example": "Living in a cosmopolitan city lets you taste food from all over the world.",
+        "exampleBn": "বহুসংস্কৃতিময় শহরে বসবাস করলে সারা বিশ্বের খাবার চেখে দেখা যায়।",
+        "upgradePrompt": "Living in a city **with many cultures** lets you taste food from all over the world."
+      },
+      {
+        "word": "green belt",
+        "phonetic": "/ˈɡriːn belt/",
+        "pos": "noun",
+        "bangla": "শহরের চারপাশের সবুজ বেষ্টনী",
+        "band6": "area of trees",
+        "collocation": "protect the green belt",
+        "example": "Fortunately, there is a wide green belt around my hometown for weekend walks.",
+        "exampleBn": "ভাগ্যক্রমে, সাপ্তাহিক ছুটিতে হাঁটার জন্য আমার শহরের চারপাশে বিশাল সবুজ বেষ্টনী আছে।",
+        "upgradePrompt": "Fortunately, there is a wide **area of trees** around my hometown for weekend walks."
+      },
+      {
+        "word": "gentrification",
+        "phonetic": "/ˌdʒen.trɪ.fɪˈkeɪ.ʃən/",
+        "pos": "noun",
+        "bangla": "এলাকার আধুনিকায়ন ও ব্যয় বৃদ্ধি",
+        "band6": "making an area richer",
+        "collocation": "rapid gentrification",
+        "example": "Rapid gentrification has brought trendy cafés, though rent has soared.",
+        "exampleBn": "দ্রুত আধুনিকায়নের ফলে ফ্যাশনেবল ক্যাফে এসেছে, তবে বাড়িভাড়া অনেক বেড়ে গেছে।",
+        "upgradePrompt": "The rapid process of **making an area richer** has brought trendy cafés, though rent has soared."
+      },
+      {
+        "word": "sense of community",
+        "phonetic": "/sens əv kəˈmjuː.nə.ti/",
+        "pos": "phrase",
+        "bangla": "সামাজিক বন্ধনের অনুভূতি",
+        "band6": "friendly group feeling",
+        "collocation": "a strong sense of community",
+        "example": "What I adore most about my hometown is the warm sense of community.",
+        "exampleBn": "আমার নিজের শহরের যে জিনিসটি সবচেয়ে ভালো লাগে তা হলো উষ্ণ সামাজিক বন্ধন।",
+        "upgradePrompt": "What I adore most about my hometown is the warm **friendly group feeling**."
+      }
+    ]
+  },
+  {
+    "packId": "speaking-2",
+    "module": "speaking",
+    "packNumber": 2,
+    "title": "Work & Career Ambitions",
+    "banglaSubtitle": "কাজ ও ক্যারিয়ার লক্ষ্য",
+    "words": [
+      {
+        "word": "rewarding",
+        "phonetic": "/rɪˈwɔː.dɪŋ/",
+        "pos": "adj",
+        "bangla": "সন্তোষজনক ও ফলপ্রসূ",
+        "band6": "makes me happy",
+        "collocation": "a deeply rewarding career",
+        "example": "Teaching can be tiring, yet seeing students succeed makes it deeply rewarding.",
+        "exampleBn": "শিক্ষকতা ক্লান্তিকর হতে পারে, তবু শিক্ষার্থীদের সাফল্য দেখাটা এটিকে খুবই সন্তোষজনক করে তোলে।",
+        "upgradePrompt": "Teaching can be tiring, yet seeing students succeed is something that **makes me happy**."
+      },
+      {
+        "word": "climb the career ladder",
+        "phonetic": "/klaɪm ðə kəˈrɪə ˈlæd.ər/",
+        "pos": "phrase",
+        "bangla": "পেশাগত উন্নতি করা",
+        "band6": "get higher jobs",
+        "collocation": "determined to climb the career ladder",
+        "example": "She took extra courses to climb the career ladder in digital marketing.",
+        "exampleBn": "ডিজিটাল মার্কেটিংয়ে পেশাগত উন্নতির জন্য সে অতিরিক্ত কোর্স করেছে।",
+        "upgradePrompt": "She took extra courses to **get higher jobs** in digital marketing."
+      },
+      {
+        "word": "dead-end job",
+        "phonetic": "/ˌded.end ˈdʒɒb/",
+        "pos": "noun",
+        "bangla": "উন্নতির সুযোগহীন চাকরি",
+        "band6": "job with no future",
+        "collocation": "stuck in a dead-end job",
+        "example": "I quit last year because I felt trapped in a dead-end job with zero growth.",
+        "exampleBn": "গত বছর আমি চাকরিটি ছেড়ে দিই কারণ কোনো উন্নতি ছাড়া একটি অচল চাকরিতে আটকে ছিলাম।",
+        "upgradePrompt": "I quit last year because I felt trapped in a **job with no future** with zero growth."
+      },
+      {
+        "word": "job satisfaction",
+        "phonetic": "/ˈdʒɒb ˌsæt.ɪsˈfæk.ʃən/",
+        "pos": "noun",
+        "bangla": "কর্মসন্তুষ্টি",
+        "band6": "feeling happy at work",
+        "collocation": "high job satisfaction",
+        "example": "For me, job satisfaction matters far more than earning a huge salary.",
+        "exampleBn": "আমার কাছে বিশাল বেতনের চেয়ে কর্মসন্তুষ্টি অনেক বেশি গুরুত্বপূর্ণ।",
+        "upgradePrompt": "For me, **feeling happy at work** matters far more than earning a huge salary."
+      },
+      {
+        "word": "transferable skills",
+        "phonetic": "/trænsˈfɜː.rə.bəl skɪlz/",
+        "pos": "noun",
+        "bangla": "বিভিন্ন কাজে ব্যবহারযোগ্য দক্ষতা",
+        "band6": "useful skills anywhere",
+        "collocation": "develop transferable skills",
+        "example": "Part-time retail work gave me transferable skills like communication and teamwork.",
+        "exampleBn": "খণ্ডকালীন বিক্রয়কাজ আমাকে যোগাযোগ ও দলগত কাজের মতো বহুমুখী দক্ষতা দিয়েছে।",
+        "upgradePrompt": "Part-time retail work gave me **useful skills anywhere** like communication and teamwork."
+      },
+      {
+        "word": "freelance",
+        "phonetic": "/ˈfriː.lɑːns/",
+        "pos": "adj",
+        "bangla": "স্বাধীনভাবে চুক্তিভিত্তিক কাজ",
+        "band6": "working for yourself",
+        "collocation": "do freelance design work",
+        "example": "Many young designers prefer freelance projects because they offer flexible hours.",
+        "exampleBn": "অনেক তরুণ ডিজাইনার ফ্রিল্যান্স প্রজেক্ট পছন্দ করেন কারণ এতে সময়ের স্বাধীনতা থাকে।",
+        "upgradePrompt": "Many young designers prefer **working for yourself** projects because they offer flexible hours."
+      },
+      {
+        "word": "lucrative",
+        "phonetic": "/ˈluː.krə.tɪv/",
+        "pos": "adj",
+        "bangla": "অত্যন্ত লাভজনক",
+        "band6": "pays a lot of money",
+        "collocation": "a lucrative industry",
+        "example": "Software engineering has become a lucrative field for graduates in my country.",
+        "exampleBn": "আমার দেশে স্নাতকদের জন্য সফটওয়্যার ইঞ্জিনিয়ারিং একটি অত্যন্ত লাভজনক ক্ষেত্র হয়ে উঠেছে।",
+        "upgradePrompt": "Software engineering has become a field that **pays a lot of money** for graduates in my country."
+      },
+      {
+        "word": "work-life balance",
+        "phonetic": "/ˌwɜːk.laɪf ˈbæl.əns/",
+        "pos": "noun",
+        "bangla": "কাজ ও ব্যক্তিগত জীবনের ভারসাম্য",
+        "band6": "time for work and life",
+        "collocation": "maintain a healthy work-life balance",
+        "example": "Remote work has helped me achieve a much healthier work-life balance.",
+        "exampleBn": "রিমোট ওয়ার্ক আমাকে কাজ ও ব্যক্তিগত জীবনের অনেক ভালো ভারসাম্য বজায় রাখতে সাহায্য করেছে।",
+        "upgradePrompt": "Remote work has helped me achieve much better **time for work and life**."
+      },
+      {
+        "word": "hands-on",
+        "phonetic": "/ˌhændzˈɒn/",
+        "pos": "adj",
+        "bangla": "হাতে-কলমে ও ব্যবহারিক",
+        "band6": "practical doing",
+        "collocation": "gain hands-on experience",
+        "example": "The internship gave me valuable hands-on experience with real clients.",
+        "exampleBn": "ইন্টার্নশিপটি আমাকে প্রকৃত ক্লায়েন্টদের সাথে মূল্যবান হাতে-কলমে অভিজ্ঞতা দিয়েছে।",
+        "upgradePrompt": "The internship gave me valuable **practical doing** experience with real clients."
+      },
+      {
+        "word": "entrepreneurial",
+        "phonetic": "/ˌɒn.trə.prəˈnɜː.ri.əl/",
+        "pos": "adj",
+        "bangla": "উদ্যোক্তাসুলভ",
+        "band6": "good at starting business",
+        "collocation": "an entrepreneurial mindset",
+        "example": "My brother has an entrepreneurial spirit and launched his own café at twenty-four.",
+        "exampleBn": "আমার ভাইয়ের উদ্যোক্তাসুলভ মানসিকতা আছে এবং চব্বিশ বছর বয়সেই সে নিজের ক্যাফে চালু করেছে।",
+        "upgradePrompt": "My brother is **good at starting business** and launched his own café at twenty-four."
+      }
+    ]
+  },
+  {
+    "packId": "speaking-3",
+    "module": "speaking",
+    "packNumber": 3,
+    "title": "Studies & University Life",
+    "banglaSubtitle": "পড়াশোনা ও ক্যাম্পাস",
+    "words": [
+      {
+        "word": "well-rounded",
+        "phonetic": "/ˌwelˈraʊn.dɪd/",
+        "pos": "adj",
+        "bangla": "সর্বাঙ্গীণ ও সুগঠিত",
+        "band6": "good in all areas",
+        "collocation": "a well-rounded education",
+        "example": "I believe clubs and sports are essential for a well-rounded education.",
+        "exampleBn": "আমি মনে করি সর্বাঙ্গীণ শিক্ষার জন্য ক্লাব ও খেলাধুলা অপরিহার্য।",
+        "upgradePrompt": "I believe clubs and sports are essential for an education that is **good in all areas**."
+      },
+      {
+        "word": "curriculum",
+        "phonetic": "/kəˈrɪk.jə.ləm/",
+        "pos": "noun",
+        "bangla": "পাঠ্যক্রম",
+        "band6": "school subjects list",
+        "collocation": "a demanding curriculum",
+        "example": "Our university updated its curriculum to include data analytics.",
+        "exampleBn": "আমাদের বিশ্ববিদ্যালয় ডেটা অ্যানালিটিক্স অন্তর্ভুক্ত করতে পাঠ্যক্রম হালনাগাদ করেছে।",
+        "upgradePrompt": "Our university updated its **school subjects list** to include data analytics."
+      },
+      {
+        "word": "pull an all-nighter",
+        "phonetic": "/pʊl ən ˌɔːlˈnaɪ.tər/",
+        "pos": "phrase",
+        "bangla": "সারারাত জেগে পড়াশোনা বা কাজ করা",
+        "band6": "stay awake all night",
+        "collocation": "pull an all-nighter before finals",
+        "example": "I try to stay organised so I never have to pull an all-nighter before exams.",
+        "exampleBn": "আমি গুছিয়ে চলার চেষ্টা করি যাতে পরীক্ষার আগে কখনো সারারাত জেগে পড়তে না হয়।",
+        "upgradePrompt": "I try to stay organised so I never have to **stay awake all night** before exams."
+      },
+      {
+        "word": "fall behind",
+        "phonetic": "/fɔːl bɪˈhaɪnd/",
+        "pos": "verb",
+        "bangla": "পিছিয়ে পড়া",
+        "band6": "become late with work",
+        "collocation": "fall behind on assignments",
+        "example": "If you skip too many lectures, it is really easy to fall behind.",
+        "exampleBn": "অতিরিক্ত লেকচার বাদ দিলে পড়াশোনায় পিছিয়ে পড়া খুব সহজ।",
+        "upgradePrompt": "If you skip too many lectures, it is really easy to **become late with work**."
+      },
+      {
+        "word": "hands-down",
+        "phonetic": "/ˌhændzˈdaʊn/",
+        "pos": "adv",
+        "bangla": "নিঃসন্দেহে বা একচেটিয়াভাবে",
+        "band6": "easily the best",
+        "collocation": "hands-down my favourite professor",
+        "example": "Dr Rahman was hands-down the most inspiring lecturer I had at college.",
+        "exampleBn": "ড. রহমান নিঃসন্দেহে কলেজে আমার দেখা সবচেয়ে অনুপ্রেরণাদায়ী শিক্ষক ছিলেন।",
+        "upgradePrompt": "Dr Rahman was **easily the best** and most inspiring lecturer I had at college."
+      },
+      {
+        "word": "extracurricular",
+        "phonetic": "/ˌek.strə.kəˈrɪk.jə.lər/",
+        "pos": "adj",
+        "bangla": "পাঠ্যক্রম-বহির্ভূত",
+        "band6": "outside normal classes",
+        "collocation": "extracurricular activities",
+        "example": "Joining extracurricular activities like debate club boosted my confidence.",
+        "exampleBn": "বিতর্ক ক্লাবের মতো পাঠ্যক্রম-বহির্ভূত কার্যক্রমে যুক্ত হয়ে আমার আত্মবিশ্বাস বেড়েছে।",
+        "upgradePrompt": "Joining activities **outside normal classes** like debate club boosted my confidence."
+      },
+      {
+        "word": "thesis",
+        "phonetic": "/ˈθiː.sɪs/",
+        "pos": "noun",
+        "bangla": "গবেষণাপত্র বা অভিসন্দর্ভ",
+        "band6": "big final paper",
+        "collocation": "write a final-year thesis",
+        "example": "Writing my undergraduate thesis taught me how to analyse complex data.",
+        "exampleBn": "স্নাতকের গবেষণাপত্র লেখার মাধ্যমে আমি জটিল তথ্য বিশ্লেষণ করতে শিখেছি।",
+        "upgradePrompt": "Writing my undergraduate **big final paper** taught me how to analyse complex data."
+      },
+      {
+        "word": "cram",
+        "phonetic": "/kræm/",
+        "pos": "verb",
+        "bangla": "পরীক্ষার আগে গাদাগাদি করে মুখস্থ করা",
+        "band6": "study very fast late",
+        "collocation": "cram for a test",
+        "example": "I used to cram the night before tests, but spaced revision works much better.",
+        "exampleBn": "আমি আগে পরীক্ষার আগের রাতে গাদাগাদি করে মুখস্থ করতাম, কিন্তু নিয়মিত রিভিশন অনেক ভালো কাজ করে।",
+        "upgradePrompt": "I used to **study very fast late** the night before tests, but spaced revision works much better."
+      },
+      {
+        "word": "scholarship",
+        "phonetic": "/ˈskɒl.ə.ʃɪp/",
+        "pos": "noun",
+        "bangla": "বৃত্তি",
+        "band6": "free study money",
+        "collocation": "win a merit scholarship",
+        "example": "Winning a full scholarship allowed me to study abroad without financial stress.",
+        "exampleBn": "পূর্ণ বৃত্তি পাওয়ায় আর্থিক চাপ ছাড়াই বিদেশে পড়াশোনা করতে পেরেছি।",
+        "upgradePrompt": "Winning full **free study money** allowed me to study abroad without financial stress."
+      },
+      {
+        "word": "inquisitive",
+        "phonetic": "/ɪnˈkwɪz.ə.tɪv/",
+        "pos": "adj",
+        "bangla": "অনুসন্ধিৎসু বা জানার আগ্রহী",
+        "band6": "always asking questions",
+        "collocation": "an inquisitive mind",
+        "example": "Having an inquisitive mind helps students go beyond textbook definitions.",
+        "exampleBn": "অনুসন্ধিৎসু মন শিক্ষার্থীদের পাঠ্যবইয়ের সংজ্ঞার বাইরে গিয়ে জানতে সাহায্য করে।",
+        "upgradePrompt": "Being someone **always asking questions** helps students go beyond textbook definitions."
+      }
+    ]
+  },
+  {
+    "packId": "speaking-4",
+    "module": "speaking",
+    "packNumber": 4,
+    "title": "Daily Routine & Habits",
+    "banglaSubtitle": "দৈনন্দিন অভ্যাস",
+    "words": [
+      {
+        "word": "hectic",
+        "phonetic": "/ˈhek.tɪk/",
+        "pos": "adj",
+        "bangla": "অত্যন্ত ব্যস্ত ও হুলস্থুলপূর্ণ",
+        "band6": "very busy and stressful",
+        "collocation": "a hectic weekday schedule",
+        "example": "My weekdays are pretty hectic, so I guard my Sunday mornings carefully.",
+        "exampleBn": "আমার কর্মদিবসগুলো বেশ ব্যস্ত কাটে, তাই রবিবারের সকালটা আমি নিজের জন্য রাখি।",
+        "upgradePrompt": "My weekdays are **very busy and stressful**, so I guard my Sunday mornings carefully."
+      },
+      {
+        "word": "second nature",
+        "phonetic": "/ˌsek.ənd ˈneɪ.tʃər/",
+        "pos": "phrase",
+        "bangla": "সহজাত অভ্যাসে পরিণত হওয়া",
+        "band6": "very easy habit",
+        "collocation": "become second nature",
+        "example": "After a few months of practising, waking up at six became second nature to me.",
+        "exampleBn": "কয়েক মাস অভ্যাসের পর সকাল ছয়টায় ঘুম থেকে ওঠা আমার সহজাত অভ্যাসে পরিণত হয়েছে।",
+        "upgradePrompt": "After a few months of practising, waking up at six became a **very easy habit** for me."
+      },
+      {
+        "word": "early bird",
+        "phonetic": "/ˌɜː.li ˈbɜːd/",
+        "pos": "noun",
+        "bangla": "ভোরে ঘুম থেকে ওঠা ব্যক্তি",
+        "band6": "morning person",
+        "collocation": "be a natural early bird",
+        "example": "I have always been an early bird; I get my best work done before nine.",
+        "exampleBn": "আমি সবসময়ই ভোরে উঠতে পছন্দ করি; সকাল নয়টার আগেই আমার সেরা কাজগুলো হয়ে যায়।",
+        "upgradePrompt": "I have always been a **morning person**; I get my best work done before nine."
+      },
+      {
+        "word": "night owl",
+        "phonetic": "/ˈnaɪt aʊl/",
+        "pos": "noun",
+        "bangla": "রাতজাগা মানুষ",
+        "band6": "person awake at night",
+        "collocation": "a bit of a night owl",
+        "example": "My roommate is a night owl who loves reading novels until two in the morning.",
+        "exampleBn": "আমার রুমমেট একজন রাতজাগা মানুষ যে রাত দুটো পর্যন্ত উপন্যাস পড়তে ভালোবাসে।",
+        "upgradePrompt": "My roommate is a **person awake at night** who loves reading novels until two in the morning."
+      },
+      {
+        "word": "creature of habit",
+        "phonetic": "/ˌkriː.tʃər əv ˈhæb.ɪt/",
+        "pos": "phrase",
+        "bangla": "নিয়মমাফিক অভ্যাসের মানুষ",
+        "band6": "always does same things",
+        "collocation": "be a creature of habit",
+        "example": "I am definitely a creature of habit—I drink the exact same coffee every morning.",
+        "exampleBn": "আমি নিশ্চিতভাবেই অভ্যাসের মানুষ—প্রতিদিন সকালে আমি ঠিক একই কফি পান করি।",
+        "upgradePrompt": "I am someone who **always does same things**—I drink the exact same coffee every morning."
+      },
+      {
+        "word": "stick to a routine",
+        "phonetic": "/stɪk tuː ə ruːˈtiːn/",
+        "pos": "phrase",
+        "bangla": "রুটিন মেনে চলা",
+        "band6": "follow the same plan",
+        "collocation": "try to stick to a routine",
+        "example": "It is hard to stick to a routine when you travel frequently for work.",
+        "exampleBn": "কাজের জন্য ঘন ঘন ভ্রমণ করলে রুটিন মেনে চলা কঠিন হয়ে পড়ে।",
+        "upgradePrompt": "It is hard to **follow the same plan** when you travel frequently for work."
+      },
+      {
+        "word": "commute",
+        "phonetic": "/kəˈmjuːt/",
+        "pos": "noun",
+        "bangla": "কর্মস্থলে নিয়মিত যাতায়াত",
+        "band6": "daily trip to work",
+        "collocation": "a long daily commute",
+        "example": "I listen to English podcasts to make my forty-minute commute feel productive.",
+        "exampleBn": "চল্লিশ মিনিটের যাতায়াতকে কাজে লাগাতে আমি ইংরেজি পডকাস্ট শুনি।",
+        "upgradePrompt": "I listen to English podcasts to make my forty-minute **daily trip to work** feel productive."
+      },
+      {
+        "word": "run errands",
+        "phonetic": "/rʌn ˈer.əndz/",
+        "pos": "phrase",
+        "bangla": "ছোটখাটো বাইরের কাজ সেরে ফেলা",
+        "band6": "do small outside tasks",
+        "collocation": "run errands on Saturday",
+        "example": "I usually spend Saturday morning running errands like buying groceries and visiting the bank.",
+        "exampleBn": "আমি সাধারণত শনিবার সকালটা বাজার করা ও ব্যাংকে যাওয়ার মতো ছোটখাটো কাজে কাটাই।",
+        "upgradePrompt": "I usually spend Saturday morning doing **small outside tasks** like buying groceries and visiting the bank."
+      },
+      {
+        "word": "hit the snooze button",
+        "phonetic": "/hɪt ðə ˈsnuːz ˌbʌt.ən/",
+        "pos": "phrase",
+        "bangla": "অ্যালার্ম পিছিয়ে দিয়ে আরও ঘুমানো",
+        "band6": "stop alarm to sleep more",
+        "collocation": "tempted to hit the snooze button",
+        "example": "On rainy mornings, I am always tempted to hit the snooze button twice.",
+        "exampleBn": "বৃষ্টির সকালে আমার সবসময় অ্যালার্ম পিছিয়ে আরও কিছুক্ষণ ঘুমাতে ইচ্ছে করে।",
+        "upgradePrompt": "On rainy mornings, I am always tempted to **stop alarm to sleep more** twice."
+      },
+      {
+        "word": "wind down",
+        "phonetic": "/waɪnd daʊn/",
+        "pos": "verb",
+        "bangla": "ক্লান্তির পর ধীরে ধীরে শান্ত হওয়া",
+        "band6": "slowly relax before sleep",
+        "collocation": "wind down in the evening",
+        "example": "Reading a few pages of fiction helps me wind down before going to bed.",
+        "exampleBn": "ঘুমাতে যাওয়ার আগে গল্পের কয়েক পাতা পড়া আমাকে ধীরে ধীরে শান্ত হতে সাহায্য করে।",
+        "upgradePrompt": "Reading a few pages of fiction helps me **slowly relax before sleep**."
+      }
+    ]
+  },
+  {
+    "packId": "speaking-5",
+    "module": "speaking",
+    "packNumber": 5,
+    "title": "Hobbies & Leisure Time",
+    "banglaSubtitle": "শখ ও অবসর সময়",
+    "words": [
+      {
+        "word": "unwind",
+        "phonetic": "/ʌnˈwaɪnd/",
+        "pos": "verb",
+        "bangla": "চাপমুক্ত হয়ে বিশ্রাম নেওয়া",
+        "band6": "relax after work",
+        "collocation": "unwind after a long day",
+        "example": "Playing the guitar is my favourite way to unwind after a stressful week.",
+        "exampleBn": "চাপপূর্ণ সপ্তাহের পর চাপমুক্ত হওয়ার আমার প্রিয় উপায় হলো গিটার বাজানো।",
+        "upgradePrompt": "Playing the guitar is my favourite way to **relax after work** after a stressful week."
+      },
+      {
+        "word": "take up",
+        "phonetic": "/teɪk ʌp/",
+        "pos": "verb",
+        "bangla": "নতুন কোনো শখ বা কাজ শুরু করা",
+        "band6": "start a new hobby",
+        "collocation": "take up photography",
+        "example": "I recently decided to take up watercolour painting during my free evenings.",
+        "exampleBn": "সম্প্রতি অবসর সন্ধ্যাগুলোতে আমি জলরঙে ছবি আঁকা শুরু করার সিদ্ধান্ত নিয়েছি।",
+        "upgradePrompt": "I recently decided to **start a new hobby** of watercolour painting during my free evenings."
+      },
+      {
+        "word": "avid",
+        "phonetic": "/ˈæv.ɪd/",
+        "pos": "adj",
+        "bangla": "প্রবল আগ্রহী ও অনুরাগী",
+        "band6": "very enthusiastic",
+        "collocation": "an avid reader",
+        "example": "Ever since childhood, I have been an avid reader of historical biographies.",
+        "exampleBn": "ছোটবেলা থেকেই আমি ঐতিহাসিক জীবনী পড়ার প্রবল অনুরাগী।",
+        "upgradePrompt": "Ever since childhood, I have been a **very enthusiastic** reader of historical biographies."
+      },
+      {
+        "word": "pastime",
+        "phonetic": "/ˈpɑːs.taɪm/",
+        "pos": "noun",
+        "bangla": "অবসর বিনোদনের শখ",
+        "band6": "free time activity",
+        "collocation": "a popular pastime",
+        "example": "Gardening has become a surprisingly popular pastime among young city dwellers.",
+        "exampleBn": "তরুণ শহরবাসীদের মধ্যে বাগান করা আশ্চর্যজনকভাবে জনপ্রিয় অবসর শখ হয়ে উঠেছে।",
+        "upgradePrompt": "Gardening has become a surprisingly popular **free time activity** among young city dwellers."
+      },
+      {
+        "word": "therapeutic",
+        "phonetic": "/ˌθer.əˈpjuː.tɪk/",
+        "pos": "adj",
+        "bangla": "মানসিকভাবে প্রশান্তিদায়ক",
+        "band6": "calming and healing",
+        "collocation": "find cooking therapeutic",
+        "example": "I find baking bread genuinely therapeutic whenever my mind feels cluttered.",
+        "exampleBn": "যখনই আমার মন অস্থির থাকে, রুটি বেক করা আমার কাছে সত্যিই প্রশান্তিদায়ক মনে হয়।",
+        "upgradePrompt": "I find baking bread genuinely **calming and healing** whenever my mind feels cluttered."
+      },
+      {
+        "word": "binge-watch",
+        "phonetic": "/ˈbɪndʒ.wɒtʃ/",
+        "pos": "verb",
+        "bangla": "টানা অনেক পর্ব দেখা",
+        "band6": "watch many episodes",
+        "collocation": "binge-watch a drama series",
+        "example": "On rainy weekends, I sometimes binge-watch a whole documentary series.",
+        "exampleBn": "বৃষ্টির ছুটির দিনে আমি মাঝে মাঝে একটি পুরো ডকুমেন্টারি সিরিজ টানা দেখে ফেলি।",
+        "upgradePrompt": "On rainy weekends, I sometimes **watch many episodes** of a whole documentary series."
+      },
+      {
+        "word": "dabble in",
+        "phonetic": "/ˈdæb.əl ɪn/",
+        "pos": "verb",
+        "bangla": "শখের বশে হালকাভাবে চর্চা করা",
+        "band6": "try a little bit",
+        "collocation": "dabble in calligraphy",
+        "example": "I am no artist, but I occasionally dabble in digital sketching for fun.",
+        "exampleBn": "আমি কোনো বড় শিল্পী নই, তবে মজার ছলে মাঝেমধ্যে ডিজিটাল স্কেচিং চর্চা করি।",
+        "upgradePrompt": "I am no artist, but I occasionally **try a little bit** of digital sketching for fun."
+      },
+      {
+        "word": "let off steam",
+        "phonetic": "/let ɒf stiːm/",
+        "pos": "phrase",
+        "bangla": "জমে থাকা চাপ বা রাগ ঝেড়ে ফেলা",
+        "band6": "release stress energy",
+        "collocation": "go jogging to let off steam",
+        "example": "Playing badminton with friends is a brilliant way to let off steam.",
+        "exampleBn": "বন্ধুদের সাথে ব্যাডমিন্টন খেলা জমে থাকা চাপ ঝেড়ে ফেলার দারুণ একটি উপায়।",
+        "upgradePrompt": "Playing badminton with friends is a brilliant way to **release stress energy**."
+      },
+      {
+        "word": "recharge my batteries",
+        "phonetic": "/ˌriːˈtʃɑːdʒ maɪ ˈbæt.ər.iz/",
+        "pos": "phrase",
+        "bangla": "বিশ্রাম নিয়ে নতুন শক্তি সঞ্চয় করা",
+        "band6": "get my energy back",
+        "collocation": "take a break to recharge my batteries",
+        "example": "Spending a quiet afternoon in the park really helps me recharge my batteries.",
+        "exampleBn": "পার্কে একটি শান্ত বিকেল কাটানো আমাকে সত্যিই নতুন শক্তি সঞ্চয় করতে সাহায্য করে।",
+        "upgradePrompt": "Spending a quiet afternoon in the park really helps me **get my energy back**."
+      },
+      {
+        "word": "get hooked on",
+        "phonetic": "/ɡet hʊkt ɒn/",
+        "pos": "phrase",
+        "bangla": "কোনো কিছুর প্রতি দারুণ আসক্ত হওয়া",
+        "band6": "like something very much",
+        "collocation": "get hooked on chess",
+        "example": "My cousin taught me chess last winter and I got hooked on it immediately.",
+        "exampleBn": "গত শীতে আমার চাচাতো ভাই আমাকে দাবা শেখায় আর আমি সাথে সাথেই এতে মজে যাই।",
+        "upgradePrompt": "My cousin taught me chess last winter and I started to **like something very much** immediately."
+      }
+    ]
+  },
+  {
+    "packId": "speaking-6",
+    "module": "speaking",
+    "packNumber": 6,
+    "title": "Food, Cooking & Dining",
+    "banglaSubtitle": "খাবার ও রেস্টুরেন্ট",
+    "words": [
+      {
+        "word": "mouth-watering",
+        "phonetic": "/ˈmaʊθˌwɔː.tər.ɪŋ/",
+        "pos": "adj",
+        "bangla": "জিভে জল আনা বা অত্যন্ত সুস্বাদু",
+        "band6": "very delicious looking",
+        "collocation": "mouth-watering street food",
+        "example": "Old Dhaka is famous for its mouth-watering biryani and spicy kebabs.",
+        "exampleBn": "পুরান ঢাকা তার জিভে জল আনা বিরিয়ানি ও মসলাদার কাবাবের জন্য বিখ্যাত।",
+        "upgradePrompt": "Old Dhaka is famous for its **very delicious looking** biryani and spicy kebabs."
+      },
+      {
+        "word": "staple food",
+        "phonetic": "/ˌsteɪ.pəl ˈfuːd/",
+        "pos": "noun",
+        "bangla": "প্রধান বা নিত্যদিনের খাবার",
+        "band6": "main everyday food",
+        "collocation": "rice is a staple food",
+        "example": "Rice and lentils are the staple food in almost every household here.",
+        "exampleBn": "এখানকার প্রায় প্রতিটি পরিবারেই ভাত ও ডাল প্রধান খাবার।",
+        "upgradePrompt": "Rice and lentils are the **main everyday food** in almost every household here."
+      },
+      {
+        "word": "savoury",
+        "phonetic": "/ˈseɪ.vər.i/",
+        "pos": "adj",
+        "bangla": "নোনতা বা মসলাদার (মিষ্টি নয়)",
+        "band6": "salty or spicy",
+        "collocation": "prefer savoury snacks",
+        "example": "I generally prefer savoury snacks like samosas over sugary pastries.",
+        "exampleBn": "আমি সাধারণত মিষ্টি পেস্ট্রির চেয়ে সিঙ্গারার মতো নোনতা নাশতা বেশি পছন্দ করি।",
+        "upgradePrompt": "I generally prefer **salty or spicy** snacks like samosas over sugary pastries."
+      },
+      {
+        "word": "home-cooked",
+        "phonetic": "/ˌhəʊmˈkʊkt/",
+        "pos": "adj",
+        "bangla": "ঘরে রান্না করা",
+        "band6": "made at home",
+        "collocation": "a wholesome home-cooked meal",
+        "example": "Nothing beats a warm, home-cooked meal after returning from a long trip.",
+        "exampleBn": "দীর্ঘ ভ্রমণ থেকে ফেরার পর গরম ঘরোয়া খাবারের কোনো তুলনা হয় না।",
+        "upgradePrompt": "Nothing beats a warm meal **made at home** after returning from a long trip."
+      },
+      {
+        "word": "sweet tooth",
+        "phonetic": "/ˌswiːt ˈtuːθ/",
+        "pos": "noun",
+        "bangla": "মিষ্টি খাওয়ার প্রবল ঝোঁক",
+        "band6": "love for sweet food",
+        "collocation": "have a huge sweet tooth",
+        "example": "I have a terrible sweet tooth, so I can never resist traditional desserts.",
+        "exampleBn": "আমার মিষ্টি খাওয়ার প্রবল ঝোঁক আছে, তাই ঐতিহ্যবাহী মিষ্টান্ন দেখলে লোভ সামলাতে পারি না।",
+        "upgradePrompt": "I have a terrible **love for sweet food**, so I can never resist traditional desserts."
+      },
+      {
+        "word": "dine out",
+        "phonetic": "/daɪn aʊt/",
+        "pos": "verb",
+        "bangla": "বাইরে রেস্টুরেন্টে খাওয়া",
+        "band6": "eat at a restaurant",
+        "collocation": "dine out with family",
+        "example": "We rarely dine out on weekdays, saving restaurant visits for special occasions.",
+        "exampleBn": "আমরা কর্মদিবসে খুব কমই বাইরে খাই, বিশেষ উপলক্ষের জন্য রেস্টুরেন্টে যাওয়া তুলে রাখি।",
+        "upgradePrompt": "We rarely **eat at a restaurant** on weekdays, saving restaurant visits for special occasions."
+      },
+      {
+        "word": "culinary",
+        "phonetic": "/ˈkʌl.ɪ.nər.i/",
+        "pos": "adj",
+        "bangla": "রন্ধনশিল্প-সংক্রান্ত",
+        "band6": "about cooking",
+        "collocation": "rich culinary traditions",
+        "example": "Travelling abroad is a wonderful way to explore different culinary traditions.",
+        "exampleBn": "বিদেশ ভ্রমণ বিভিন্ন দেশের রন্ধনশিল্পের ঐতিহ্য জানার দারুণ একটি উপায়।",
+        "upgradePrompt": "Travelling abroad is a wonderful way to explore different traditions **about cooking**."
+      },
+      {
+        "word": "fussy eater",
+        "phonetic": "/ˌfʌs.i ˈiː.tər/",
+        "pos": "noun",
+        "bangla": "খাবার নিয়ে খুঁতখুঁতে মানুষ",
+        "band6": "picky about food",
+        "collocation": "used to be a fussy eater",
+        "example": "I was a fussy eater as a kid, but now I enjoy trying almost every cuisine.",
+        "exampleBn": "ছোটবেলায় আমি খাবার নিয়ে খুব খুঁতখুঁতে ছিলাম, কিন্তু এখন প্রায় সব খাবারই উপভোগ করি।",
+        "upgradePrompt": "I was **picky about food** as a kid, but now I enjoy trying almost every cuisine."
+      },
+      {
+        "word": "grab a bite",
+        "phonetic": "/ɡræb ə baɪt/",
+        "pos": "phrase",
+        "bangla": "ঝটপট হালকা কিছু খেয়ে নেওয়া",
+        "band6": "quickly eat something",
+        "collocation": "grab a bite between classes",
+        "example": "Let us grab a bite at that café near the station before our train leaves.",
+        "exampleBn": "ট্রেন ছাড়ার আগে চলো স্টেশনের কাছের ওই ক্যাফেতে ঝটপট কিছু খেয়ে নিই।",
+        "upgradePrompt": "Let us **quickly eat something** at that café near the station before our train leaves."
+      },
+      {
+        "word": "spoil my appetite",
+        "phonetic": "/spɔɪl maɪ ˈæp.ə.taɪt/",
+        "pos": "phrase",
+        "bangla": "ক্ষুধা নষ্ট করে ফেলা",
+        "band6": "stop feeling hungry",
+        "collocation": "snacks spoil my appetite",
+        "example": "I avoid eating heavy snacks at five so I do not spoil my appetite for dinner.",
+        "exampleBn": "রাতের খাবারের ক্ষুধা যাতে নষ্ট না হয়, তাই বিকেল পাঁচটায় ভারী নাশতা এড়িয়ে চলি।",
+        "upgradePrompt": "I avoid eating heavy snacks at five so I do not **stop feeling hungry** for dinner."
+      }
+    ]
+  },
+  {
+    "packId": "speaking-7",
+    "module": "speaking",
+    "packNumber": 7,
+    "title": "Travel & Memorable Trips",
+    "banglaSubtitle": "ভ্রমণ ও অভিজ্ঞতা",
+    "words": [
+      {
+        "word": "off the beaten track",
+        "phonetic": "/ˌɒf ðə ˌbiː.tən ˈtræk/",
+        "pos": "phrase",
+        "bangla": "নির্জন ও অচেনা পর্যটন স্থান",
+        "band6": "far from tourists",
+        "collocation": "explore places off the beaten track",
+        "example": "I prefer visiting coastal towns off the beaten track rather than crowded resorts.",
+        "exampleBn": "ভিড়ভাট্টা রিসোর্টের চেয়ে আমি অচেনা ও নির্জন উপকূলীয় শহর ঘুরতে বেশি পছন্দ করি।",
+        "upgradePrompt": "I prefer visiting coastal towns **far from tourists** rather than crowded resorts."
+      },
+      {
+        "word": "broaden horizons",
+        "phonetic": "/ˈbrɔː.dən həˈraɪ.zənz/",
+        "pos": "phrase",
+        "bangla": "দৃষ্টিভঙ্গি ও অভিজ্ঞতার পরিধি বাড়ানো",
+        "band6": "learn more about life",
+        "collocation": "travel to broaden horizons",
+        "example": "Living overseas for a semester truly broadened my horizons.",
+        "exampleBn": "এক সেমিস্টার বিদেশে থাকাটা সত্যিই আমার দৃষ্টিভঙ্গির পরিধি বাড়িয়ে দিয়েছে।",
+        "upgradePrompt": "Living overseas for a semester truly helped me **learn more about life**."
+      },
+      {
+        "word": "breathtaking",
+        "phonetic": "/ˈbreθˌteɪ.kɪŋ/",
+        "pos": "adj",
+        "bangla": "অবিশ্বাস্য সুন্দর ও শ্বাসরুদ্ধকর",
+        "band6": "extremely beautiful",
+        "collocation": "a breathtaking mountain view",
+        "example": "Watching the sunrise over the tea gardens in Sylhet was absolutely breathtaking.",
+        "exampleBn": "সিলেটের চা বাগানের ওপর সূর্যোদয় দেখাটা ছিল সত্যিই অবিশ্বাস্য সুন্দর।",
+        "upgradePrompt": "Watching the sunrise over the tea gardens in Sylhet was **extremely beautiful**."
+      },
+      {
+        "word": "itinerary",
+        "phonetic": "/aɪˈtɪn.ər.ər.i/",
+        "pos": "noun",
+        "bangla": "ভ্রমণসূচি",
+        "band6": "detailed travel plan",
+        "collocation": "plan a flexible itinerary",
+        "example": "I like having a loose itinerary so we still have room for surprises.",
+        "exampleBn": "আমি কিছুটা নমনীয় ভ্রমণসূচি রাখতে পছন্দ করি যাতে নতুন কিছুর সুযোগ থাকে।",
+        "upgradePrompt": "I like having a loose **detailed travel plan** so we still have room for surprises."
+      },
+      {
+        "word": "culture shock",
+        "phonetic": "/ˈkʌl.tʃə ʃɒk/",
+        "pos": "noun",
+        "bangla": "নতুন সংস্কৃতিতে খাপ খাওয়ানোর ধাক্কা",
+        "band6": "surprise at new culture",
+        "collocation": "experience mild culture shock",
+        "example": "When I first moved abroad, I experienced mild culture shock with the quiet streets.",
+        "exampleBn": "প্রথমবার বিদেশে যাওয়ার পর শান্ত রাস্তাঘাট দেখে আমি কিছুটা সাংস্কৃতিক ধাক্কা খেয়েছিলাম।",
+        "upgradePrompt": "When I first moved abroad, I felt **surprise at new culture** with the quiet streets."
+      },
+      {
+        "word": "travel light",
+        "phonetic": "/ˈtræv.əl laɪt/",
+        "pos": "phrase",
+        "bangla": "কম জিনিসপত্র নিয়ে ভ্রমণ করা",
+        "band6": "bring very few bags",
+        "collocation": "always try to travel light",
+        "example": "I always travel light with just a backpack so I can move around effortlessly.",
+        "exampleBn": "আমি সবসময় শুধু একটি ব্যাকপ্যাক নিয়ে হালকা ভ্রমণ করি যাতে সহজে ঘোরাফেরা করা যায়।",
+        "upgradePrompt": "I always **bring very few bags** with just a backpack so I can move around effortlessly."
+      },
+      {
+        "word": "tourist trap",
+        "phonetic": "/ˈtʊə.rɪst træp/",
+        "pos": "noun",
+        "bangla": "পর্যটকদের জন্য ব্যয়বহুল ও ভিড়যুক্ত জায়গা",
+        "band6": "overpriced tourist place",
+        "collocation": "avoid obvious tourist traps",
+        "example": "Locals warned us that the souvenir market near the pier was a tourist trap.",
+        "exampleBn": "স্থানীয়রা আমাদের সতর্ক করেছিল যে ঘাটের কাছের স্যুভেনির বাজারটি পর্যটকদের জন্য ব্যয়বহুল ফাঁদ।",
+        "upgradePrompt": "Locals warned us that the souvenir market near the pier was an **overpriced tourist place**."
+      },
+      {
+        "word": "wanderlust",
+        "phonetic": "/ˈwɒn.də.lʌst/",
+        "pos": "noun",
+        "bangla": "ভ্রমণের তীব্র আকাঙ্ক্ষা",
+        "band6": "strong wish to travel",
+        "collocation": "satisfy my wanderlust",
+        "example": "Reading travel blogs only feeds my wanderlust and makes me want to book a flight.",
+        "exampleBn": "ভ্রমণ ব্লগ পড়া আমার ভ্রমণের আকাঙ্ক্ষা আরও বাড়িয়ে দেয় এবং ফ্লাইট বুক করতে ইচ্ছে করে।",
+        "upgradePrompt": "Reading travel blogs only feeds my **strong wish to travel** and makes me want to book a flight."
+      },
+      {
+        "word": "soak up the atmosphere",
+        "phonetic": "/səʊk ʌp ði ˈæt.mə.sfɪər/",
+        "pos": "phrase",
+        "bangla": "পরিবেশের আমেজ পুরোপুরি উপভোগ করা",
+        "band6": "enjoy the place feeling",
+        "collocation": "sit and soak up the atmosphere",
+        "example": "We spent an hour at an outdoor café just soaking up the local atmosphere.",
+        "exampleBn": "আমরা বাইরের একটি ক্যাফেতে এক ঘণ্টা বসে স্থানীয় পরিবেশের আমেজ উপভোগ করেছি।",
+        "upgradePrompt": "We spent an hour at an outdoor café just trying to **enjoy the place feeling**."
+      },
+      {
+        "word": "scenic",
+        "phonetic": "/ˈsiː.nɪk/",
+        "pos": "adj",
+        "bangla": "নৈসর্গিক ও দৃষ্টিনন্দন",
+        "band6": "with nice views",
+        "collocation": "take the scenic route",
+        "example": "Instead of taking the highway, we took the scenic coastal road.",
+        "exampleBn": "মহাসড়ক দিয়ে না গিয়ে আমরা নৈসর্গিক উপকূলীয় রাস্তা ধরে গিয়েছিলাম।",
+        "upgradePrompt": "Instead of taking the highway, we took the coastal road **with nice views**."
+      }
+    ]
+  },
+  {
+    "packId": "speaking-8",
+    "module": "speaking",
+    "packNumber": 8,
+    "title": "Family, Friends & People",
+    "banglaSubtitle": "পরিবার ও বন্ধুত্ব",
+    "words": [
+      {
+        "word": "get on like a house on fire",
+        "phonetic": "/ɡet ɒn laɪk ə haʊs ɒn faɪər/",
+        "pos": "phrase",
+        "bangla": "খুব দ্রুত গভীর বন্ধুত্ব হওয়া",
+        "band6": "become good friends fast",
+        "collocation": "instantly get on like a house on fire",
+        "example": "From the first day of university, my roommate and I got on like a house on fire.",
+        "exampleBn": "বিশ্ববিদ্যালয়ের প্রথম দিন থেকেই আমার রুমমেট আর আমার মধ্যে দারুণ ভাব জমে গিয়েছিল।",
+        "upgradePrompt": "From the first day of university, my roommate and I managed to **become good friends fast**."
+      },
+      {
+        "word": "drift apart",
+        "phonetic": "/drɪft əˈpɑːt/",
+        "pos": "verb",
+        "bangla": "ধীরে ধীরে যোগাযোগ কমে দূরে সরে যাওয়া",
+        "band6": "slowly stop being close",
+        "collocation": "gradually drift apart",
+        "example": "After high school, it is natural for some childhood friends to drift apart.",
+        "exampleBn": "হাই স্কুলের পর শৈশবের কিছু বন্ধুর সাথে ধীরে ধীরে দূরত্ব তৈরি হওয়াটা স্বাভাবিক।",
+        "upgradePrompt": "After high school, it is natural for some childhood friends to **slowly stop being close**."
+      },
+      {
+        "word": "confidant",
+        "phonetic": "/ˈkɒn.fɪ.dænt/",
+        "pos": "noun",
+        "bangla": "বিশ্বস্ত বন্ধু যার কাছে সব বলা যায়",
+        "band6": "very trusted friend",
+        "collocation": "a trusted confidant",
+        "example": "My older sister has always been my closest confidant whenever I face tough choices.",
+        "exampleBn": "কঠিন সিদ্ধান্তের মুখোমুখি হলে আমার বড় বোন সবসময়ই আমার সবচেয়ে বিশ্বস্ত আশ্রয়।",
+        "upgradePrompt": "My older sister has always been my **very trusted friend** whenever I face tough choices."
+      },
+      {
+        "word": "upbringing",
+        "phonetic": "/ˈʌpˌbrɪŋ.ɪŋ/",
+        "pos": "noun",
+        "bangla": "বেড়ে ওঠা ও পারিবারিক শিক্ষা",
+        "band6": "how you were raised",
+        "collocation": "a supportive upbringing",
+        "example": "I owe my love for reading to my parents and the curious upbringing they gave me.",
+        "exampleBn": "বই পড়ার প্রতি আমার ভালোবাসার জন্য আমি আমার বাবা-মা ও তাঁদের সুন্দর পারিবারিক শিক্ষার কাছে ঋণী।",
+        "upgradePrompt": "I owe my love for reading to my parents and **how you were raised** with curiosity."
+      },
+      {
+        "word": "take after",
+        "phonetic": "/teɪk ˈɑːf.tər/",
+        "pos": "verb",
+        "bangla": "বাবা-মা বা বয়োজ্যেষ্ঠ কারও মতো হওয়া",
+        "band6": "look or act like",
+        "collocation": "take after my mother",
+        "example": "Everyone says I take after my father because we share the same calm temperament.",
+        "exampleBn": "সবাই বলে আমি বাবার মতো হয়েছি কারণ আমাদের দুজনের স্বভাবই খুব শান্ত।",
+        "upgradePrompt": "Everyone says I **look or act like** my father because we share the same calm temperament."
+      },
+      {
+        "word": "strike up a friendship",
+        "phonetic": "/straɪk ʌp ə ˈfrend.ʃɪp/",
+        "pos": "phrase",
+        "bangla": "নতুন বন্ধুত্ব গড়ে তোলা",
+        "band6": "start a new friendship",
+        "collocation": "easily strike up a friendship",
+        "example": "I struck up a friendship with a fellow traveller while waiting for a delayed flight.",
+        "exampleBn": "বিলম্বিত ফ্লাইটের জন্য অপেক্ষা করতে করতে এক সহযাত্রীর সাথে আমার বন্ধুত্ব হয়ে গেল।",
+        "upgradePrompt": "I managed to **start a new friendship** with a fellow traveller while waiting for a delayed flight."
+      },
+      {
+        "word": "supportive",
+        "phonetic": "/səˈpɔː.tɪv/",
+        "pos": "adj",
+        "bangla": "সহযোগিতাপূর্ণ ও উৎসাহদায়ক",
+        "band6": "always helping and kind",
+        "collocation": "a deeply supportive family",
+        "example": "Having a supportive circle of friends makes overcoming obstacles much easier.",
+        "exampleBn": "সহযোগিতাপূর্ণ বন্ধুদের একটি দল থাকলে বাধা অতিক্রম করা অনেক সহজ হয়ে যায়।",
+        "upgradePrompt": "Having a circle of friends who are **always helping and kind** makes overcoming obstacles much easier."
+      },
+      {
+        "word": "generational gap",
+        "phonetic": "/ˌdʒen.əˈreɪ.ʃən.əl ɡæp/",
+        "pos": "noun",
+        "bangla": "প্রজন্মের ব্যবধান",
+        "band6": "age difference in views",
+        "collocation": "bridge the generational gap",
+        "example": "Open conversations about technology can really help bridge the generational gap.",
+        "exampleBn": "প্রযুক্তি নিয়ে খোলামেলা আলোচনা প্রজন্মের ব্যবধান কমাতে সত্যিই সাহায্য করতে পারে।",
+        "upgradePrompt": "Open conversations about technology can really help reduce the **age difference in views**."
+      },
+      {
+        "word": "extended family",
+        "phonetic": "/ɪkˌsten.dɪd ˈfæm.əl.i/",
+        "pos": "noun",
+        "bangla": "যৌথ বা বৃহত্তর পরিবার",
+        "band6": "all uncles and cousins",
+        "collocation": "gather with the extended family",
+        "example": "During Eid, our entire extended family gathers at my grandparents' house.",
+        "exampleBn": "ঈদের সময় আমাদের পুরো বৃহত্তর পরিবার দাদা-দাদির বাড়িতে একত্রিত হয়।",
+        "upgradePrompt": "During Eid, **all uncles and cousins** gather at my grandparents' house."
+      },
+      {
+        "word": "see eye to eye",
+        "phonetic": "/siː aɪ tuː aɪ/",
+        "pos": "phrase",
+        "bangla": "একমত হওয়া",
+        "band6": "agree completely",
+        "collocation": "rarely see eye to eye",
+        "example": "My brother and I do not always see eye to eye on politics, yet we remain close.",
+        "exampleBn": "রাজনীতি নিয়ে আমার ভাই ও আমি সবসময় একমত হই না, তবু আমাদের সম্পর্ক খুব ঘনিষ্ঠ।",
+        "upgradePrompt": "My brother and I do not always **agree completely** on politics, yet we remain close."
+      }
+    ]
+  },
+  {
+    "packId": "speaking-9",
+    "module": "speaking",
+    "packNumber": 9,
+    "title": "Technology & Social Media",
+    "banglaSubtitle": "প্রযুক্তি ও সোশ্যাল মিডিয়া",
+    "words": [
+      {
+        "word": "tech-savvy",
+        "phonetic": "/ˌtekˈsæv.i/",
+        "pos": "adj",
+        "bangla": "প্রযুক্তিজ্ঞানসম্পন্ন",
+        "band6": "good with technology",
+        "collocation": "a tech-savvy generation",
+        "example": "Even my grandmother has become quite tech-savvy and video-calls us daily.",
+        "exampleBn": "এমনকি আমার দাদিও এখন বেশ প্রযুক্তি-সচেতন হয়ে উঠেছেন এবং প্রতিদিন আমাদের ভিডিও কল করেন।",
+        "upgradePrompt": "Even my grandmother has become quite **good with technology** and video-calls us daily."
+      },
+      {
+        "word": "double-edged sword",
+        "phonetic": "/ˌdʌb.əl.edʒd ˈsɔːd/",
+        "pos": "noun",
+        "bangla": "দু-ধারী তলোয়ার (সুবিধা ও ঝুঁকি দুটোই আছে)",
+        "band6": "both good and bad",
+        "collocation": "prove to be a double-edged sword",
+        "example": "Social media is a double-edged sword: it connects people yet fuels anxiety.",
+        "exampleBn": "সোশ্যাল মিডিয়া একটি দু-ধারী তলোয়ার: এটি মানুষকে যুক্ত করে আবার উদ্বেগও বাড়ায়।",
+        "upgradePrompt": "Social media is **both good and bad**: it connects people yet fuels anxiety."
+      },
+      {
+        "word": "glued to screens",
+        "phonetic": "/ɡluːd tuː skriːnz/",
+        "pos": "phrase",
+        "bangla": "স্ক্রিনের দিকে একটানা তাকিয়ে থাকা",
+        "band6": "always looking at phones",
+        "collocation": "spend hours glued to screens",
+        "example": "It worries me seeing children glued to screens instead of playing outdoors.",
+        "exampleBn": "বাইরে না খেলে শিশুদের সারাক্ষণ স্ক্রিনে চোখ আটকে থাকতে দেখলে আমার দুশ্চিন্তা হয়।",
+        "upgradePrompt": "It worries me seeing children **always looking at phones** instead of playing outdoors."
+      },
+      {
+        "word": "cutting-edge",
+        "phonetic": "/ˌkʌt.ɪŋˈedʒ/",
+        "pos": "adj",
+        "bangla": "অত্যাধুনিক ও সর্বাধুনিক",
+        "band6": "very new and modern",
+        "collocation": "cutting-edge technology",
+        "example": "Hospitals now rely on cutting-edge tools to diagnose illnesses much earlier.",
+        "exampleBn": "হাসপাতালগুলো এখন অনেক আগে রোগ নির্ণয়ের জন্য অত্যাধুনিক প্রযুক্তির ওপর নির্ভর করে।",
+        "upgradePrompt": "Hospitals now rely on **very new and modern** tools to diagnose illnesses much earlier."
+      },
+      {
+        "word": "go viral",
+        "phonetic": "/ɡəʊ ˈvaɪə.rəl/",
+        "pos": "phrase",
+        "bangla": "ইন্টারনেটে দ্রুত ছড়িয়ে পড়া",
+        "band6": "become famous online fast",
+        "collocation": "a short clip went viral",
+        "example": "A heartwarming video of a local baker helping stray dogs went viral overnight.",
+        "exampleBn": "একজন স্থানীয় বেকারের পথকুকুরকে সাহায্য করার হৃদয়ছোঁয়া ভিডিও রাতারাতি ভাইরাল হয়ে গেছে।",
+        "upgradePrompt": "A heartwarming video of a local baker helping stray dogs managed to **become famous online fast** overnight."
+      },
+      {
+        "word": "digital detox",
+        "phonetic": "/ˌdɪdʒ.ɪ.təl ˈdiː.tɒks/",
+        "pos": "noun",
+        "bangla": "ডিজিটাল ডিভাইস থেকে সাময়িক বিরতি",
+        "band6": "break from phone use",
+        "collocation": "do a weekend digital detox",
+        "example": "Every few months, I do a weekend digital detox to clear my head.",
+        "exampleBn": "কয়েক মাস পর পর মনটাকে হালকা করতে আমি সপ্তাহান্তে ডিজিটাল ডিটক্স করি।",
+        "upgradePrompt": "Every few months, I take a weekend **break from phone use** to clear my head."
+      },
+      {
+        "word": "user-friendly",
+        "phonetic": "/ˌjuː.zəˈfrend.li/",
+        "pos": "adj",
+        "bangla": "ব্যবহারবান্ধব ও সহজ",
+        "band6": "easy to use",
+        "collocation": "a user-friendly interface",
+        "example": "I love this banking app because its layout is clean and remarkably user-friendly.",
+        "exampleBn": "এই ব্যাংকিং অ্যাপটি আমার ভালো লাগে কারণ এর নকশা পরিষ্কার ও অত্যন্ত ব্যবহারবান্ধব।",
+        "upgradePrompt": "I love this banking app because its layout is clean and remarkably **easy to use**."
+      },
+      {
+        "word": "cyberbullying",
+        "phonetic": "/ˈsaɪ.bəˌbʊl.i.ɪŋ/",
+        "pos": "noun",
+        "bangla": "অনলাইন হয়রানি",
+        "band6": "online mean behaviour",
+        "collocation": "tackle cyberbullying",
+        "example": "Schools need to educate teenagers early on how to deal with cyberbullying.",
+        "exampleBn": "অনলাইন হয়রানি কীভাবে মোকাবিলা করতে হয় তা নিয়ে স্কুলগুলোর কিশোরদের আগে থেকেই শেখানো উচিত।",
+        "upgradePrompt": "Schools need to educate teenagers early on how to deal with **online mean behaviour**."
+      },
+      {
+        "word": "algorithm",
+        "phonetic": "/ˈæl.ɡə.rɪ.ðəm/",
+        "pos": "noun",
+        "bangla": "অ্যালগরিদম বা স্বয়ংক্রিয় সুপারিশ ব্যবস্থা",
+        "band6": "app computer system",
+        "collocation": "driven by social media algorithms",
+        "example": "Video platforms use clever algorithms that keep you scrolling for hours.",
+        "exampleBn": "ভিডিও প্ল্যাটফর্মগুলো চতুর অ্যালগরিদম ব্যবহার করে যা আপনাকে ঘণ্টার পর ঘণ্টা স্ক্রল করতে বাধ্য করে।",
+        "upgradePrompt": "Video platforms use a clever **app computer system** that keeps you scrolling for hours."
+      },
+      {
+        "word": "stay in the loop",
+        "phonetic": "/steɪ ɪn ðə luːp/",
+        "pos": "phrase",
+        "bangla": "সব খবরাখবরের সাথে আপডেটেড থাকা",
+        "band6": "keep knowing the news",
+        "collocation": "stay in the loop with trends",
+        "example": "I follow a couple of tech newsletters just to stay in the loop.",
+        "exampleBn": "সব আপডেটের সাথে যুক্ত থাকতে আমি কয়েকটি প্রযুক্তি নিউজলেটার অনুসরণ করি।",
+        "upgradePrompt": "I follow a couple of tech newsletters just to **keep knowing the news**."
+      }
+    ]
+  },
+  {
+    "packId": "speaking-10",
+    "module": "speaking",
+    "packNumber": 10,
+    "title": "Health, Fitness & Stress",
+    "banglaSubtitle": "স্বাস্থ্য ও মানসিক চাপ",
+    "words": [
+      {
+        "word": "burn out",
+        "phonetic": "/bɜːn aʊt/",
+        "pos": "verb",
+        "bangla": "অতিরিক্ত চাপে মানসিক ও শারীরিকভাবে ভেঙে পড়া",
+        "band6": "get too tired to work",
+        "collocation": "risk burning out",
+        "example": "If you never take proper breaks, you are bound to burn out eventually.",
+        "exampleBn": "আপনি যদি কখনো ঠিকমতো বিরতি না নেন, তবে একসময় মানসিকভাবে ভেঙে পড়বেনই।",
+        "upgradePrompt": "If you never take proper breaks, you are bound to **get too tired to work** eventually."
+      },
+      {
+        "word": "sedentary",
+        "phonetic": "/ˈsed.ən.tər.i/",
+        "pos": "adj",
+        "bangla": "বসে থাকা ও শারীরিক পরিশ্রমহীন",
+        "band6": "sitting all day",
+        "collocation": "lead a sedentary lifestyle",
+        "example": "Desk jobs have made many urban professionals lead a sedentary lifestyle.",
+        "exampleBn": "ডেস্ক চাকরির কারণে অনেক শহুরে পেশাজীবী পরিশ্রমহীন জীবনযাপন করছেন।",
+        "upgradePrompt": "Desk jobs have made many urban professionals have a lifestyle of **sitting all day**."
+      },
+      {
+        "word": "strike a balance",
+        "phonetic": "/straɪk ə ˈbæl.əns/",
+        "pos": "phrase",
+        "bangla": "সঠিক ভারসাম্য বজায় রাখা",
+        "band6": "find a fair middle",
+        "collocation": "strike a balance between work and rest",
+        "example": "It took me years to strike a balance between ambition and personal rest.",
+        "exampleBn": "উচ্চাকাঙ্ক্ষা ও ব্যক্তিগত বিশ্রামের মধ্যে সঠিক ভারসাম্য আনতে আমার কয়েক বছর লেগেছে।",
+        "upgradePrompt": "It took me years to **find a fair middle** between ambition and personal rest."
+      },
+      {
+        "word": "well-being",
+        "phonetic": "/ˌwelˈbiː.ɪŋ/",
+        "pos": "noun",
+        "bangla": "সার্বিক শারীরিক ও মানসিক সুস্থতা",
+        "band6": "health and happiness",
+        "collocation": "prioritise mental well-being",
+        "example": "Daily exercise does wonders for both physical health and emotional well-being.",
+        "exampleBn": "প্রতিদিনের ব্যায়াম শারীরিক স্বাস্থ্য এবং মানসিক সুস্থতা উভয়ের জন্যই দারুণ কাজ করে।",
+        "upgradePrompt": "Daily exercise does wonders for both physical health and emotional **health and happiness**."
+      },
+      {
+        "word": "keep in shape",
+        "phonetic": "/kiːp ɪn ʃeɪp/",
+        "pos": "phrase",
+        "bangla": "শরীর ফিট রাখা",
+        "band6": "stay healthy and fit",
+        "collocation": "swim regularly to keep in shape",
+        "example": "I cycle to work three times a week mainly to keep in shape.",
+        "exampleBn": "শরীর ফিট রাখার জন্যই আমি সপ্তাহে তিন দিন সাইকেল চালিয়ে অফিসে যাই।",
+        "upgradePrompt": "I cycle to work three times a week mainly to **stay healthy and fit**."
+      },
+      {
+        "word": "take a toll on",
+        "phonetic": "/teɪk ə təʊl ɒn/",
+        "pos": "phrase",
+        "bangla": "ক্ষতিকর প্রভাব ফেলা",
+        "band6": "slowly hurt or damage",
+        "collocation": "take a toll on your health",
+        "example": "Constant overtime can silently take a toll on your concentration and mood.",
+        "exampleBn": "একটানা ওভারটাইম নীরবে আপনার মনোযোগ ও মেজাজের ওপর ক্ষতিকর প্রভাব ফেলতে পারে।",
+        "upgradePrompt": "Constant overtime can silently **slowly hurt or damage** your concentration and mood."
+      },
+      {
+        "word": "brisk walk",
+        "phonetic": "/brɪsk wɔːk/",
+        "pos": "noun",
+        "bangla": "দ্রুত পায়ে হাঁটা",
+        "band6": "fast healthy walk",
+        "collocation": "go for a brisk walk",
+        "example": "Going for a thirty-minute brisk walk after dinner helps me digest better.",
+        "exampleBn": "রাতের খাবারের পর ত্রিশ মিনিট দ্রুত পায়ে হাঁটলে আমার হজম ভালো হয়।",
+        "upgradePrompt": "Going for a thirty-minute **fast healthy walk** after dinner helps me digest better."
+      },
+      {
+        "word": "immune system",
+        "phonetic": "/ɪˈmjuːn ˌsɪs.təm/",
+        "pos": "noun",
+        "bangla": "রোগ প্রতিরোধ ক্ষমতা",
+        "band6": "body sickness defence",
+        "collocation": "boost your immune system",
+        "example": "Getting enough sleep and eating citrus fruits naturally strengthen your immune system.",
+        "exampleBn": "পর্যাপ্ত ঘুম ও সাইট্রাস ফল খাওয়া স্বাভাবিকভাবেই আপনার রোগ প্রতিরোধ ক্ষমতা বাড়ায়।",
+        "upgradePrompt": "Getting enough sleep and eating citrus fruits naturally strengthen your **body sickness defence**."
+      },
+      {
+        "word": "mindful",
+        "phonetic": "/ˈmaɪnd.fəl/",
+        "pos": "adj",
+        "bangla": "সচেতন ও মনোযোগী",
+        "band6": "carefully paying attention",
+        "collocation": "be mindful of stress",
+        "example": "I try to be mindful of my posture whenever I work on my laptop.",
+        "exampleBn": "ল্যাপটপে কাজ করার সময় আমি আমার বসার ভঙ্গি নিয়ে সচেতন থাকার চেষ্টা করি।",
+        "upgradePrompt": "I try to be **carefully paying attention** to my posture whenever I work on my laptop."
+      },
+      {
+        "word": "sleep-deprived",
+        "phonetic": "/ˈsliːp.dɪˌpraɪvd/",
+        "pos": "adj",
+        "bangla": "ঘুমের অভাবে ক্লান্ত",
+        "band6": "not getting enough sleep",
+        "collocation": "feel constantly sleep-deprived",
+        "example": "When I am sleep-deprived, even simple decisions feel twice as hard.",
+        "exampleBn": "যখন আমার ঘুমের ঘাটতি থাকে, তখন সাধারণ সিদ্ধান্ত নেওয়াও দ্বিগুণ কঠিন মনে হয়।",
+        "upgradePrompt": "When I am **not getting enough sleep**, even simple decisions feel twice as hard."
+      }
+    ]
+  },
+  {
+    "packId": "speaking-11",
+    "module": "speaking",
+    "packNumber": 11,
+    "title": "Books, Films & Music",
+    "banglaSubtitle": "বই, সিনেমা ও গান",
+    "words": [
+      {
+        "word": "page-turner",
+        "phonetic": "/ˈpeɪdʒˌtɜː.nər/",
+        "pos": "noun",
+        "bangla": "অত্যন্ত রোমাঞ্চকর ও আকর্ষণীয় বই",
+        "band6": "very exciting book",
+        "collocation": "an absolute page-turner",
+        "example": "That mystery novel was a real page-turner—I finished it in a single weekend.",
+        "exampleBn": "ওই রহস্য উপন্যাসটি ছিল দারুণ রোমাঞ্চকর—আমি এক সপ্তাহান্তেই সেটি শেষ করে ফেলেছি।",
+        "upgradePrompt": "That mystery novel was a **very exciting book**—I finished it in a single weekend."
+      },
+      {
+        "word": "gripping",
+        "phonetic": "/ˈɡrɪp.ɪŋ/",
+        "pos": "adj",
+        "bangla": "মনোযোগ আটকে রাখার মতো টানটান",
+        "band6": "very interesting story",
+        "collocation": "a gripping storyline",
+        "example": "The documentary had such a gripping storyline that nobody checked their phone.",
+        "exampleBn": "ডকুমেন্টারিটির গল্প এতটাই টানটান ছিল যে কেউ নিজের ফোনের দিকে তাকায়নি।",
+        "upgradePrompt": "The documentary had such a **very interesting story** that nobody checked their phone."
+      },
+      {
+        "word": "catchy",
+        "phonetic": "/ˈkætʃ.i/",
+        "pos": "adj",
+        "bangla": "সহজে মনে থেকে যাওয়া ও সুরেলা",
+        "band6": "easy to remember tune",
+        "collocation": "a catchy melody",
+        "example": "That folk song has such a catchy chorus that I keep humming it at work.",
+        "exampleBn": "ওই লোকগানটির সুর এতটাই আকর্ষণীয় যে কাজের মাঝেও আমি ওটা গুনগুন করতে থাকি।",
+        "upgradePrompt": "That folk song has such an **easy to remember tune** that I keep humming it at work."
+      },
+      {
+        "word": "thought-provoking",
+        "phonetic": "/ˈθɔːt.prəˌvəʊ.kɪŋ/",
+        "pos": "adj",
+        "bangla": "চিন্তার খোরাক জোগানো",
+        "band6": "makes you think deeply",
+        "collocation": "a thought-provoking film",
+        "example": "I love thought-provoking movies that stay in your mind long after the credits roll.",
+        "exampleBn": "আমার এমন চিন্তা-উদ্দীপক সিনেমা ভালো লাগে যা শেষ হওয়ার পরও অনেকক্ষণ মনে থেকে যায়।",
+        "upgradePrompt": "I love movies that **makes you think deeply** long after the credits roll."
+      },
+      {
+        "word": "plot twist",
+        "phonetic": "/ˈplɒt twɪst/",
+        "pos": "noun",
+        "bangla": "গল্পের অপ্রত্যাশিত মোড়",
+        "band6": "surprise story change",
+        "collocation": "an unexpected plot twist",
+        "example": "The thriller seemed predictable until an astonishing plot twist in the final act.",
+        "exampleBn": "থ্রিলারটি অনুমানযোগ্য মনে হচ্ছিল, কিন্তু শেষ দৃশ্যে অবিশ্বাস্য এক মোড় সব বদলে দিল।",
+        "upgradePrompt": "The thriller seemed predictable until an astonishing **surprise story change** in the final act."
+      },
+      {
+        "word": "soundtrack",
+        "phonetic": "/ˈsaʊnd.træk/",
+        "pos": "noun",
+        "bangla": "সিনেমার আবহসংগীত",
+        "band6": "movie background music",
+        "collocation": "a memorable soundtrack",
+        "example": "I often listen to instrumental film soundtracks while studying because they help me focus.",
+        "exampleBn": "পড়াশোনার সময় আমি প্রায়ই সিনেমার আবহসংগীত শুনি কারণ এতে মনোযোগ বাড়ে।",
+        "upgradePrompt": "I often listen to instrumental **movie background music** while studying because they help me focus."
+      },
+      {
+        "word": "genre",
+        "phonetic": "/ˈʒɒn.rə/",
+        "pos": "noun",
+        "bangla": "শিল্প বা সাহিত্যের ধরন",
+        "band6": "type of style",
+        "collocation": "my favourite film genre",
+        "example": "Although I enjoy many music genres, acoustic indie is what I play most.",
+        "exampleBn": "যদিও আমি অনেক ধরনের গান উপভোগ করি, অ্যাকোস্টিক ইন্ডি গানই সবচেয়ে বেশি শুনি।",
+        "upgradePrompt": "Although I enjoy many music **type of style**, acoustic indie is what I play most."
+      },
+      {
+        "word": "blockbuster",
+        "phonetic": "/ˈblɒkˌbʌs.tər/",
+        "pos": "noun",
+        "bangla": "বিপুল জনপ্রিয় ও ব্যবসাসফল সিনেমা",
+        "band6": "huge hit movie",
+        "collocation": "a summer blockbuster",
+        "example": "Sometimes I enjoy a loud superhero blockbuster, though I usually prefer indie dramas.",
+        "exampleBn": "মাঝে মাঝে আমি বড় বাজেটের সুপারহিরো সিনেমা উপভোগ করি, তবে সাধারণত ইন্ডি ড্রামাই বেশি পছন্দ।",
+        "upgradePrompt": "Sometimes I enjoy a loud superhero **huge hit movie**, though I usually prefer indie dramas."
+      },
+      {
+        "word": "resonate with",
+        "phonetic": "/ˈrez.ə.neɪt wɪð/",
+        "pos": "verb",
+        "bangla": "মনের গভীরে দাগ কাটা বা একাত্ম অনুভব করা",
+        "band6": "feel personally connected to",
+        "collocation": "deeply resonate with listeners",
+        "example": "Her lyrics about homesickness really resonated with me during my first year abroad.",
+        "exampleBn": "বিদেশে আমার প্রথম বছরে বাড়ির জন্য মনখারাপ নিয়ে তাঁর গানের কথা আমার মনে গভীরভাবে দাগ কেটেছিল।",
+        "upgradePrompt": "Her lyrics about homesickness made me **feel personally connected to** them during my first year abroad."
+      },
+      {
+        "word": "escapism",
+        "phonetic": "/ɪˈskeɪ.pɪ.zəm/",
+        "pos": "noun",
+        "bangla": "বাস্তব চাপ থেকে কল্পনার জগতে সাময়িক মুক্তি",
+        "band6": "forgetting daily problems",
+        "collocation": "a healthy form of escapism",
+        "example": "Fantasy novels offer a wonderful form of escapism after a gruelling workday.",
+        "exampleBn": "কঠিন কর্মদিবসের পর ফ্যান্টাসি উপন্যাস বাস্তবতা থেকে সুন্দর সাময়িক মুক্তি দেয়।",
+        "upgradePrompt": "Fantasy novels offer a wonderful way of **forgetting daily problems** after a gruelling workday."
+      }
+    ]
+  },
+  {
+    "packId": "speaking-12",
+    "module": "speaking",
+    "packNumber": 12,
+    "title": "Weather, Seasons & Nature",
+    "banglaSubtitle": "আবহাওয়া ও প্রকৃতি",
+    "words": [
+      {
+        "word": "scorching",
+        "phonetic": "/ˈskɔː.tʃɪŋ/",
+        "pos": "adj",
+        "bangla": "প্রচণ্ড দাবদাহপূর্ণ",
+        "band6": "extremely hot",
+        "collocation": "scorching summer heat",
+        "example": "By mid-April, the afternoon sun becomes absolutely scorching in my city.",
+        "exampleBn": "এপ্রিলের মাঝামাঝি সময়ে আমার শহরে দুপুরের রোদ প্রচণ্ড তীব্র হয়ে ওঠে।",
+        "upgradePrompt": "By mid-April, the afternoon sun becomes **extremely hot** in my city."
+      },
+      {
+        "word": "torrential",
+        "phonetic": "/təˈren.ʃəl/",
+        "pos": "adj",
+        "bangla": "মুষলধারে",
+        "band6": "very heavy rain",
+        "collocation": "torrential monsoon rain",
+        "example": "During July, torrential downpours can flood the main avenues within an hour.",
+        "exampleBn": "জুলাই মাসে মুষলধারে বৃষ্টি এক ঘণ্টার মধ্যেই প্রধান সড়কগুলো ডুবিয়ে দিতে পারে।",
+        "upgradePrompt": "During July, **very heavy rain** can flood the main avenues within an hour."
+      },
+      {
+        "word": "crisp",
+        "phonetic": "/krɪsp/",
+        "pos": "adj",
+        "bangla": "সতেজ ও হালকা ঠান্ডা",
+        "band6": "cool and fresh",
+        "collocation": "crisp winter mornings",
+        "example": "My favourite time of year is December because of the crisp, sunny mornings.",
+        "exampleBn": "সতেজ ও রোদেলা সকালের জন্য ডিসেম্বর মাস আমার বছরের সবচেয়ে প্রিয় সময়।",
+        "upgradePrompt": "My favourite time of year is December because of the **cool and fresh**, sunny mornings."
+      },
+      {
+        "word": "overcast",
+        "phonetic": "/ˌəʊ.vəˈkɑːst/",
+        "pos": "adj",
+        "bangla": "মেঘাচ্ছন্ন",
+        "band6": "full of grey clouds",
+        "collocation": "an overcast sky",
+        "example": "I actually enjoy overcast afternoons because the breeze feels cool and gentle.",
+        "exampleBn": "মেঘাচ্ছন্ন বিকেল আমার বেশ ভালো লাগে কারণ তখন বাতাস শীতল ও স্নিগ্ধ থাকে।",
+        "upgradePrompt": "I actually enjoy afternoons **full of grey clouds** because the breeze feels cool and gentle."
+      },
+      {
+        "word": "humid",
+        "phonetic": "/ˈhjuː.mɪd/",
+        "pos": "adj",
+        "bangla": "আর্দ্র ও ভ্যাপসা",
+        "band6": "wet and sticky hot",
+        "collocation": "uncomfortably humid weather",
+        "example": "I can handle dry heat, but humid weather leaves me feeling drained.",
+        "exampleBn": "আমি শুষ্ক গরম সহ্য করতে পারি, কিন্তু ভ্যাপসা আবহাওয়া আমাকে ক্লান্ত করে দেয়।",
+        "upgradePrompt": "I can handle dry heat, but **wet and sticky hot** weather leaves me feeling drained."
+      },
+      {
+        "word": "unpredictable",
+        "phonetic": "/ˌʌn.prɪˈdɪk.tə.bəl/",
+        "pos": "adj",
+        "bangla": "অনিশ্চিত বা আগে থেকে অনুমান করা যায় না এমন",
+        "band6": "changes without warning",
+        "collocation": "notoriously unpredictable weather",
+        "example": "Spring weather here is so unpredictable that I always carry a compact umbrella.",
+        "exampleBn": "এখানকার বসন্তের আবহাওয়া এতটাই অনিশ্চিত যে আমি সবসময় সাথে ছোট ছাতা রাখি।",
+        "upgradePrompt": "Spring weather here **changes without warning** so I always carry a compact umbrella."
+      },
+      {
+        "word": "lush",
+        "phonetic": "/lʌʃ/",
+        "pos": "adj",
+        "bangla": "ঘন সবুজ ও সতেজ",
+        "band6": "thick and green",
+        "collocation": "lush green valleys",
+        "example": "Right after the monsoon, the countryside turns into a lush sea of green.",
+        "exampleBn": "বর্ষার পরপরই গ্রামাঞ্চল ঘন সবুজের সমুদ্রে পরিণত হয়।",
+        "upgradePrompt": "Right after the monsoon, the countryside turns into a **thick and green** landscape."
+      },
+      {
+        "word": "tranquil",
+        "phonetic": "/ˈtræŋ.kwɪl/",
+        "pos": "adj",
+        "bangla": "নিরিবিলি ও প্রশান্ত",
+        "band6": "very quiet and peaceful",
+        "collocation": "a tranquil lakeside spot",
+        "example": "Walking by the tranquil lake at dawn clears away all my weekday worries.",
+        "exampleBn": "ভোরে নিরিবিলি লেকের পাড়ে হাঁটলে সারা সপ্তাহের সব দুশ্চিন্তা দূর হয়ে যায়।",
+        "upgradePrompt": "Walking by the **very quiet and peaceful** lake at dawn clears away all my weekday worries."
+      },
+      {
+        "word": "sweltering",
+        "phonetic": "/ˈswel.tər.ɪŋ/",
+        "pos": "adj",
+        "bangla": "অসহ্য গরম",
+        "band6": "uncomfortably hot",
+        "collocation": "a sweltering afternoon",
+        "example": "It was so sweltering inside the bus that everyone was fanning themselves.",
+        "exampleBn": "বাসের ভেতর এতটাই অসহ্য গরম ছিল যে সবাই নিজেদের বাতাস করছিল।",
+        "upgradePrompt": "It was so **uncomfortably hot** inside the bus that everyone was fanning themselves."
+      },
+      {
+        "word": "mild",
+        "phonetic": "/maɪld/",
+        "pos": "adj",
+        "bangla": "নাতিশীতোষ্ণ বা সহনীয়",
+        "band6": "not too hot or cold",
+        "collocation": "enjoy a mild winter",
+        "example": "We are lucky to have a mild winter where you only need a light jacket.",
+        "exampleBn": "আমরা ভাগ্যবান যে আমাদের শীতকাল বেশ সহনীয়, কেবল একটি হালকা জ্যাকেটই যথেষ্ট।",
+        "upgradePrompt": "We are lucky to have a winter that is **not too hot or cold** where you only need a light jacket."
+      }
+    ]
+  },
+  {
+    "packId": "speaking-13",
+    "module": "speaking",
+    "packNumber": 13,
+    "title": "Shopping & Consumer Habits",
+    "banglaSubtitle": "শপিং ও কেনাকাটা",
+    "words": [
+      {
+        "word": "impulse buy",
+        "phonetic": "/ˈɪm.pʌls baɪ/",
+        "pos": "noun",
+        "bangla": "হুট করে না ভেবে কেনা জিনিস",
+        "band6": "unplanned sudden purchase",
+        "collocation": "regret an impulse buy",
+        "example": "I wait twenty-four hours before ordering online to avoid making an impulse buy.",
+        "exampleBn": "না ভেবে হুট করে কিছু কেনা এড়াতে আমি অনলাইনে অর্ডার করার আগে চব্বিশ ঘণ্টা অপেক্ষা করি।",
+        "upgradePrompt": "I wait twenty-four hours before ordering online to avoid making an **unplanned sudden purchase**."
+      },
+      {
+        "word": "bargain",
+        "phonetic": "/ˈbɑː.ɡɪn/",
+        "pos": "noun",
+        "bangla": "সস্তায় ভালো জিনিস",
+        "band6": "great cheap deal",
+        "collocation": "pick up a real bargain",
+        "example": "I picked up a genuine leather jacket at half price—it was a total bargain.",
+        "exampleBn": "অর্ধেক দামে আমি একটি আসল লেদার জ্যাকেট কিনেছি—এটা দারুণ সস্তায় পাওয়া গেছে।",
+        "upgradePrompt": "I picked up a genuine leather jacket at half price—it was a **great cheap deal**."
+      },
+      {
+        "word": "window shopping",
+        "phonetic": "/ˈwɪn.dəʊ ˌʃɒp.ɪŋ/",
+        "pos": "noun",
+        "bangla": "না কিনে শুধু দোকানের জিনিস ঘুরে দেখা",
+        "band6": "looking without buying",
+        "collocation": "go window shopping",
+        "example": "My friends and I often go window shopping at the mall just to catch up.",
+        "exampleBn": "আমি ও আমার বন্ধুরা গল্প করার জন্য প্রায়ই মলে গিয়ে না কিনেই দোকান ঘুরে দেখি।",
+        "upgradePrompt": "My friends and I often go **looking without buying** at the mall just to catch up."
+      },
+      {
+        "word": "rip-off",
+        "phonetic": "/ˈrɪp.ɒf/",
+        "pos": "noun",
+        "bangla": "অতিরিক্ত দাম দিয়ে ঠকানো",
+        "band6": "way too expensive",
+        "collocation": "an absolute rip-off",
+        "example": "Paying ten dollars for a bottle of water at the airport felt like a rip-off.",
+        "exampleBn": "বিমানবন্দরে এক বোতল পানির জন্য দশ ডলার দেওয়াটা একদম ঠকানো মনে হয়েছিল।",
+        "upgradePrompt": "Paying ten dollars for a bottle of water at the airport felt **way too expensive**."
+      },
+      {
+        "word": "shop around",
+        "phonetic": "/ʃɒp əˈraʊnd/",
+        "pos": "verb",
+        "bangla": "কেনার আগে বিভিন্ন দোকানে দাম যাচাই করা",
+        "band6": "compare different stores",
+        "collocation": "shop around for the best price",
+        "example": "Before buying a laptop, I always shop around online to compare warranties.",
+        "exampleBn": "ল্যাপটপ কেনার আগে ওয়ারেন্টি তুলনা করতে আমি সবসময় অনলাইনে কয়েকটি দোকান যাচাই করি।",
+        "upgradePrompt": "Before buying a laptop, I always **compare different stores** online to check warranties."
+      },
+      {
+        "word": "brand-conscious",
+        "phonetic": "/ˈbrændˌkɒn.ʃəs/",
+        "pos": "adj",
+        "bangla": "ব্র্যান্ড-সচেতন",
+        "band6": "caring about famous labels",
+        "collocation": "increasingly brand-conscious consumers",
+        "example": "I am not particularly brand-conscious; I care much more about comfort and durability.",
+        "exampleBn": "আমি খুব একটা ব্র্যান্ড-সচেতন নই; আমার কাছে আরাম ও স্থায়িত্ব অনেক বেশি গুরুত্বপূর্ণ।",
+        "upgradePrompt": "I am not particularly **caring about famous labels**; I care much more about comfort and durability."
+      },
+      {
+        "word": "value for money",
+        "phonetic": "/ˌvæl.juː fə ˈmʌn.i/",
+        "pos": "phrase",
+        "bangla": "দামের তুলনায় সঠিক মান",
+        "band6": "worth the price paid",
+        "collocation": "offer great value for money",
+        "example": "Local family-run restaurants usually give far better value for money than big chains.",
+        "exampleBn": "বড় চেইন রেস্টুরেন্টের চেয়ে স্থানীয় পারিবারিক রেস্টুরেন্টে সাধারণত দামের তুলনায় মান অনেক ভালো হয়।",
+        "upgradePrompt": "Local family-run restaurants usually feel much more **worth the price paid** than big chains."
+      },
+      {
+        "word": "splurge",
+        "phonetic": "/splɜːdʒ/",
+        "pos": "verb",
+        "bangla": "শখ করে দেদারসে খরচ করা",
+        "band6": "spend lots on treats",
+        "collocation": "occasionally splurge on",
+        "example": "I live modestly most months, but I occasionally splurge on quality running shoes.",
+        "exampleBn": "বছরের বেশিরভাগ সময় আমি মিতব্যয়ী থাকি, তবে মাঝেমধ্যে ভালো দৌড়ানোর জুতোয় একটু বেশি খরচ করি।",
+        "upgradePrompt": "I live modestly most months, but I occasionally **spend lots on treats** like quality running shoes."
+      },
+      {
+        "word": "frugal",
+        "phonetic": "/ˈfruː.ɡəl/",
+        "pos": "adj",
+        "bangla": "মিতব্যয়ী",
+        "band6": "careful with spending",
+        "collocation": "live a frugal lifestyle",
+        "example": "My father taught me to be frugal without depriving myself of genuine joy.",
+        "exampleBn": "আমার বাবা আমাকে প্রকৃত আনন্দ থেকে বঞ্চিত না হয়েই মিতব্যয়ী হতে শিখিয়েছেন।",
+        "upgradePrompt": "My father taught me to be **careful with spending** without depriving myself of genuine joy."
+      },
+      {
+        "word": "retail therapy",
+        "phonetic": "/ˌriː.teɪl ˈθer.ə.pi/",
+        "pos": "noun",
+        "bangla": "মন ভালো করতে কেনাকাটা করা",
+        "band6": "shopping to feel better",
+        "collocation": "indulge in retail therapy",
+        "example": "While some people rely on retail therapy, I prefer a long walk to lift my mood.",
+        "exampleBn": "অনেকে মন ভালো করতে কেনাকাটা করলেও, আমি মেজাজ ফুরফুরে করতে দীর্ঘ হাঁটা পছন্দ করি।",
+        "upgradePrompt": "While some people rely on **shopping to feel better**, I prefer a long walk to lift my mood."
+      }
+    ]
+  },
+  {
+    "packId": "speaking-14",
+    "module": "speaking",
+    "packNumber": 14,
+    "title": "Festivals & Traditions",
+    "banglaSubtitle": "উৎসব ও ঐতিহ্য",
+    "words": [
+      {
+        "word": "festive",
+        "phonetic": "/ˈfes.tɪv/",
+        "pos": "adj",
+        "bangla": "উৎসবমুখর",
+        "band6": "happy celebration mood",
+        "collocation": "a vibrant festive atmosphere",
+        "example": "The streets light up with lanterns, creating a genuinely festive mood everywhere.",
+        "exampleBn": "রাস্তাগুলো আলোকসজ্জায় ঝলমল করে, যা চারপাশে সত্যিই উৎসবমুখর পরিবেশ তৈরি করে।",
+        "upgradePrompt": "The streets light up with lanterns, creating a genuinely **happy celebration mood** everywhere."
+      },
+      {
+        "word": "heritage",
+        "phonetic": "/ˈher.ɪ.tɪdʒ/",
+        "pos": "noun",
+        "bangla": "সাংস্কৃতিক ঐতিহ্য",
+        "band6": "old cultural history",
+        "collocation": "preserve cultural heritage",
+        "example": "Celebrating Pohela Boishakh keeps our rich cultural heritage alive for young people.",
+        "exampleBn": "পহেলা বৈশাখ উদযাপন তরুণদের কাছে আমাদের সমৃদ্ধ সাংস্কৃতিক ঐতিহ্যকে জীবন্ত রাখে।",
+        "upgradePrompt": "Celebrating Pohela Boishakh keeps our rich **old cultural history** alive for young people."
+      },
+      {
+        "word": "pass down",
+        "phonetic": "/pɑːs daʊn/",
+        "pos": "verb",
+        "bangla": "প্রজন্ম থেকে প্রজন্মে হস্তান্তর করা",
+        "band6": "give to younger generation",
+        "collocation": "recipes passed down for generations",
+        "example": "My mother still makes sweet pithas using a recipe passed down from her grandmother.",
+        "exampleBn": "আমার মা এখনো তাঁর দাদির কাছ থেকে পাওয়া রেসিপিতে মিষ্টি পিঠা তৈরি করেন।",
+        "upgradePrompt": "My mother still makes sweet pithas using a recipe they **give to younger generation**."
+      },
+      {
+        "word": "vibrant",
+        "phonetic": "/ˈvaɪ.brənt/",
+        "pos": "adj",
+        "bangla": "রঙিন ও প্রাণচাঞ্চল্যে ভরা",
+        "band6": "bright and lively",
+        "collocation": "a vibrant street parade",
+        "example": "The morning procession was filled with vibrant colours, folk music, and laughter.",
+        "exampleBn": "সকালের শোভাযাত্রাটি রঙিন সাজ, লোকসংগীত আর হাসিখুশিতে মুখর ছিল।",
+        "upgradePrompt": "The morning procession was filled with **bright and lively** colours, folk music, and laughter."
+      },
+      {
+        "word": "time-honoured",
+        "phonetic": "/ˈtaɪmˌɒn.əd/",
+        "pos": "adj",
+        "bangla": "চিরায়ত ও দীর্ঘদিন ধরে সম্মানিত",
+        "band6": "respected old tradition",
+        "collocation": "a time-honoured custom",
+        "example": "Exchanging sweets with neighbours is a time-honoured tradition during our festivals.",
+        "exampleBn": "উৎসবের সময় প্রতিবেশীদের সাথে মিষ্টি বিনিময় আমাদের একটি চিরায়ত ঐতিহ্য।",
+        "upgradePrompt": "Exchanging sweets with neighbours is a **respected old tradition** during our festivals."
+      },
+      {
+        "word": "gather together",
+        "phonetic": "/ˈɡæð.ər təˈɡeð.ər/",
+        "pos": "phrase",
+        "bangla": "একসাথে মিলিত হওয়া",
+        "band6": "meet in one place",
+        "collocation": "relatives gather together",
+        "example": "Festivals are precious because they give busy families a reason to gather together.",
+        "exampleBn": "উৎসবগুলো মূল্যবান কারণ এগুলো ব্যস্ত পরিবারগুলোকে একসাথে মিলিত হওয়ার উপলক্ষ দেয়।",
+        "upgradePrompt": "Festivals are precious because they give busy families a reason to **meet in one place**."
+      },
+      {
+        "word": "commemorate",
+        "phonetic": "/kəˈmem.ə.reɪt/",
+        "pos": "verb",
+        "bangla": "শ্রদ্ধার সাথে স্মরণ করা",
+        "band6": "remember an important day",
+        "collocation": "commemorate a historic milestone",
+        "example": "Every February, people lay flowers at the monument to commemorate language martyrs.",
+        "exampleBn": "প্রতি ফেব্রুয়ারিতে ভাষা শহীদদের স্মরণে মানুষ স্মৃতিসৌধে ফুল অর্পণ করে।",
+        "upgradePrompt": "Every February, people lay flowers at the monument to **remember an important day** for language martyrs."
+      },
+      {
+        "word": "custom",
+        "phonetic": "/ˈkʌs.təm/",
+        "pos": "noun",
+        "bangla": "প্রথা বা রীতি",
+        "band6": "usual cultural habit",
+        "collocation": "follow a local custom",
+        "example": "It is a polite custom in my country to remove your shoes before entering a home.",
+        "exampleBn": "আমার দেশে ঘরে ঢোকার আগে জুতো খুলে রাখা একটি ভদ্র প্রথা।",
+        "upgradePrompt": "It is a polite **usual cultural habit** in my country to remove your shoes before entering a home."
+      },
+      {
+        "word": "hospitality",
+        "phonetic": "/ˌhɒs.pɪˈtæl.ə.ti/",
+        "pos": "noun",
+        "bangla": "আতিথেয়তা",
+        "band6": "warm welcome to guests",
+        "collocation": "known for warm hospitality",
+        "example": "Visitors to Bangladesh are always touched by the generous hospitality of local families.",
+        "exampleBn": "বাংলাদেশে আসা অতিথিরা সবসময় স্থানীয় পরিবারগুলোর উদার আতিথেয়তায় মুগ্ধ হন।",
+        "upgradePrompt": "Visitors to Bangladesh are always touched by the generous **warm welcome to guests** of local families."
+      },
+      {
+        "word": "lively",
+        "phonetic": "/ˈlaɪv.li/",
+        "pos": "adj",
+        "bangla": "প্রাণবন্ত ও উৎসবমুখর",
+        "band6": "full of fun energy",
+        "collocation": "a lively cultural fair",
+        "example": "The book fair becomes wonderfully lively every evening with readers and live music.",
+        "exampleBn": "পাঠক ও গানের আসরে বইমেলা প্রতিদিন সন্ধ্যায় দারুণ প্রাণবন্ত হয়ে ওঠে।",
+        "upgradePrompt": "The book fair becomes **full of fun energy** every evening with readers and live music."
+      }
+    ]
+  },
+  {
+    "packId": "speaking-15",
+    "module": "speaking",
+    "packNumber": 15,
+    "title": "Sports & Teamwork",
+    "banglaSubtitle": "খেলাধুলা ও দলগত কাজ",
+    "words": [
+      {
+        "word": "camaraderie",
+        "phonetic": "/ˌkæm.əˈrɑː.dər.i/",
+        "pos": "noun",
+        "bangla": "দলীয় সৌহার্দ্য ও বন্ধুত্ব",
+        "band6": "strong team friendship",
+        "collocation": "build genuine camaraderie",
+        "example": "What I loved most about college cricket was the camaraderie among teammates.",
+        "exampleBn": "কলেজ ক্রিকেটে আমার সবচেয়ে প্রিয় বিষয় ছিল সতীর্থদের মধ্যকার আন্তরিক সৌহার্দ্য।",
+        "upgradePrompt": "What I loved most about college cricket was the **strong team friendship** among teammates."
+      },
+      {
+        "word": "competitive",
+        "phonetic": "/kəmˈpet.ɪ.tɪv/",
+        "pos": "adj",
+        "bangla": "প্রতিযোগিতামূলক",
+        "band6": "always wanting to win",
+        "collocation": "a fiercely competitive match",
+        "example": "I am mildly competitive, so even a friendly game of table tennis gets intense.",
+        "exampleBn": "আমার মধ্যে কিছুটা প্রতিযোগিতার মনোভাব আছে, তাই বন্ধুত্বপূর্ণ টেবিল টেনিসও জমে ওঠে।",
+        "upgradePrompt": "I am someone **always wanting to win**, so even a friendly game of table tennis gets intense."
+      },
+      {
+        "word": "stamina",
+        "phonetic": "/ˈstæm.ɪ.nə/",
+        "pos": "noun",
+        "bangla": "শারীরিক সহনশীলতা বা দম",
+        "band6": "long-lasting body energy",
+        "collocation": "build up stamina",
+        "example": "Running three times a week has noticeably improved my stamina.",
+        "exampleBn": "সপ্তাহে তিন দিন দৌড়ানোয় আমার শারীরিক দম চোখে পড়ার মতো বেড়েছে।",
+        "upgradePrompt": "Running three times a week has noticeably improved my **long-lasting body energy**."
+      },
+      {
+        "word": "team spirit",
+        "phonetic": "/ˌtiːm ˈspɪr.ɪt/",
+        "pos": "noun",
+        "bangla": "দলগত চেতনা",
+        "band6": "working well as a group",
+        "collocation": "foster strong team spirit",
+        "example": "Even when we lost the tournament, our team spirit never faded.",
+        "exampleBn": "টুর্নামেন্টে হেরে যাওয়ার পরও আমাদের দলগত চেতনা কখনো ম্লান হয়নি।",
+        "upgradePrompt": "Even when we lost the tournament, our habit of **working well as a group** never faded."
+      },
+      {
+        "word": "sportsmanship",
+        "phonetic": "/ˈspɔːts.mən.ʃɪp/",
+        "pos": "noun",
+        "bangla": "খেলোয়াড়সুলভ উদার মনোভাব",
+        "band6": "fair and respectful play",
+        "collocation": "show admirable sportsmanship",
+        "example": "Congratulating the opposing captain showed real sportsmanship.",
+        "exampleBn": "প্রতিপক্ষ অধিনায়ককে অভিনন্দন জানানো সত্যিকারের খেলোয়াড়সুলভ মনোভাবের পরিচয় দিয়েছে।",
+        "upgradePrompt": "Congratulating the opposing captain showed real **fair and respectful play**."
+      },
+      {
+        "word": "level playing field",
+        "phonetic": "/ˌlev.əl ˈpleɪ.ɪŋ fiːld/",
+        "pos": "phrase",
+        "bangla": "সবার জন্য সমান সুযোগ",
+        "band6": "fair chance for everyone",
+        "collocation": "create a level playing field",
+        "example": "Public sports facilities help create a level playing field for talented kids.",
+        "exampleBn": "সরকারি ক্রীড়া সুবিধাদি প্রতিভাবান শিশুদের জন্য সমান সুযোগ তৈরি করতে সাহায্য করে।",
+        "upgradePrompt": "Public sports facilities help create a **fair chance for everyone** for talented kids."
+      },
+      {
+        "word": "pull my weight",
+        "phonetic": "/pʊl maɪ weɪt/",
+        "pos": "phrase",
+        "bangla": "নিজের ভাগের দায়িত্ব ঠিকমতো পালন করা",
+        "band6": "do my fair share",
+        "collocation": "make sure I pull my weight",
+        "example": "In any group project, I always try to pull my weight so nobody feels overburdened.",
+        "exampleBn": "যেকোনো দলগত কাজে আমি সবসময় নিজের দায়িত্ব ঠিকমতো পালন করি যাতে কারও ওপর বাড়তি চাপ না পড়ে।",
+        "upgradePrompt": "In any group project, I always try to **do my fair share** so nobody feels overburdened."
+      },
+      {
+        "word": "adrenaline rush",
+        "phonetic": "/əˈdren.əl.ɪn rʌʃ/",
+        "pos": "noun",
+        "bangla": "তীব্র উত্তেজনার অনুভূতি",
+        "band6": "sudden exciting feeling",
+        "collocation": "love the adrenaline rush",
+        "example": "Scoring a last-minute goal gives you an unforgettable adrenaline rush.",
+        "exampleBn": "শেষ মুহূর্তে গোল করলে এক অবিস্মরণীয় উত্তেজনার অনুভূতি হয়।",
+        "upgradePrompt": "Scoring a last-minute goal gives you an unforgettable **sudden exciting feeling**."
+      },
+      {
+        "word": "amateur",
+        "phonetic": "/ˈæm.ə.tər/",
+        "pos": "adj",
+        "bangla": "শৌখিন বা অপেশাদার",
+        "band6": "playing just for fun",
+        "collocation": "an amateur football league",
+        "example": "I play in a weekend amateur football league with colleagues from work.",
+        "exampleBn": "আমি অফিসের সহকর্মীদের সাথে সপ্তাহান্তে একটি অপেশাদার ফুটবল লিগে খেলি।",
+        "upgradePrompt": "I play in a weekend football league **playing just for fun** with colleagues from work."
+      },
+      {
+        "word": "perseverance",
+        "phonetic": "/ˌpɜː.sɪˈvɪə.rəns/",
+        "pos": "noun",
+        "bangla": "অধ্যবসায় ও হাল না ছাড়া মনোভাব",
+        "band6": "never giving up",
+        "collocation": "require sheer perseverance",
+        "example": "Training for a half-marathon taught me the true meaning of perseverance.",
+        "exampleBn": "হাফ-ম্যারাথনের প্রস্তুতি আমাকে অধ্যবসায়ের প্রকৃত অর্থ শিখিয়েছে।",
+        "upgradePrompt": "Training for a half-marathon taught me the true meaning of **never giving up**."
+      }
+    ]
+  },
+  {
+    "packId": "speaking-16",
+    "module": "speaking",
+    "packNumber": 16,
+    "title": "City Life vs Countryside",
+    "banglaSubtitle": "শহর বনাম গ্রাম",
+    "words": [
+      {
+        "word": "fast-paced",
+        "phonetic": "/ˌfɑːstˈpeɪst/",
+        "pos": "adj",
+        "bangla": "দ্রুতগতির ও ব্যস্ত",
+        "band6": "moving very quickly",
+        "collocation": "a fast-paced lifestyle",
+        "example": "City life is exciting, yet its fast-paced rhythm can be exhausting over time.",
+        "exampleBn": "শহরের জীবন রোমাঞ্চকর, তবে এর দ্রুতগতির ছন্দ সময়ের সাথে ক্লান্তিকর হয়ে উঠতে পারে।",
+        "upgradePrompt": "City life is exciting, yet its **moving very quickly** rhythm can be exhausting over time."
+      },
+      {
+        "word": "congested",
+        "phonetic": "/kənˈdʒes.tɪd/",
+        "pos": "adj",
+        "bangla": "যানজটপূর্ণ ও ঘিঞ্জি",
+        "band6": "full of heavy traffic",
+        "collocation": "heavily congested roads",
+        "example": "During rush hour, the main intersection becomes hopelessly congested.",
+        "exampleBn": "ব্যস্ত সময়ে প্রধান মোড়টি চরম যানজটপূর্ণ হয়ে পড়ে।",
+        "upgradePrompt": "During rush hour, the main intersection becomes **full of heavy traffic**."
+      },
+      {
+        "word": "serene",
+        "phonetic": "/səˈriːn/",
+        "pos": "adj",
+        "bangla": "অত্যন্ত শান্ত ও স্নিগ্ধ",
+        "band6": "calm and peaceful",
+        "collocation": "a serene rural landscape",
+        "example": "Whenever I visit the countryside, I am amazed by how serene the evenings are.",
+        "exampleBn": "যখনই আমি গ্রামে যাই, সন্ধ্যাগুলো কতটা শান্ত তা দেখে মুগ্ধ হই।",
+        "upgradePrompt": "Whenever I visit the countryside, I am amazed by how **calm and peaceful** the evenings are."
+      },
+      {
+        "word": "amenities",
+        "phonetic": "/əˈmiː.nə.tiz/",
+        "pos": "noun",
+        "bangla": "নাগরিক সুবিধাদি",
+        "band6": "useful local facilities",
+        "collocation": "access to modern amenities",
+        "example": "Big cities attract young people because they offer top hospitals and other amenities.",
+        "exampleBn": "বড় শহরগুলো তরুণদের আকর্ষণ করে কারণ সেখানে ভালো হাসপাতাল ও অন্যান্য আধুনিক সুবিধা রয়েছে।",
+        "upgradePrompt": "Big cities attract young people because they offer top hospitals and other **useful local facilities**."
+      },
+      {
+        "word": "hustle and bustle",
+        "phonetic": "/ˌhʌs.əl ənd ˈbʌs.əl/",
+        "pos": "phrase",
+        "bangla": "শহরের কোলাহল ও ব্যস্ততা",
+        "band6": "noise and busy activity",
+        "collocation": "escape the hustle and bustle",
+        "example": "On holidays, many urban families head to the hills to escape the hustle and bustle.",
+        "exampleBn": "ছুটির দিনে অনেক শহুরে পরিবার কোলাহল ও ব্যস্ততা এড়াতে পাহাড়ের দিকে যায়।",
+        "upgradePrompt": "On holidays, many urban families head to the hills to escape the **noise and busy activity**."
+      },
+      {
+        "word": "idyllic",
+        "phonetic": "/ɪˈdɪl.ɪk/",
+        "pos": "adj",
+        "bangla": "মনোরম ও স্বপ্নিল",
+        "band6": "perfect and peaceful",
+        "collocation": "an idyllic country village",
+        "example": "Growing up in an idyllic village by the river gave me wonderful childhood memories.",
+        "exampleBn": "নদীর পাড়ে মনোরম এক গ্রামে বড় হওয়ায় আমার শৈশবের দারুণ সব স্মৃতি রয়েছে।",
+        "upgradePrompt": "Growing up in a **perfect and peaceful** village by the river gave me wonderful childhood memories."
+      },
+      {
+        "word": "high cost of living",
+        "phonetic": "/haɪ kɒst əv ˈlɪv.ɪŋ/",
+        "pos": "phrase",
+        "bangla": "উচ্চ জীবনযাত্রার ব্যয়",
+        "band6": "expensive daily life",
+        "collocation": "struggle with the high cost of living",
+        "example": "The main downside of the capital is the high cost of living, especially housing.",
+        "exampleBn": "রাজধানীর প্রধান অসুবিধা হলো উচ্চ জীবনযাত্রার ব্যয়, বিশেষ করে বাড়িভাড়া।",
+        "upgradePrompt": "The main downside of the capital is the **expensive daily life**, especially housing."
+      },
+      {
+        "word": "rat race",
+        "phonetic": "/ˈræt reɪs/",
+        "pos": "noun",
+        "bangla": "ক্লান্তিকর ইঁদুরদৌড় বা তীব্র প্রতিযোগিতা",
+        "band6": "stressful endless competition",
+        "collocation": "step out of the rat race",
+        "example": "More remote workers are leaving the urban rat race for quieter coastal towns.",
+        "exampleBn": "আরও বেশি রিমোট কর্মী শহরের ক্লান্তিকর ইঁদুরদৌড় ছেড়ে শান্ত উপকূলীয় শহরে চলে যাচ্ছেন।",
+        "upgradePrompt": "More remote workers are leaving the urban **stressful endless competition** for quieter coastal towns."
+      },
+      {
+        "word": "remote",
+        "phonetic": "/rɪˈməʊt/",
+        "pos": "adj",
+        "bangla": "দুর্গম বা অনেক দূরবর্তী",
+        "band6": "far away from cities",
+        "collocation": "a remote mountain community",
+        "example": "Although the village is quite remote, it now has reliable mobile internet.",
+        "exampleBn": "গ্রামটি বেশ দূরবর্তী হলেও এখন সেখানে নির্ভরযোগ্য মোবাইল ইন্টারনেট রয়েছে।",
+        "upgradePrompt": "Although the village is **far away from cities**, it now has reliable mobile internet."
+      },
+      {
+        "word": "pollution-free",
+        "phonetic": "/pəˈluː.ʃən friː/",
+        "pos": "adj",
+        "bangla": "দূষণমুক্ত",
+        "band6": "clean with no smoke",
+        "collocation": "breathe pollution-free air",
+        "example": "Retirees often move to rural areas to enjoy pollution-free air and fresh produce.",
+        "exampleBn": "অবসরপ্রাপ্তরা প্রায়ই দূষণমুক্ত বাতাস ও টাটকা খাবারের জন্য গ্রামাঞ্চলে চলে যান।",
+        "upgradePrompt": "Retirees often move to rural areas to enjoy **clean with no smoke** air and fresh produce."
+      }
+    ]
+  },
+  {
+    "packId": "speaking-17",
+    "module": "speaking",
+    "packNumber": 17,
+    "title": "Environment & Green Living",
+    "banglaSubtitle": "পরিবেশ সচেতনতা",
+    "words": [
+      {
+        "word": "eco-friendly",
+        "phonetic": "/ˌiː.kəʊˈfrend.li/",
+        "pos": "adj",
+        "bangla": "পরিবেশবান্ধব",
+        "band6": "good for nature",
+        "collocation": "make eco-friendly choices",
+        "example": "I try to make small eco-friendly choices, like carrying a reusable water bottle.",
+        "exampleBn": "আমি পুনর্ব্যবহারযোগ্য পানির বোতল সাথে রাখার মতো ছোট ছোট পরিবেশবান্ধব অভ্যাস গড়ে তোলার চেষ্টা করি।",
+        "upgradePrompt": "I try to make small choices **good for nature**, like carrying a reusable water bottle."
+      },
+      {
+        "word": "carbon footprint",
+        "phonetic": "/ˌkɑː.bən ˈfʊt.prɪnt/",
+        "pos": "noun",
+        "bangla": "কার্বন নিঃসরণের মাত্রা",
+        "band6": "amount of personal pollution",
+        "collocation": "reduce my carbon footprint",
+        "example": "Taking public transport instead of driving is an easy way to reduce your carbon footprint.",
+        "exampleBn": "গাড়ি না চালিয়ে গণপরিবহন ব্যবহার করা নিজের কার্বন নিঃসরণ কমানোর একটি সহজ উপায়।",
+        "upgradePrompt": "Taking public transport instead of driving is an easy way to reduce your **amount of personal pollution**."
+      },
+      {
+        "word": "single-use",
+        "phonetic": "/ˌsɪŋ.ɡəlˈjuːs/",
+        "pos": "adj",
+        "bangla": "একবার ব্যবহারযোগ্য",
+        "band6": "used only one time",
+        "collocation": "ban single-use plastics",
+        "example": "Many cafés now give a discount if you skip single-use cups and bring your own.",
+        "exampleBn": "একবার ব্যবহারযোগ্য কাপ বাদ দিয়ে নিজের কাপ আনলে অনেক ক্যাফে এখন ছাড় দেয়।",
+        "upgradePrompt": "Many cafés now give a discount if you skip cups **used only one time** and bring your own."
+      },
+      {
+        "word": "sustainable",
+        "phonetic": "/səˈsteɪ.nə.bəl/",
+        "pos": "adj",
+        "bangla": "টেকসই ও পরিবেশসম্মত",
+        "band6": "safe for the future",
+        "collocation": "adopt sustainable habits",
+        "example": "Buying locally grown vegetables is both fresher and more sustainable.",
+        "exampleBn": "স্থানীয়ভাবে উৎপাদিত সবজি কেনা যেমন টাটকা, তেমনি বেশি টেকসইও।",
+        "upgradePrompt": "Buying locally grown vegetables is both fresher and more **safe for the future**."
+      },
+      {
+        "word": "biodegradable",
+        "phonetic": "/ˌbaɪ.əʊ.dɪˈɡreɪ.də.bəl/",
+        "pos": "adj",
+        "bangla": "প্রাকৃতিকভাবে পচনশীল",
+        "band6": "breaks down in nature",
+        "collocation": "switch to biodegradable packaging",
+        "example": "Supermarkets should replace plastic bags with biodegradable jute alternatives.",
+        "exampleBn": "সুপারমার্কেটগুলোর উচিত প্লাস্টিক ব্যাগের বদলে প্রাকৃতিকভাবে পচনশীল পাটের ব্যাগ চালু করা।",
+        "upgradePrompt": "Supermarkets should replace plastic bags with jute packaging that **breaks down in nature**."
+      },
+      {
+        "word": "conserve",
+        "phonetic": "/kənˈsɜːv/",
+        "pos": "verb",
+        "bangla": "সংরক্ষণ ও সাশ্রয় করা",
+        "band6": "save and not waste",
+        "collocation": "conserve water and electricity",
+        "example": "Simple habits like turning off unused lights help conserve a surprising amount of energy.",
+        "exampleBn": "অব্যবহৃত লাইট বন্ধ রাখার মতো সাধারণ অভ্যাস বিস্ময়কর পরিমাণ বিদ্যুৎ সাশ্রয়ে সাহায্য করে।",
+        "upgradePrompt": "Simple habits like turning off unused lights help **save and not waste** a surprising amount of energy."
+      },
+      {
+        "word": "renewable",
+        "phonetic": "/rɪˈnjuː.ə.bəl/",
+        "pos": "adj",
+        "bangla": "নবায়নযোগ্য",
+        "band6": "never runs out energy",
+        "collocation": "invest in renewable energy",
+        "example": "Installing solar panels on rooftops makes renewable energy practical for ordinary homes.",
+        "exampleBn": "ছাদে সোলার প্যানেল বসানো সাধারণ বাড়ির জন্যও নবায়নযোগ্য শক্তিকে বাস্তবসম্মত করে তোলে।",
+        "upgradePrompt": "Installing solar panels on rooftops makes **never runs out energy** practical for ordinary homes."
+      },
+      {
+        "word": "littering",
+        "phonetic": "/ˈlɪt.ər.ɪŋ/",
+        "pos": "noun",
+        "bangla": "যত্রতত্র ময়লা ফেলা",
+        "band6": "dropping rubbish outside",
+        "collocation": "strict fines for littering",
+        "example": "Stricter fines and more public bins would dramatically cut down on littering.",
+        "exampleBn": "কঠোর জরিমানা এবং আরও বেশি ডাস্টবিন থাকলে যত্রতত্র ময়লা ফেলা নাটকীয়ভাবে কমে যাবে।",
+        "upgradePrompt": "Stricter fines and more public bins would dramatically cut down on **dropping rubbish outside**."
+      },
+      {
+        "word": "recycle",
+        "phonetic": "/ˌriːˈsaɪ.kəl/",
+        "pos": "verb",
+        "bangla": "পুনর্ব্যবহারের জন্য প্রক্রিয়াজাত করা",
+        "band6": "reuse old waste materials",
+        "collocation": "separate and recycle waste",
+        "example": "At home, we separate glass, paper, and plastic so it is easier to recycle them.",
+        "exampleBn": "বাসায় আমরা কাচ, কাগজ ও প্লাস্টিক আলাদা করে রাখি যাতে সেগুলো রিসাইকেল করা সহজ হয়।",
+        "upgradePrompt": "At home, we separate glass, paper, and plastic so it is easier to **reuse old waste materials**."
+      },
+      {
+        "word": "green space",
+        "phonetic": "/ˈɡriːn speɪs/",
+        "pos": "noun",
+        "bangla": "শহরের সবুজ উদ্যান বা খোলা জায়গা",
+        "band6": "parks and gardens",
+        "collocation": "preserve urban green space",
+        "example": "Every crowded neighbourhood desperately needs more green space for children to play.",
+        "exampleBn": "শিশুদের খেলার জন্য প্রতিটি জনবহুল এলাকায় আরও সবুজ খোলা জায়গা অত্যন্ত জরুরি।",
+        "upgradePrompt": "Every crowded neighbourhood desperately needs more **parks and gardens** for children to play."
+      }
+    ]
+  },
+  {
+    "packId": "speaking-18",
+    "module": "speaking",
+    "packNumber": 18,
+    "title": "Money, Saving & Success",
+    "banglaSubtitle": "টাকা, সঞ্চয় ও সফলতা",
+    "words": [
+      {
+        "word": "make ends meet",
+        "phonetic": "/meɪk endz miːt/",
+        "pos": "phrase",
+        "bangla": "কোনোমতে সংসার চালানো বা আয়-ব্যয় মেলানো",
+        "band6": "pay for basic needs",
+        "collocation": "struggle to make ends meet",
+        "example": "With rising food prices, many young graduates find it tough to make ends meet.",
+        "exampleBn": "খাবারের দাম বাড়ায় অনেক তরুণ স্নাতকের পক্ষে আয়-ব্যয় মেলানো কঠিন হয়ে পড়ছে।",
+        "upgradePrompt": "With rising food prices, many young graduates find it tough to **pay for basic needs**."
+      },
+      {
+        "word": "save for a rainy day",
+        "phonetic": "/seɪv fər ə ˌreɪ.ni ˈdeɪ/",
+        "pos": "phrase",
+        "bangla": "দুর্দিনের জন্য সঞ্চয় করা",
+        "band6": "keep money for emergencies",
+        "collocation": "always save for a rainy day",
+        "example": "My parents always reminded me to put aside a little income to save for a rainy day.",
+        "exampleBn": "আমার বাবা-মা সবসময় দুর্দিনের জন্য আয়ের একটি অংশ সঞ্চয় করে রাখতে বলতেন।",
+        "upgradePrompt": "My parents always reminded me to put aside a little income to **keep money for emergencies**."
+      },
+      {
+        "word": "financially independent",
+        "phonetic": "/faɪˈnæn.ʃəl.i ˌɪn.dɪˈpen.dənt/",
+        "pos": "phrase",
+        "bangla": "আর্থিকভাবে স্বাবলম্বী",
+        "band6": "earning your own money",
+        "collocation": "become financially independent",
+        "example": "Becoming financially independent after university gave me a huge sense of pride.",
+        "exampleBn": "বিশ্ববিদ্যালয়ের পর আর্থিকভাবে স্বাবলম্বী হওয়াটা আমাকে গভীর গর্বের অনুভূতি দিয়েছে।",
+        "upgradePrompt": "Start **earning your own money** after university gave me a huge sense of pride."
+      },
+      {
+        "word": "budget-conscious",
+        "phonetic": "/ˈbʌdʒ.ɪtˌkɒn.ʃəs/",
+        "pos": "adj",
+        "bangla": "বাজেট-সচেতন ও হিসাবি",
+        "band6": "careful about costs",
+        "collocation": "stay budget-conscious",
+        "example": "As a student, I use a simple tracking app to stay budget-conscious every month.",
+        "exampleBn": "শিক্ষার্থী হিসেবে প্রতি মাসে বাজেট-সচেতন থাকতে আমি একটি সাধারণ হিসাবের অ্যাপ ব্যবহার করি।",
+        "upgradePrompt": "As a student, I use a simple tracking app to stay **careful about costs** every month."
+      },
+      {
+        "word": "break the bank",
+        "phonetic": "/breɪk ðə bæŋk/",
+        "pos": "phrase",
+        "bangla": "অতিরিক্ত ব্যয়বহুল হওয়া বা সব টাকা ফুরিয়ে যাওয়া",
+        "band6": "cost too much money",
+        "collocation": "won't break the bank",
+        "example": "You can still plan a memorable weekend getaway that will not break the bank.",
+        "exampleBn": "অতিরিক্ত খরচ না করেও আপনি একটি স্মরণীয় সাপ্তাহিক ছুটি কাটাতে পারেন।",
+        "upgradePrompt": "You can still plan a memorable weekend getaway that will not **cost too much money**."
+      },
+      {
+        "word": "affluent",
+        "phonetic": "/ˈæf.lu.ənt/",
+        "pos": "adj",
+        "bangla": "সচ্ছল ও বিত্তশালী",
+        "band6": "very rich",
+        "collocation": "an affluent neighbourhood",
+        "example": "You do not need an affluent background to achieve something meaningful in life.",
+        "exampleBn": "জীবনে অর্থবহ কিছু অর্জন করার জন্য বিত্তশালী পরিবার থেকে আসার প্রয়োজন নেই।",
+        "upgradePrompt": "You do not need a **very rich** background to achieve something meaningful in life."
+      },
+      {
+        "word": "pay off",
+        "phonetic": "/peɪ ɒf/",
+        "pos": "verb",
+        "bangla": "পরিশ্রমের সুফল পাওয়া",
+        "band6": "bring good results",
+        "collocation": "hard work finally paid off",
+        "example": "All those late evenings practising English really paid off when I got my band score.",
+        "exampleBn": "সন্ধ্যায় ইংরেজি চর্চার সব পরিশ্রমের সুফল পেয়েছি যখন আমার ব্যান্ড স্কোর হাতে এলো।",
+        "upgradePrompt": "All those late evenings practising English really managed to **bring good results** when I got my band score."
+      },
+      {
+        "word": "milestone",
+        "phonetic": "/ˈmaɪl.stəʊn/",
+        "pos": "noun",
+        "bangla": "গুরুত্বপূর্ণ মাইলফলক বা অর্জন",
+        "band6": "big life achievement",
+        "collocation": "reach a major milestone",
+        "example": "Buying my first apartment will be a major personal milestone for me.",
+        "exampleBn": "নিজের প্রথম ফ্ল্যাট কেনাটা আমার জীবনের একটি বড় মাইলফলক হবে।",
+        "upgradePrompt": "Buying my first apartment will be a major **big life achievement** for me."
+      },
+      {
+        "word": "setback",
+        "phonetic": "/ˈset.bæk/",
+        "pos": "noun",
+        "bangla": "সাময়িক বাধা বা বিপত্তি",
+        "band6": "unexpected problem",
+        "collocation": "overcome a major setback",
+        "example": "Failing my first interview felt like a setback, yet it pushed me to prepare better.",
+        "exampleBn": "প্রথম ইন্টারভিউয়ে ব্যর্থ হওয়াটা একটি বিপত্তি মনে হয়েছিল, তবে এটি আমাকে আরও ভালো প্রস্তুতি নিতে উদ্বুদ্ধ করেছে।",
+        "upgradePrompt": "Failing my first interview felt like an **unexpected problem**, yet it pushed me to prepare better."
+      },
+      {
+        "word": "ambitious",
+        "phonetic": "/æmˈbɪʃ.əs/",
+        "pos": "adj",
+        "bangla": "উচ্চাকাঙ্ক্ষী",
+        "band6": "having big goals",
+        "collocation": "set ambitious targets",
+        "example": "I consider myself quietly ambitious; I set clear five-year goals and work steadily.",
+        "exampleBn": "আমি নিজেকে নীরব উচ্চাকাঙ্ক্ষী মনে করি; আমি পাঁচ বছরের স্পষ্ট লক্ষ্য ঠিক করে স্থিরভাবে কাজ করি।",
+        "upgradePrompt": "I consider myself someone **having big goals**; I set clear five-year targets and work steadily."
+      }
+    ]
+  },
+  {
+    "packId": "speaking-19",
+    "module": "speaking",
+    "packNumber": 19,
+    "title": "Part 2: Describing Places",
+    "banglaSubtitle": "কিউ-কার্ড: জায়গার বর্ণনা",
+    "words": [
+      {
+        "word": "charming",
+        "phonetic": "/ˈtʃɑː.mɪŋ/",
+        "pos": "adj",
+        "bangla": "মনোমুগ্ধকর ও আকর্ষণীয়",
+        "band6": "very pleasant and cute",
+        "collocation": "a charming little bookshop",
+        "example": "There is a charming little bookshop near my university with wooden shelves.",
+        "exampleBn": "আমার বিশ্ববিদ্যালয়ের কাছে কাঠের তাকওয়ালা একটি মনোমুগ্ধকর ছোট বইয়ের দোকান আছে।",
+        "upgradePrompt": "There is a **very pleasant and cute** little bookshop near my university with wooden shelves."
+      },
+      {
+        "word": "sprawling",
+        "phonetic": "/ˈsprɔː.lɪŋ/",
+        "pos": "adj",
+        "bangla": "বিস্তীর্ণ ও চারদিকে ছড়িয়ে থাকা",
+        "band6": "very wide and big",
+        "collocation": "a sprawling botanical garden",
+        "example": "We spent an entire afternoon wandering around a sprawling botanical garden.",
+        "exampleBn": "আমরা পুরো একটি বিকেল বিস্তীর্ণ বোটানিক্যাল গার্ডেনে ঘুরে কাটিয়েছি।",
+        "upgradePrompt": "We spent an entire afternoon wandering around a **very wide and big** botanical garden."
+      },
+      {
+        "word": "tucked away",
+        "phonetic": "/tʌkt əˈweɪ/",
+        "pos": "phrase",
+        "bangla": "নিরিবিলি কোণে লুকিয়ে থাকা",
+        "band6": "hidden in a quiet spot",
+        "collocation": "tucked away in a quiet alley",
+        "example": "My favourite café is tucked away in a narrow lane far from the traffic noise.",
+        "exampleBn": "আমার প্রিয় ক্যাফেটি যানজটের শব্দ থেকে দূরে একটি সরু গলির কোণে অবস্থিত।",
+        "upgradePrompt": "My favourite café is **hidden in a quiet spot** in a narrow lane far from the traffic noise."
+      },
+      {
+        "word": "iconic",
+        "phonetic": "/aɪˈkɒn.ɪk/",
+        "pos": "adj",
+        "bangla": "প্রতীকী ও বিশ্বখ্যাত",
+        "band6": "very famous symbol",
+        "collocation": "an iconic landmark",
+        "example": "The National Parliament House is an iconic architectural landmark in Dhaka.",
+        "exampleBn": "জাতীয় সংসদ ভবন ঢাকার একটি প্রতীকী স্থাপত্য নিদর্শন।",
+        "upgradePrompt": "The National Parliament House is a **very famous symbol** of architecture in Dhaka."
+      },
+      {
+        "word": "cosy",
+        "phonetic": "/ˈkəʊ.zi/",
+        "pos": "adj",
+        "bangla": "আরামদায়ক ও উষ্ণ",
+        "band6": "warm and comfortable",
+        "collocation": "a cosy corner seat",
+        "example": "In winter, I love sitting in a cosy café with soft lighting and warm tea.",
+        "exampleBn": "শীতকালে মৃদু আলো আর গরম চায়ের সাথে একটি আরামদায়ক ক্যাফেতে বসতে আমার খুব ভালো লাগে।",
+        "upgradePrompt": "In winter, I love sitting in a **warm and comfortable** café with soft lighting and warm tea."
+      },
+      {
+        "word": "sun-drenched",
+        "phonetic": "/ˈsʌn.drentʃt/",
+        "pos": "adj",
+        "bangla": "রোদেলা ও সূর্যের আলোয় ভরা",
+        "band6": "full of bright sunlight",
+        "collocation": "a sun-drenched balcony",
+        "example": "Our hotel room opened onto a sun-drenched terrace overlooking the bay.",
+        "exampleBn": "আমাদের হোটেল রুমটি উপসাগরমুখী রোদেলা একটি বারান্দায় খুলেছিল।",
+        "upgradePrompt": "Our hotel room opened onto a terrace **full of bright sunlight** overlooking the bay."
+      },
+      {
+        "word": "immaculate",
+        "phonetic": "/ɪˈmæk.jə.lət/",
+        "pos": "adj",
+        "bangla": "নিখুঁত ও দাগহীন পরিষ্কার",
+        "band6": "extremely clean and neat",
+        "collocation": "kept in immaculate condition",
+        "example": "The public library was immaculate, with neatly arranged study desks and silent zones.",
+        "exampleBn": "পাবলিক লাইব্রেরিটি ছিল একদম ঝকঝকে পরিষ্কার, সুন্দরভাবে সাজানো পড়ার টেবিল ও নীরব জোনসহ।",
+        "upgradePrompt": "The public library was **extremely clean and neat**, with neatly arranged study desks and silent zones."
+      },
+      {
+        "word": "nostalgic",
+        "phonetic": "/nɒsˈtæl.dʒɪk/",
+        "pos": "adj",
+        "bangla": "স্মৃতিকাতর",
+        "band6": "reminding of happy past",
+        "collocation": "a deeply nostalgic place",
+        "example": "Visiting my old primary school always leaves me feeling wonderfully nostalgic.",
+        "exampleBn": "আমার পুরোনো প্রাইমারি স্কুলে গেলে আমি সবসময় দারুণ স্মৃতিকাতর হয়ে পড়ি।",
+        "upgradePrompt": "Visiting my old primary school always gives me feelings **reminding of happy past**."
+      },
+      {
+        "word": "panoramic",
+        "phonetic": "/ˌpæn.əˈræm.ɪk/",
+        "pos": "adj",
+        "bangla": "বিস্তৃত চারপাশের দৃশ্যযুক্ত",
+        "band6": "wide view of everything",
+        "collocation": "a panoramic hilltop view",
+        "example": "From the rooftop restaurant, you get a stunning panoramic view of the entire skyline.",
+        "exampleBn": "রুফটপ রেস্টুরেন্ট থেকে পুরো শহরের আকাশরেখার চমৎকার বিস্তৃত দৃশ্য দেখা যায়।",
+        "upgradePrompt": "From the rooftop restaurant, you get a stunning **wide view of everything** across the skyline."
+      },
+      {
+        "word": "welcoming",
+        "phonetic": "/ˈwel.kə.mɪŋ/",
+        "pos": "adj",
+        "bangla": "আন্তরিক ও অতিথিপরায়ণ",
+        "band6": "friendly and inviting",
+        "collocation": "a warm and welcoming vibe",
+        "example": "What stood out immediately was how welcoming the staff were to first-time visitors.",
+        "exampleBn": "প্রথমেই যে বিষয়টি নজর কেড়েছিল তা হলো নতুন অতিথিদের প্রতি কর্মীদের আন্তরিক ব্যবহার।",
+        "upgradePrompt": "What stood out immediately was how **friendly and inviting** the staff were to first-time visitors."
+      }
+    ]
+  },
+  {
+    "packId": "speaking-20",
+    "module": "speaking",
+    "packNumber": 20,
+    "title": "Part 2: Describing Events",
+    "banglaSubtitle": "কিউ-কার্ড: ঘটনার বর্ণনা",
+    "words": [
+      {
+        "word": "unforgettable",
+        "phonetic": "/ˌʌn.fəˈɡet.ə.bəl/",
+        "pos": "adj",
+        "bangla": "অবিস্মরণীয়",
+        "band6": "impossible to forget",
+        "collocation": "an unforgettable evening",
+        "example": "My graduation ceremony was an unforgettable milestone that my whole family celebrated.",
+        "exampleBn": "আমার সমাবর্তন অনুষ্ঠানটি ছিল একটি অবিস্মরণীয় অর্জন যা আমার পুরো পরিবার উদযাপন করেছে।",
+        "upgradePrompt": "My graduation ceremony was a milestone **impossible to forget** that my whole family celebrated."
+      },
+      {
+        "word": "turning point",
+        "phonetic": "/ˈtɜː.nɪŋ pɔɪnt/",
+        "pos": "noun",
+        "bangla": "জীবনের মোড় ঘোরানো মুহূর্ত",
+        "band6": "big life-changing moment",
+        "collocation": "mark a major turning point",
+        "example": "Joining that public speaking workshop proved to be a genuine turning point in my confidence.",
+        "exampleBn": "পাবলিক স্পিকিং ওয়ার্কশপে যোগ দেওয়াটা আমার আত্মবিশ্বাসের জন্য সত্যিকারের মোড় ঘোরানো মুহূর্ত ছিল।",
+        "upgradePrompt": "Joining that public speaking workshop proved to be a **big life-changing moment** for my confidence."
+      },
+      {
+        "word": "nerve-wracking",
+        "phonetic": "/ˈnɜːvˌræk.ɪŋ/",
+        "pos": "adj",
+        "bangla": "অত্যন্ত স্নায়ুচাপপূর্ণ ও ভীতিকর",
+        "band6": "making me very nervous",
+        "collocation": "a nerve-wracking experience",
+        "example": "Delivering my first presentation in front of two hundred people was utterly nerve-wracking.",
+        "exampleBn": "দুইশো মানুষের সামনে আমার প্রথম প্রেজেন্টেশন দেওয়াটা ছিল চরম স্নায়ুচাপপূর্ণ।",
+        "upgradePrompt": "Delivering my first presentation in front of two hundred people was **making me very nervous**."
+      },
+      {
+        "word": "exhilarating",
+        "phonetic": "/ɪɡˈzɪl.ə.reɪ.tɪŋ/",
+        "pos": "adj",
+        "bangla": "রোমাঞ্চকর ও আনন্দোচ্ছ্বাসে ভরা",
+        "band6": "super exciting and happy",
+        "collocation": "an exhilarating moment",
+        "example": "Crossing the finish line of my first ten-kilometre race felt truly exhilarating.",
+        "exampleBn": "আমার প্রথম দশ কিলোমিটার দৌড়ের ফিনিশ লাইন পার হওয়াটা ছিল সত্যিই রোমাঞ্চকর।",
+        "upgradePrompt": "Crossing the finish line of my first ten-kilometre race felt **super exciting and happy**."
+      },
+      {
+        "word": "spontaneous",
+        "phonetic": "/spɒnˈteɪ.ni.əs/",
+        "pos": "adj",
+        "bangla": "স্বতঃস্ফূর্ত ও পূর্বপরিকল্পনাহীন",
+        "band6": "done without planning",
+        "collocation": "a spontaneous road trip",
+        "example": "Some of my happiest memories come from spontaneous road trips with college friends.",
+        "exampleBn": "আমার সবচেয়ে সুন্দর স্মৃতিগুলোর কয়েকটি কলেজ বন্ধুদের সাথে হুট করে করা রোড ট্রিপ থেকে এসেছে।",
+        "upgradePrompt": "Some of my happiest memories come from road trips **done without planning** with college friends."
+      },
+      {
+        "word": "chaos",
+        "phonetic": "/ˈkeɪ.ɒs/",
+        "pos": "noun",
+        "bangla": "চরম বিশৃঙ্খলা",
+        "band6": "total confusion and mess",
+        "collocation": "turn into complete chaos",
+        "example": "When the sudden storm hit the outdoor wedding, there was brief chaos before we moved indoors.",
+        "exampleBn": "বাইরের বিয়ের অনুষ্ঠানে হঠাৎ ঝড় এলে ভেতরে যাওয়ার আগে কিছুক্ষণ চরম বিশৃঙ্খলা হয়েছিল।",
+        "upgradePrompt": "When the sudden storm hit the outdoor wedding, there was brief **total confusion and mess** before we moved indoors."
+      },
+      {
+        "word": "highlight",
+        "phonetic": "/ˈhaɪ.laɪt/",
+        "pos": "noun",
+        "bangla": "সবচেয়ে আকর্ষণীয় বা সেরা অংশ",
+        "band6": "the very best part",
+        "collocation": "the highlight of the trip",
+        "example": "Watching the traditional boat race was undeniably the highlight of our festival visit.",
+        "exampleBn": "ঐতিহ্যবাহী নৌকাবাইচ দেখাটা নিঃসন্দেহে আমাদের উৎসব ভ্রমণের সেরা অংশ ছিল।",
+        "upgradePrompt": "Watching the traditional boat race was undeniably **the very best part** of our festival visit."
+      },
+      {
+        "word": "go smoothly",
+        "phonetic": "/ɡəʊ ˈsmuːð.li/",
+        "pos": "phrase",
+        "bangla": "কোনো ঝামেলা ছাড়া সুষ্ঠুভাবে সম্পন্ন হওয়া",
+        "band6": "happen without problems",
+        "collocation": "everything went smoothly",
+        "example": "Thanks to careful rehearsal, the charity concert went smoothly from start to finish.",
+        "exampleBn": "যত্নশীল মহড়ার কারণে চ্যারিটি কনসার্টটি শুরু থেকে শেষ পর্যন্ত নির্বিঘ্নে সম্পন্ন হয়েছে।",
+        "upgradePrompt": "Thanks to careful rehearsal, the charity concert managed to **happen without problems** from start to finish."
+      },
+      {
+        "word": "catch off guard",
+        "phonetic": "/kætʃ ɒf ɡɑːd/",
+        "pos": "phrase",
+        "bangla": "অপ্রস্তুত অবস্থায় চমকে দেওয়া",
+        "band6": "surprise unexpectedly",
+        "collocation": "completely catch me off guard",
+        "example": "The surprise birthday party my colleagues threw completely caught me off guard.",
+        "exampleBn": "সহকর্মীদের আয়োজন করা সারপ্রাইজ জন্মদিনের পার্টি আমাকে পুরোপুরি চমকে দিয়েছিল।",
+        "upgradePrompt": "The surprise birthday party my colleagues threw managed to **surprise unexpectedly**."
+      },
+      {
+        "word": "heartfelt",
+        "phonetic": "/ˈhɑːt.felt/",
+        "pos": "adj",
+        "bangla": "আন্তরিক ও হৃদয়স্পর্শী",
+        "band6": "sincere from the heart",
+        "collocation": "a heartfelt speech",
+        "example": "Our professor gave a heartfelt farewell speech that brought tears to everyone's eyes.",
+        "exampleBn": "আমাদের অধ্যাপক এমন এক হৃদয়স্পর্শী বিদায়ী ভাষণ দিলেন যে সবার চোখে পানি এসে গেল।",
+        "upgradePrompt": "Our professor gave a speech **sincere from the heart** that brought tears to everyone's eyes."
+      }
+    ]
+  },
+  {
+    "packId": "speaking-21",
+    "module": "speaking",
+    "packNumber": 21,
+    "title": "Part 2: Describing People",
+    "banglaSubtitle": "কিউ-কার্ড: মানুষের বর্ণনা",
+    "words": [
+      {
+        "word": "down-to-earth",
+        "phonetic": "/ˌdaʊn.tuːˈɜːθ/",
+        "pos": "adj",
+        "bangla": "নিরহংকার ও সহজ-সরল",
+        "band6": "humble and practical",
+        "collocation": "genuinely down-to-earth",
+        "example": "Despite his huge success as a doctor, my uncle remains remarkably down-to-earth.",
+        "exampleBn": "চিকিৎসক হিসেবে বিশাল সাফল্য সত্ত্বেও আমার চাচা অসম্ভব নিরহংকার ও সহজ-সরল।",
+        "upgradePrompt": "Despite his huge success as a doctor, my uncle remains remarkably **humble and practical**."
+      },
+      {
+        "word": "charismatic",
+        "phonetic": "/ˌkær.ɪzˈmæt.ɪk/",
+        "pos": "adj",
+        "bangla": "সম্মোহনী ব্যক্তিত্বসম্পন্ন",
+        "band6": "naturally attractive leader",
+        "collocation": "a charismatic speaker",
+        "example": "She is such a charismatic leader that people immediately feel inspired around her.",
+        "exampleBn": "তিনি এতটাই সম্মোহনী ব্যক্তিত্বের নেতা যে তাঁর আশপাশে থাকলে মানুষ সাথে সাথেই অনুপ্রাণিত হয়।",
+        "upgradePrompt": "She is such a **naturally attractive leader** that people immediately feel inspired around her."
+      },
+      {
+        "word": "empathetic",
+        "phonetic": "/ˌem.pəˈθet.ɪk/",
+        "pos": "adj",
+        "bangla": "সহানুভূতিশীল ও অন্যের অনুভূতি বুঝতে সক্ষম",
+        "band6": "understanding others' feelings",
+        "collocation": "a deeply empathetic listener",
+        "example": "My mentor is wonderfully empathetic; she always listens without judging.",
+        "exampleBn": "আমার মেন্টর দারুণ সহানুভূতিশীল; তিনি সবসময় কোনো বিচার না করেই মন দিয়ে শোনেন।",
+        "upgradePrompt": "My mentor is great at **understanding others' feelings**; she always listens without judging."
+      },
+      {
+        "word": "resilient",
+        "phonetic": "/rɪˈzɪl.jənt/",
+        "pos": "adj",
+        "bangla": "প্রতিকূলতা কাটিয়ে ঘুরে দাঁড়ানোর ক্ষমতাসম্পন্ন",
+        "band6": "strong after hard times",
+        "collocation": "an incredibly resilient person",
+        "example": "I admire my mother most because she is resilient even in the toughest situations.",
+        "exampleBn": "আমি আমার মাকে সবচেয়ে বেশি শ্রদ্ধা করি কারণ কঠিনতম পরিস্থিতিতেও তিনি ভেঙে পড়েন না।",
+        "upgradePrompt": "I admire my mother most because she stays **strong after hard times** even in the toughest situations."
+      },
+      {
+        "word": "witty",
+        "phonetic": "/ˈwɪt.i/",
+        "pos": "adj",
+        "bangla": "বুদ্ধিদীপ্ত ও রসিক",
+        "band6": "clever and funny",
+        "collocation": "a witty sense of humour",
+        "example": "My best friend is effortlessly witty and can lighten any tense room in seconds.",
+        "exampleBn": "আমার প্রিয় বন্ধু সহজেই বুদ্ধিদীপ্ত রসিকতা করে মুহূর্তেই গম্ভীর পরিবেশ হালকা করে দিতে পারে।",
+        "upgradePrompt": "My best friend is effortlessly **clever and funny** and can lighten any tense room in seconds."
+      },
+      {
+        "word": "approachable",
+        "phonetic": "/əˈprəʊ.tʃə.bəl/",
+        "pos": "adj",
+        "bangla": "মিশুক ও সহজে কথা বলা যায় এমন",
+        "band6": "easy to talk to",
+        "collocation": "friendly and approachable",
+        "example": "Even though he is the department head, he is very approachable and welcomes questions.",
+        "exampleBn": "বিভাগীয় প্রধান হওয়া সত্ত্বেও তিনি অত্যন্ত মিশুক এবং যেকোনো প্রশ্ন সাদরে গ্রহণ করেন।",
+        "upgradePrompt": "Even though he is the department head, he is very **easy to talk to** and welcomes questions."
+      },
+      {
+        "word": "role model",
+        "phonetic": "/ˈrəʊl ˌmɒd.əl/",
+        "pos": "noun",
+        "bangla": "আদর্শ ব্যক্তি বা অনুকরণীয় মানুষ",
+        "band6": "person to copy",
+        "collocation": "an inspiring role model",
+        "example": "My high school English teacher became a lifelong role model for me.",
+        "exampleBn": "আমার হাই স্কুলের ইংরেজি শিক্ষক আমার জীবনের আজীবন আদর্শ হয়ে উঠেছেন।",
+        "upgradePrompt": "My high school English teacher became a lifelong **person to copy** for me."
+      },
+      {
+        "word": "outspoken",
+        "phonetic": "/ˌaʊtˈspəʊ.kən/",
+        "pos": "adj",
+        "bangla": "স্পষ্টভাষী",
+        "band6": "speaks mind openly",
+        "collocation": "refreshingly outspoken",
+        "example": "My cousin is refreshingly outspoken, so you always know exactly where she stands.",
+        "exampleBn": "আমার কাজিন দারুণ স্পষ্টভাষী, তাই তার মতামত কী তা সবসময় পরিষ্কার বোঝা যায়।",
+        "upgradePrompt": "My cousin **speaks mind openly**, so you always know exactly where she stands."
+      },
+      {
+        "word": "conscientious",
+        "phonetic": "/ˌkɒn.ʃiˈen.ʃəs/",
+        "pos": "adj",
+        "bangla": "দায়িত্বশীল ও নিষ্ঠাবান",
+        "band6": "careful and hardworking",
+        "collocation": "a conscientious employee",
+        "example": "Everyone trusts Tariq with tight deadlines because he is so conscientious.",
+        "exampleBn": "কম সময়ের কাজে সবাই তারিককে ভরসা করে কারণ সে অত্যন্ত নিষ্ঠাবান।",
+        "upgradePrompt": "Everyone trusts Tariq with tight deadlines because he is so **careful and hardworking**."
+      },
+      {
+        "word": "warm-hearted",
+        "phonetic": "/ˌwɔːmˈhɑː.tɪd/",
+        "pos": "adj",
+        "bangla": "সহৃদয় ও দয়ালু",
+        "band6": "very kind and caring",
+        "collocation": "a genuinely warm-hearted neighbour",
+        "example": "Our elderly neighbour is so warm-hearted that she shares home-baked treats with everyone.",
+        "exampleBn": "আমাদের বয়স্ক প্রতিবেশী এতটাই সহৃদয় যে তিনি সবার সাথে ঘরে বানানো খাবার ভাগ করে নেন।",
+        "upgradePrompt": "Our elderly neighbour is so **very kind and caring** that she shares home-baked treats with everyone."
+      }
+    ]
+  },
+  {
+    "packId": "speaking-22",
+    "module": "speaking",
+    "packNumber": 22,
+    "title": "Part 3: Giving Opinions",
+    "banglaSubtitle": "মতামত প্রকাশ (ব্যান্ড ৮)",
+    "words": [
+      {
+        "word": "from my perspective",
+        "phonetic": "/frɒm maɪ pəˈspek.tɪv/",
+        "pos": "phrase",
+        "bangla": "আমার দৃষ্টিভঙ্গি থেকে",
+        "band6": "in my opinion",
+        "collocation": "looking at it from my perspective",
+        "example": "From my perspective, practical financial literacy should be taught in every high school.",
+        "exampleBn": "আমার দৃষ্টিভঙ্গি থেকে, প্রতিটি হাই স্কুলে বাস্তবভিত্তিক আর্থিক শিক্ষা দেওয়া উচিত।",
+        "upgradePrompt": "**In my opinion**, practical financial literacy should be taught in every high school."
+      },
+      {
+        "word": "it boils down to",
+        "phonetic": "/ɪt bɔɪlz daʊn tuː/",
+        "pos": "phrase",
+        "bangla": "মূল কথা গিয়ে দাঁড়ায়",
+        "band6": "the main reason is",
+        "collocation": "ultimately it boils down to",
+        "example": "At the end of the day, career happiness really boils down to purpose and respect.",
+        "exampleBn": "দিনশেষে, পেশাগত সুখের মূল কথা গিয়ে দাঁড়ায় কাজের উদ্দেশ্য ও সম্মানের ওপর।",
+        "upgradePrompt": "At the end of the day, **the main reason is** purpose and respect for career happiness."
+      },
+      {
+        "word": "a compelling argument",
+        "phonetic": "/ə kəmˈpel.ɪŋ ˈɑː.ɡjə.mənt/",
+        "pos": "phrase",
+        "bangla": "জোরালো ও বিশ্বাসযোগ্য যুক্তি",
+        "band6": "a very strong reason",
+        "collocation": "make a compelling argument",
+        "example": "There is a compelling argument for making public buses free during rush hours.",
+        "exampleBn": "ব্যস্ত সময়ে সরকারি বাস ফ্রি করে দেওয়ার পক্ষে একটি জোরালো যুক্তি রয়েছে।",
+        "upgradePrompt": "There is **a very strong reason** for making public buses free during rush hours."
+      },
+      {
+        "word": "on the fence",
+        "phonetic": "/ɒn ðə fens/",
+        "pos": "phrase",
+        "bangla": "কোনো পক্ষ না নিয়ে দ্বিধায় থাকা",
+        "band6": "not sure which side",
+        "collocation": "sit on the fence about",
+        "example": "Honestly, I am still on the fence about whether fully remote schooling helps younger kids.",
+        "exampleBn": "সত্যি বলতে, সম্পূর্ণ অনলাইন স্কুল ছোট বাচ্চাদের জন্য ভালো কি না তা নিয়ে আমি এখনো দ্বিধায় আছি।",
+        "upgradePrompt": "Honestly, I am still **not sure which side** to pick on whether fully remote schooling helps younger kids."
+      },
+      {
+        "word": "play a pivotal role",
+        "phonetic": "/pleɪ ə ˈpɪv.ə.təl rəʊl/",
+        "pos": "phrase",
+        "bangla": "অত্যন্ত গুরুত্বপূর্ণ ভূমিকা পালন করা",
+        "band6": "be very important in",
+        "collocation": "play a pivotal role in shaping",
+        "example": "Parents play a pivotal role in shaping how children handle failure.",
+        "exampleBn": "শিশুরা ব্যর্থতা কীভাবে সামলাবে তা গড়ে তুলতে বাবা-মা অত্যন্ত গুরুত্বপূর্ণ ভূমিকা পালন করেন।",
+        "upgradePrompt": "Parents **be very important in** shaping how children handle failure."
+      },
+      {
+        "word": "weigh the pros and cons",
+        "phonetic": "/weɪ ðə prəʊz ənd kɒnz/",
+        "pos": "phrase",
+        "bangla": "সুবিধা ও অসুবিধা যাচাই করা",
+        "band6": "check good and bad points",
+        "collocation": "carefully weigh the pros and cons",
+        "example": "Before relocating abroad, families need to weigh the pros and cons carefully.",
+        "exampleBn": "বিদেশে স্থায়ী হওয়ার আগে পরিবারগুলোর সুবিধা ও অসুবিধা ভালোভাবে যাচাই করা দরকার।",
+        "upgradePrompt": "Before relocating abroad, families need to **check good and bad points** carefully."
+      },
+      {
+        "word": "unequivocally",
+        "phonetic": "/ˌʌn.ɪˈkwɪv.ə.kəl.i/",
+        "pos": "adv",
+        "bangla": "দ্ব্যর্থহীনভাবে বা স্পষ্টভাবে",
+        "band6": "completely without doubt",
+        "collocation": "unequivocally support",
+        "example": "I unequivocally agree that clean drinking water should be treated as a basic right.",
+        "exampleBn": "আমি দ্ব্যর্থহীনভাবে একমত যে বিশুদ্ধ পানীয় জলকে মৌলিক অধিকার হিসেবে দেখা উচিত।",
+        "upgradePrompt": "I **completely without doubt** agree that clean drinking water should be treated as a basic right."
+      },
+      {
+        "word": "take it with a pinch of salt",
+        "phonetic": "/teɪk ɪt wɪð ə pɪntʃ əv sɒlt/",
+        "pos": "phrase",
+        "bangla": "পুরোপুরি বিশ্বাস না করে যাচাই করে নেওয়া",
+        "band6": "not believe it completely",
+        "collocation": "take online reviews with a pinch of salt",
+        "example": "Whenever I read dramatic headlines online, I tend to take them with a pinch of salt.",
+        "exampleBn": "অনলাইনে চমকপ্রদ শিরোনাম দেখলে আমি সেগুলো পুরোপুরি বিশ্বাস না করে যাচাই করে নিই।",
+        "upgradePrompt": "Whenever I read dramatic headlines online, I tend to **not believe it completely**."
+      },
+      {
+        "word": "to a large extent",
+        "phonetic": "/tuː ə lɑːdʒ ɪkˈstent/",
+        "pos": "phrase",
+        "bangla": "অনেকাংশে বা বড় পরিমাণে",
+        "band6": "mostly or largely",
+        "collocation": "agree to a large extent",
+        "example": "To a large extent, a country's economic strength depends on the quality of its teachers.",
+        "exampleBn": "অনেকাংশেই একটি দেশের অর্থনৈতিক শক্তি তার শিক্ষকদের মানের ওপর নির্ভর করে।",
+        "upgradePrompt": "**Mostly or largely**, a country's economic strength depends on the quality of its teachers."
+      },
+      {
+        "word": "in the grand scheme of things",
+        "phonetic": "/ɪn ðə ɡrænd skiːm əv θɪŋz/",
+        "pos": "phrase",
+        "bangla": "বৃহত্তর প্রেক্ষাপটে বিচার করলে",
+        "band6": "looking at the big picture",
+        "collocation": "minor in the grand scheme of things",
+        "example": "In the grand scheme of things, minor exam setbacks rarely define your whole career.",
+        "exampleBn": "বৃহত্তর প্রেক্ষাপটে বিচার করলে, পরীক্ষার ছোটখাটো ব্যর্থতা খুব কমই পুরো ক্যারিয়ার নির্ধারণ করে।",
+        "upgradePrompt": "**Looking at the big picture**, minor exam setbacks rarely define your whole career."
+      }
+    ]
+  },
+  {
+    "packId": "speaking-23",
+    "module": "speaking",
+    "packNumber": 23,
+    "title": "Part 3: Comparing Past & Now",
+    "banglaSubtitle": "অতীত ও বর্তমান তুলনা",
+    "words": [
+      {
+        "word": "a far cry from",
+        "phonetic": "/ə fɑː kraɪ frɒm/",
+        "pos": "phrase",
+        "bangla": "সম্পূর্ণ ভিন্ন বা অনেক দূরের বিষয়",
+        "band6": "very different from",
+        "collocation": "a far cry from the past",
+        "example": "Today's smartphone classrooms are a far cry from the chalkboards my parents grew up with.",
+        "exampleBn": "আজকের স্মার্টফোননির্ভর শ্রেণিকক্ষ আমার বাবা-মায়ের সময়ের চকবোর্ডের চেয়ে সম্পূর্ণ ভিন্ন।",
+        "upgradePrompt": "Today's smartphone classrooms are **very different from** the chalkboards my parents grew up with."
+      },
+      {
+        "word": "back in the day",
+        "phonetic": "/bæk ɪn ðə deɪ/",
+        "pos": "phrase",
+        "bangla": "আগের দিনে বা অতীতে",
+        "band6": "many years ago",
+        "collocation": "back in the day people used to",
+        "example": "Back in the day, families would gather around a single television every Friday night.",
+        "exampleBn": "আগের দিনে পরিবারগুলো প্রতি শুক্রবার রাতে একটি মাত্র টেলিভিশনের সামনে জড়ো হতো।",
+        "upgradePrompt": "**Many years ago**, families would gather around a single television every Friday night."
+      },
+      {
+        "word": "shift dramatically",
+        "phonetic": "/ʃɪft drəˈmæt.ɪ.kəl.i/",
+        "pos": "phrase",
+        "bangla": "নাটকীয়ভাবে বদলে যাওয়া",
+        "band6": "change very much",
+        "collocation": "consumer habits shifted dramatically",
+        "example": "Shopping habits have shifted dramatically since mobile payments became widespread.",
+        "exampleBn": "মোবাইল পেমেন্ট ব্যাপকভাবে চালু হওয়ার পর কেনাকাটার অভ্যাস নাটকীয়ভাবে বদলে গেছে।",
+        "upgradePrompt": "Shopping habits started to **change very much** since mobile payments became widespread."
+      },
+      {
+        "word": "bygone era",
+        "phonetic": "/ˌbaɪ.ɡɒn ˈɪə.rə/",
+        "pos": "noun",
+        "bangla": "অতীত বা হারিয়ে যাওয়া যুগ",
+        "band6": "old finished time period",
+        "collocation": "relics of a bygone era",
+        "example": "Handwritten letters feel like something from a bygone era, which makes receiving one special.",
+        "exampleBn": "হাতে লেখা চিঠি এখন হারিয়ে যাওয়া যুগের জিনিস মনে হয়, তাই একটি চিঠি পাওয়াটা বেশ বিশেষ।",
+        "upgradePrompt": "Handwritten letters feel like something from an **old finished time period**, which makes receiving one special."
+      },
+      {
+        "word": "night and day",
+        "phonetic": "/naɪt ənd deɪ/",
+        "pos": "phrase",
+        "bangla": "আকাশ-পাতাল পার্থক্য",
+        "band6": "completely opposite",
+        "collocation": "the difference is night and day",
+        "example": "The difference between dial-up internet and modern fibre broadband is night and day.",
+        "exampleBn": "পুরোনো ডায়াল-আপ ইন্টারনেট আর আধুনিক ফাইবার ব্রডব্যান্ডের পার্থক্য আকাশ-পাতাল।",
+        "upgradePrompt": "The difference between dial-up internet and modern fibre broadband is **completely opposite**."
+      },
+      {
+        "word": "stand the test of time",
+        "phonetic": "/stænd ðə test əv taɪm/",
+        "pos": "phrase",
+        "bangla": "সময়ের পরীক্ষায় টিকে থাকা",
+        "band6": "stay good for long",
+        "collocation": "classics that stand the test of time",
+        "example": "Printed books have stood the test of time despite the rise of e-readers.",
+        "exampleBn": "ই-রিডারের উত্থান সত্ত্বেও ছাপা বই সময়ের পরীক্ষায় টিকে আছে।",
+        "upgradePrompt": "Printed books have managed to **stay good for long** despite the rise of e-readers."
+      },
+      {
+        "word": "phase out",
+        "phonetic": "/feɪz aʊt/",
+        "pos": "verb",
+        "bangla": "ধীরে ধীরে বন্ধ বা বাতিল করা",
+        "band6": "slowly stop using",
+        "collocation": "gradually phase out cash",
+        "example": "Many businesses are phasing out paper receipts in favour of digital ones.",
+        "exampleBn": "অনেক ব্যবসা প্রতিষ্ঠান ডিজিটাল রসিদের পক্ষে কাগজের রসিদ ধীরে ধীরে বন্ধ করে দিচ্ছে।",
+        "upgradePrompt": "Many businesses plan to **slowly stop using** paper receipts in favour of digital ones."
+      },
+      {
+        "word": "modern-day",
+        "phonetic": "/ˌmɒd.ənˈdeɪ/",
+        "pos": "adj",
+        "bangla": "আধুনিক যুগের",
+        "band6": "existing right now",
+        "collocation": "modern-day conveniences",
+        "example": "Modern-day travellers rely on GPS apps rather than folding paper maps.",
+        "exampleBn": "আধুনিক যুগের ভ্রমণকারীরা কাগজের মানচিত্রের বদলে জিপিএস অ্যাপের ওপর নির্ভর করেন।",
+        "upgradePrompt": "Travellers **existing right now** rely on GPS apps rather than folding paper maps."
+      },
+      {
+        "word": "pave the way",
+        "phonetic": "/peɪv ðə weɪ/",
+        "pos": "phrase",
+        "bangla": "পথ সুগম করা",
+        "band6": "make future things possible",
+        "collocation": "pave the way for innovation",
+        "example": "Affordable smartphones paved the way for millions of people to start online businesses.",
+        "exampleBn": "সুলভ স্মার্টফোন লাখ লাখ মানুষের জন্য অনলাইন ব্যবসা শুরু করার পথ সুগম করেছে।",
+        "upgradePrompt": "Affordable smartphones helped **make future things possible** for millions of people to start online businesses."
+      },
+      {
+        "word": "evolve",
+        "phonetic": "/ɪˈvɒlv/",
+        "pos": "verb",
+        "bangla": "বিবর্তিত হওয়া বা ক্রমশ উন্নত হওয়া",
+        "band6": "slowly change and grow",
+        "collocation": "evolve over the decades",
+        "example": "The way we listen to music has evolved enormously from cassette tapes to streaming.",
+        "exampleBn": "ক্যাসেট টেপ থেকে স্ট্রিমিং—আমাদের গান শোনার ধরন ব্যাপকভাবে বিবর্তিত হয়েছে।",
+        "upgradePrompt": "The way we listen to music continues to **slowly change and grow** from cassette tapes to streaming."
+      }
+    ]
+  },
+  {
+    "packId": "speaking-24",
+    "module": "speaking",
+    "packNumber": 24,
+    "title": "Part 3: Future Predictions",
+    "banglaSubtitle": "ভবিষ্যৎ অনুমান",
+    "words": [
+      {
+        "word": "on the horizon",
+        "phonetic": "/ɒn ðə həˈraɪ.zən/",
+        "pos": "phrase",
+        "bangla": "আসন্ন বা অদূর ভবিষ্যতে ঘটতে চলেছে এমন",
+        "band6": "likely to happen soon",
+        "collocation": "major changes on the horizon",
+        "example": "Major breakthroughs in clean battery storage are already on the horizon.",
+        "exampleBn": "পরিচ্ছন্ন ব্যাটারি সংরক্ষণে বড় ধরনের সাফল্য ইতিমধ্যেই অদূর ভবিষ্যতে অপেক্ষা করছে।",
+        "upgradePrompt": "Major breakthroughs in clean battery storage are **likely to happen soon**."
+      },
+      {
+        "word": "inevitable",
+        "phonetic": "/ɪˈnev.ɪ.tə.bəl/",
+        "pos": "adj",
+        "bangla": "অনিবার্য",
+        "band6": "impossible to stop",
+        "collocation": "an inevitable shift",
+        "example": "It seems almost inevitable that electric buses will replace diesel ones within a decade.",
+        "exampleBn": "এটা প্রায় অনিবার্য মনে হচ্ছে যে এক দশকের মধ্যে ইলেকট্রিক বাস ডিজেল বাসের জায়গা নেবে।",
+        "upgradePrompt": "It seems **impossible to stop** that electric buses will replace diesel ones within a decade."
+      },
+      {
+        "word": "game-changer",
+        "phonetic": "/ˈɡeɪmˌtʃeɪn.dʒər/",
+        "pos": "noun",
+        "bangla": "দৃশ্যপট পুরোপুরি বদলে দেওয়া বিষয়",
+        "band6": "something changing everything",
+        "collocation": "prove to be a game-changer",
+        "example": "Real-time AI translation earbuds could be a total game-changer for international travel.",
+        "exampleBn": "রিয়েল-টাইম এআই অনুবাদ ইয়ারবাড আন্তর্জাতিক ভ্রমণের দৃশ্যপট পুরোপুরি বদলে দিতে পারে।",
+        "upgradePrompt": "Real-time AI translation earbuds could be **something changing everything** for international travel."
+      },
+      {
+        "word": "foresee",
+        "phonetic": "/fɔːˈsiː/",
+        "pos": "verb",
+        "bangla": "আগে থেকেই অনুমান করা বা দেখতে পাওয়া",
+        "band6": "predict in advance",
+        "collocation": "easily foresee a future",
+        "example": "I can easily foresee a future where most routine banking happens entirely by voice.",
+        "exampleBn": "আমি সহজেই এমন এক ভবিষ্যৎ অনুমান করতে পারি যেখানে বেশিরভাগ ব্যাংকিং শুধু ভয়েসের মাধ্যমেই হবে।",
+        "upgradePrompt": "I can easily **predict in advance** a future where most routine banking happens entirely by voice."
+      },
+      {
+        "word": "become obsolete",
+        "phonetic": "/bɪˈkʌm ˌɒb.səlˈiːt/",
+        "pos": "phrase",
+        "bangla": "অচল বা সেকেলে হয়ে পড়া",
+        "band6": "stop being useful",
+        "collocation": "rapidly become obsolete",
+        "example": "Physical bank cheques may soon become obsolete as instant transfers take over.",
+        "exampleBn": "তাৎক্ষণিক লেনদেন জনপ্রিয় হওয়ায় কাগজের ব্যাংক চেক শীঘ্রই অচল হয়ে পড়তে পারে।",
+        "upgradePrompt": "Physical bank cheques may soon **stop being useful** as instant transfers take over."
+      },
+      {
+        "word": "in the long run",
+        "phonetic": "/ɪn ðə lɒŋ rʌn/",
+        "pos": "phrase",
+        "bangla": "দীর্ঘমেয়াদে বা সুদূরপ্রসারী ফলাফলে",
+        "band6": "after a long time",
+        "collocation": "pay off in the long run",
+        "example": "Investing in high-speed rail looks costly now, but it saves money in the long run.",
+        "exampleBn": "দ্রুতগতির রেলে বিনিয়োগ এখন ব্যয়বহুল মনে হলেও দীর্ঘমেয়াদে এটি অর্থ সাশ্রয় করে।",
+        "upgradePrompt": "Investing in high-speed rail looks costly now, but it saves money **after a long time**."
+      },
+      {
+        "word": "skyrocket",
+        "phonetic": "/ˈskaɪˌrɒk.ɪt/",
+        "pos": "verb",
+        "bangla": "আকাশছোঁয়া হারে দ্রুত বৃদ্ধি পাওয়া",
+        "band6": "go up very fast",
+        "collocation": "demand is likely to skyrocket",
+        "example": "Demand for elderly care services is expected to skyrocket over the next twenty years.",
+        "exampleBn": "আগামী বিশ বছরে বয়স্কদের সেবার চাহিদা আকাশছোঁয়া হারে বাড়বে বলে ধারণা করা হচ্ছে।",
+        "upgradePrompt": "Demand for elderly care services is expected to **go up very fast** over the next twenty years."
+      },
+      {
+        "word": "mainstream",
+        "phonetic": "/ˈmeɪn.striːm/",
+        "pos": "adj",
+        "bangla": "মূলধারার বা সর্বজনীনভাবে প্রচলিত",
+        "band6": "normal for most people",
+        "collocation": "become completely mainstream",
+        "example": "Hybrid work arrangements have quickly become mainstream across the tech sector.",
+        "exampleBn": "প্রযুক্তি খাতে হাইব্রিড কাজের ব্যবস্থা দ্রুতই মূলধারায় পরিণত হয়েছে।",
+        "upgradePrompt": "Hybrid work arrangements have quickly become **normal for most people** across the tech sector."
+      },
+      {
+        "word": "bound to",
+        "phonetic": "/baʊnd tuː/",
+        "pos": "phrase",
+        "bangla": "নিশ্চিতভাবে ঘটতে বাধ্য",
+        "band6": "definitely going to",
+        "collocation": "bound to transform",
+        "example": "Automation is bound to reshape how entry-level office jobs are structured.",
+        "exampleBn": "অটোমেশন নিশ্চিতভাবেই প্রাথমিক স্তরের অফিস চাকরির কাঠামো বদলে দেবে।",
+        "upgradePrompt": "Automation is **definitely going to** reshape how entry-level office jobs are structured."
+      },
+      {
+        "word": "unprecedented",
+        "phonetic": "/ʌnˈpres.ɪ.den.tɪd/",
+        "pos": "adj",
+        "bangla": "নজিরবিহীন বা আগে কখনো ঘটেনি এমন",
+        "band6": "never seen before",
+        "collocation": "at an unprecedented pace",
+        "example": "Artificial intelligence is developing at an unprecedented pace compared to earlier inventions.",
+        "exampleBn": "আগের উদ্ভাবনগুলোর তুলনায় কৃত্রিম বুদ্ধিমত্তা নজিরবিহীন গতিতে বিকশিত হচ্ছে।",
+        "upgradePrompt": "Artificial intelligence is developing at a pace **never seen before** compared to earlier inventions."
+      }
+    ]
+  },
+  {
+    "packId": "speaking-25",
+    "module": "speaking",
+    "packNumber": 25,
+    "title": "Natural Band 8.5 Idioms",
+    "banglaSubtitle": "ন্যাচারাল ইডিয়ম ও ফ্রেজ",
+    "words": [
+      {
+        "word": "a blessing in disguise",
+        "phonetic": "/ə ˈbles.ɪŋ ɪn dɪsˈɡaɪz/",
+        "pos": "phrase",
+        "bangla": "আপাতদৃষ্টিতে খারাপ হলেও শেষে মঙ্গলজনক",
+        "band6": "bad thing turning good",
+        "collocation": "turn out to be a blessing in disguise",
+        "example": "Missing out on that first job was a blessing in disguise because I found a far better role.",
+        "exampleBn": "প্রথম চাকরিটা না পাওয়াটা শেষ পর্যন্ত আশীর্বাদ হয়ে দাঁড়িয়েছিল কারণ আমি আরও ভালো কাজ পেয়েছি।",
+        "upgradePrompt": "Missing out on that first job was a **bad thing turning good** because I found a far better role."
+      },
+      {
+        "word": "once in a blue moon",
+        "phonetic": "/wʌns ɪn ə bluː muːn/",
+        "pos": "phrase",
+        "bangla": "কদাচিৎ বা কালেভদ্রে",
+        "band6": "very rarely indeed",
+        "collocation": "only happens once in a blue moon",
+        "example": "I eat fast food only once in a blue moon, usually when travelling late at night.",
+        "exampleBn": "আমি কালেভদ্রে ফাস্ট ফুড খাই, সাধারণত গভীর রাতে ভ্রমণের সময়।",
+        "upgradePrompt": "I eat fast food **very rarely indeed**, usually when travelling late at night."
+      },
+      {
+        "word": "the best of both worlds",
+        "phonetic": "/ðə best əv bəʊθ wɜːldz/",
+        "pos": "phrase",
+        "bangla": "দুই দিক থেকেই সুবিধা পাওয়া",
+        "band6": "advantages of two sides",
+        "collocation": "enjoy the best of both worlds",
+        "example": "Living in a green suburb near the metro gives us the best of both worlds.",
+        "exampleBn": "মেট্রোর কাছে সবুজ উপশহরে থাকায় আমরা দুই দিকেরই সুবিধা উপভোগ করি।",
+        "upgradePrompt": "Living in a green suburb near the metro gives us the **advantages of two sides**."
+      },
+      {
+        "word": "hit the nail on the head",
+        "phonetic": "/hɪt ðə neɪl ɒn ðə hed/",
+        "pos": "phrase",
+        "bangla": "একদম সঠিক কথা বা মূল বিন্দু ধরা",
+        "band6": "say the exact truth",
+        "collocation": "really hit the nail on the head",
+        "example": "That article about student stress really hit the nail on the head.",
+        "exampleBn": "শিক্ষার্থীদের মানসিক চাপ নিয়ে ওই প্রবন্ধটি একদম আসল কথাটি ধরেছে।",
+        "upgradePrompt": "That article about student stress managed to **say the exact truth**."
+      },
+      {
+        "word": "out of the blue",
+        "phonetic": "/aʊt əv ðə bluː/",
+        "pos": "phrase",
+        "bangla": "হঠাৎ করে বিনা পূর্বাভাসে",
+        "band6": "completely without warning",
+        "collocation": "call out of the blue",
+        "example": "Last week, an old school friend messaged me completely out of the blue.",
+        "exampleBn": "গত সপ্তাহে স্কুলের এক পুরোনো বন্ধু হঠাৎ করেই আমাকে মেসেজ দিল।",
+        "upgradePrompt": "Last week, an old school friend messaged me **completely without warning**."
+      },
+      {
+        "word": "piece of cake",
+        "phonetic": "/piːs əv keɪk/",
+        "pos": "phrase",
+        "bangla": "অত্যন্ত সহজ কাজ",
+        "band6": "something very easy",
+        "collocation": "a total piece of cake",
+        "example": "Once you learn the basic chords, playing that folk tune is a piece of cake.",
+        "exampleBn": "মূল কর্ডগুলো শিখে নিলে ওই লোকগানটি বাজানো একদম জলভাত।",
+        "upgradePrompt": "Once you learn the basic chords, playing that folk tune is **something very easy**."
+      },
+      {
+        "word": "cost an arm and a leg",
+        "phonetic": "/kɒst ən ɑːm ənd ə leɡ/",
+        "pos": "phrase",
+        "bangla": "অত্যন্ত ব্যয়বহুল হওয়া",
+        "band6": "be extremely expensive",
+        "collocation": "tickets cost an arm and a leg",
+        "example": "Renting a studio apartment in the city centre can cost an arm and a leg.",
+        "exampleBn": "শহরের কেন্দ্রস্থলে একটি স্টুডিও অ্যাপার্টমেন্ট ভাড়া নেওয়াটা অত্যন্ত ব্যয়বহুল হতে পারে।",
+        "upgradePrompt": "Renting a studio apartment in the city centre can **be extremely expensive**."
+      },
+      {
+        "word": "go the extra mile",
+        "phonetic": "/ɡəʊ ði ˈek.strə maɪl/",
+        "pos": "phrase",
+        "bangla": "প্রত্যাশার চেয়েও বেশি চেষ্টা করা",
+        "band6": "try much harder than asked",
+        "collocation": "willing to go the extra mile",
+        "example": "What makes a great teacher is the willingness to go the extra mile for struggling students.",
+        "exampleBn": "পিছিয়ে পড়া শিক্ষার্থীদের জন্য বাড়তি চেষ্টা করার মানসিকতাই একজন শিক্ষককে অসাধারণ করে তোলে।",
+        "upgradePrompt": "What makes a great teacher is the willingness to **try much harder than asked** for struggling students."
+      },
+      {
+        "word": "in the same boat",
+        "phonetic": "/ɪn ðə seɪm bəʊt/",
+        "pos": "phrase",
+        "bangla": "একই পরিস্থিতির বা সমস্যার মুখোমুখি",
+        "band6": "facing the same problem",
+        "collocation": "all in the same boat",
+        "example": "Preparing for IELTS felt less lonely once I realised my classmates were in the same boat.",
+        "exampleBn": "সহপাঠীরাও একই পরিস্থিতিতে আছে বুঝতে পারার পর আইইএলটিএস প্রস্তুতি আর একাকী মনে হয়নি।",
+        "upgradePrompt": "Preparing for IELTS felt less lonely once I realised my classmates were **facing the same problem**."
+      },
+      {
+        "word": "step out of my comfort zone",
+        "phonetic": "/step aʊt əv maɪ ˈkʌm.fət zəʊn/",
+        "pos": "phrase",
+        "bangla": "নিজের চেনা গণ্ডির বাইরে পা রাখা",
+        "band6": "try scary new things",
+        "collocation": "push myself to step out of my comfort zone",
+        "example": "Moving to a new city forced me to step out of my comfort zone and grow faster.",
+        "exampleBn": "নতুন শহরে চলে আসা আমাকে চেনা গণ্ডির বাইরে বের হতে এবং দ্রুত পরিণত হতে বাধ্য করেছে।",
+        "upgradePrompt": "Moving to a new city forced me to **try scary new things** and grow faster."
+      }
+    ]
+  }
+]

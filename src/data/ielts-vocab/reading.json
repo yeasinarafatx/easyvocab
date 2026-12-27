@@ -1,0 +1,2977 @@
+[
+  {
+    "packId": "reading-1",
+    "module": "reading",
+    "packNumber": 1,
+    "title": "Cause & Effect Verbs",
+    "banglaSubtitle": "কারণ ও ফলাফল",
+    "words": [
+      {
+        "word": "exacerbate",
+        "phonetic": "/ɪɡˈzæs.ə.beɪt/",
+        "pos": "verb",
+        "bangla": "আরও খারাপ বা তীব্র করা",
+        "band6": "make worse",
+        "collocation": "exacerbate the crisis",
+        "example": "Prolonged droughts can exacerbate food shortages across arid regions.",
+        "exampleBn": "দীর্ঘস্থায়ী খরা শুষ্ক অঞ্চলগুলোতে খাদ্য সংকট আরও তীব্র করতে পারে।",
+        "upgradePrompt": "Rising fuel prices will **make worse** the current economic crisis."
+      },
+      {
+        "word": "mitigate",
+        "phonetic": "/ˈmɪt.ɪ.ɡeɪt/",
+        "pos": "verb",
+        "bangla": "ক্ষতি বা তীব্রতা কমানো",
+        "band6": "make less severe",
+        "collocation": "mitigate the impact",
+        "example": "Coastal wetlands help mitigate the destructive impact of tropical storms.",
+        "exampleBn": "উপকূলীয় জলাভূমি গ্রীষ্মমণ্ডলীয় ঝড়ের ধ্বংসাত্মক প্রভাব কমাতে সাহায্য করে।",
+        "upgradePrompt": "Planting urban trees can **make less severe** the effects of summer heatwaves."
+      },
+      {
+        "word": "precipitate",
+        "phonetic": "/prɪˈsɪp.ɪ.teɪt/",
+        "pos": "verb",
+        "bangla": "হঠাৎ ঘটানো বা ত্বরান্বিত করা",
+        "band6": "suddenly cause",
+        "collocation": "precipitate a collapse",
+        "example": "The sudden bank failure helped precipitate a nationwide financial downturn.",
+        "exampleBn": "হঠাৎ ব্যাংকের ব্যর্থতা দেশব্যাপী আর্থিক মন্দা ডেকে আনতে ভূমিকা রেখেছিল।",
+        "upgradePrompt": "A sharp drop in exports could **suddenly cause** a recession."
+      },
+      {
+        "word": "catalyse",
+        "phonetic": "/ˈkæt.əl.aɪz/",
+        "pos": "verb",
+        "bangla": "পরিবর্তন ত্বরান্বিত করা",
+        "band6": "speed up change",
+        "collocation": "catalyse rapid growth",
+        "example": "Affordable high-speed internet helped catalyse innovation in rural enterprises.",
+        "exampleBn": "সাশ্রয়ী উচ্চগতির ইন্টারনেট গ্রামীণ উদ্যোগগুলোতে উদ্ভাবন ত্বরান্বিত করতে সাহায্য করেছে।",
+        "upgradePrompt": "Government grants can **speed up change** in clean energy research."
+      },
+      {
+        "word": "engender",
+        "phonetic": "/ɪnˈdʒen.dər/",
+        "pos": "verb",
+        "bangla": "সৃষ্টি করা বা জন্ম দেওয়া",
+        "band6": "give rise to",
+        "collocation": "engender public trust",
+        "example": "Transparent reporting practices tend to engender confidence among investors.",
+        "exampleBn": "স্বচ্ছ প্রতিবেদন পদ্ধতি বিনিয়োগকারীদের মধ্যে আস্থা সৃষ্টি করে।",
+        "upgradePrompt": "Fair workplace policies **give rise to** loyalty among employees."
+      },
+      {
+        "word": "impede",
+        "phonetic": "/ɪmˈpiːd/",
+        "pos": "verb",
+        "bangla": "বাধাগ্রস্ত বা ব্যাহত করা",
+        "band6": "slow down",
+        "collocation": "impede economic progress",
+        "example": "Outdated regulations can impede the adoption of renewable technologies.",
+        "exampleBn": "পুরোনো বিধিমালা নবায়নযোগ্য প্রযুক্তির গ্রহণকে বাধাগ্রস্ত করতে পারে।",
+        "upgradePrompt": "Heavy traffic continues to **slow down** delivery services in the city."
+      },
+      {
+        "word": "alleviate",
+        "phonetic": "/əˈliː.vi.eɪt/",
+        "pos": "verb",
+        "bangla": "উপশম করা বা লাঘব করা",
+        "band6": "ease or reduce",
+        "collocation": "alleviate chronic poverty",
+        "example": "Targeted microfinance programmes aim to alleviate poverty in remote villages.",
+        "exampleBn": "লক্ষ্যভিত্তিক ক্ষুদ্রঋণ কর্মসূচি দূরবর্তী গ্রামগুলোতে দারিদ্র্য লাঘব করার লক্ষ্য রাখে।",
+        "upgradePrompt": "New bus lanes were built to **ease or reduce** morning congestion."
+      },
+      {
+        "word": "curtail",
+        "phonetic": "/kɜːˈteɪl/",
+        "pos": "verb",
+        "bangla": "সীমিত করা বা কমিয়ে আনা",
+        "band6": "cut back",
+        "collocation": "curtail carbon emissions",
+        "example": "Strict industrial limits were introduced to curtail hazardous waste disposal.",
+        "exampleBn": "ক্ষতিকর বর্জ্য নিষ্কাশন সীমিত করতে কঠোর শিল্প সীমা চালু করা হয়েছিল।",
+        "upgradePrompt": "The council decided to **cut back** unnecessary public spending."
+      },
+      {
+        "word": "induce",
+        "phonetic": "/ɪnˈdjuːs/",
+        "pos": "verb",
+        "bangla": "প্ররোচিত করা বা ঘটানো",
+        "band6": "bring about",
+        "collocation": "induce behavioural change",
+        "example": "Prolonged exposure to artificial light at night can induce sleep disorders.",
+        "exampleBn": "রাতে দীর্ঘক্ষণ কৃত্রিম আলোর সংস্পর্শে থাকলে ঘুমের ব্যাধি দেখা দিতে পারে।",
+        "upgradePrompt": "High stress levels often **bring about** severe headaches."
+      },
+      {
+        "word": "culminate",
+        "phonetic": "/ˈkʌl.mɪ.neɪt/",
+        "pos": "verb",
+        "bangla": "চূড়ান্ত পরিণতিতে পৌঁছানো",
+        "band6": "end up in",
+        "collocation": "culminate in success",
+        "example": "Years of diplomatic negotiations finally culminated in a historic climate treaty.",
+        "exampleBn": "বছরের পর বছর কূটনৈতিক আলোচনার পর অবশেষে একটি ঐতিহাসিক জলবায়ু চুক্তি সম্পন্ন হয়।",
+        "upgradePrompt": "Months of careful research will **end up in** a published report."
+      }
+    ]
+  },
+  {
+    "packId": "reading-2",
+    "module": "reading",
+    "packNumber": 2,
+    "title": "Change & Transformation",
+    "banglaSubtitle": "পরিবর্তন ও রূপান্তর",
+    "words": [
+      {
+        "word": "fluctuate",
+        "phonetic": "/ˈflʌk.tʃu.eɪt/",
+        "pos": "verb",
+        "bangla": "ওঠানামা করা",
+        "band6": "go up and down",
+        "collocation": "fluctuate wildly",
+        "example": "Global grain prices tend to fluctuate sharply during unpredictable weather seasons.",
+        "exampleBn": "অনিশ্চিত আবহাওয়ার মৌসুমে বৈশ্বিক শস্যের দাম তীব্রভাবে ওঠানামা করে।",
+        "upgradePrompt": "Electricity demand tends to **go up and down** throughout the day."
+      },
+      {
+        "word": "proliferate",
+        "phonetic": "/prəˈlɪf.ər.eɪt/",
+        "pos": "verb",
+        "bangla": "দ্রুত সংখ্যায় বৃদ্ধি পাওয়া",
+        "band6": "multiply rapidly",
+        "collocation": "proliferate across markets",
+        "example": "Online learning platforms began to proliferate rapidly after broadband expanded.",
+        "exampleBn": "ব্রডব্যান্ড বিস্তৃত হওয়ার পর অনলাইন শিক্ষার প্ল্যাটফর্মগুলো দ্রুত বাড়তে শুরু করে।",
+        "upgradePrompt": "Small coffee shops started to **multiply rapidly** in the downtown area."
+      },
+      {
+        "word": "deteriorate",
+        "phonetic": "/dɪˈtɪə.ri.ə.reɪt/",
+        "pos": "verb",
+        "bangla": "অবনতি হওয়া",
+        "band6": "get much worse",
+        "collocation": "deteriorate rapidly",
+        "example": "Without routine maintenance, historic stone bridges quickly deteriorate.",
+        "exampleBn": "নিয়মিত রক্ষণাবেক্ষণ ছাড়া ঐতিহাসিক পাথরের সেতুগুলো দ্রুত নষ্ট হয়ে যায়।",
+        "upgradePrompt": "Air quality began to **get much worse** after the factories opened."
+      },
+      {
+        "word": "metamorphose",
+        "phonetic": "/ˌmet.əˈmɔː.fəʊz/",
+        "pos": "verb",
+        "bangla": "সম্পূর্ণ রূপান্তরিত হওয়া",
+        "band6": "completely transform",
+        "collocation": "metamorphose into",
+        "example": "Within two decades, the quiet fishing village metamorphosed into a bustling port.",
+        "exampleBn": "দুই দশকের মধ্যে শান্ত জেলে গ্রামটি একটি ব্যস্ত বন্দরে রূপান্তরিত হয়ে যায়।",
+        "upgradePrompt": "The old warehouse managed to **completely transform** into an art gallery."
+      },
+      {
+        "word": "stagnate",
+        "phonetic": "/stæɡˈneɪt/",
+        "pos": "verb",
+        "bangla": "স্থবির হয়ে পড়া",
+        "band6": "stop growing",
+        "collocation": "stagnate for years",
+        "example": "Wage levels often stagnate when industrial productivity fails to improve.",
+        "exampleBn": "শিল্প উৎপাদনশীলতা না বাড়লে মজুরির হার প্রায়ই স্থবির হয়ে পড়ে।",
+        "upgradePrompt": "Local tourism began to **stop growing** due to poor transport links."
+      },
+      {
+        "word": "diminish",
+        "phonetic": "/dɪˈmɪn.ɪʃ/",
+        "pos": "verb",
+        "bangla": "হ্রাস পাওয়া বা কমে যাওয়া",
+        "band6": "become smaller",
+        "collocation": "diminish over time",
+        "example": "Public enthusiasm for the project began to diminish after repeated delays.",
+        "exampleBn": "বারবার বিলম্বের পর প্রকল্পটির প্রতি জনগণের উৎসাহ কমতে শুরু করে।",
+        "upgradePrompt": "The effectiveness of the medicine may **become smaller** over time."
+      },
+      {
+        "word": "accelerate",
+        "phonetic": "/əkˈsel.ə.reɪt/",
+        "pos": "verb",
+        "bangla": "গতি বাড়ানো বা ত্বরান্বিত করা",
+        "band6": "speed up",
+        "collocation": "accelerate the pace",
+        "example": "Warmer ocean currents accelerate the melting of polar ice shelves.",
+        "exampleBn": "উষ্ণ সমুদ্রস্রোত মেরু অঞ্চলের বরফ গলার গতি বাড়িয়ে দেয়।",
+        "upgradePrompt": "New automated machines will **speed up** the manufacturing process."
+      },
+      {
+        "word": "consolidate",
+        "phonetic": "/kənˈsɒl.ɪ.deɪt/",
+        "pos": "verb",
+        "bangla": "সুসংহত বা একত্রিত করা",
+        "band6": "combine and strengthen",
+        "collocation": "consolidate market share",
+        "example": "The merger allowed both firms to consolidate their research divisions.",
+        "exampleBn": "একীভূতকরণ উভয় প্রতিষ্ঠানকে তাদের গবেষণা বিভাগগুলো সুসংহত করার সুযোগ দেয়।",
+        "upgradePrompt": "The university plans to **combine and strengthen** three smaller departments."
+      },
+      {
+        "word": "erode",
+        "phonetic": "/ɪˈrəʊd/",
+        "pos": "verb",
+        "bangla": "ক্ষয় করা বা ধীরে ধীরে নষ্ট করা",
+        "band6": "gradually wear away",
+        "collocation": "erode public confidence",
+        "example": "Persistent inflation can erode the purchasing power of low-income households.",
+        "exampleBn": "ক্রমাগত মুদ্রাস্ফীতি নিম্নআয়ের পরিবারগুলোর ক্রয়ক্ষমতা ধীরে ধীরে ক্ষয় করতে পারে।",
+        "upgradePrompt": "Repeated scandals can **gradually wear away** trust in public institutions."
+      },
+      {
+        "word": "revitalise",
+        "phonetic": "/ˌriːˈvaɪ.təl.aɪz/",
+        "pos": "verb",
+        "bangla": "পুনরুজ্জীবিত করা",
+        "band6": "bring new life to",
+        "collocation": "revitalise the neighbourhood",
+        "example": "Cultural festivals helped revitalise the declining historic district.",
+        "exampleBn": "সাংস্কৃতিক উৎসবগুলো ক্ষয়িষ্ণু ঐতিহাসিক এলাকাটিকে পুনরুজ্জীবিত করতে সাহায্য করেছে।",
+        "upgradePrompt": "The new park was designed to **bring new life to** the town centre."
+      }
+    ]
+  },
+  {
+    "packId": "reading-3",
+    "module": "reading",
+    "packNumber": 3,
+    "title": "Evidence & Research",
+    "banglaSubtitle": "প্রমাণ ও গবেষণা",
+    "words": [
+      {
+        "word": "substantiate",
+        "phonetic": "/səbˈstæn.ʃi.eɪt/",
+        "pos": "verb",
+        "bangla": "প্রমাণ দিয়ে সমর্থন করা",
+        "band6": "prove with evidence",
+        "collocation": "substantiate a claim",
+        "example": "Archaeologists found pottery fragments to substantiate their theory of early trade.",
+        "exampleBn": "প্রত্নতাত্ত্বিকরা প্রাথমিক বাণিজ্যের তত্ত্ব প্রমাণ করতে মৃৎপাত্রের টুকরো খুঁজে পান।",
+        "upgradePrompt": "The report lacks data to **prove with evidence** its bold claims."
+      },
+      {
+        "word": "corroborate",
+        "phonetic": "/kəˈrɒb.ə.reɪt/",
+        "pos": "verb",
+        "bangla": "অতিরিক্ত প্রমাণে নিশ্চিত করা",
+        "band6": "confirm a finding",
+        "collocation": "corroborate the evidence",
+        "example": "Independent satellite data corroborated the meteorologists' rainfall records.",
+        "exampleBn": "স্বাধীন স্যাটেলাইট তথ্য আবহাওয়াবিদদের বৃষ্টিপাতের রেকর্ড নিশ্চিত করেছে।",
+        "upgradePrompt": "Two separate studies **confirm a finding** about early childhood reading."
+      },
+      {
+        "word": "scrutinise",
+        "phonetic": "/ˈskruː.tɪ.naɪz/",
+        "pos": "verb",
+        "bangla": "খুঁটিয়ে বা সূক্ষ্মভাবে পরীক্ষা করা",
+        "band6": "examine very closely",
+        "collocation": "scrutinise the data",
+        "example": "Peer reviewers must scrutinise every statistical method before publication.",
+        "exampleBn": "প্রকাশনার আগে পিয়ার রিভিউয়ারদের প্রতিটি পরিসংখ্যানগত পদ্ধতি খুঁটিয়ে পরীক্ষা করতে হয়।",
+        "upgradePrompt": "Auditors will **examine very closely** the company's financial records."
+      },
+      {
+        "word": "empirical",
+        "phonetic": "/ɪmˈpɪr.ɪ.kəl/",
+        "pos": "adj",
+        "bangla": "পর্যবেক্ষণ ও পরীক্ষালব্ধ",
+        "band6": "based on real data",
+        "collocation": "empirical evidence",
+        "example": "The researchers relied on empirical observations rather than abstract assumptions.",
+        "exampleBn": "গবেষকরা বিমূর্ত ধারণার বদলে পরীক্ষালব্ধ পর্যবেক্ষণের ওপর নির্ভর করেছিলেন।",
+        "upgradePrompt": "Policy decisions should rely on **based on real data** research."
+      },
+      {
+        "word": "hypothesis",
+        "phonetic": "/haɪˈpɒθ.ə.sɪs/",
+        "pos": "noun",
+        "bangla": "অনুমান বা পরীক্ষামূলক তত্ত্ব",
+        "band6": "unproven idea",
+        "collocation": "test a hypothesis",
+        "example": "Biologists designed a controlled experiment to test their initial hypothesis.",
+        "exampleBn": "জীববিজ্ঞানীরা তাদের প্রাথমিক অনুমান পরীক্ষা করার জন্য একটি নিয়ন্ত্রিত পরীক্ষা তৈরি করেন।",
+        "upgradePrompt": "The team collected samples to test their **unproven idea** about soil health."
+      },
+      {
+        "word": "discrepancy",
+        "phonetic": "/dɪˈskrep.ən.si/",
+        "pos": "noun",
+        "bangla": "অসামঞ্জস্য বা গরমিল",
+        "band6": "unexpected difference",
+        "collocation": "glaring discrepancy",
+        "example": "Investigators noticed a sharp discrepancy between the two census reports.",
+        "exampleBn": "তদন্তকারীরা দুটি আদমশুমারি প্রতিবেদনের মধ্যে বড় ধরনের গরমিল লক্ষ্য করেন।",
+        "upgradePrompt": "There was an **unexpected difference** between the predicted and actual figures."
+      },
+      {
+        "word": "methodology",
+        "phonetic": "/ˌmeθ.əˈdɒl.ə.dʒi/",
+        "pos": "noun",
+        "bangla": "গবেষণা পদ্ধতি",
+        "band6": "research system",
+        "collocation": "rigorous methodology",
+        "example": "Critics questioned the study's methodology because the sample size was tiny.",
+        "exampleBn": "নমুনার আকার খুব ছোট হওয়ায় সমালোচকরা গবেষণাটির পদ্ধতি নিয়ে প্রশ্ন তোলেন।",
+        "upgradePrompt": "The paper clearly explains the **research system** used to gather interviews."
+      },
+      {
+        "word": "anecdotal",
+        "phonetic": "/ˌæn.ɪkˈdəʊ.təl/",
+        "pos": "adj",
+        "bangla": "ব্যক্তিগত অভিজ্ঞতাভিত্তিক",
+        "band6": "based on personal stories",
+        "collocation": "anecdotal evidence",
+        "example": "While anecdotal accounts are compelling, scientists require systematic trials.",
+        "exampleBn": "ব্যক্তিগত অভিজ্ঞতার বিবরণ আকর্ষণীয় হলেও বিজ্ঞানীদের সুশৃঙ্খল পরীক্ষার প্রয়োজন হয়।",
+        "upgradePrompt": "Doctors warn against relying solely on **based on personal stories** claims."
+      },
+      {
+        "word": "extrapolate",
+        "phonetic": "/ɪkˈstræp.ə.leɪt/",
+        "pos": "verb",
+        "bangla": "বর্তমান তথ্য থেকে অনুমান করা",
+        "band6": "predict from data",
+        "collocation": "extrapolate future trends",
+        "example": "Economists extrapolate long-term growth patterns from regional trade figures.",
+        "exampleBn": "অর্থনীতিবিদরা আঞ্চলিক বাণিজ্যের তথ্য থেকে দীর্ঘমেয়াদী প্রবৃদ্ধির ধারা অনুমান করেন।",
+        "upgradePrompt": "It is risky to **predict from data** collected over just one week."
+      },
+      {
+        "word": "reconcile",
+        "phonetic": "/ˈrek.ən.saɪl/",
+        "pos": "verb",
+        "bangla": "সমন্বয় বা মীমাংসা করা",
+        "band6": "make consistent",
+        "collocation": "reconcile conflicting data",
+        "example": "Historians struggled to reconcile the conflicting dates in medieval manuscripts.",
+        "exampleBn": "ঐতিহাসিকরা মধ্যযুগীয় পাণ্ডুলিপির পরস্পরবিরোধী তারিখগুলোর মধ্যে সমন্বয় করতে হিমশিম খান।",
+        "upgradePrompt": "Researchers tried to **make consistent** the results from both laboratories."
+      }
+    ]
+  },
+  {
+    "packId": "reading-4",
+    "module": "reading",
+    "packNumber": 4,
+    "title": "Quantity & Scale",
+    "banglaSubtitle": "পরিমাণ ও মাত্রা",
+    "words": [
+      {
+        "word": "ubiquitous",
+        "phonetic": "/juːˈbɪk.wɪ.təs/",
+        "pos": "adj",
+        "bangla": "সর্বব্যাপী বা সর্বত্র বিদ্যমান",
+        "band6": "found everywhere",
+        "collocation": "ubiquitous presence",
+        "example": "Contactless payment terminals have become ubiquitous in modern retail stores.",
+        "exampleBn": "আধুনিক খুচরা দোকানগুলোতে কন্টাক্টলেস পেমেন্ট টার্মিনাল সর্বত্র বিদ্যমান হয়ে উঠেছে।",
+        "upgradePrompt": "Smartphones are now **found everywhere** in daily commuter life."
+      },
+      {
+        "word": "scarce",
+        "phonetic": "/skeəs/",
+        "pos": "adj",
+        "bangla": "দুর্লভ বা অপ্রতুল",
+        "band6": "very rare",
+        "collocation": "scarce resources",
+        "example": "Freshwater remains scarce across several landlocked desert nations.",
+        "exampleBn": "বেশ কয়েকটি স্থলবেষ্টিত মরুভূমি দেশে মিঠাপানি এখনো অপ্রতুল।",
+        "upgradePrompt": "Affordable housing has become **very rare** near the city centre."
+      },
+      {
+        "word": "negligible",
+        "phonetic": "/ˈneɡ.lɪ.dʒə.bəl/",
+        "pos": "adj",
+        "bangla": "নগণ্য বা উপেক্ষণীয়",
+        "band6": "too small to matter",
+        "collocation": "negligible effect",
+        "example": "The minor temperature shift had a negligible impact on crop yields.",
+        "exampleBn": "সামান্য তাপমাত্রার পরিবর্তনের ফসলের ফলনের ওপর নগণ্য প্রভাব ছিল।",
+        "upgradePrompt": "The price difference between the two models was **too small to matter**."
+      },
+      {
+        "word": "substantial",
+        "phonetic": "/səbˈstæn.ʃəl/",
+        "pos": "adj",
+        "bangla": "উল্লেখযোগ্য বা যথেষ্ট বড়",
+        "band6": "large and significant",
+        "collocation": "substantial investment",
+        "example": "Upgrading the national rail network requires substantial public funding.",
+        "exampleBn": "জাতীয় রেল নেটওয়ার্ক আধুনিকীকরণের জন্য উল্লেখযোগ্য সরকারি অর্থায়ন প্রয়োজন।",
+        "upgradePrompt": "The study revealed a **large and significant** increase in literacy rates."
+      },
+      {
+        "word": "abundant",
+        "phonetic": "/əˈbʌn.dənt/",
+        "pos": "adj",
+        "bangla": "প্রচুর বা পর্যাপ্ত",
+        "band6": "plentiful",
+        "collocation": "abundant supply",
+        "example": "Northern coastal regions possess abundant wind energy potential.",
+        "exampleBn": "উত্তরাঞ্চলীয় উপকূলীয় এলাকায় প্রচুর বায়ু শক্তির সম্ভাবনা রয়েছে।",
+        "upgradePrompt": "The valley is known for its **plentiful** supply of fertile soil."
+      },
+      {
+        "word": "marginal",
+        "phonetic": "/ˈmɑː.dʒɪ.nəl/",
+        "pos": "adj",
+        "bangla": "সামান্য বা প্রান্তিক",
+        "band6": "very slight",
+        "collocation": "marginal improvement",
+        "example": "The redesigned engine delivered only a marginal gain in fuel economy.",
+        "exampleBn": "পুনর্গঠিত ইঞ্জিনটি জ্বালানি সাশ্রয়ে মাত্র সামান্য উন্নতি এনেছে।",
+        "upgradePrompt": "Attendance showed only a **very slight** rise after the schedule changed."
+      },
+      {
+        "word": "myriad",
+        "phonetic": "/ˈmɪr.i.əd/",
+        "pos": "noun",
+        "bangla": "অসংখ্য বা অগণিত",
+        "band6": "countless number",
+        "collocation": "a myriad of factors",
+        "example": "Urban planners must balance a myriad of environmental and social priorities.",
+        "exampleBn": "নগর পরিকল্পনাবিদদের অসংখ্য পরিবেশগত ও সামাজিক অগ্রাধিকারের মধ্যে ভারসাম্য বজায় রাখতে হয়।",
+        "upgradePrompt": "Migratory birds face a **countless number** of hazards during winter flights."
+      },
+      {
+        "word": "deplete",
+        "phonetic": "/dɪˈpliːt/",
+        "pos": "verb",
+        "bangla": "নিঃশেষ করা বা কমিয়ে ফেলা",
+        "band6": "use up completely",
+        "collocation": "deplete natural reserves",
+        "example": "Overfishing can rapidly deplete marine populations beyond recovery.",
+        "exampleBn": "অতিরিক্ত মাছ ধরা সামুদ্রিক প্রাণীর সংখ্যা পুনরুদ্ধারের বাইরে দ্রুত নিঃশেষ করে দিতে পারে।",
+        "upgradePrompt": "Excessive pumping will **use up completely** underground water supplies."
+      },
+      {
+        "word": "surplus",
+        "phonetic": "/ˈsɜː.pləs/",
+        "pos": "noun",
+        "bangla": "উদ্বৃত্ত বা অতিরিক্ত অংশ",
+        "band6": "extra amount",
+        "collocation": "budget surplus",
+        "example": "Favourable rains produced a grain surplus that boosted regional exports.",
+        "exampleBn": "অনুকূল বৃষ্টিপাত শস্যের উদ্বৃত্ত তৈরি করেছে যা আঞ্চলিক রপ্তানি বাড়িয়েছে।",
+        "upgradePrompt": "Solar panels generated an **extra amount** of power during summer."
+      },
+      {
+        "word": "disproportionate",
+        "phonetic": "/ˌdɪs.prəˈpɔː.ʃən.ət/",
+        "pos": "adj",
+        "bangla": "অসামঞ্জস্যপূর্ণ বা আনুপাতিকভাবে বেশি",
+        "band6": "unfairly large",
+        "collocation": "disproportionate burden",
+        "example": "Rising food costs place a disproportionate burden on low-income families.",
+        "exampleBn": "খাদ্যের দাম বৃদ্ধি নিম্নআয়ের পরিবারগুলোর ওপর অসামঞ্জস্যপূর্ণ বোঝা চাপিয়ে দেয়।",
+        "upgradePrompt": "A tiny group of factories caused an **unfairly large** share of the pollution."
+      }
+    ]
+  },
+  {
+    "packId": "reading-5",
+    "module": "reading",
+    "packNumber": 5,
+    "title": "Contrast & Opposition",
+    "banglaSubtitle": "বৈপরীত্য ও পার্থক্য",
+    "words": [
+      {
+        "word": "divergent",
+        "phonetic": "/daɪˈvɜː.dʒənt/",
+        "pos": "adj",
+        "bangla": "ভিন্নমুখী বা পৃথক",
+        "band6": "going different ways",
+        "collocation": "divergent views",
+        "example": "Panel members held divergent opinions on how to regulate artificial intelligence.",
+        "exampleBn": "কৃত্রিম বুদ্ধিমত্তা কীভাবে নিয়ন্ত্রণ করা উচিত সে বিষয়ে প্যানেল সদস্যদের ভিন্নমুখী মতামত ছিল।",
+        "upgradePrompt": "The two economists reached **going different ways** conclusions from the same chart."
+      },
+      {
+        "word": "contradict",
+        "phonetic": "/ˌkɒn.trəˈdɪkt/",
+        "pos": "verb",
+        "bangla": "বিরোধিতা করা বা খণ্ডন করা",
+        "band6": "say the opposite",
+        "collocation": "contradict earlier findings",
+        "example": "Recent fossil discoveries directly contradict long-held assumptions about early humans.",
+        "exampleBn": "সাম্প্রতিক জীবাশ্ম আবিষ্কারগুলো আদিম মানুষ সম্পর্কে দীর্ঘদিনের ধারণাকে সরাসরি খণ্ডন করে।",
+        "upgradePrompt": "The new survey results **say the opposite** of last year's official report."
+      },
+      {
+        "word": "paradoxical",
+        "phonetic": "/ˌpær.əˈdɒk.sɪ.kəl/",
+        "pos": "adj",
+        "bangla": "স্ববিরোধী অথচ সত্য",
+        "band6": "seemingly opposite",
+        "collocation": "paradoxical outcome",
+        "example": "Adding wider highways often produces the paradoxical effect of worsening traffic jams.",
+        "exampleBn": "প্রশস্ত মহাসড়ক যুক্ত করলে প্রায়ই যানজট আরও বেড়ে যাওয়ার মতো স্ববিরোধী ফলাফল দেখা যায়।",
+        "upgradePrompt": "It seems **seemingly opposite** that faster tools sometimes make people feel busier."
+      },
+      {
+        "word": "antithesis",
+        "phonetic": "/ænˈtɪθ.ə.sɪs/",
+        "pos": "noun",
+        "bangla": "সম্পূর্ণ বিপরীত রূপ",
+        "band6": "complete opposite",
+        "collocation": "the antithesis of",
+        "example": "Mass-produced fast fashion is widely regarded as the antithesis of sustainability.",
+        "exampleBn": "ব্যাপক উৎপাদিত ফাস্ট ফ্যাশনকে টেকসই উন্নয়নের সম্পূর্ণ বিপরীত হিসেবে দেখা হয়।",
+        "upgradePrompt": "Rigid censorship is the **complete opposite** of open academic inquiry."
+      },
+      {
+        "word": "juxtapose",
+        "phonetic": "/ˌdʒʌk.stəˈpəʊz/",
+        "pos": "verb",
+        "bangla": "তুলনার জন্য পাশাপাশি রাখা",
+        "band6": "place side by side",
+        "collocation": "juxtapose contrasting styles",
+        "example": "The exhibition chose to juxtapose ancient sculptures with minimalist digital art.",
+        "exampleBn": "প্রদর্শনীতে প্রাচীন ভাস্কর্যের সাথে আধুনিক ডিজিটাল শিল্পকে পাশাপাশি রাখা হয়েছিল।",
+        "upgradePrompt": "The author likes to **place side by side** rural calm and urban noise."
+      },
+      {
+        "word": "stark",
+        "phonetic": "/stɑːk/",
+        "pos": "adj",
+        "bangla": "স্পষ্ট ও তীব্র",
+        "band6": "very sharp",
+        "collocation": "stark contrast",
+        "example": "Satellite images revealed a stark contrast between protected forests and logged land.",
+        "exampleBn": "স্যাটেলাইট ছবিতে সংরক্ষিত বন এবং কাটা ভূমির মধ্যে স্পষ্ট বৈপরীত্য ফুটে উঠেছে।",
+        "upgradePrompt": "There is a **very sharp** difference between the two regions' rainfall totals."
+      },
+      {
+        "word": "incompatible",
+        "phonetic": "/ˌɪn.kəmˈpæt.ə.bəl/",
+        "pos": "adj",
+        "bangla": "বেমানান বা অসঙ্গতিপূর্ণ",
+        "band6": "unable to fit together",
+        "collocation": "fundamentally incompatible",
+        "example": "Unlimited industrial expansion is often incompatible with fragile ecosystem preservation.",
+        "exampleBn": "অসীম শিল্প সম্প্রসারণ প্রায়ই ভঙ্গুর বাস্তুতন্ত্র সংরক্ষণের সাথে অসঙ্গতিপূর্ণ।",
+        "upgradePrompt": "The older software proved **unable to fit together** with the new operating system."
+      },
+      {
+        "word": "converse",
+        "phonetic": "/ˈkɒn.vɜːs/",
+        "pos": "noun",
+        "bangla": "বিপরীত দিক বা বক্তব্য",
+        "band6": "reverse idea",
+        "collocation": "the exact converse",
+        "example": "While urban populations grew rapidly, the converse occurred in remote farming towns.",
+        "exampleBn": "শহরের জনসংখ্যা দ্রুত বাড়লেও দূরবর্তী কৃষি শহরগুলোতে এর ঠিক বিপরীত ঘটেছে।",
+        "upgradePrompt": "Some expect higher taxes to slow spending, yet the **reverse idea** sometimes happens."
+      },
+      {
+        "word": "polarise",
+        "phonetic": "/ˈpəʊ.lə.raɪz/",
+        "pos": "verb",
+        "bangla": "দুই বিপরীত মেরুতে বিভক্ত করা",
+        "band6": "divide into extremes",
+        "collocation": "polarise public debate",
+        "example": "Algorithmic news feeds can polarise public opinion on complex social issues.",
+        "exampleBn": "অ্যালগরিদমিক নিউজ ফিড জটিল সামাজিক বিষয়ে জনমতকে দুই বিপরীত মেরুতে বিভক্ত করতে পারে।",
+        "upgradePrompt": "The proposed congestion charge quickly began to **divide into extremes** local voters."
+      },
+      {
+        "word": "disparity",
+        "phonetic": "/dɪˈspær.ə.ti/",
+        "pos": "noun",
+        "bangla": "বৈষম্য বা বড় ব্যবধান",
+        "band6": "unfair gap",
+        "collocation": "widening disparity",
+        "example": "The report highlighted a growing disparity in healthcare access between regions.",
+        "exampleBn": "প্রতিবেদনে অঞ্চলভেদে স্বাস্থ্যসেবা প্রাপ্তিতে ক্রমবর্ধমান বৈষম্য তুলে ধরা হয়েছে।",
+        "upgradePrompt": "Governments must address the **unfair gap** between urban and rural schools."
+      }
+    ]
+  },
+  {
+    "packId": "reading-6",
+    "module": "reading",
+    "packNumber": 6,
+    "title": "Time & Chronology",
+    "banglaSubtitle": "সময় ও ধারাবাহিকতা",
+    "words": [
+      {
+        "word": "unprecedented",
+        "phonetic": "/ʌnˈpres.ɪ.den.tɪd/",
+        "pos": "adj",
+        "bangla": "নজিরবিহীন বা অভূতপূর্ব",
+        "band6": "never seen before",
+        "collocation": "unprecedented scale",
+        "example": "Global sea temperatures reached unprecedented highs during the last decade.",
+        "exampleBn": "গত দশকে বৈশ্বিক সমুদ্রের তাপমাত্রা নজিরবিহীন উচ্চতায় পৌঁছেছে।",
+        "upgradePrompt": "The museum attracted a **never seen before** number of visitors this year."
+      },
+      {
+        "word": "ephemeral",
+        "phonetic": "/ɪˈfem.ər.əl/",
+        "pos": "adj",
+        "bangla": "ক্ষণস্থায়ী",
+        "band6": "very short-lived",
+        "collocation": "ephemeral nature",
+        "example": "Desert wildflowers are ephemeral, blooming for only a few days after rain.",
+        "exampleBn": "মরুভূমির বন্যফুল ক্ষণস্থায়ী, বৃষ্টির পর মাত্র কয়েক দিন ফুটে থাকে।",
+        "upgradePrompt": "Social media trends are often **very short-lived** and fade within weeks."
+      },
+      {
+        "word": "perpetual",
+        "phonetic": "/pəˈpetʃ.u.əl/",
+        "pos": "adj",
+        "bangla": "চিরন্তন বা অবিরাম",
+        "band6": "never ending",
+        "collocation": "perpetual cycle",
+        "example": "High-altitude peaks remain locked in perpetual frost throughout the year.",
+        "exampleBn": "অতি উচ্চ পর্বতশৃঙ্গগুলো সারা বছর অবিরাম তুষারে ঢাকা থাকে।",
+        "upgradePrompt": "Without reform, families risk being trapped in a **never ending** cycle of debt."
+      },
+      {
+        "word": "simultaneous",
+        "phonetic": "/ˌsɪm.əlˈteɪ.ni.əs/",
+        "pos": "adj",
+        "bangla": "একই সময়ে সংঘটিত",
+        "band6": "happening at once",
+        "collocation": "simultaneous release",
+        "example": "The experiment recorded simultaneous changes in heart rate and brain activity.",
+        "exampleBn": "পরীক্ষাটিতে হৃদস্পন্দন এবং মস্তিষ্কের কার্যকলাপে একই সময়ে পরিবর্তন রেকর্ড করা হয়েছে।",
+        "upgradePrompt": "Two **happening at once** earthquakes triggered warnings along the coast."
+      },
+      {
+        "word": "subsequent",
+        "phonetic": "/ˈsʌb.sɪ.kwənt/",
+        "pos": "adj",
+        "bangla": "পরবর্তী",
+        "band6": "coming later",
+        "collocation": "subsequent generations",
+        "example": "Initial policy mistakes created severe challenges for subsequent administrations.",
+        "exampleBn": "প্রাথমিক নীতিগত ভুলগুলো পরবর্তী প্রশাসনের জন্য গুরুতর চ্যালেঞ্জ তৈরি করেছিল।",
+        "upgradePrompt": "The first trial failed, but **coming later** tests produced accurate results."
+      },
+      {
+        "word": "chronological",
+        "phonetic": "/ˌkrɒn.əˈlɒdʒ.ɪ.kəl/",
+        "pos": "adj",
+        "bangla": "কালানুক্রমিক",
+        "band6": "in time order",
+        "collocation": "chronological sequence",
+        "example": "The archive organises historical letters in strict chronological order.",
+        "exampleBn": "সংগ্রহশালাটি ঐতিহাসিক চিঠিগুলো কঠোর কালানুক্রমিক ধারায় সাজিয়ে রাখে।",
+        "upgradePrompt": "The documentary presents the inventor's milestones **in time order**."
+      },
+      {
+        "word": "precursor",
+        "phonetic": "/ˌpriːˈkɜː.sər/",
+        "pos": "noun",
+        "bangla": "পূর্বসূরি বা পূর্বাভাস",
+        "band6": "early version",
+        "collocation": "direct precursor",
+        "example": "The mechanical telegraph served as a vital precursor to modern digital networks.",
+        "exampleBn": "যান্ত্রিক টেলিগ্রাফ আধুনিক ডিজিটাল নেটওয়ার্কের একটি গুরুত্বপূর্ণ পূর্বসূরি হিসেবে কাজ করেছিল।",
+        "upgradePrompt": "The steam carriage was an **early version** of the modern automobile."
+      },
+      {
+        "word": "obsolete",
+        "phonetic": "/ˌɒb.səlˈiːt/",
+        "pos": "adj",
+        "bangla": "অপ্রচলিত বা সেকেলে",
+        "band6": "out of date",
+        "collocation": "render obsolete",
+        "example": "Digital streaming services have rendered physical video rental stores largely obsolete.",
+        "exampleBn": "ডিজিটাল স্ট্রিমিং সেবাগুলো ফিজিক্যাল ভিডিও ভাড়ার দোকানগুলোকে অনেকটাই অপ্রচলিত করে দিয়েছে।",
+        "upgradePrompt": "Rapid software updates quickly make older phones **out of date**."
+      },
+      {
+        "word": "intermittent",
+        "phonetic": "/ˌɪn.təˈmɪt.ənt/",
+        "pos": "adj",
+        "bangla": "বিরতিহীন নয় এমন বা মাঝে মাঝে ঘটে",
+        "band6": "stopping and starting",
+        "collocation": "intermittent supply",
+        "example": "Battery storage is essential because solar and wind power remain intermittent.",
+        "exampleBn": "সৌর ও বায়ু শক্তি নিরবচ্ছিন্ন না হওয়ায় ব্যাটারি সংরক্ষণ অত্যন্ত জরুরি।",
+        "upgradePrompt": "The region experienced **stopping and starting** rainfall throughout April."
+      },
+      {
+        "word": "protracted",
+        "phonetic": "/prəˈtræk.tɪd/",
+        "pos": "adj",
+        "bangla": "দীর্ঘায়িত",
+        "band6": "lasting too long",
+        "collocation": "protracted dispute",
+        "example": "A protracted legal battle delayed construction of the coastal wind farm.",
+        "exampleBn": "দীর্ঘায়িত আইনি লড়াই উপকূলীয় বায়ুবিদ্যুৎ কেন্দ্রের নির্মাণ বিলম্বিত করেছে।",
+        "upgradePrompt": "The factory closed after a **lasting too long** strike by workers."
+      }
+    ]
+  },
+  {
+    "packId": "reading-7",
+    "module": "reading",
+    "packNumber": 7,
+    "title": "Climate & Ecosystems",
+    "banglaSubtitle": "জলবায়ু ও বাস্তুতন্ত্র",
+    "words": [
+      {
+        "word": "resilient",
+        "phonetic": "/rɪˈzɪl.jənt/",
+        "pos": "adj",
+        "bangla": "স্থিতিস্থাপক বা দ্রুত ঘুরে দাঁড়াতে সক্ষম",
+        "band6": "able to recover",
+        "collocation": "resilient ecosystem",
+        "example": "Diverse forests are far more resilient to pest outbreaks than single-species plantations.",
+        "exampleBn": "বৈচিত্র্যময় বন একক প্রজাতির বনায়নের তুলনায় পোকামাকড়ের আক্রমণ মোকাবিলায় অনেক বেশি স্থিতিস্থাপক।",
+        "upgradePrompt": "Farmers need crops that are **able to recover** after severe droughts."
+      },
+      {
+        "word": "biodiversity",
+        "phonetic": "/ˌbaɪ.əʊ.daɪˈvɜː.sə.ti/",
+        "pos": "noun",
+        "bangla": "জীববৈচিত্র্য",
+        "band6": "variety of life",
+        "collocation": "preserve biodiversity",
+        "example": "Coral reefs support extraordinary marine biodiversity despite covering little ocean area.",
+        "exampleBn": "সমুদ্রের সামান্য অংশ জুড়ে থাকলেও প্রবাল প্রাচীর অসাধারণ সামুদ্রিক জীববৈচিত্র্য ধারণ করে।",
+        "upgradePrompt": "Protected national parks help safeguard the **variety of life** in rainforests."
+      },
+      {
+        "word": "deforestation",
+        "phonetic": "/ˌdiː.fɒr.ɪˈsteɪ.ʃən/",
+        "pos": "noun",
+        "bangla": "বন উজাড়করণ",
+        "band6": "clearing of forests",
+        "collocation": "combat deforestation",
+        "example": "Unchecked deforestation accelerates soil erosion and disrupts local rainfall cycles.",
+        "exampleBn": "অনিয়ন্ত্রিত বন উজাড়করণ ভূমিক্ষয় বাড়ায় এবং স্থানীয় বৃষ্টিপাতের চক্র ব্যাহত করে।",
+        "upgradePrompt": "Satellite monitoring helps authorities stop illegal **clearing of forests**."
+      },
+      {
+        "word": "arid",
+        "phonetic": "/ˈær.ɪd/",
+        "pos": "adj",
+        "bangla": "শুষ্ক বা বৃষ্টিহীন",
+        "band6": "extremely dry",
+        "collocation": "arid climate",
+        "example": "Succulent plants store water internally to survive in arid desert landscapes.",
+        "exampleBn": "সাকুলেন্ট উদ্ভিদ শুষ্ক মরুভূমিতে টিকে থাকার জন্য ভেতরে পানি জমিয়ে রাখে।",
+        "upgradePrompt": "Drip irrigation makes farming possible even in **extremely dry** regions."
+      },
+      {
+        "word": "habitat",
+        "phonetic": "/ˈhæb.ɪ.tæt/",
+        "pos": "noun",
+        "bangla": "প্রাকৃতিক আবাসস্থল",
+        "band6": "natural home",
+        "collocation": "habitat fragmentation",
+        "example": "Highway expansion often causes habitat loss for migratory woodland mammals.",
+        "exampleBn": "মহাসড়ক সম্প্রসারণ প্রায়ই পরিযায়ী বনজ স্তন্যপায়ী প্রাণীদের আবাসস্থল নষ্ট করে।",
+        "upgradePrompt": "Melting sea ice threatens the **natural home** of polar bears."
+      },
+      {
+        "word": "symbiotic",
+        "phonetic": "/ˌsɪm.baɪˈɒt.ɪk/",
+        "pos": "adj",
+        "bangla": "মিথোজীবী বা পারস্পরিক উপকারী",
+        "band6": "mutually helpful",
+        "collocation": "symbiotic relationship",
+        "example": "Fungi and forest tree roots form a symbiotic network that exchanges nutrients.",
+        "exampleBn": "ছত্রাক ও বনের গাছের শিকড় একটি মিথোজীবী নেটওয়ার্ক তৈরি করে যা পুষ্টি বিনিময় করে।",
+        "upgradePrompt": "Bees and flowering plants share a **mutually helpful** partnership."
+      },
+      {
+        "word": "indigenous",
+        "phonetic": "/ɪnˈdɪdʒ.ɪ.nəs/",
+        "pos": "adj",
+        "bangla": "স্থানীয় বা আদিবাসী",
+        "band6": "native to an area",
+        "collocation": "indigenous species",
+        "example": "Invasive weeds frequently outcompete indigenous plants for sunlight and moisture.",
+        "exampleBn": "আগ্রাসী আগাছা প্রায়ই সূর্যালোক ও আর্দ্রতার জন্য স্থানীয় উদ্ভিদকে ছাড়িয়ে যায়।",
+        "upgradePrompt": "Conservationists are reintroducing **native to an area** birds to the island."
+      },
+      {
+        "word": "contamination",
+        "phonetic": "/kənˌtæm.ɪˈneɪ.ʃən/",
+        "pos": "noun",
+        "bangla": "দূষণ বা সংক্রমণ",
+        "band6": "making impure",
+        "collocation": "groundwater contamination",
+        "example": "Industrial chemical runoff led to severe groundwater contamination near the river.",
+        "exampleBn": "শিল্প রাসায়নিক বর্জ্য নদীর কাছাকাছি ভূগর্ভস্থ পানিতে মারাত্মক দূষণ ঘটিয়েছে।",
+        "upgradePrompt": "Strict testing prevents bacterial **making impure** of drinking water."
+      },
+      {
+        "word": "degradation",
+        "phonetic": "/ˌdeɡ.rəˈdeɪ.ʃən/",
+        "pos": "noun",
+        "bangla": "অবক্ষয় বা মানহানি",
+        "band6": "environmental damage",
+        "collocation": "soil degradation",
+        "example": "Intensive grazing accelerates land degradation across fragile semi-arid plains.",
+        "exampleBn": "অতিরিক্ত পশুচারণ ভঙ্গুর আধা-শুষ্ক সমভূমিতে ভূমির অবক্ষয় ত্বরান্বিত করে।",
+        "upgradePrompt": "Reforestation projects can reverse decades of **environmental damage**."
+      },
+      {
+        "word": "vulnerable",
+        "phonetic": "/ˈvʌl.nər.ə.bəl/",
+        "pos": "adj",
+        "bangla": "ঝুঁকিপূর্ণ বা অরক্ষিত",
+        "band6": "easily harmed",
+        "collocation": "vulnerable to flooding",
+        "example": "Low-lying island nations remain highly vulnerable to rising sea levels.",
+        "exampleBn": "নিম্নাঞ্চলীয় দ্বীপ রাষ্ট্রগুলো সমুদ্রপৃষ্ঠের উচ্চতা বৃদ্ধির প্রতি অত্যন্ত ঝুঁকিপূর্ণ।",
+        "upgradePrompt": "Young seedlings are **easily harmed** by sudden late-spring frosts."
+      }
+    ]
+  },
+  {
+    "packId": "reading-8",
+    "module": "reading",
+    "packNumber": 8,
+    "title": "Urbanisation & Cities",
+    "banglaSubtitle": "নগরায়ণ ও শহর",
+    "words": [
+      {
+        "word": "metropolitan",
+        "phonetic": "/ˌmet.rəˈpɒl.ɪ.tən/",
+        "pos": "adj",
+        "bangla": "মহানগরীয়",
+        "band6": "big-city",
+        "collocation": "metropolitan area",
+        "example": "High-speed commuter trains link surrounding suburbs with the metropolitan core.",
+        "exampleBn": "উচ্চগতির কমিউটার ট্রেন আশপাশের শহরতলিকে মহানগরীর কেন্দ্রের সাথে যুক্ত করে।",
+        "upgradePrompt": "Air pollution is monitored closely across the entire **big-city** region."
+      },
+      {
+        "word": "congestion",
+        "phonetic": "/kənˈdʒes.tʃən/",
+        "pos": "noun",
+        "bangla": "যানজট বা ঘনবসতিপূর্ণ ভিড়",
+        "band6": "heavy traffic jams",
+        "collocation": "traffic congestion",
+        "example": "Dedicated cycling corridors have noticeably reduced peak-hour traffic congestion.",
+        "exampleBn": "পৃথক সাইক্লিং লেন ব্যস্ত সময়ের যানজট উল্লেখযোগ্যভাবে কমিয়ে দিয়েছে।",
+        "upgradePrompt": "Expanding the metro network is the best way to cut **heavy traffic jams**."
+      },
+      {
+        "word": "sprawl",
+        "phonetic": "/sprɔːl/",
+        "pos": "noun",
+        "bangla": "অপরিকল্পিত নগর বিস্তার",
+        "band6": "unplanned city spread",
+        "collocation": "urban sprawl",
+        "example": "Unchecked urban sprawl consumes valuable farmland and increases car dependence.",
+        "exampleBn": "অনিয়ন্ত্রিত নগর বিস্তার মূল্যবান কৃষিজমি গ্রাস করে এবং গাড়ির ওপর নির্ভরতা বাড়ায়।",
+        "upgradePrompt": "Green belts were introduced to limit **unplanned city spread**."
+      },
+      {
+        "word": "gentrification",
+        "phonetic": "/ˌdʒen.trɪ.fɪˈkeɪ.ʃən/",
+        "pos": "noun",
+        "bangla": "অভিজাতকরণ (যার ফলে ভাড়া বেড়ে যায়)",
+        "band6": "upscale redevelopment",
+        "collocation": "rapid gentrification",
+        "example": "While gentrification upgrades old buildings, it often displaces long-term residents.",
+        "exampleBn": "অভিজাতকরণ পুরোনো ভবনগুলোর মানোন্নয়ন করলেও প্রায়ই দীর্ঘদিনের বাসিন্দাদের উচ্ছেদ করে।",
+        "upgradePrompt": "Rising rents forced small shops to close during **upscale redevelopment**."
+      },
+      {
+        "word": "infrastructure",
+        "phonetic": "/ˈɪn.frəˌstrʌk.tʃər/",
+        "pos": "noun",
+        "bangla": "অবকাঠামো",
+        "band6": "basic public systems",
+        "collocation": "ageing infrastructure",
+        "example": "Rapid population growth puts immense strain on urban transport infrastructure.",
+        "exampleBn": "দ্রুত জনসংখ্যা বৃদ্ধি শহরের পরিবহন অবকাঠামোর ওপর ব্যাপক চাপ সৃষ্টি করে।",
+        "upgradePrompt": "The city invested heavily in modernising its **basic public systems**."
+      },
+      {
+        "word": "density",
+        "phonetic": "/ˈden.sə.ti/",
+        "pos": "noun",
+        "bangla": "ঘনত্ব",
+        "band6": "how crowded it is",
+        "collocation": "population density",
+        "example": "High population density allows cities to run frequent, cost-effective public transit.",
+        "exampleBn": "উচ্চ জনসংখ্যার ঘনত্ব শহরগুলোকে ঘনঘন ও সাশ্রয়ী গণপরিবহন চালাতে সাহায্য করে।",
+        "upgradePrompt": "Planners measured **how crowded it is** before building the new school."
+      },
+      {
+        "word": "commute",
+        "phonetic": "/kəˈmjuːt/",
+        "pos": "verb",
+        "bangla": "কাজের জন্য নিয়মিত যাতায়াত করা",
+        "band6": "travel to work",
+        "collocation": "commute daily",
+        "example": "Thousands of professionals commute daily from satellite towns into the financial district.",
+        "exampleBn": "হাজার হাজার পেশাজীবী স্যাটেলাইট শহর থেকে প্রতিদিন আর্থিক জেলায় যাতায়াত করেন।",
+        "upgradePrompt": "Remote work reduced the number of people who **travel to work** by car."
+      },
+      {
+        "word": "sanitation",
+        "phonetic": "/ˌsæn.ɪˈteɪ.ʃən/",
+        "pos": "noun",
+        "bangla": "পয়ঃনিষ্কাশন ও স্বাস্থ্যব্যবস্থা",
+        "band6": "clean water systems",
+        "collocation": "improved sanitation",
+        "example": "Investments in modern sanitation dramatically lowered waterborne illness in growing cities.",
+        "exampleBn": "আধুনিক পয়ঃনিষ্কাশন ব্যবস্থায় বিনিয়োগ ক্রমবর্ধমান শহরগুলোতে পানিবাহিত রোগ নাটকীয়ভাবে কমিয়েছে।",
+        "upgradePrompt": "Informal settlements urgently need better **clean water systems**."
+      },
+      {
+        "word": "municipal",
+        "phonetic": "/mjuːˈnɪs.ɪ.pəl/",
+        "pos": "adj",
+        "bangla": "পৌর বা নগর কর্তৃপক্ষ-সংক্রান্ত",
+        "band6": "local city",
+        "collocation": "municipal authorities",
+        "example": "Municipal authorities launched a citywide composting scheme to cut landfill waste.",
+        "exampleBn": "পৌর কর্তৃপক্ষ ল্যান্ডফিল বর্জ্য কমাতে শহরব্যাপী কম্পোস্টিং প্রকল্প চালু করেছে।",
+        "upgradePrompt": "The **local city** council approved funding for three new libraries."
+      },
+      {
+        "word": "revamp",
+        "phonetic": "/ˌriːˈvæmp/",
+        "pos": "verb",
+        "bangla": "নতুন করে সাজানো বা সংস্কার করা",
+        "band6": "modernise and redesign",
+        "collocation": "revamp public spaces",
+        "example": "Architects were hired to revamp the waterfront into a pedestrian-friendly promenade.",
+        "exampleBn": "নদীর পাড়কে পথচারীবান্ধব চত্বরে রূপান্তর করতে স্থপতিদের নিয়োগ দেওয়া হয়েছিল।",
+        "upgradePrompt": "The city plans to **modernise and redesign** its central railway station."
+      }
+    ]
+  },
+  {
+    "packId": "reading-9",
+    "module": "reading",
+    "packNumber": 9,
+    "title": "Technology & Innovation",
+    "banglaSubtitle": "প্রযুক্তি ও উদ্ভাবন",
+    "words": [
+      {
+        "word": "catalyst",
+        "phonetic": "/ˈkæt.əl.ɪst/",
+        "pos": "noun",
+        "bangla": "অনুঘটক বা পরিবর্তনের প্রধান চালিকাশক্তি",
+        "band6": "spark for change",
+        "collocation": "act as a catalyst",
+        "example": "The invention of the printing press acted as a catalyst for mass literacy.",
+        "exampleBn": "ছাপাখানার উদ্ভাবন গণসাক্ষরতার ক্ষেত্রে প্রধান অনুঘটক হিসেবে কাজ করেছিল।",
+        "upgradePrompt": "Affordable battery storage could be the **spark for change** in electric transport."
+      },
+      {
+        "word": "automation",
+        "phonetic": "/ˌɔː.təˈmeɪ.ʃən/",
+        "pos": "noun",
+        "bangla": "স্বয়ংক্রিয়করণ",
+        "band6": "machine operation",
+        "collocation": "workplace automation",
+        "example": "Factory automation has increased precision while reshaping demand for manual labour.",
+        "exampleBn": "কারখানার স্বয়ংক্রিয়করণ নির্ভুলতা বাড়িয়েছে এবং কায়িক শ্রমের চাহিদা বদলে দিয়েছে।",
+        "upgradePrompt": "Many warehouses now rely on **machine operation** to sort parcels."
+      },
+      {
+        "word": "algorithm",
+        "phonetic": "/ˈæl.ɡə.rɪ.ðəm/",
+        "pos": "noun",
+        "bangla": "অ্যালগরিদম বা গণনাবিধি",
+        "band6": "computer rule set",
+        "collocation": "complex algorithm",
+        "example": "Search engines use a ranking algorithm to deliver relevant results in milliseconds.",
+        "exampleBn": "সার্চ ইঞ্জিনগুলো মিলিসেকেন্ডে প্রাসঙ্গিক ফলাফল দিতে র‍্যাংকিং অ্যালগরিদম ব্যবহার করে।",
+        "upgradePrompt": "The app uses a **computer rule set** to recommend daily study topics."
+      },
+      {
+        "word": "disruptive",
+        "phonetic": "/dɪsˈrʌp.tɪv/",
+        "pos": "adj",
+        "bangla": "প্রচলিত ধারা বদলে দেওয়া",
+        "band6": "industry-changing",
+        "collocation": "disruptive technology",
+        "example": "Ride-hailing apps proved to be a disruptive force for traditional taxi companies.",
+        "exampleBn": "রাইড-হেইলিং অ্যাপগুলো প্রচলিত ট্যাক্সি কোম্পানিগুলোর জন্য ধারা বদলে দেওয়া শক্তি হয়ে উঠেছে।",
+        "upgradePrompt": "3D printing is considered an **industry-changing** innovation in manufacturing."
+      },
+      {
+        "word": "prototype",
+        "phonetic": "/ˈprəʊ.tə.taɪp/",
+        "pos": "noun",
+        "bangla": "প্রাথমিক নমুনা বা প্রোটোটাইপ",
+        "band6": "first working model",
+        "collocation": "test a prototype",
+        "example": "Engineers spent two years refining the solar aircraft prototype before flight tests.",
+        "exampleBn": "উড্ডয়ন পরীক্ষার আগে প্রকৌশলীরা সৌরবিমানের প্রোটোটাইপ উন্নত করতে দুই বছর ব্যয় করেন।",
+        "upgradePrompt": "The startup unveiled its **first working model** at the robotics fair."
+      },
+      {
+        "word": "breakthrough",
+        "phonetic": "/ˈbreɪk.θruː/",
+        "pos": "noun",
+        "bangla": "যুগান্তকারী সাফল্য বা আবিষ্কার",
+        "band6": "major discovery",
+        "collocation": "scientific breakthrough",
+        "example": "A major breakthrough in material science allowed researchers to build lighter batteries.",
+        "exampleBn": "বস্তু বিজ্ঞানে এক যুগান্তকারী আবিষ্কার গবেষকদের হালকা ব্যাটারি তৈরি করতে সাহায্য করেছে।",
+        "upgradePrompt": "Medical teams celebrated a **major discovery** in early cancer detection."
+      },
+      {
+        "word": "integrate",
+        "phonetic": "/ˈɪn.tɪ.ɡreɪt/",
+        "pos": "verb",
+        "bangla": "একীভূত বা সংযুক্ত করা",
+        "band6": "combine smoothly",
+        "collocation": "integrate seamlessly",
+        "example": "Smart grids integrate solar power from rooftops into the main electricity network.",
+        "exampleBn": "স্মার্ট গ্রিড ছাদের সৌরবিদ্যুৎকে মূল বিদ্যুৎ নেটওয়ার্কের সাথে একীভূত করে।",
+        "upgradePrompt": "Schools are trying to **combine smoothly** digital tools into classroom lessons."
+      },
+      {
+        "word": "deploy",
+        "phonetic": "/dɪˈplɔɪ/",
+        "pos": "verb",
+        "bangla": "কার্যকরভাবে মোতায়েন বা প্রয়োগ করা",
+        "band6": "put into use",
+        "collocation": "deploy sensors",
+        "example": "Farmers now deploy aerial drones to monitor crop hydration across vast fields.",
+        "exampleBn": "কৃষকরা এখন বিশাল জমিতে ফসলের পানির অবস্থা পর্যবেক্ষণে ড্রোন ব্যবহার করছেন।",
+        "upgradePrompt": "Hospitals plan to **put into use** new diagnostic software next month."
+      },
+      {
+        "word": "streamline",
+        "phonetic": "/ˈstriːm.laɪn/",
+        "pos": "verb",
+        "bangla": "আরও সহজ ও গতিশীল করা",
+        "band6": "make more efficient",
+        "collocation": "streamline operations",
+        "example": "Digital customs forms helped streamline cross-border freight clearance.",
+        "exampleBn": "ডিজিটাল কাস্টমস ফর্ম সীমান্তে পণ্য খালাস প্রক্রিয়াকে আরও সহজ ও গতিশীল করেছে।",
+        "upgradePrompt": "The clinic introduced online booking to **make more efficient** patient check-in."
+      },
+      {
+        "word": "versatile",
+        "phonetic": "/ˈvɜː.sə.taɪl/",
+        "pos": "adj",
+        "bangla": "বহুমুখী ব্যবহারযোগ্য",
+        "band6": "useful for many tasks",
+        "collocation": "versatile material",
+        "example": "Bamboo is prized in sustainable architecture as a lightweight yet versatile material.",
+        "exampleBn": "টেকসই স্থাপত্যে বাঁশকে হালকা অথচ বহুমুখী উপাদান হিসেবে অত্যন্ত মূল্যায়ন করা হয়।",
+        "upgradePrompt": "Graphene is a **useful for many tasks** substance with huge industrial potential."
+      }
+    ]
+  },
+  {
+    "packId": "reading-10",
+    "module": "reading",
+    "packNumber": 10,
+    "title": "Psychology & Cognition",
+    "banglaSubtitle": "মনোবিজ্ঞান ও চিন্তা",
+    "words": [
+      {
+        "word": "cognitive",
+        "phonetic": "/ˈkɒɡ.nə.tɪv/",
+        "pos": "adj",
+        "bangla": "জ্ঞানীয় বা মানসিক প্রক্রিয়াসংক্রান্ত",
+        "band6": "related to thinking",
+        "collocation": "cognitive development",
+        "example": "Bilingual education is frequently linked to enhanced cognitive flexibility in children.",
+        "exampleBn": "দ্বিভাষিক শিক্ষা প্রায়ই শিশুদের জ্ঞানীয় নমনীয়তা বৃদ্ধির সাথে সম্পর্কিত।",
+        "upgradePrompt": "Regular physical exercise supports **related to thinking** health in older adults."
+      },
+      {
+        "word": "perception",
+        "phonetic": "/pəˈsep.ʃən/",
+        "pos": "noun",
+        "bangla": "উপলব্ধি বা দৃষ্টিভঙ্গি",
+        "band6": "way of seeing",
+        "collocation": "public perception",
+        "example": "Cultural background strongly influences an individual's perception of time and risk.",
+        "exampleBn": "সাংস্কৃতিক পটভূমি সময় ও ঝুঁকি সম্পর্কে ব্যক্তির উপলব্ধিকে গভীরভাবে প্রভাবিত করে।",
+        "upgradePrompt": "Clever packaging can change a buyer's **way of seeing** a product's quality."
+      },
+      {
+        "word": "subconscious",
+        "phonetic": "/ˌsʌbˈkɒn.ʃəs/",
+        "pos": "adj",
+        "bangla": "অবচেতন",
+        "band6": "below full awareness",
+        "collocation": "subconscious bias",
+        "example": "Consumer choices are often guided by subconscious associations rather than logic.",
+        "exampleBn": "ভোক্তাদের পছন্দ প্রায়ই যুক্তির চেয়ে অবচেতন ধারণার দ্বারা পরিচালিত হয়।",
+        "upgradePrompt": "Background music can have a **below full awareness** effect on shopping speed."
+      },
+      {
+        "word": "empathy",
+        "phonetic": "/ˈem.pə.θi/",
+        "pos": "noun",
+        "bangla": "সহমর্মিতা বা অন্যের অনুভূতি বোঝার ক্ষমতা",
+        "band6": "sharing others' feelings",
+        "collocation": "foster empathy",
+        "example": "Reading literary fiction has been shown to strengthen social empathy in adolescents.",
+        "exampleBn": "সাহিত্যধর্মী গল্প পড়া কিশোর-কিশোরীদের সামাজিক সহমর্মিতা বাড়াতে সহায়ক বলে প্রমাণিত হয়েছে।",
+        "upgradePrompt": "Group storytelling helps young children develop **sharing others' feelings**."
+      },
+      {
+        "word": "innate",
+        "phonetic": "/ɪˈneɪt/",
+        "pos": "adj",
+        "bangla": "সহজাত বা জন্মগত",
+        "band6": "born with",
+        "collocation": "innate ability",
+        "example": "Linguists debate whether grammar stems from an innate capacity or learned habit.",
+        "exampleBn": "ব্যাকরণ সহজাত ক্ষমতা নাকি শেখা অভ্যাস থেকে আসে তা নিয়ে ভাষাবিদরা বিতর্ক করেন।",
+        "upgradePrompt": "Humans appear to have a **born with** sense of rhythm from infancy."
+      },
+      {
+        "word": "bias",
+        "phonetic": "/ˈbaɪ.əs/",
+        "pos": "noun",
+        "bangla": "পক্ষপাতিত্ব বা পূর্বসংস্কার",
+        "band6": "unfair preference",
+        "collocation": "confirmation bias",
+        "example": "Confirmation bias leads people to favour evidence that supports existing beliefs.",
+        "exampleBn": "কনফার্মেশন বায়াস মানুষকে এমন প্রমাণ পছন্দ করতে প্ররোচিত করে যা তাদের পূর্বের বিশ্বাসকে সমর্থন করে।",
+        "upgradePrompt": "Blind grading removes **unfair preference** when marking student essays."
+      },
+      {
+        "word": "intuition",
+        "phonetic": "/ˌɪn.tʃuˈɪʃ.ən/",
+        "pos": "noun",
+        "bangla": "স্বজ্ঞা বা অন্তর্দৃষ্টি",
+        "band6": "gut feeling",
+        "collocation": "rely on intuition",
+        "example": "Experienced firefighters often rely on rapid intuition during unpredictable emergencies.",
+        "exampleBn": "অভিজ্ঞ অগ্নিনির্বাপক কর্মীরা অনিশ্চিত জরুরি অবস্থায় প্রায়ই দ্রুত অন্তর্দৃষ্টির ওপর নির্ভর করেন।",
+        "upgradePrompt": "Chess masters combine careful calculation with strong **gut feeling**."
+      },
+      {
+        "word": "neuroplasticity",
+        "phonetic": "/ˌnjʊə.rəʊ.plæˈstɪs.ə.ti/",
+        "pos": "noun",
+        "bangla": "মস্তিষ্কের মানিয়ে নেওয়ার ক্ষমতা",
+        "band6": "brain adaptability",
+        "collocation": "enhance neuroplasticity",
+        "example": "Research on neuroplasticity shows that adult brains can still form new pathways.",
+        "exampleBn": "নিউরোপ্লাস্টিসিটি নিয়ে গবেষণা দেখায় যে প্রাপ্তবয়স্ক মস্তিষ্কও নতুন সংযোগ তৈরি করতে পারে।",
+        "upgradePrompt": "Learning a musical instrument is known to boost **brain adaptability**."
+      },
+      {
+        "word": "stimulus",
+        "phonetic": "/ˈstɪm.jə.ləs/",
+        "pos": "noun",
+        "bangla": "উদ্দীপক",
+        "band6": "trigger for reaction",
+        "collocation": "external stimulus",
+        "example": "Infants respond rapidly to visual stimulus such as high-contrast patterns.",
+        "exampleBn": "শিশুরা উজ্জ্বল বৈপরীত্যময় নকশার মতো দৃশ্যমান উদ্দীপকে দ্রুত সাড়া দেয়।",
+        "upgradePrompt": "The laboratory measured how subjects reacted to a sudden sound **trigger for reaction**."
+      },
+      {
+        "word": "retention",
+        "phonetic": "/rɪˈten.ʃən/",
+        "pos": "noun",
+        "bangla": "ধারণক্ষমতা বা মনে রাখা",
+        "band6": "ability to remember",
+        "collocation": "memory retention",
+        "example": "Spaced repetition significantly improves long-term vocabulary retention.",
+        "exampleBn": "বিরতি দিয়ে পুনরাবৃত্তি দীর্ঘমেয়াদী শব্দভান্ডার মনে রাখার ক্ষমতা উল্লেখযোগ্যভাবে বাড়ায়।",
+        "upgradePrompt": "Adequate sleep is essential for strong **ability to remember** after studying."
+      }
+    ]
+  },
+  {
+    "packId": "reading-11",
+    "module": "reading",
+    "packNumber": 11,
+    "title": "History & Archaeology",
+    "banglaSubtitle": "ইতিহাস ও প্রত্নতত্ত্ব",
+    "words": [
+      {
+        "word": "artefact",
+        "phonetic": "/ˈɑː.tɪ.fækt/",
+        "pos": "noun",
+        "bangla": "প্রত্নবস্তু বা প্রাচীন নিদর্শন",
+        "band6": "ancient human object",
+        "collocation": "ancient artefact",
+        "example": "Each ceramic artefact unearthed at the site offered clues about Bronze Age diets.",
+        "exampleBn": "স্থানটি থেকে উদ্ধার করা প্রতিটি মাটির প্রত্নবস্তু ব্রোঞ্জ যুগের খাদ্যাভ্যাস সম্পর্কে সূত্র দিয়েছে।",
+        "upgradePrompt": "The museum displayed a rare **ancient human object** from the sunken ship."
+      },
+      {
+        "word": "excavate",
+        "phonetic": "/ˈek.skə.veɪt/",
+        "pos": "verb",
+        "bangla": "খনন করে উদ্ধার করা",
+        "band6": "carefully dig up",
+        "collocation": "excavate a site",
+        "example": "Teams worked for six summers to excavate the buried Roman amphitheatre.",
+        "exampleBn": "মাটির নিচে চাপা পড়া রোমান অ্যাম্ফিথিয়েটার খনন করতে দলগুলো ছয় গ্রীষ্মকাল কাজ করেছে।",
+        "upgradePrompt": "Archaeologists received funding to **carefully dig up** the medieval settlement."
+      },
+      {
+        "word": "antiquity",
+        "phonetic": "/ænˈtɪk.wə.ti/",
+        "pos": "noun",
+        "bangla": "প্রাচীনকাল বা প্রাচীনত্ব",
+        "band6": "ancient times",
+        "collocation": "classical antiquity",
+        "example": "Maritime trade routes connected Mediterranean ports since classical antiquity.",
+        "exampleBn": "প্রাচীনকাল থেকেই সামুদ্রিক বাণিজ্যপথ ভূমধ্যসাগরীয় বন্দরগুলোকে যুক্ত করেছিল।",
+        "upgradePrompt": "Olive oil has been prized across southern Europe since **ancient times**."
+      },
+      {
+        "word": "chronicle",
+        "phonetic": "/ˈkrɒn.ɪ.kəl/",
+        "pos": "verb",
+        "bangla": "ধারাবাহিকভাবে ইতিহাস লিপিবদ্ধ করা",
+        "band6": "record in order",
+        "collocation": "chronicle the events",
+        "example": "Court scribes were tasked to chronicle royal decrees and seasonal harvests.",
+        "exampleBn": "রাজসভার লিপিকারদের রাজকীয় ফরমান এবং মৌসুমি ফসল ধারাবাহিকভাবে লিপিবদ্ধ করার দায়িত্ব দেওয়া হতো।",
+        "upgradePrompt": "The biographer aimed to **record in order** the explorer's arctic voyages."
+      },
+      {
+        "word": "civilisation",
+        "phonetic": "/ˌsɪv.əl.aɪˈzeɪ.ʃən/",
+        "pos": "noun",
+        "bangla": "সভ্যতা",
+        "band6": "advanced society",
+        "collocation": "ancient civilisation",
+        "example": "The Indus Valley civilisation built remarkably sophisticated urban drainage systems.",
+        "exampleBn": "সিন্ধু সভ্যতা অত্যন্ত উন্নত নগর পয়ঃনিষ্কাশন ব্যবস্থা গড়ে তুলেছিল।",
+        "upgradePrompt": "Prolonged drought may have weakened the **advanced society** in the valley."
+      },
+      {
+        "word": "relic",
+        "phonetic": "/ˈrel.ɪk/",
+        "pos": "noun",
+        "bangla": "অতীতের অবশিষ্ট নিদর্শন",
+        "band6": "surviving object",
+        "collocation": "historical relic",
+        "example": "The stone aqueduct stands as an impressive relic of imperial engineering.",
+        "exampleBn": "পাথরের জলনালীটি সাম্রাজ্যিক প্রকৌশলের একটি চমৎকার নিদর্শন হিসেবে দাঁড়িয়ে আছে।",
+        "upgradePrompt": "A rusted compass was the only **surviving object** from the 18th-century vessel."
+      },
+      {
+        "word": "remnant",
+        "phonetic": "/ˈrem.nənt/",
+        "pos": "noun",
+        "bangla": "অবশিষ্টাংশ",
+        "band6": "small remaining part",
+        "collocation": "remnant of the past",
+        "example": "Only scattered remnants of the original defensive wall survive today.",
+        "exampleBn": "মূল প্রতিরক্ষা প্রাচীরের কেবল বিক্ষিপ্ত অবশিষ্টাংশ আজও টিকে আছে।",
+        "upgradePrompt": "Botanists studied a **small remaining part** of the ancient coastal woodland."
+      },
+      {
+        "word": "sedentary",
+        "phonetic": "/ˈsed.ən.tər.i/",
+        "pos": "adj",
+        "bangla": "স্থায়ীভাবে বসবাসকারী বা একস্থানে বসা",
+        "band6": "settled in one place",
+        "collocation": "sedentary lifestyle",
+        "example": "Early agriculture encouraged nomadic groups to adopt a sedentary existence.",
+        "exampleBn": "প্রাথমিক কৃষি যাযাবর গোষ্ঠীগুলোকে একস্থানে স্থায়ী বসবাসে উৎসাহিত করেছিল।",
+        "upgradePrompt": "Once grain farming spread, communities became **settled in one place**."
+      },
+      {
+        "word": "dynasty",
+        "phonetic": "/ˈdɪn.ə.sti/",
+        "pos": "noun",
+        "bangla": "রাজবংশ",
+        "band6": "ruling family line",
+        "collocation": "imperial dynasty",
+        "example": "Under the Tang dynasty, trade along the Silk Road flourished dramatically.",
+        "exampleBn": "তাং রাজবংশের অধীনে সিল্ক রোড ধরে বাণিজ্য ব্যাপকভাবে সমৃদ্ধ হয়েছিল।",
+        "upgradePrompt": "The palace was expanded by three rulers from the same **ruling family line**."
+      },
+      {
+        "word": "decipher",
+        "phonetic": "/dɪˈsaɪ.fər/",
+        "pos": "verb",
+        "bangla": "পাঠোদ্ধার করা",
+        "band6": "decode or figure out",
+        "collocation": "decipher ancient scripts",
+        "example": "Scholars used the Rosetta Stone to decipher Egyptian hieroglyphs.",
+        "exampleBn": "পণ্ডিতরা মিশরীয় হায়ারোগ্লিফের পাঠোদ্ধার করতে রোসেটা স্টোন ব্যবহার করেছিলেন।",
+        "upgradePrompt": "Linguists are still trying to **decode or figure out** the carved clay tablets."
+      }
+    ]
+  },
+  {
+    "packId": "reading-12",
+    "module": "reading",
+    "packNumber": 12,
+    "title": "Biology & Evolution",
+    "banglaSubtitle": "জীববিজ্ঞান ও বিবর্তন",
+    "words": [
+      {
+        "word": "adaptation",
+        "phonetic": "/ˌæd.æpˈteɪ.ʃən/",
+        "pos": "noun",
+        "bangla": "অভিযোজন বা খাপ খাইয়ে নেওয়া",
+        "band6": "survival adjustment",
+        "collocation": "evolutionary adaptation",
+        "example": "Thick blubber is a crucial evolutionary adaptation for Arctic marine mammals.",
+        "exampleBn": "পুরু চর্বির স্তর আর্কটিক সামুদ্রিক স্তন্যপায়ীদের জন্য একটি গুরুত্বপূর্ণ বিবর্তনীয় অভিযোজন।",
+        "upgradePrompt": "Cactus spines are a clever **survival adjustment** to reduce water loss."
+      },
+      {
+        "word": "mutation",
+        "phonetic": "/mjuːˈteɪ.ʃən/",
+        "pos": "noun",
+        "bangla": "জিনগত পরিবর্তন বা মিউটেশন",
+        "band6": "genetic change",
+        "collocation": "genetic mutation",
+        "example": "Occasionally, a random genetic mutation gives an organism a survival advantage.",
+        "exampleBn": "মাঝে মাঝে একটি আকস্মিক জিনগত পরিবর্তন কোনো জীবকে টিকে থাকার সুবিধা দেয়।",
+        "upgradePrompt": "Biologists traced the resistance to a single **genetic change** in the bacteria."
+      },
+      {
+        "word": "hereditary",
+        "phonetic": "/həˈred.ɪ.tər.i/",
+        "pos": "adj",
+        "bangla": "বংশগত",
+        "band6": "passed from parents",
+        "collocation": "hereditary traits",
+        "example": "Certain eye conditions are hereditary and appear across multiple generations.",
+        "exampleBn": "কিছু চোখের সমস্যা বংশগত এবং একাধিক প্রজন্মের মধ্যে দেখা যায়।",
+        "upgradePrompt": "Researchers investigated whether the allergy was **passed from parents**."
+      },
+      {
+        "word": "organism",
+        "phonetic": "/ˈɔː.ɡən.ɪ.zəm/",
+        "pos": "noun",
+        "bangla": "জীব বা প্রাণিসত্তা",
+        "band6": "living creature",
+        "collocation": "microscopic organism",
+        "example": "Deep-sea vents support bizarre organisms that thrive without sunlight.",
+        "exampleBn": "গভীর সমুদ্রের উষ্ণ ফাটলগুলো এমন অদ্ভুত জীবদের টিকিয়ে রাখে যারা সূর্যালোক ছাড়াই বাঁচে।",
+        "upgradePrompt": "Every **living creature** in the pond depends on clean oxygen levels."
+      },
+      {
+        "word": "predator",
+        "phonetic": "/ˈpred.ə.tər/",
+        "pos": "noun",
+        "bangla": "শিকারি প্রাণী",
+        "band6": "hunting animal",
+        "collocation": "apex predator",
+        "example": "Removing an apex predator can destabilise the entire food web.",
+        "exampleBn": "শীর্ষ শিকারি প্রাণী সরিয়ে নিলে পুরো খাদ্যশৃঙ্খল অস্থিতিশীল হয়ে পড়তে পারে।",
+        "upgradePrompt": "Small lizards freeze instantly when they spot a **hunting animal** overhead."
+      },
+      {
+        "word": "dormant",
+        "phonetic": "/ˈdɔː.mənt/",
+        "pos": "adj",
+        "bangla": "সুপ্ত বা নিষ্ক্রিয়",
+        "band6": "asleep or inactive",
+        "collocation": "remain dormant",
+        "example": "Some wild plant seeds can remain dormant underground for decades.",
+        "exampleBn": "কিছু বন্য উদ্ভিদের বীজ দশকের পর দশক মাটির নিচে সুপ্ত অবস্থায় থাকতে পারে।",
+        "upgradePrompt": "The fungus stays **asleep or inactive** until warm spring moisture arrives."
+      },
+      {
+        "word": "nocturnal",
+        "phonetic": "/nɒkˈtɜː.nəl/",
+        "pos": "adj",
+        "bangla": "নিশাচর",
+        "band6": "active at night",
+        "collocation": "nocturnal species",
+        "example": "Owls possess specialised feathers that allow silent flight during nocturnal hunting.",
+        "exampleBn": "প্যাঁচার বিশেষ পালক থাকে যা রাতের শিকারে নিঃশব্দে উড়তে সাহায্য করে।",
+        "upgradePrompt": "Bright city streetlights often confuse **active at night** moths and bats."
+      },
+      {
+        "word": "extinction",
+        "phonetic": "/ɪkˈstɪŋk.ʃən/",
+        "pos": "noun",
+        "bangla": "বিলুপ্তি",
+        "band6": "complete dying out",
+        "collocation": "mass extinction",
+        "example": "Habitat destruction has pushed hundreds of amphibian species toward extinction.",
+        "exampleBn": "আবাসস্থল ধ্বংস শত শত উভচর প্রজাতিকে বিলুপ্তির দিকে ঠেলে দিয়েছে।",
+        "upgradePrompt": "Conservation laws saved the island tortoise from **complete dying out**."
+      },
+      {
+        "word": "physiology",
+        "phonetic": "/ˌfɪz.iˈɒl.ə.dʒi/",
+        "pos": "noun",
+        "bangla": "শারীরতত্ত্ব",
+        "band6": "body functioning",
+        "collocation": "human physiology",
+        "example": "Astronauts undergo regular scans to study how zero gravity affects human physiology.",
+        "exampleBn": "শূন্য মাধ্যাকর্ষণ মানব শারীরতত্ত্বে কীভাবে প্রভাব ফেলে তা জানতে মহাকাশচারীদের নিয়মিত স্ক্যান করা হয়।",
+        "upgradePrompt": "High-altitude climbers show remarkable changes in their **body functioning**."
+      },
+      {
+        "word": "camouflage",
+        "phonetic": "/ˈkæm.ə.flɑːʒ/",
+        "pos": "noun",
+        "bangla": "ছদ্মবেশ বা পরিবেশের সাথে মিশে যাওয়া",
+        "band6": "natural disguise",
+        "collocation": "effective camouflage",
+        "example": "Cuttlefish alter their skin pigments rapidly for nearly invisible camouflage.",
+        "exampleBn": "কাটলফিশ প্রায় অদৃশ্য ছদ্মবেশ ধারণ করতে দ্রুত তাদের ত্বকের রঙ পরিবর্তন করে।",
+        "upgradePrompt": "White winter fur gives the Arctic fox **natural disguise** in the snow."
+      }
+    ]
+  },
+  {
+    "packId": "reading-13",
+    "module": "reading",
+    "packNumber": 13,
+    "title": "Economics & Trade",
+    "banglaSubtitle": "অর্থনীতি ও বাণিজ্য",
+    "words": [
+      {
+        "word": "inflation",
+        "phonetic": "/ɪnˈfleɪ.ʃən/",
+        "pos": "noun",
+        "bangla": "মুদ্রাস্ফীতি",
+        "band6": "rising general prices",
+        "collocation": "curb inflation",
+        "example": "Central banks often raise interest rates to curb persistent inflation.",
+        "exampleBn": "ক্রমাগত মুদ্রাস্ফীতি নিয়ন্ত্রণে কেন্দ্রীয় ব্যাংকগুলো প্রায়ই সুদের হার বাড়ায়।",
+        "upgradePrompt": "High **rising general prices** reduced household savings across the country."
+      },
+      {
+        "word": "subsidy",
+        "phonetic": "/ˈsʌb.sɪ.di/",
+        "pos": "noun",
+        "bangla": "ভর্তুকি বা সরকারি আর্থিক সহায়তা",
+        "band6": "government financial aid",
+        "collocation": "agricultural subsidy",
+        "example": "A generous solar subsidy encouraged homeowners to install rooftop panels.",
+        "exampleBn": "উদার সৌর ভর্তুকি বাড়ির মালিকদের ছাদে সোলার প্যানেল বসাতে উৎসাহিত করেছে।",
+        "upgradePrompt": "Local farmers relied on a **government financial aid** to afford modern seeds."
+      },
+      {
+        "word": "tariff",
+        "phonetic": "/ˈtær.ɪf/",
+        "pos": "noun",
+        "bangla": "আমদানি-রপ্তানি শুল্ক",
+        "band6": "import trade tax",
+        "collocation": "impose a tariff",
+        "example": "Imposing a steep tariff on steel raised costs for domestic carmakers.",
+        "exampleBn": "ইস্পাতের ওপর উচ্চ শুল্ক আরোপ দেশীয় গাড়ি নির্মাতাদের খরচ বাড়িয়ে দিয়েছে।",
+        "upgradePrompt": "The trade agreement removed the **import trade tax** on agricultural goods."
+      },
+      {
+        "word": "monopoly",
+        "phonetic": "/məˈnɒp.əl.i/",
+        "pos": "noun",
+        "bangla": "একচেটিয়া আধিপত্য",
+        "band6": "total market control",
+        "collocation": "break a monopoly",
+        "example": "Regulators stepped in to prevent a single software firm from holding a monopoly.",
+        "exampleBn": "একটি মাত্র সফটওয়্যার কোম্পানির একচেটিয়া আধিপত্য ঠেকাতে নিয়ন্ত্রক সংস্থা হস্তক্ষেপ করেছে।",
+        "upgradePrompt": "When one supplier holds **total market control**, consumers often pay more."
+      },
+      {
+        "word": "commodity",
+        "phonetic": "/kəˈmɒd.ə.ti/",
+        "pos": "noun",
+        "bangla": "বাণিজ্যিক পণ্য বা কাঁচামাল",
+        "band6": "traded raw material",
+        "collocation": "export commodity",
+        "example": "Coffee remains a vital export commodity for several tropical economies.",
+        "exampleBn": "কফি বেশ কয়েকটি গ্রীষ্মমণ্ডলীয় অর্থনীতির জন্য গুরুত্বপূর্ণ রপ্তানি পণ্য হিসেবে রয়ে গেছে।",
+        "upgradePrompt": "Copper is an essential **traded raw material** for electrical wiring."
+      },
+      {
+        "word": "recession",
+        "phonetic": "/rɪˈseʃ.ən/",
+        "pos": "noun",
+        "bangla": "অর্থনৈতিক মন্দা",
+        "band6": "economic downturn",
+        "collocation": "severe recession",
+        "example": "Consumer spending declined sharply during the two-year economic recession.",
+        "exampleBn": "দুই বছরের অর্থনৈতিক মন্দার সময় ভোক্তা ব্যয় তীব্রভাবে কমে গিয়েছিল।",
+        "upgradePrompt": "Small retailers struggled to stay open throughout the **economic downturn**."
+      },
+      {
+        "word": "lucrative",
+        "phonetic": "/ˈluː.krə.tɪv/",
+        "pos": "adj",
+        "bangla": "অত্যন্ত লাভজনক",
+        "band6": "very profitable",
+        "collocation": "lucrative market",
+        "example": "Eco-tourism has emerged as a lucrative source of revenue for coastal towns.",
+        "exampleBn": "ইকো-ট্যুরিজম উপকূলীয় শহরগুলোর জন্য অত্যন্ত লাভজনক আয়ের উৎস হিসেবে আবির্ভূত হয়েছে।",
+        "upgradePrompt": "Spice trading was once a **very profitable** business across Asia."
+      },
+      {
+        "word": "fiscal",
+        "phonetic": "/ˈfɪs.kəl/",
+        "pos": "adj",
+        "bangla": "রাজস্ব বা সরকারি অর্থব্যবস্থা-সংক্রান্ত",
+        "band6": "government budget",
+        "collocation": "fiscal policy",
+        "example": "Prudent fiscal policy helped the country stabilise its national debt.",
+        "exampleBn": "বিচক্ষণ রাজস্ব নীতি দেশটিকে তার জাতীয় ঋণ স্থিতিশীল করতে সাহায্য করেছে।",
+        "upgradePrompt": "The ministry published its **government budget** report at the end of March."
+      },
+      {
+        "word": "incentive",
+        "phonetic": "/ɪnˈsen.tɪv/",
+        "pos": "noun",
+        "bangla": "প্রণোদনা বা উৎসাহমূলক পুরস্কার",
+        "band6": "motivating reward",
+        "collocation": "financial incentive",
+        "example": "Tax breaks offer a strong financial incentive for companies to cut emissions.",
+        "exampleBn": "কর ছাড় কোম্পানিগুলোকে নির্গমন কমাতে শক্তিশালী আর্থিক প্রণোদনা দেয়।",
+        "upgradePrompt": "Free parking gave commuters little **motivating reward** to take the train."
+      },
+      {
+        "word": "deficit",
+        "phonetic": "/ˈdef.ɪ.sɪt/",
+        "pos": "noun",
+        "bangla": "ঘাটতি",
+        "band6": "budget shortfall",
+        "collocation": "trade deficit",
+        "example": "Rising energy imports widened the nation's annual trade deficit.",
+        "exampleBn": "জ্বালানি আমদানি বৃদ্ধি দেশের বার্ষিক বাণিজ্য ঘাটতি বাড়িয়ে দিয়েছে।",
+        "upgradePrompt": "Higher tax revenues helped shrink the city's **budget shortfall**."
+      }
+    ]
+  },
+  {
+    "packId": "reading-14",
+    "module": "reading",
+    "packNumber": 14,
+    "title": "Education & Learning",
+    "banglaSubtitle": "শিক্ষা ও শিখন",
+    "words": [
+      {
+        "word": "pedagogy",
+        "phonetic": "/ˈped.ə.ɡɒdʒ.i/",
+        "pos": "noun",
+        "bangla": "শিক্ষাদান পদ্ধতি ও তত্ত্ব",
+        "band6": "teaching method",
+        "collocation": "modern pedagogy",
+        "example": "Modern pedagogy emphasises active inquiry over passive memorisation.",
+        "exampleBn": "আধুনিক শিক্ষাদান পদ্ধতি মুখস্থ বিদ্যার চেয়ে সক্রিয় অনুসন্ধানের ওপর জোর দেয়।",
+        "upgradePrompt": "Teacher training programmes constantly update their **teaching method**."
+      },
+      {
+        "word": "curriculum",
+        "phonetic": "/kəˈrɪk.jə.ləm/",
+        "pos": "noun",
+        "bangla": "পাঠ্যক্রম",
+        "band6": "school course plan",
+        "collocation": "national curriculum",
+        "example": "Many schools have added coding and media literacy to the core curriculum.",
+        "exampleBn": "অনেক স্কুল মূল পাঠ্যক্রমে কোডিং এবং মিডিয়া লিটারেসি যুক্ত করেছে।",
+        "upgradePrompt": "Educators revised the **school course plan** to include climate science."
+      },
+      {
+        "word": "literacy",
+        "phonetic": "/ˈlɪt.ər.ə.si/",
+        "pos": "noun",
+        "bangla": "সাক্ষরতা বা দক্ষতা",
+        "band6": "reading and writing skill",
+        "collocation": "digital literacy",
+        "example": "Early storybook reading strongly predicts primary-school literacy rates.",
+        "exampleBn": "শৈশবে গল্পের বই পড়া প্রাথমিক বিদ্যালয়ের সাক্ষরতার হারের শক্তিশালী পূর্বাভাস দেয়।",
+        "upgradePrompt": "Community libraries play a huge role in raising adult **reading and writing skill**."
+      },
+      {
+        "word": "proficiency",
+        "phonetic": "/prəˈfɪʃ.ən.si/",
+        "pos": "noun",
+        "bangla": "উচ্চ দক্ষতা বা পারদর্শিতা",
+        "band6": "high skill level",
+        "collocation": "language proficiency",
+        "example": "Consistent immersion accelerates second-language proficiency far more than drills alone.",
+        "exampleBn": "শুধু অনুশীলনের চেয়ে নিয়মিত চর্চা দ্বিতীয় ভাষায় দক্ষতা অনেক দ্রুত বাড়ায়।",
+        "upgradePrompt": "The exam measures a candidate's **high skill level** in academic reading."
+      },
+      {
+        "word": "aptitude",
+        "phonetic": "/ˈæp.tɪ.tʃuːd/",
+        "pos": "noun",
+        "bangla": "স্বাভাবিক যোগ্যতা বা প্রবণতা",
+        "band6": "natural talent",
+        "collocation": "natural aptitude",
+        "example": "Even students with a natural aptitude for mathematics benefit from structured practice.",
+        "exampleBn": "গণিতে স্বাভাবিক প্রবণতা থাকা শিক্ষার্থীরাও সুশৃঙ্খল অনুশীলন থেকে উপকৃত হয়।",
+        "upgradePrompt": "She displayed an early **natural talent** for learning foreign accents."
+      },
+      {
+        "word": "vocational",
+        "phonetic": "/vəʊˈkeɪ.ʃən.əl/",
+        "pos": "adj",
+        "bangla": "বৃত্তিমূলক বা কর্মমুখী",
+        "band6": "job-focused",
+        "collocation": "vocational training",
+        "example": "Expanded vocational training equips graduates with practical engineering skills.",
+        "exampleBn": "বিস্তৃত বৃত্তিমূলক প্রশিক্ষণ স্নাতকদের ব্যবহারিক প্রকৌশল দক্ষতায় সমৃদ্ধ করে।",
+        "upgradePrompt": "Many countries invest heavily in **job-focused** colleges alongside universities."
+      },
+      {
+        "word": "didactic",
+        "phonetic": "/daɪˈdæk.tɪk/",
+        "pos": "adj",
+        "bangla": "শিক্ষামূলক বা উপদেশমূলক",
+        "band6": "intended to teach",
+        "collocation": "didactic approach",
+        "example": "Ancient fables served a didactic purpose by illustrating moral lessons.",
+        "exampleBn": "প্রাচীন উপকথাগুলো নৈতিক শিক্ষা তুলে ধরে শিক্ষামূলক উদ্দেশ্য পূরণ করত।",
+        "upgradePrompt": "Critics felt the documentary was too **intended to teach** rather than engaging."
+      },
+      {
+        "word": "mentorship",
+        "phonetic": "/ˈmen.tɔː.ʃɪp/",
+        "pos": "noun",
+        "bangla": "পরামর্শদান বা মেন্টরশিপ",
+        "band6": "expert guidance",
+        "collocation": "peer mentorship",
+        "example": "Structured mentorship programmes significantly reduce first-year university dropout rates.",
+        "exampleBn": "সুশৃঙ্খল মেন্টরশিপ কর্মসূচি বিশ্ববিদ্যালয়ের প্রথম বর্ষে ঝরে পড়ার হার উল্লেখযোগ্যভাবে কমায়।",
+        "upgradePrompt": "Young researchers gain confidence through **expert guidance** from senior staff."
+      },
+      {
+        "word": "foster",
+        "phonetic": "/ˈfɒs.tər/",
+        "pos": "verb",
+        "bangla": "লালন করা বা বিকাশে সহায়তা করা",
+        "band6": "encourage growth of",
+        "collocation": "foster creativity",
+        "example": "Open-ended science projects foster curiosity and independent problem-solving.",
+        "exampleBn": "উন্মুক্ত বিজ্ঞান প্রকল্পগুলো কৌতূহল এবং স্বাধীন সমস্যা সমাধানের ক্ষমতা বাড়ায়।",
+        "upgradePrompt": "Supportive classrooms **encourage growth of** teamwork among students."
+      },
+      {
+        "word": "holistic",
+        "phonetic": "/həʊˈlɪs.tɪk/",
+        "pos": "adj",
+        "bangla": "সামগ্রিক বা পূর্ণাঙ্গ",
+        "band6": "whole-picture",
+        "collocation": "holistic education",
+        "example": "A holistic approach to schooling nurtures emotional wellbeing alongside academic grades.",
+        "exampleBn": "শিক্ষায় সামগ্রিক দৃষ্টিভঙ্গি একাডেমিক ফলাফলের পাশাপাশি মানসিক সুস্থতাকেও লালন করে।",
+        "upgradePrompt": "Universities increasingly use a **whole-picture** review during admissions."
+      }
+    ]
+  },
+  {
+    "packId": "reading-15",
+    "module": "reading",
+    "packNumber": 15,
+    "title": "Health & Medicine",
+    "banglaSubtitle": "স্বাস্থ্য ও চিকিৎসা",
+    "words": [
+      {
+        "word": "chronic",
+        "phonetic": "/ˈkrɒn.ɪk/",
+        "pos": "adj",
+        "bangla": "দীর্ঘস্থায়ী (রোগ বা সমস্যা)",
+        "band6": "long-lasting",
+        "collocation": "chronic illness",
+        "example": "Preventive check-ups help patients manage chronic conditions such as diabetes.",
+        "exampleBn": "প্রতিরোধমূলক স্বাস্থ্য পরীক্ষা রোগীদের ডায়াবেটিসের মতো দীর্ঘস্থায়ী রোগ নিয়ন্ত্রণে সাহায্য করে।",
+        "upgradePrompt": "Poor desk posture can lead to **long-lasting** back pain."
+      },
+      {
+        "word": "pathogen",
+        "phonetic": "/ˈpæθ.ə.dʒən/",
+        "pos": "noun",
+        "bangla": "রোগসৃষ্টিকারী জীবাণু",
+        "band6": "disease-causing germ",
+        "collocation": "airborne pathogen",
+        "example": "Hospital ventilation systems are designed to filter out airborne pathogens.",
+        "exampleBn": "হাসপাতালের ভেন্টিলেশন ব্যবস্থা বায়ুবাহিত রোগজীবাণু ছেঁকে ফেলার জন্য তৈরি করা হয়।",
+        "upgradePrompt": "Boiling water kills nearly every harmful **disease-causing germ**."
+      },
+      {
+        "word": "diagnostic",
+        "phonetic": "/ˌdaɪ.əɡˈnɒs.tɪk/",
+        "pos": "adj",
+        "bangla": "রোগ নির্ণয়সংক্রান্ত",
+        "band6": "disease-identifying",
+        "collocation": "diagnostic tool",
+        "example": "Portable diagnostic scanners allow rural clinics to detect infections quickly.",
+        "exampleBn": "পোর্টেবল ডায়াগনস্টিক স্ক্যানার গ্রামীণ ক্লিনিকগুলোকে দ্রুত সংক্রমণ শনাক্ত করতে সাহায্য করে।",
+        "upgradePrompt": "Blood tests remain an essential **disease-identifying** procedure."
+      },
+      {
+        "word": "remedy",
+        "phonetic": "/ˈrem.ə.di/",
+        "pos": "noun",
+        "bangla": "প্রতিকার বা নিরাময়",
+        "band6": "cure or treatment",
+        "collocation": "herbal remedy",
+        "example": "Pharmacologists often investigate traditional herbal remedies for active compounds.",
+        "exampleBn": "ফার্মাকোলজিস্টরা সক্রিয় উপাদানের জন্য প্রায়ই ঐতিহ্যবাহী ভেষজ প্রতিকার নিয়ে গবেষণা করেন।",
+        "upgradePrompt": "Rest and hydration are the simplest **cure or treatment** for mild fatigue."
+      },
+      {
+        "word": "immunity",
+        "phonetic": "/ɪˈmjuː.nə.ti/",
+        "pos": "noun",
+        "bangla": "রোগ প্রতিরোধ ক্ষমতা",
+        "band6": "body protection",
+        "collocation": "herd immunity",
+        "example": "Childhood vaccination campaigns build widespread immunity against measles.",
+        "exampleBn": "শৈশবের টিকাদান কর্মসূচি হামের বিরুদ্ধে ব্যাপক রোগ প্রতিরোধ ক্ষমতা গড়ে তোলে।",
+        "upgradePrompt": "A balanced diet supports natural **body protection** during winter."
+      },
+      {
+        "word": "epidemic",
+        "phonetic": "/ˌep.ɪˈdem.ɪk/",
+        "pos": "noun",
+        "bangla": "মহামারি বা ব্যাপক প্রাদুর্ভাব",
+        "band6": "rapid disease outbreak",
+        "collocation": "contain an epidemic",
+        "example": "Early contact tracing helped health officials contain the regional flu epidemic.",
+        "exampleBn": "প্রাথমিক কন্টাক্ট ট্রেসিং স্বাস্থ্য কর্মকর্তাদের আঞ্চলিক ফ্লু প্রাদুর্ভাব নিয়ন্ত্রণে সাহায্য করেছে।",
+        "upgradePrompt": "Clean water networks stopped the cholera **rapid disease outbreak**."
+      },
+      {
+        "word": "therapeutic",
+        "phonetic": "/ˌθer.əˈpjuː.tɪk/",
+        "pos": "adj",
+        "bangla": "নিরাময়কারী বা চিকিৎসামূলক",
+        "band6": "healing",
+        "collocation": "therapeutic benefits",
+        "example": "Spending time in woodland parks offers measurable therapeutic benefits for stress.",
+        "exampleBn": "বনজ উদ্যানে সময় কাটানো মানসিক চাপের জন্য পরিমাপযোগ্য নিরাময়মূলক উপকার দেয়।",
+        "upgradePrompt": "Music therapy has proven **healing** effects for stroke recovery patients."
+      },
+      {
+        "word": "sedation",
+        "phonetic": "/sɪˈdeɪ.ʃən/",
+        "pos": "noun",
+        "bangla": "অচেতন বা শান্ত করার প্রক্রিয়া",
+        "band6": "medical calming",
+        "collocation": "mild sedation",
+        "example": "Modern dental clinics use mild sedation to keep anxious patients comfortable.",
+        "exampleBn": "আধুনিক ডেন্টাল ক্লিনিকগুলো উদ্বিগ্ন রোগীদের আরামদায়ক রাখতে হালকা সিডেশন ব্যবহার করে।",
+        "upgradePrompt": "The minor operation was performed safely under light **medical calming**."
+      },
+      {
+        "word": "malnutrition",
+        "phonetic": "/ˌmæl.njuːˈtrɪʃ.ən/",
+        "pos": "noun",
+        "bangla": "অপুষ্টি",
+        "band6": "poor nutrition",
+        "collocation": "combat malnutrition",
+        "example": "School meal programmes play a crucial role in reducing childhood malnutrition.",
+        "exampleBn": "স্কুলের খাবার কর্মসূচি শিশুদের অপুষ্টি কমাতে গুরুত্বপূর্ণ ভূমিকা পালন করে।",
+        "upgradePrompt": "Iron-fortified grains help prevent **poor nutrition** in developing areas."
+      },
+      {
+        "word": "longevity",
+        "phonetic": "/lɒnˈdʒev.ə.ti/",
+        "pos": "noun",
+        "bangla": "দীর্ঘায়ু",
+        "band6": "long life",
+        "collocation": "human longevity",
+        "example": "Researchers link Mediterranean diets and strong social ties to remarkable longevity.",
+        "exampleBn": "গবেষকরা ভূমধ্যসাগরীয় খাদ্যাভ্যাস ও দৃঢ় সামাজিক বন্ধনকে দীর্ঘায়ুর সাথে যুক্ত করেন।",
+        "upgradePrompt": "Advances in antibiotics dramatically increased average **long life**."
+      }
+    ]
+  },
+  {
+    "packId": "reading-16",
+    "module": "reading",
+    "packNumber": 16,
+    "title": "Energy & Sustainability",
+    "banglaSubtitle": "শক্তি ও টেকসই উন্নয়ন",
+    "words": [
+      {
+        "word": "renewable",
+        "phonetic": "/rɪˈnjuː.ə.bəl/",
+        "pos": "adj",
+        "bangla": "নবায়নযোগ্য",
+        "band6": "naturally replaced",
+        "collocation": "renewable energy",
+        "example": "Falling panel prices have made renewable electricity cheaper than coal in many regions.",
+        "exampleBn": "প্যানেলের দাম কমে যাওয়ায় অনেক অঞ্চলে নবায়নযোগ্য বিদ্যুৎ কয়লার চেয়ে সস্তা হয়ে উঠেছে।",
+        "upgradePrompt": "Nations are shifting toward **naturally replaced** power sources like wind."
+      },
+      {
+        "word": "finite",
+        "phonetic": "/ˈfaɪ.naɪt/",
+        "pos": "adj",
+        "bangla": "সীমিত বা সসীম",
+        "band6": "limited in supply",
+        "collocation": "finite resources",
+        "example": "Because fossil fuels are finite, industries must plan long-term alternatives.",
+        "exampleBn": "জীবাশ্ম জ্বালানি সীমিত হওয়ায় শিল্পপ্রতিষ্ঠানগুলোকে দীর্ঘমেয়াদী বিকল্প পরিকল্পনা করতে হবে।",
+        "upgradePrompt": "Rare earth metals are **limited in supply** and must be recycled carefully."
+      },
+      {
+        "word": "geothermal",
+        "phonetic": "/ˌdʒiː.əʊˈθɜː.məl/",
+        "pos": "adj",
+        "bangla": "ভূ-তাপীয়",
+        "band6": "underground heat",
+        "collocation": "geothermal power",
+        "example": "Iceland heats nearly all of its homes using clean geothermal energy.",
+        "exampleBn": "আইসল্যান্ড পরিচ্ছন্ন ভূ-তাপীয় শক্তি ব্যবহার করে প্রায় সব ঘর উষ্ণ রাখে।",
+        "upgradePrompt": "Volcanic regions are ideal for tapping **underground heat** for electricity."
+      },
+      {
+        "word": "conservation",
+        "phonetic": "/ˌkɒn.səˈveɪ.ʃən/",
+        "pos": "noun",
+        "bangla": "সংরক্ষণ",
+        "band6": "careful protection",
+        "collocation": "energy conservation",
+        "example": "Smart thermostats promote household energy conservation during peak winter months.",
+        "exampleBn": "স্মার্ট থার্মোস্ট্যাট শীতের ব্যস্ত মাসগুলোতে গৃহস্থালির শক্তি সংরক্ষণে সহায়তা করে।",
+        "upgradePrompt": "Water **careful protection** campaigns reduced city consumption by fifteen percent."
+      },
+      {
+        "word": "viable",
+        "phonetic": "/ˈvaɪ.ə.bəl/",
+        "pos": "adj",
+        "bangla": "বাস্তবসম্মত ও কার্যকর",
+        "band6": "workable and practical",
+        "collocation": "economically viable",
+        "example": "Improved turbine designs made offshore wind farms economically viable.",
+        "exampleBn": "উন্নত টারবাইন নকশা সমুদ্রতীরবর্তী বায়ুবিদ্যুৎ কেন্দ্রগুলোকে অর্থনৈতিকভাবে কার্যকর করে তুলেছে।",
+        "upgradePrompt": "Hydrogen trains are becoming a **workable and practical** option for rail lines."
+      },
+      {
+        "word": "harness",
+        "phonetic": "/ˈhɑː.nɪs/",
+        "pos": "verb",
+        "bangla": "কাজে লাগানো বা নিয়ন্ত্রণ করা",
+        "band6": "capture and use",
+        "collocation": "harness tidal power",
+        "example": "Coastal engineers designed underwater turbines to harness strong ocean tides.",
+        "exampleBn": "উপকূলীয় প্রকৌশলীরা শক্তিশালী সমুদ্রের জোয়ার কাজে লাগাতে পানির নিচে টারবাইন তৈরি করেছেন।",
+        "upgradePrompt": "Desert countries are building mirrors to **capture and use** intense sunlight."
+      },
+      {
+        "word": "efficiency",
+        "phonetic": "/ɪˈfɪʃ.ən.si/",
+        "pos": "noun",
+        "bangla": "কর্মদক্ষতা বা সাশ্রয়িতা",
+        "band6": "less-waste performance",
+        "collocation": "fuel efficiency",
+        "example": "Better building insulation dramatically raises heating efficiency in cold climates.",
+        "exampleBn": "উন্নত ভবন ইনসুলেশন শীতল জলবায়ুতে তাপ সাশ্রয়িতা নাটকীয়ভাবে বাড়ায়।",
+        "upgradePrompt": "LED bulbs offer far greater **less-waste performance** than older lamps."
+      },
+      {
+        "word": "emission",
+        "phonetic": "/ɪˈmɪʃ.ən/",
+        "pos": "noun",
+        "bangla": "নির্গমন বা গ্যাস নিঃসরণ",
+        "band6": "gas release",
+        "collocation": "carbon emission",
+        "example": "Electrifying public buses significantly lowers urban carbon emissions.",
+        "exampleBn": "গণপরিবহন বাস বৈদ্যুতিকীকরণ শহরের কার্বন নির্গমন উল্লেখযোগ্যভাবে কমায়।",
+        "upgradePrompt": "Factories installed filters to cut harmful **gas release** into the air."
+      },
+      {
+        "word": "transition",
+        "phonetic": "/trænˈzɪʃ.ən/",
+        "pos": "noun",
+        "bangla": "রূপান্তর বা উত্তরণ",
+        "band6": "gradual shift",
+        "collocation": "energy transition",
+        "example": "A smooth transition to green power requires retraining fossil-fuel workers.",
+        "exampleBn": "সবুজ শক্তিতে মসৃণ রূপান্তরের জন্য জীবাশ্ম-জ্বালানি কর্মীদের পুনঃপ্রশিক্ষণ প্রয়োজন।",
+        "upgradePrompt": "The nation announced a ten-year **gradual shift** away from single-use plastics."
+      },
+      {
+        "word": "replenish",
+        "phonetic": "/rɪˈplen.ɪʃ/",
+        "pos": "verb",
+        "bangla": "পুনরায় পূর্ণ করা",
+        "band6": "refill naturally",
+        "collocation": "replenish groundwater",
+        "example": "Seasonal monsoon rains replenish depleted aquifers across the agricultural basin.",
+        "exampleBn": "মৌসুমি বর্ষার বৃষ্টি কৃষি অববাহিকার ক্ষয়িষ্ণু ভূগর্ভস্থ জলাধার পুনরায় পূর্ণ করে।",
+        "upgradePrompt": "Sustainable forestry ensures new trees **refill naturally** harvested timber."
+      }
+    ]
+  },
+  {
+    "packId": "reading-17",
+    "module": "reading",
+    "packNumber": 17,
+    "title": "Language & Culture",
+    "banglaSubtitle": "ভাষা ও সংস্কৃতি",
+    "words": [
+      {
+        "word": "vernacular",
+        "phonetic": "/vəˈnæk.jə.lər/",
+        "pos": "noun",
+        "bangla": "স্থানীয় বা প্রাত্যহিক ভাষা",
+        "band6": "everyday local language",
+        "collocation": "local vernacular",
+        "example": "Printing books in the local vernacular made literature accessible to ordinary citizens.",
+        "exampleBn": "স্থানীয় ভাষায় বই ছাপানো সাধারণ নাগরিকদের জন্য সাহিত্যকে সহজলভ্য করে তুলেছিল।",
+        "upgradePrompt": "Poets began writing in the **everyday local language** rather than classical Latin."
+      },
+      {
+        "word": "dialect",
+        "phonetic": "/ˈdaɪ.ə.lekt/",
+        "pos": "noun",
+        "bangla": "আঞ্চলিক উপভাষা",
+        "band6": "regional speech form",
+        "collocation": "regional dialect",
+        "example": "Mountainous terrain preserved dozens of distinct regional dialects for centuries.",
+        "exampleBn": "পাহাড়ি ভূপ্রকৃতি শতাব্দীর পর শতাব্দী ধরে বহু স্বতন্ত্র আঞ্চলিক উপভাষা সংরক্ষণ করেছে।",
+        "upgradePrompt": "Audio archives are recording elderly speakers of the island's **regional speech form**."
+      },
+      {
+        "word": "assimilate",
+        "phonetic": "/əˈsɪm.ɪ.leɪt/",
+        "pos": "verb",
+        "bangla": "মিশে যাওয়া বা আত্মীকরণ করা",
+        "band6": "blend into a culture",
+        "collocation": "assimilate into society",
+        "example": "Immigrant communities often preserve traditions even as they assimilate into local life.",
+        "exampleBn": "অভিবাসী সম্প্রদায়গুলো স্থানীয় জীবনে মিশে যাওয়ার পরও প্রায়ই ঐতিহ্য ধরে রাখে।",
+        "upgradePrompt": "Newcomers gradually **blend into a culture** while sharing their own cuisine."
+      },
+      {
+        "word": "heritage",
+        "phonetic": "/ˈher.ɪ.tɪdʒ/",
+        "pos": "noun",
+        "bangla": "ঐতিহ্য",
+        "band6": "cultural legacy",
+        "collocation": "cultural heritage",
+        "example": "UNESCO grants help protect fragile architectural heritage from urban demolition.",
+        "exampleBn": "ইউনেস্কোর অনুদান ভঙ্গুর স্থাপত্য ঐতিহ্যকে নগর ধ্বংসযজ্ঞ থেকে রক্ষা করতে সাহায্য করে।",
+        "upgradePrompt": "Folk dances form an irreplaceable part of the nation's **cultural legacy**."
+      },
+      {
+        "word": "nuance",
+        "phonetic": "/ˈnjuː.ɑːns/",
+        "pos": "noun",
+        "bangla": "সূক্ষ্ম পার্থক্য বা ভাবগত বৈচিত্র্য",
+        "band6": "subtle difference",
+        "collocation": "capture the nuance",
+        "example": "Automated translators still struggle to capture the emotional nuance of poetry.",
+        "exampleBn": "স্বয়ংক্রিয় অনুবাদকগুলো এখনো কবিতার আবেগীয় সূক্ষ্মতা ধরতে হিমশিম খায়।",
+        "upgradePrompt": "Skilled interpreters notice every **subtle difference** in a speaker's tone."
+      },
+      {
+        "word": "etymology",
+        "phonetic": "/ˌet.ɪˈmɒl.ə.dʒi/",
+        "pos": "noun",
+        "bangla": "শব্দের উৎপত্তি ও ইতিহাস",
+        "band6": "word origin",
+        "collocation": "trace the etymology",
+        "example": "Studying the etymology of trade terms reveals centuries of cultural exchange.",
+        "exampleBn": "বাণিজ্যিক শব্দের উৎপত্তি অধ্যয়ন শতাব্দী প্রাচীন সাংস্কৃতিক বিনিময়ের পরিচয় দেয়।",
+        "upgradePrompt": "The dictionary explains the **word origin** of borrowed scientific nouns."
+      },
+      {
+        "word": "syntax",
+        "phonetic": "/ˈsɪn.tæks/",
+        "pos": "noun",
+        "bangla": "বাক্যগঠন বিধি",
+        "band6": "sentence structure",
+        "collocation": "complex syntax",
+        "example": "Children absorb the basic syntax of their mother tongue without formal lessons.",
+        "exampleBn": "শিশুরা আনুষ্ঠানিক পাঠ ছাড়াই মাতৃভাষার মৌলিক বাক্যগঠন বিধি আয়ত্ত করে।",
+        "upgradePrompt": "Legal documents are often difficult to read because of dense **sentence structure**."
+      },
+      {
+        "word": "multilingual",
+        "phonetic": "/ˌmʌl.tiˈlɪŋ.ɡwəl/",
+        "pos": "adj",
+        "bangla": "বহুভাষিক",
+        "band6": "speaking several languages",
+        "collocation": "multilingual society",
+        "example": "Port cities have historically thrived as vibrant multilingual trading hubs.",
+        "exampleBn": "বন্দর শহরগুলো ঐতিহাসিকভাবে প্রাণবন্ত বহুভাষিক বাণিজ্য কেন্দ্র হিসেবে সমৃদ্ধ হয়েছে।",
+        "upgradePrompt": "The hospital hired **speaking several languages** staff to assist international patients."
+      },
+      {
+        "word": "folklore",
+        "phonetic": "/ˈfəʊk.lɔːr/",
+        "pos": "noun",
+        "bangla": "লোককাহিনি ও লোকসংস্কৃতি",
+        "band6": "traditional stories",
+        "collocation": "oral folklore",
+        "example": "Oral folklore often encodes practical ecological knowledge about seasonal weather.",
+        "exampleBn": "মৌখিক লোককাহিনিতে প্রায়ই মৌসুমি আবহাওয়া সম্পর্কে ব্যবহারিক পরিবেশগত জ্ঞান নিহিত থাকে।",
+        "upgradePrompt": "Anthropologists collected **traditional stories** from remote mountain villages."
+      },
+      {
+        "word": "discourse",
+        "phonetic": "/ˈdɪs.kɔːs/",
+        "pos": "noun",
+        "bangla": "বক্তব্য বা আনুষ্ঠানিক আলোচনা",
+        "band6": "public discussion",
+        "collocation": "academic discourse",
+        "example": "Social media platforms have fundamentally altered the pace of political discourse.",
+        "exampleBn": "সোশ্যাল মিডিয়া প্ল্যাটফর্মগুলো রাজনৈতিক আলোচনার গতিকে আমূল বদলে দিয়েছে।",
+        "upgradePrompt": "Clear definitions are essential for productive **public discussion**."
+      }
+    ]
+  },
+  {
+    "packId": "reading-18",
+    "module": "reading",
+    "packNumber": 18,
+    "title": "Law, Policy & Ethics",
+    "banglaSubtitle": "আইন, নীতি ও নৈতিকতা",
+    "words": [
+      {
+        "word": "legislation",
+        "phonetic": "/ˌledʒ.ɪˈsleɪ.ʃən/",
+        "pos": "noun",
+        "bangla": "আইন প্রণয়ন বা আইনসমূহ",
+        "band6": "official laws",
+        "collocation": "enact legislation",
+        "example": "Parliament enacted strict data-privacy legislation to protect online consumers.",
+        "exampleBn": "অনলাইন ভোক্তাদের সুরক্ষায় সংসদ কঠোর ডেটা-গোপনীয়তা আইন প্রণয়ন করেছে।",
+        "upgradePrompt": "Environmental groups called for tougher **official laws** on factory waste."
+      },
+      {
+        "word": "jurisdiction",
+        "phonetic": "/ˌdʒʊə.rɪsˈdɪk.ʃən/",
+        "pos": "noun",
+        "bangla": "আইনি এখতিয়ার বা অধিক্ষেত্র",
+        "band6": "legal authority area",
+        "collocation": "fall under jurisdiction",
+        "example": "Cross-border cybercrime is hard to prosecute because it spans multiple jurisdictions.",
+        "exampleBn": "সীমান্তপারের সাইবার অপরাধ একাধিক এখতিয়ারের অন্তর্ভুক্ত হওয়ায় এর বিচার করা কঠিন।",
+        "upgradePrompt": "The coastal park falls outside the city council's **legal authority area**."
+      },
+      {
+        "word": "mandate",
+        "phonetic": "/ˈmæn.deɪt/",
+        "pos": "verb",
+        "bangla": "আইনত বাধ্যতামূলক করা",
+        "band6": "officially require",
+        "collocation": "mandate safety checks",
+        "example": "New building codes mandate solar-ready roofs on all commercial developments.",
+        "exampleBn": "নতুন ভবন বিধিমালা সব বাণিজ্যিক স্থাপনায় সৌর-উপযোগী ছাদ বাধ্যতামূলক করেছে।",
+        "upgradePrompt": "Health authorities **officially require** clear allergen labels on packaged food."
+      },
+      {
+        "word": "compliance",
+        "phonetic": "/kəmˈplaɪ.əns/",
+        "pos": "noun",
+        "bangla": "আইন বা নিয়ম মেনে চলা",
+        "band6": "following the rules",
+        "collocation": "strict compliance",
+        "example": "Regular inspections ensure factory compliance with workplace safety standards.",
+        "exampleBn": "নিয়মিত পরিদর্শন কর্মক্ষেত্রের নিরাপত্তা মানদণ্ডের সাথে কারখানার সম্মতি নিশ্চিত করে।",
+        "upgradePrompt": "Airlines face heavy fines if they fail to maintain **following the rules**."
+      },
+      {
+        "word": "ethical",
+        "phonetic": "/ˈeθ.ɪ.kəl/",
+        "pos": "adj",
+        "bangla": "নৈতিক",
+        "band6": "morally right",
+        "collocation": "ethical dilemma",
+        "example": "Gene-editing technologies raise complex ethical questions for medical boards.",
+        "exampleBn": "জিন-এডিটিং প্রযুক্তি মেডিকেল বোর্ডগুলোর জন্য জটিল নৈতিক প্রশ্ন উত্থাপন করে।",
+        "upgradePrompt": "Shoppers increasingly favour brands with **morally right** sourcing practices."
+      },
+      {
+        "word": "sanction",
+        "phonetic": "/ˈsæŋk.ʃən/",
+        "pos": "noun",
+        "bangla": "শাস্তিমূলক নিষেধাজ্ঞা",
+        "band6": "official penalty",
+        "collocation": "economic sanction",
+        "example": "Companies caught dumping toxic waste face severe financial sanctions.",
+        "exampleBn": "বিষাক্ত বর্জ্য ফেলার অভিযোগে ধরা পড়া কোম্পানিগুলো কঠোর আর্থিক শাস্তির মুখে পড়ে।",
+        "upgradePrompt": "International bodies imposed an **official penalty** on illegal wildlife traders."
+      },
+      {
+        "word": "amendment",
+        "phonetic": "/əˈmend.mənt/",
+        "pos": "noun",
+        "bangla": "সংশোধনী",
+        "band6": "official rule change",
+        "collocation": "constitutional amendment",
+        "example": "Lawmakers passed an amendment expanding parental leave for small-business staff.",
+        "exampleBn": "আইনপ্রণেতারা ক্ষুদ্র ব্যবসার কর্মীদের জন্য অভিভাবকীয় ছুটি বাড়িয়ে একটি সংশোধনী পাস করেছেন।",
+        "upgradePrompt": "The committee proposed an **official rule change** to update copyright terms."
+      },
+      {
+        "word": "litigation",
+        "phonetic": "/ˌlɪt.ɪˈɡeɪ.ʃən/",
+        "pos": "noun",
+        "bangla": "মামলা-মোকদ্দমা",
+        "band6": "court legal action",
+        "collocation": "costly litigation",
+        "example": "Mediation helps businesses settle patent disputes without costly litigation.",
+        "exampleBn": "মধ্যস্থতা ব্যবসাগুলোকে ব্যয়বহুল মামলা-মোকদ্দমা ছাড়াই পেটেন্ট বিরোধ নিষ্পত্তি করতে সাহায্য করে।",
+        "upgradePrompt": "Both sides preferred a quick settlement over years of **court legal action**."
+      },
+      {
+        "word": "equitable",
+        "phonetic": "/ˈek.wɪ.tə.bəl/",
+        "pos": "adj",
+        "bangla": "ন্যায্য ও সমতাভিত্তিক",
+        "band6": "fair and balanced",
+        "collocation": "equitable distribution",
+        "example": "Public libraries ensure equitable access to digital knowledge for every resident.",
+        "exampleBn": "গণগ্রন্থাগারগুলো প্রতিটি বাসিন্দার জন্য ডিজিটাল জ্ঞানে ন্যায্য প্রবেশাধিকার নিশ্চিত করে।",
+        "upgradePrompt": "Water treaties aim to create a **fair and balanced** sharing of river flows."
+      },
+      {
+        "word": "stringent",
+        "phonetic": "/ˈstrɪn.dʒənt/",
+        "pos": "adj",
+        "bangla": "কঠোর ও অনমনীয়",
+        "band6": "very strict",
+        "collocation": "stringent standards",
+        "example": "Pharmaceutical products must pass stringent clinical trials before approval.",
+        "exampleBn": "অনুমোদনের আগে ওষুধপণ্যগুলোকে কঠোর ক্লিনিক্যাল পরীক্ষায় উত্তীর্ণ হতে হয়।",
+        "upgradePrompt": "The aviation industry operates under **very strict** maintenance rules."
+      }
+    ]
+  },
+  {
+    "packId": "reading-19",
+    "module": "reading",
+    "packNumber": 19,
+    "title": "Agriculture & Food",
+    "banglaSubtitle": "কৃষি ও খাদ্য",
+    "words": [
+      {
+        "word": "cultivate",
+        "phonetic": "/ˈkʌl.tɪ.veɪt/",
+        "pos": "verb",
+        "bangla": "চাষাবাদ করা",
+        "band6": "grow crops",
+        "collocation": "cultivate farmland",
+        "example": "Highland farmers terrace steep slopes to cultivate tea and terraced rice.",
+        "exampleBn": "পাহাড়ি কৃষকরা চা ও ধান চাষ করার জন্য খাড়া ঢালে ধাপ তৈরি করেন।",
+        "upgradePrompt": "Ancient settlers learned to **grow crops** along fertile river valleys."
+      },
+      {
+        "word": "arable",
+        "phonetic": "/ˈær.ə.bəl/",
+        "pos": "adj",
+        "bangla": "চাষযোগ্য",
+        "band6": "suitable for farming",
+        "collocation": "arable land",
+        "example": "Rapid urbanisation has steadily reduced the amount of available arable land.",
+        "exampleBn": "দ্রুত নগরায়ণ ক্রমাগত চাষযোগ্য জমির পরিমাণ কমিয়ে দিচ্ছে।",
+        "upgradePrompt": "Only a small fraction of the rocky island is **suitable for farming**."
+      },
+      {
+        "word": "irrigation",
+        "phonetic": "/ˌɪr.ɪˈɡeɪ.ʃən/",
+        "pos": "noun",
+        "bangla": "সেচ ব্যবস্থা",
+        "band6": "crop watering system",
+        "collocation": "drip irrigation",
+        "example": "Precision drip irrigation cuts agricultural water waste by up to half.",
+        "exampleBn": "নিখুঁত ড্রিপ সেচ ব্যবস্থা কৃষিকাজে পানির অপচয় অর্ধেক পর্যন্ত কমিয়ে দেয়।",
+        "upgradePrompt": "Ancient canals provided a reliable **crop watering system** in dry months."
+      },
+      {
+        "word": "yield",
+        "phonetic": "/jiːld/",
+        "pos": "noun",
+        "bangla": "ফসলের ফলন বা উৎপাদন",
+        "band6": "harvest output",
+        "collocation": "crop yield",
+        "example": "Drought-tolerant wheat varieties have stabilised annual crop yields.",
+        "exampleBn": "খরা-সহনশীল গমের জাতগুলো বার্ষিক ফসলের ফলন স্থিতিশীল করেছে।",
+        "upgradePrompt": "Organic compost steadily improved the orchard's **harvest output**."
+      },
+      {
+        "word": "pesticide",
+        "phonetic": "/ˈpes.tɪ.saɪd/",
+        "pos": "noun",
+        "bangla": "কীটনাশক",
+        "band6": "insect-killing chemical",
+        "collocation": "pesticide runoff",
+        "example": "Excessive pesticide use can harm vital pollinators such as wild bees.",
+        "exampleBn": "অতিরিক্ত কীটনাশক ব্যবহার বন্য মৌমাছির মতো গুরুত্বপূর্ণ পরাগায়নকারীদের ক্ষতি করতে পারে।",
+        "upgradePrompt": "Many organic farms avoid synthetic **insect-killing chemical** sprays."
+      },
+      {
+        "word": "famine",
+        "phonetic": "/ˈfæm.ɪn/",
+        "pos": "noun",
+        "bangla": "দুর্ভিক্ষ",
+        "band6": "severe food shortage",
+        "collocation": "prevent famine",
+        "example": "Improved grain storage and transport networks have helped prevent regional famines.",
+        "exampleBn": "উন্নত শস্য সংরক্ষণ ও পরিবহন নেটওয়ার্ক আঞ্চলিক দুর্ভিক্ষ প্রতিরোধে সাহায্য করেছে।",
+        "upgradePrompt": "Repeated harvest failures triggered a widespread **severe food shortage**."
+      },
+      {
+        "word": "fertile",
+        "phonetic": "/ˈfɜː.taɪl/",
+        "pos": "adj",
+        "bangla": "উর্বর",
+        "band6": "rich for growing",
+        "collocation": "fertile soil",
+        "example": "Volcanic ash creates remarkably fertile soil prized by vineyard growers.",
+        "exampleBn": "আগ্নেয়গিরির ছাই অত্যন্ত উর্বর মাটি তৈরি করে যা আঙুর চাষিদের কাছে মূল্যবান।",
+        "upgradePrompt": "Seasonal river floods leave behind **rich for growing** silt every year."
+      },
+      {
+        "word": "monoculture",
+        "phonetic": "/ˈmɒn.ə.kʌl.tʃər/",
+        "pos": "noun",
+        "bangla": "একক ফসল চাষ পদ্ধতি",
+        "band6": "single-crop farming",
+        "collocation": "industrial monoculture",
+        "example": "Relying on monoculture leaves entire harvests vulnerable to a single plant disease.",
+        "exampleBn": "একক ফসল চাষের ওপর নির্ভরতা পুরো ফসলকে একটি মাত্র উদ্ভিদ রোগের ঝুঁকিতে ফেলে।",
+        "upgradePrompt": "Crop rotation avoids the soil exhaustion caused by **single-crop farming**."
+      },
+      {
+        "word": "subsistence",
+        "phonetic": "/səbˈsɪs.təns/",
+        "pos": "noun",
+        "bangla": "জীবনধারণ বা টিকে থাকার উপায়",
+        "band6": "basic survival",
+        "collocation": "subsistence farming",
+        "example": "Millions of rural families still depend on small-scale subsistence farming.",
+        "exampleBn": "লাখ লাখ গ্রামীণ পরিবার এখনো ক্ষুদ্র পরিসরের জীবনধারণমূলক কৃষির ওপর নির্ভর করে।",
+        "upgradePrompt": "The villagers grew just enough maize for **basic survival** each season."
+      },
+      {
+        "word": "perishable",
+        "phonetic": "/ˈper.ɪ.ʃə.bəl/",
+        "pos": "adj",
+        "bangla": "পচনশীল",
+        "band6": "spoils quickly",
+        "collocation": "perishable goods",
+        "example": "Cold-chain refrigeration is essential when shipping perishable produce overseas.",
+        "exampleBn": "বিদেশে পচনশীল পণ্য পাঠানোর ক্ষেত্রে কোল্ড-চেইন রেফ্রিজারেশন অপরিহার্য।",
+        "upgradePrompt": "Fresh berries are **spoils quickly** items that require rapid delivery."
+      }
+    ]
+  },
+  {
+    "packId": "reading-20",
+    "module": "reading",
+    "packNumber": 20,
+    "title": "Ocean & Space Science",
+    "banglaSubtitle": "সমুদ্র ও মহাকাশ বিজ্ঞান",
+    "words": [
+      {
+        "word": "terrestrial",
+        "phonetic": "/təˈres.tri.əl/",
+        "pos": "adj",
+        "bangla": "স্থলজ বা পৃথিবী-সংক্রান্ত",
+        "band6": "land-based or Earth-like",
+        "collocation": "terrestrial ecosystem",
+        "example": "Astronomers search distant star systems for rocky terrestrial planets.",
+        "exampleBn": "জ্যোতির্বিজ্ঞানীরা দূরবর্তী নক্ষত্রমণ্ডলে পাথুরে পৃথিবীসদৃশ গ্রহের সন্ধান করেন।",
+        "upgradePrompt": "Marine biology differs greatly from **land-based or Earth-like** ecology."
+      },
+      {
+        "word": "celestial",
+        "phonetic": "/səˈles.ti.əl/",
+        "pos": "adj",
+        "bangla": "মহাজাগতিক বা জ্যোতিষ্কসংক্রান্ত",
+        "band6": "relating to space",
+        "collocation": "celestial body",
+        "example": "Ancient navigators crossed open oceans by tracking celestial bodies.",
+        "exampleBn": "প্রাচীন নাবিকেরা জ্যোতিষ্ক পর্যবেক্ষণ করে বিশাল মহাসাগর পাড়ি দিতেন।",
+        "upgradePrompt": "Space telescopes capture faint light from distant **relating to space** objects."
+      },
+      {
+        "word": "abyssal",
+        "phonetic": "/əˈbɪs.əl/",
+        "pos": "adj",
+        "bangla": "অতল বা গভীর সমুদ্রতল-সংক্রান্ত",
+        "band6": "deep ocean floor",
+        "collocation": "abyssal plain",
+        "example": "Robotic submersibles map uncharted trenches across the dark abyssal plain.",
+        "exampleBn": "রোবটিক ডুবোজাহাজ অন্ধকার গভীর সমুদ্রতলের অজানা খাতগুলোর মানচিত্র তৈরি করে।",
+        "upgradePrompt": "Crushing pressure makes exploring **deep ocean floor** habitats extremely difficult."
+      },
+      {
+        "word": "trajectory",
+        "phonetic": "/trəˈdʒek.tər.i/",
+        "pos": "noun",
+        "bangla": "গতিপথ বা কক্ষপথের ধারা",
+        "band6": "flight path",
+        "collocation": "orbital trajectory",
+        "example": "Mission controllers calculated a precise trajectory to land the rover on Mars.",
+        "exampleBn": "মিশন কন্ট্রোলাররা মঙ্গলে রোভার নামাতে নিখুঁত গতিপথ গণনা করেছিলেন।",
+        "upgradePrompt": "Radar stations track the **flight path** of incoming space debris."
+      },
+      {
+        "word": "salinity",
+        "phonetic": "/səˈlɪn.ə.ti/",
+        "pos": "noun",
+        "bangla": "লবণাক্ততা",
+        "band6": "salt concentration",
+        "collocation": "water salinity",
+        "example": "Melting polar glaciers can alter ocean salinity and disrupt global currents.",
+        "exampleBn": "মেরু হিমবাহ গলে গেলে সমুদ্রের লবণাক্ততা বদলে যেতে পারে এবং বৈশ্বিক স্রোত ব্যাহত হতে পারে।",
+        "upgradePrompt": "Buoys continuously measure temperature and **salt concentration** in the bay."
+      },
+      {
+        "word": "atmospheric",
+        "phonetic": "/ˌæt.məsˈfer.ɪk/",
+        "pos": "adj",
+        "bangla": "বায়ুমণ্ডলীয়",
+        "band6": "in the air layer",
+        "collocation": "atmospheric pressure",
+        "example": "Weather balloons gather atmospheric data to improve storm forecasting.",
+        "exampleBn": "আবহাওয়া বেলুন ঝড়ের পূর্বাভাস উন্নত করতে বায়ুমণ্ডলীয় তথ্য সংগ্রহ করে।",
+        "upgradePrompt": "Rising **in the air layer** carbon levels trap additional heat near Earth."
+      },
+      {
+        "word": "gravitational",
+        "phonetic": "/ˌɡræv.ɪˈteɪ.ʃən.əl/",
+        "pos": "adj",
+        "bangla": "মহাকর্ষীয়",
+        "band6": "gravity-related",
+        "collocation": "gravitational pull",
+        "example": "The moon's gravitational pull drives daily high and low tides on Earth.",
+        "exampleBn": "চাঁদের মহাকর্ষীয় আকর্ষণ পৃথিবীতে দৈনিক জোয়ার-ভাটা সৃষ্টি করে।",
+        "upgradePrompt": "Space probes use a planet's **gravity-related** force to gain extra speed."
+      },
+      {
+        "word": "sediment",
+        "phonetic": "/ˈsed.ɪ.mənt/",
+        "pos": "noun",
+        "bangla": "পলি বা তলানি",
+        "band6": "settled mud and sand",
+        "collocation": "marine sediment",
+        "example": "Cores drilled from ocean sediment reveal climate shifts spanning millions of years.",
+        "exampleBn": "সমুদ্রের পলি থেকে সংগৃহীত নমুনা লক্ষ লক্ষ বছরের জলবায়ু পরিবর্তনের ইতিহাস তুলে ধরে।",
+        "upgradePrompt": "Rivers carry tons of **settled mud and sand** down to coastal deltas."
+      },
+      {
+        "word": "estuary",
+        "phonetic": "/ˈes.tʃu.ə.ri/",
+        "pos": "noun",
+        "bangla": "নদীর মোহনা",
+        "band6": "river mouth",
+        "collocation": "tidal estuary",
+        "example": "Nutrient-rich estuaries serve as vital nurseries for juvenile fish and seabirds.",
+        "exampleBn": "পুষ্টিসমৃদ্ধ নদীর মোহনাগুলো ছোট মাছ ও সামুদ্রিক পাখির জন্য গুরুত্বপূর্ণ আশ্রয়স্থল।",
+        "upgradePrompt": "Fresh and salt water mix continuously inside the wide **river mouth**."
+      },
+      {
+        "word": "telemetry",
+        "phonetic": "/təˈlem.ə.tri/",
+        "pos": "noun",
+        "bangla": "দূরবর্তী যন্ত্র থেকে তথ্য প্রেরণব্যবস্থা",
+        "band6": "remote data tracking",
+        "collocation": "satellite telemetry",
+        "example": "Satellite telemetry enables oceanographers to follow tagged whales across basins.",
+        "exampleBn": "স্যাটেলাইট টেলিমেট্রি সমুদ্রবিজ্ঞানীদের ট্যাগ করা তিমিদের গতিবিধি অনুসরণ করতে সাহায্য করে।",
+        "upgradePrompt": "Engineers monitored live **remote data tracking** throughout the rocket launch."
+      }
+    ]
+  },
+  {
+    "packId": "reading-21",
+    "module": "reading",
+    "packNumber": 21,
+    "title": "Probability & Uncertainty",
+    "banglaSubtitle": "সম্ভাবনা ও অনিশ্চয়তা",
+    "words": [
+      {
+        "word": "plausible",
+        "phonetic": "/ˈplɔː.zə.bəl/",
+        "pos": "adj",
+        "bangla": "বিশ্বাসযোগ্য বা যুক্তিসঙ্গত",
+        "band6": "seems believable",
+        "collocation": "plausible explanation",
+        "example": "Geologists offered a plausible explanation for the sudden appearance of sinkholes.",
+        "exampleBn": "ভূতাত্ত্বিকরা হঠাৎ সিঙ্কহোল তৈরির পেছনে একটি যুক্তিসঙ্গত ব্যাখ্যা দিয়েছেন।",
+        "upgradePrompt": "Several historians proposed a **seems believable** theory about the lost fleet."
+      },
+      {
+        "word": "ambiguous",
+        "phonetic": "/æmˈbɪɡ.ju.əs/",
+        "pos": "adj",
+        "bangla": "দ্ব্যর্থবোধক বা অস্পষ্ট",
+        "band6": "unclear in meaning",
+        "collocation": "ambiguous wording",
+        "example": "Ambiguous contract clauses frequently lead to disputes between partners.",
+        "exampleBn": "চুক্তির অস্পষ্ট শর্তগুলো প্রায়ই অংশীদারদের মধ্যে বিরোধের সৃষ্টি করে।",
+        "upgradePrompt": "Survey questions should never contain **unclear in meaning** phrases."
+      },
+      {
+        "word": "tentative",
+        "phonetic": "/ˈten.tə.tɪv/",
+        "pos": "adj",
+        "bangla": "প্রাথমিক বা অনিশ্চিত",
+        "band6": "not yet final",
+        "collocation": "tentative conclusion",
+        "example": "The laboratory stressed that its early vaccine results remain tentative.",
+        "exampleBn": "গবেষণাগারটি জোর দিয়ে বলেছে যে তাদের প্রাথমিক ভ্যাকসিনের ফলাফল এখনো চূড়ান্ত নয়।",
+        "upgradePrompt": "The researchers shared a **not yet final** estimate of the glacier's age."
+      },
+      {
+        "word": "inevitable",
+        "phonetic": "/ɪˈnev.ɪ.tə.bəl/",
+        "pos": "adj",
+        "bangla": "অনিবার্য",
+        "band6": "bound to happen",
+        "collocation": "virtually inevitable",
+        "example": "With an ageing workforce, pension reform has become virtually inevitable.",
+        "exampleBn": "বয়স্ক শ্রমশক্তির কারণে পেনশন সংস্কার প্রায় অনিবার্য হয়ে উঠেছে।",
+        "upgradePrompt": "Minor delays are **bound to happen** during a project of this size."
+      },
+      {
+        "word": "arbitrary",
+        "phonetic": "/ˈɑː.bɪ.trər.i/",
+        "pos": "adj",
+        "bangla": "খেয়ালখুশিমতো বা যুক্তিহীন",
+        "band6": "random and unplanned",
+        "collocation": "arbitrary limit",
+        "example": "Critics argued that the age cut-off was arbitrary rather than evidence-based.",
+        "exampleBn": "সমালোচকরা যুক্তি দিয়েছেন যে বয়সের সীমাটি প্রমাণভিত্তিক না হয়ে খেয়ালখুশিমতো নির্ধারিত।",
+        "upgradePrompt": "Transparent criteria prevent **random and unplanned** decisions in hiring."
+      },
+      {
+        "word": "volatile",
+        "phonetic": "/ˈvɒl.ə.taɪl/",
+        "pos": "adj",
+        "bangla": "অস্থির বা দ্রুত পরিবর্তনশীল",
+        "band6": "unpredictably changing",
+        "collocation": "volatile market",
+        "example": "Farmers struggle to plan investments when global commodity markets are volatile.",
+        "exampleBn": "বৈশ্বিক পণ্যবাজার অস্থির থাকলে কৃষকরা বিনিয়োগ পরিকল্পনা করতে হিমশিম খান।",
+        "upgradePrompt": "Mountain weather can become **unpredictably changing** within minutes."
+      },
+      {
+        "word": "speculative",
+        "phonetic": "/ˈspek.jə.lə.tɪv/",
+        "pos": "adj",
+        "bangla": "অনুমাননির্ভর বা কল্পনাপ্রসূত",
+        "band6": "based on guesswork",
+        "collocation": "purely speculative",
+        "example": "Without fossil DNA, reconstructions of dinosaur behaviour remain partly speculative.",
+        "exampleBn": "জীবাশ্ম ডিএনএ ছাড়া ডাইনোসরের আচরণের পুনর্গঠন আংশিকভাবে অনুমাননির্ভরই থেকে যায়।",
+        "upgradePrompt": "Economists dismissed the media forecast as **based on guesswork**."
+      },
+      {
+        "word": "contingent",
+        "phonetic": "/kənˈtɪn.dʒənt/",
+        "pos": "adj",
+        "bangla": "শর্তসাপেক্ষ বা নির্ভরশীল",
+        "band6": "depending on",
+        "collocation": "contingent upon",
+        "example": "Approval of the stadium grant is contingent upon passing an environmental audit.",
+        "exampleBn": "স্টেডিয়াম অনুদানের অনুমোদন পরিবেশগত নিরীক্ষায় উত্তীর্ণ হওয়ার ওপর নির্ভরশীল।",
+        "upgradePrompt": "The outdoor festival remains **depending on** clear weekend weather."
+      },
+      {
+        "word": "elusive",
+        "phonetic": "/ɪˈluː.sɪv/",
+        "pos": "adj",
+        "bangla": "অধরা বা সহজে পাওয়া যায় না এমন",
+        "band6": "hard to catch",
+        "collocation": "remain elusive",
+        "example": "A permanent cure for the common cold continues to remain elusive.",
+        "exampleBn": "সাধারণ সর্দির স্থায়ী নিরাময় এখনো অধরাই রয়ে গেছে।",
+        "upgradePrompt": "Camera traps finally photographed the **hard to catch** snow leopard."
+      },
+      {
+        "word": "dubious",
+        "phonetic": "/ˈdʒuː.bi.əs/",
+        "pos": "adj",
+        "bangla": "সন্দেহজনক",
+        "band6": "doubtful or questionable",
+        "collocation": "dubious claim",
+        "example": "Consumer watchdogs warned buyers against dubious miracle weight-loss pills.",
+        "exampleBn": "ভোক্তা পর্যবেক্ষণ সংস্থাগুলো সন্দেহজনক ওজন কমানোর বড়ি সম্পর্কে ক্রেতাদের সতর্ক করেছে।",
+        "upgradePrompt": "Reviewers rejected the paper because its statistics looked **doubtful or questionable**."
+      }
+    ]
+  },
+  {
+    "packId": "reading-22",
+    "module": "reading",
+    "packNumber": 22,
+    "title": "Evaluation & Critique",
+    "banglaSubtitle": "মূল্যায়ন ও সমালোচনা",
+    "words": [
+      {
+        "word": "flawed",
+        "phonetic": "/flɔːd/",
+        "pos": "adj",
+        "bangla": "ত্রুটিপূর্ণ",
+        "band6": "having serious faults",
+        "collocation": "fundamentally flawed",
+        "example": "The earlier survey was fundamentally flawed because it excluded rural households.",
+        "exampleBn": "গ্রামীণ পরিবারগুলোকে বাদ দেওয়ায় আগের জরিপটি মৌলিকভাবে ত্রুটিপূর্ণ ছিল।",
+        "upgradePrompt": "The bridge design proved **having serious faults** during wind-tunnel tests."
+      },
+      {
+        "word": "rigorous",
+        "phonetic": "/ˈrɪɡ.ər.əs/",
+        "pos": "adj",
+        "bangla": "কঠোর ও সূক্ষ্ম",
+        "band6": "very thorough",
+        "collocation": "rigorous testing",
+        "example": "Medical devices undergo rigorous testing before reaching hospital operating rooms.",
+        "exampleBn": "হাসপাতালের অপারেশন থিয়েটারে পৌঁছানোর আগে চিকিৎসা যন্ত্রগুলো কঠোর পরীক্ষার মধ্য দিয়ে যায়।",
+        "upgradePrompt": "The journal is known for its **very thorough** peer-review process."
+      },
+      {
+        "word": "comprehensive",
+        "phonetic": "/ˌkɒm.prɪˈhen.sɪv/",
+        "pos": "adj",
+        "bangla": "বিস্তৃত ও সর্বাঙ্গীণ",
+        "band6": "complete and detailed",
+        "collocation": "comprehensive review",
+        "example": "The commission published a comprehensive review of national water reserves.",
+        "exampleBn": "কমিশন জাতীয় পানির মজুদ নিয়ে একটি বিস্তৃত ও সর্বাঙ্গীণ পর্যালোচনা প্রকাশ করেছে।",
+        "upgradePrompt": "The handbook provides a **complete and detailed** guide to laboratory safety."
+      },
+      {
+        "word": "merit",
+        "phonetic": "/ˈmer.ɪt/",
+        "pos": "noun",
+        "bangla": "গুণ বা যোগ্যতা",
+        "band6": "real value",
+        "collocation": "scientific merit",
+        "example": "Grants are awarded strictly on the basis of scientific merit and feasibility.",
+        "exampleBn": "বৈজ্ঞানিক যোগ্যতা ও বাস্তবায়নযোগ্যতার ভিত্তিতেই অনুদান প্রদান করা হয়।",
+        "upgradePrompt": "Even critics admitted that the recycling proposal had **real value**."
+      },
+      {
+        "word": "shortcoming",
+        "phonetic": "/ˈʃɔːtˌkʌm.ɪŋ/",
+        "pos": "noun",
+        "bangla": "ঘাটতি বা দুর্বলতা",
+        "band6": "weak point",
+        "collocation": "major shortcoming",
+        "example": "A major shortcoming of the pilot study was its brief two-week duration.",
+        "exampleBn": "পাইলট গবেষণার একটি বড় দুর্বলতা ছিল এর মাত্র দুই সপ্তাহের সংক্ষিপ্ত সময়কাল।",
+        "upgradePrompt": "Engineers worked quickly to fix the battery's main **weak point**."
+      },
+      {
+        "word": "credible",
+        "phonetic": "/ˈkred.ə.bəl/",
+        "pos": "adj",
+        "bangla": "বিশ্বাসযোগ্য",
+        "band6": "trustworthy",
+        "collocation": "credible source",
+        "example": "Students are taught to distinguish credible academic journals from opinion blogs.",
+        "exampleBn": "শিক্ষার্থীদের নির্ভরযোগ্য একাডেমিক জার্নাল এবং মতামতভিত্তিক ব্লগের মধ্যে পার্থক্য করতে শেখানো হয়।",
+        "upgradePrompt": "Journalists must verify every claim with at least two **trustworthy** sources."
+      },
+      {
+        "word": "superficial",
+        "phonetic": "/ˌsuː.pəˈfɪʃ.əl/",
+        "pos": "adj",
+        "bangla": "ভাসা-ভাসা বা অগভীর",
+        "band6": "only surface-level",
+        "collocation": "superficial analysis",
+        "example": "Skimming headlines produces only a superficial understanding of complex policy issues.",
+        "exampleBn": "শুধু শিরোনাম দেখলে জটিল নীতিগত বিষয়ে কেবল অগভীর ধারণা তৈরি হয়।",
+        "upgradePrompt": "The reviewer criticised the report for its **only surface-level** comparison."
+      },
+      {
+        "word": "validity",
+        "phonetic": "/vəˈlɪd.ə.ti/",
+        "pos": "noun",
+        "bangla": "বৈধতা বা যৌক্তিক সত্যতা",
+        "band6": "scientific accuracy",
+        "collocation": "question the validity",
+        "example": "Replicating experiments independently is essential to confirm their validity.",
+        "exampleBn": "পরীক্ষার যৌক্তিক সত্যতা নিশ্চিত করতে স্বাধীনভাবে সেগুলোর পুনরাবৃত্তি করা অপরিহার্য।",
+        "upgradePrompt": "New archaeological tools confirmed the **scientific accuracy** of the dating method."
+      },
+      {
+        "word": "paramount",
+        "phonetic": "/ˈpær.ə.maʊnt/",
+        "pos": "adj",
+        "bangla": "সর্বোচ্চ গুরুত্বপূর্ণ",
+        "band6": "most important",
+        "collocation": "of paramount importance",
+        "example": "Passenger safety remains of paramount importance in autonomous vehicle design.",
+        "exampleBn": "স্বয়ংক্রিয় যানবাহন নকশায় যাত্রীর নিরাপত্তা সর্বোচ্চ গুরুত্বপূর্ণ বিষয়।",
+        "upgradePrompt": "Protecting patient privacy is **most important** in digital healthcare."
+      },
+      {
+        "word": "unfounded",
+        "phonetic": "/ʌnˈfaʊn.dɪd/",
+        "pos": "adj",
+        "bangla": "ভিত্তিহীন",
+        "band6": "without any proof",
+        "collocation": "unfounded fears",
+        "example": "Subsequent trials proved that early fears about signal interference were unfounded.",
+        "exampleBn": "পরবর্তী পরীক্ষাগুলো প্রমাণ করেছে যে সিগন্যাল বিঘ্নিত হওয়ার প্রাথমিক আশঙ্কাগুলো ভিত্তিহীন ছিল।",
+        "upgradePrompt": "The inspector dismissed the rumours of structural cracks as **without any proof**."
+      }
+    ]
+  },
+  {
+    "packId": "reading-23",
+    "module": "reading",
+    "packNumber": 23,
+    "title": "Systems & Structure",
+    "banglaSubtitle": "কাঠামো ও প্রক্রিয়া",
+    "words": [
+      {
+        "word": "hierarchy",
+        "phonetic": "/ˈhaɪə.rɑː.ki/",
+        "pos": "noun",
+        "bangla": "পদক্রম বা স্তরবিন্যাস",
+        "band6": "ranked order",
+        "collocation": "social hierarchy",
+        "example": "Wolf packs maintain a structured social hierarchy that coordinates group hunting.",
+        "exampleBn": "নেকড়ের দল একটি সুশৃঙ্খল সামাজিক স্তরবিন্যাস বজায় রাখে যা দলগত শিকারে সমন্বয় করে।",
+        "upgradePrompt": "Startups often replace a rigid **ranked order** with flatter teams."
+      },
+      {
+        "word": "mechanism",
+        "phonetic": "/ˈmek.ə.nɪ.zəm/",
+        "pos": "noun",
+        "bangla": "কার্যপ্রণালী বা কৌশল",
+        "band6": "working process",
+        "collocation": "defence mechanism",
+        "example": "Sweating is a vital biological mechanism that regulates human body temperature.",
+        "exampleBn": "ঘাম হওয়া একটি গুরুত্বপূর্ণ জৈবিক প্রক্রিয়া যা মানবদেহের তাপমাত্রা নিয়ন্ত্রণ করে।",
+        "upgradePrompt": "Scientists finally uncovered the **working process** behind plant water transport."
+      },
+      {
+        "word": "framework",
+        "phonetic": "/ˈfreɪm.wɜːk/",
+        "pos": "noun",
+        "bangla": "কাঠামো বা নীতিমালা",
+        "band6": "basic structure",
+        "collocation": "regulatory framework",
+        "example": "International aviation relies on a shared safety framework across nations.",
+        "exampleBn": "আন্তর্জাতিক বিমান চলাচল দেশগুলোর মধ্যে একটি অভিন্ন নিরাপত্তা কাঠামোর ওপর নির্ভর করে।",
+        "upgradePrompt": "The treaty created a clear **basic structure** for carbon reporting."
+      },
+      {
+        "word": "component",
+        "phonetic": "/kəmˈpəʊ.nənt/",
+        "pos": "noun",
+        "bangla": "উপাদান বা অংশ",
+        "band6": "essential part",
+        "collocation": "key component",
+        "example": "Regular sleep is an indispensable component of athletic recovery.",
+        "exampleBn": "নিয়মিত ঘুম ক্রীড়াবিদদের শারীরিক পুনরুদ্ধারের একটি অপরিহার্য উপাদান।",
+        "upgradePrompt": "Lithium cells are the most expensive **essential part** of an electric car."
+      },
+      {
+        "word": "cohesive",
+        "phonetic": "/kəʊˈhiː.sɪv/",
+        "pos": "adj",
+        "bangla": "সুসংবদ্ধ বা ঐক্যবদ্ধ",
+        "band6": "well connected",
+        "collocation": "cohesive strategy",
+        "example": "Shared public plazas help foster cohesive neighbourhoods in diverse cities.",
+        "exampleBn": "সর্বজনীন চত্বরগুলো বৈচিত্র্যময় শহরে সুসংবদ্ধ পাড়া গড়ে তুলতে সাহায্য করে।",
+        "upgradePrompt": "The ministry unveiled a **well connected** plan to link rail and bus routes."
+      },
+      {
+        "word": "intricate",
+        "phonetic": "/ˈɪn.trɪ.kət/",
+        "pos": "adj",
+        "bangla": "জটিল ও সূক্ষ্ম কারুকাজময়",
+        "band6": "very detailed",
+        "collocation": "intricate network",
+        "example": "Honeybees construct an intricate geometric honeycomb using minimal wax.",
+        "exampleBn": "মৌমাছিরা ন্যূনতম মোম ব্যবহার করে জটিল জ্যামিতিক মৌচাক তৈরি করে।",
+        "upgradePrompt": "Microchips contain an **very detailed** layout of billions of tiny circuits."
+      },
+      {
+        "word": "equilibrium",
+        "phonetic": "/ˌiː.kwɪˈlɪb.ri.əm/",
+        "pos": "noun",
+        "bangla": "ভারসাম্য বা সাম্যাবস্থা",
+        "band6": "state of balance",
+        "collocation": "ecological equilibrium",
+        "example": "Introducing non-native predators can upset the delicate equilibrium of island ecosystems.",
+        "exampleBn": "বাইরের শিকারি প্রাণী প্রবর্তন করলে দ্বীপের বাস্তুতন্ত্রের সূক্ষ্ম ভারসাম্য নষ্ট হতে পারে।",
+        "upgradePrompt": "Market prices eventually settle into a **state of balance** between supply and demand."
+      },
+      {
+        "word": "interdependent",
+        "phonetic": "/ˌɪn.tə.dɪˈpen.dənt/",
+        "pos": "adj",
+        "bangla": "পরস্পর নির্ভরশীল",
+        "band6": "relying on each other",
+        "collocation": "interdependent systems",
+        "example": "Global supply chains have made manufacturing economies deeply interdependent.",
+        "exampleBn": "বৈশ্বিক সরবরাহ শৃঙ্খল উৎপাদনশীল অর্থনীতিগুলোকে গভীরভাবে পরস্পর নির্ভরশীল করে তুলেছে।",
+        "upgradePrompt": "Forest soil, fungi, and canopy trees are completely **relying on each other**."
+      },
+      {
+        "word": "conduit",
+        "phonetic": "/ˈkɒn.dʒu.ɪt/",
+        "pos": "noun",
+        "bangla": "মাধ্যম বা প্রবাহনালী",
+        "band6": "channel for transfer",
+        "collocation": "act as a conduit",
+        "example": "Historic trade routes served as a conduit for scientific ideas as well as spices.",
+        "exampleBn": "ঐতিহাসিক বাণিজ্যপথগুলো মসলার পাশাপাশি বৈজ্ঞানিক ধারণারও মাধ্যম হিসেবে কাজ করেছে।",
+        "upgradePrompt": "Underground pipes act as a **channel for transfer** of rainwater to reservoirs."
+      },
+      {
+        "word": "configuration",
+        "phonetic": "/kənˌfɪɡ.əˈreɪ.ʃən/",
+        "pos": "noun",
+        "bangla": "বিন্যাস বা গঠনপ্রণালী",
+        "band6": "specific arrangement",
+        "collocation": "spatial configuration",
+        "example": "Changing the seating configuration in classrooms boosted student participation.",
+        "exampleBn": "শ্রেণিকক্ষে বসার বিন্যাস পরিবর্তন করায় শিক্ষার্থীদের অংশগ্রহণ বেড়েছে।",
+        "upgradePrompt": "Engineers tested a new wing **specific arrangement** to cut air drag."
+      }
+    ]
+  },
+  {
+    "packId": "reading-24",
+    "module": "reading",
+    "packNumber": 24,
+    "title": "Author Attitude & Tone",
+    "banglaSubtitle": "লেখকের দৃষ্টিভঙ্গি",
+    "words": [
+      {
+        "word": "sceptical",
+        "phonetic": "/ˈskep.tɪ.kəl/",
+        "pos": "adj",
+        "bangla": "সংশয়বাদী বা সহজে বিশ্বাস করে না এমন",
+        "band6": "doubtful about",
+        "collocation": "remain sceptical",
+        "example": "Many economists remain sceptical about predictions of instant productivity booms.",
+        "exampleBn": "তাৎক্ষণিক উৎপাদনশীলতা বৃদ্ধির পূর্বাভাস নিয়ে অনেক অর্থনীতিবিদ এখনো সংশয়বাদী।",
+        "upgradePrompt": "Local residents were **doubtful about** claims that the highway would cut noise."
+      },
+      {
+        "word": "advocate",
+        "phonetic": "/ˈæd.və.keɪt/",
+        "pos": "verb",
+        "bangla": "জোরালো সমর্থন বা সুপারিশ করা",
+        "band6": "publicly support",
+        "collocation": "strongly advocate",
+        "example": "Public health experts advocate stricter limits on sugary drinks marketed to children.",
+        "exampleBn": "জনস্বাস্থ্য বিশেষজ্ঞরা শিশুদের লক্ষ্য করে বাজারজাত করা চিনিযুক্ত পানীয়ের ওপর কঠোর সীমা আরোপের সুপারিশ করেন।",
+        "upgradePrompt": "Urban designers **publicly support** pedestrian zones in historic centres."
+      },
+      {
+        "word": "dismissive",
+        "phonetic": "/dɪˈsmɪs.ɪv/",
+        "pos": "adj",
+        "bangla": "তাচ্ছিল্যপূর্ণ বা গুরুত্বহীন মনে করে এমন",
+        "band6": "brushing aside",
+        "collocation": "dismissive attitude",
+        "example": "Early astronomers were largely dismissive of the continental drift hypothesis.",
+        "exampleBn": "প্রাথমিক জ্যোতির্বিজ্ঞানীরা মহাদেশীয় সঞ্চালন তত্ত্বকে অনেকটাই গুরুত্বহীন মনে করেছিলেন।",
+        "upgradePrompt": "The author was **brushing aside** toward critics who ignored the new data."
+      },
+      {
+        "word": "cautious",
+        "phonetic": "/ˈkɔː.ʃəs/",
+        "pos": "adj",
+        "bangla": "সতর্ক বা সাবধানী",
+        "band6": "careful not to rush",
+        "collocation": "cautious optimism",
+        "example": "Scientists expressed cautious optimism after the first successful fusion test.",
+        "exampleBn": "প্রথম সফল ফিউশন পরীক্ষার পর বিজ্ঞানীরা সতর্ক আশাবাদ ব্যক্ত করেছেন।",
+        "upgradePrompt": "The report takes a **careful not to rush** view on automated medical diagnoses."
+      },
+      {
+        "word": "endorse",
+        "phonetic": "/ɪnˈdɔːs/",
+        "pos": "verb",
+        "bangla": "অনুমোদন বা প্রকাশ্যে সমর্থন করা",
+        "band6": "officially approve",
+        "collocation": "fully endorse",
+        "example": "Leading paediatricians endorsed the updated guidelines on screen time.",
+        "exampleBn": "শীর্ষস্থানীয় শিশুরোগ বিশেষজ্ঞরা স্ক্রিন টাইম সংক্রান্ত হালনাগাদ নির্দেশিকা অনুমোদন করেছেন।",
+        "upgradePrompt": "The committee voted to **officially approve** the community solar proposal."
+      },
+      {
+        "word": "ambivalent",
+        "phonetic": "/æmˈbɪv.ə.lənt/",
+        "pos": "adj",
+        "bangla": "দ্বিধাগ্রস্ত বা মিশ্র অনুভূতিসম্পন্ন",
+        "band6": "having mixed feelings",
+        "collocation": "ambivalent attitude",
+        "example": "Voters appear ambivalent about driverless cars, welcoming convenience yet fearing errors.",
+        "exampleBn": "ভোটাররা চালকবিহীন গাড়ি নিয়ে মিশ্র অনুভূতিতে আছেন; তারা সুবিধা চান কিন্তু ত্রুটির ভয়ও পান।",
+        "upgradePrompt": "Workers felt **having mixed feelings** about permanent remote employment."
+      },
+      {
+        "word": "pragmatic",
+        "phonetic": "/præɡˈmæt.ɪk/",
+        "pos": "adj",
+        "bangla": "বাস্তববাদী ও প্রায়োগিক",
+        "band6": "practical and realistic",
+        "collocation": "pragmatic approach",
+        "example": "City leaders adopted a pragmatic approach by upgrading existing bus routes first.",
+        "exampleBn": "নগর নেতারা প্রথমে বিদ্যমান বাস রুটগুলো উন্নত করে বাস্তববাদী দৃষ্টিভঙ্গি গ্রহণ করেছেন।",
+        "upgradePrompt": "The engineer suggested a **practical and realistic** fix within the tight budget."
+      },
+      {
+        "word": "optimistic",
+        "phonetic": "/ˌɒp.tɪˈmɪs.tɪk/",
+        "pos": "adj",
+        "bangla": "আশাবাদী",
+        "band6": "hopeful about outcomes",
+        "collocation": "broadly optimistic",
+        "example": "Despite early setbacks, marine biologists remain optimistic about coral restoration.",
+        "exampleBn": "প্রাথমিক বাধা সত্ত্বেও সামুদ্রিক জীববিজ্ঞানীরা প্রবাল পুনরুদ্ধার নিয়ে আশাবাদী।",
+        "upgradePrompt": "The passage maintains a **hopeful about outcomes** tone regarding clean tech."
+      },
+      {
+        "word": "critique",
+        "phonetic": "/krɪˈtiːk/",
+        "pos": "verb",
+        "bangla": "গঠনমূলক সমালোচনা ও বিশ্লেষণ করা",
+        "band6": "critically examine",
+        "collocation": "critique the model",
+        "example": "In chapter four, the author pauses to critique traditional IQ testing methods.",
+        "exampleBn": "চতুর্থ অধ্যায়ে লেখক প্রচলিত আইকিউ পরীক্ষা পদ্ধতির সমালোচনামূলক বিশ্লেষণ করেছেন।",
+        "upgradePrompt": "The essay sets out to **critically examine** outdated urban zoning laws."
+      },
+      {
+        "word": "reiterate",
+        "phonetic": "/riˈɪt.ər.eɪt/",
+        "pos": "verb",
+        "bangla": "গুরুত্ব দিয়ে পুনরাবৃত্তি করা",
+        "band6": "repeat for emphasis",
+        "collocation": "reiterate the warning",
+        "example": "Climate panels continue to reiterate the urgency of curbing methane leaks.",
+        "exampleBn": "জলবায়ু প্যানেলগুলো মিথেন নির্গমন কমানোর জরুরি প্রয়োজনীয়তা বারবার পুনর্ব্যক্ত করছে।",
+        "upgradePrompt": "The speaker paused to **repeat for emphasis** the core finding of the study."
+      }
+    ]
+  },
+  {
+    "packId": "reading-25",
+    "module": "reading",
+    "packNumber": 25,
+    "title": "Band 8.5 Academic Traps",
+    "banglaSubtitle": "হাই-লেভেল প্যারাফ্রেজ",
+    "words": [
+      {
+        "word": "ramification",
+        "phonetic": "/ˌræm.ɪ.fɪˈkeɪ.ʃən/",
+        "pos": "noun",
+        "bangla": "দূরগামী ও জটিল ফলাফল",
+        "band6": "far-reaching consequence",
+        "collocation": "wide-ranging ramifications",
+        "example": "Altering river flows can have unforeseen ecological ramifications downstream.",
+        "exampleBn": "নদীর প্রবাহ পরিবর্তন করলে ভাটির দিকে অপ্রত্যাশিত পরিবেশগত ফলাফল দেখা দিতে পারে।",
+        "upgradePrompt": "Privacy breaches carry serious legal **far-reaching consequence** for tech firms."
+      },
+      {
+        "word": "correlate",
+        "phonetic": "/ˈkɒr.ə.leɪt/",
+        "pos": "verb",
+        "bangla": "পারস্পরিক সম্পর্কযুক্ত হওয়া",
+        "band6": "closely link with",
+        "collocation": "correlate strongly",
+        "example": "Higher green-space coverage tends to correlate with lower urban stress levels.",
+        "exampleBn": "বেশি সবুজ জায়গার উপস্থিতি শহরের কম মানসিক চাপের সাথে সম্পর্কযুক্ত।",
+        "upgradePrompt": "Regular reading habits **closely link with** stronger writing performance."
+      },
+      {
+        "word": "dichotomy",
+        "phonetic": "/daɪˈkɒt.ə.mi/",
+        "pos": "noun",
+        "bangla": "দুটি বিপরীত ভাগে বিভক্তি",
+        "band6": "sharp two-way split",
+        "collocation": "false dichotomy",
+        "example": "Economists argue that framing growth versus sustainability is a false dichotomy.",
+        "exampleBn": "অর্থনীতিবিদরা যুক্তি দেন যে প্রবৃদ্ধি বনাম টেকসই উন্নয়নকে বিপরীত হিসেবে দেখা একটি ভুল বিভাজন।",
+        "upgradePrompt": "The study challenges the **sharp two-way split** between nature and nurture."
+      },
+      {
+        "word": "predominant",
+        "phonetic": "/prɪˈdɒm.ɪ.nənt/",
+        "pos": "adj",
+        "bangla": "প্রধান বা সর্বাধিক প্রভাবশালী",
+        "band6": "main or dominant",
+        "collocation": "predominant factor",
+        "example": "Habitat loss remains the predominant driver of declining bird populations.",
+        "exampleBn": "আবাসস্থল ধ্বংস পাখির সংখ্যা কমে যাওয়ার প্রধান কারণ হিসেবে রয়ে গেছে।",
+        "upgradePrompt": "Solar power is expected to become the **main or dominant** energy source."
+      },
+      {
+        "word": "detrimental",
+        "phonetic": "/ˌdet.rɪˈmen.təl/",
+        "pos": "adj",
+        "bangla": "ক্ষতিকর বা অনিষ্টকর",
+        "band6": "very harmful",
+        "collocation": "detrimental effect",
+        "example": "Chronic sleep deprivation has a detrimental impact on memory consolidation.",
+        "exampleBn": "দীর্ঘস্থায়ী ঘুমের অভাব স্মৃতি সংরক্ষণের ওপর ক্ষতিকর প্রভাব ফেলে।",
+        "upgradePrompt": "Excessive screen glare can be **very harmful** to eye comfort."
+      },
+      {
+        "word": "conducive",
+        "phonetic": "/kənˈdjuː.sɪv/",
+        "pos": "adj",
+        "bangla": "অনুকূল বা সহায়ক",
+        "band6": "helpful for creating",
+        "collocation": "conducive to learning",
+        "example": "Natural daylight and low noise levels create an atmosphere conducive to focus.",
+        "exampleBn": "প্রাকৃতিক আলো এবং কম শব্দ মনোযোগের জন্য অনুকূল পরিবেশ তৈরি করে।",
+        "upgradePrompt": "Warm coastal waters are **helpful for creating** rapid coral growth."
+      },
+      {
+        "word": "contentious",
+        "phonetic": "/kənˈten.ʃəs/",
+        "pos": "adj",
+        "bangla": "বিতর্কিত বা মতবিরোধপূর্ণ",
+        "band6": "causing heated debate",
+        "collocation": "contentious issue",
+        "example": "Congestion pricing remains a contentious issue among suburban commuters.",
+        "exampleBn": "যানজট চার্জ শহরতলির যাত্রীদের মধ্যে এখনো একটি বিতর্কিত বিষয়।",
+        "upgradePrompt": "Funding nuclear power plants is a **causing heated debate** topic in Europe."
+      },
+      {
+        "word": "indispensable",
+        "phonetic": "/ˌɪn.dɪˈspen.sə.bəl/",
+        "pos": "adj",
+        "bangla": "অপরিহার্য",
+        "band6": "completely necessary",
+        "collocation": "indispensable tool",
+        "example": "Satellite imagery has become an indispensable tool for tracking wildfire spread.",
+        "exampleBn": "দাবানলের বিস্তার পর্যবেক্ষণে স্যাটেলাইট চিত্র একটি অপরিহার্য হাতিয়ার হয়ে উঠেছে।",
+        "upgradePrompt": "Clean freshwater is **completely necessary** for both farming and industry."
+      },
+      {
+        "word": "pervasive",
+        "phonetic": "/pəˈveɪ.sɪv/",
+        "pos": "adj",
+        "bangla": "সর্বত্র বিস্তৃত বা গভীরভাবে ছড়ানো",
+        "band6": "spreading everywhere",
+        "collocation": "pervasive influence",
+        "example": "Microplastics have become a pervasive pollutant across deep ocean ecosystems.",
+        "exampleBn": "মাইক্রোপ্লাস্টিক গভীর সমুদ্রের বাস্তুতন্ত্র জুড়ে সর্বত্র বিস্তৃত দূষকে পরিণত হয়েছে।",
+        "upgradePrompt": "Digital advertising exerts a **spreading everywhere** effect on teen habits."
+      },
+      {
+        "word": "tangible",
+        "phonetic": "/ˈtæn.dʒə.bəl/",
+        "pos": "adj",
+        "bangla": "বাস্তব বা স্পষ্টভাবে অনুভবযোগ্য",
+        "band6": "real and measurable",
+        "collocation": "tangible benefits",
+        "example": "Community tree-planting schemes deliver tangible reductions in summer street heat.",
+        "exampleBn": "সামাজিক বৃক্ষরোপণ কর্মসূচি গ্রীষ্মকালে রাস্তার তাপমাত্রা বাস্তবে কমাতে সাহায্য করে।",
+        "upgradePrompt": "The new training programme produced **real and measurable** gains in output."
+      }
+    ]
+  }
+]

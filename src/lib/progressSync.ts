@@ -8,7 +8,8 @@ export interface LevelProgressRow {
   last_studied_at: string | null;
 }
 
-const VALID_LEVEL_ID = /^(beginner|intermediate|advanced|exam|spoken|patterns|mission)-\d{1,2}$/;
+const VALID_LEVEL_ID =
+  /^(beginner|intermediate|advanced|exam|spoken|patterns|mission|ieltsvocab_reading|ieltsvocab_writing|ieltsvocab_listening|ieltsvocab_speaking)-\d{1,2}$/;
 
 function isSyncableLevelId(levelId: string): boolean {
   return VALID_LEVEL_ID.test(levelId);
