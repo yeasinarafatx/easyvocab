@@ -14,6 +14,7 @@ import { saveLevelProgress } from "@/lib/progressSync";
 import { playSound } from "@/lib/sounds";
 import { recordWeakWord } from "@/lib/weakWords";
 import CustomKeyboard from "@/components/CustomKeyboard";
+import ExamQuitModal from "@/components/ExamQuitModal";
 import SaveWordButton from "@/components/SaveWordButton";
 
 interface Word {
@@ -28,6 +29,7 @@ interface Word {
 export default function LearnLevelPage() {
   const params = useParams<{ levelId: string }>();
   const router = useRouter();
+  const [quitExamOpen, setQuitExamOpen] = useState(false);
   const searchParams = useSearchParams();
   const levelId = params?.levelId ?? "beginner-1";
 
@@ -572,15 +574,25 @@ export default function LearnLevelPage() {
             : "min-h-[100dvh]"
         }`}
       >
-        <section className="w-full min-w-0 rounded-2xl border border-cyan-200/20 bg-gradient-to-br from-slate-900/90 via-slate-900/80 to-[#122531]/80 p-3 shadow-2xl shadow-black/40 backdrop-blur-xl sm:rounded-3xl sm:p-6">
+        <section className="w-full min-w-0 rounded-2xl border border-cyan-300/30 bg-gradient-to-b from-cyan-400/14 via-[#0d192a]/95 to-[#070b14]/98 p-3 shadow-2xl shadow-black/55 shadow-[inset_0_1px_0_rgba(255,255,255,0.14)] backdrop-blur-xl sm:rounded-3xl sm:p-6">
           {/* Ultra-Compact Single-Row Top Bar */}
           <div className="flex items-center gap-2 sm:gap-3.5">
-            <Link
-              href={backHref}
-              className="shrink-0 rounded-lg border border-white/20 bg-white/10 px-2.5 py-1 text-xs font-bold text-slate-100 transition hover:bg-white/20 active:scale-95 sm:px-3.5 sm:py-2 sm:text-sm"
-            >
-              ← <span className="hidden sm:inline">{stage === "demo" ? "Demo" : "Stage"}</span>
-            </Link>
+            {examMode && !isCompleted ? (
+              <button
+                type="button"
+                onClick={() => setQuitExamOpen(true)}
+                className="shrink-0 cursor-pointer rounded-lg border border-white/20 bg-white/10 px-2.5 py-1 text-xs font-bold text-slate-100 transition hover:bg-white/20 active:scale-95 sm:px-3.5 sm:py-2 sm:text-sm"
+              >
+                ← <span className="hidden sm:inline">{stage === "demo" ? "Demo" : "Stage"}</span>
+              </button>
+            ) : (
+              <Link
+                href={backHref}
+                className="shrink-0 rounded-lg border border-white/20 bg-white/10 px-2.5 py-1 text-xs font-bold text-slate-100 transition hover:bg-white/20 active:scale-95 sm:px-3.5 sm:py-2 sm:text-sm"
+              >
+                ← <span className="hidden sm:inline">{stage === "demo" ? "Demo" : "Stage"}</span>
+              </Link>
+            )}
 
             <div className="min-w-0 flex-1">
               <div className="mb-1 flex items-center justify-between text-[11px] font-bold text-slate-300 sm:text-xs">
@@ -940,6 +952,14 @@ export default function LearnLevelPage() {
           </div>
         </div>
       )}
+      <ExamQuitModal
+        open={quitExamOpen}
+        onStay={() => setQuitExamOpen(false)}
+        onQuit={() => {
+          setQuitExamOpen(false);
+          router.push(backHref);
+        }}
+      />
     </div>
   );
 }

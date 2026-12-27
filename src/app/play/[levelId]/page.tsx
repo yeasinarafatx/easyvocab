@@ -1,8 +1,10 @@
 "use client";
 
 import Link from "next/link";
-import { useParams, useSearchParams } from "next/navigation";
+import { useParams, useRouter, useSearchParams } from "next/navigation";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import ExamQuitModal from "@/components/ExamQuitModal";
+import SaveWordButton from "@/components/SaveWordButton";
 import { trackModuleActivity } from "@/lib/activityTracker";
 import {
   playBanglaMeaning,
@@ -16,6 +18,7 @@ import { playSound } from "@/lib/sounds";
 import { buildSpokenGameRounds, reshuffleGameRound, type GameRound } from "@/lib/spokenGameEngine";
 import { ZERO_TO_SPOKEN_PACKS } from "@/lib/spokenPatterns";
 import { useWordData } from "@/lib/useWordData";
+import { recordWeakWord } from "@/lib/weakWords";
 
 type FeedbackState =
   | null
@@ -31,7 +34,9 @@ type FeedbackState =
 
 export default function PlayGameLevelPage() {
   const params = useParams<{ levelId: string }>();
+  const router = useRouter();
   const searchParams = useSearchParams();
+  const [quitOpen, setQuitOpen] = useState(false);
   const levelId = params?.levelId ?? "patterns-1";
 
   const parts = levelId.split("-");
@@ -336,6 +341,14 @@ export default function PlayGameLevelPage() {
       } else {
         playSound("prev");
         setCombo(0);
+        recordWeakWord({
+          stage,
+          file,
+          wordIndex: round.itemIndex,
+          word: correctSentence,
+          bangla: correctBangla || round.word.bangla || "",
+          sourceMode: "flashcard",
+        });
         // Smart Mistake Retry Loop: re-shuffle options/tiles before re-queuing so user can't memorize positions
         setQueue((prev) => [...prev, reshuffleGameRound(round, prev.length)]);
       }
@@ -349,7 +362,7 @@ export default function PlayGameLevelPage() {
         userReplyText: options?.userReplyText,
       });
     },
-    [speakEnglish]
+    [speakEnglish, stage, file]
   );
 
   const handleContinue = useCallback(() => {
@@ -502,16 +515,26 @@ export default function PlayGameLevelPage() {
       <div className="pointer-events-none absolute -left-20 top-8 h-72 w-72 rounded-full bg-cyan-400/20 blur-3xl" />
       <div className="pointer-events-none absolute -right-24 bottom-0 h-80 w-80 rounded-full bg-emerald-300/15 blur-3xl" />
 
-      <main className="relative z-10 mx-auto flex min-h-[100dvh] w-full max-w-2xl flex-col justify-center px-2.5 py-3 sm:px-6 sm:py-8">
-        <section className="w-full rounded-2xl border border-cyan-200/20 bg-gradient-to-br from-slate-900/90 via-slate-900/80 to-[#122531]/85 p-3 shadow-2xl shadow-black/45 backdrop-blur-xl sm:rounded-3xl sm:p-6">
+      <main className="relative z-10 mx-auto flex min-h-[100dvh] w-full max-w-3xl flex-col justify-center px-2.5 py-3.5 sm:px-6 sm:py-8">
+        <section className="w-full rounded-2xl border border-cyan-300/30 bg-gradient-to-b from-cyan-400/14 via-[#0d192a]/95 to-[#070b14]/98 px-3 py-3.5 shadow-2xl shadow-black/55 shadow-[inset_0_1px_0_rgba(255,255,255,0.14)] backdrop-blur-xl sm:rounded-3xl sm:p-6">
           {/* Top Progress & Combo Bar */}
           <div className="flex items-center gap-2.5 sm:gap-3.5">
-            <Link
-              href={backHref}
-              className="shrink-0 rounded-xl border border-white/20 bg-white/10 px-2.5 py-1.5 text-xs font-bold text-slate-100 transition-colors hover:bg-white/20 sm:px-3.5 sm:py-2"
-            >
-              ← <span className="hidden sm:inline">প্যাক</span>
-            </Link>
+            {!isCompleted ? (
+              <button
+                type="button"
+                onClick={() => setQuitOpen(true)}
+                className="shrink-0 cursor-pointer rounded-xl border border-white/20 bg-white/10 px-2.5 py-1.5 text-xs font-bold text-slate-100 transition-colors hover:bg-white/20 sm:px-3.5 sm:py-2"
+              >
+                ← <span className="hidden sm:inline">প্যাক</span>
+              </button>
+            ) : (
+              <Link
+                href={backHref}
+                className="shrink-0 rounded-xl border border-white/20 bg-white/10 px-2.5 py-1.5 text-xs font-bold text-slate-100 transition-colors hover:bg-white/20 sm:px-3.5 sm:py-2"
+              >
+                ← <span className="hidden sm:inline">প্যাক</span>
+              </Link>
+            )}
 
             <div className="min-w-0 flex-1">
               <div className="mb-1 flex items-center justify-between text-[11px] font-bold text-slate-300 sm:text-xs">
@@ -1005,25 +1028,37 @@ export default function PlayGameLevelPage() {
                         </p>
                       ) : null}
                     </div>
-                    <button
-                      type="button"
-                      onClick={() =>
-                        speakEnglish(
-                          feedback.correctSentence,
-                          0.94,
-                          feedback.correctBangla
-                            ? {
-                                text: feedback.correctBangla,
-                                itemIndex: feedback.itemIndex,
-                              }
-                            : undefined
-                        )
-                      }
-                      className="shrink-0 cursor-pointer rounded-xl border border-white/20 bg-white/10 px-2.5 py-1.5 text-xs font-bold text-white hover:bg-white/20"
-                      aria-label="Replay correct sentence"
-                    >
-                      🔊
-                    </button>
+                    <div className="flex shrink-0 flex-col items-end gap-1.5">
+                      <button
+                        type="button"
+                        onClick={() =>
+                          speakEnglish(
+                            feedback.correctSentence,
+                            0.94,
+                            feedback.correctBangla
+                              ? {
+                                  text: feedback.correctBangla,
+                                  itemIndex: feedback.itemIndex,
+                                }
+                              : undefined
+                          )
+                        }
+                        className="cursor-pointer rounded-xl border border-white/20 bg-white/10 px-2.5 py-1.5 text-xs font-bold text-white hover:bg-white/20"
+                        aria-label="Replay correct sentence"
+                      >
+                        🔊
+                      </button>
+                      <SaveWordButton
+                        mini
+                        wordData={{
+                          stage,
+                          file,
+                          wordIndex: feedback.itemIndex >= 0 ? feedback.itemIndex : 0,
+                          word: feedback.correctSentence,
+                          bangla: feedback.correctBangla || "",
+                        }}
+                      />
+                    </div>
                   </div>
 
                   <button
@@ -1043,6 +1078,17 @@ export default function PlayGameLevelPage() {
           ) : null}
         </section>
       </main>
+      <ExamQuitModal
+        open={quitOpen}
+        title="গেম থেকে বের হবেন?"
+        onStay={() => setQuitOpen(false)}
+        onQuit={() => {
+          stopBanglaAudio();
+          stopEnglishAudio();
+          setQuitOpen(false);
+          router.push(backHref);
+        }}
+      />
     </div>
   );
 }

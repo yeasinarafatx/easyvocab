@@ -9,6 +9,7 @@ import PushNotificationPrompt from "@/components/PushNotificationPrompt";
 import {
   extractProfilePrefsFromUser,
   getAvatarById,
+  resolveUserAvatarSrc,
   type UserProfilePrefs,
 } from "@/lib/avatarProfile";
 import { getLocalStreakSync, getStudyDaysSync, syncStreakFromCloud } from "@/lib/activityTracker";
@@ -147,6 +148,8 @@ export default function ProfilePage() {
   });
   const [editModalOpen, setEditModalOpen] = useState(false);
   const [shareModalOpen, setShareModalOpen] = useState(false);
+  const [milestoneModalOpen, setMilestoneModalOpen] = useState(false);
+  const [avatarTick, setAvatarTick] = useState(0);
   const [showEmail, setShowEmail] = useState(false);
 
   const [completedByStage, setCompletedByStage] = useState<Record<StageKey, number>>({
@@ -158,6 +161,7 @@ export default function ProfilePage() {
     exam: 0,
   });
   const [speakCompletedLevels, setSpeakCompletedLevels] = useState(0);
+  const [extraPacksDone, setExtraPacksDone] = useState(0);
   const [activeWeakCount, setActiveWeakCount] = useState(() => getActiveWeakWordsSync().length);
   const [masteredWeakCount, setMasteredWeakCount] = useState(0);
   const [streak, setStreak] = useState(() => getLocalStreakSync());
@@ -219,8 +223,21 @@ export default function ProfilePage() {
       // ignore parse errors
     }
 
+    let extraDone = 0;
+    for (let i = 0; i < window.localStorage.length; i++) {
+      const k = window.localStorage.key(i);
+      if (
+        k &&
+        (k.startsWith("completed_ieltsvocab_") || k.startsWith("completed_bdexam_")) &&
+        window.localStorage.getItem(k) === "true"
+      ) {
+        extraDone++;
+      }
+    }
+
     setCompletedByStage(counts);
     setSpeakCompletedLevels(speakCount);
+    setExtraPacksDone(extraDone);
     setRecentHistory(history.slice(0, 6));
     setActiveWeakCount(getActiveWeakWordsSync().length);
     setMasteredWeakCount(mastered);
@@ -280,17 +297,22 @@ export default function ProfilePage() {
   const totalWordsTarget = STAGES.reduce((sum, s) => sum + s.totalLevels * s.wordsPerLevel, 0);
 
   const completedLevels = useMemo(
-    () => STAGES.reduce((sum, s) => sum + completedByStage[s.key], 0),
-    [completedByStage]
+    () => STAGES.reduce((sum, s) => sum + completedByStage[s.key], 0) + extraPacksDone,
+    [completedByStage, extraPacksDone]
   );
 
   const learnedWords = useMemo(
-    () => STAGES.reduce((sum, s) => sum + completedByStage[s.key] * s.wordsPerLevel, 0),
-    [completedByStage]
+    () =>
+      STAGES.reduce((sum, s) => sum + completedByStage[s.key] * s.wordsPerLevel, 0) +
+      extraPacksDone * 10,
+    [completedByStage, extraPacksDone]
   );
-  const pendingWords = Math.max(0, totalWordsTarget - learnedWords);
-  const pendingLevels = Math.max(0, totalLevels - completedLevels);
-  const overallPercent = Math.min(100, Math.round((learnedWords / totalWordsTarget) * 100));
+  const nextMilestoneTarget = useMemo(() => {
+    const tiers = [50, 100, 250, 500, 750, 1000, 1500, 2000, 3000, 4000];
+    return tiers.find((t) => learnedWords < t) ?? tiers[tiers.length - 1];
+  }, [learnedWords]);
+  const milestoneRemaining = Math.max(0, nextMilestoneTarget - learnedWords);
+  const overallPercent = Math.min(100, Math.round((learnedWords / nextMilestoneTarget) * 100));
 
   const improvementPercent = useMemo(() => {
     const totalWeakTracked = activeWeakCount + masteredWeakCount;
@@ -326,6 +348,13 @@ export default function ProfilePage() {
   }, [studyDays]);
 
   const activeAvatar = getAvatarById(prefs.avatarId);
+  const activeAvatarSrc = useMemo(
+    () => {
+      void avatarTick;
+      return resolveUserAvatarSrc(userId, prefs.avatarId);
+    },
+    [userId, prefs.avatarId, avatarTick]
+  );
   const ringRadius = 38;
   const ringCircumference = 2 * Math.PI * ringRadius;
   const ringOffset = ringCircumference - (overallPercent / 100) * ringCircumference;
@@ -382,7 +411,7 @@ export default function ProfilePage() {
               >
                 <div className="h-20 w-20 overflow-hidden rounded-full border-2 border-cyan-300/75 bg-slate-900 shadow-[0_0_24px_rgba(34,211,238,0.32)] transition group-hover:scale-105 sm:h-24 sm:w-24">
                   <img
-                    src={activeAvatar.src}
+                    src={activeAvatarSrc}
                     alt={userName}
                     className="h-full w-full object-cover"
                   />
@@ -445,8 +474,12 @@ export default function ProfilePage() {
               </div>
             </div>
 
-            {/* Circular Overall Mastery Ring */}
-            <div className="flex items-center gap-3 rounded-2xl border border-cyan-200/20 bg-white/[0.04] px-4 py-3">
+            {/* Circular Milestone Mastery Ring (Clickable -> Opens Milestone Roadmap) */}
+            <button
+              type="button"
+              onClick={() => setMilestoneModalOpen(true)}
+              className="flex cursor-pointer items-center gap-3 rounded-2xl border border-cyan-300/35 bg-gradient-to-b from-cyan-400/16 via-[#0d192a]/94 to-[#070b14]/98 px-4 py-3 text-left shadow-lg shadow-black/40 shadow-[inset_0_1px_0_rgba(255,255,255,0.12)] transition hover:border-cyan-200/75"
+            >
               <div className="relative flex h-20 w-20 items-center justify-center">
                 <svg className="h-20 w-20 -rotate-90" viewBox="0 0 90 90">
                   <circle
@@ -481,39 +514,43 @@ export default function ProfilePage() {
               </div>
               <div>
                 <p className="text-[11px] font-bold uppercase tracking-wider text-cyan-200">
-                  মোট প্রগ্রেস
+                  পরবর্তী মাইলস্টোন ▾
                 </p>
                 <p className="mt-0.5 text-sm font-extrabold text-white">
-                  {learnedWords} / {totalWordsTarget} শব্দ
+                  {learnedWords} / {nextMilestoneTarget} শব্দ
                 </p>
-                <p className="text-[11px] font-semibold text-slate-300">
-                  {completedLevels} / {totalLevels} লেভেল সম্পন্ন
+                <p className="text-[11px] font-semibold text-emerald-300">
+                  {milestoneRemaining > 0 ? `আর ${milestoneRemaining} শব্দ বাকি` : "সব মাইলস্টোন সম্পন্ন"}
                 </p>
               </div>
-            </div>
+            </button>
           </div>
 
-          {/* 4 Core Analytics Cards */}
+          {/* 4 Core Analytics Cards (Top-Lit Obsidian Glass) */}
           <div className="mt-6 grid grid-cols-2 gap-3 sm:grid-cols-4 sm:gap-4">
-            <div className="rounded-2xl border border-cyan-300/25 bg-cyan-400/[0.07] p-3.5 sm:p-4">
+            <div className="rounded-2xl border border-cyan-300/35 bg-gradient-to-b from-cyan-400/18 to-[#070b14]/96 p-3.5 shadow-lg shadow-black/40 shadow-[inset_0_1px_0_rgba(255,255,255,0.12)] sm:p-4">
               <p className="text-[11px] font-bold text-cyan-200 sm:text-xs">শেখা হয়েছে</p>
-              <p className="mt-1 text-2xl font-extrabold text-white sm:text-3xl">{learnedWords}</p>
+              <p className="mt-1 text-2xl font-black text-cyan-100 sm:text-3xl">{learnedWords}</p>
               <p className="mt-0.5 text-[11px] font-semibold text-slate-300">
-                {completedLevels}টি লেভেল কমপ্লিট
+                {completedLevels}টি প্যাক/লেভেল সম্পন্ন
               </p>
             </div>
 
-            <div className="rounded-2xl border border-white/15 bg-white/[0.04] p-3.5 sm:p-4">
-              <p className="text-[11px] font-bold text-slate-300 sm:text-xs">বাকি আছে</p>
-              <p className="mt-1 text-2xl font-extrabold text-white sm:text-3xl">{pendingWords}</p>
+            <button
+              type="button"
+              onClick={() => setMilestoneModalOpen(true)}
+              className="cursor-pointer rounded-2xl border border-sky-300/35 bg-gradient-to-b from-sky-400/18 to-[#070b14]/96 p-3.5 text-left shadow-lg shadow-black/40 shadow-[inset_0_1px_0_rgba(255,255,255,0.12)] transition hover:border-sky-200/75 sm:p-4"
+            >
+              <p className="text-[11px] font-bold text-sky-200 sm:text-xs">পরবর্তী লক্ষ্য ▾</p>
+              <p className="mt-1 text-2xl font-black text-white sm:text-3xl">{nextMilestoneTarget}</p>
               <p className="mt-0.5 text-[11px] font-semibold text-slate-300">
-                আরও {pendingLevels}টি লেভেল বাকি
+                আর {milestoneRemaining} শব্দ বাকি
               </p>
-            </div>
+            </button>
 
-            <div className="rounded-2xl border border-emerald-300/25 bg-emerald-400/[0.08] p-3.5 sm:p-4">
+            <div className="rounded-2xl border border-emerald-300/35 bg-gradient-to-b from-emerald-400/18 to-[#070b14]/96 p-3.5 shadow-lg shadow-black/40 shadow-[inset_0_1px_0_rgba(255,255,255,0.12)] sm:p-4">
               <p className="text-[11px] font-bold text-emerald-200 sm:text-xs">ইমপ্রুভমেন্ট</p>
-              <p className="mt-1 text-2xl font-extrabold text-emerald-300 sm:text-3xl">
+              <p className="mt-1 text-2xl font-black text-emerald-300 sm:text-3xl">
                 {improvementPercent}%
               </p>
               <p className="mt-0.5 text-[11px] font-semibold text-slate-300">
@@ -742,16 +779,88 @@ export default function ProfilePage() {
         mode="edit"
         onSaved={(nextPrefs) => {
           setPrefs(nextPrefs);
+          setAvatarTick((t) => t + 1);
           setEditModalOpen(false);
         }}
         onClose={() => setEditModalOpen(false)}
       />
 
+      {milestoneModalOpen ? (
+        <div
+          className="fixed inset-0 z-50 flex items-center justify-center bg-black/75 p-2.5 backdrop-blur-sm sm:p-4"
+          onClick={() => setMilestoneModalOpen(false)}
+        >
+          <div
+            role="dialog"
+            aria-modal="true"
+            aria-label="মাইলস্টোন রোডম্যাপ"
+            onClick={(e) => e.stopPropagation()}
+            className="flex max-h-[90dvh] w-full max-w-md flex-col overflow-hidden rounded-2xl border border-cyan-300/35 bg-gradient-to-b from-[#101c2e] via-[#0d1524] to-[#070b14] text-slate-100 shadow-2xl sm:rounded-3xl"
+          >
+            <div className="flex shrink-0 items-center justify-between border-b border-white/10 px-4 py-3">
+              <h3 className="text-sm font-extrabold text-cyan-200 sm:text-base">
+                আপনার মাইলস্টোন রোডম্যাপ
+              </h3>
+              <button
+                type="button"
+                onClick={() => setMilestoneModalOpen(false)}
+                className="flex h-7 w-7 cursor-pointer items-center justify-center rounded-full bg-white/10 text-xs font-bold hover:bg-white/20"
+              >
+                ✕
+              </button>
+            </div>
+            <div className="flex-1 space-y-2 overflow-y-auto p-3.5 sm:p-4">
+              {[50, 100, 250, 500, 750, 1000, 1500, 2000, 3000, 4000].map((tier, idx) => {
+                const unlocked = learnedWords >= tier;
+                const isNext = tier === nextMilestoneTarget && !unlocked;
+                const pct = Math.min(100, Math.round((learnedWords / tier) * 100));
+                return (
+                  <div
+                    key={tier}
+                    className={`rounded-xl border p-2.5 ${
+                      isNext
+                        ? "border-cyan-300/60 bg-cyan-400/12"
+                        : unlocked
+                          ? "border-emerald-300/35 bg-emerald-400/10"
+                          : "border-white/10 bg-white/[0.03] opacity-70"
+                    }`}
+                  >
+                    <div className="flex items-center justify-between gap-2 text-xs font-extrabold">
+                      <span className={unlocked ? "text-emerald-200" : isNext ? "text-cyan-100" : "text-slate-300"}>
+                        মাইলস্টোন {idx + 1} · {tier} শব্দ
+                      </span>
+                      <span className={unlocked ? "text-emerald-300" : isNext ? "text-cyan-200" : "text-slate-400"}>
+                        {unlocked ? "সম্পন্ন ✓" : isNext ? `আর ${tier - learnedWords} বাকি` : `${pct}%`}
+                      </span>
+                    </div>
+                    <div className="mt-1.5 h-1.5 overflow-hidden rounded-full bg-white/10">
+                      <div
+                        className={`h-full rounded-full ${unlocked ? "bg-emerald-400" : "bg-cyan-400"}`}
+                        style={{ width: `${pct}%` }}
+                      />
+                    </div>
+                  </div>
+                );
+              })}
+            </div>
+            <div className="flex shrink-0 justify-end border-t border-white/10 bg-slate-950/50 px-4 py-2.5">
+              <button
+                type="button"
+                onClick={() => setMilestoneModalOpen(false)}
+                className="cursor-pointer rounded-xl bg-cyan-400 px-4 py-1.5 text-xs font-black text-[#090d16]"
+              >
+                বন্ধ করুন
+              </button>
+            </div>
+          </div>
+        </div>
+      ) : null}
+
       <ProfileShareModal
         open={shareModalOpen}
         onClose={() => setShareModalOpen(false)}
         userName={userName}
-        avatarSrc={activeAvatar.src}
+        avatarSrc={activeAvatarSrc}
         learningGoal={prefs.learningGoal}
         learnedWords={learnedWords}
         completedLevels={completedLevels}

@@ -43,6 +43,7 @@ export type UserProfilePrefs = {
 };
 
 const STORAGE_KEY_PREFIX = "vocabspeak_profile_prefs_v1_";
+const CUSTOM_AVATAR_KEY_PREFIX = "vocabspeak_custom_avatar_v1_";
 const DEFAULT_PREFS: UserProfilePrefs = {
   avatarId: "boy-1",
   learningGoal: "IELTS",
@@ -51,6 +52,41 @@ const DEFAULT_PREFS: UserProfilePrefs = {
 
 export function getAvatarById(avatarId?: string | null): AvatarOption {
   return AVATAR_OPTIONS.find((item) => item.id === avatarId) ?? AVATAR_OPTIONS[0];
+}
+
+export function getCustomAvatarDataUrl(userId?: string | null): string | null {
+  if (typeof window === "undefined" || !userId) return null;
+  try {
+    const raw = window.localStorage.getItem(`${CUSTOM_AVATAR_KEY_PREFIX}${userId}`);
+    return raw && raw.startsWith("data:image/") ? raw : null;
+  } catch {
+    return null;
+  }
+}
+
+export function saveCustomAvatarDataUrl(userId: string, dataUrl: string): boolean {
+  if (typeof window === "undefined" || !userId) return false;
+  try {
+    window.localStorage.setItem(`${CUSTOM_AVATAR_KEY_PREFIX}${userId}`, dataUrl);
+    return true;
+  } catch {
+    return false;
+  }
+}
+
+export function clearCustomAvatarDataUrl(userId: string): void {
+  if (typeof window === "undefined" || !userId) return;
+  try {
+    window.localStorage.removeItem(`${CUSTOM_AVATAR_KEY_PREFIX}${userId}`);
+  } catch {
+    // ignore
+  }
+}
+
+export function resolveUserAvatarSrc(userId?: string | null, avatarId?: string | null): string {
+  const custom = getCustomAvatarDataUrl(userId);
+  if (custom) return custom;
+  return getAvatarById(avatarId).src;
 }
 
 export function getCachedProfilePrefsSync(userId?: string | null): UserProfilePrefs | null {

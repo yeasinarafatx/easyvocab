@@ -192,12 +192,20 @@ export default function PaidResourcesPage() {
       <div className="pointer-events-none absolute -left-20 top-12 h-72 w-72 rounded-full bg-amber-400/20 blur-3xl" />
       <div className="pointer-events-none absolute -right-24 bottom-0 h-80 w-80 rounded-full bg-emerald-300/15 blur-3xl" />
 
-      <main className="relative z-10 mx-auto w-full max-w-6xl px-4 py-10 sm:px-6 lg:px-8">
-        <div className="rounded-3xl border border-amber-200/20 bg-gradient-to-br from-slate-900/80 via-slate-900/70 to-[#1a2a21]/70 p-8 shadow-2xl shadow-black/35 backdrop-blur-xl">
-          <div className="mb-8 border-b border-white/10 pb-6">
-            <p className="text-xs font-semibold uppercase tracking-[0.2em] text-amber-200">Library</p>
-            <h1 className="mt-2 text-4xl font-extrabold text-amber-100">Premium Resources</h1>
-            <p className="mt-3 text-slate-300">প্রিমিয়াম সদস্যদের জন্য বিশেষ সামগ্রী ডাউনলোড করুন</p>
+      <main className="relative z-10 mx-auto w-full max-w-6xl px-3 py-6 sm:px-6 sm:py-10 lg:px-8">
+        <div className="rounded-3xl border border-amber-300/30 bg-gradient-to-b from-amber-400/14 via-[#191614]/95 to-[#070b14]/98 p-5 shadow-2xl shadow-black/55 shadow-[inset_0_1px_0_rgba(255,255,255,0.14)] backdrop-blur-xl sm:p-8">
+          <div className="mb-7 flex flex-col gap-3 border-b border-white/10 pb-6 sm:flex-row sm:items-start sm:justify-between">
+            <div className="min-w-0 flex-1">
+              <p className="text-xs font-semibold uppercase tracking-[0.2em] text-amber-200">Library</p>
+              <h1 className="mt-1.5 text-2xl font-black text-amber-100 sm:text-4xl">Premium Resources</h1>
+              <p className="mt-2 text-xs text-slate-300 sm:text-sm">প্রিমিয়াম সদস্যদের জন্য বিশেষ সামগ্রী ডাউনলোড করুন</p>
+            </div>
+            <Link
+              href="/dashboard"
+              className="inline-flex shrink-0 items-center self-start rounded-xl border border-white/20 bg-white/10 px-3.5 py-2 text-xs font-bold text-slate-100 transition hover:bg-white/20 sm:text-sm"
+            >
+              ← ড্যাশবোর্ড
+            </Link>
           </div>
 
           {resources.length === 0 ? (

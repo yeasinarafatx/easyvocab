@@ -1,9 +1,11 @@
 "use client";
 
 import Link from "next/link";
-import { useParams } from "next/navigation";
+import { useParams, useRouter } from "next/navigation";
 import { useCallback, useEffect, useRef, useState } from "react";
+import ExamQuitModal from "@/components/ExamQuitModal";
 import PremiumLockedNotice from "@/components/PremiumLockedNotice";
+import SaveWordButton from "@/components/SaveWordButton";
 import { trackModuleActivity } from "@/lib/activityTracker";
 import {
   playBanglaMeaning,
@@ -23,6 +25,7 @@ import {
 } from "@/lib/premium";
 import { saveLevelProgress } from "@/lib/progressSync";
 import { playSound } from "@/lib/sounds";
+import { recordWeakWord } from "@/lib/weakWords";
 import {
   getMissionMetaById,
   TOTAL_REAL_LIFE_MISSIONS,
@@ -45,6 +48,8 @@ function randomShuffle<T>(items: T[]): T[] {
 
 export default function MissionPage() {
   const params = useParams<{ missionId: string }>();
+  const router = useRouter();
+  const [quitOpen, setQuitOpen] = useState(false);
   const missionId = params?.missionId ?? "mission-1";
   const match = missionId.match(/^mission-(\d{1,2})$/);
   const missionNum = match ? Math.min(TOTAL_REAL_LIFE_MISSIONS, Math.max(1, Number(match[1]))) : 1;
@@ -373,6 +378,17 @@ export default function MissionPage() {
         }
       } else {
         playSound("prev");
+        const missed = steps[leftIdx];
+        if (missed) {
+          recordWeakWord({
+            stage: "mission",
+            file: levelFile,
+            wordIndex: leftIdx,
+            word: missed.replyEn,
+            bangla: missed.replyBn,
+            sourceMode: "flashcard",
+          });
+        }
         setWrongPair({ left: leftIdx, right: rightIdx });
         timerRef.current = window.setTimeout(() => {
           setSelectedLeft(null);
@@ -381,7 +397,7 @@ export default function MissionPage() {
         }, 380);
       }
     },
-    [steps, matchedSet, matchBoard, speakEnThenBn, setupMatchBoard]
+    [steps, matchedSet, matchBoard, speakEnThenBn, setupMatchBoard, levelFile]
   );
 
   const handleTapLeft = (idx: number) => {
@@ -544,17 +560,27 @@ export default function MissionPage() {
       <div className="pointer-events-none absolute -left-20 top-8 h-72 w-72 rounded-full bg-cyan-400/20 blur-3xl" />
       <div className="pointer-events-none absolute -right-24 bottom-0 h-80 w-80 rounded-full bg-emerald-300/15 blur-3xl" />
 
-      <main className="relative z-10 mx-auto flex min-h-[100dvh] w-full max-w-2xl flex-col justify-center px-2.5 py-3 sm:px-6 sm:py-7">
-        <section className="w-full rounded-2xl border border-cyan-200/20 bg-gradient-to-br from-slate-900/90 via-slate-900/80 to-[#122531]/85 p-3 shadow-2xl shadow-black/45 backdrop-blur-xl sm:rounded-3xl sm:p-6">
+      <main className="relative z-10 mx-auto flex min-h-[100dvh] w-full max-w-3xl flex-col justify-center px-2.5 py-3.5 sm:px-6 sm:py-7">
+        <section className="w-full rounded-2xl border border-emerald-300/30 bg-gradient-to-b from-emerald-400/14 via-[#0c1c21]/95 to-[#070b14]/98 px-3 py-3.5 shadow-2xl shadow-black/55 shadow-[inset_0_1px_0_rgba(255,255,255,0.14)] backdrop-blur-xl sm:rounded-3xl sm:p-6">
           {/* Top Bar */}
           <div className="flex items-center justify-between gap-2.5">
-            <Link
-              href="/stage/spoken?tab=missions"
-              onClick={stopAllAudio}
-              className="shrink-0 rounded-xl border border-white/20 bg-white/10 px-3 py-1.5 text-xs font-bold text-slate-100 transition hover:bg-white/20 sm:px-3.5 sm:py-2"
-            >
-              ← মিশন
-            </Link>
+            {tab === "match" ? (
+              <button
+                type="button"
+                onClick={() => setQuitOpen(true)}
+                className="shrink-0 cursor-pointer rounded-xl border border-white/20 bg-white/10 px-3 py-1.5 text-xs font-bold text-slate-100 transition hover:bg-white/20 sm:px-3.5 sm:py-2"
+              >
+                ← মিশন
+              </button>
+            ) : (
+              <Link
+                href="/stage/spoken?tab=missions"
+                onClick={stopAllAudio}
+                className="shrink-0 rounded-xl border border-white/20 bg-white/10 px-3 py-1.5 text-xs font-bold text-slate-100 transition hover:bg-white/20 sm:px-3.5 sm:py-2"
+              >
+                ← মিশন
+              </Link>
+            )}
 
             <p className="min-w-0 truncate text-center text-xs font-extrabold text-white sm:text-sm">
               {meta?.emoji} Mission {missionNum}: {meta?.title}
@@ -672,6 +698,16 @@ export default function MissionPage() {
                     <img src="/icons/premium/megaphone-front-premium.svg" alt="BN" className="h-3.5 w-3.5" />
                     <span>বাংলা</span>
                   </button>
+                  <SaveWordButton
+                    mini
+                    wordData={{
+                      stage: "missions",
+                      file: levelFile,
+                      wordIndex: cardIndex,
+                      word: activeCard.replyEn,
+                      bangla: activeCard.replyBn,
+                    }}
+                  />
                 </div>
               </div>
 
@@ -961,6 +997,16 @@ export default function MissionPage() {
           ) : null}
         </section>
       </main>
+      <ExamQuitModal
+        open={quitOpen}
+        title="মিশন টেস্ট থেকে বের হবেন?"
+        onStay={() => setQuitOpen(false)}
+        onQuit={() => {
+          stopAllAudio();
+          setQuitOpen(false);
+          router.push("/stage/spoken?tab=missions");
+        }}
+      />
     </div>
   );
 }

@@ -323,6 +323,43 @@ export default function ProfileShareModal({
     }
   };
 
+  const handleWhatsAppShare = async () => {
+    setSharing(true);
+    try {
+      const canvas = canvasRef.current;
+      if (canvas && typeof navigator !== "undefined" && navigator.share) {
+        const blob = await new Promise<Blob | null>((resolve) =>
+          canvas.toBlob((b) => resolve(b), "image/png")
+        );
+        if (blob) {
+          const file = new File([blob], `vocabspeak-progress-${learnedWords}.png`, {
+            type: "image/png",
+          });
+          if (navigator.canShare && navigator.canShare({ files: [file] })) {
+            await navigator.share({
+              title: "আমার Vocab Speak প্রগ্রেস",
+              text: shareCaption,
+              files: [file],
+            });
+            setSharing(false);
+            return;
+          }
+        }
+      }
+      // Desktop / fallback: download PNG card + open WhatsApp with pre-filled caption
+      handleDownload();
+      window.open(
+        `https://wa.me/?text=${encodeURIComponent(shareCaption)}`,
+        "_blank",
+        "noopener,noreferrer"
+      );
+    } catch {
+      // user cancelled
+    } finally {
+      setSharing(false);
+    }
+  };
+
   return (
     <div
       className="fixed inset-0 z-50 flex items-center justify-center bg-black/75 p-3 backdrop-blur-md sm:p-4"
@@ -366,14 +403,24 @@ export default function ProfileShareModal({
         </div>
 
         <div className="mt-4 flex flex-col gap-2">
-          <button
-            type="button"
-            onClick={handleNativeShare}
-            disabled={sharing || !previewUrl}
-            className="w-full cursor-pointer rounded-xl bg-gradient-to-r from-cyan-300 to-emerald-300 px-4 py-3 text-sm font-extrabold text-[#0f0f1a] shadow-lg shadow-cyan-500/20 transition hover:brightness-110 disabled:opacity-60"
-          >
-            {sharing ? "শেয়ার হচ্ছে..." : "📤 Facebook / সোশ্যাল মিডিয়ায় শেয়ার করুন"}
-          </button>
+          <div className="grid grid-cols-1 gap-2 sm:grid-cols-2">
+            <button
+              type="button"
+              onClick={handleWhatsAppShare}
+              disabled={sharing || !previewUrl}
+              className="w-full cursor-pointer rounded-xl bg-emerald-500 px-4 py-3 text-sm font-black text-white shadow-lg shadow-emerald-500/20 transition hover:bg-emerald-400 disabled:opacity-60"
+            >
+              {sharing ? "শেয়ার হচ্ছে..." : "WhatsApp-এ শেয়ার করুন"}
+            </button>
+            <button
+              type="button"
+              onClick={handleNativeShare}
+              disabled={sharing || !previewUrl}
+              className="w-full cursor-pointer rounded-xl bg-cyan-400 px-4 py-3 text-sm font-black text-[#090d16] shadow-lg shadow-cyan-500/20 transition hover:bg-cyan-300 disabled:opacity-60"
+            >
+              {sharing ? "শেয়ার হচ্ছে..." : "Facebook / শেয়ার করুন"}
+            </button>
+          </div>
 
           <div className="grid grid-cols-2 gap-2">
             <button
@@ -382,14 +429,14 @@ export default function ProfileShareModal({
               disabled={!previewUrl}
               className="cursor-pointer rounded-xl border border-cyan-300/35 bg-cyan-400/12 px-3 py-2.5 text-xs font-bold text-cyan-100 transition hover:bg-cyan-400/20 disabled:opacity-50 sm:text-sm"
             >
-              ⬇️ ছবি ডাউনলোড
+              ছবি ডাউনলোড
             </button>
             <button
               type="button"
               onClick={handleCopyCaption}
               className="cursor-pointer rounded-xl border border-white/20 bg-white/10 px-3 py-2.5 text-xs font-bold text-white transition hover:bg-white/20 sm:text-sm"
             >
-              {copied ? "✅ কপি হয়েছে!" : "📋 ক্যাপশন কপি"}
+              {copied ? "কপি হয়েছে ✓" : "ক্যাপশন কপি"}
             </button>
           </div>
         </div>

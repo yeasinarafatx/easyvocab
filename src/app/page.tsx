@@ -124,14 +124,14 @@ export default function Home() {
     };
   }, []);
 
-  const examBadges = ["IELTS", "BCS", "GRE", "SAT", "ADMISSION", "SPOKEN"];
+  const examBadges = ["IELTS MOCK", "SPOKEN", "DU · MEDICAL", "BCS · BANK", "GRE · SAT"];
   const examCategories = [
-    { name: "IELTS", tag: "Band 7+" },
-    { name: "BCS", tag: "Prelim · Written" },
-    { name: "ADMISSION", tag: "DU · Medical" },
-    { name: "GRE", tag: "Verbal Prep" },
-    { name: "SAT", tag: "Reading" },
-    { name: "Bank", tag: "Job Exam" },
+    { name: "IELTS Master", tag: "30 CDI Mocks · Band 8+", href: "/ielts" },
+    { name: "BCS & Bank Job", tag: "1,000 Qs · Live Mock", href: "/bd-exam-vocab" },
+    { name: "University Admission", tag: "DU · Medical · GST", href: "/bd-exam-vocab" },
+    { name: "Spoken English", tag: "200 Patterns · 20 Missions", href: "/stage/spoken" },
+    { name: "GRE & IBA", tag: "600 Core Words", href: "/stage/exam" },
+    { name: "Academic Core", tag: "800 SAT / Base Words", href: "/core" },
   ];
   const [openFaqIndex, setOpenFaqIndex] = useState<number | null>(0);
   const displayFaqItems = faqItems.some(isAppInstallFaq)
@@ -212,11 +212,11 @@ export default function Home() {
             <div className="min-w-0 lg:pr-4">
               <div className="mb-2.5 inline-flex items-center gap-1.5 rounded-full border border-cyan-300/35 bg-cyan-400/12 px-3 py-1 text-[11px] font-bold text-cyan-100 sm:mb-3 sm:text-xs">
                 <span className="h-1.5 w-1.5 rounded-full bg-emerald-400 shadow-[0_0_8px_rgba(52,211,153,0.9)] sm:h-2 sm:w-2" />
-                <span>স্মার্ট Vocabulary ও Speaking অ্যাপ</span>
+                <span>All-in-One Spoken, IELTS Mock &amp; Admission/Job অ্যাপ</span>
               </div>
 
               <h1 className="mt-0 text-[1.65rem] font-extrabold leading-[1.28] tracking-tight text-white sm:text-4xl sm:leading-[1.2] lg:text-[2.75rem] lg:leading-[1.18]">
-                ইংরেজি Vocabulary-তে{" "}
+                ইংরেজিতে{" "}
                 <span className="bg-gradient-to-r from-cyan-200 via-teal-200 to-emerald-200 bg-clip-text text-transparent">
                   Master হও
                 </span>
@@ -227,7 +227,7 @@ export default function Home() {
               </h1>
 
               <p className="mt-3 max-w-xl text-sm font-semibold leading-6 text-slate-200 sm:mt-4 sm:text-base sm:leading-7">
-                বানান, বাংলা-ইংরেজি অডিও, ভয়েস স্পিকিং ও ফ্ল্যাশকার্ড — ইংরেজি শেখার সবকিছু এক অ্যাপেই।
+                Spoken English, ৩০টি আসল Computer-Delivered IELTS Mock Test, ১,০০০ Band 8.0 Vocab এবং DU · Medical · BCS · Bank লাইভ মডেল টেস্ট — সব এক অ্যাপেই।
               </p>
 
               <div className="mt-4 flex flex-wrap gap-1.5 sm:mt-5 sm:gap-2">
@@ -278,21 +278,25 @@ export default function Home() {
               <ul className="mt-3.5 space-y-2 rounded-xl border border-cyan-200/18 bg-white/[0.04] p-3 text-[13px] font-semibold leading-5 text-white sm:mt-4 sm:p-3.5 sm:text-sm sm:leading-6">
                 <li className="flex items-start gap-2">
                   <span className="font-extrabold text-emerald-300">✓</span>
-                  <span>২,০২০+ শব্দ (বাংলা ও ইংরেজি অডিও)</span>
-                </li>
-                <li className="flex items-start gap-2">
-                  <span className="font-extrabold text-emerald-300">✓</span>
-                  <span>Typing, Speaking ও Flashcard প্র্যাকটিস</span>
-                </li>
-                <li className="flex items-start gap-2">
-                  <span className="font-extrabold text-amber-300">✓</span>
                   <span>
-                    ফ্রি <strong className="font-extrabold text-amber-200">IELTS Course</strong> ও PDF (৳৫,০০০ মূল্য)
+                    <strong className="font-extrabold text-cyan-200">৩০টি আসল IELTS Mock Test</strong> (IDP/Cambridge CDI ইন্টারফেস)
                   </span>
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="font-extrabold text-emerald-300">✓</span>
-                  <span>এককালীন পেমেন্ট · আজীবন অ্যাক্সেস</span>
+                  <span>
+                    <strong className="font-extrabold text-emerald-200">৪,০০০+ ভেরিফাইড শব্দ ও প্রশ্ন</strong> (IELTS Band 8 + DU/BCS/Bank)
+                  </span>
+                </li>
+                <li className="flex items-start gap-2">
+                  <span className="font-extrabold text-emerald-300">✓</span>
+                  <span>Spoken English (২০০ প্যাটার্ন + ২০ রিয়েল-লাইফ মিশন) ও লাইভ মডেল টেস্ট</span>
+                </li>
+                <li className="flex items-start gap-2">
+                  <span className="font-extrabold text-amber-300">✓</span>
+                  <span>
+                    ফ্রি <strong className="font-extrabold text-amber-200">IELTS Course</strong> ও PDF (৳৫,০০০ মূল্য) · আজীবন অ্যাক্সেস
+                  </span>
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="font-extrabold text-cyan-300">⚡</span>
@@ -334,12 +338,66 @@ export default function Home() {
             </div>
           </div>
 
-          <div className="mt-8 rounded-2xl border border-emerald-300/35 bg-gradient-to-br from-emerald-500/12 via-slate-900/80 to-[#102c31]/85 p-4 shadow-2xl shadow-black/30 backdrop-blur-xl sm:mt-14 sm:rounded-3xl sm:p-7">
+          {/* 3 Flagship Pillars Showcase (Top-Lit Obsidian Glass) */}
+          <div className="mt-8 grid grid-cols-1 gap-4 sm:mt-12 lg:grid-cols-3">
+            <div className="rounded-2xl border border-emerald-300/35 bg-gradient-to-b from-emerald-400/18 via-[#0c1e22]/94 to-[#070b14]/98 p-5 shadow-xl shadow-black/45 shadow-[inset_0_1px_0_rgba(255,255,255,0.14)]">
+              <div className="mb-4 flex items-center justify-between">
+                <img
+                  src="/icons/tracks/spoken-track.jpg?v=2"
+                  alt="Spoken English"
+                  className="h-12 w-12 rounded-xl border border-emerald-300/40 object-cover"
+                />
+                <span className="rounded-full border border-emerald-300/40 bg-emerald-400/15 px-2.5 py-0.5 text-[10.5px] font-extrabold text-emerald-200">
+                  01 · SPOKEN
+                </span>
+              </div>
+              <h2 className="text-lg font-black text-white sm:text-xl">Spoken English</h2>
+              <p className="mt-1.5 text-xs leading-relaxed text-slate-300 sm:text-sm">
+                শূন্য থেকে কথা বলার ২০০টি মূল প্যাটার্ন, ইন্টারেক্টিভ গেম ও ২০টি বাস্তব সিচুয়েশন (Airport, Doctor, Office, Interview)।
+              </p>
+            </div>
+
+            <div className="rounded-2xl border border-cyan-300/40 bg-gradient-to-b from-cyan-400/18 via-[#0d192b]/94 to-[#070b14]/98 p-5 shadow-xl shadow-black/45 shadow-[inset_0_1px_0_rgba(255,255,255,0.14)]">
+              <div className="mb-4 flex items-center justify-between">
+                <img
+                  src="/icons/tracks/cdi-mock-track.jpg"
+                  alt="IELTS Master"
+                  className="h-12 w-12 rounded-xl border border-cyan-300/40 object-cover"
+                />
+                <span className="rounded-full border border-cyan-300/40 bg-cyan-400/15 px-2.5 py-0.5 text-[10.5px] font-extrabold text-cyan-100">
+                  02 · IELTS
+                </span>
+              </div>
+              <h2 className="text-lg font-black text-white sm:text-xl">IELTS Master (30 Mocks)</h2>
+              <p className="mt-1.5 text-xs leading-relaxed text-slate-300 sm:text-sm">
+                আসল কম্পিউটার-ডেলিভারড ৩০টি Reading ও Listening মক টেস্ট (Split-screen, Highlight, Notes) + ১,০০০ Band 8.0 শব্দ।
+              </p>
+            </div>
+
+            <div className="rounded-2xl border border-amber-300/40 bg-gradient-to-b from-amber-400/18 via-[#1f1a11]/94 to-[#070b14]/98 p-5 shadow-xl shadow-black/45 shadow-[inset_0_1px_0_rgba(255,255,255,0.14)]">
+              <div className="mb-4 flex items-center justify-between">
+                <img
+                  src="/icons/tracks/career-track.jpg?v=2"
+                  alt="Admission and Job"
+                  className="h-12 w-12 rounded-xl border border-amber-300/40 object-cover"
+                />
+                <span className="rounded-full border border-amber-300/40 bg-amber-400/15 px-2.5 py-0.5 text-[10.5px] font-extrabold text-amber-200">
+                  03 · ADMISSION &amp; JOB
+                </span>
+              </div>
+              <h2 className="text-lg font-black text-amber-100 sm:text-xl">Admission &amp; Job</h2>
+              <p className="mt-1.5 text-xs leading-relaxed text-slate-300 sm:text-sm">
+                DU, Medical, GST, BCS ও Bank-এর ১,০০০ কমন প্রশ্ন ব্যাংক (Synonyms, Prepositions, Idioms, Spelling) + ২৫/৫০/১০০ মার্ক লাইভ মডেল টেস্ট।
+              </p>
+            </div>
+          </div>
+
+          <div className="mt-6 rounded-2xl border border-emerald-300/35 bg-gradient-to-b from-emerald-400/14 via-[#0c1e22]/94 to-[#070b14]/98 p-4 shadow-2xl shadow-black/40 shadow-[inset_0_1px_0_rgba(255,255,255,0.12)] backdrop-blur-xl sm:mt-10 sm:rounded-3xl sm:p-7">
             <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between sm:gap-6">
               <div className="max-w-2xl">
                 <p className="text-[11px] font-extrabold uppercase tracking-[0.2em] text-emerald-200 sm:text-xs">Free Study Material</p>
                 <h2 className="mt-1.5 text-lg font-extrabold leading-snug text-white sm:text-2xl lg:text-3xl">
-                  📚 IELTS, GRE ও TOEFL Strategy PDF — ফ্রি
+                  IELTS, GRE ও TOEFL Strategy PDF — ফ্রি
                 </h2>
                 <p className="mt-2 max-w-xl text-[13.5px] font-semibold leading-6 text-slate-200 sm:text-base">
                   ফ্রি অ্যাকাউন্ট খুলেই বাছাই করা Word List ও Exam গাইড সাথে সাথে ডাউনলোড করুন।
@@ -355,20 +413,20 @@ export default function Home() {
                 <button
                   type="button"
                   onClick={() => trackMetaEvent("Lead", { content_name: "Free Resource CTA" })}
-                  className="w-full cursor-pointer whitespace-nowrap rounded-xl bg-gradient-to-r from-cyan-300 to-emerald-300 px-5 py-3 text-sm font-extrabold text-[#0f0f1a] shadow-lg shadow-emerald-500/20 transition hover:brightness-110 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-200 focus-visible:ring-offset-2 focus-visible:ring-offset-[#0f0f1a] sm:w-auto sm:rounded-2xl sm:px-7 sm:py-4 sm:text-base"
+                  className="w-full cursor-pointer whitespace-nowrap rounded-xl bg-emerald-400 px-5 py-3 text-sm font-black text-[#090d16] shadow-lg shadow-emerald-500/20 transition hover:bg-emerald-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-200 focus-visible:ring-offset-2 focus-visible:ring-offset-[#0f0f1a] sm:w-auto sm:rounded-2xl sm:px-7 sm:py-4 sm:text-base"
                 >
-                  ⬇️ ফ্রি PDF ডাউনলোড করুন
+                  ফ্রি PDF ডাউনলোড করুন →
                 </button>
               </Link>
             </div>
           </div>
 
-          <section className="mt-6 rounded-2xl border border-cyan-300/30 bg-gradient-to-r from-slate-900/85 via-[#182836]/92 to-[#102c31]/88 p-4 shadow-2xl shadow-black/35 backdrop-blur-xl sm:mt-10 sm:rounded-[1.75rem] sm:px-7 sm:py-7">
+          <section className="mt-6 rounded-2xl border border-cyan-300/35 bg-gradient-to-b from-cyan-400/14 via-[#0d192a]/94 to-[#070b14]/98 p-4 shadow-2xl shadow-black/40 shadow-[inset_0_1px_0_rgba(255,255,255,0.12)] backdrop-blur-xl sm:mt-8 sm:rounded-[1.75rem] sm:px-7 sm:py-7">
             <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between sm:gap-5">
               <div className="max-w-2xl">
                 <p className="text-[11px] font-extrabold uppercase tracking-[0.2em] text-cyan-200 sm:text-xs">Free Live Trial</p>
                 <h2 className="mt-1.5 text-lg font-extrabold leading-snug tracking-tight text-white sm:text-2xl">
-                  🎯 ২০টি Exam Word দিয়ে Live Demo
+                  ২০টি Exam Word দিয়ে Live Demo
                 </h2>
                 <p className="mt-1.5 max-w-xl text-[13.5px] font-semibold leading-6 text-slate-200 sm:text-base">
                   সাইন-আপ ছাড়াই এখনই Typing, Speaking ও Flashcard চালিয়ে দেখুন।
@@ -376,7 +434,7 @@ export default function Home() {
               </div>
               <Link
                 href="/demo"
-                className="inline-flex w-full shrink-0 items-center justify-center rounded-xl bg-gradient-to-r from-cyan-300 to-emerald-300 px-5 py-3 text-sm font-extrabold text-[#0f0f1a] shadow-lg shadow-cyan-500/20 transition hover:brightness-110 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-200 focus-visible:ring-offset-2 focus-visible:ring-offset-[#0f0f1a] sm:w-auto sm:rounded-2xl sm:px-6 sm:py-3.5 sm:text-base"
+                className="inline-flex w-full shrink-0 items-center justify-center rounded-xl bg-cyan-400 px-5 py-3 text-sm font-black text-[#090d16] shadow-lg shadow-cyan-500/20 transition hover:bg-cyan-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-200 focus-visible:ring-offset-2 focus-visible:ring-offset-[#0f0f1a] sm:w-auto sm:rounded-2xl sm:px-6 sm:py-3.5 sm:text-base"
               >
                 ফ্রি Demo শুরু করুন →
               </Link>
@@ -406,11 +464,11 @@ export default function Home() {
               <ul className="mt-4 space-y-2 text-[13px] font-semibold leading-5 text-slate-100 sm:mt-5 sm:space-y-3 sm:text-[15px] sm:leading-6">
                 <li className="flex items-center gap-2.5 rounded-xl border border-cyan-200/20 bg-gradient-to-r from-slate-800/70 to-[#17363d]/50 px-3 py-2.5 sm:gap-3 sm:rounded-2xl sm:px-4 sm:py-3">
                   <img src="/icons/premium/star-front-premium.svg" alt="Star" width={22} height={22} className="h-5 w-5 shrink-0 sm:h-6 sm:w-6" />
-                  <span><strong className="font-extrabold text-cyan-200">১০১টি লেভেল:</strong> Beginner থেকে Exam ও Spoken (প্রতি লেভেলে ২০টি শব্দ)</span>
+                  <span><strong className="font-extrabold text-cyan-200">৪,০০০+ শব্দ ও প্রশ্ন:</strong> IELTS, DU, Medical, BCS, Bank, GRE ও Spoken</span>
                 </li>
                 <li className="flex items-center gap-2.5 rounded-xl border border-cyan-200/20 bg-gradient-to-r from-slate-800/70 to-[#17363d]/50 px-3 py-2.5 sm:gap-3 sm:rounded-2xl sm:px-4 sm:py-3">
                   <img src="/icons/premium/star-front-premium.svg" alt="Star" width={22} height={22} className="h-5 w-5 shrink-0 sm:h-6 sm:w-6" />
-                  <span><strong className="font-extrabold text-cyan-200">বাংলা ও ইংরেজি অডিও:</strong> স্পষ্ট উচ্চারণ ও Synonym-Antonym</span>
+                  <span><strong className="font-extrabold text-cyan-200">৩০টি IELTS Mock + লাইভ মডেল টেস্ট:</strong> আসল টাইমার ও নেগেটিভ মার্কিংসহ</span>
                 </li>
                 <li className="flex items-center gap-2.5 rounded-xl border border-cyan-200/20 bg-gradient-to-r from-slate-800/70 to-[#17363d]/50 px-3 py-2.5 sm:gap-3 sm:rounded-2xl sm:px-4 sm:py-3">
                   <img src="/icons/premium/star-front-premium.svg" alt="Star" width={22} height={22} className="h-5 w-5 shrink-0 sm:h-6 sm:w-6" />
@@ -454,9 +512,9 @@ export default function Home() {
                     {examCategories.map((exam, idx) => (
                       <Link
                         key={`${exam.name}-${idx}`}
-                        href={examTrackHref}
+                        href={sessionReady && displayName ? exam.href : examTrackHref}
                         onTouchStart={handleTapActivate}
-                        className="group relative flex min-h-[88px] cursor-pointer select-none flex-col items-center justify-center overflow-hidden rounded-xl border border-cyan-300/25 bg-white/[0.05] px-2.5 py-3 text-center text-white shadow-[0_10px_24px_rgba(0,0,0,0.22)] transition-all duration-300 [-webkit-tap-highlight-color:transparent] hover:-translate-y-1 hover:border-cyan-200/55 hover:bg-cyan-400/10 active:scale-[0.97] sm:min-h-[112px] sm:rounded-2xl sm:px-4 sm:py-4"
+                        className="group relative flex min-h-[88px] cursor-pointer select-none flex-col items-center justify-center overflow-hidden rounded-xl border border-cyan-300/30 bg-gradient-to-b from-cyan-400/14 via-[#0d192b]/94 to-[#070b14]/98 px-2.5 py-3 text-center text-white shadow-lg shadow-black/35 shadow-[inset_0_1px_0_rgba(255,255,255,0.12)] transition-all duration-300 [-webkit-tap-highlight-color:transparent] hover:-translate-y-1 hover:border-cyan-200/70 hover:from-cyan-400/22 active:scale-[0.97] sm:min-h-[112px] sm:rounded-2xl sm:px-4 sm:py-4"
                       >
                         <span className="pointer-events-none absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-cyan-200/65 to-transparent opacity-80" />
                         <p className="text-sm font-extrabold tracking-normal text-white sm:text-base sm:tracking-wider">{exam.name}</p>

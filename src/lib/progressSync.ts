@@ -9,7 +9,7 @@ export interface LevelProgressRow {
 }
 
 const VALID_LEVEL_ID =
-  /^(beginner|intermediate|advanced|exam|spoken|patterns|mission|ieltsvocab_reading|ieltsvocab_writing|ieltsvocab_listening|ieltsvocab_speaking)-\d{1,2}$/;
+  /^(beginner|intermediate|advanced|exam|spoken|patterns|mission|ieltsvocab_reading|ieltsvocab_writing|ieltsvocab_listening|ieltsvocab_speaking|bdexam_synonyms|bdexam_oneword|bdexam_prepositions|bdexam_idioms)-\d{1,2}$/;
 
 function isSyncableLevelId(levelId: string): boolean {
   return VALID_LEVEL_ID.test(levelId);

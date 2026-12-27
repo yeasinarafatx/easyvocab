@@ -817,7 +817,7 @@ export default function SpeakLevelPage() {
 			<div className="pointer-events-none absolute -right-24 bottom-0 h-80 w-80 rounded-full bg-emerald-300/15 blur-3xl" />
 
 			<main className="relative z-10 mx-auto flex min-h-[100dvh] w-full max-w-3xl flex-col justify-center px-3 py-4 sm:px-6 sm:py-8">
-				<section className="w-full min-w-0 rounded-2xl border border-cyan-200/20 bg-gradient-to-br from-slate-900/90 via-slate-900/80 to-[#122531]/80 p-3 shadow-2xl shadow-black/40 backdrop-blur-xl sm:rounded-3xl sm:p-6">
+				<section className="w-full min-w-0 rounded-2xl border border-cyan-300/30 bg-gradient-to-b from-cyan-400/14 via-[#0d192a]/95 to-[#070b14]/98 p-3 shadow-2xl shadow-black/55 shadow-[inset_0_1px_0_rgba(255,255,255,0.14)] backdrop-blur-xl sm:rounded-3xl sm:p-6">
 					{/* Compact Single-Row Top Bar */}
 					<div className="flex items-center gap-2 sm:gap-3.5">
 						<Link

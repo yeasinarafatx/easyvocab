@@ -1,0 +1,5702 @@
+[
+  {
+    "module": "idioms",
+    "packNumber": 1,
+    "title": "Top Repeated BCS Idioms 1",
+    "banglaSubtitle": "বিসিএস-এ সবচেয়ে বেশি আসা বাগধারা (১)",
+    "words": [
+      {
+        "id": "idioms-1-1",
+        "word": "At a stone's throw",
+        "pos": "idiom",
+        "bangla": "খুবই কাছে / ঢিল ছোড়া দূরত্বে",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Primary"
+        ],
+        "primaryNote": "Very close / within a short distance",
+        "secondaryNote": "দূরত্ব বোঝাতে বিসিএস ও ঢাবিতে বারবার আসে",
+        "example": "The hospital is at a stone's throw from our house.",
+        "exampleBn": "হাসপাতালটি আমাদের বাড়ি থেকে ঢিল ছোড়া দূরত্বে।",
+        "mcqQuestion": "The idiom 'at a stone's throw' means ___.",
+        "mcqAnswer": "very close",
+        "mcqDistractors": [
+          "very far",
+          "to throw stones",
+          "in great danger"
+        ]
+      },
+      {
+        "id": "idioms-1-2",
+        "word": "Bolt from the blue",
+        "pos": "idiom",
+        "bangla": "বিনা মেঘে বজ্রপাত / অপ্রত্যাশিত বিপদ",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "A sudden and completely unexpected event or calamity",
+        "secondaryNote": "অপ্রত্যাশিত দুঃসংবাদ বোঝাতে ব্যবহৃত হয়",
+        "example": "The news of his sudden resignation came as a bolt from the blue.",
+        "exampleBn": "তার হঠাৎ পদত্যাগের খবর বিনা মেঘে বজ্রপাতের মতো এলো।",
+        "mcqQuestion": "What does 'a bolt from the blue' mean?",
+        "mcqAnswer": "an unexpected calamity",
+        "mcqDistractors": [
+          "a heavy thunderstorm",
+          "a planned attack",
+          "a joyful surprise"
+        ]
+      },
+      {
+        "id": "idioms-1-3",
+        "word": "Crocodile tears",
+        "pos": "idiom",
+        "bangla": "মায়াকান্না / লোকদেখানো শোক",
+        "examTags": [
+          "BCS",
+          "Primary",
+          "GST"
+        ],
+        "primaryNote": "Insincere or pretended sorrow",
+        "secondaryNote": "কপট সহানুভূতি বা মিথ্যা কান্না বোঝাতে বসে",
+        "example": "She shed crocodile tears over her rival's failure.",
+        "exampleBn": "সে তার প্রতিদ্বন্দ্বীর ব্যর্থতায় মায়াকান্না কাঁদল।",
+        "mcqQuestion": "The expression 'crocodile tears' refers to ___.",
+        "mcqAnswer": "false sorrow",
+        "mcqDistractors": [
+          "bitter weeping",
+          "tears of joy",
+          "deep sympathy"
+        ]
+      },
+      {
+        "id": "idioms-1-4",
+        "word": "White elephant",
+        "pos": "idiom",
+        "bangla": "ব্যয়বহুল কিন্তু অকাজের বস্তু",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "A very costly but troublesome and useless possession",
+        "secondaryNote": "রক্ষণাবেক্ষণ ব্যয় বেশি অথচ লাভ কম এমন বস্তু",
+        "example": "The unused stadium has become a white elephant for the city.",
+        "exampleBn": "অব্যবহৃত স্টেডিয়ামটি শহরের জন্য একটি ব্যয়বহুল বোঝায় পরিণত হয়েছে।",
+        "mcqQuestion": "A 'white elephant' means ___.",
+        "mcqAnswer": "a very costly or troublesome possession",
+        "mcqDistractors": [
+          "a rare and lucky animal",
+          "a precious diamond",
+          "a peaceful leader"
+        ]
+      },
+      {
+        "id": "idioms-1-5",
+        "word": "Maiden speech",
+        "pos": "idiom",
+        "bangla": "প্রথম ভাষণ",
+        "examTags": [
+          "BCS",
+          "DU",
+          "NTRCA"
+        ],
+        "primaryNote": "The first public speech made by a person",
+        "secondaryNote": "সর্বপ্রথম বক্তৃতা বোঝাতে ব্যবহৃত হয়",
+        "example": "His maiden speech in parliament impressed everyone.",
+        "exampleBn": "সংসদে তার প্রথম ভাষণ সবাইকে মুগ্ধ করেছিল।",
+        "mcqQuestion": "'Maiden speech' means ___.",
+        "mcqAnswer": "first speech",
+        "mcqDistractors": [
+          "last speech",
+          "speech by a woman",
+          "prepared speech"
+        ]
+      },
+      {
+        "id": "idioms-1-6",
+        "word": "Swan song",
+        "pos": "idiom",
+        "bangla": "শেষ কীর্তি / জীবনের শেষ কাজ",
+        "examTags": [
+          "BCS",
+          "DU",
+          "JU"
+        ],
+        "primaryNote": "The last work or final performance before death or retirement",
+        "secondaryNote": "Maiden speech-এর ঠিক বিপরীত ধারণা",
+        "example": "This novel proved to be the author's swan song.",
+        "exampleBn": "এই উপন্যাসটি লেখকের শেষ কীর্তি হিসেবে প্রমাণিত হলো।",
+        "mcqQuestion": "What is the meaning of 'swan song'?",
+        "mcqAnswer": "last work",
+        "mcqDistractors": [
+          "first song",
+          "sweet melody",
+          "sad poem"
+        ]
+      },
+      {
+        "id": "idioms-1-7",
+        "word": "Achilles' heel",
+        "pos": "idiom",
+        "bangla": "দুর্বল জায়গা / একমাত্র দুর্বলতা",
+        "examTags": [
+          "BCS",
+          "IBA",
+          "Bank"
+        ],
+        "primaryNote": "A small but fatal weak point",
+        "secondaryNote": "গ্রিক পুরাণ থেকে আসা অত্যন্ত কমন ইডিয়ম",
+        "example": "Mathematics has always been his Achilles' heel.",
+        "exampleBn": "গণিত সবসময়ই তার দুর্বল জায়গা ছিল।",
+        "mcqQuestion": "The phrase 'Achilles' heel' means ___.",
+        "mcqAnswer": "a weak point",
+        "mcqDistractors": [
+          "a strong point",
+          "a foot injury",
+          "a brave warrior"
+        ]
+      },
+      {
+        "id": "idioms-1-8",
+        "word": "Bed of roses",
+        "pos": "idiom",
+        "bangla": "পুষ্পশয্যা / আরামদায়ক অবস্থা",
+        "examTags": [
+          "BCS",
+          "Primary",
+          "GST"
+        ],
+        "primaryNote": "An easy, comfortable, and pleasant situation",
+        "secondaryNote": "সাধারণত 'Life is not a bed of roses' বাক্যে আসে",
+        "example": "Life is not a bed of roses for those who aim high.",
+        "exampleBn": "যারা বড় লক্ষ্য রাখে, তাদের জন্য জীবন পুষ্পশয্যা নয়।",
+        "mcqQuestion": "The idiom 'bed of roses' means ___.",
+        "mcqAnswer": "a comfortable situation",
+        "mcqDistractors": [
+          "a garden of flowers",
+          "a dangerous path",
+          "a fragrant room"
+        ]
+      },
+      {
+        "id": "idioms-1-9",
+        "word": "Dead letter",
+        "pos": "idiom",
+        "bangla": "অকার্যকর আইন বা নিয়ম",
+        "examTags": [
+          "BCS",
+          "DU",
+          "RU"
+        ],
+        "primaryNote": "A law or rule that is no longer enforced or in force",
+        "secondaryNote": "আইনটি কাগজে থাকলেও বাস্তবে প্রয়োগ নেই",
+        "example": "Without strict enforcement, the new law became a dead letter.",
+        "exampleBn": "কঠোর প্রয়োগের অভাবে নতুন আইনটি অকার্যকর হয়ে পড়েছে।",
+        "mcqQuestion": "'Dead letter' means ___.",
+        "mcqAnswer": "law not in force",
+        "mcqDistractors": [
+          "a lost mail",
+          "a bad handwriting",
+          "an old newspaper"
+        ]
+      },
+      {
+        "id": "idioms-1-10",
+        "word": "Cry in the wilderness",
+        "pos": "idiom",
+        "bangla": "অরণ্যে রোদন / নিষ্ফল আবেদন",
+        "examTags": [
+          "BCS",
+          "DU",
+          "CU"
+        ],
+        "primaryNote": "An unheeded warning or futile appeal",
+        "secondaryNote": "যে সতর্কতা বা আবেদন কেউ শোনে না",
+        "example": "His plea for environmental protection was a cry in the wilderness.",
+        "exampleBn": "পরিবেশ রক্ষার জন্য তার আবেদন অরণ্যে রোদনে পরিণত হলো।",
+        "mcqQuestion": "'A cry in the wilderness' means ___.",
+        "mcqAnswer": "an unheeded appeal",
+        "mcqDistractors": [
+          "shouting in a forest",
+          "a loud celebration",
+          "a wild animal sound"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "idioms",
+    "packNumber": 2,
+    "title": "Top Repeated BCS Idioms 2",
+    "banglaSubtitle": "বিসিএস-এ সবচেয়ে বেশি আসা বাগধারা (২)",
+    "words": [
+      {
+        "id": "idioms-2-1",
+        "word": "At sixes and sevens",
+        "pos": "idiom",
+        "bangla": "এলোমেলো অবস্থায় / বিশৃঙ্খল",
+        "examTags": [
+          "BCS",
+          "Primary",
+          "NTRCA"
+        ],
+        "primaryNote": "In a state of total confusion or disorder",
+        "secondaryNote": "অগোছালো বা বিশৃঙ্খল অবস্থা বোঝাতে বসে",
+        "example": "The room was at sixes and sevens after the children left.",
+        "exampleBn": "বাচ্চারা চলে যাওয়ার পর ঘরটি একদম এলোমেলো অবস্থায় ছিল।",
+        "mcqQuestion": "'At sixes and sevens' means ___.",
+        "mcqAnswer": "in disorder",
+        "mcqDistractors": [
+          "in harmony",
+          "at the right time",
+          "in equal shares"
+        ]
+      },
+      {
+        "id": "idioms-2-2",
+        "word": "By fits and starts",
+        "pos": "idiom",
+        "bangla": "অনিয়মিতভাবে / থেমে থেমে",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Irregularly / in short bursts without steady effort",
+        "secondaryNote": "অনিয়মিত কাজ বোঝাতে অত্যন্ত কমন",
+        "example": "You cannot pass BCS if you study by fits and starts.",
+        "exampleBn": "অনিয়মিতভাবে পড়াশোনা করলে তুমি বিসিএস পাস করতে পারবে না।",
+        "mcqQuestion": "The idiom 'by fits and starts' means ___.",
+        "mcqAnswer": "irregularly",
+        "mcqDistractors": [
+          "carefully",
+          "regularly",
+          "with great speed"
+        ]
+      },
+      {
+        "id": "idioms-2-3",
+        "word": "Pros and cons",
+        "pos": "idiom",
+        "bangla": "ভালো-মন্দ / খুঁটিনাটি দিক",
+        "examTags": [
+          "BCS",
+          "DU",
+          "GST"
+        ],
+        "primaryNote": "Arguments for and against; advantages and disadvantages",
+        "secondaryNote": "সিদ্ধান্ত নেওয়ার আগে সব দিক বিবেচনা করা",
+        "example": "We should weigh the pros and cons before signing the contract.",
+        "exampleBn": "চুক্তিতে সই করার আগে আমাদের ভালো-মন্দ বিবেচনা করা উচিত।",
+        "mcqQuestion": "'Pros and cons' means ___.",
+        "mcqAnswer": "advantages and disadvantages",
+        "mcqDistractors": [
+          "good and evil people",
+          "rich and poor",
+          "beginning and end"
+        ]
+      },
+      {
+        "id": "idioms-2-4",
+        "word": "Null and void",
+        "pos": "idiom",
+        "bangla": "বাতিল / অকার্যকর",
+        "examTags": [
+          "BCS",
+          "Bank",
+          "Primary"
+        ],
+        "primaryNote": "Invalid; having no legal force",
+        "secondaryNote": "আইন বা চুক্তি বাতিল হওয়া বোঝাতে বসে",
+        "example": "The court declared the agreement null and void.",
+        "exampleBn": "আদালত চুক্তিটিকে বাতিল বলে ঘোষণা করেছেন।",
+        "mcqQuestion": "The phrase 'null and void' means ___.",
+        "mcqAnswer": "invalid",
+        "mcqDistractors": [
+          "valid",
+          "temporary",
+          "secret"
+        ]
+      },
+      {
+        "id": "idioms-2-5",
+        "word": "Nip in the bud",
+        "pos": "idiom",
+        "bangla": "অঙ্কুরেই বিনষ্ট করা",
+        "examTags": [
+          "BCS",
+          "DU",
+          "NTRCA"
+        ],
+        "primaryNote": "To destroy or stop something at a very early stage",
+        "secondaryNote": "খারাপ অভ্যাস বা ষড়যন্ত্র শুরুতেই দমন করা",
+        "example": "All bad habits should be nipped in the bud.",
+        "exampleBn": "সব খারাপ অভ্যাস অঙ্কুরেই বিনষ্ট করা উচিত।",
+        "mcqQuestion": "'Nip in the bud' means ___.",
+        "mcqAnswer": "destroy at the very beginning",
+        "mcqDistractors": [
+          "pluck a flower",
+          "grow slowly",
+          "delay a plan"
+        ]
+      },
+      {
+        "id": "idioms-2-6",
+        "word": "Once in a blue moon",
+        "pos": "idiom",
+        "bangla": "কদাচিৎ / খুব কমই",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Very rarely / almost never",
+        "secondaryNote": "অত্যন্ত বিরল ঘটনা বোঝাতে বসে",
+        "example": "He visits his ancestral village once in a blue moon.",
+        "exampleBn": "সে কদাচিৎ তার পৈতৃক গ্রামে যায়।",
+        "mcqQuestion": "'Once in a blue moon' means ___.",
+        "mcqAnswer": "very rarely",
+        "mcqDistractors": [
+          "every full moon",
+          "very frequently",
+          "at midnight"
+        ]
+      },
+      {
+        "id": "idioms-2-7",
+        "word": "Through thick and thin",
+        "pos": "idiom",
+        "bangla": "সুখে-দুঃখে / যেকোনো পরিস্থিতিতে",
+        "examTags": [
+          "BCS",
+          "GST",
+          "Primary"
+        ],
+        "primaryNote": "Under all circumstances, both good and bad",
+        "secondaryNote": "বিপদে-আপদে পাশে থাকা বোঝায়",
+        "example": "A true friend stands by you through thick and thin.",
+        "exampleBn": "একজন প্রকৃত বন্ধু সুখে-দুঃখে তোমার পাশে থাকে।",
+        "mcqQuestion": "The idiom 'through thick and thin' means ___.",
+        "mcqAnswer": "under all conditions",
+        "mcqDistractors": [
+          "through a dense forest",
+          "in good times only",
+          "with great difficulty"
+        ]
+      },
+      {
+        "id": "idioms-2-8",
+        "word": "Turn a deaf ear",
+        "pos": "idiom",
+        "bangla": "কান না দেওয়া / অগ্রাহ্য করা",
+        "examTags": [
+          "BCS",
+          "DU",
+          "RU"
+        ],
+        "primaryNote": "To refuse to listen or pay attention",
+        "secondaryNote": "পরামর্শ বা অনুরোধ উপেক্ষা করা",
+        "example": "He turned a deaf ear to his parents' advice.",
+        "exampleBn": "সে তার বাবা-মায়ের উপদেশে কান দেয়নি।",
+        "mcqQuestion": "To 'turn a deaf ear' means to ___.",
+        "mcqAnswer": "refuse to listen",
+        "mcqDistractors": [
+          "become deaf",
+          "listen carefully",
+          "whisper softly"
+        ]
+      },
+      {
+        "id": "idioms-2-9",
+        "word": "Under a cloud",
+        "pos": "idiom",
+        "bangla": "সন্দেহের পাত্র হওয়া / অপবাদগ্রস্ত",
+        "examTags": [
+          "BCS",
+          "Bank",
+          "JU"
+        ],
+        "primaryNote": "Under suspicion or in disgrace",
+        "secondaryNote": "কারো ওপর সন্দেহ বা কলঙ্ক থাকা",
+        "example": "The officer has been under a cloud since the missing funds were discovered.",
+        "exampleBn": "টাকা হারানোর পর থেকে কর্মকর্তাটি সন্দেহের পাত্র হয়ে আছেন।",
+        "mcqQuestion": "The phrase 'under a cloud' means ___.",
+        "mcqAnswer": "under suspicion",
+        "mcqDistractors": [
+          "in rainy weather",
+          "feeling happy",
+          "hiding safely"
+        ]
+      },
+      {
+        "id": "idioms-2-10",
+        "word": "Up to the mark",
+        "pos": "idiom",
+        "bangla": "মানসম্মত / প্রত্যাশা অনুযায়ী",
+        "examTags": [
+          "BCS",
+          "Primary",
+          "NTRCA"
+        ],
+        "primaryNote": "Of the required standard or quality",
+        "secondaryNote": "প্রায়ই নেতিবাচক বাক্যে 'not up to the mark' হিসেবে আসে",
+        "example": "His performance in the viva was not up to the mark.",
+        "exampleBn": "ভাইভায় তার পারফরম্যান্স মানসম্মত ছিল না।",
+        "mcqQuestion": "'Up to the mark' means ___.",
+        "mcqAnswer": "up to the required standard",
+        "mcqDistractors": [
+          "above the ceiling",
+          "getting full marks",
+          "below average"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "idioms",
+    "packNumber": 3,
+    "title": "Body-Part Idioms",
+    "banglaSubtitle": "শরীরের অঙ্গভিত্তিক বাগধারা",
+    "words": [
+      {
+        "id": "idioms-3-1",
+        "word": "Apple of discord",
+        "pos": "idiom",
+        "bangla": "বিবাদের মূল কারণ",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Primary"
+        ],
+        "primaryNote": "The root cause of a quarrel or dispute",
+        "secondaryNote": "Bone of contention-এর সমার্থক",
+        "example": "The ancestral property became an apple of discord between the brothers.",
+        "exampleBn": "পৈতৃক সম্পত্তি দুই ভাইয়ের মধ্যে বিবাদের মূল কারণ হয়ে দাঁড়াল।",
+        "mcqQuestion": "'Apple of discord' means ___.",
+        "mcqAnswer": "object of quarrel",
+        "mcqDistractors": [
+          "a sweet fruit",
+          "a source of peace",
+          "a dear person"
+        ]
+      },
+      {
+        "id": "idioms-3-2",
+        "word": "At arm's length",
+        "pos": "idiom",
+        "bangla": "দূরে রাখা / ঘনিষ্ঠতা এড়িয়ে চলা",
+        "examTags": [
+          "BCS",
+          "Bank",
+          "DU"
+        ],
+        "primaryNote": "At a safe distance; avoiding intimacy",
+        "secondaryNote": "মন্দ সঙ্গ বা ব্যক্তিকে দূরে রাখা বোঝায়",
+        "example": "Always keep dishonest people at arm's length.",
+        "exampleBn": "সর্বদা অসৎ মানুষদের দূরে রাখবে।",
+        "mcqQuestion": "To keep someone 'at arm's length' means ___.",
+        "mcqAnswer": "to keep at a distance",
+        "mcqDistractors": [
+          "to embrace warmly",
+          "to measure length",
+          "to keep very close"
+        ]
+      },
+      {
+        "id": "idioms-3-3",
+        "word": "Break a leg",
+        "pos": "idiom",
+        "bangla": "শুভকামনা জানানো",
+        "examTags": [
+          "DU",
+          "IBA",
+          "GST"
+        ],
+        "primaryNote": "Used to wish someone good luck, especially before a performance",
+        "secondaryNote": "আক্ষরিক অর্থ নয়, বরং 'Good luck' অর্থে বসে",
+        "example": "She smiled and told me to break a leg before the interview.",
+        "exampleBn": "ইন্টারভিউয়ের আগে সে হেসে আমাকে শুভকামনা জানাল।",
+        "mcqQuestion": "The idiom 'break a leg' is used to mean ___.",
+        "mcqAnswer": "good luck",
+        "mcqDistractors": [
+          "get injured",
+          "run very fast",
+          "give up trying"
+        ]
+      },
+      {
+        "id": "idioms-3-4",
+        "word": "Cold shoulder",
+        "pos": "idiom",
+        "bangla": "উপেক্ষা করা / অবজ্ঞা প্রদর্শন",
+        "examTags": [
+          "BCS",
+          "Bank",
+          "IBA"
+        ],
+        "primaryNote": "Intentional unfriendliness or ignoring someone",
+        "secondaryNote": "সাধারণত 'give someone the cold shoulder' হিসেবে বসে",
+        "example": "He gave me the cold shoulder at the reunion party.",
+        "exampleBn": "পুনর্মিলনী অনুষ্ঠানে সে আমাকে উপেক্ষা করল।",
+        "mcqQuestion": "To give someone 'the cold shoulder' means to ___.",
+        "mcqAnswer": "ignore deliberately",
+        "mcqDistractors": [
+          "welcome warmly",
+          "offer a coat",
+          "blame publicly"
+        ]
+      },
+      {
+        "id": "idioms-3-5",
+        "word": "Eye to eye",
+        "pos": "idiom",
+        "bangla": "একমত হওয়া",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "To agree completely with someone",
+        "secondaryNote": "সাধারণত 'see eye to eye' রূপে ব্যবহৃত হয়",
+        "example": "The two managers do not always see eye to eye on budget cuts.",
+        "exampleBn": "বাজেট কমানোর বিষয়ে দুই ম্যানেজার সবসময় একমত হন না।",
+        "mcqQuestion": "To 'see eye to eye' means ___.",
+        "mcqAnswer": "to agree completely",
+        "mcqDistractors": [
+          "to stare angrily",
+          "to quarrel face to face",
+          "to look closely"
+        ]
+      },
+      {
+        "id": "idioms-3-6",
+        "word": "Foot the bill",
+        "pos": "idiom",
+        "bangla": "খরচ বহন করা / বিল পরিশোধ করা",
+        "examTags": [
+          "BCS",
+          "IBA",
+          "Bank"
+        ],
+        "primaryNote": "To pay the entire cost of something",
+        "secondaryNote": "অনিচ্ছাসত্ত্বেও বা সম্পূর্ণ বিল দেওয়া বোঝায়",
+        "example": "Taxpayers ultimately have to foot the bill for failed projects.",
+        "exampleBn": "ব্যর্থ প্রকল্পগুলোর খরচ শেষ পর্যন্ত করদাতাদেরই বহন করতে হয়।",
+        "mcqQuestion": "'Foot the bill' means ___.",
+        "mcqAnswer": "pay the expense",
+        "mcqDistractors": [
+          "kick the invoice",
+          "refuse to pay",
+          "calculate the tax"
+        ]
+      },
+      {
+        "id": "idioms-3-7",
+        "word": "Get cold feet",
+        "pos": "idiom",
+        "bangla": "শেষ মুহূর্তে ভয় পাওয়া / পিছিয়ে যাওয়া",
+        "examTags": [
+          "DU",
+          "IBA",
+          "Bank"
+        ],
+        "primaryNote": "To suddenly become too nervous or afraid to do something planned",
+        "secondaryNote": "সাহস হারিয়ে ফেলা বোঝায়",
+        "example": "He got cold feet just before going on stage.",
+        "exampleBn": "মঞ্চে ওঠার ঠিক আগে সে ভয় পেয়ে পিছিয়ে গেল।",
+        "mcqQuestion": "If someone 'gets cold feet', they ___.",
+        "mcqAnswer": "lose courage at the last moment",
+        "mcqDistractors": [
+          "catch a winter chill",
+          "become very angry",
+          "run away happily"
+        ]
+      },
+      {
+        "id": "idioms-3-8",
+        "word": "Hand to mouth",
+        "pos": "idiom",
+        "bangla": "দিন আনে দিন খায় অবস্থা",
+        "examTags": [
+          "BCS",
+          "Primary",
+          "NTRCA"
+        ],
+        "primaryNote": "Living with barely enough money to survive day to day",
+        "secondaryNote": "সাধারণত 'live from hand to mouth' হিসেবে আসে",
+        "example": "Many day laborers live from hand to mouth.",
+        "exampleBn": "অনেক দিনমজুর দিন আনে দিন খায় অবস্থায় জীবনযাপন করে।",
+        "mcqQuestion": "Living 'from hand to mouth' means ___.",
+        "mcqAnswer": "living in extreme poverty",
+        "mcqDistractors": [
+          "eating with hands",
+          "living luxuriously",
+          "saving a lot of money"
+        ]
+      },
+      {
+        "id": "idioms-3-9",
+        "word": "Head over heels",
+        "pos": "idiom",
+        "bangla": "গভীরভাবে / সম্পূর্ণরূপে (বিশেষত প্রেমে)",
+        "examTags": [
+          "DU",
+          "JU",
+          "GST"
+        ],
+        "primaryNote": "Completely or madly (usually in love)",
+        "secondaryNote": "গভীর অনুরাগ বোঝাতে ব্যবহৃত হয়",
+        "example": "He fell head over heels in love with classical music.",
+        "exampleBn": "সে ধ্রুপদী সংগীতের গভীর প্রেমে পড়ে গিয়েছিল।",
+        "mcqQuestion": "'Head over heels' means ___.",
+        "mcqAnswer": "completely and deeply",
+        "mcqDistractors": [
+          "falling down stairs",
+          "upside down literally",
+          "partially interested"
+        ]
+      },
+      {
+        "id": "idioms-3-10",
+        "word": "Keep an eye on",
+        "pos": "idiom",
+        "bangla": "নজর রাখা / দেখাশোনা করা",
+        "examTags": [
+          "BCS",
+          "Primary",
+          "GST"
+        ],
+        "primaryNote": "To watch over or monitor carefully",
+        "secondaryNote": "সতর্ক দৃষ্টি রাখা বোঝায়",
+        "example": "Please keep an eye on my luggage while I buy the ticket.",
+        "exampleBn": "আমি টিকিট কাটার সময় দয়া করে আমার ব্যাগের ওপর নজর রেখো।",
+        "mcqQuestion": "To 'keep an eye on' means to ___.",
+        "mcqAnswer": "watch carefully",
+        "mcqDistractors": [
+          "ignore completely",
+          "close one eye",
+          "look away"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "idioms",
+    "packNumber": 4,
+    "title": "Animal & Nature Idioms",
+    "banglaSubtitle": "প্রাণী ও প্রকৃতিভিত্তিক বাগধারা",
+    "words": [
+      {
+        "id": "idioms-4-1",
+        "word": "Black sheep",
+        "pos": "idiom",
+        "bangla": "কুলাঙ্গার / দলের কলঙ্ক",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Primary"
+        ],
+        "primaryNote": "A disreputable or disgraceful member of a family or group",
+        "secondaryNote": "প্রায় প্রতি বছরই কোনো না কোনো পরীক্ষায় আসে",
+        "example": "Every community has a black sheep who tarnishes its name.",
+        "exampleBn": "প্রতিটি সমাজেই এমন একজন কুলাঙ্গার থাকে যে এর সুনাম নষ্ট করে।",
+        "mcqQuestion": "A 'black sheep' means ___.",
+        "mcqAnswer": "a person of bad character in a group",
+        "mcqDistractors": [
+          "a rare dark animal",
+          "a wealthy relative",
+          "a hardworking member"
+        ]
+      },
+      {
+        "id": "idioms-4-2",
+        "word": "Dark horse",
+        "pos": "idiom",
+        "bangla": "অজ্ঞাত প্রতিভা / অপ্রত্যাশিত বিজয়ী",
+        "examTags": [
+          "BCS",
+          "IBA",
+          "Bank"
+        ],
+        "primaryNote": "A little-known competitor who unexpectedly wins",
+        "secondaryNote": "যার ক্ষমতা আগে অজানা ছিল কিন্তু হঠাৎ চমকে দেয়",
+        "example": "The newcomer proved to be a dark horse in the election.",
+        "exampleBn": "নবাগত প্রার্থীটি নির্বাচনে অপ্রত্যাশিত বিজয়ী হিসেবে প্রমাণিত হলো।",
+        "mcqQuestion": "What does 'dark horse' mean?",
+        "mcqAnswer": "an unexpected winner",
+        "mcqDistractors": [
+          "a black racing horse",
+          "a dishonest politician",
+          "a defeated rival"
+        ]
+      },
+      {
+        "id": "idioms-4-3",
+        "word": "Lion's share",
+        "pos": "idiom",
+        "bangla": "সিংহভাগ / সবচেয়ে বড় অংশ",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Primary"
+        ],
+        "primaryNote": "The largest or major part of something",
+        "secondaryNote": "বড় অংশ বোঝাতে সবচেয়ে কমন বাগধারা",
+        "example": "Education should receive the lion's share of the national budget.",
+        "exampleBn": "জাতীয় বাজেটের সিংহভাগ শিক্ষা খাতে বরাদ্দ হওয়া উচিত।",
+        "mcqQuestion": "'Lion's share' means ___.",
+        "mcqAnswer": "the largest part",
+        "mcqDistractors": [
+          "a tiny portion",
+          "equal distribution",
+          "the lion's meal"
+        ]
+      },
+      {
+        "id": "idioms-4-4",
+        "word": "Wild goose chase",
+        "pos": "idiom",
+        "bangla": "পণ্ডশ্রম / নিষ্ফল চেষ্টা",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "A foolish, hopeless, or futile pursuit",
+        "secondaryNote": "যে চেষ্টার কোনো ফল নেই",
+        "example": "Searching for the lost ring in the ocean is a wild goose chase.",
+        "exampleBn": "সমুদ্রে হারানো আংটি খোঁজা এক ধরনের পণ্ডশ্রম।",
+        "mcqQuestion": "A 'wild goose chase' means ___.",
+        "mcqAnswer": "a futile search",
+        "mcqDistractors": [
+          "hunting birds",
+          "a thrilling adventure",
+          "a quick victory"
+        ]
+      },
+      {
+        "id": "idioms-4-5",
+        "word": "Smell a rat",
+        "pos": "idiom",
+        "bangla": "সন্দেহ করা / ষড়যন্ত্রের গন্ধ পাওয়া",
+        "examTags": [
+          "BCS",
+          "GST",
+          "NTRCA"
+        ],
+        "primaryNote": "To suspect that something is wrong or dishonest",
+        "secondaryNote": "গোপন চক্রান্ত আঁচ করা বোঝায়",
+        "example": "The auditor began to smell a rat when the receipts went missing.",
+        "exampleBn": "রসিদগুলো হারিয়ে যাওয়ার পর অডিটর ষড়যন্ত্রের গন্ধ পেতে শুরু করলেন।",
+        "mcqQuestion": "To 'smell a rat' means to ___.",
+        "mcqAnswer": "suspect something wrong",
+        "mcqDistractors": [
+          "find a dead mouse",
+          "smell bad odor",
+          "trust someone blindly"
+        ]
+      },
+      {
+        "id": "idioms-4-6",
+        "word": "Let the cat out of the bag",
+        "pos": "idiom",
+        "bangla": "গোপন কথা ফাঁস করে দেওয়া",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "To reveal a secret accidentally or carelessly",
+        "secondaryNote": "Spill the beans-এর কাছাকাছি অর্থ",
+        "example": "He accidentally let the cat out of the bag about the surprise party.",
+        "exampleBn": "সে ভুলবশত সারপ্রাইজ পার্টির গোপন কথা ফাঁস করে দিল।",
+        "mcqQuestion": "'Let the cat out of the bag' means ___.",
+        "mcqAnswer": "reveal a secret",
+        "mcqDistractors": [
+          "free an animal",
+          "hide the truth",
+          "make a loud noise"
+        ]
+      },
+      {
+        "id": "idioms-4-7",
+        "word": "Kill two birds with one stone",
+        "pos": "idiom",
+        "bangla": "এক ঢিলে দুই পাখি মারা",
+        "examTags": [
+          "BCS",
+          "Primary",
+          "GST"
+        ],
+        "primaryNote": "To achieve two goals with a single action",
+        "secondaryNote": "এক কাজে দুটি উদ্দেশ্য সফল হওয়া",
+        "example": "Cycling to work kills two birds with one stone: it saves money and keeps you fit.",
+        "exampleBn": "সাইকেলে অফিসে গেলে এক ঢিলে দুই পাখি মারা হয়: টাকা বাঁচে এবং শরীর সুস্থ থাকে।",
+        "mcqQuestion": "To 'kill two birds with one stone' means to ___.",
+        "mcqAnswer": "achieve two aims with one effort",
+        "mcqDistractors": [
+          "hunt skillfully",
+          "waste time and energy",
+          "cause double harm"
+        ]
+      },
+      {
+        "id": "idioms-4-8",
+        "word": "Wolf in sheep's clothing",
+        "pos": "idiom",
+        "bangla": "ভণ্ড সাধু / বন্ধুবেশী শত্রু",
+        "examTags": [
+          "BCS",
+          "DU",
+          "RU"
+        ],
+        "primaryNote": "A dangerous or deceitful person pretending to be harmless",
+        "secondaryNote": "বাইরে ভালোমানুষ কিন্তু ভেতরে ক্ষতিকর",
+        "example": "Beware of that advisor; he is a wolf in sheep's clothing.",
+        "exampleBn": "ওই উপদেষ্টার ব্যাপারে সাবধান থেকো; সে একজন বন্ধুবেশী শত্রু।",
+        "mcqQuestion": "A 'wolf in sheep's clothing' refers to ___.",
+        "mcqAnswer": "a hypocrite pretending to be good",
+        "mcqDistractors": [
+          "a brave shepherd",
+          "a gentle animal",
+          "an open enemy"
+        ]
+      },
+      {
+        "id": "idioms-4-9",
+        "word": "Hold your horses",
+        "pos": "idiom",
+        "bangla": "ধৈর্য ধরা / তাড়াহুড়ো না করা",
+        "examTags": [
+          "DU",
+          "IBA",
+          "Bank"
+        ],
+        "primaryNote": "Wait a moment; be patient and do not rush",
+        "secondaryNote": "অধৈর্য ব্যক্তিকে শান্ত হতে বলা",
+        "example": "Hold your horses! Let us read all the instructions first.",
+        "exampleBn": "ধৈর্য ধরো! আগে সব নির্দেশাবলি পড়ে নিই।",
+        "mcqQuestion": "The expression 'hold your horses' means ___.",
+        "mcqAnswer": "be patient",
+        "mcqDistractors": [
+          "ride faster",
+          "stop working forever",
+          "feed the animals"
+        ]
+      },
+      {
+        "id": "idioms-4-10",
+        "word": "Under the weather",
+        "pos": "idiom",
+        "bangla": "অসুস্থ বোধ করা / শরীর খারাপ লাগা",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Medical"
+        ],
+        "primaryNote": "Feeling slightly ill or unwell",
+        "secondaryNote": "মেডিক্যাল ও ঢাবি ভর্তি পরীক্ষায় খুব আসে",
+        "example": "She stayed home because she was feeling under the weather.",
+        "exampleBn": "শরীরটা একটু খারাপ লাগায় সে বাড়িতেই থাকল।",
+        "mcqQuestion": "Feeling 'under the weather' means ___.",
+        "mcqAnswer": "feeling slightly sick",
+        "mcqDistractors": [
+          "standing in the rain",
+          "feeling very energetic",
+          "predicting a storm"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "idioms",
+    "packNumber": 5,
+    "title": "Color & Number Idioms",
+    "banglaSubtitle": "রঙ ও সংখ্যাভিত্তিক বাগধারা",
+    "words": [
+      {
+        "id": "idioms-5-1",
+        "word": "Blue blood",
+        "pos": "idiom",
+        "bangla": "অভিজাত বংশ / কুলীন রক্ত",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Primary"
+        ],
+        "primaryNote": "Noble or aristocratic birth",
+        "secondaryNote": "উচ্চবংশীয় পরিচয় বোঝাতে বসে",
+        "example": "He is proud of his blue blood, though he lives simply.",
+        "exampleBn": "সে সাধারণ জীবনযাপন করলেও নিজের অভিজাত বংশ নিয়ে গর্বিত।",
+        "mcqQuestion": "'Blue blood' means ___.",
+        "mcqAnswer": "aristocratic birth",
+        "mcqDistractors": [
+          "a rare disease",
+          "cold temperament",
+          "royal clothing"
+        ]
+      },
+      {
+        "id": "idioms-5-2",
+        "word": "Caught red-handed",
+        "pos": "idiom",
+        "bangla": "হাতেনাতে ধরা পড়া",
+        "examTags": [
+          "BCS",
+          "Primary",
+          "GST"
+        ],
+        "primaryNote": "Caught in the very act of committing a crime or wrongdoing",
+        "secondaryNote": "অপরাধ করার সময় সরাসরি ধরা পড়া",
+        "example": "The pickpocket was caught red-handed by the passengers.",
+        "exampleBn": "পকেটমারটি যাত্রীদের হাতে হাতেনাতে ধরা পড়ল।",
+        "mcqQuestion": "To be 'caught red-handed' means ___.",
+        "mcqAnswer": "caught in the act of doing wrong",
+        "mcqDistractors": [
+          "caught with painted hands",
+          "arrested without proof",
+          "released on bail"
+        ]
+      },
+      {
+        "id": "idioms-5-3",
+        "word": "Green-eyed monster",
+        "pos": "idiom",
+        "bangla": "ঈর্ষা / হিংসা",
+        "examTags": [
+          "BCS",
+          "DU",
+          "JU"
+        ],
+        "primaryNote": "Jealousy (coined by Shakespeare in Othello)",
+        "secondaryNote": "সাহিত্য ও বিসিএস উভয় অংশেই গুরুত্বপূর্ণ",
+        "example": "Do not let the green-eyed monster ruin your friendship.",
+        "exampleBn": "ঈর্ষাকে তোমার বন্ধুত্ব নষ্ট করতে দিও না।",
+        "mcqQuestion": "The phrase 'green-eyed monster' stands for ___.",
+        "mcqAnswer": "jealousy",
+        "mcqDistractors": [
+          "greed",
+          "courage",
+          "anger"
+        ]
+      },
+      {
+        "id": "idioms-5-4",
+        "word": "In black and white",
+        "pos": "idiom",
+        "bangla": "লিখিতভাবে",
+        "examTags": [
+          "BCS",
+          "Bank",
+          "Primary"
+        ],
+        "primaryNote": "In writing or in print",
+        "secondaryNote": "মৌখিক নয়, লিখিত প্রমাণ বোঝাতে বসে",
+        "example": "Please submit your complaint in black and white.",
+        "exampleBn": "দয়া করে আপনার অভিযোগটি লিখিতভাবে জমা দিন।",
+        "mcqQuestion": "'In black and white' means ___.",
+        "mcqAnswer": "in writing",
+        "mcqDistractors": [
+          "in two colors",
+          "verbally",
+          "in secret"
+        ]
+      },
+      {
+        "id": "idioms-5-5",
+        "word": "Out of the blue",
+        "pos": "idiom",
+        "bangla": "হঠাৎ করে / অপ্রত্যাশিতভাবে",
+        "examTags": [
+          "DU",
+          "IBA",
+          "Bank"
+        ],
+        "primaryNote": "Suddenly and without any prior warning",
+        "secondaryNote": "অপ্রত্যাশিত কোনো ঘটনা বা আগমন বোঝায়",
+        "example": "An old school friend called me out of the blue yesterday.",
+        "exampleBn": "গতকাল হঠাৎ করেই স্কুলের এক পুরোনো বন্ধু আমাকে ফোন করল।",
+        "mcqQuestion": "'Out of the blue' means ___.",
+        "mcqAnswer": "unexpectedly",
+        "mcqDistractors": [
+          "from the sky",
+          "as planned",
+          "feeling sad"
+        ]
+      },
+      {
+        "id": "idioms-5-6",
+        "word": "Red tape",
+        "pos": "idiom",
+        "bangla": "লালফিতার দৌরাত্ম্য / আমলাতান্ত্রিক দীর্ঘসূত্রতা",
+        "examTags": [
+          "BCS",
+          "Bank",
+          "DU"
+        ],
+        "primaryNote": "Excessive official formality and bureaucratic delay",
+        "secondaryNote": "প্রশাসনিক কাজে অপ্রয়োজনীয় বিলম্ব বোঝায়",
+        "example": "The project was delayed for months due to red tape.",
+        "exampleBn": "লালফিতার দৌরাত্ম্যের কারণে প্রকল্পটি কয়েক মাস পিছিয়ে গেল।",
+        "mcqQuestion": "'Red tape' refers to ___.",
+        "mcqAnswer": "excessive official formality",
+        "mcqDistractors": [
+          "a danger signal",
+          "a ribbon for inauguration",
+          "financial fraud"
+        ]
+      },
+      {
+        "id": "idioms-5-7",
+        "word": "At the eleventh hour",
+        "pos": "idiom",
+        "bangla": "শেষ মুহূর্তে",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Primary"
+        ],
+        "primaryNote": "At the very last moment before a deadline",
+        "secondaryNote": "খুবই কমন — বারোটা বাজার ঠিক আগে (এগারোটায়)",
+        "example": "He withdrew his nomination at the eleventh hour.",
+        "exampleBn": "সে শেষ মুহূর্তে তার মনোনয়ন প্রত্যাহার করে নিল।",
+        "mcqQuestion": "'At the eleventh hour' means ___.",
+        "mcqAnswer": "at the last moment",
+        "mcqDistractors": [
+          "at 11 o'clock",
+          "very early",
+          "too late to act"
+        ]
+      },
+      {
+        "id": "idioms-5-8",
+        "word": "On cloud nine",
+        "pos": "idiom",
+        "bangla": "মহানন্দে / অত্যন্ত খুশি",
+        "examTags": [
+          "DU",
+          "GST",
+          "Bank"
+        ],
+        "primaryNote": "Extremely happy or euphoric",
+        "secondaryNote": "চরম আনন্দিত অবস্থা বোঝাতে বসে",
+        "example": "She was on cloud nine after securing first place in the admission test.",
+        "exampleBn": "ভর্তি পরীক্ষায় প্রথম হওয়ার পর সে মহানন্দে ভাসছিল।",
+        "mcqQuestion": "To be 'on cloud nine' means to be ___.",
+        "mcqAnswer": "extremely happy",
+        "mcqDistractors": [
+          "flying in a plane",
+          "deeply confused",
+          "very proud"
+        ]
+      },
+      {
+        "id": "idioms-5-9",
+        "word": "A dime a dozen",
+        "pos": "idiom",
+        "bangla": "খুবই সস্তা ও সহজলভ্য",
+        "examTags": [
+          "IBA",
+          "Bank",
+          "DU"
+        ],
+        "primaryNote": "Very common and of little special value",
+        "secondaryNote": "সহজেই পাওয়া যায় এমন সাধারণ জিনিস",
+        "example": "Generic study guides are a dime a dozen in the market.",
+        "exampleBn": "বাজারে সাধারণ মানের গাইড বই খুবই সহজলভ্য।",
+        "mcqQuestion": "Something that is 'a dime a dozen' is ___.",
+        "mcqAnswer": "very common and cheap",
+        "mcqDistractors": [
+          "very expensive",
+          "extremely rare",
+          "sold in packs of twelve"
+        ]
+      },
+      {
+        "id": "idioms-5-10",
+        "word": "Second to none",
+        "pos": "idiom",
+        "bangla": "অতুলনীয় / সর্বশ্রেষ্ঠ",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "The very best; unequaled by anyone else",
+        "secondaryNote": "কারো চেয়ে কম নয় অর্থাৎ শ্রেষ্ঠ",
+        "example": "Her dedication to medical research is second to none.",
+        "exampleBn": "চিকিৎসা গবেষণায় তার নিষ্ঠা অতুলনীয়।",
+        "mcqQuestion": "'Second to none' means ___.",
+        "mcqAnswer": "the very best",
+        "mcqDistractors": [
+          "coming in second place",
+          "inferior to others",
+          "having no support"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "idioms",
+    "packNumber": 6,
+    "title": "Success, Effort & Work Idioms",
+    "banglaSubtitle": "সফলতা, পরিশ্রম ও কাজের বাগধারা",
+    "words": [
+      {
+        "id": "idioms-6-1",
+        "word": "Burn the midnight oil",
+        "pos": "idiom",
+        "bangla": "রাত জেগে পড়াশোনা বা পরিশ্রম করা",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Primary"
+        ],
+        "primaryNote": "To study or work late into the night",
+        "secondaryNote": "কঠোর পরিশ্রম বোঝাতে অত্যন্ত জনপ্রিয়",
+        "example": "Candidates burn the midnight oil before the BCS preliminary exam.",
+        "exampleBn": "বিসিএস প্রিলিমিনারি পরীক্ষার আগে প্রার্থীরা রাত জেগে পড়াশোনা করে।",
+        "mcqQuestion": "'Burn the midnight oil' means ___.",
+        "mcqAnswer": "work or study late at night",
+        "mcqDistractors": [
+          "waste fuel",
+          "sleep very early",
+          "start a fire"
+        ]
+      },
+      {
+        "id": "idioms-6-2",
+        "word": "Leave no stone unturned",
+        "pos": "idiom",
+        "bangla": "চেষ্টার কোনো ত্রুটি না রাখা",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "To make every possible effort to achieve something",
+        "secondaryNote": "সর্বাত্মক চেষ্টা করা বোঝায়",
+        "example": "The police left no stone unturned to catch the culprit.",
+        "exampleBn": "অপরাধীকে ধরতে পুলিশ চেষ্টার কোনো ত্রুটি রাখেনি।",
+        "mcqQuestion": "To 'leave no stone unturned' means to ___.",
+        "mcqAnswer": "try every possible means",
+        "mcqDistractors": [
+          "build a stone wall",
+          "give up easily",
+          "search carelessly"
+        ]
+      },
+      {
+        "id": "idioms-6-3",
+        "word": "Move heaven and earth",
+        "pos": "idiom",
+        "bangla": "সাধ্যাতীত চেষ্টা করা / প্রাণপণ চেষ্টা করা",
+        "examTags": [
+          "BCS",
+          "IBA",
+          "GST"
+        ],
+        "primaryNote": "To make a supreme or extraordinary effort",
+        "secondaryNote": "লক্ষ্য অর্জনে সর্বোচ্চ চেষ্টা করা",
+        "example": "She moved heaven and earth to secure the scholarship.",
+        "exampleBn": "বৃত্তিটি পাওয়ার জন্য সে প্রাণপণ চেষ্টা করেছিল।",
+        "mcqQuestion": "'Move heaven and earth' means ___.",
+        "mcqAnswer": "make every possible effort",
+        "mcqDistractors": [
+          "cause an earthquake",
+          "pray all day",
+          "travel the world"
+        ]
+      },
+      {
+        "id": "idioms-6-4",
+        "word": "Pull one's socks up",
+        "pos": "idiom",
+        "bangla": "কোমর বেঁধে নামা / আরও ভালো করার চেষ্টা করা",
+        "examTags": [
+          "DU",
+          "Bank",
+          "IBA"
+        ],
+        "primaryNote": "To make a greater effort to improve one's performance",
+        "secondaryNote": "আগের চেয়ে বেশি মনোযোগী হওয়া বোঝায়",
+        "example": "You must pull your socks up if you want to pass with distinction.",
+        "exampleBn": "ভালো ফল করতে চাইলে তোমাকে কোমর বেঁধে পড়াশোনায় নামতে হবে।",
+        "mcqQuestion": "To 'pull one's socks up' means to ___.",
+        "mcqAnswer": "make an effort to improve",
+        "mcqDistractors": [
+          "dress neatly",
+          "prepare to leave",
+          "relax after work"
+        ]
+      },
+      {
+        "id": "idioms-6-5",
+        "word": "With flying colors",
+        "pos": "idiom",
+        "bangla": "গৌরবময় সাফল্যের সাথে",
+        "examTags": [
+          "BCS",
+          "Primary",
+          "DU"
+        ],
+        "primaryNote": "With great success and distinction",
+        "secondaryNote": "পরীক্ষায় দারুণ ফল করা বোঝাতে প্রায়ই আসে",
+        "example": "She passed the final examination with flying colors.",
+        "exampleBn": "সে গৌরবময় সাফল্যের সাথে চূড়ান্ত পরীক্ষায় উত্তীর্ণ হলো।",
+        "mcqQuestion": "To pass 'with flying colors' means to pass ___.",
+        "mcqAnswer": "with great success",
+        "mcqDistractors": [
+          "with colorful pens",
+          "barely passing",
+          "by cheating"
+        ]
+      },
+      {
+        "id": "idioms-6-6",
+        "word": "Cut corners",
+        "pos": "idiom",
+        "bangla": "মান কমিয়ে শর্টকাট করা",
+        "examTags": [
+          "IBA",
+          "Bank",
+          "DU"
+        ],
+        "primaryNote": "To do something cheaply or carelessly to save time or money",
+        "secondaryNote": "অসৎ বা নিম্নমানের শর্টকাট নেওয়া বোঝায়",
+        "example": "The contractor cut corners, causing the bridge to crack early.",
+        "exampleBn": "ঠিকাদার মান কমিয়ে কাজ করায় সেতুটিতে আগেই ফাটল ধরল।",
+        "mcqQuestion": "To 'cut corners' means to ___.",
+        "mcqAnswer": "do something poorly to save time or money",
+        "mcqDistractors": [
+          "trim paper edges",
+          "work very thoroughly",
+          "take a scenic route"
+        ]
+      },
+      {
+        "id": "idioms-6-7",
+        "word": "Go the extra mile",
+        "pos": "idiom",
+        "bangla": "প্রত্যাশার চেয়েও বেশি চেষ্টা করা",
+        "examTags": [
+          "Bank",
+          "IBA",
+          "GST"
+        ],
+        "primaryNote": "To make more effort than is expected or required",
+        "secondaryNote": "অতিরিক্ত নিষ্ঠা ও পরিশ্রম দেখানো",
+        "example": "Good teachers always go the extra mile for weak students.",
+        "exampleBn": "ভালো শিক্ষকেরা দুর্বল শিক্ষার্থীদের জন্য সবসময় বাড়তি পরিশ্রম করেন।",
+        "mcqQuestion": "'Go the extra mile' means ___.",
+        "mcqAnswer": "make extra effort beyond what is required",
+        "mcqDistractors": [
+          "walk a long distance",
+          "charge extra money",
+          "miss the destination"
+        ]
+      },
+      {
+        "id": "idioms-6-8",
+        "word": "Hit the nail on the head",
+        "pos": "idiom",
+        "bangla": "একদম সঠিক কথা বলা বা সঠিক কাজ করা",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "To say or do something that is exactly right",
+        "secondaryNote": "মূল সমস্যাটি নিখুঁতভাবে চিহ্নিত করা",
+        "example": "You hit the nail on the head with your analysis of the inflation.",
+        "exampleBn": "মুদ্রাস্ফীতি নিয়ে তোমার বিশ্লেষণে তুমি একদম সঠিক কথা বলেছ।",
+        "mcqQuestion": "To 'hit the nail on the head' means to ___.",
+        "mcqAnswer": "be exactly right",
+        "mcqDistractors": [
+          "do carpentry work",
+          "hurt oneself",
+          "make a wild guess"
+        ]
+      },
+      {
+        "id": "idioms-6-9",
+        "word": "Call it a day",
+        "pos": "idiom",
+        "bangla": "দিনের কাজ শেষ করা",
+        "examTags": [
+          "DU",
+          "Bank",
+          "GST"
+        ],
+        "primaryNote": "To decide to stop working for the rest of the day",
+        "secondaryNote": "কাজ থামিয়ে বিশ্রাম নেওয়া বোঝায়",
+        "example": "We have been revising for six hours; let us call it a day.",
+        "exampleBn": "আমরা ছয় ঘণ্টা ধরে রিভিশন দিচ্ছি; চলো আজকের মতো শেষ করি।",
+        "mcqQuestion": "'Call it a day' means ___.",
+        "mcqAnswer": "stop working for the day",
+        "mcqDistractors": [
+          "start a new job",
+          "name a holiday",
+          "work all night"
+        ]
+      },
+      {
+        "id": "idioms-6-10",
+        "word": "Learn by heart",
+        "pos": "idiom",
+        "bangla": "মুখস্থ করা",
+        "examTags": [
+          "BCS",
+          "Primary",
+          "NTRCA"
+        ],
+        "primaryNote": "To memorize something completely",
+        "secondaryNote": "সঠিক প্রিপজিশন 'by' — পরীক্ষায় প্রায়ই আসে",
+        "example": "Students should understand rules rather than just learn by heart.",
+        "exampleBn": "শিক্ষার্থীদের শুধু মুখস্থ না করে নিয়মগুলো বুঝে পড়া উচিত।",
+        "mcqQuestion": "To 'learn by heart' means to ___.",
+        "mcqAnswer": "memorize thoroughly",
+        "mcqDistractors": [
+          "love deeply",
+          "forget quickly",
+          "study biology"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "idioms",
+    "packNumber": 7,
+    "title": "Money & Business Idioms",
+    "banglaSubtitle": "অর্থ, ব্যবসা ও ব্যাংকের বাগধারা",
+    "words": [
+      {
+        "id": "idioms-7-1",
+        "word": "Break the bank",
+        "pos": "idiom",
+        "bangla": "অতিরিক্ত ব্যয়বহুল হওয়া / সব টাকা শেষ করে দেওয়া",
+        "examTags": [
+          "Bank",
+          "IBA",
+          "DU"
+        ],
+        "primaryNote": "To cost more money than one can afford",
+        "secondaryNote": "সাধারণত 'won't break the bank' (খুব দামি নয়) অর্থেও বসে",
+        "example": "Buying a reliable dictionary will not break the bank.",
+        "exampleBn": "একটি নির্ভরযোগ্য ডিকশনারি কিনতে তোমার সব টাকা শেষ হয়ে যাবে না।",
+        "mcqQuestion": "Something that 'breaks the bank' is ___.",
+        "mcqAnswer": "too expensive to afford",
+        "mcqDistractors": [
+          "a bank robbery",
+          "a profitable investment",
+          "free of cost"
+        ]
+      },
+      {
+        "id": "idioms-7-2",
+        "word": "Make both ends meet",
+        "pos": "idiom",
+        "bangla": "আয়-ব্যয়ের সামঞ্জস্য রাখা / কোনোমতে সংসার চালানো",
+        "examTags": [
+          "BCS",
+          "Bank",
+          "Primary"
+        ],
+        "primaryNote": "To earn just enough money to cover basic living expenses",
+        "secondaryNote": "বিসিএস ও ব্যাংক পরীক্ষায় অত্যন্ত কমন",
+        "example": "With rising prices, fixed-income families struggle to make both ends meet.",
+        "exampleBn": "দ্রব্যমূল্য বৃদ্ধিতে নির্দিষ্ট আয়ের পরিবারগুলো কোনোমতে সংসার চালাতে হিমশিম খাচ্ছে।",
+        "mcqQuestion": "To 'make both ends meet' means to ___.",
+        "mcqAnswer": "live within one's income",
+        "mcqDistractors": [
+          "tie two ropes",
+          "become very rich",
+          "borrow huge loans"
+        ]
+      },
+      {
+        "id": "idioms-7-3",
+        "word": "Bring home the bacon",
+        "pos": "idiom",
+        "bangla": "পরিবারের জন্য উপার্জন করা",
+        "examTags": [
+          "Bank",
+          "IBA",
+          "DU"
+        ],
+        "primaryNote": "To earn the income needed to support a family",
+        "secondaryNote": "সংসারের ভরণপোষণের টাকা রোজগার করা",
+        "example": "Both parents work hard to bring home the bacon.",
+        "exampleBn": "পরিবারের ভরণপোষণের জন্য বাবা-মা দুজনই কঠোর পরিশ্রম করেন।",
+        "mcqQuestion": "'Bring home the bacon' means ___.",
+        "mcqAnswer": "earn a living for the family",
+        "mcqDistractors": [
+          "buy groceries",
+          "cook a big feast",
+          "retire early"
+        ]
+      },
+      {
+        "id": "idioms-7-4",
+        "word": "Cost an arm and a leg",
+        "pos": "idiom",
+        "bangla": "আকাশছোঁয়া দাম হওয়া",
+        "examTags": [
+          "DU",
+          "Bank",
+          "GST"
+        ],
+        "primaryNote": "To be extremely expensive",
+        "secondaryNote": "অত্যধিক মূল্য বোঝাতে ব্যবহৃত হয়",
+        "example": "Studying abroad without a scholarship can cost an arm and a leg.",
+        "exampleBn": "বৃত্তি ছাড়া বিদেশে পড়াশোনা করতে আকাশছোঁয়া খরচ হতে পারে।",
+        "mcqQuestion": "If something 'costs an arm and a leg', it is ___.",
+        "mcqAnswer": "very expensive",
+        "mcqDistractors": [
+          "very cheap",
+          "physically painful",
+          "worthless"
+        ]
+      },
+      {
+        "id": "idioms-7-5",
+        "word": "In the red",
+        "pos": "idiom",
+        "bangla": "লোকসানে বা ঋণে থাকা",
+        "examTags": [
+          "Bank",
+          "IBA",
+          "BCS"
+        ],
+        "primaryNote": "Operating at a financial loss or in debt",
+        "secondaryNote": "এর বিপরীত হলো 'in the black' (লাভে থাকা)",
+        "example": "The company has been in the red for three consecutive quarters.",
+        "exampleBn": "কোম্পানিটি টানা তিন প্রান্তিক ধরে লোকসানে রয়েছে।",
+        "mcqQuestion": "A business that is 'in the red' is ___.",
+        "mcqAnswer": "losing money or in debt",
+        "mcqDistractors": [
+          "making huge profits",
+          "under construction",
+          "newly launched"
+        ]
+      },
+      {
+        "id": "idioms-7-6",
+        "word": "Penny-wise and pound-foolish",
+        "pos": "idiom",
+        "bangla": "বজ্র আঁটুনি ফস্কা গেরো / ছোট খরচে কৃপণ কিন্তু বড় খরচে বেহিসেবি",
+        "examTags": [
+          "BCS",
+          "Bank",
+          "IBA"
+        ],
+        "primaryNote": "Careful about small sums of money while wasteful with large amounts",
+        "secondaryNote": "অর্থনীতি ও ব্যাংকিং পরীক্ষায় প্রায়ই আসে",
+        "example": "Skipping regular machine maintenance to save a little is penny-wise and pound-foolish.",
+        "exampleBn": "অল্প টাকা বাঁচাতে মেশিনের নিয়মিত রক্ষণাবেক্ষণ বাদ দেওয়া হলো বজ্র আঁটুনি ফস্কা গেরো।",
+        "mcqQuestion": "'Penny-wise and pound-foolish' describes someone who is ___.",
+        "mcqAnswer": "careful with small sums but careless with large ones",
+        "mcqDistractors": [
+          "always thrifty",
+          "generous to the poor",
+          "skilled in accounting"
+        ]
+      },
+      {
+        "id": "idioms-7-7",
+        "word": "Put all eggs in one basket",
+        "pos": "idiom",
+        "bangla": "সবকিছু এক জায়গায় ঝুঁকিতে ফেলা",
+        "examTags": [
+          "Bank",
+          "IBA",
+          "DU"
+        ],
+        "primaryNote": "To risk everything on a single plan or venture",
+        "secondaryNote": "বিনিয়োগ ও ঝুঁকি ব্যবস্থাপনায় বহুল ব্যবহৃত",
+        "example": "Smart investors never put all their eggs in one basket.",
+        "exampleBn": "বুদ্ধিমান বিনিয়োগকারীরা কখনোই সব পুঁজি এক জায়গায় ঝুঁকিতে ফেলেন না।",
+        "mcqQuestion": "To 'put all eggs in one basket' means to ___.",
+        "mcqAnswer": "risk everything on a single venture",
+        "mcqDistractors": [
+          "save money safely",
+          "organize neatly",
+          "share profits equally"
+        ]
+      },
+      {
+        "id": "idioms-7-8",
+        "word": "Tightening one's belt",
+        "pos": "idiom",
+        "bangla": "খরচ কমানো / মিতব্যয়ী হওয়া",
+        "examTags": [
+          "Bank",
+          "BCS",
+          "DU"
+        ],
+        "primaryNote": "To reduce spending during financial hardship",
+        "secondaryNote": "অর্থনৈতিক সংকটে ব্যয় সংকোচন করা",
+        "example": "During the recession, households had to tighten their belts.",
+        "exampleBn": "মন্দার সময় পরিবারগুলোকে ব্যয় সংকোচন করতে হয়েছিল।",
+        "mcqQuestion": "'Tightening one's belt' means ___.",
+        "mcqAnswer": "cutting down on expenses",
+        "mcqDistractors": [
+          "losing weight fast",
+          "spending lavishly",
+          "wearing formal clothes"
+        ]
+      },
+      {
+        "id": "idioms-7-9",
+        "word": "Pay through the nose",
+        "pos": "idiom",
+        "bangla": "অস্বাভাবিক বেশি দাম দেওয়া",
+        "examTags": [
+          "IBA",
+          "Bank",
+          "BCS"
+        ],
+        "primaryNote": "To pay an excessively high or unfair price",
+        "secondaryNote": "গলাকাটা দাম দেওয়া বোঝায়",
+        "example": "Tourists often pay through the nose for hotel rooms during peak season.",
+        "exampleBn": "ভরা মৌসুমে পর্যটকেরা প্রায়ই হোটেল ভাড়ার জন্য অস্বাভাবিক বেশি দাম দেয়।",
+        "mcqQuestion": "To 'pay through the nose' means to ___.",
+        "mcqAnswer": "pay an exorbitant price",
+        "mcqDistractors": [
+          "pay in installments",
+          "refuse to pay",
+          "get a big discount"
+        ]
+      },
+      {
+        "id": "idioms-7-10",
+        "word": "Feather one's own nest",
+        "pos": "idiom",
+        "bangla": "নিজের আখের গোছানো",
+        "examTags": [
+          "BCS",
+          "Bank",
+          "DU"
+        ],
+        "primaryNote": "To enrich oneself dishonestly using one's position",
+        "secondaryNote": "অবৈধ বা স্বার্থপর উপায়ে নিজের সম্পদ বাড়ানো",
+        "example": "Corrupt officials use public funds to feather their own nests.",
+        "exampleBn": "দুর্নীতিবাজ কর্মকর্তারা সরকারি অর্থে নিজের আখের গোছায়।",
+        "mcqQuestion": "'Feather one's own nest' means ___.",
+        "mcqAnswer": "enrich oneself selfishly or dishonestly",
+        "mcqDistractors": [
+          "decorate a house",
+          "help the needy",
+          "build a birdcage"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "idioms",
+    "packNumber": 8,
+    "title": "Time & Urgency Idioms",
+    "banglaSubtitle": "সময় ও তাড়াহুড়োর বাগধারা",
+    "words": [
+      {
+        "id": "idioms-8-1",
+        "word": "Beat the clock",
+        "pos": "idiom",
+        "bangla": "নির্ধারিত সময়ের আগেই কাজ শেষ করা",
+        "examTags": [
+          "DU",
+          "Bank",
+          "GST"
+        ],
+        "primaryNote": "To finish a task before the deadline expires",
+        "secondaryNote": "সময়ের সাথে পাল্লা দিয়ে জেতা",
+        "example": "She managed to beat the clock and submit the form on time.",
+        "exampleBn": "সে নির্ধারিত সময়ের আগেই ফর্মটি জমা দিতে পেরেছিল।",
+        "mcqQuestion": "To 'beat the clock' means to ___.",
+        "mcqAnswer": "finish before the deadline",
+        "mcqDistractors": [
+          "break a watch",
+          "arrive very late",
+          "waste precious time"
+        ]
+      },
+      {
+        "id": "idioms-8-2",
+        "word": "In the nick of time",
+        "pos": "idiom",
+        "bangla": "ঠিক শেষ মুহূর্তে / সময় থাকতে থাকতেই",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Primary"
+        ],
+        "primaryNote": "Just in time, at the last possible moment before failure",
+        "secondaryNote": "অল্পের জন্য রক্ষা পাওয়া বা ঠিক সময়ে পৌঁছানো",
+        "example": "The ambulance arrived in the nick of time to save the patient.",
+        "exampleBn": "রোগীকে বাঁচাতে অ্যাম্বুলেন্সটি ঠিক শেষ মুহূর্তে পৌঁছাল।",
+        "mcqQuestion": "'In the nick of time' means ___.",
+        "mcqAnswer": "just in time",
+        "mcqDistractors": [
+          "too late",
+          "hours early",
+          "at midnight"
+        ]
+      },
+      {
+        "id": "idioms-8-3",
+        "word": "Against the clock",
+        "pos": "idiom",
+        "bangla": "সময়ের সাথে পাল্লা দিয়ে",
+        "examTags": [
+          "Bank",
+          "IBA",
+          "DU"
+        ],
+        "primaryNote": "Working rapidly under strict time pressure",
+        "secondaryNote": "জরুরি পরিস্থিতিতে দ্রুত কাজ করা",
+        "example": "Rescue teams worked against the clock to clear the debris.",
+        "exampleBn": "উদ্ধারকর্মীরা ধ্বংসস্তূপ সরাতে সময়ের সাথে পাল্লা দিয়ে কাজ করেছেন।",
+        "mcqQuestion": "Working 'against the clock' means working ___.",
+        "mcqAnswer": "in a hurry to meet a tight deadline",
+        "mcqDistractors": [
+          "slowly and calmly",
+          "without a schedule",
+          "during nighttime only"
+        ]
+      },
+      {
+        "id": "idioms-8-4",
+        "word": "Better late than never",
+        "pos": "idiom",
+        "bangla": "একেবারে না হওয়ার চেয়ে দেরিতে হওয়া ভালো",
+        "examTags": [
+          "BCS",
+          "Primary",
+          "NTRCA"
+        ],
+        "primaryNote": "It is better to do something late than not do it at all",
+        "secondaryNote": "বহুল পরিচিত প্রবাদ-বাগধারা",
+        "example": "He finally started saving at forty—better late than never.",
+        "exampleBn": "সে অবশেষে চল্লিশ বছরে সঞ্চয় শুরু করেছে—একেবারে না করার চেয়ে দেরিতে করা ভালো।",
+        "mcqQuestion": "'Better late than never' implies that ___.",
+        "mcqAnswer": "doing something late is better than not doing it at all",
+        "mcqDistractors": [
+          "being late is always good",
+          "punctuality does not matter",
+          "never start late"
+        ]
+      },
+      {
+        "id": "idioms-8-5",
+        "word": "Call of the hour",
+        "pos": "idiom",
+        "bangla": "সময়ের দাবি",
+        "examTags": [
+          "BCS",
+          "DU",
+          "GST"
+        ],
+        "primaryNote": "The most urgent need of the present time",
+        "secondaryNote": "রচনা ও অনুবাদে খুব ব্যবহৃত হয়",
+        "example": "Skill-based education is the call of the hour.",
+        "exampleBn": "দক্ষতাভিত্তিক শিক্ষা এখন সময়ের দাবি।",
+        "mcqQuestion": "'The call of the hour' means ___.",
+        "mcqAnswer": "the urgent demand of the present time",
+        "mcqDistractors": [
+          "an hourly phone call",
+          "an alarm clock",
+          "a past memory"
+        ]
+      },
+      {
+        "id": "idioms-8-6",
+        "word": "For good",
+        "pos": "idiom",
+        "bangla": "চিরতরে",
+        "examTags": [
+          "BCS",
+          "Primary",
+          "Bank"
+        ],
+        "primaryNote": "Permanently / forever",
+        "secondaryNote": "ভালো কাজের জন্য নয়, বরং 'চিরতরে' অর্থে বসে",
+        "example": "He left the city for good after retirement.",
+        "exampleBn": "অবসরের পর সে চিরতরে শহর ছেড়ে চলে গেল।",
+        "mcqQuestion": "The phrase 'for good' means ___.",
+        "mcqAnswer": "permanently",
+        "mcqDistractors": [
+          "for a good cause",
+          "temporarily",
+          "for a short while"
+        ]
+      },
+      {
+        "id": "idioms-8-7",
+        "word": "High time",
+        "pos": "idiom",
+        "bangla": "উপযুক্ত সময় (এখনই করার সময়)",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Medical"
+        ],
+        "primaryNote": "The exact moment when something overdue must be done",
+        "secondaryNote": "It is high time + subject + V2 (past tense) নিয়মটি মনে রাখুন",
+        "example": "It is high time we changed our study habits.",
+        "exampleBn": "আমাদের পড়ার অভ্যাস বদলানোর এখনই উপযুক্ত সময়।",
+        "mcqQuestion": "'It is high time' indicates that something ___.",
+        "mcqAnswer": "should be done immediately as it is overdue",
+        "mcqDistractors": [
+          "can wait until tomorrow",
+          "happens at noon",
+          "is no longer needed"
+        ]
+      },
+      {
+        "id": "idioms-8-8",
+        "word": "In no time",
+        "pos": "idiom",
+        "bangla": "চোখের পলকে / খুব শীঘ্রই",
+        "examTags": [
+          "BCS",
+          "Primary",
+          "GST"
+        ],
+        "primaryNote": "Very quickly / almost immediately",
+        "secondaryNote": "অল্প সময়ের মধ্যে ঘটে যাওয়া বোঝায়",
+        "example": "The skilled mechanic repaired the engine in no time.",
+        "exampleBn": "দক্ষ মেকানিকটি চোখের পলকে ইঞ্জিনটি মেরামত করে দিল।",
+        "mcqQuestion": "'In no time' means ___.",
+        "mcqAnswer": "very quickly",
+        "mcqDistractors": [
+          "never",
+          "after a long delay",
+          "without a watch"
+        ]
+      },
+      {
+        "id": "idioms-8-9",
+        "word": "Time and again",
+        "pos": "idiom",
+        "bangla": "বারবার / পুনঃপুন",
+        "examTags": [
+          "BCS",
+          "DU",
+          "NTRCA"
+        ],
+        "primaryNote": "Repeatedly / on many occasions",
+        "secondaryNote": "একই কাজ বারবার ঘটা বোঝায়",
+        "example": "I have warned him time and again about careless mistakes.",
+        "exampleBn": "অসতর্ক ভুলের ব্যাপারে আমি তাকে বারবার সতর্ক করেছি।",
+        "mcqQuestion": "'Time and again' means ___.",
+        "mcqAnswer": "repeatedly",
+        "mcqDistractors": [
+          "once only",
+          "rarely",
+          "on time"
+        ]
+      },
+      {
+        "id": "idioms-8-10",
+        "word": "Around the clock",
+        "pos": "idiom",
+        "bangla": "দিনরাত ২৪ ঘণ্টা / বিরামহীনভাবে",
+        "examTags": [
+          "Bank",
+          "DU",
+          "Medical"
+        ],
+        "primaryNote": "All day and all night without stopping",
+        "secondaryNote": "জরুরি সেবা বা নিরবচ্ছিন্ন কাজ বোঝাতে বসে",
+        "example": "Doctors worked around the clock during the dengue outbreak.",
+        "exampleBn": "ডেঙ্গু প্রাদুর্ভাবের সময় চিকিৎসকেরা দিনরাত ২৪ ঘণ্টা কাজ করেছেন।",
+        "mcqQuestion": "'Around the clock' means ___.",
+        "mcqAnswer": "day and night without stopping",
+        "mcqDistractors": [
+          "near a clock tower",
+          "only during office hours",
+          "once every hour"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "idioms",
+    "packNumber": 9,
+    "title": "Conflict, Danger & Trouble",
+    "banglaSubtitle": "বিপদ, ঝামেলা ও সংঘাতের বাগধারা",
+    "words": [
+      {
+        "id": "idioms-9-1",
+        "word": "Add fuel to the fire",
+        "pos": "idiom",
+        "bangla": "আগুনে ঘি ঢালা / পরিস্থিতি আরও খারাপ করা",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Primary"
+        ],
+        "primaryNote": "To make a bad situation or argument even worse",
+        "secondaryNote": "রাগ বা ঝগড়া আরও বাড়িয়ে দেওয়া বোঝায়",
+        "example": "His rude remarks only added fuel to the fire.",
+        "exampleBn": "তার রূঢ় মন্তব্যগুলো পরিস্থিতিকে আরও খারাপ করে তুলল।",
+        "mcqQuestion": "To 'add fuel to the fire' means to ___.",
+        "mcqAnswer": "make a bad situation worse",
+        "mcqDistractors": [
+          "cook food faster",
+          "calm an argument",
+          "start a campfire"
+        ]
+      },
+      {
+        "id": "idioms-9-2",
+        "word": "At daggers drawn",
+        "pos": "idiom",
+        "bangla": "খড়্গহস্ত / চরম শত্রুতায় লিপ্ত",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "In a state of bitter hostility or open enmity",
+        "secondaryNote": "বিসিএস-এ বহুবার এসেছে",
+        "example": "The two neighboring factions have been at daggers drawn for years.",
+        "exampleBn": "প্রতিবেশী দুই পক্ষ বছরের পর বছর ধরে চরম শত্রুতায় লিপ্ত।",
+        "mcqQuestion": "'At daggers drawn' means ___.",
+        "mcqAnswer": "in bitter enmity",
+        "mcqDistractors": [
+          "drawing pictures",
+          "very friendly",
+          "carrying weapons legally"
+        ]
+      },
+      {
+        "id": "idioms-9-3",
+        "word": "Barking up the wrong tree",
+        "pos": "idiom",
+        "bangla": "ভুল জায়গায় চেষ্টা করা বা ভুল ব্যক্তিকে দোষ দেওয়া",
+        "examTags": [
+          "DU",
+          "IBA",
+          "Bank"
+        ],
+        "primaryNote": "Pursuing a mistaken course of action or blaming the wrong person",
+        "secondaryNote": "ভুল ধারণা নিয়ে এগোনো বোঝায়",
+        "example": "If you think I leaked the file, you are barking up the wrong tree.",
+        "exampleBn": "তুমি যদি মনে করো আমি ফাইলটি ফাঁস করেছি, তবে তুমি ভুল মানুষকে সন্দেহ করছ।",
+        "mcqQuestion": "'Barking up the wrong tree' means ___.",
+        "mcqAnswer": "making a wrong assumption or accusation",
+        "mcqDistractors": [
+          "climbing a tall tree",
+          "shouting at a dog",
+          "finding the right clue"
+        ]
+      },
+      {
+        "id": "idioms-9-4",
+        "word": "Between the devil and the deep sea",
+        "pos": "idiom",
+        "bangla": "জলে কুমির ডাঙায় বাঘ / উভয় সংকটে পড়া",
+        "examTags": [
+          "BCS",
+          "Primary",
+          "GST"
+        ],
+        "primaryNote": "Caught between two equally dangerous or unpleasant choices",
+        "secondaryNote": "দুই দিকেই বিপদ এমন অবস্থা",
+        "example": "Caught between layoffs and pay cuts, workers felt between the devil and the deep sea.",
+        "exampleBn": "ছাঁটাই ও বেতন কর্তনের মাঝে পড়ে কর্মীরা উভয় সংকটে পড়েছে।",
+        "mcqQuestion": "'Between the devil and the deep sea' means ___.",
+        "mcqAnswer": "between two equal dangers",
+        "mcqDistractors": [
+          "swimming safely",
+          "choosing an easy option",
+          "sailing in calm water"
+        ]
+      },
+      {
+        "id": "idioms-9-5",
+        "word": "Bone of contention",
+        "pos": "idiom",
+        "bangla": "বিবাদের বিষয়",
+        "examTags": [
+          "BCS",
+          "DU",
+          "NTRCA"
+        ],
+        "primaryNote": "A subject or issue over which people repeatedly argue",
+        "secondaryNote": "Apple of discord-এর সমার্থক বাগধারা",
+        "example": "Water sharing remains a bone of contention between the two regions.",
+        "exampleBn": "পানি বণ্টন দুটি অঞ্চলের মধ্যে বিবাদের বিষয় হয়ে রয়েছে।",
+        "mcqQuestion": "'Bone of contention' means ___.",
+        "mcqAnswer": "matter of dispute",
+        "mcqDistractors": [
+          "a strong skeleton",
+          "a peaceful treaty",
+          "a medical term"
+        ]
+      },
+      {
+        "id": "idioms-9-6",
+        "word": "Bury the hatchet",
+        "pos": "idiom",
+        "bangla": "শত্রুতা ভুলে শান্তি স্থাপন করা",
+        "examTags": [
+          "BCS",
+          "IBA",
+          "Bank"
+        ],
+        "primaryNote": "To end a quarrel and make peace",
+        "secondaryNote": "পুরোনো বিবাদ মিটিয়ে ফেলা বোঝায়",
+        "example": "After years of rivalry, the two families decided to bury the hatchet.",
+        "exampleBn": "বছরের পর বছর শত্রুতার পর পরিবার দুটি বিবাদ মিটিয়ে ফেলার সিদ্ধান্ত নিল।",
+        "mcqQuestion": "To 'bury the hatchet' means to ___.",
+        "mcqAnswer": "make peace",
+        "mcqDistractors": [
+          "hide a weapon",
+          "start a war",
+          "dig a garden"
+        ]
+      },
+      {
+        "id": "idioms-9-7",
+        "word": "Face the music",
+        "pos": "idiom",
+        "bangla": "নিজের কর্মফল বা শাস্তি ভোগ করা",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "To accept the unpleasant consequences of one's actions",
+        "secondaryNote": "সাহসের সাথে সমালোচনা বা শাস্তির মুখোমুখি হওয়া",
+        "example": "He broke the rules and now he must face the music.",
+        "exampleBn": "সে নিয়ম ভেঙেছে, এখন তাকে এর ফল ভোগ করতেই হবে।",
+        "mcqQuestion": "'Face the music' means ___.",
+        "mcqAnswer": "accept the unpleasant consequences",
+        "mcqDistractors": [
+          "enjoy a concert",
+          "sing loudly",
+          "escape punishment"
+        ]
+      },
+      {
+        "id": "idioms-9-8",
+        "word": "In hot water",
+        "pos": "idiom",
+        "bangla": "গভীর বিপদে বা ঝামেলায় পড়া",
+        "examTags": [
+          "BCS",
+          "Primary",
+          "GST"
+        ],
+        "primaryNote": "In serious trouble or difficulty",
+        "secondaryNote": "ভুল কাজের কারণে সমস্যায় পড়া বোঝায়",
+        "example": "The manager landed in hot water for falsifying the report.",
+        "exampleBn": "ভুয়া প্রতিবেদন দেওয়ার কারণে ম্যানেজার গভীর ঝামেলায় পড়েছেন।",
+        "mcqQuestion": "To be 'in hot water' means to be ___.",
+        "mcqAnswer": "in serious trouble",
+        "mcqDistractors": [
+          "taking a warm bath",
+          "feeling relaxed",
+          "boiling tea"
+        ]
+      },
+      {
+        "id": "idioms-9-9",
+        "word": "Play with fire",
+        "pos": "idiom",
+        "bangla": "আগুন নিয়ে খেলা / বড় ঝুঁকি নেওয়া",
+        "examTags": [
+          "BCS",
+          "DU",
+          "RU"
+        ],
+        "primaryNote": "To take foolish and dangerous risks",
+        "secondaryNote": "বিপজ্জনক পরিণতি জেনেও ঝুঁকি নেওয়া",
+        "example": "Investing borrowed money in volatile stocks is playing with fire.",
+        "exampleBn": "ধার করা টাকা অস্থির শেয়ার বাজারে খাটানো মানে আগুন নিয়ে খেলা।",
+        "mcqQuestion": "'Play with fire' means ___.",
+        "mcqAnswer": "take a dangerous risk",
+        "mcqDistractors": [
+          "enjoy a bonfire",
+          "act very safely",
+          "cook carefully"
+        ]
+      },
+      {
+        "id": "idioms-9-10",
+        "word": "Skating on thin ice",
+        "pos": "idiom",
+        "bangla": "খুবই ঝুঁকিপূর্ণ অবস্থায় থাকা",
+        "examTags": [
+          "IBA",
+          "Bank",
+          "DU"
+        ],
+        "primaryNote": "Doing something risky that could easily lead to trouble",
+        "secondaryNote": "সামান্য ভুলেই বিপদ হতে পারে এমন পরিস্থিতি",
+        "example": "You are skating on thin ice by missing deadlines repeatedly.",
+        "exampleBn": "বারবার ডেডলাইন মিস করে তুমি খুবই ঝুঁকিপূর্ণ অবস্থায় আছ।",
+        "mcqQuestion": "Someone 'skating on thin ice' is ___.",
+        "mcqAnswer": "taking a serious risk",
+        "mcqDistractors": [
+          "playing winter sports",
+          "in a safe position",
+          "moving very slowly"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "idioms",
+    "packNumber": 10,
+    "title": "Speech, Truth & Secrets",
+    "banglaSubtitle": "কথা, সত্য ও গোপনীয়তার বাগধারা",
+    "words": [
+      {
+        "id": "idioms-10-1",
+        "word": "Beat about the bush",
+        "pos": "idiom",
+        "bangla": "আসল কথা এড়িয়ে ঘুরিয়ে কথা বলা",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Primary"
+        ],
+        "primaryNote": "To avoid coming directly to the main point",
+        "secondaryNote": "বিসিএস ও ব্যাংক পরীক্ষায় প্রায়ই আসে",
+        "example": "Stop beating about the bush and tell me the exact cost.",
+        "exampleBn": "ঘুরিয়ে কথা বলা বন্ধ করো এবং আমাকে সঠিক খরচটা বলো।",
+        "mcqQuestion": "'Beat about the bush' means ___.",
+        "mcqAnswer": "avoid the main point",
+        "mcqDistractors": [
+          "clear a garden",
+          "speak very directly",
+          "search for birds"
+        ]
+      },
+      {
+        "id": "idioms-10-2",
+        "word": "Call a spade a spade",
+        "pos": "idiom",
+        "bangla": "স্পষ্ট কথা বলা / রাখঢাক না করে সত্য বলা",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "To speak plainly and truthfully without hesitation",
+        "secondaryNote": "Beat about the bush-এর বিপরীত ধারণা",
+        "example": "She is respected because she always calls a spade a spade.",
+        "exampleBn": "সে সবসময় স্পষ্ট কথা বলে বলেই সবাই তাকে সম্মান করে।",
+        "mcqQuestion": "To 'call a spade a spade' means to ___.",
+        "mcqAnswer": "speak plainly and directly",
+        "mcqDistractors": [
+          "use gardening tools",
+          "flatter someone",
+          "tell a polite lie"
+        ]
+      },
+      {
+        "id": "idioms-10-3",
+        "word": "Spill the beans",
+        "pos": "idiom",
+        "bangla": "গোপন তথ্য ফাঁস করে দেওয়া",
+        "examTags": [
+          "BCS",
+          "IBA",
+          "Bank"
+        ],
+        "primaryNote": "To disclose secret information prematurely",
+        "secondaryNote": "Let the cat out of the bag-এর সমার্থক",
+        "example": "Who spilled the beans about the merger before the official notice?",
+        "exampleBn": "সরকারি ঘোষণার আগেই একীভূতকরণের গোপন তথ্য কে ফাঁস করল?",
+        "mcqQuestion": "'Spill the beans' means ___.",
+        "mcqAnswer": "reveal a secret",
+        "mcqDistractors": [
+          "drop food on the floor",
+          "keep a promise",
+          "cook dinner"
+        ]
+      },
+      {
+        "id": "idioms-10-4",
+        "word": "Word for word",
+        "pos": "idiom",
+        "bangla": "অক্ষরে অক্ষরে / হুবহু",
+        "examTags": [
+          "BCS",
+          "Primary",
+          "GST"
+        ],
+        "primaryNote": "In the exact same words; verbatim",
+        "secondaryNote": "একটি শব্দও পরিবর্তন না করে হুবহু",
+        "example": "He repeated the witness's statement word for word.",
+        "exampleBn": "সে সাক্ষীর বক্তব্য অক্ষরে অক্ষরে পুনরাবৃত্তি করল।",
+        "mcqQuestion": "'Word for word' means ___.",
+        "mcqAnswer": "verbatim / in the exact words",
+        "mcqDistractors": [
+          "summarized briefly",
+          "arguing loudly",
+          "translated freely"
+        ]
+      },
+      {
+        "id": "idioms-10-5",
+        "word": "Straight from the horse's mouth",
+        "pos": "idiom",
+        "bangla": "সরাসরি নির্ভরযোগ্য উৎস থেকে",
+        "examTags": [
+          "DU",
+          "IBA",
+          "Bank"
+        ],
+        "primaryNote": "Directly from the most reliable or original source",
+        "secondaryNote": "গুজব নয়, সরাসরি মূল ব্যক্তির কাছ থেকে শোনা",
+        "example": "The rumor is true—I heard it straight from the horse's mouth.",
+        "exampleBn": "গুজবটি সত্য—আমি সরাসরি নির্ভরযোগ্য উৎস থেকেই শুনেছি।",
+        "mcqQuestion": "Information 'straight from the horse's mouth' comes from ___.",
+        "mcqAnswer": "a direct and reliable source",
+        "mcqDistractors": [
+          "an unreliable rumor",
+          "a farm worker",
+          "an old newspaper"
+        ]
+      },
+      {
+        "id": "idioms-10-6",
+        "word": "Take with a grain of salt",
+        "pos": "idiom",
+        "bangla": "পুরোপুরি বিশ্বাস না করে সংশয়ের সাথে নেওয়া",
+        "examTags": [
+          "IBA",
+          "Bank",
+          "DU"
+        ],
+        "primaryNote": "To view a claim with skepticism rather than full belief",
+        "secondaryNote": "অতিরঞ্জিত দাবি যাচাই করে বিশ্বাস করা",
+        "example": "Take his exaggerated promises with a grain of salt.",
+        "exampleBn": "তার অতিরঞ্জিত প্রতিশ্রুতিগুলো সংশয়ের সাথে নাও।",
+        "mcqQuestion": "To 'take something with a grain of salt' means to ___.",
+        "mcqAnswer": "regard it with skepticism",
+        "mcqDistractors": [
+          "believe it blindly",
+          "add salt to food",
+          "reject it angrily"
+        ]
+      },
+      {
+        "id": "idioms-10-7",
+        "word": "Bite one's tongue",
+        "pos": "idiom",
+        "bangla": "কথা বলতে গিয়ে নিজেকে সংবরণ করা",
+        "examTags": [
+          "DU",
+          "Bank",
+          "JU"
+        ],
+        "primaryNote": "To stop oneself from saying something regrettable",
+        "secondaryNote": "রাগের মাথায় কিছু বলে না ফেলা",
+        "example": "I had to bite my tongue during the heated meeting.",
+        "exampleBn": "উত্তপ্ত বৈঠকে আমাকে কথা বলা থেকে নিজেকে সংবরণ করতে হয়েছিল।",
+        "mcqQuestion": "To 'bite one's tongue' means to ___.",
+        "mcqAnswer": "refrain from speaking",
+        "mcqDistractors": [
+          "speak carelessly",
+          "taste spicy food",
+          "shout in pain"
+        ]
+      },
+      {
+        "id": "idioms-10-8",
+        "word": "Break the ice",
+        "pos": "idiom",
+        "bangla": "নীরবতা বা জড়তা ভেঙে কথা শুরু করা",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "To relieve awkward silence and start a friendly conversation",
+        "secondaryNote": "অপরিচিতদের মাঝে আড়ষ্টতা দূর করা",
+        "example": "The host told a light joke to break the ice.",
+        "exampleBn": "আড়ষ্টতা কাটাতে সঞ্চালক একটি হালকা কৌতুক বললেন।",
+        "mcqQuestion": "'Break the ice' means ___.",
+        "mcqAnswer": "initiate conversation to ease tension",
+        "mcqDistractors": [
+          "crush frozen water",
+          "end a friendship",
+          "create a conflict"
+        ]
+      },
+      {
+        "id": "idioms-10-9",
+        "word": "Read between the lines",
+        "pos": "idiom",
+        "bangla": "অন্তর্নিহিত বা লুকানো অর্থ বোঝা",
+        "examTags": [
+          "BCS",
+          "IBA",
+          "Bank"
+        ],
+        "primaryNote": "To understand the hidden or implied meaning",
+        "secondaryNote": "সরাসরি না বলা কথাও বুঝে নেওয়া",
+        "example": "If you read between the lines, you will sense his disappointment.",
+        "exampleBn": "তুমি যদি অন্তর্নিহিত অর্থ বোঝার চেষ্টা করো, তবে তার হতাশা টের পাবে।",
+        "mcqQuestion": "To 'read between the lines' means to ___.",
+        "mcqAnswer": "grasp the hidden meaning",
+        "mcqDistractors": [
+          "read very quickly",
+          "skip every other line",
+          "read aloud"
+        ]
+      },
+      {
+        "id": "idioms-10-10",
+        "word": "Speak of the devil",
+        "pos": "idiom",
+        "bangla": "শয়তানের নাম নিতে না নিতেই হাজির (যার কথা হচ্ছিল সে-ই চলে আসা)",
+        "examTags": [
+          "DU",
+          "GST",
+          "Bank"
+        ],
+        "primaryNote": "Said when the person you were just talking about appears",
+        "secondaryNote": "বন্ধুত্বপূর্ণ কথোপকথনে ব্যবহৃত হয়",
+        "example": "Speak of the devil—here comes Rafiq right now!",
+        "exampleBn": "এইমাত্র রফিকের কথাই বলছিলাম—আর ও চলে এসেছে!",
+        "mcqQuestion": "We say 'speak of the devil' when ___.",
+        "mcqAnswer": "the person being talked about arrives",
+        "mcqDistractors": [
+          "someone tells a lie",
+          "a bad event happens",
+          "someone is angry"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "idioms",
+    "packNumber": 11,
+    "title": "DU & IBA Favorite Phrases 1",
+    "banglaSubtitle": "ঢাবি ও আইবিএ প্রিয় ফ্রেজ (১)",
+    "words": [
+      {
+        "id": "idioms-11-1",
+        "word": "A blessing in disguise",
+        "pos": "idiom",
+        "bangla": "শাপে বর / আপাতদৃষ্টিতে খারাপ হলেও শেষে ভালো ফল",
+        "examTags": [
+          "BCS",
+          "DU",
+          "IBA"
+        ],
+        "primaryNote": "Something that seems bad at first but turns out to be beneficial",
+        "secondaryNote": "ঢাবি ও আইবিএ পরীক্ষায় খুব জনপ্রিয়",
+        "example": "Losing that stressful job turned out to be a blessing in disguise.",
+        "exampleBn": "চাপের সেই চাকরিটি হারানো শেষ পর্যন্ত শাপে বর হয়ে দাঁড়াল।",
+        "mcqQuestion": "'A blessing in disguise' means ___.",
+        "mcqAnswer": "a misfortune that results in something good",
+        "mcqDistractors": [
+          "a secret curse",
+          "an obvious gift",
+          "a religious ceremony"
+        ]
+      },
+      {
+        "id": "idioms-11-2",
+        "word": "A storm in a teacup",
+        "pos": "idiom",
+        "bangla": "চায়ের কাপে ঝড় / তুচ্ছ বিষয়ে বড় হইচই",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Great excitement or anger over a trivial matter",
+        "secondaryNote": "অকারণে ছোট বিষয়কে বড় করা",
+        "example": "The argument over the seating plan was just a storm in a teacup.",
+        "exampleBn": "বসার ব্যবস্থা নিয়ে তর্কটা ছিল নিছক চায়ের কাপে ঝড়।",
+        "mcqQuestion": "'A storm in a teacup' means ___.",
+        "mcqAnswer": "much fuss about a trivial matter",
+        "mcqDistractors": [
+          "a violent cyclone",
+          "a hot beverage",
+          "a serious national crisis"
+        ]
+      },
+      {
+        "id": "idioms-11-3",
+        "word": "All Greek to me",
+        "pos": "idiom",
+        "bangla": "একেবারেই বোধগম্য নয়",
+        "examTags": [
+          "BCS",
+          "DU",
+          "JU"
+        ],
+        "primaryNote": "Completely incomprehensible or impossible to understand",
+        "secondaryNote": "শেক্সপিয়ারের জুলিয়াস সিজার থেকে এসেছে",
+        "example": "Advanced quantum equations are all Greek to me.",
+        "exampleBn": "উচ্চতর কোয়ান্টাম সমীকরণ আমার কাছে একেবারেই দুর্বোধ্য।",
+        "mcqQuestion": "If something is 'all Greek to me', it is ___.",
+        "mcqAnswer": "incomprehensible",
+        "mcqDistractors": [
+          "ancient history",
+          "very easy to read",
+          "written in Europe"
+        ]
+      },
+      {
+        "id": "idioms-11-4",
+        "word": "Back to square one",
+        "pos": "idiom",
+        "bangla": "আবার শূন্য থেকে শুরু করা",
+        "examTags": [
+          "IBA",
+          "Bank",
+          "DU"
+        ],
+        "primaryNote": "Forced to start over from the very beginning",
+        "secondaryNote": "চেষ্টা ব্যর্থ হয়ে প্রথম অবস্থায় ফিরে যাওয়া",
+        "example": "The committee rejected our proposal, so we are back to square one.",
+        "exampleBn": "কমিটি আমাদের প্রস্তাব বাতিল করায় আমাদের আবার শূন্য থেকে শুরু করতে হচ্ছে।",
+        "mcqQuestion": "'Back to square one' means ___.",
+        "mcqAnswer": "start again from the beginning",
+        "mcqDistractors": [
+          "return home safely",
+          "reach the final step",
+          "win the first round"
+        ]
+      },
+      {
+        "id": "idioms-11-5",
+        "word": "Ball is in your court",
+        "pos": "idiom",
+        "bangla": "এখন সিদ্ধান্ত বা পদক্ষেপ নেওয়ার দায়িত্ব তোমার",
+        "examTags": [
+          "IBA",
+          "Bank",
+          "DU"
+        ],
+        "primaryNote": "It is now your responsibility to make the next move or decision",
+        "secondaryNote": "টেনিস খেলা থেকে আসা আধুনিক ফ্রেজ",
+        "example": "We have sent the final offer; now the ball is in your court.",
+        "exampleBn": "আমরা চূড়ান্ত প্রস্তাব পাঠিয়ে দিয়েছি; এখন সিদ্ধান্ত নেওয়ার পালা তোমার।",
+        "mcqQuestion": "'The ball is in your court' means ___.",
+        "mcqAnswer": "it is your turn to decide or act",
+        "mcqDistractors": [
+          "you must play tennis",
+          "you have lost the game",
+          "someone else will decide"
+        ]
+      },
+      {
+        "id": "idioms-11-6",
+        "word": "Bite the bullet",
+        "pos": "idiom",
+        "bangla": "কষ্টকর বা অপ্রীতিকর পরিস্থিতি সাহসের সাথে মেনে নেওয়া",
+        "examTags": [
+          "IBA",
+          "Bank",
+          "BCS"
+        ],
+        "primaryNote": "To endure a painful or difficult situation bravely",
+        "secondaryNote": "কঠিন সিদ্ধান্ত অনিবার্য ভেবে মেনে নেওয়া",
+        "example": "We have to bite the bullet and pay for the urgent repairs.",
+        "exampleBn": "আমাদের কষ্ট হলেও জরুরি মেরামতের খরচটা মেনে নিতেই হবে।",
+        "mcqQuestion": "To 'bite the bullet' means to ___.",
+        "mcqAnswer": "face a difficult situation bravely",
+        "mcqDistractors": [
+          "avoid responsibility",
+          "fire a gun",
+          "complain loudly"
+        ]
+      },
+      {
+        "id": "idioms-11-7",
+        "word": "Burn bridges",
+        "pos": "idiom",
+        "bangla": "পেছনে ফেরার পথ বন্ধ করে দেওয়া",
+        "examTags": [
+          "IBA",
+          "Bank",
+          "DU"
+        ],
+        "primaryNote": "To destroy relationships or options so there is no going back",
+        "secondaryNote": "চাকরি বা সম্পর্ক ছাড়ার সময় তিক্ততা তৈরি করা",
+        "example": "Never burn bridges when you leave a workplace.",
+        "exampleBn": "কর্মস্থল ছাড়ার সময় কখনোই পেছনে ফেরার পথ বন্ধ কোরো না।",
+        "mcqQuestion": "To 'burn one's bridges' means to ___.",
+        "mcqAnswer": "eliminate all means of going back",
+        "mcqDistractors": [
+          "build new connections",
+          "cross a river",
+          "retire peacefully"
+        ]
+      },
+      {
+        "id": "idioms-11-8",
+        "word": "Cry over spilt milk",
+        "pos": "idiom",
+        "bangla": "অতীতের ভুল বা ক্ষতির জন্য বৃথা আফসোস করা",
+        "examTags": [
+          "BCS",
+          "Primary",
+          "DU"
+        ],
+        "primaryNote": "To complain or grieve over an irreversible past mistake",
+        "secondaryNote": "যা হয়ে গেছে তা নিয়ে দুঃখ করে লাভ নেই",
+        "example": "There is no use crying over spilt milk; focus on the next exam.",
+        "exampleBn": "অতীতের ভুল নিয়ে বৃথা আফসোস করে লাভ নেই; পরের পরীক্ষায় মন দাও।",
+        "mcqQuestion": "'Cry over spilt milk' means ___.",
+        "mcqAnswer": "regret something that cannot be undone",
+        "mcqDistractors": [
+          "clean up a mess",
+          "waste dairy products",
+          "celebrate a mistake"
+        ]
+      },
+      {
+        "id": "idioms-11-9",
+        "word": "Devil's advocate",
+        "pos": "idiom",
+        "bangla": "যুক্তি যাচাইয়ের জন্য ইচ্ছাকৃতভাবে বিপরীত মত দেওয়া ব্যক্তি",
+        "examTags": [
+          "IBA",
+          "Bank",
+          "DU"
+        ],
+        "primaryNote": "Someone who argues an opposing view just to test an idea",
+        "secondaryNote": "বিতর্ক ও আইবিএ রিডিং প্যাসেজে প্রায়ই আসে",
+        "example": "Let me play devil's advocate and question the risks of this plan.",
+        "exampleBn": "আমাকে বিপরীত যুক্তি দিয়ে এই পরিকল্পনার ঝুঁকিগুলো যাচাই করতে দাও।",
+        "mcqQuestion": "A 'devil's advocate' is a person who ___.",
+        "mcqAnswer": "argues the opposite side to test an argument",
+        "mcqDistractors": [
+          "defends criminals in court",
+          "supports every idea",
+          "spreads evil rumors"
+        ]
+      },
+      {
+        "id": "idioms-11-10",
+        "word": "Every cloud has a silver lining",
+        "pos": "idiom",
+        "bangla": "প্রতিটি দুঃখের পেছনেই আশার আলো থাকে",
+        "examTags": [
+          "BCS",
+          "DU",
+          "GST"
+        ],
+        "primaryNote": "Every difficult situation has a hopeful or positive aspect",
+        "secondaryNote": "আশাবাদী মনোভাব প্রকাশে ব্যবহৃত হয়",
+        "example": "Do not lose heart—every cloud has a silver lining.",
+        "exampleBn": "মন খারাপ কোরো না—প্রতিটি দুঃখের পেছনেই আশার আলো থাকে।",
+        "mcqQuestion": "'Every cloud has a silver lining' means ___.",
+        "mcqAnswer": "there is hope in every misfortune",
+        "mcqDistractors": [
+          "rain always brings silver",
+          "bad times never end",
+          "clouds look bright at night"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "idioms",
+    "packNumber": 12,
+    "title": "DU & IBA Favorite Phrases 2",
+    "banglaSubtitle": "ঢাবি ও আইবিএ প্রিয় ফ্রেজ (২)",
+    "words": [
+      {
+        "id": "idioms-12-1",
+        "word": "Fish out of water",
+        "pos": "idiom",
+        "bangla": "অস্বস্তিকর বা বেমানান পরিবেশে থাকা",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Primary"
+        ],
+        "primaryNote": "Feeling awkward or uncomfortable in unfamiliar surroundings",
+        "secondaryNote": "অপরিচিত জায়গায় খাপ খাওয়াতে না পারা",
+        "example": "He felt like a fish out of water at the formal diplomatic dinner.",
+        "exampleBn": "আনুষ্ঠানিক কূটনৈতিক নৈশভোজে সে নিজেকে বেশ বেমানান অনুভব করছিল।",
+        "mcqQuestion": "A 'fish out of water' refers to someone in ___.",
+        "mcqAnswer": "an uncomfortable or unfamiliar situation",
+        "mcqDistractors": [
+          "a very happy state",
+          "a swimming competition",
+          "great wealth"
+        ]
+      },
+      {
+        "id": "idioms-12-2",
+        "word": "Gift of the gab",
+        "pos": "idiom",
+        "bangla": "বাকপটুতা / সুন্দরভাবে কথা বলার সহজাত গুণ",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "The ability to speak fluently and persuasively",
+        "secondaryNote": "বিসিএস ও ঢাবির অতি পরিচিত বাগধারা",
+        "example": "A successful lawyer usually has the gift of the gab.",
+        "exampleBn": "একজন সফল আইনজীবীর সাধারণত দারুণ বাকপটুতা থাকে।",
+        "mcqQuestion": "'Gift of the gab' means ___.",
+        "mcqAnswer": "fluency and eloquence in speech",
+        "mcqDistractors": [
+          "a generous present",
+          "a habit of gossiping",
+          "shyness in public"
+        ]
+      },
+      {
+        "id": "idioms-12-3",
+        "word": "Hard nut to crack",
+        "pos": "idiom",
+        "bangla": "কঠিন সমস্যা বা সহজে আয়ত্ত করা যায় না এমন ব্যক্তি",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "A difficult problem to solve or a tough person to deal with",
+        "secondaryNote": "সমাধান করা কঠিন এমন বিষয় বোঝায়",
+        "example": "That math puzzle proved to be a hard nut to crack.",
+        "exampleBn": "গণিতের ওই ধাঁধাটি সমাধান করা বেশ কঠিন হয়ে দাঁড়াল।",
+        "mcqQuestion": "A 'hard nut to crack' means ___.",
+        "mcqAnswer": "a difficult problem to solve",
+        "mcqDistractors": [
+          "an easy task",
+          "a dry fruit",
+          "a fragile object"
+        ]
+      },
+      {
+        "id": "idioms-12-4",
+        "word": "In the same boat",
+        "pos": "idiom",
+        "bangla": "একই বিপদে বা একই পরিস্থিতিতে থাকা",
+        "examTags": [
+          "BCS",
+          "DU",
+          "GST"
+        ],
+        "primaryNote": "Facing the exact same difficult circumstances as others",
+        "secondaryNote": "সবার সমস্যা এক হওয়া বোঝায়",
+        "example": "All candidates are in the same boat regarding the syllabus change.",
+        "exampleBn": "সিলেবাস পরিবর্তনের বিষয়ে সব প্রার্থীই একই পরিস্থিতিতে আছে।",
+        "mcqQuestion": "To be 'in the same boat' means to ___.",
+        "mcqAnswer": "be in the same difficult situation",
+        "mcqDistractors": [
+          "travel together by river",
+          "agree on everything",
+          "compete fiercely"
+        ]
+      },
+      {
+        "id": "idioms-12-5",
+        "word": "Jump on the bandwagon",
+        "pos": "idiom",
+        "bangla": "স্রোতে গা ভাসানো / জনপ্রিয় ধারায় যোগ দেওয়া",
+        "examTags": [
+          "IBA",
+          "Bank",
+          "DU"
+        ],
+        "primaryNote": "To join a popular trend or activity after it becomes successful",
+        "secondaryNote": "আইবিএ ও ব্যাংক রাইটিংয়ে খুব ব্যবহৃত",
+        "example": "Many startups jumped on the AI bandwagon this year.",
+        "exampleBn": "এ বছর অনেক স্টার্টআপ এআই-এর জনপ্রিয় ধারায় গা ভাসিয়েছে।",
+        "mcqQuestion": "'Jump on the bandwagon' means ___.",
+        "mcqAnswer": "follow a popular trend",
+        "mcqDistractors": [
+          "join a musical band",
+          "oppose the majority",
+          "leave a moving vehicle"
+        ]
+      },
+      {
+        "id": "idioms-12-6",
+        "word": "Miss the boat",
+        "pos": "idiom",
+        "bangla": "সুবর্ণ সুযোগ হাতছাড়া করা",
+        "examTags": [
+          "DU",
+          "IBA",
+          "Bank"
+        ],
+        "primaryNote": "To lose an opportunity by being too slow to act",
+        "secondaryNote": "দেরি করে ফেলায় সুযোগ হারানো",
+        "example": "He missed the boat by applying after the scholarship deadline.",
+        "exampleBn": "বৃত্তির সময়সীমা পেরিয়ে আবেদন করায় সে সুযোগটা হাতছাড়া করল।",
+        "mcqQuestion": "To 'miss the boat' means to ___.",
+        "mcqAnswer": "lose a good opportunity",
+        "mcqDistractors": [
+          "arrive early at a port",
+          "fail to swim",
+          "catch a train instead"
+        ]
+      },
+      {
+        "id": "idioms-12-7",
+        "word": "No love lost",
+        "pos": "idiom",
+        "bangla": "তীব্র অপছন্দ বা শত্রুতা থাকা",
+        "examTags": [
+          "BCS",
+          "IBA",
+          "Bank"
+        ],
+        "primaryNote": "Mutual dislike or hostility between two people",
+        "secondaryNote": "সতর্কতা: এর অর্থ ভালোবাসা নয়, বরং একে অপরকে অপছন্দ করা!",
+        "example": "There is no love lost between the two rival captains.",
+        "exampleBn": "প্রতিদ্বন্দ্বী দুই অধিনায়কের মধ্যে একেবারেই বনিবনা নেই।",
+        "mcqQuestion": "If there is 'no love lost' between two people, they ___.",
+        "mcqAnswer": "dislike each other intensely",
+        "mcqDistractors": [
+          "love each other deeply",
+          "have never met",
+          "just got married"
+        ]
+      },
+      {
+        "id": "idioms-12-8",
+        "word": "On the fence",
+        "pos": "idiom",
+        "bangla": "সিদ্ধান্তহীনতায় ভোগা / নিরপেক্ষ থাকা",
+        "examTags": [
+          "IBA",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Undecided between two choices or unwilling to take a side",
+        "secondaryNote": "কোন পক্ষে যাবে তা ঠিক করতে না পারা",
+        "example": "Many voters are still on the fence about the new policy.",
+        "exampleBn": "নতুন নীতিমালা নিয়ে অনেক ভোটার এখনো সিদ্ধান্তহীনতায় ভুগছেন।",
+        "mcqQuestion": "Someone who is 'on the fence' is ___.",
+        "mcqAnswer": "undecided",
+        "mcqDistractors": [
+          "very determined",
+          "trespassing",
+          "strongly opposed"
+        ]
+      },
+      {
+        "id": "idioms-12-9",
+        "word": "Piece of cake",
+        "pos": "idiom",
+        "bangla": "খুবই সহজ কাজ / জলবৎ তরলং",
+        "examTags": [
+          "BCS",
+          "Primary",
+          "GST"
+        ],
+        "primaryNote": "Something very easy to accomplish",
+        "secondaryNote": "সহজ কাজ বোঝাতে বহুল ব্যবহৃত",
+        "example": "After months of practice, the typing test was a piece of cake.",
+        "exampleBn": "কয়েক মাসের অনুশীলনের পর টাইপিং পরীক্ষাটি ছিল খুবই সহজ কাজ।",
+        "mcqQuestion": "'A piece of cake' means ___.",
+        "mcqAnswer": "a very easy task",
+        "mcqDistractors": [
+          "a sweet dessert",
+          "a small share",
+          "a hard puzzle"
+        ]
+      },
+      {
+        "id": "idioms-12-10",
+        "word": "Steal someone's thunder",
+        "pos": "idiom",
+        "bangla": "অন্যের কৃতিত্ব বা মনোযোগ কেড়ে নেওয়া",
+        "examTags": [
+          "IBA",
+          "Bank",
+          "DU"
+        ],
+        "primaryNote": "To take away attention or credit meant for someone else",
+        "secondaryNote": "অন্যের সাফল্যের আলো নিজের দিকে ঘুরিয়ে নেওয়া",
+        "example": "He stole her thunder by announcing his promotion at her birthday party.",
+        "exampleBn": "তার জন্মদিনের অনুষ্ঠানে নিজের পদোন্নতির ঘোষণা দিয়ে সে সবার মনোযোগ কেড়ে নিল।",
+        "mcqQuestion": "To 'steal someone's thunder' means to ___.",
+        "mcqAnswer": "take away someone else's credit or attention",
+        "mcqDistractors": [
+          "make a loud noise",
+          "praise someone warmly",
+          "predict a storm"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "idioms",
+    "packNumber": 13,
+    "title": "Latin & Foreign Phrases",
+    "banglaSubtitle": "পরীক্ষায় আসা লাতিন ও বিদেশি ফ্রেজ",
+    "words": [
+      {
+        "id": "idioms-13-1",
+        "word": "Bona fide",
+        "pos": "idiom",
+        "bangla": "খাঁটি / প্রকৃত / সৎ উদ্দেশ্যপ্রণোদিত",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Genuine, authentic, or in good faith (Latin)",
+        "secondaryNote": "বিসিএস ও ব্যাংক পরীক্ষায় শীর্ষ রিপিটেড লাতিন ফ্রেজ",
+        "example": "Only bona fide students of the university may use this library.",
+        "exampleBn": "কেবল বিশ্ববিদ্যালয়ের প্রকৃত শিক্ষার্থীরাই এই লাইব্রেরি ব্যবহার করতে পারবে।",
+        "mcqQuestion": "The Latin phrase 'bona fide' means ___.",
+        "mcqAnswer": "genuine / in good faith",
+        "mcqDistractors": [
+          "fake / forged",
+          "temporary",
+          "by force"
+        ]
+      },
+      {
+        "id": "idioms-13-2",
+        "word": "Alma mater",
+        "pos": "idiom",
+        "bangla": "নিজ শিক্ষাপ্রতিষ্ঠান",
+        "examTags": [
+          "BCS",
+          "DU",
+          "RU"
+        ],
+        "primaryNote": "The school, college, or university one attended (Latin)",
+        "secondaryNote": "আক্ষরিক অর্থ 'nourishing mother'",
+        "example": "She donated funds for a new laboratory at her alma mater.",
+        "exampleBn": "সে তার নিজ শিক্ষাপ্রতিষ্ঠানে নতুন ল্যাবরেটরির জন্য অনুদান দিয়েছে।",
+        "mcqQuestion": "'Alma mater' refers to one's ___.",
+        "mcqAnswer": "former school or university",
+        "mcqDistractors": [
+          "birthplace",
+          "mother tongue",
+          "favorite teacher"
+        ]
+      },
+      {
+        "id": "idioms-13-3",
+        "word": "Sine die",
+        "pos": "idiom",
+        "bangla": "অনির্দিষ্টকালের জন্য",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Indefinitely; without fixing a future date (Latin)",
+        "secondaryNote": "সংসদ বা বিশ্ববিদ্যালয় অনির্দিষ্টকালের জন্য মুলতবি হলে ব্যবহৃত হয়",
+        "example": "The parliament session was adjourned sine die.",
+        "exampleBn": "সংসদ অধিবেশন অনির্দিষ্টকালের জন্য মুলতবি করা হয়েছে।",
+        "mcqQuestion": "'Sine die' means ___.",
+        "mcqAnswer": "indefinitely / without a fixed date",
+        "mcqDistractors": [
+          "until tomorrow",
+          "for a single day",
+          "every year"
+        ]
+      },
+      {
+        "id": "idioms-13-4",
+        "word": "Ad hoc",
+        "pos": "idiom",
+        "bangla": "বিশেষ উদ্দেশ্যে গঠিত / তদর্থক",
+        "examTags": [
+          "BCS",
+          "Bank",
+          "DU"
+        ],
+        "primaryNote": "Formed or arranged for a specific purpose only (Latin)",
+        "secondaryNote": "স্থায়ী নয়, নির্দিষ্ট কাজের জন্য অস্থায়ীভাবে গঠিত",
+        "example": "An ad hoc committee was formed to investigate the fire.",
+        "exampleBn": "অগ্নিকাণ্ডের তদন্তের জন্য একটি বিশেষ কমিটি গঠন করা হয়েছে।",
+        "mcqQuestion": "An 'ad hoc' committee is formed ___.",
+        "mcqAnswer": "for a specific purpose",
+        "mcqDistractors": [
+          "permanently",
+          "by public election",
+          "without any aim"
+        ]
+      },
+      {
+        "id": "idioms-13-5",
+        "word": "De facto",
+        "pos": "idiom",
+        "bangla": "বাস্তবে / কার্যত (আইনত না হলেও)",
+        "examTags": [
+          "BCS",
+          "DU",
+          "IBA"
+        ],
+        "primaryNote": "In fact or in practice, whether legally recognized or not (Latin)",
+        "secondaryNote": "এর বিপরীত হলো 'de jure' (আইনত)",
+        "example": "English serves as the de facto language of international aviation.",
+        "exampleBn": "আন্তর্জাতিক বিমান চলাচলে ইংরেজি কার্যত মূল ভাষা হিসেবে কাজ করে।",
+        "mcqQuestion": "'De facto' means ___.",
+        "mcqAnswer": "in reality / in practice",
+        "mcqDistractors": [
+          "by law only",
+          "by mistake",
+          "in theory only"
+        ]
+      },
+      {
+        "id": "idioms-13-6",
+        "word": "Status quo",
+        "pos": "idiom",
+        "bangla": "স্থিতাবস্থা / বর্তমান অবস্থা",
+        "examTags": [
+          "BCS",
+          "IBA",
+          "Bank"
+        ],
+        "primaryNote": "The existing state of affairs (Latin)",
+        "secondaryNote": "পরিবর্তন না করে আগের অবস্থায় থাকা বোঝায়",
+        "example": "The court ordered both parties to maintain the status quo.",
+        "exampleBn": "আদালত উভয় পক্ষকে স্থিতাবস্থা বজায় রাখার নির্দেশ দিয়েছেন।",
+        "mcqQuestion": "'Status quo' means ___.",
+        "mcqAnswer": "the existing state of affairs",
+        "mcqDistractors": [
+          "a sudden revolution",
+          "high social rank",
+          "a future plan"
+        ]
+      },
+      {
+        "id": "idioms-13-7",
+        "word": "Prima facie",
+        "pos": "idiom",
+        "bangla": "প্রাথমিক দৃষ্টিতে",
+        "examTags": [
+          "BCS",
+          "Bank",
+          "JU"
+        ],
+        "primaryNote": "At first sight; based on initial impression or evidence (Latin)",
+        "secondaryNote": "আইনি ও বিচারিক ক্ষেত্রে বহুল ব্যবহৃত",
+        "example": "There was prima facie evidence of negligence in the audit.",
+        "exampleBn": "অডিটে অবহেলার প্রাথমিক প্রমাণ পাওয়া গিয়েছিল।",
+        "mcqQuestion": "The phrase 'prima facie' means ___.",
+        "mcqAnswer": "at first view / on the face of it",
+        "mcqDistractors": [
+          "after final verdict",
+          "secretly hidden",
+          "without any proof"
+        ]
+      },
+      {
+        "id": "idioms-13-8",
+        "word": "Modus operandi",
+        "pos": "idiom",
+        "bangla": "কাজ করার পদ্ধতি / কার্যপ্রণালি",
+        "examTags": [
+          "BCS",
+          "IBA",
+          "Bank"
+        ],
+        "primaryNote": "A particular way or method of doing something (Latin)",
+        "secondaryNote": "বিশেষত অপরাধ তদন্ত বা প্রতিষ্ঠানের কাজের ধরনে ব্যবহৃত",
+        "example": "Detectives recognized the thief's usual modus operandi.",
+        "exampleBn": "গোয়েন্দারা চোরটির পরিচিত কাজের ধরন চিনতে পেরেছিলেন।",
+        "mcqQuestion": "'Modus operandi' means ___.",
+        "mcqAnswer": "method of operating or working",
+        "mcqDistractors": [
+          "motive of a crime",
+          "medical operation",
+          "final outcome"
+        ]
+      },
+      {
+        "id": "idioms-13-9",
+        "word": "Magnum opus",
+        "pos": "idiom",
+        "bangla": "শ্রেষ্ঠ সাহিত্যকর্ম বা মহৎ কীর্তি",
+        "examTags": [
+          "BCS",
+          "DU",
+          "CU"
+        ],
+        "primaryNote": "The greatest and most important work of an artist or writer (Latin)",
+        "secondaryNote": "ইংরেজি সাহিত্য অংশেও বারবার আসে",
+        "example": "Gitanjali is widely regarded as Tagore's magnum opus.",
+        "exampleBn": "গীতাঞ্জলিকে রবীন্দ্রনাথের শ্রেষ্ঠ কীর্তি হিসেবে গণ্য করা হয়।",
+        "mcqQuestion": "A writer's 'magnum opus' is their ___.",
+        "mcqAnswer": "greatest work",
+        "mcqDistractors": [
+          "first draft",
+          "unfinished book",
+          "biography"
+        ]
+      },
+      {
+        "id": "idioms-13-10",
+        "word": "Per capita",
+        "pos": "idiom",
+        "bangla": "মাথাপিছু",
+        "examTags": [
+          "BCS",
+          "Bank",
+          "Primary"
+        ],
+        "primaryNote": "For each person / per head (Latin)",
+        "secondaryNote": "অর্থনীতি ও সাধারণ জ্ঞানে বহুল ব্যবহৃত",
+        "example": "The country's per capita income has grown steadily.",
+        "exampleBn": "দেশের মাথাপিছু আয় ধারাবাহিকভাবে বৃদ্ধি পেয়েছে।",
+        "mcqQuestion": "'Per capita' means ___.",
+        "mcqAnswer": "per person",
+        "mcqDistractors": [
+          "per city",
+          "per capital city",
+          "per year"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "idioms",
+    "packNumber": 14,
+    "title": "Bank & Primary Classic Idioms",
+    "banglaSubtitle": "ব্যাংক ও প্রাইমারি ক্লাসিক বাগধারা",
+    "words": [
+      {
+        "id": "idioms-14-1",
+        "word": "All in all",
+        "pos": "idiom",
+        "bangla": "সর্বেসর্বা / সবকিছু বিবেচনায়",
+        "examTags": [
+          "BCS",
+          "Primary",
+          "NTRCA"
+        ],
+        "primaryNote": "Supreme / having all authority (or considering everything)",
+        "secondaryNote": "প্রাইমারি ও NTRCA পরীক্ষায় খুব কমন",
+        "example": "The headmaster is all in all in the school administration.",
+        "exampleBn": "বিদ্যালয়ের প্রশাসনে প্রধান শিক্ষকই সর্বেসর্বা।",
+        "mcqQuestion": "'All in all' means ___.",
+        "mcqAnswer": "all-powerful / supreme",
+        "mcqDistractors": [
+          "powerless",
+          "everyone present",
+          "partially involved"
+        ]
+      },
+      {
+        "id": "idioms-14-2",
+        "word": "Bag and baggage",
+        "pos": "idiom",
+        "bangla": "তল্পিতল্পাসহ / সবকিছু নিয়ে",
+        "examTags": [
+          "BCS",
+          "Primary",
+          "GST"
+        ],
+        "primaryNote": "With all one's belongings",
+        "secondaryNote": "সতর্কতা: এর আগে 'with' বসে না (leave bag and baggage)",
+        "example": "The tenant left the apartment bag and baggage.",
+        "exampleBn": "ভাড়াটিয়া তল্পিতল্পাসহ বাসাটি ছেড়ে চলে গেল।",
+        "mcqQuestion": "'Bag and baggage' means ___.",
+        "mcqAnswer": "with all belongings",
+        "mcqDistractors": [
+          "empty-handed",
+          "heavy luggage only",
+          "travelling light"
+        ]
+      },
+      {
+        "id": "idioms-14-3",
+        "word": "By hook or by crook",
+        "pos": "idiom",
+        "bangla": "যেকোনো উপায়ে / ন্যায়-অন্যায় যেকোনোভাবে",
+        "examTags": [
+          "BCS",
+          "Primary",
+          "Bank"
+        ],
+        "primaryNote": "By any means possible, fair or foul",
+        "secondaryNote": "যেকোনো পন্থায় লক্ষ্য অর্জন বোঝায়",
+        "example": "He was determined to win the contract by hook or by crook.",
+        "exampleBn": "সে যেকোনো উপায়ে চুক্তিটি জিততে বদ্ধপরিকর ছিল।",
+        "mcqQuestion": "'By hook or by crook' means ___.",
+        "mcqAnswer": "by any means, fair or foul",
+        "mcqDistractors": [
+          "by honest labor only",
+          "by fishing",
+          "by pure luck"
+        ]
+      },
+      {
+        "id": "idioms-14-4",
+        "word": "Far and wide",
+        "pos": "idiom",
+        "bangla": "সর্বত্র / দূর-দূরান্তে",
+        "examTags": [
+          "BCS",
+          "Primary",
+          "NTRCA"
+        ],
+        "primaryNote": "Over a large area; everywhere",
+        "secondaryNote": "খ্যাতি বা অনুসন্ধান ছড়িয়ে পড়া বোঝাতে বসে",
+        "example": "His fame as a surgeon spread far and wide.",
+        "exampleBn": "সার্জন হিসেবে তার খ্যাতি দূর-দূরান্তে ছড়িয়ে পড়ল।",
+        "mcqQuestion": "'Far and wide' means ___.",
+        "mcqAnswer": "everywhere",
+        "mcqDistractors": [
+          "nearby only",
+          "nowhere",
+          "in a narrow street"
+        ]
+      },
+      {
+        "id": "idioms-14-5",
+        "word": "Flesh and blood",
+        "pos": "idiom",
+        "bangla": "রক্ত-মাংসের মানুষ / আপনজন",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Primary"
+        ],
+        "primaryNote": "Human nature with its limits, or one's own family",
+        "secondaryNote": "মানবিক সহ্যক্ষমতা বা রক্তের সম্পর্ক বোঝায়",
+        "example": "Such cruelty is more than flesh and blood can bear.",
+        "exampleBn": "এমন নিষ্ঠুরতা রক্ত-মাংসের মানুষের সহ্যের বাইরে।",
+        "mcqQuestion": "'Flesh and blood' means ___.",
+        "mcqAnswer": "human nature / close relatives",
+        "mcqDistractors": [
+          "a fierce battle",
+          "raw meat",
+          "a ghost"
+        ]
+      },
+      {
+        "id": "idioms-14-6",
+        "word": "Hue and cry",
+        "pos": "idiom",
+        "bangla": "শোরগোল / তীব্র প্রতিবাদ",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "A loud public outcry or uproar",
+        "secondaryNote": "বড় ধরনের হৈচৈ বা জনরোষ বোঝাতে বসে",
+        "example": "The sudden fare hike raised a great hue and cry among commuters.",
+        "exampleBn": "হঠাৎ ভাড়া বাড়ানোয় যাত্রীদের মাঝে তীব্র শোরগোল শুরু হলো।",
+        "mcqQuestion": "'Hue and cry' means ___.",
+        "mcqAnswer": "a loud uproar or protest",
+        "mcqDistractors": [
+          "colorful painting",
+          "silent grief",
+          "peaceful march"
+        ]
+      },
+      {
+        "id": "idioms-14-7",
+        "word": "Ins and outs",
+        "pos": "idiom",
+        "bangla": "খুঁটিনাটি সব তথ্য",
+        "examTags": [
+          "BCS",
+          "Bank",
+          "Primary"
+        ],
+        "primaryNote": "All the detailed facts and intricacies of something",
+        "secondaryNote": "কোনো বিষয়ের আদ্যোপান্ত জানা বোঝায়",
+        "example": "She knows all the ins and outs of the banking software.",
+        "exampleBn": "সে ব্যাংকিং সফটওয়্যারটির খুঁটিনাটি সব জানে।",
+        "mcqQuestion": "'Ins and outs' means ___.",
+        "mcqAnswer": "full details",
+        "mcqDistractors": [
+          "entrances and exits",
+          "comings and goings",
+          "rough estimates"
+        ]
+      },
+      {
+        "id": "idioms-14-8",
+        "word": "Kith and kin",
+        "pos": "idiom",
+        "bangla": "আত্মীয়স্বজন",
+        "examTags": [
+          "BCS",
+          "Primary",
+          "NTRCA"
+        ],
+        "primaryNote": "Friends and blood relatives",
+        "secondaryNote": "প্রাইমারি ও বিসিএস-এ অতি পরিচিত",
+        "example": "People return to their villages during Eid to meet their kith and kin.",
+        "exampleBn": "ঈদের সময় মানুষ আত্মীয়স্বজনের সাথে দেখা করতে গ্রামে ফেরে।",
+        "mcqQuestion": "'Kith and kin' means ___.",
+        "mcqAnswer": "relatives and friends",
+        "mcqDistractors": [
+          "strangers",
+          "enemies",
+          "neighbors only"
+        ]
+      },
+      {
+        "id": "idioms-14-9",
+        "word": "Rank and file",
+        "pos": "idiom",
+        "bangla": "সাধারণ সদস্য বা কর্মীবৃন্দ",
+        "examTags": [
+          "BCS",
+          "Bank",
+          "DU"
+        ],
+        "primaryNote": "The ordinary members of an organization, not the leaders",
+        "secondaryNote": "নেতৃত্ব নয়, বরং সাধারণ কর্মী বা সৈনিক বোঝায়",
+        "example": "The policy was unpopular among the rank and file of the party.",
+        "exampleBn": "নীতিমালাটি দলের সাধারণ কর্মীদের কাছে অজনপ্রিয় ছিল।",
+        "mcqQuestion": "'Rank and file' refers to ___.",
+        "mcqAnswer": "ordinary members",
+        "mcqDistractors": [
+          "top executives",
+          "official folders",
+          "military medals"
+        ]
+      },
+      {
+        "id": "idioms-14-10",
+        "word": "Tooth and nail",
+        "pos": "idiom",
+        "bangla": "প্রাণপণে / সর্বশক্তি দিয়ে",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Primary"
+        ],
+        "primaryNote": "With fierce determination and all available strength",
+        "secondaryNote": "তীব্র প্রতিরোধ বা লড়াই বোঝাতে বসে",
+        "example": "They fought tooth and nail to protect the forest from encroachment.",
+        "exampleBn": "বনটিকে দখল থেকে বাঁচাতে তারা প্রাণপণে লড়াই করেছে।",
+        "mcqQuestion": "To fight 'tooth and nail' means to fight ___.",
+        "mcqAnswer": "fiercely with all one's strength",
+        "mcqDistractors": [
+          "using teeth only",
+          "half-heartedly",
+          "without any plan"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "idioms",
+    "packNumber": 15,
+    "title": "High-Yield Idioms Revision",
+    "banglaSubtitle": "হাই-ইল্ড বাগধারা রিভিশন",
+    "words": [
+      {
+        "id": "idioms-15-1",
+        "word": "A man of letters",
+        "pos": "idiom",
+        "bangla": "পণ্ডিত ব্যক্তি / বিদ্বান সাহিত্যিক",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Primary"
+        ],
+        "primaryNote": "A learned scholar or accomplished literary person",
+        "secondaryNote": "ডাকপিয়ন নয়, বরং 'বিদ্বান ব্যক্তি' অর্থে বসে",
+        "example": "Dr. Muhammad Shahidullah was a great man of letters.",
+        "exampleBn": "ড. মুহম্মদ শহীদুল্লাহ ছিলেন একজন মহান পণ্ডিত ব্যক্তি।",
+        "mcqQuestion": "'A man of letters' means ___.",
+        "mcqAnswer": "a scholar",
+        "mcqDistractors": [
+          "a postman",
+          "a typist",
+          "a businessman"
+        ]
+      },
+      {
+        "id": "idioms-15-2",
+        "word": "A man of straw",
+        "pos": "idiom",
+        "bangla": "অপদার্থ বা মেরুদণ্ডহীন ব্যক্তি",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "A weak, spineless person of no substance or character",
+        "secondaryNote": "A man of letters-এর সাথে গুলিয়ে ফেলবেন না",
+        "example": "Do not rely on him in a crisis; he is a man of straw.",
+        "exampleBn": "সংকটে তার ওপর ভরসা কোরো না; সে একজন মেরুদণ্ডহীন ব্যক্তি।",
+        "mcqQuestion": "'A man of straw' means ___.",
+        "mcqAnswer": "a person of no substance or weak character",
+        "mcqDistractors": [
+          "a wealthy farmer",
+          "a thin athlete",
+          "a brave leader"
+        ]
+      },
+      {
+        "id": "idioms-15-3",
+        "word": "Above board",
+        "pos": "idiom",
+        "bangla": "সন্দেহাতীতভাবে সৎ ও স্বচ্ছ",
+        "examTags": [
+          "BCS",
+          "Bank",
+          "IBA"
+        ],
+        "primaryNote": "Completely honest, open, and legitimate",
+        "secondaryNote": "কোনো গোপনীয়তা বা প্রতারণা নেই এমন",
+        "example": "All financial transactions of the trust are completely above board.",
+        "exampleBn": "ট্রাস্টের সব আর্থিক লেনদেন সম্পূর্ণ স্বচ্ছ ও সৎ।",
+        "mcqQuestion": "'Above board' means ___.",
+        "mcqAnswer": "honest and open",
+        "mcqDistractors": [
+          "written on a board",
+          "secretly planned",
+          "superior in rank"
+        ]
+      },
+      {
+        "id": "idioms-15-4",
+        "word": "At a loss",
+        "pos": "idiom",
+        "bangla": "কিংকর্তব্যবিমূঢ় / দিশেহারা",
+        "examTags": [
+          "BCS",
+          "Primary",
+          "GST"
+        ],
+        "primaryNote": "Puzzled and unable to decide what to do",
+        "secondaryNote": "কী করবে বুঝতে না পারা অবস্থা",
+        "example": "I was at a loss for words when I heard the shocking news.",
+        "exampleBn": "মর্মান্তিক খবরটি শুনে আমি বাকরুদ্ধ ও দিশেহারা হয়ে পড়েছিলাম।",
+        "mcqQuestion": "To be 'at a loss' means to be ___.",
+        "mcqAnswer": "puzzled and uncertain",
+        "mcqDistractors": [
+          "in financial debt",
+          "very confident",
+          "winning easily"
+        ]
+      },
+      {
+        "id": "idioms-15-5",
+        "word": "Bring to book",
+        "pos": "idiom",
+        "bangla": "শাস্তি দেওয়া / জবাবদিহির আওতায় আনা",
+        "examTags": [
+          "BCS",
+          "Bank",
+          "DU"
+        ],
+        "primaryNote": "To punish or hold someone accountable for wrongdoing",
+        "secondaryNote": "অপরাধীকে বিচারের মুখোমুখি করা",
+        "example": "Those responsible for the scam must be brought to book.",
+        "exampleBn": "জালিয়াতির জন্য দায়ীদের অবশ্যই শাস্তির আওতায় আনতে হবে।",
+        "mcqQuestion": "To 'bring to book' means to ___.",
+        "mcqAnswer": "punish or hold accountable",
+        "mcqDistractors": [
+          "publish a novel",
+          "reward generously",
+          "write in a diary"
+        ]
+      },
+      {
+        "id": "idioms-15-6",
+        "word": "End in smoke",
+        "pos": "idiom",
+        "bangla": "ব্যর্থতায় পর্যবসিত হওয়া / পণ্ড হওয়া",
+        "examTags": [
+          "BCS",
+          "Primary",
+          "NTRCA"
+        ],
+        "primaryNote": "To come to nothing; to fail completely",
+        "secondaryNote": "কোনো পরিকল্পনা নিষ্ফল হওয়া বোঝায়",
+        "example": "All his grand schemes ended in smoke due to lack of discipline.",
+        "exampleBn": "শৃঙ্খলার অভাবে তার সব বড় পরিকল্পনা ব্যর্থতায় পর্যবসিত হলো।",
+        "mcqQuestion": "'End in smoke' means ___.",
+        "mcqAnswer": "come to nothing / fail",
+        "mcqDistractors": [
+          "catch fire",
+          "succeed brilliantly",
+          "cause air pollution"
+        ]
+      },
+      {
+        "id": "idioms-15-7",
+        "word": "Fair-weather friend",
+        "pos": "idiom",
+        "bangla": "সুসময়ের বন্ধু",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Primary"
+        ],
+        "primaryNote": "A friend who stays only during good times and deserts in trouble",
+        "secondaryNote": "দুঃসময়ে যাকে পাশে পাওয়া যায় না",
+        "example": "Hard times quickly reveal who your fair-weather friends are.",
+        "exampleBn": "দুঃসময় দ্রুতই দেখিয়ে দেয় কারা তোমার সুসময়ের বন্ধু।",
+        "mcqQuestion": "A 'fair-weather friend' is someone who ___.",
+        "mcqAnswer": "deserts you in times of trouble",
+        "mcqDistractors": [
+          "helps you in every crisis",
+          "loves sunny days",
+          "travels with you"
+        ]
+      },
+      {
+        "id": "idioms-15-8",
+        "word": "Gala day",
+        "pos": "idiom",
+        "bangla": "উৎসবের দিন / আনন্দের দিন",
+        "examTags": [
+          "BCS",
+          "Primary",
+          "GST"
+        ],
+        "primaryNote": "A day of public festivity and celebration",
+        "secondaryNote": "জাতীয় বা বড় আনন্দের দিন বোঝাতে বসে",
+        "example": "Pohela Boishakh is a gala day across Bangladesh.",
+        "exampleBn": "পহেলা বৈশাখ সারা বাংলাদেশে একটি উৎসবের দিন।",
+        "mcqQuestion": "A 'gala day' is ___.",
+        "mcqAnswer": "a day of festivity",
+        "mcqDistractors": [
+          "a rainy day",
+          "a day of mourning",
+          "an ordinary workday"
+        ]
+      },
+      {
+        "id": "idioms-15-9",
+        "word": "In cold blood",
+        "pos": "idiom",
+        "bangla": "ঠান্ডা মাথায় / নির্মমভাবে",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Deliberately and without emotion or mercy",
+        "secondaryNote": "পরিকল্পিত নৃশংসতা বোঝাতে ব্যবহৃত হয়",
+        "example": "The innocent watchman was murdered in cold blood.",
+        "exampleBn": "নিরপরাধ প্রহরীটিকে ঠান্ডা মাথায় নির্মমভাবে হত্যা করা হয়েছিল।",
+        "mcqQuestion": "'In cold blood' means ___.",
+        "mcqAnswer": "deliberately and cruelly",
+        "mcqDistractors": [
+          "in winter weather",
+          "out of sudden anger",
+          "accidentally"
+        ]
+      },
+      {
+        "id": "idioms-15-10",
+        "word": "Turn over a new leaf",
+        "pos": "idiom",
+        "bangla": "নতুন জীবন শুরু করা / নিজেকে শুধরে নেওয়া",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "To begin a new and better way of behaving",
+        "secondaryNote": "খারাপ অভ্যাস ছেড়ে ভালো পথে ফেরা",
+        "example": "After failing once, he turned over a new leaf and studied diligently.",
+        "exampleBn": "একবার ব্যর্থ হওয়ার পর সে নিজেকে শুধরে নিয়ে মন দিয়ে পড়াশোনা শুরু করল।",
+        "mcqQuestion": "To 'turn over a new leaf' means to ___.",
+        "mcqAnswer": "start a new and better life",
+        "mcqDistractors": [
+          "read the next page",
+          "plant a tree",
+          "repeat old mistakes"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "idioms",
+    "packNumber": 16,
+    "title": "Spelling Traps 1: Double Letters",
+    "banglaSubtitle": "বানান ফাঁদ ১: ডাবল লেটার",
+    "words": [
+      {
+        "id": "idioms-16-1",
+        "word": "Accommodate",
+        "pos": "spelling",
+        "bangla": "জায়গা দেওয়া / মানিয়ে নেওয়া",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Medical"
+        ],
+        "primaryNote": "Double 'c' + Double 'm': Ac-com-mo-date",
+        "secondaryNote": "ভুল বানান: Acommodate / Accomodate",
+        "example": "The new hostel can accommodate five hundred students.",
+        "exampleBn": "নতুন হোস্টেলে পাঁচশ শিক্ষার্থীর থাকার ব্যবস্থা করা যাবে।",
+        "mcqQuestion": "Choose the correctly spelled word:",
+        "mcqAnswer": "Accommodate",
+        "mcqDistractors": [
+          "Accomodate",
+          "Acommodate",
+          "Acomodate"
+        ]
+      },
+      {
+        "id": "idioms-16-2",
+        "word": "Embarrass",
+        "pos": "spelling",
+        "bangla": "বিব্রত করা",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Double 'r' + Double 's': Em-bar-rass",
+        "secondaryNote": "ভুল বানান: Embarass / Embarrasing",
+        "example": "His careless comment seemed to embarrass the speaker.",
+        "exampleBn": "তার অসতর্ক মন্তব্য বক্তাকে বিব্রত করেছিল।",
+        "mcqQuestion": "Choose the correctly spelled word:",
+        "mcqAnswer": "Embarrass",
+        "mcqDistractors": [
+          "Embarass",
+          "Embarras",
+          "Emberrass"
+        ]
+      },
+      {
+        "id": "idioms-16-3",
+        "word": "Millennium",
+        "pos": "spelling",
+        "bangla": "সহস্রাব্দ / এক হাজার বছর",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Primary"
+        ],
+        "primaryNote": "Double 'l' + Double 'n': Mil-len-ni-um",
+        "secondaryNote": "ভুল বানান: Millenium / Milennium",
+        "example": "The city celebrated the start of the new millennium.",
+        "exampleBn": "শহরটি নতুন সহস্রাব্দের সূচনা উদযাপন করেছিল।",
+        "mcqQuestion": "Choose the correctly spelled word:",
+        "mcqAnswer": "Millennium",
+        "mcqDistractors": [
+          "Millenium",
+          "Milennium",
+          "Milenium"
+        ]
+      },
+      {
+        "id": "idioms-16-4",
+        "word": "Committee",
+        "pos": "spelling",
+        "bangla": "কমিটি / সমিতি",
+        "examTags": [
+          "BCS",
+          "Primary",
+          "NTRCA"
+        ],
+        "primaryNote": "Triple doubles (mm, tt, ee): Com-mit-tee",
+        "secondaryNote": "ভুল বানান: Comittee / Commitee",
+        "example": "The inquiry committee submitted its final report today.",
+        "exampleBn": "তদন্ত কমিটি আজ তার চূড়ান্ত প্রতিবেদন জমা দিয়েছে।",
+        "mcqQuestion": "Choose the correctly spelled word:",
+        "mcqAnswer": "Committee",
+        "mcqDistractors": [
+          "Comittee",
+          "Commitee",
+          "Committe"
+        ]
+      },
+      {
+        "id": "idioms-16-5",
+        "word": "Occurrence",
+        "pos": "spelling",
+        "bangla": "ঘটনা",
+        "examTags": [
+          "BCS",
+          "Bank",
+          "DU"
+        ],
+        "primaryNote": "Double 'c' + Double 'r' + -ence: Oc-cur-rence",
+        "secondaryNote": "ভুল বানান: Occurence / Occurance",
+        "example": "Power outages are now a rare occurrence in this area.",
+        "exampleBn": "এই এলাকায় বিদ্যুৎ বিভ্রাট এখন বিরল ঘটনা।",
+        "mcqQuestion": "Choose the correctly spelled word:",
+        "mcqAnswer": "Occurrence",
+        "mcqDistractors": [
+          "Occurence",
+          "Occurance",
+          "Ocurrence"
+        ]
+      },
+      {
+        "id": "idioms-16-6",
+        "word": "Possession",
+        "pos": "spelling",
+        "bangla": "মালিকানা / দখল",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Primary"
+        ],
+        "primaryNote": "Two pairs of double 's': Pos-ses-sion",
+        "secondaryNote": "ভুল বানান: Posession / Possesion",
+        "example": "This antique watch is his most prized possession.",
+        "exampleBn": "এই প্রাচীন ঘড়িটি তার সবচেয়ে মূল্যবান সম্পদ।",
+        "mcqQuestion": "Choose the correctly spelled word:",
+        "mcqAnswer": "Possession",
+        "mcqDistractors": [
+          "Posession",
+          "Possesion",
+          "Posesion"
+        ]
+      },
+      {
+        "id": "idioms-16-7",
+        "word": "Recommend",
+        "pos": "spelling",
+        "bangla": "সুপারিশ করা",
+        "examTags": [
+          "BCS",
+          "Bank",
+          "GST"
+        ],
+        "primaryNote": "Single 'c' + Double 'm': Re-com-mend",
+        "secondaryNote": "ভুল বানান: Reccommend / Recomend",
+        "example": "I strongly recommend this book for grammar practice.",
+        "exampleBn": "ব্যাকরণ অনুশীলনের জন্য আমি এই বইটি জোরালোভাবে সুপারিশ করি।",
+        "mcqQuestion": "Choose the correctly spelled word:",
+        "mcqAnswer": "Recommend",
+        "mcqDistractors": [
+          "Reccommend",
+          "Recomend",
+          "Recommand"
+        ]
+      },
+      {
+        "id": "idioms-16-8",
+        "word": "Questionnaire",
+        "pos": "spelling",
+        "bangla": "প্রশ্নমালা",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Double 'n' + -aire: Ques-tion-naire",
+        "secondaryNote": "ভুল বানান: Questionaire / Questionnare",
+        "example": "Participants were asked to fill out a brief questionnaire.",
+        "exampleBn": "অংশগ্রহণকারীদের একটি সংক্ষিপ্ত প্রশ্নমালা পূরণ করতে বলা হয়েছিল।",
+        "mcqQuestion": "Choose the correctly spelled word:",
+        "mcqAnswer": "Questionnaire",
+        "mcqDistractors": [
+          "Questionaire",
+          "Questionnare",
+          "Questioneer"
+        ]
+      },
+      {
+        "id": "idioms-16-9",
+        "word": "Assassination",
+        "pos": "spelling",
+        "bangla": "গুপ্তহত্যা",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Primary"
+        ],
+        "primaryNote": "Trick: Ass + ass + i + nation",
+        "secondaryNote": "ভুল বানান: Asassination / Assasination",
+        "example": "The assassination of the leader shocked the entire nation.",
+        "exampleBn": "নেতার গুপ্তহত্যা পুরো জাতিকে স্তম্ভিত করেছিল।",
+        "mcqQuestion": "Choose the correctly spelled word:",
+        "mcqAnswer": "Assassination",
+        "mcqDistractors": [
+          "Asassination",
+          "Assasination",
+          "Assassinetion"
+        ]
+      },
+      {
+        "id": "idioms-16-10",
+        "word": "Exaggerate",
+        "pos": "spelling",
+        "bangla": "অতিরঞ্জিত করা",
+        "examTags": [
+          "BCS",
+          "IBA",
+          "Bank"
+        ],
+        "primaryNote": "Double 'g' + single 'r': Ex-ag-ger-ate",
+        "secondaryNote": "ভুল বানান: Exagerate / Exaggerrate",
+        "example": "Do not exaggerate the problem; state the facts clearly.",
+        "exampleBn": "সমস্যাটিকে অতিরঞ্জিত কোরো না; তথ্যগুলো স্পষ্টভাবে বলো।",
+        "mcqQuestion": "Choose the correctly spelled word:",
+        "mcqAnswer": "Exaggerate",
+        "mcqDistractors": [
+          "Exagerate",
+          "Exaggerrate",
+          "Exajerate"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "idioms",
+    "packNumber": 17,
+    "title": "Spelling Traps 2: Silent Letters",
+    "banglaSubtitle": "বানান ফাঁদ ২: সাইলেন্ট লেটার",
+    "words": [
+      {
+        "id": "idioms-17-1",
+        "word": "Lieutenant",
+        "pos": "spelling",
+        "bangla": "লেফটেন্যান্ট (সামরিক পদ)",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Primary"
+        ],
+        "primaryNote": "Trick: Lie + u + ten + ant",
+        "secondaryNote": "ভুল বানান: Leutenant / Leftenant",
+        "example": "He was promoted to the rank of lieutenant last month.",
+        "exampleBn": "গত মাসে তিনি লেফটেন্যান্ট পদে পদোন্নতি পেয়েছেন।",
+        "mcqQuestion": "Choose the correctly spelled word:",
+        "mcqAnswer": "Lieutenant",
+        "mcqDistractors": [
+          "Leutenant",
+          "Lieutanant",
+          "Leftenant"
+        ]
+      },
+      {
+        "id": "idioms-17-2",
+        "word": "Tsunami",
+        "pos": "spelling",
+        "bangla": "সুনামি / সামুদ্রিক জলোচ্ছ্বাস",
+        "examTags": [
+          "BCS",
+          "Medical",
+          "Primary"
+        ],
+        "primaryNote": "Starts with silent 'T': Tsu-na-mi",
+        "secondaryNote": "ভুল বানান: Sunami / Tsunamy",
+        "example": "Early warning systems help coastal towns prepare for a tsunami.",
+        "exampleBn": "আগাম সতর্কবার্তা উপকূলীয় শহরগুলোকে সুনামির জন্য প্রস্তুত হতে সাহায্য করে।",
+        "mcqQuestion": "Choose the correctly spelled word:",
+        "mcqAnswer": "Tsunami",
+        "mcqDistractors": [
+          "Sunami",
+          "Tsunamy",
+          "Tshunami"
+        ]
+      },
+      {
+        "id": "idioms-17-3",
+        "word": "Pneumonia",
+        "pos": "spelling",
+        "bangla": "নিউমোনিয়া (ফুসফুসের প্রদাহ)",
+        "examTags": [
+          "Medical",
+          "BCS",
+          "DU"
+        ],
+        "primaryNote": "Silent 'P' + eu: Pneu-mo-nia",
+        "secondaryNote": "ভুল বানান: Neumonia / Pnumonia",
+        "example": "Children must be protected from cold to prevent pneumonia.",
+        "exampleBn": "নিউমোনিয়া প্রতিরোধে শিশুদের ঠান্ডা থেকে সুরক্ষিত রাখতে হবে।",
+        "mcqQuestion": "Choose the correctly spelled word:",
+        "mcqAnswer": "Pneumonia",
+        "mcqDistractors": [
+          "Neumonia",
+          "Pnumonia",
+          "Pneumonea"
+        ]
+      },
+      {
+        "id": "idioms-17-4",
+        "word": "Psychology",
+        "pos": "spelling",
+        "bangla": "মনোবিজ্ঞান",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Medical"
+        ],
+        "primaryNote": "Silent 'P' + sych + ology: Psy-chol-o-gy",
+        "secondaryNote": "ভুল বানান: Sychology / Psycology",
+        "example": "She is pursuing a master's degree in clinical psychology.",
+        "exampleBn": "সে ক্লিনিক্যাল সাইকোলজিতে স্নাতকোত্তর ডিগ্রি অর্জন করছে।",
+        "mcqQuestion": "Choose the correctly spelled word:",
+        "mcqAnswer": "Psychology",
+        "mcqDistractors": [
+          "Sychology",
+          "Psycology",
+          "Pshychology"
+        ]
+      },
+      {
+        "id": "idioms-17-5",
+        "word": "Receipt",
+        "pos": "spelling",
+        "bangla": "রসিদ",
+        "examTags": [
+          "BCS",
+          "Bank",
+          "Primary"
+        ],
+        "primaryNote": "Silent 'p' + ei after c: Re-ceipt",
+        "secondaryNote": "ভুল বানান: Reciept / Receit",
+        "example": "Always keep the payment receipt for future reference.",
+        "exampleBn": "ভবিষ্যতের প্রয়োজনে সর্বদা অর্থ পরিশোধের রসিদ সংরক্ষণ করুন।",
+        "mcqQuestion": "Choose the correctly spelled word:",
+        "mcqAnswer": "Receipt",
+        "mcqDistractors": [
+          "Reciept",
+          "Receit",
+          "Recipt"
+        ]
+      },
+      {
+        "id": "idioms-17-6",
+        "word": "Subtle",
+        "pos": "spelling",
+        "bangla": "সূক্ষ্ম / অস্পষ্ট",
+        "examTags": [
+          "IBA",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Silent 'b' before 't': Sub-tle",
+        "secondaryNote": "ভুল বানান: Suttle / Subtel",
+        "example": "There is a subtle difference between the two synonyms.",
+        "exampleBn": "সমার্থক শব্দ দুটির মধ্যে একটি সূক্ষ্ম পার্থক্য রয়েছে।",
+        "mcqQuestion": "Choose the correctly spelled word:",
+        "mcqAnswer": "Subtle",
+        "mcqDistractors": [
+          "Suttle",
+          "Subtel",
+          "Subttle"
+        ]
+      },
+      {
+        "id": "idioms-17-7",
+        "word": "Mortgage",
+        "pos": "spelling",
+        "bangla": "বন্ধক",
+        "examTags": [
+          "Bank",
+          "IBA",
+          "BCS"
+        ],
+        "primaryNote": "Silent 't' in the middle: Mort-gage",
+        "secondaryNote": "ভুল বানান: Morgage / Mortguage",
+        "example": "They took a twenty-year bank mortgage to buy the house.",
+        "exampleBn": "বাড়িটি কেনার জন্য তারা বিশ বছরের ব্যাংক মর্টগেজ নিয়েছে।",
+        "mcqQuestion": "Choose the correctly spelled word:",
+        "mcqAnswer": "Mortgage",
+        "mcqDistractors": [
+          "Morgage",
+          "Mortguage",
+          "Mortgege"
+        ]
+      },
+      {
+        "id": "idioms-17-8",
+        "word": "Rendezvous",
+        "pos": "spelling",
+        "bangla": "পূর্বনির্ধারিত মিলনস্থল",
+        "examTags": [
+          "DU",
+          "IBA",
+          "BCS"
+        ],
+        "primaryNote": "French origin with silent 'z' and 's': Ren-dez-vous",
+        "secondaryNote": "ভুল বানান: Rendevous / Randezvous",
+        "example": "The café near the library was their favorite rendezvous.",
+        "exampleBn": "লাইব্রেরির কাছের ক্যাফেটি ছিল তাদের প্রিয় মিলনস্থল।",
+        "mcqQuestion": "Choose the correctly spelled word:",
+        "mcqAnswer": "Rendezvous",
+        "mcqDistractors": [
+          "Rendevous",
+          "Randezvous",
+          "Rendezvou"
+        ]
+      },
+      {
+        "id": "idioms-17-9",
+        "word": "Colonel",
+        "pos": "spelling",
+        "bangla": "কর্নেল (উচ্চারণ: কার্নেল)",
+        "examTags": [
+          "BCS",
+          "Primary",
+          "DU"
+        ],
+        "primaryNote": "Spelled Col-o-nel, pronounced 'kernel'",
+        "secondaryNote": "ভুল বানান: Kernal / Cornel",
+        "example": "The retired colonel delivered a motivational speech.",
+        "exampleBn": "অবসরপ্রাপ্ত কর্নেল একটি অনুপ্রেরণামূলক ভাষণ দিলেন।",
+        "mcqQuestion": "Choose the correctly spelled word:",
+        "mcqAnswer": "Colonel",
+        "mcqDistractors": [
+          "Cornel",
+          "Colonal",
+          "Kernal"
+        ]
+      },
+      {
+        "id": "idioms-17-10",
+        "word": "Silhouette",
+        "pos": "spelling",
+        "bangla": "ছায়ামূর্তি / কালো অবয়ব",
+        "examTags": [
+          "IBA",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Silent 'h' + ou + double 't': Sil-hou-ette",
+        "secondaryNote": "ভুল বানান: Silhoutte / Silouette",
+        "example": "We saw the dark silhouette of the mosque against the sunset.",
+        "exampleBn": "সূর্যাস্তের বিপরীতে আমরা মসজিদের কালো অবয়ব দেখতে পেলাম।",
+        "mcqQuestion": "Choose the correctly spelled word:",
+        "mcqAnswer": "Silhouette",
+        "mcqDistractors": [
+          "Silhoutte",
+          "Silouette",
+          "Silhouete"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "idioms",
+    "packNumber": 18,
+    "title": "Spelling Traps 3: -able / -ible",
+    "banglaSubtitle": "বানান ফাঁদ ৩: -able / -ible",
+    "words": [
+      {
+        "id": "idioms-18-1",
+        "word": "Indispensable",
+        "pos": "spelling",
+        "bangla": "অপরিহার্য",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Ends in -able (NOT -ible): In-dis-pen-sable",
+        "secondaryNote": "ভুল বানান: Indispensible / Indespensable",
+        "example": "A good dictionary is indispensable for language learners.",
+        "exampleBn": "ভাষা শিক্ষার্থীদের জন্য একটি ভালো ডিকশনারি অপরিহার্য।",
+        "mcqQuestion": "Choose the correctly spelled word:",
+        "mcqAnswer": "Indispensable",
+        "mcqDistractors": [
+          "Indispensible",
+          "Indespensable",
+          "Indispansable"
+        ]
+      },
+      {
+        "id": "idioms-18-2",
+        "word": "Irresistible",
+        "pos": "spelling",
+        "bangla": "অপ্রতিরোধ্য / লোভনীয়",
+        "examTags": [
+          "BCS",
+          "IBA",
+          "Bank"
+        ],
+        "primaryNote": "Double 'r' + -ible: Ir-re-sist-ible",
+        "secondaryNote": "ভুল বানান: Irresistable / Iresistible",
+        "example": "The aroma of fresh biryani was irresistible.",
+        "exampleBn": "তাজা বিরিয়ানির ঘ্রাণ ছিল অপ্রতিরোধ্য।",
+        "mcqQuestion": "Choose the correctly spelled word:",
+        "mcqAnswer": "Irresistible",
+        "mcqDistractors": [
+          "Irresistable",
+          "Iresistible",
+          "Irresisteble"
+        ]
+      },
+      {
+        "id": "idioms-18-3",
+        "word": "Permissible",
+        "pos": "spelling",
+        "bangla": "অনুমোদনযোগ্য",
+        "examTags": [
+          "BCS",
+          "Bank",
+          "DU"
+        ],
+        "primaryNote": "Double 's' + -ible: Per-mis-sible",
+        "secondaryNote": "ভুল বানান: Permissable / Permisible",
+        "example": "Calculators are not permissible inside the exam hall.",
+        "exampleBn": "পরীক্ষার হলে ক্যালকুলেটর ব্যবহার অনুমোদনযোগ্য নয়।",
+        "mcqQuestion": "Choose the correctly spelled word:",
+        "mcqAnswer": "Permissible",
+        "mcqDistractors": [
+          "Permissable",
+          "Permisible",
+          "Permisseble"
+        ]
+      },
+      {
+        "id": "idioms-18-4",
+        "word": "Accessible",
+        "pos": "spelling",
+        "bangla": "সহজগম্য / নাগালের মধ্যে",
+        "examTags": [
+          "BCS",
+          "DU",
+          "GST"
+        ],
+        "primaryNote": "Double 'c' + Double 's' + -ible: Ac-ces-sible",
+        "secondaryNote": "ভুল বানান: Accessable / Accesible",
+        "example": "Public libraries should be accessible to every citizen.",
+        "exampleBn": "গণগ্রন্থাগারগুলো প্রতিটি নাগরিকের নাগালের মধ্যে থাকা উচিত।",
+        "mcqQuestion": "Choose the correctly spelled word:",
+        "mcqAnswer": "Accessible",
+        "mcqDistractors": [
+          "Accessable",
+          "Accesible",
+          "Acessible"
+        ]
+      },
+      {
+        "id": "idioms-18-5",
+        "word": "Desirable",
+        "pos": "spelling",
+        "bangla": "কাম্য / বাঞ্ছনীয়",
+        "examTags": [
+          "BCS",
+          "Primary",
+          "NTRCA"
+        ],
+        "primaryNote": "Drop silent 'e' from desire + -able: De-sir-able",
+        "secondaryNote": "ভুল বানান: Desireable / Desirible",
+        "example": "Prior teaching experience is desirable for this position.",
+        "exampleBn": "এই পদের জন্য পূর্ববর্তী শিক্ষকতার অভিজ্ঞতা বাঞ্ছনীয়।",
+        "mcqQuestion": "Choose the correctly spelled word:",
+        "mcqAnswer": "Desirable",
+        "mcqDistractors": [
+          "Desireable",
+          "Desirible",
+          "Desireble"
+        ]
+      },
+      {
+        "id": "idioms-18-6",
+        "word": "Intelligible",
+        "pos": "spelling",
+        "bangla": "বোধগম্য",
+        "examTags": [
+          "IBA",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Double 'l' + i + -gible: In-tel-li-gible",
+        "secondaryNote": "ভুল বানান: Intelligable / Inteligible",
+        "example": "Her handwriting was neat and easily intelligible.",
+        "exampleBn": "তার হাতের লেখা ছিল পরিচ্ছন্ন এবং সহজেই বোধগম্য।",
+        "mcqQuestion": "Choose the correctly spelled word:",
+        "mcqAnswer": "Intelligible",
+        "mcqDistractors": [
+          "Intelligable",
+          "Inteligible",
+          "Intellegible"
+        ]
+      },
+      {
+        "id": "idioms-18-7",
+        "word": "Noticeable",
+        "pos": "spelling",
+        "bangla": "লক্ষণীয়",
+        "examTags": [
+          "BCS",
+          "Bank",
+          "DU"
+        ],
+        "primaryNote": "Keep the 'e' after 'c' to stay soft: No-tice-able",
+        "secondaryNote": "ভুল বানান: Noticable / Noticeible",
+        "example": "There has been a noticeable improvement in his English.",
+        "exampleBn": "তার ইংরেজিতে লক্ষণীয় উন্নতি হয়েছে।",
+        "mcqQuestion": "Choose the correctly spelled word:",
+        "mcqAnswer": "Noticeable",
+        "mcqDistractors": [
+          "Noticable",
+          "Noticeible",
+          "Notiseable"
+        ]
+      },
+      {
+        "id": "idioms-18-8",
+        "word": "Knowledgeable",
+        "pos": "spelling",
+        "bangla": "জ্ঞানী / অভিজ্ঞ",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Keep the 'e' after 'g': Knowl-edge-able",
+        "secondaryNote": "ভুল বানান: Knowledgable / Knowlegeable",
+        "example": "Our tour guide was remarkably knowledgeable about history.",
+        "exampleBn": "আমাদের ট্যুর গাইড ইতিহাস সম্পর্কে অসাধারণ জ্ঞানী ছিলেন।",
+        "mcqQuestion": "Choose the correctly spelled word:",
+        "mcqAnswer": "Knowledgeable",
+        "mcqDistractors": [
+          "Knowledgable",
+          "Knowlegeable",
+          "Knowledgeible"
+        ]
+      },
+      {
+        "id": "idioms-18-9",
+        "word": "Plausible",
+        "pos": "spelling",
+        "bangla": "বিশ্বাসযোগ্য / যুক্তিযুক্ত",
+        "examTags": [
+          "IBA",
+          "Bank",
+          "DU"
+        ],
+        "primaryNote": "au + s + -ible: Plau-sible",
+        "secondaryNote": "ভুল বানান: Plausable / Plosible",
+        "example": "He offered a plausible explanation for the delay.",
+        "exampleBn": "বিলম্বের জন্য সে একটি বিশ্বাসযোগ্য ব্যাখ্যা দিল।",
+        "mcqQuestion": "Choose the correctly spelled word:",
+        "mcqAnswer": "Plausible",
+        "mcqDistractors": [
+          "Plausable",
+          "Plosible",
+          "Plauseble"
+        ]
+      },
+      {
+        "id": "idioms-18-10",
+        "word": "Incorrigible",
+        "pos": "spelling",
+        "bangla": "অসংশোধনীয়",
+        "examTags": [
+          "BCS",
+          "IBA",
+          "DU"
+        ],
+        "primaryNote": "Double 'r' + -igible: In-cor-ri-gible",
+        "secondaryNote": "ভুল বানান: Incorigible / Incorrigable",
+        "example": "He is an incorrigible optimist who never loses hope.",
+        "exampleBn": "সে একজন অসংশোধনীয় আশাবাদী যে কখনোই আশা হারায় না।",
+        "mcqQuestion": "Choose the correctly spelled word:",
+        "mcqAnswer": "Incorrigible",
+        "mcqDistractors": [
+          "Incorigible",
+          "Incorrigable",
+          "Incorregible"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "idioms",
+    "packNumber": 19,
+    "title": "Spelling Traps 4: -ence / -ance",
+    "banglaSubtitle": "বানান ফাঁদ ৪: -ence / -ance",
+    "words": [
+      {
+        "id": "idioms-19-1",
+        "word": "Maintenance",
+        "pos": "spelling",
+        "bangla": "রক্ষণাবেক্ষণ",
+        "examTags": [
+          "BCS",
+          "Bank",
+          "Primary"
+        ],
+        "primaryNote": "Main + ten + ance (NOT maintainance)",
+        "secondaryNote": "ভুল বানান: Maintainance / Maintenence",
+        "example": "Regular maintenance extends the life of any machine.",
+        "exampleBn": "নিয়মিত রক্ষণাবেক্ষণ যেকোনো যন্ত্রের আয়ু বাড়ায়।",
+        "mcqQuestion": "Choose the correctly spelled word:",
+        "mcqAnswer": "Maintenance",
+        "mcqDistractors": [
+          "Maintainance",
+          "Maintenence",
+          "Maintanance"
+        ]
+      },
+      {
+        "id": "idioms-19-2",
+        "word": "Perseverance",
+        "pos": "spelling",
+        "bangla": "অধ্যবসায়",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Primary"
+        ],
+        "primaryNote": "Per-se-ver-ance (ends in -ance)",
+        "secondaryNote": "ভুল বানান: Perseverence / Persiverance",
+        "example": "Success in competitive exams requires patience and perseverance.",
+        "exampleBn": "প্রতিযোগিতামূলক পরীক্ষায় সাফল্যের জন্য ধৈর্য ও অধ্যবসায় প্রয়োজন।",
+        "mcqQuestion": "Choose the correctly spelled word:",
+        "mcqAnswer": "Perseverance",
+        "mcqDistractors": [
+          "Perseverence",
+          "Persiverance",
+          "Persevarence"
+        ]
+      },
+      {
+        "id": "idioms-19-3",
+        "word": "Independent",
+        "pos": "spelling",
+        "bangla": "স্বাধীন / স্বনির্ভর",
+        "examTags": [
+          "BCS",
+          "Primary",
+          "GST"
+        ],
+        "primaryNote": "All 'e's after In-: In-de-pen-dent (NO 'a')",
+        "secondaryNote": "ভুল বানান: Independant / Indipendent",
+        "example": "Bangladesh became an independent nation in 1971.",
+        "exampleBn": "বাংলাদেশ ১৯৭১ সালে একটি স্বাধীন রাষ্ট্র হিসেবে আত্মপ্রকাশ করে।",
+        "mcqQuestion": "Choose the correctly spelled word:",
+        "mcqAnswer": "Independent",
+        "mcqDistractors": [
+          "Independant",
+          "Indipendent",
+          "Indepandent"
+        ]
+      },
+      {
+        "id": "idioms-19-4",
+        "word": "Existence",
+        "pos": "spelling",
+        "bangla": "অস্তিত্ব",
+        "examTags": [
+          "BCS",
+          "DU",
+          "NTRCA"
+        ],
+        "primaryNote": "Ends in -ence (NOT -ance): Ex-is-tence",
+        "secondaryNote": "ভুল বানান: Existance / Existense",
+        "example": "Scientists debated the existence of water on Mars.",
+        "exampleBn": "বিজ্ঞানীরা মঙ্গল গ্রহে পানির অস্তিত্ব নিয়ে বিতর্ক করেছেন।",
+        "mcqQuestion": "Choose the correctly spelled word:",
+        "mcqAnswer": "Existence",
+        "mcqDistractors": [
+          "Existance",
+          "Existense",
+          "Exsistense"
+        ]
+      },
+      {
+        "id": "idioms-19-5",
+        "word": "Appearance",
+        "pos": "spelling",
+        "bangla": "চেহারা / উপস্থিতি",
+        "examTags": [
+          "BCS",
+          "Primary",
+          "Bank"
+        ],
+        "primaryNote": "Double 'p' + ear + -ance: Ap-pear-ance",
+        "secondaryNote": "ভুল বানান: Appearence / Apearance",
+        "example": "Never judge a person solely by their outward appearance.",
+        "exampleBn": "কখনোই কাউকে কেবল তার বাহ্যিক চেহারা দেখে বিচার কোরো না।",
+        "mcqQuestion": "Choose the correctly spelled word:",
+        "mcqAnswer": "Appearance",
+        "mcqDistractors": [
+          "Appearence",
+          "Apearance",
+          "Apperance"
+        ]
+      },
+      {
+        "id": "idioms-19-6",
+        "word": "Correspondence",
+        "pos": "spelling",
+        "bangla": "চিঠিপত্র আদান-প্রদান / মিল",
+        "examTags": [
+          "Bank",
+          "BCS",
+          "DU"
+        ],
+        "primaryNote": "Double 'r' + -ence: Cor-re-spon-dence",
+        "secondaryNote": "ভুল বানান: Correspondance / Corespondence",
+        "example": "All official correspondence must be signed by the director.",
+        "exampleBn": "সব দাপ্তরিক চিঠিপত্রে পরিচালকের স্বাক্ষর থাকতে হবে।",
+        "mcqQuestion": "Choose the correctly spelled word:",
+        "mcqAnswer": "Correspondence",
+        "mcqDistractors": [
+          "Correspondance",
+          "Corespondence",
+          "Correspondonce"
+        ]
+      },
+      {
+        "id": "idioms-19-7",
+        "word": "Grievance",
+        "pos": "spelling",
+        "bangla": "অভিযোগ / ক্ষোভ",
+        "examTags": [
+          "BCS",
+          "Bank",
+          "IBA"
+        ],
+        "primaryNote": "ie + v + -ance: Griev-ance",
+        "secondaryNote": "ভুল বানান: Greivance / Grievence",
+        "example": "The workers presented their grievances to the management.",
+        "exampleBn": "শ্রমিকেরা কর্তৃপক্ষের কাছে তাদের অভিযোগগুলো তুলে ধরেছে।",
+        "mcqQuestion": "Choose the correctly spelled word:",
+        "mcqAnswer": "Grievance",
+        "mcqDistractors": [
+          "Greivance",
+          "Grievence",
+          "Grivance"
+        ]
+      },
+      {
+        "id": "idioms-19-8",
+        "word": "Nuisance",
+        "pos": "spelling",
+        "bangla": "উপদ্রব / বিরক্তিকর বস্তু",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Primary"
+        ],
+        "primaryNote": "ui + s + -ance: Nui-sance",
+        "secondaryNote": "ভুল বানান: Nuisence / Nusance",
+        "example": "Loudspeakers late at night are a public nuisance.",
+        "exampleBn": "গভীর রাতে মাইক বাজানো একটি জন-উপদ্রব।",
+        "mcqQuestion": "Choose the correctly spelled word:",
+        "mcqAnswer": "Nuisance",
+        "mcqDistractors": [
+          "Nuisence",
+          "Nusance",
+          "Nuesance"
+        ]
+      },
+      {
+        "id": "idioms-19-9",
+        "word": "Reconnaissance",
+        "pos": "spelling",
+        "bangla": "সামরিক পর্যবেক্ষণ / অনুসন্ধান",
+        "examTags": [
+          "IBA",
+          "BCS",
+          "Bank"
+        ],
+        "primaryNote": "Single 'c', double 'n', double 's', -ance: Re-con-nais-sance",
+        "secondaryNote": "ভুল বানান: Reconnaisance / Reconaissance",
+        "example": "The patrol carried out aerial reconnaissance over the border.",
+        "exampleBn": "টহল দলটি সীমান্ত এলাকায় আকাশপথে পর্যবেক্ষণ চালিয়েছে।",
+        "mcqQuestion": "Choose the correctly spelled word:",
+        "mcqAnswer": "Reconnaissance",
+        "mcqDistractors": [
+          "Reconnaisance",
+          "Reconaissance",
+          "Reconnaissence"
+        ]
+      },
+      {
+        "id": "idioms-19-10",
+        "word": "Renaissance",
+        "pos": "spelling",
+        "bangla": "নবজাগরণ / রেনেসাঁ",
+        "examTags": [
+          "BCS",
+          "DU",
+          "JU"
+        ],
+        "primaryNote": "Re + nais + sance (double 's', -ance)",
+        "secondaryNote": "ভুল বানান: Renaisance / Renaissence",
+        "example": "The European Renaissance sparked a revival of art and science.",
+        "exampleBn": "ইউরোপীয় রেনেসাঁ শিল্প ও বিজ্ঞানের নবজাগরণ ঘটিয়েছিল।",
+        "mcqQuestion": "Choose the correctly spelled word:",
+        "mcqAnswer": "Renaissance",
+        "mcqDistractors": [
+          "Renaisance",
+          "Renaissence",
+          "Reneissance"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "idioms",
+    "packNumber": 20,
+    "title": "Spelling Traps 5: ie vs ei Rules",
+    "banglaSubtitle": "বানান ফাঁদ ৫: ie বনাম ei",
+    "words": [
+      {
+        "id": "idioms-20-1",
+        "word": "Receive",
+        "pos": "spelling",
+        "bangla": "গ্রহণ করা",
+        "examTags": [
+          "BCS",
+          "Primary",
+          "GST"
+        ],
+        "primaryNote": "'i' before 'e' EXCEPT after 'c': Re-ceive",
+        "secondaryNote": "ভুল বানান: Recieve / Receve",
+        "example": "Did you receive the admit card by email?",
+        "exampleBn": "তুমি কি ইমেইলে প্রবেশপত্রটি পেয়েছ?",
+        "mcqQuestion": "Choose the correctly spelled word:",
+        "mcqAnswer": "Receive",
+        "mcqDistractors": [
+          "Recieve",
+          "Receve",
+          "Reseive"
+        ]
+      },
+      {
+        "id": "idioms-20-2",
+        "word": "Deceive",
+        "pos": "spelling",
+        "bangla": "প্রতারণা করা",
+        "examTags": [
+          "BCS",
+          "Primary",
+          "NTRCA"
+        ],
+        "primaryNote": "'ei' after 'c': De-ceive",
+        "secondaryNote": "ভুল বানান: Decieve / Deceve",
+        "example": "Appearances can often deceive careless observers.",
+        "exampleBn": "বাহ্যিক রূপ প্রায়ই অসতর্ক পর্যবেক্ষকদের ধোঁকা দিতে পারে।",
+        "mcqQuestion": "Choose the correctly spelled word:",
+        "mcqAnswer": "Deceive",
+        "mcqDistractors": [
+          "Decieve",
+          "Deceve",
+          "Deseive"
+        ]
+      },
+      {
+        "id": "idioms-20-3",
+        "word": "Achieve",
+        "pos": "spelling",
+        "bangla": "অর্জন করা",
+        "examTags": [
+          "BCS",
+          "Primary",
+          "DU"
+        ],
+        "primaryNote": "'i' before 'e' (not after soft 'c'): A-chieve",
+        "secondaryNote": "ভুল বানান: Acheive / Achive",
+        "example": "Hard work helped her achieve top honors.",
+        "exampleBn": "কঠোর পরিশ্রম তাকে শীর্ষ সম্মান অর্জনে সাহায্য করেছে।",
+        "mcqQuestion": "Choose the correctly spelled word:",
+        "mcqAnswer": "Achieve",
+        "mcqDistractors": [
+          "Acheive",
+          "Achive",
+          "Acheve"
+        ]
+      },
+      {
+        "id": "idioms-20-4",
+        "word": "Believe",
+        "pos": "spelling",
+        "bangla": "বিশ্বাস করা",
+        "examTags": [
+          "Primary",
+          "GST",
+          "NTRCA"
+        ],
+        "primaryNote": "Trick: Never 'lie' in Be-lie-ve",
+        "secondaryNote": "ভুল বানান: Beleive / Belive",
+        "example": "Believe in your preparation and stay calm.",
+        "exampleBn": "নিজের প্রস্তুতিতে বিশ্বাস রাখো এবং শান্ত থাকো।",
+        "mcqQuestion": "Choose the correctly spelled word:",
+        "mcqAnswer": "Believe",
+        "mcqDistractors": [
+          "Beleive",
+          "Belive",
+          "Beleve"
+        ]
+      },
+      {
+        "id": "idioms-20-5",
+        "word": "Perceive",
+        "pos": "spelling",
+        "bangla": "উপলব্ধি করা / অনুধাবন করা",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "'ei' after 'c': Per-ceive",
+        "secondaryNote": "ভুল বানান: Percieve / Perceve",
+        "example": "How we perceive failure shapes our future growth.",
+        "exampleBn": "আমরা ব্যর্থতাকে কীভাবে উপলব্ধি করি, তা আমাদের ভবিষ্যৎ উন্নতি নির্ধারণ করে।",
+        "mcqQuestion": "Choose the correctly spelled word:",
+        "mcqAnswer": "Perceive",
+        "mcqDistractors": [
+          "Percieve",
+          "Perceve",
+          "Perseive"
+        ]
+      },
+      {
+        "id": "idioms-20-6",
+        "word": "Leisure",
+        "pos": "spelling",
+        "bangla": "অবসর সময়",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Primary"
+        ],
+        "primaryNote": "Exception to 'i before e': Lei-sure",
+        "secondaryNote": "ভুল বানান: Liesure / Leasure",
+        "example": "He enjoys reading biographies in his leisure time.",
+        "exampleBn": "সে অবসর সময়ে জীবনী পড়তে ভালোবাসে।",
+        "mcqQuestion": "Choose the correctly spelled word:",
+        "mcqAnswer": "Leisure",
+        "mcqDistractors": [
+          "Liesure",
+          "Leasure",
+          "Lesure"
+        ]
+      },
+      {
+        "id": "idioms-20-7",
+        "word": "Foreign",
+        "pos": "spelling",
+        "bangla": "বিদেশি",
+        "examTags": [
+          "BCS",
+          "Bank",
+          "Primary"
+        ],
+        "primaryNote": "Exception: For-eign (ei + silent g)",
+        "secondaryNote": "ভুল বানান: Foriegn / Forign",
+        "example": "Foreign exchange reserves play a vital role in the economy.",
+        "exampleBn": "বৈদেশিক মুদ্রার রিজার্ভ অর্থনীতিতে গুরুত্বপূর্ণ ভূমিকা রাখে।",
+        "mcqQuestion": "Choose the correctly spelled word:",
+        "mcqAnswer": "Foreign",
+        "mcqDistractors": [
+          "Foriegn",
+          "Forign",
+          "Forein"
+        ]
+      },
+      {
+        "id": "idioms-20-8",
+        "word": "Sovereign",
+        "pos": "spelling",
+        "bangla": "সার্বভৌম / শাসক",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "So + ver + eign (like reign): Sov-er-eign",
+        "secondaryNote": "ভুল বানান: Soveriegn / Soverign",
+        "example": "Every sovereign state has the right to set its own laws.",
+        "exampleBn": "প্রতিটি সার্বভৌম রাষ্ট্রের নিজস্ব আইন প্রণয়নের অধিকার রয়েছে।",
+        "mcqQuestion": "Choose the correctly spelled word:",
+        "mcqAnswer": "Sovereign",
+        "mcqDistractors": [
+          "Soveriegn",
+          "Soverign",
+          "Sovreign"
+        ]
+      },
+      {
+        "id": "idioms-20-9",
+        "word": "Counterfeit",
+        "pos": "spelling",
+        "bangla": "জাল / নকল",
+        "examTags": [
+          "Bank",
+          "BCS",
+          "IBA"
+        ],
+        "primaryNote": "Counter + feit (ei exception): Coun-ter-feit",
+        "secondaryNote": "ভুল বানান: Counterfiet / Counterfit",
+        "example": "Bank tellers are trained to detect counterfeit currency.",
+        "exampleBn": "ব্যাংক কর্মকর্তাদের জাল টাকা শনাক্ত করার প্রশিক্ষণ দেওয়া হয়।",
+        "mcqQuestion": "Choose the correctly spelled word:",
+        "mcqAnswer": "Counterfeit",
+        "mcqDistractors": [
+          "Counterfiet",
+          "Counterfit",
+          "Countrefeit"
+        ]
+      },
+      {
+        "id": "idioms-20-10",
+        "word": "Conscience",
+        "pos": "spelling",
+        "bangla": "বিবেক",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Primary"
+        ],
+        "primaryNote": "Con + science: Con-science",
+        "secondaryNote": "ভুল বানান: Consience / Conscence",
+        "example": "A clear conscience is the softest pillow.",
+        "exampleBn": "পরিচ্ছন্ন বিবেকই সবচেয়ে আরামের বালিশ।",
+        "mcqQuestion": "Choose the correctly spelled word:",
+        "mcqAnswer": "Conscience",
+        "mcqDistractors": [
+          "Consience",
+          "Conscence",
+          "Consceince"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "idioms",
+    "packNumber": 21,
+    "title": "Spelling Traps 6: Medical & Science",
+    "banglaSubtitle": "বানান ফাঁদ ৬: মেডিক্যাল ও বিজ্ঞান",
+    "words": [
+      {
+        "id": "idioms-21-1",
+        "word": "Diarrhoea",
+        "pos": "spelling",
+        "bangla": "ডায়রিয়া / উদরাময়",
+        "examTags": [
+          "Medical",
+          "BCS",
+          "DU"
+        ],
+        "primaryNote": "British standard (BD exams): Di-ar-rhoea (double r + hoea)",
+        "secondaryNote": "ভুল বানান: Diarhoea / Diarrhia",
+        "example": "Oral saline is essential for treating acute diarrhoea.",
+        "exampleBn": "তীব্র ডায়রিয়ার চিকিৎসায় খাবার স্যালাইন অপরিহার্য।",
+        "mcqQuestion": "Choose the correctly spelled word:",
+        "mcqAnswer": "Diarrhoea",
+        "mcqDistractors": [
+          "Diarhoea",
+          "Diarrhia",
+          "Diarhea"
+        ]
+      },
+      {
+        "id": "idioms-21-2",
+        "word": "Haemorrhage",
+        "pos": "spelling",
+        "bangla": "অতিরিক্ত রক্তক্ষরণ",
+        "examTags": [
+          "Medical",
+          "BCS",
+          "DU"
+        ],
+        "primaryNote": "British standard: Hae-mor-rhage (ae + double r + hage)",
+        "secondaryNote": "ভুল বানান: Hemorhage / Haemorhage",
+        "example": "Doctors worked quickly to stop the internal haemorrhage.",
+        "exampleBn": "অভ্যন্তরীণ রক্তক্ষরণ বন্ধ করতে চিকিৎসকেরা দ্রুত কাজ করেছেন।",
+        "mcqQuestion": "Choose the correctly spelled word:",
+        "mcqAnswer": "Haemorrhage",
+        "mcqDistractors": [
+          "Haemorhage",
+          "Hemorhage",
+          "Haemorrhagee"
+        ]
+      },
+      {
+        "id": "idioms-21-3",
+        "word": "Anaesthesia",
+        "pos": "spelling",
+        "bangla": "অচেতন করা / অ্যানাস্থেশিয়া",
+        "examTags": [
+          "Medical",
+          "BCS",
+          "GST"
+        ],
+        "primaryNote": "British standard: An-aes-the-sia (ae + s)",
+        "secondaryNote": "ভুল বানান: Anasthesia / Anaestesia",
+        "example": "The operation was performed under local anaesthesia.",
+        "exampleBn": "অস্ত্রোপচারটি লোকাল অ্যানাস্থেশিয়ার অধীনে সম্পন্ন হয়েছে।",
+        "mcqQuestion": "Choose the correctly spelled word:",
+        "mcqAnswer": "Anaesthesia",
+        "mcqDistractors": [
+          "Anasthesia",
+          "Anaestesia",
+          "Anesthecia"
+        ]
+      },
+      {
+        "id": "idioms-21-4",
+        "word": "Stethoscope",
+        "pos": "spelling",
+        "bangla": "হৃৎস্পন্দন শোনার যন্ত্র (স্টেথোস্কোপ)",
+        "examTags": [
+          "Medical",
+          "Primary",
+          "BCS"
+        ],
+        "primaryNote": "Steth-o-scope (th + o + scope)",
+        "secondaryNote": "ভুল বানান: Stethescope / Stathoscope",
+        "example": "The physician listened to the patient's heartbeat with a stethoscope.",
+        "exampleBn": "চিকিৎসক স্টেথোস্কোপ দিয়ে রোগীর হৃৎস্পন্দন শুনলেন।",
+        "mcqQuestion": "Choose the correctly spelled word:",
+        "mcqAnswer": "Stethoscope",
+        "mcqDistractors": [
+          "Stethescope",
+          "Stathoscope",
+          "Stethoscop"
+        ]
+      },
+      {
+        "id": "idioms-21-5",
+        "word": "Cholera",
+        "pos": "spelling",
+        "bangla": "কলেরা / ওলাওঠা",
+        "examTags": [
+          "Medical",
+          "Primary",
+          "BCS"
+        ],
+        "primaryNote": "Ch + o + lera: Chol-era",
+        "secondaryNote": "ভুল বানান: Colera / Cholara",
+        "example": "Safe drinking water prevents outbreaks of cholera.",
+        "exampleBn": "নিরাপদ পানীয় জল কলেরার প্রাদুর্ভাব প্রতিরোধ করে।",
+        "mcqQuestion": "Choose the correctly spelled word:",
+        "mcqAnswer": "Cholera",
+        "mcqDistractors": [
+          "Colera",
+          "Cholara",
+          "Cholerra"
+        ]
+      },
+      {
+        "id": "idioms-21-6",
+        "word": "Tuberculosis",
+        "pos": "spelling",
+        "bangla": "যক্ষ্মা রোগ",
+        "examTags": [
+          "Medical",
+          "BCS",
+          "DU"
+        ],
+        "primaryNote": "Tu-ber-cu-lo-sis (u-e-u-o-i)",
+        "secondaryNote": "ভুল বানান: Tuberclosis / Tubarculosis",
+        "example": "Early diagnosis makes tuberculosis completely curable.",
+        "exampleBn": "দ্রুত রোগ নির্ণয় করা গেলে যক্ষ্মা সম্পূর্ণ নিরাময়যোগ্য।",
+        "mcqQuestion": "Choose the correctly spelled word:",
+        "mcqAnswer": "Tuberculosis",
+        "mcqDistractors": [
+          "Tuberclosis",
+          "Tubarculosis",
+          "Tuberculoses"
+        ]
+      },
+      {
+        "id": "idioms-21-7",
+        "word": "Vaccination",
+        "pos": "spelling",
+        "bangla": "টিকাদান",
+        "examTags": [
+          "Medical",
+          "BCS",
+          "Primary"
+        ],
+        "primaryNote": "Double 'c' + i + nation: Vac-ci-na-tion",
+        "secondaryNote": "ভুল বানান: Vacination / Vaccenation",
+        "example": "Nationwide vaccination campaigns eliminated polio.",
+        "exampleBn": "দেশব্যাপী টিকাদান কর্মসূচি পোলিও নির্মূল করেছে।",
+        "mcqQuestion": "Choose the correctly spelled word:",
+        "mcqAnswer": "Vaccination",
+        "mcqDistractors": [
+          "Vacination",
+          "Vaccenation",
+          "Vacsination"
+        ]
+      },
+      {
+        "id": "idioms-21-8",
+        "word": "Quarantine",
+        "pos": "spelling",
+        "bangla": "সঙ্গনিরোধ / কোয়ারেন্টিন",
+        "examTags": [
+          "Medical",
+          "BCS",
+          "DU"
+        ],
+        "primaryNote": "Qua + ran + tine: Quar-an-tine",
+        "secondaryNote": "ভুল বানান: Quarentine / Quaranteen",
+        "example": "Travelers from affected regions remained in quarantine for two weeks.",
+        "exampleBn": "আক্রান্ত অঞ্চল থেকে আসা যাত্রীরা দুই সপ্তাহ সঙ্গনিরোধে ছিলেন।",
+        "mcqQuestion": "Choose the correctly spelled word:",
+        "mcqAnswer": "Quarantine",
+        "mcqDistractors": [
+          "Quarentine",
+          "Quaranteen",
+          "Quarrantine"
+        ]
+      },
+      {
+        "id": "idioms-21-9",
+        "word": "Pharmaceutical",
+        "pos": "spelling",
+        "bangla": "ওষুধসংক্রান্ত / ফার্মাসিউটিক্যাল",
+        "examTags": [
+          "Medical",
+          "Bank",
+          "DU"
+        ],
+        "primaryNote": "Phar-ma-ceu-ti-cal (ceu, NOT sue)",
+        "secondaryNote": "ভুল বানান: Pharmaseutical / Pharmacutical",
+        "example": "Bangladesh exports pharmaceutical products to over a hundred countries.",
+        "exampleBn": "বাংলাদেশ শতাধিক দেশে ওষুধশিল্পের পণ্য রপ্তানি করে।",
+        "mcqQuestion": "Choose the correctly spelled word:",
+        "mcqAnswer": "Pharmaceutical",
+        "mcqDistractors": [
+          "Pharmaseutical",
+          "Pharmacutical",
+          "Pharmaceuticle"
+        ]
+      },
+      {
+        "id": "idioms-21-10",
+        "word": "Schizophrenia",
+        "pos": "spelling",
+        "bangla": "সিজোফ্রেনিয়া (মানসিক রোগ)",
+        "examTags": [
+          "Medical",
+          "DU",
+          "IBA"
+        ],
+        "primaryNote": "Schi + zo + phre + nia: Schiz-o-phre-nia",
+        "secondaryNote": "ভুল বানান: Schizofrenia / Shizophrenia",
+        "example": "Modern therapy helps patients manage schizophrenia effectively.",
+        "exampleBn": "আধুনিক চিকিৎসা রোগীদের সিজোফ্রেনিয়া কার্যকরভাবে নিয়ন্ত্রণে সাহায্য করে।",
+        "mcqQuestion": "Choose the correctly spelled word:",
+        "mcqAnswer": "Schizophrenia",
+        "mcqDistractors": [
+          "Schizofrenia",
+          "Shizophrenia",
+          "Schizophrania"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "idioms",
+    "packNumber": 22,
+    "title": "Spelling Traps 7: Govt & Office",
+    "banglaSubtitle": "বানান ফাঁদ ৭: অফিস ও প্রশাসন",
+    "words": [
+      {
+        "id": "idioms-22-1",
+        "word": "Bureaucracy",
+        "pos": "spelling",
+        "bangla": "আমলাতন্ত্র",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Bu-reau-cra-cy (eau in the middle)",
+        "secondaryNote": "ভুল বানান: Burocracy / Bureacracy",
+        "example": "Digital portals have reduced unnecessary delays in bureaucracy.",
+        "exampleBn": "ডিজিটাল পোর্টাল আমলাতন্ত্রে অপ্রয়োজনীয় বিলম্ব কমিয়েছে।",
+        "mcqQuestion": "Choose the correctly spelled word:",
+        "mcqAnswer": "Bureaucracy",
+        "mcqDistractors": [
+          "Burocracy",
+          "Bureacracy",
+          "Beaurocracy"
+        ]
+      },
+      {
+        "id": "idioms-22-2",
+        "word": "Sovereignty",
+        "pos": "spelling",
+        "bangla": "সার্বভৌমত্ব",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Primary"
+        ],
+        "primaryNote": "Sovereign + ty (keeps silent 'g'): Sov-er-eign-ty",
+        "secondaryNote": "ভুল বানান: Soverignty / Soveriegnity",
+        "example": "Citizens unite to defend the sovereignty of their homeland.",
+        "exampleBn": "নাগরিকেরা মাতৃভূমির সার্বভৌমত্ব রক্ষায় ঐক্যবদ্ধ হয়।",
+        "mcqQuestion": "Choose the correctly spelled word:",
+        "mcqAnswer": "Sovereignty",
+        "mcqDistractors": [
+          "Soverignty",
+          "Sovereignity",
+          "Sovreignty"
+        ]
+      },
+      {
+        "id": "idioms-22-3",
+        "word": "Parliament",
+        "pos": "spelling",
+        "bangla": "জাতীয় সংসদ / পার্লামেন্ট",
+        "examTags": [
+          "BCS",
+          "Primary",
+          "GST"
+        ],
+        "primaryNote": "Par + lia + ment (silent 'i'): Par-lia-ment",
+        "secondaryNote": "ভুল বানান: Parlament / Parliamant",
+        "example": "The finance bill was passed by parliament yesterday.",
+        "exampleBn": "গতকাল জাতীয় সংসদে অর্থবিলটি পাস হয়েছে।",
+        "mcqQuestion": "Choose the correctly spelled word:",
+        "mcqAnswer": "Parliament",
+        "mcqDistractors": [
+          "Parlament",
+          "Parliamant",
+          "Parliment"
+        ]
+      },
+      {
+        "id": "idioms-22-4",
+        "word": "Secretariat",
+        "pos": "spelling",
+        "bangla": "সচিবালয়",
+        "examTags": [
+          "BCS",
+          "Bank",
+          "Primary"
+        ],
+        "primaryNote": "Sec-re-tar-i-at (ends in -iat)",
+        "secondaryNote": "ভুল বানান: Secreteriat / Secretariate",
+        "example": "The meeting took place at the Bangladesh Secretariat in Dhaka.",
+        "exampleBn": "বৈঠকটি ঢাকার বাংলাদেশ সচিবালয়ে অনুষ্ঠিত হয়েছিল।",
+        "mcqQuestion": "Choose the correctly spelled word:",
+        "mcqAnswer": "Secretariat",
+        "mcqDistractors": [
+          "Secreteriat",
+          "Secretariate",
+          "Secratariat"
+        ]
+      },
+      {
+        "id": "idioms-22-5",
+        "word": "Ambassador",
+        "pos": "spelling",
+        "bangla": "রাষ্ট্রদূত",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Single 'm', double 's', ends in -or: Am-bas-sa-dor",
+        "secondaryNote": "ভুল বানান: Ambasador / Embassador",
+        "example": "The newly appointed ambassador presented his credentials.",
+        "exampleBn": "নবনিযুক্ত রাষ্ট্রদূত তার পরিচয়পত্র পেশ করেছেন।",
+        "mcqQuestion": "Choose the correctly spelled word:",
+        "mcqAnswer": "Ambassador",
+        "mcqDistractors": [
+          "Ambasador",
+          "Embassador",
+          "Ambassader"
+        ]
+      },
+      {
+        "id": "idioms-22-6",
+        "word": "Constitution",
+        "pos": "spelling",
+        "bangla": "সংবিধান",
+        "examTags": [
+          "BCS",
+          "Primary",
+          "NTRCA"
+        ],
+        "primaryNote": "Con-sti-tu-tion",
+        "secondaryNote": "ভুল বানান: Constituton / Constetution",
+        "example": "Fundamental rights are guaranteed by the constitution.",
+        "exampleBn": "মৌলিক অধিকারসমূহ সংবিধান দ্বারা নিশ্চিত করা হয়েছে।",
+        "mcqQuestion": "Choose the correctly spelled word:",
+        "mcqAnswer": "Constitution",
+        "mcqDistractors": [
+          "Constetution",
+          "Constituton",
+          "Constitusion"
+        ]
+      },
+      {
+        "id": "idioms-22-7",
+        "word": "Commissioner",
+        "pos": "spelling",
+        "bangla": "কমিশনার",
+        "examTags": [
+          "BCS",
+          "Bank",
+          "Primary"
+        ],
+        "primaryNote": "Double 'm' + Double 's' + -er: Com-mis-sion-er",
+        "secondaryNote": "ভুল বানান: Comissioner / Commisioner",
+        "example": "The deputy commissioner inaugurated the book fair.",
+        "exampleBn": "জেলা প্রশাসক (ডেপুটি কমিশনার) বইমেলাটির উদ্বোধন করেন।",
+        "mcqQuestion": "Choose the correctly spelled word:",
+        "mcqAnswer": "Commissioner",
+        "mcqDistractors": [
+          "Comissioner",
+          "Commisioner",
+          "Commissionar"
+        ]
+      },
+      {
+        "id": "idioms-22-8",
+        "word": "Jurisdiction",
+        "pos": "spelling",
+        "bangla": "আইনগত এখতিয়ার / অধিক্ষেত্র",
+        "examTags": [
+          "BCS",
+          "Bank",
+          "IBA"
+        ],
+        "primaryNote": "Ju-ris-dic-tion (ris, NOT res)",
+        "secondaryNote": "ভুল বানান: Juresdiction / Juridiction",
+        "example": "That case falls outside the jurisdiction of this local court.",
+        "exampleBn": "মামলাটি এই স্থানীয় আদালতের এখতিয়ারের বাইরে।",
+        "mcqQuestion": "Choose the correctly spelled word:",
+        "mcqAnswer": "Jurisdiction",
+        "mcqDistractors": [
+          "Juresdiction",
+          "Juridiction",
+          "Jurisdicsion"
+        ]
+      },
+      {
+        "id": "idioms-22-9",
+        "word": "Municipality",
+        "pos": "spelling",
+        "bangla": "পৌরসভা",
+        "examTags": [
+          "BCS",
+          "Primary",
+          "GST"
+        ],
+        "primaryNote": "Mu-nic-i-pal-i-ty (i-i-a-i)",
+        "secondaryNote": "ভুল বানান: Municiplity / Munisipality",
+        "example": "The municipality installed new street lamps across the town.",
+        "exampleBn": "পৌরসভা পুরো শহরে নতুন সড়কবাতি স্থাপন করেছে।",
+        "mcqQuestion": "Choose the correctly spelled word:",
+        "mcqAnswer": "Municipality",
+        "mcqDistractors": [
+          "Municiplity",
+          "Munisipality",
+          "Muncipality"
+        ]
+      },
+      {
+        "id": "idioms-22-10",
+        "word": "Referendum",
+        "pos": "spelling",
+        "bangla": "গণভোট",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Ref-er-en-dum (single 'r', ends in -um)",
+        "secondaryNote": "ভুল বানান: Referrendum / Refarendum",
+        "example": "Voters decided the constitutional amendment through a referendum.",
+        "exampleBn": "ভোটাররা গণভোটের মাধ্যমে সংবিধান সংশোধনের সিদ্ধান্ত নিয়েছেন।",
+        "mcqQuestion": "Choose the correctly spelled word:",
+        "mcqAnswer": "Referendum",
+        "mcqDistractors": [
+          "Referrendum",
+          "Refarendum",
+          "Referendam"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "idioms",
+    "packNumber": 23,
+    "title": "Spelling Traps 8: DU & BCS Classics",
+    "banglaSubtitle": "বানান ফাঁদ ৮: ঢাবি ও বিসিএস ক্লাসিক",
+    "words": [
+      {
+        "id": "idioms-23-1",
+        "word": "Supersede",
+        "pos": "spelling",
+        "bangla": "স্থলাভিষিক্ত হওয়া / বাতিল করে নতুন কিছু বসা",
+        "examTags": [
+          "BCS",
+          "DU",
+          "IBA"
+        ],
+        "primaryNote": "Ends in -sede (ONLY English word with -sede!): Su-per-sede",
+        "secondaryNote": "ভুল বানান: Supercede / Supersed",
+        "example": "The new regulations supersede all previous circulars.",
+        "exampleBn": "নতুন বিধিমালা পূর্বের সব প্রজ্ঞাপনকে বাতিল করে কার্যকর হবে।",
+        "mcqQuestion": "Choose the correctly spelled word:",
+        "mcqAnswer": "Supersede",
+        "mcqDistractors": [
+          "Supercede",
+          "Supersed",
+          "Superseed"
+        ]
+      },
+      {
+        "id": "idioms-23-2",
+        "word": "Separate",
+        "pos": "spelling",
+        "bangla": "পৃথক / আলাদা করা",
+        "examTags": [
+          "BCS",
+          "Primary",
+          "DU"
+        ],
+        "primaryNote": "There is 'a rat' in Sep-a-rat-e",
+        "secondaryNote": "ভুল বানান: Seperate / Saparate",
+        "example": "Keep your admit card and pen in a separate pocket.",
+        "exampleBn": "তোমার প্রবেশপত্র ও কলম আলাদা পকেটে রাখো।",
+        "mcqQuestion": "Choose the correctly spelled word:",
+        "mcqAnswer": "Separate",
+        "mcqDistractors": [
+          "Seperate",
+          "Saparate",
+          "Seperat"
+        ]
+      },
+      {
+        "id": "idioms-23-3",
+        "word": "Definitely",
+        "pos": "spelling",
+        "bangla": "নিশ্চিতভাবে / অবশ্যই",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "De + finite + ly (NO 'a' anywhere!)",
+        "secondaryNote": "ভুল বানান: Definately / Definetly",
+        "example": "Consistent revision will definitely boost your score.",
+        "exampleBn": "নিয়মিত রিভিশন অবশ্যই তোমার নম্বর বাড়াবে।",
+        "mcqQuestion": "Choose the correctly spelled word:",
+        "mcqAnswer": "Definitely",
+        "mcqDistractors": [
+          "Definately",
+          "Definetly",
+          "Definitly"
+        ]
+      },
+      {
+        "id": "idioms-23-4",
+        "word": "Privilege",
+        "pos": "spelling",
+        "bangla": "বিশেষ সুবিধা / সৌভাগ্য",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Priv-i-lege (NO 'd', ends in -lege)",
+        "secondaryNote": "ভুল বানান: Privilage / Priviledge",
+        "example": "It was a privilege to meet the renowned scientist.",
+        "exampleBn": "বিখ্যাত বিজ্ঞানীর সাথে দেখা করা ছিল এক বড় সৌভাগ্য।",
+        "mcqQuestion": "Choose the correctly spelled word:",
+        "mcqAnswer": "Privilege",
+        "mcqDistractors": [
+          "Privilage",
+          "Priviledge",
+          "Previlage"
+        ]
+      },
+      {
+        "id": "idioms-23-5",
+        "word": "Calendar",
+        "pos": "spelling",
+        "bangla": "পঞ্জিকা / ক্যালেন্ডার",
+        "examTags": [
+          "BCS",
+          "Primary",
+          "GST"
+        ],
+        "primaryNote": "Ends in -dar (NOT -der): Cal-en-dar",
+        "secondaryNote": "ভুল বানান: Calender / Calandar",
+        "example": "Mark the admission test date on your wall calendar.",
+        "exampleBn": "দেয়ালের ক্যালেন্ডারে ভর্তি পরীক্ষার তারিখটি দাগিয়ে রাখো।",
+        "mcqQuestion": "Choose the correctly spelled word:",
+        "mcqAnswer": "Calendar",
+        "mcqDistractors": [
+          "Calender",
+          "Calandar",
+          "Callendar"
+        ]
+      },
+      {
+        "id": "idioms-23-6",
+        "word": "Grammar",
+        "pos": "spelling",
+        "bangla": "ব্যাকরণ",
+        "examTags": [
+          "Primary",
+          "BCS",
+          "NTRCA"
+        ],
+        "primaryNote": "Ends in -mar (NOT -mer): Gram-mar",
+        "secondaryNote": "ভুল বানান: Grammer / Gramar",
+        "example": "Strong grammar fundamentals prevent silly exam mistakes.",
+        "exampleBn": "ব্যাকরণের শক্ত ভিত্তি পরীক্ষার ছোটখাটো ভুল এড়াতে সাহায্য করে।",
+        "mcqQuestion": "Choose the correctly spelled word:",
+        "mcqAnswer": "Grammar",
+        "mcqDistractors": [
+          "Grammer",
+          "Gramar",
+          "Grammarr"
+        ]
+      },
+      {
+        "id": "idioms-23-7",
+        "word": "Restaurant",
+        "pos": "spelling",
+        "bangla": "রেস্তোরাঁ",
+        "examTags": [
+          "BCS",
+          "Primary",
+          "DU"
+        ],
+        "primaryNote": "Res-tau-rant (au in the middle, ends in -rant)",
+        "secondaryNote": "ভুল বানান: Resturant / Restorent",
+        "example": "We celebrated her success at a quiet lakeside restaurant.",
+        "exampleBn": "আমরা লেকের পাড়ের একটি শান্ত রেস্তোরাঁয় তার সাফল্য উদযাপন করলাম।",
+        "mcqQuestion": "Choose the correctly spelled word:",
+        "mcqAnswer": "Restaurant",
+        "mcqDistractors": [
+          "Resturant",
+          "Restorent",
+          "Restaurent"
+        ]
+      },
+      {
+        "id": "idioms-23-8",
+        "word": "Cigarette",
+        "pos": "spelling",
+        "bangla": "সিগারেট",
+        "examTags": [
+          "BCS",
+          "Primary",
+          "Medical"
+        ],
+        "primaryNote": "Single 'r' + Double 't' + e: Cig-a-rette",
+        "secondaryNote": "ভুল বানান: Cigarete / Cigerette",
+        "example": "Smoking even one cigarette harms the lungs.",
+        "exampleBn": "এমনকি একটি সিগারেট পান করলেও ফুসফুসের ক্ষতি হয়।",
+        "mcqQuestion": "Choose the correctly spelled word:",
+        "mcqAnswer": "Cigarette",
+        "mcqDistractors": [
+          "Cigarete",
+          "Cigerette",
+          "Cigarrette"
+        ]
+      },
+      {
+        "id": "idioms-23-9",
+        "word": "Tuition",
+        "pos": "spelling",
+        "bangla": "টিউশন / শিক্ষাদান ফি",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Primary"
+        ],
+        "primaryNote": "Tui-tion (u before i)",
+        "secondaryNote": "ভুল বানান: Tution / Tuision",
+        "example": "The scholarship covers full tuition and accommodation.",
+        "exampleBn": "বৃত্তিটি সম্পূর্ণ টিউশন ফি এবং আবাসন খরচ বহন করে।",
+        "mcqQuestion": "Choose the correctly spelled word:",
+        "mcqAnswer": "Tuition",
+        "mcqDistractors": [
+          "Tution",
+          "Tuision",
+          "Tiution"
+        ]
+      },
+      {
+        "id": "idioms-23-10",
+        "word": "Vacuum",
+        "pos": "spelling",
+        "bangla": "শূন্যস্থান / বায়ুশূন্য অবস্থা",
+        "examTags": [
+          "BCS",
+          "Medical",
+          "DU"
+        ],
+        "primaryNote": "Single 'c' + Double 'u': Vac-u-um",
+        "secondaryNote": "ভুল বানান: Vaccum / Vacum",
+        "example": "Sound waves cannot travel through a vacuum.",
+        "exampleBn": "শব্দতরঙ্গ বায়ুশূন্য মাধ্যমের ভেতর দিয়ে চলাচল করতে পারে না।",
+        "mcqQuestion": "Choose the correctly spelled word:",
+        "mcqAnswer": "Vacuum",
+        "mcqDistractors": [
+          "Vaccum",
+          "Vacum",
+          "Vaccuum"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "idioms",
+    "packNumber": 24,
+    "title": "Spelling Traps 9: Bank & IBA Hard",
+    "banglaSubtitle": "বানান ফাঁদ ৯: ব্যাংক ও আইবিএ কঠিন",
+    "words": [
+      {
+        "id": "idioms-24-1",
+        "word": "Entrepreneur",
+        "pos": "spelling",
+        "bangla": "উদ্যোক্তা",
+        "examTags": [
+          "Bank",
+          "IBA",
+          "DU"
+        ],
+        "primaryNote": "En-tre-pre-neur (tre + pre + neur)",
+        "secondaryNote": "ভুল বানান: Entreprenuer / Enterpreneur",
+        "example": "A young entrepreneur launched an eco-friendly packaging firm.",
+        "exampleBn": "একজন তরুণ উদ্যোক্তা পরিবেশবান্ধব প্যাকেজিং প্রতিষ্ঠান চালু করেছেন।",
+        "mcqQuestion": "Choose the correctly spelled word:",
+        "mcqAnswer": "Entrepreneur",
+        "mcqDistractors": [
+          "Entreprenuer",
+          "Enterpreneur",
+          "Entrepeneur"
+        ]
+      },
+      {
+        "id": "idioms-24-2",
+        "word": "Miscellaneous",
+        "pos": "spelling",
+        "bangla": "বিবিধ / নানা রকম",
+        "examTags": [
+          "BCS",
+          "Bank",
+          "IBA"
+        ],
+        "primaryNote": "Mis-cel-la-ne-ous (sc + double l + eous)",
+        "secondaryNote": "ভুল বানান: Miscelaneous / Miscellanious",
+        "example": "The budget includes a small fund for miscellaneous expenses.",
+        "exampleBn": "বাজেটে বিবিধ খরচের জন্য একটি ছোট তহবিল রাখা হয়েছে।",
+        "mcqQuestion": "Choose the correctly spelled word:",
+        "mcqAnswer": "Miscellaneous",
+        "mcqDistractors": [
+          "Miscelaneous",
+          "Miscellanious",
+          "Miscelleneous"
+        ]
+      },
+      {
+        "id": "idioms-24-3",
+        "word": "Conscientious",
+        "pos": "spelling",
+        "bangla": "বিবেকবান / কর্তব্যপরায়ণ",
+        "examTags": [
+          "IBA",
+          "Bank",
+          "BCS"
+        ],
+        "primaryNote": "Con + scien + tious: Con-sci-en-tious",
+        "secondaryNote": "ভুল বানান: Consientious / Conscentious",
+        "example": "A conscientious auditor checks every figure twice.",
+        "exampleBn": "একজন কর্তব্যপরায়ণ অডিটর প্রতিটি হিসাব দুবার যাচাই করেন।",
+        "mcqQuestion": "Choose the correctly spelled word:",
+        "mcqAnswer": "Conscientious",
+        "mcqDistractors": [
+          "Consientious",
+          "Conscentious",
+          "Consciensious"
+        ]
+      },
+      {
+        "id": "idioms-24-4",
+        "word": "Surreptitious",
+        "pos": "spelling",
+        "bangla": "গোপনীয় / চুপিচুপি করা",
+        "examTags": [
+          "IBA",
+          "Bank",
+          "DU"
+        ],
+        "primaryNote": "Double 'r' + ep + ti + tious: Sur-rep-ti-tious",
+        "secondaryNote": "ভুল বানান: Sureptitious / Surrepticious",
+        "example": "He cast a surreptitious glance at the clock during the lecture.",
+        "exampleBn": "বক্তৃতার সময় সে চুপিচুপি ঘড়ির দিকে তাকাল।",
+        "mcqQuestion": "Choose the correctly spelled word:",
+        "mcqAnswer": "Surreptitious",
+        "mcqDistractors": [
+          "Sureptitious",
+          "Surrepticious",
+          "Surreptitous"
+        ]
+      },
+      {
+        "id": "idioms-24-5",
+        "word": "Bourgeoisie",
+        "pos": "spelling",
+        "bangla": "বুর্জোয়া শ্রেণি / মধ্যবিত্ত পুঁজিপতি",
+        "examTags": [
+          "DU",
+          "IBA",
+          "BCS"
+        ],
+        "primaryNote": "Bour + geoi + sie: Bour-geoi-sie",
+        "secondaryNote": "ভুল বানান: Bourgoisie / Bourgeoisy",
+        "example": "The historian analyzed the rise of the urban bourgeoisie.",
+        "exampleBn": "ইতিহাসবিদ শহুরে বুর্জোয়া শ্রেণির উত্থান বিশ্লেষণ করেছেন।",
+        "mcqQuestion": "Choose the correctly spelled word:",
+        "mcqAnswer": "Bourgeoisie",
+        "mcqDistractors": [
+          "Bourgoisie",
+          "Bourgeoisy",
+          "Burgeoisie"
+        ]
+      },
+      {
+        "id": "idioms-24-6",
+        "word": "Onomatopoeia",
+        "pos": "spelling",
+        "bangla": "ধ্বন্যাত্মক শব্দ (যেমন buzz, hiss)",
+        "examTags": [
+          "DU",
+          "BCS",
+          "JU"
+        ],
+        "primaryNote": "O-no-ma-to-poe-ia (ends in -poeia)",
+        "secondaryNote": "ভুল বানান: Onomatopia / Onomatopoea",
+        "example": "Words like 'buzz' and 'splash' are examples of onomatopoeia.",
+        "exampleBn": "'বাজ' এবং 'স্প্ল্যাশ'-এর মতো শব্দগুলো ধ্বন্যাত্মক শব্দের উদাহরণ।",
+        "mcqQuestion": "Choose the correctly spelled word:",
+        "mcqAnswer": "Onomatopoeia",
+        "mcqDistractors": [
+          "Onomatopia",
+          "Onomatopoea",
+          "Onomotopoeia"
+        ]
+      },
+      {
+        "id": "idioms-24-7",
+        "word": "Acquaintance",
+        "pos": "spelling",
+        "bangla": "পরিচিত ব্যক্তি / পরিচয়",
+        "examTags": [
+          "BCS",
+          "Bank",
+          "DU"
+        ],
+        "primaryNote": "Ac + quain + tance: Ac-quain-tance",
+        "secondaryNote": "ভুল বানান: Aquaintance / Acquaintence",
+        "example": "He is a casual acquaintance from my college days.",
+        "exampleBn": "সে আমার কলেজ জীবনের একজন সাধারণ পরিচিত।",
+        "mcqQuestion": "Choose the correctly spelled word:",
+        "mcqAnswer": "Acquaintance",
+        "mcqDistractors": [
+          "Aquaintance",
+          "Acquaintence",
+          "Acquantance"
+        ]
+      },
+      {
+        "id": "idioms-24-8",
+        "word": "Chauffeur",
+        "pos": "spelling",
+        "bangla": "ব্যক্তিগত গাড়িচালক",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Chau + double 'f' + eur: Chauf-feur",
+        "secondaryNote": "ভুল বানান: Chauffer / Chaufuer",
+        "example": "The diplomat's chauffeur waited outside the embassy.",
+        "exampleBn": "কূটনীতিকের ব্যক্তিগত গাড়িচালক দূতাবাসের বাইরে অপেক্ষা করছিলেন।",
+        "mcqQuestion": "Choose the correctly spelled word:",
+        "mcqAnswer": "Chauffeur",
+        "mcqDistractors": [
+          "Chauffer",
+          "Chaufuer",
+          "Shauffeur"
+        ]
+      },
+      {
+        "id": "idioms-24-9",
+        "word": "Surveillance",
+        "pos": "spelling",
+        "bangla": "নজরদারি",
+        "examTags": [
+          "Bank",
+          "BCS",
+          "IBA"
+        ],
+        "primaryNote": "Sur + veil + lance (double 'l', -ance): Sur-veil-lance",
+        "secondaryNote": "ভুল বানান: Surveilance / Survelliance",
+        "example": "The bank vault is under 24-hour camera surveillance.",
+        "exampleBn": "ব্যাংকের ভল্ট ২৪ ঘণ্টা ক্যামেরার নজরদারিতে থাকে।",
+        "mcqQuestion": "Choose the correctly spelled word:",
+        "mcqAnswer": "Surveillance",
+        "mcqDistractors": [
+          "Surveilance",
+          "Survelliance",
+          "Surveillence"
+        ]
+      },
+      {
+        "id": "idioms-24-10",
+        "word": "Connoisseur",
+        "pos": "spelling",
+        "bangla": "সমঝদার / শিল্পকলার দক্ষ বিচারক",
+        "examTags": [
+          "IBA",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Double 'n' + oi + double 's' + eur: Con-nois-seur",
+        "secondaryNote": "ভুল বানান: Conoisseur / Connoisuer",
+        "example": "She is a true connoisseur of classical Bengali music.",
+        "exampleBn": "তিনি ধ্রুপদী বাংলা গানের একজন প্রকৃত সমঝদার।",
+        "mcqQuestion": "Choose the correctly spelled word:",
+        "mcqAnswer": "Connoisseur",
+        "mcqDistractors": [
+          "Conoisseur",
+          "Connoisuer",
+          "Connoissur"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "idioms",
+    "packNumber": 25,
+    "title": "Spelling Traps 10: Final Boss Pack",
+    "banglaSubtitle": "বানান ফাঁদ ১০: ফাইনাল মাস্টার প্যাক",
+    "words": [
+      {
+        "id": "idioms-25-1",
+        "word": "Liaison",
+        "pos": "spelling",
+        "bangla": "যোগাযোগ / সংযোগ রক্ষা",
+        "examTags": [
+          "BCS",
+          "Bank",
+          "IBA"
+        ],
+        "primaryNote": "Liai + son (two 'i's around 'a'): Li-ai-son",
+        "secondaryNote": "ভুল বানান: Liason / Laison",
+        "example": "She works as the liaison officer between the two ministries.",
+        "exampleBn": "তিনি দুটি মন্ত্রণালয়ের মধ্যে যোগাযোগ কর্মকর্তা হিসেবে কাজ করেন।",
+        "mcqQuestion": "Choose the correctly spelled word:",
+        "mcqAnswer": "Liaison",
+        "mcqDistractors": [
+          "Liason",
+          "Laison",
+          "Liaision"
+        ]
+      },
+      {
+        "id": "idioms-25-2",
+        "word": "Maneuver",
+        "pos": "spelling",
+        "bangla": "কৌশল / সুনিপুণ চালনা",
+        "examTags": [
+          "IBA",
+          "Bank",
+          "DU"
+        ],
+        "primaryNote": "Ma-neu-ver (eu in the middle)",
+        "secondaryNote": "ভুল বানান: Manuever / Manouver",
+        "example": "The pilot executed a difficult landing maneuver safely.",
+        "exampleBn": "পাইলট নিরাপদে একটি কঠিন অবতরণ কৌশল সম্পন্ন করেছেন।",
+        "mcqQuestion": "Choose the correctly spelled word:",
+        "mcqAnswer": "Maneuver",
+        "mcqDistractors": [
+          "Manuever",
+          "Manouver",
+          "Manever"
+        ]
+      },
+      {
+        "id": "idioms-25-3",
+        "word": "Mischievous",
+        "pos": "spelling",
+        "bangla": "দুষ্টু / অনিষ্টকারী",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Primary"
+        ],
+        "primaryNote": "Mis + chiev + ous (NO 'i' after 'v'!): Mis-chie-vous",
+        "secondaryNote": "ভুল বানান: Mischievious / Mischevous",
+        "example": "The mischievous boy hid his sister's notebook.",
+        "exampleBn": "দুষ্টু ছেলেটি তার বোনের খাতা লুকিয়ে রেখেছিল।",
+        "mcqQuestion": "Choose the correctly spelled word:",
+        "mcqAnswer": "Mischievous",
+        "mcqDistractors": [
+          "Mischievious",
+          "Mischevous",
+          "Mischeivous"
+        ]
+      },
+      {
+        "id": "idioms-25-4",
+        "word": "Pronunciation",
+        "pos": "spelling",
+        "bangla": "উচ্চারণ",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Primary"
+        ],
+        "primaryNote": "Pro-nun-ci-a-tion (nun, NOT noun!)",
+        "secondaryNote": "ভুল বানান: Pronounciation / Pronuncietion",
+        "example": "Listening to native speakers improves your pronunciation.",
+        "exampleBn": "নেটিভ স্পিকারদের কথা শুনলে তোমার উচ্চারণ উন্নত হয়।",
+        "mcqQuestion": "Choose the correctly spelled word:",
+        "mcqAnswer": "Pronunciation",
+        "mcqDistractors": [
+          "Pronounciation",
+          "Pronuncietion",
+          "Pronunsation"
+        ]
+      },
+      {
+        "id": "idioms-25-5",
+        "word": "Sacrilegious",
+        "pos": "spelling",
+        "bangla": "অপবিত্রতাপূর্ণ / ধর্মবিরোধী",
+        "examTags": [
+          "IBA",
+          "BCS",
+          "DU"
+        ],
+        "primaryNote": "Sac + ri + le + gious (NOT religious!): Sac-ri-le-gious",
+        "secondaryNote": "ভুল বানান: Sacreligious / Sacriligious",
+        "example": "Damaging the ancient temple was condemned as a sacrilegious act.",
+        "exampleBn": "প্রাচীন মন্দিরটির ক্ষতি করাকে অপবিত্রতাপূর্ণ কাজ হিসেবে নিন্দা করা হয়েছে।",
+        "mcqQuestion": "Choose the correctly spelled word:",
+        "mcqAnswer": "Sacrilegious",
+        "mcqDistractors": [
+          "Sacreligious",
+          "Sacriligious",
+          "Sacrilegous"
+        ]
+      },
+      {
+        "id": "idioms-25-6",
+        "word": "Consensus",
+        "pos": "spelling",
+        "bangla": "সর্বসম্মতি / ঐকমত্য",
+        "examTags": [
+          "BCS",
+          "Bank",
+          "IBA"
+        ],
+        "primaryNote": "Con + sen + sus (s, NOT c!): Con-sen-sus",
+        "secondaryNote": "ভুল বানান: Concensus / Consencus",
+        "example": "The committee reached a consensus after three hours of debate.",
+        "exampleBn": "তিন ঘণ্টার বিতর্কের পর কমিটি একটি ঐকমত্যে পৌঁছাল।",
+        "mcqQuestion": "Choose the correctly spelled word:",
+        "mcqAnswer": "Consensus",
+        "mcqDistractors": [
+          "Concensus",
+          "Consencus",
+          "Consensas"
+        ]
+      },
+      {
+        "id": "idioms-25-7",
+        "word": "Etiquette",
+        "pos": "spelling",
+        "bangla": "শিষ্টাচার / আদবকায়দা",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Eti + qu + ette (single 't' then double 't'): Et-i-quette",
+        "secondaryNote": "ভুল বানান: Ettiquette / Etiquete",
+        "example": "Proper interview etiquette creates a strong first impression.",
+        "exampleBn": "সঠিক ইন্টারভিউ শিষ্টাচার প্রথম দেখাতেই ভালো প্রভাব ফেলে।",
+        "mcqQuestion": "Choose the correctly spelled word:",
+        "mcqAnswer": "Etiquette",
+        "mcqDistractors": [
+          "Ettiquette",
+          "Etiquete",
+          "Etiquet"
+        ]
+      },
+      {
+        "id": "idioms-25-8",
+        "word": "Fahrenheit",
+        "pos": "spelling",
+        "bangla": "ফারেনহাইট (তাপমাত্রার একক)",
+        "examTags": [
+          "BCS",
+          "Medical",
+          "DU"
+        ],
+        "primaryNote": "Fahr + en + heit (silent 'h' + ei): Fah-ren-heit",
+        "secondaryNote": "ভুল বানান: Farenheit / Fahrenhiet",
+        "example": "Normal human body temperature is 98.6 degrees Fahrenheit.",
+        "exampleBn": "মানুষের শরীরের স্বাভাবিক তাপমাত্রা ৯৮.৬ ডিগ্রি ফারেনহাইট।",
+        "mcqQuestion": "Choose the correctly spelled word:",
+        "mcqAnswer": "Fahrenheit",
+        "mcqDistractors": [
+          "Farenheit",
+          "Fahrenhiet",
+          "Fahrenhite"
+        ]
+      },
+      {
+        "id": "idioms-25-9",
+        "word": "Hierarchy",
+        "pos": "spelling",
+        "bangla": "পদমর্যাদার ক্রম / শ্রেণিবিন্যাস",
+        "examTags": [
+          "BCS",
+          "Bank",
+          "IBA"
+        ],
+        "primaryNote": "Hi + er + ar + chy: Hi-er-ar-chy",
+        "secondaryNote": "ভুল বানান: Heirarchy / Hierachy",
+        "example": "Every corporate organization follows a clear management hierarchy.",
+        "exampleBn": "প্রতিটি কর্পোরেট প্রতিষ্ঠান একটি স্পষ্ট ব্যবস্থাপনা পদক্রম অনুসরণ করে।",
+        "mcqQuestion": "Choose the correctly spelled word:",
+        "mcqAnswer": "Hierarchy",
+        "mcqDistractors": [
+          "Heirarchy",
+          "Hierachy",
+          "Hiararchy"
+        ]
+      },
+      {
+        "id": "idioms-25-10",
+        "word": "Rhythm",
+        "pos": "spelling",
+        "bangla": "ছন্দ / তাল",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Primary"
+        ],
+        "primaryNote": "Rh + y + thm (no standard vowels a,e,i,o,u!)",
+        "secondaryNote": "ভুল বানান: Rythm / Rhythym",
+        "example": "The poem has a musical rhythm that makes it easy to memorize.",
+        "exampleBn": "কবিতাটির একটি সুরেলা ছন্দ রয়েছে যা এটি মুখস্থ করা সহজ করে।",
+        "mcqQuestion": "Choose the correctly spelled word:",
+        "mcqAnswer": "Rhythm",
+        "mcqDistractors": [
+          "Rythm",
+          "Rhythym",
+          "Rhythem"
+        ]
+      }
+    ]
+  }
+]

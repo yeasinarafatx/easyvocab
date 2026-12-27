@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <linearGradient id="bgRose" x1="64" y1="0" x2="64" y2="128" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3b1526"/>
+      <stop offset="55%" stop-color="#170f18"/>
+      <stop offset="100%" stop-color="#090a10"/>
+    </linearGradient>
+    <radialGradient id="topRoseGlow" cx="64" cy="14" r="76" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fb7185" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#fb7185" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ringGrad" x1="28" y1="26" x2="100" y2="102" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fda4af"/>
+      <stop offset="50%" stop-color="#fb7185"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+    <filter id="roseShadow" x="16" y="16" width="96" height="100" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="8" stdDeviation="6" flood-color="#000000" flood-opacity="0.55"/>
+    </filter>
+  </defs>
+  <rect width="128" height="128" rx="28" fill="url(#bgRose)"/>
+  <rect width="128" height="128" rx="28" fill="url(#topRoseGlow)"/>
+  <rect x="1.5" y="1.5" width="125" height="125" rx="26.5" stroke="#fda4af" stroke-opacity="0.35" stroke-width="3"/>
+  <g filter="url(#roseShadow)">
+    <path d="M94 64C94 80.5685 80.5685 94 64 94C47.4315 94 34 80.5685 34 64C34 47.4315 47.4315 34 64 34C73.6 34 82.15 38.52 87.64 45.55" stroke="url(#ringGrad)" stroke-width="11" stroke-linecap="round"/>
+    <path d="M90 30V48H72" stroke="#fef08a" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="64" cy="64" r="10" fill="#fde68a"/>
+  </g>
+</svg>

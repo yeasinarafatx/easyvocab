@@ -1,10 +1,13 @@
 "use client";
 
-import { useState } from "react";
+import { useRef, useState } from "react";
 import {
   AVATAR_OPTIONS,
   LEARNING_GOALS,
+  clearCustomAvatarDataUrl,
   getAvatarById,
+  getCustomAvatarDataUrl,
+  saveCustomAvatarDataUrl,
   saveProfilePrefs,
   type AvatarGender,
   type LearningGoalId,
@@ -33,13 +36,50 @@ export default function AvatarOnboardingModal({
   const initialAvatar = getAvatarById(initialPrefs.avatarId);
   const [genderTab, setGenderTab] = useState<AvatarGender>(initialAvatar.gender);
   const [selectedAvatarId, setSelectedAvatarId] = useState<string>(initialAvatar.id);
+  const [customPhoto, setCustomPhoto] = useState<string | null>(() => getCustomAvatarDataUrl(userId));
   const [selectedGoal, setSelectedGoal] = useState<LearningGoalId>(initialPrefs.learningGoal);
   const [saving, setSaving] = useState(false);
+  const fileInputRef = useRef<HTMLInputElement | null>(null);
 
   if (!open) return null;
 
   const filteredAvatars = AVATAR_OPTIONS.filter((item) => item.gender === genderTab);
   const activeAvatar = getAvatarById(selectedAvatarId);
+  const previewSrc = customPhoto || activeAvatar.src;
+
+  const handlePhotoPick = (event: React.ChangeEvent<HTMLInputElement>) => {
+    const file = event.target.files?.[0];
+    if (!file) return;
+    const reader = new FileReader();
+    reader.onload = () => {
+      const dataUrl = typeof reader.result === "string" ? reader.result : "";
+      if (!dataUrl) return;
+      const img = new Image();
+      img.onload = () => {
+        const size = 256;
+        const canvas = document.createElement("canvas");
+        canvas.width = size;
+        canvas.height = size;
+        const ctx = canvas.getContext("2d");
+        if (!ctx) return;
+        const minSide = Math.min(img.width, img.height);
+        const sx = (img.width - minSide) / 2;
+        const sy = (img.height - minSide) / 2;
+        ctx.drawImage(img, sx, sy, minSide, minSide, 0, 0, size, size);
+        const compressed = canvas.toDataURL("image/jpeg", 0.84);
+        setCustomPhoto(compressed);
+        saveCustomAvatarDataUrl(userId, compressed);
+      };
+      img.src = dataUrl;
+    };
+    reader.readAsDataURL(file);
+    event.target.value = "";
+  };
+
+  const handleRemoveCustomPhoto = () => {
+    setCustomPhoto(null);
+    clearCustomAvatarDataUrl(userId);
+  };
 
   const handleSave = async () => {
     setSaving(true);
@@ -89,14 +129,40 @@ export default function AvatarOnboardingModal({
           <div className="relative">
             <div className="h-20 w-20 overflow-hidden rounded-full border-2 border-cyan-300/70 bg-slate-900 shadow-[0_0_24px_rgba(34,211,238,0.35)] sm:h-24 sm:w-24">
               <img
-                src={activeAvatar.src}
-                alt={activeAvatar.label}
+                src={previewSrc}
+                alt={customPhoto ? "Your photo" : activeAvatar.label}
                 className="h-full w-full object-cover"
               />
             </div>
-            <span className="absolute -bottom-1 -right-1 rounded-full border border-slate-900 bg-gradient-to-r from-cyan-300 to-emerald-300 px-2 py-0.5 text-[10px] font-extrabold text-[#0f0f1a]">
-              3D
+            <span className="absolute -bottom-1 -right-1 rounded-full border border-slate-900 bg-cyan-400 px-2 py-0.5 text-[10px] font-extrabold text-[#090d16]">
+              {customPhoto ? "PHOTO" : "3D"}
             </span>
+          </div>
+
+          <input
+            ref={fileInputRef}
+            type="file"
+            accept="image/*"
+            onChange={handlePhotoPick}
+            className="hidden"
+          />
+          <div className="mt-2.5 flex items-center justify-center gap-2">
+            <button
+              type="button"
+              onClick={() => fileInputRef.current?.click()}
+              className="cursor-pointer rounded-lg border border-cyan-300/45 bg-cyan-400/15 px-3 py-1 text-[11px] font-extrabold text-cyan-100 transition hover:bg-cyan-400/25"
+            >
+              ফোন থেকে নিজের ছবি দিন
+            </button>
+            {customPhoto ? (
+              <button
+                type="button"
+                onClick={handleRemoveCustomPhoto}
+                className="cursor-pointer rounded-lg border border-rose-300/40 bg-rose-500/15 px-2.5 py-1 text-[11px] font-bold text-rose-200 hover:bg-rose-500/25"
+              >
+                রিমুভ
+              </button>
+            ) : null}
           </div>
 
           <h2 className="mt-3 text-lg font-extrabold text-white sm:text-xl">
@@ -145,7 +211,13 @@ export default function AvatarOnboardingModal({
               <button
                 key={item.id}
                 type="button"
-                onClick={() => setSelectedAvatarId(item.id)}
+                onClick={() => {
+                  setSelectedAvatarId(item.id);
+                  if (customPhoto) {
+                    setCustomPhoto(null);
+                    clearCustomAvatarDataUrl(userId);
+                  }
+                }}
                 className={`group flex cursor-pointer flex-col items-center rounded-2xl border p-2 transition-all active:scale-95 ${
                   isSelected
                     ? "border-cyan-300 bg-cyan-400/18 shadow-[0_0_16px_rgba(34,211,238,0.28)]"

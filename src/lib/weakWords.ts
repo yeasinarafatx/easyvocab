@@ -1,6 +1,30 @@
 import { supabase } from "@/lib/supabase";
 
 export type WeakWordMode = "typing" | "speak" | "flashcard";
+export type WeakWordCategory = "all" | "ielts" | "bdexam" | "spoken" | "core";
+
+export function getWeakWordCategory(stage: string): Exclude<WeakWordCategory, "all"> {
+  const s = (stage || "").toLowerCase();
+  if (s.startsWith("ielts")) return "ielts";
+  if (s.startsWith("bdexam")) return "bdexam";
+  if (s === "spoken" || s === "patterns" || s === "mission" || s === "missions") return "spoken";
+  return "core";
+}
+
+export function getWeakWordCategoryLabel(cat: WeakWordCategory): string {
+  switch (cat) {
+    case "ielts":
+      return "IELTS";
+    case "bdexam":
+      return "Admission & Job";
+    case "spoken":
+      return "Spoken";
+    case "core":
+      return "Core & GRE";
+    default:
+      return "সব ভুল";
+  }
+}
 
 export interface WeakWordItem {
   word_key: string;

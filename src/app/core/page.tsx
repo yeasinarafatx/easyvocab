@@ -141,7 +141,7 @@ export default function CorePage() {
             </Link>
           </div>
 
-          <div className="mt-8 rounded-2xl border border-cyan-200/35 bg-gradient-to-br from-cyan-300/18 to-[#2b3b4a]/90 p-4 shadow-xl shadow-black/20 sm:p-5">
+          <div className="mt-8 rounded-2xl border border-cyan-300/35 bg-gradient-to-b from-cyan-400/18 via-[#0d192b]/94 to-[#070b14]/98 p-4 shadow-xl shadow-black/45 shadow-[inset_0_1px_0_rgba(255,255,255,0.14)] sm:p-5">
             <div className="mb-2 flex items-center justify-between text-[11px] text-slate-200 sm:text-xs">
               <p>Overall Progress</p>
               <p>{Math.round(overallProgress)}%</p>
@@ -187,7 +187,7 @@ export default function CorePage() {
                 <Link
                   key={level.key}
                   href={level.href}
-                  className="rounded-2xl border border-cyan-200/35 bg-gradient-to-br from-cyan-300/18 via-[#2a3546]/90 to-[#1f2a38]/95 p-4 shadow-xl shadow-black/20 transition hover:border-cyan-100 hover:from-cyan-300/24 hover:to-[#23384a] sm:p-5"
+                  className="rounded-2xl border border-cyan-300/35 bg-gradient-to-b from-cyan-400/20 via-[#0d192b]/94 to-[#070b14]/98 p-4 shadow-xl shadow-black/45 shadow-[inset_0_1px_0_rgba(255,255,255,0.14)] transition hover:border-cyan-200/80 hover:from-cyan-400/28 sm:p-5"
                 >
                   <div className={`h-1 w-14 rounded-full bg-gradient-to-r ${level.accent}`} />
                   <h2 className="mt-3 text-xl font-extrabold text-slate-50 sm:text-2xl">{level.title}</h2>
@@ -215,7 +215,7 @@ export default function CorePage() {
           </div>
 
           {/* Dedicated Computer-Delivered IELTS Mock Test Section */}
-          <div className="mt-7 rounded-2xl border border-emerald-300/35 bg-gradient-to-r from-cyan-400/14 via-slate-900/90 to-emerald-400/14 p-5 shadow-xl shadow-black/25 sm:p-6">
+          <div className="mt-7 rounded-2xl border border-emerald-300/35 bg-gradient-to-b from-emerald-400/18 via-[#0c1e22]/94 to-[#070b14]/98 p-5 shadow-xl shadow-black/45 shadow-[inset_0_1px_0_rgba(255,255,255,0.14)] sm:p-6">
             <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-center">
               <div className="min-w-0">
                 <div className="flex flex-wrap items-center gap-2">
@@ -223,11 +223,11 @@ export default function CorePage() {
                     IDP / CAMBRIDGE CDI INTERFACE
                   </span>
                   <span className="text-xs font-bold text-cyan-200">
-                    🎧 Listening &amp; 📖 Reading
+                    Listening &amp; Reading
                   </span>
                 </div>
                 <h2 className="mt-2 text-xl font-extrabold text-white sm:text-2xl">
-                  🎓 IELTS Computer-Delivered Mock Tests (30 Full Tests)
+                  IELTS Computer-Delivered Mock Tests (30 Full Tests)
                 </h2>
                 <p className="mt-1 text-xs font-medium text-slate-300 sm:text-sm">
                   আসল কম্পিউটার-বেসড পরীক্ষার মতো Split-Screen, Highlight, Notes, টাইমার ও ইনস্ট্যান্ট Band Score — Test 01 সবার জন্য ফ্রি!
@@ -238,11 +238,11 @@ export default function CorePage() {
                   href="/ielts-vocab"
                   className="rounded-xl border border-emerald-300/45 bg-emerald-400/18 px-4 py-3 text-center text-xs font-extrabold text-emerald-100 transition hover:bg-emerald-400/28 sm:text-sm"
                 >
-                  🎯 IELTS 1000 Vocab →
+                  IELTS 1000 Vocab →
                 </Link>
                 <Link
                   href="/ielts-mock"
-                  className="rounded-xl bg-gradient-to-r from-cyan-300 to-emerald-300 px-5 py-3 text-center text-xs font-extrabold text-[#0f0f1a] shadow-md transition hover:brightness-110 sm:text-sm"
+                  className="rounded-xl bg-cyan-400 px-5 py-3 text-center text-xs font-black text-[#090d16] shadow-md transition hover:bg-cyan-300 sm:text-sm"
                 >
                   মক টেস্ট শুরু করুন →
                 </Link>

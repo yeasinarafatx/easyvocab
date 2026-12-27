@@ -1,0 +1,5702 @@
+[
+  {
+    "module": "prepositions",
+    "packNumber": 1,
+    "title": "Essential 'Of' Prepositions",
+    "banglaSubtitle": "সবচেয়ে কমন 'of' প্রিপজিশন",
+    "words": [
+      {
+        "id": "prepositions-1-1",
+        "word": "Accuse of",
+        "pos": "prep",
+        "bangla": "অভিযুক্ত করা",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Accuse + of (কোনো অপরাধে অভিযুক্ত করা)",
+        "secondaryNote": "Charge-এর সাথে with বসে (Charge with theft)",
+        "example": "He was accused of theft.",
+        "exampleBn": "তাকে চুরির দায়ে অভিযুক্ত করা হয়েছিল।",
+        "mcqQuestion": "The man was accused ___ murder.",
+        "mcqAnswer": "of",
+        "mcqDistractors": [
+          "with",
+          "for",
+          "by"
+        ]
+      },
+      {
+        "id": "prepositions-1-2",
+        "word": "Afraid of",
+        "pos": "prep",
+        "bangla": "ভীত",
+        "examTags": [
+          "BCS",
+          "Primary",
+          "NTRCA"
+        ],
+        "primaryNote": "Afraid + of (কোনো কিছু বা কাউকে ভয় পাওয়া)",
+        "secondaryNote": "Afraid-এর পর কখনো from বা by বসে না",
+        "example": "She is afraid of spiders.",
+        "exampleBn": "সে মাকড়সাকে ভয় পায়।",
+        "mcqQuestion": "The little boy is afraid ___ the dark.",
+        "mcqAnswer": "of",
+        "mcqDistractors": [
+          "from",
+          "at",
+          "with"
+        ]
+      },
+      {
+        "id": "prepositions-1-3",
+        "word": "Ashamed of",
+        "pos": "prep",
+        "bangla": "লজ্জিত",
+        "examTags": [
+          "BCS",
+          "DU",
+          "GST"
+        ],
+        "primaryNote": "Ashamed + of (নিজের বা অন্যের আচরণে লজ্জিত)",
+        "secondaryNote": "Shame on someone হলেও Ashamed of হয়",
+        "example": "You should be ashamed of your conduct.",
+        "exampleBn": "তোমার আচরণের জন্য তোমার লজ্জিত হওয়া উচিত।",
+        "mcqQuestion": "He is ashamed ___ his rude behavior.",
+        "mcqAnswer": "of",
+        "mcqDistractors": [
+          "for",
+          "at",
+          "with"
+        ]
+      },
+      {
+        "id": "prepositions-1-4",
+        "word": "Aware of",
+        "pos": "prep",
+        "bangla": "সচেতন বা অবগত",
+        "examTags": [
+          "BCS",
+          "Medical",
+          "Bank"
+        ],
+        "primaryNote": "Aware + of (কোনো বিষয় সম্পর্কে অবগত থাকা)",
+        "secondaryNote": "Beware-এর সাথেও of বসে (Beware of dogs)",
+        "example": "We are fully aware of the risks.",
+        "exampleBn": "আমরা ঝুঁকিগুলো সম্পর্কে পুরোপুরি সচেতন।",
+        "mcqQuestion": "Are you aware ___ the new rules?",
+        "mcqAnswer": "of",
+        "mcqDistractors": [
+          "about",
+          "with",
+          "to"
+        ]
+      },
+      {
+        "id": "prepositions-1-5",
+        "word": "Bereft of",
+        "pos": "prep",
+        "bangla": "বঞ্চিত বা শূন্য",
+        "examTags": [
+          "BCS",
+          "DU",
+          "IBA"
+        ],
+        "primaryNote": "Bereft + of (কোনো কিছু থেকে বঞ্চিত বা রিক্ত)",
+        "secondaryNote": "Devoid of ও Deprived of-এর সমার্থক প্রিপজিশন প্যাটার্ন",
+        "example": "The old man was bereft of all hope.",
+        "exampleBn": "বৃদ্ধ লোকটি সকল আশা থেকে বঞ্চিত হয়েছিলেন।",
+        "mcqQuestion": "After the tragedy, she felt bereft ___ joy.",
+        "mcqAnswer": "of",
+        "mcqDistractors": [
+          "from",
+          "with",
+          "by"
+        ]
+      },
+      {
+        "id": "prepositions-1-6",
+        "word": "Boast of",
+        "pos": "prep",
+        "bangla": "দম্ভ বা অহংকার করা",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Primary"
+        ],
+        "primaryNote": "Boast + of (কোনো কিছু নিয়ে গর্ব বা অহংকার করা)",
+        "secondaryNote": "Proud-এর সাথেও of বসে (Proud of)",
+        "example": "Do not boast of your wealth.",
+        "exampleBn": "তোমার সম্পদ নিয়ে অহংকার করো না।",
+        "mcqQuestion": "He always boasts ___ his aristocratic family.",
+        "mcqAnswer": "of",
+        "mcqDistractors": [
+          "for",
+          "with",
+          "on"
+        ]
+      },
+      {
+        "id": "prepositions-1-7",
+        "word": "Capable of",
+        "pos": "prep",
+        "bangla": "সক্ষম",
+        "examTags": [
+          "BCS",
+          "Medical",
+          "GST"
+        ],
+        "primaryNote": "Capable + of + verb-ing/noun (কোনো কাজ করতে সক্ষম)",
+        "secondaryNote": "Able-এর সাথে to + V1 বসে, কিন্তু Capable-এর সাথে of + V-ing",
+        "example": "She is capable of solving the puzzle.",
+        "exampleBn": "সে ধাঁধাটি সমাধান করতে সক্ষম।",
+        "mcqQuestion": "He is quite capable ___ handling the crisis.",
+        "mcqAnswer": "of",
+        "mcqDistractors": [
+          "to",
+          "for",
+          "in"
+        ]
+      },
+      {
+        "id": "prepositions-1-8",
+        "word": "Devoid of",
+        "pos": "prep",
+        "bangla": "বর্জিত বা শূন্য",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Devoid + of (কোনো গুণ বা উপাদান বর্জিত)",
+        "secondaryNote": "বিসিএস ও ঢাবির সবচেয়ে বেশি রিপিট হওয়া 'of' প্রিপজিশন",
+        "example": "His speech was devoid of common sense.",
+        "exampleBn": "তার বক্তৃতা ছিল কাণ্ডজ্ঞানবর্জিত।",
+        "mcqQuestion": "The essay is completely devoid ___ originality.",
+        "mcqAnswer": "of",
+        "mcqDistractors": [
+          "from",
+          "with",
+          "in"
+        ]
+      },
+      {
+        "id": "prepositions-1-9",
+        "word": "Fond of",
+        "pos": "prep",
+        "bangla": "অনুরাগী বা প্রিয়",
+        "examTags": [
+          "Primary",
+          "NTRCA",
+          "GST"
+        ],
+        "primaryNote": "Fond + of (কোনো কিছুর প্রতি ভালোবাসা বা আসক্তি)",
+        "secondaryNote": "Fondness-এর সাথে for বসে (Fondness for music)",
+        "example": "Children are fond of sweets.",
+        "exampleBn": "শিশুরা মিষ্টি খুব পছন্দ করে।",
+        "mcqQuestion": "My grandmother is very fond ___ gardening.",
+        "mcqAnswer": "of",
+        "mcqDistractors": [
+          "for",
+          "to",
+          "with"
+        ]
+      },
+      {
+        "id": "prepositions-1-10",
+        "word": "Guilty of",
+        "pos": "prep",
+        "bangla": "দোষী বা অপরাধী",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Guilty + of (কোনো অপরাধে দোষী সাব্যস্ত)",
+        "secondaryNote": "Innocent-এর সাথেও of বসে (Innocent of the crime)",
+        "example": "The jury found him guilty of fraud.",
+        "exampleBn": "বিচারকমণ্ডলী তাকে প্রতারণার দায়ে দোষী সাব্যস্ত করলেন।",
+        "mcqQuestion": "He was proved guilty ___ treason.",
+        "mcqAnswer": "of",
+        "mcqDistractors": [
+          "for",
+          "with",
+          "by"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "prepositions",
+    "packNumber": 2,
+    "title": "Essential 'To' Prepositions",
+    "banglaSubtitle": "সবচেয়ে কমন 'to' প্রিপজিশন",
+    "words": [
+      {
+        "id": "prepositions-2-1",
+        "word": "Accustomed to",
+        "pos": "prep",
+        "bangla": "অভ্যস্ত",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Accustomed + to + noun/V-ing (কোনো কিছুতে অভ্যস্ত)",
+        "secondaryNote": "এখানে 'to' প্রিপজিশন, তাই এর পর verb হলে V-ing বসে",
+        "example": "I am accustomed to waking up early.",
+        "exampleBn": "আমি ভোরে ঘুম থেকে উঠতে অভ্যস্ত।",
+        "mcqQuestion": "She is not accustomed ___ such hard labor.",
+        "mcqAnswer": "to",
+        "mcqDistractors": [
+          "with",
+          "in",
+          "for"
+        ]
+      },
+      {
+        "id": "prepositions-2-2",
+        "word": "Addicted to",
+        "pos": "prep",
+        "bangla": "আসক্ত (মন্দ কাজে)",
+        "examTags": [
+          "BCS",
+          "Medical",
+          "Primary"
+        ],
+        "primaryNote": "Addicted + to (খারাপ অভ্যাসে আসক্ত)",
+        "secondaryNote": "ভালো কাজে নিবেদিত বোঝালে Devoted to বসে",
+        "example": "Many youths are addicted to mobile games.",
+        "exampleBn": "অনেক তরুণ মোবাইল গেমে আসক্ত।",
+        "mcqQuestion": "He became addicted ___ gambling in his youth.",
+        "mcqAnswer": "to",
+        "mcqDistractors": [
+          "in",
+          "with",
+          "on"
+        ]
+      },
+      {
+        "id": "prepositions-2-3",
+        "word": "Adhere to",
+        "pos": "prep",
+        "bangla": "লেগে থাকা বা মেনে চলা",
+        "examTags": [
+          "BCS",
+          "DU",
+          "IBA"
+        ],
+        "primaryNote": "Adhere + to (নীতি, নিয়ম বা আদর্শে অটল থাকা)",
+        "secondaryNote": "Stick to এবং Cling to-এর মতোই প্রিপজিশন 'to' নেয়",
+        "example": "We must adhere to our principles.",
+        "exampleBn": "আমাদের অবশ্যই আমাদের নীতিতে অটল থাকতে হবে।",
+        "mcqQuestion": "All members must adhere ___ the club's constitution.",
+        "mcqAnswer": "to",
+        "mcqDistractors": [
+          "with",
+          "by",
+          "on"
+        ]
+      },
+      {
+        "id": "prepositions-2-4",
+        "word": "Adjacent to",
+        "pos": "prep",
+        "bangla": "সংলগ্ন বা পাশেই",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Adjacent + to (কোনো স্থানের ঠিক পাশেই অবস্থিত)",
+        "secondaryNote": "Contiguous to ও Next to-ও একই অর্থ দেয়",
+        "example": "His house is adjacent to the mosque.",
+        "exampleBn": "তার বাড়িটি মসজিদ সংলগ্ন।",
+        "mcqQuestion": "The library is adjacent ___ the main auditorium.",
+        "mcqAnswer": "to",
+        "mcqDistractors": [
+          "with",
+          "by",
+          "near"
+        ]
+      },
+      {
+        "id": "prepositions-2-5",
+        "word": "Amenable to",
+        "pos": "prep",
+        "bangla": "বশ্যতা স্বীকারকারী বা অনুগত",
+        "examTags": [
+          "BCS",
+          "IBA",
+          "Bank"
+        ],
+        "primaryNote": "Amenable + to (যুক্তি বা নিয়ন্ত্রণের প্রতি নমনীয়)",
+        "secondaryNote": "ব্যাংক ও আইবিএ পরীক্ষায় অত্যন্ত জনপ্রিয় শব্দ",
+        "example": "He is amenable to reason.",
+        "exampleBn": "সে যুক্তির প্রতি শ্রদ্ধাশীল।",
+        "mcqQuestion": "The new employee is amenable ___ constructive criticism.",
+        "mcqAnswer": "to",
+        "mcqDistractors": [
+          "for",
+          "with",
+          "by"
+        ]
+      },
+      {
+        "id": "prepositions-2-6",
+        "word": "Conducive to",
+        "pos": "prep",
+        "bangla": "সহায়ক বা উপকারী",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Medical"
+        ],
+        "primaryNote": "Conducive + to (কোনো ভালো ফলের জন্য সহায়ক)",
+        "secondaryNote": "ভুল করে 'for' বসাবেন না; সর্বদা 'to' বসে",
+        "example": "Early rising is conducive to health.",
+        "exampleBn": "ভোরে ওঠা স্বাস্থ্যের জন্য উপকারী।",
+        "mcqQuestion": "A quiet environment is conducive ___ deep study.",
+        "mcqAnswer": "to",
+        "mcqDistractors": [
+          "for",
+          "with",
+          "in"
+        ]
+      },
+      {
+        "id": "prepositions-2-7",
+        "word": "Detrimental to",
+        "pos": "prep",
+        "bangla": "ক্ষতিকর",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Detrimental + to (স্বাস্থ্য বা স্বার্থের জন্য ক্ষতিকর)",
+        "secondaryNote": "Harmful to ও Prejudicial to-এর সমার্থক",
+        "example": "Smoking is detrimental to health.",
+        "exampleBn": "ধূমপান স্বাস্থ্যের জন্য ক্ষতিকর।",
+        "mcqQuestion": "Excessive screen time is detrimental ___ eyesight.",
+        "mcqAnswer": "to",
+        "mcqDistractors": [
+          "for",
+          "of",
+          "against"
+        ]
+      },
+      {
+        "id": "prepositions-2-8",
+        "word": "Indifferent to",
+        "pos": "prep",
+        "bangla": "উদাসীন",
+        "examTags": [
+          "BCS",
+          "DU",
+          "GST"
+        ],
+        "primaryNote": "Indifferent + to (কোনো বিষয়ে আগ্রহহীন বা উদাসীন)",
+        "secondaryNote": "Apathetic to-এর সাথেও একইভাবে 'to' বসে",
+        "example": "He is indifferent to praise or blame.",
+        "exampleBn": "সে প্রশংসা বা নিন্দার প্রতি উদাসীন।",
+        "mcqQuestion": "You cannot remain indifferent ___ the suffering of others.",
+        "mcqAnswer": "to",
+        "mcqDistractors": [
+          "about",
+          "with",
+          "for"
+        ]
+      },
+      {
+        "id": "prepositions-2-9",
+        "word": "Injurious to",
+        "pos": "prep",
+        "bangla": "ক্ষতিকর বা অপকারী",
+        "examTags": [
+          "Medical",
+          "Primary",
+          "NTRCA"
+        ],
+        "primaryNote": "Injurious + to (শরীর বা মনের জন্য ক্ষতিকর)",
+        "secondaryNote": "মেডিক্যাল ও প্রাইমারি পরীক্ষার ক্লাসিক প্রশ্ন",
+        "example": "Junk food is injurious to health.",
+        "exampleBn": "জাঙ্ক ফুড স্বাস্থ্যের জন্য ক্ষতিকর।",
+        "mcqQuestion": "Polluted water is injurious ___ human health.",
+        "mcqAnswer": "to",
+        "mcqDistractors": [
+          "for",
+          "with",
+          "in"
+        ]
+      },
+      {
+        "id": "prepositions-2-10",
+        "word": "Yield to",
+        "pos": "prep",
+        "bangla": "নতি স্বীকার করা",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Yield + to (চাপ বা প্রলোভনের কাছে নতি স্বীকার করা)",
+        "secondaryNote": "Succumb to ও Submit to একই অর্থে ব্যবহৃত হয়",
+        "example": "Never yield to temptation.",
+        "exampleBn": "কখনো প্রলোভনের কাছে নতি স্বীকার করো না।",
+        "mcqQuestion": "The soldiers refused to yield ___ the enemy.",
+        "mcqAnswer": "to",
+        "mcqDistractors": [
+          "before",
+          "with",
+          "against"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "prepositions",
+    "packNumber": 3,
+    "title": "Essential 'With' Prepositions",
+    "banglaSubtitle": "সবচেয়ে কমন 'with' প্রিপজিশন",
+    "words": [
+      {
+        "id": "prepositions-3-1",
+        "word": "Acquainted with",
+        "pos": "prep",
+        "bangla": "পরিচিত",
+        "examTags": [
+          "BCS",
+          "DU",
+          "GST"
+        ],
+        "primaryNote": "Acquainted + with (কোনো ব্যক্তি বা বিষয়ের সাথে পরিচিত)",
+        "secondaryNote": "Known-এর সাথে to বসে, কিন্তু Acquainted-এর সাথে with",
+        "example": "I am not acquainted with him.",
+        "exampleBn": "আমি তার সাথে পরিচিত নই।",
+        "mcqQuestion": "She is well acquainted ___ the local customs.",
+        "mcqAnswer": "with",
+        "mcqDistractors": [
+          "to",
+          "about",
+          "of"
+        ]
+      },
+      {
+        "id": "prepositions-3-2",
+        "word": "Affiliated with",
+        "pos": "prep",
+        "bangla": "অধিভুক্ত বা সংযুক্ত",
+        "examTags": [
+          "BCS",
+          "Bank",
+          "DU"
+        ],
+        "primaryNote": "Affiliated + with/to (প্রতিষ্ঠান বা সংগঠনের সাথে যুক্ত)",
+        "secondaryNote": "আধুনিক ও ব্যাংক পরীক্ষায় 'affiliated with' সবচেয়ে স্ট্যান্ডার্ড",
+        "example": "The college is affiliated with the university.",
+        "exampleBn": "কলেজটি বিশ্ববিদ্যালয়ের অধিভুক্ত।",
+        "mcqQuestion": "This research institute is affiliated ___ the Ministry of Science.",
+        "mcqAnswer": "with",
+        "mcqDistractors": [
+          "in",
+          "by",
+          "for"
+        ]
+      },
+      {
+        "id": "prepositions-3-3",
+        "word": "Compatible with",
+        "pos": "prep",
+        "bangla": "সামঞ্জস্যপূর্ণ বা উপযোগী",
+        "examTags": [
+          "BCS",
+          "Bank",
+          "IBA"
+        ],
+        "primaryNote": "Compatible + with (অন্য কিছুর সাথে মানানসই)",
+        "secondaryNote": "Consistent with-ও একই অর্থে ব্যবহৃত হয়",
+        "example": "This software is compatible with my laptop.",
+        "exampleBn": "এই সফটওয়্যারটি আমার ল্যাপটপের সাথে সামঞ্জস্যপূর্ণ।",
+        "mcqQuestion": "His actions are not compatible ___ his words.",
+        "mcqAnswer": "with",
+        "mcqDistractors": [
+          "to",
+          "for",
+          "of"
+        ]
+      },
+      {
+        "id": "prepositions-3-4",
+        "word": "Comply with",
+        "pos": "prep",
+        "bangla": "মেনে চলা বা সম্মত হওয়া",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Comply + with (আইন, আদেশ বা অনুরোধ মেনে চলা)",
+        "secondaryNote": "Abide by-এর সাথে গুলিয়ে ফেলবেন না; Comply + with",
+        "example": "You must comply with the regulations.",
+        "exampleBn": "তোমাকে অবশ্যই বিধিমালা মেনে চলতে হবে।",
+        "mcqQuestion": "All factories must comply ___ safety standards.",
+        "mcqAnswer": "with",
+        "mcqDistractors": [
+          "by",
+          "to",
+          "on"
+        ]
+      },
+      {
+        "id": "prepositions-3-5",
+        "word": "Concur with",
+        "pos": "prep",
+        "bangla": "একমত হওয়া",
+        "examTags": [
+          "BCS",
+          "IBA",
+          "Bank"
+        ],
+        "primaryNote": "Concur + with (ব্যক্তির সাথে মতৈক্যে পৌঁছানো)",
+        "secondaryNote": "বিষয়ের ক্ষেত্রে 'concur in' ব্যবহৃত হতে পারে",
+        "example": "I fully concur with the chairman.",
+        "exampleBn": "আমি চেয়ারম্যানের সাথে পুরোপুরি একমত।",
+        "mcqQuestion": "The committee members concurred ___ the director on this issue.",
+        "mcqAnswer": "with",
+        "mcqDistractors": [
+          "to",
+          "on",
+          "by"
+        ]
+      },
+      {
+        "id": "prepositions-3-6",
+        "word": "Cope with",
+        "pos": "prep",
+        "bangla": "খাপ খাইয়ে নেওয়া বা সামলে ওঠা",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Medical"
+        ],
+        "primaryNote": "Cope + with (কঠিন পরিস্থিতি সামাল দেওয়া)",
+        "secondaryNote": "ভুলেও 'cope up with' ব্যবহার করবেন না — এটি ভুল ইংরেজি!",
+        "example": "She learned to cope with stress.",
+        "exampleBn": "সে মানসিক চাপ সামলাতে শিখেছে।",
+        "mcqQuestion": "It is hard to cope ___ the rising cost of living.",
+        "mcqAnswer": "with",
+        "mcqDistractors": [
+          "up with",
+          "for",
+          "to"
+        ]
+      },
+      {
+        "id": "prepositions-3-7",
+        "word": "Dispense with",
+        "pos": "prep",
+        "bangla": "বাদ দেওয়া বা ছাড়াই চলা",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Dispense + with (কোনো কিছু বাদ দিয়ে কাজ চালানো)",
+        "secondaryNote": "অর্থ: Do without — বিসিএসের অত্যন্ত কমন প্রশ্ন",
+        "example": "We can dispense with formalities.",
+        "exampleBn": "আমরা আনুষ্ঠানিকতা বাদ দিতে পারি।",
+        "mcqQuestion": "Let us dispense ___ unnecessary ceremonies.",
+        "mcqAnswer": "with",
+        "mcqDistractors": [
+          "from",
+          "of",
+          "off"
+        ]
+      },
+      {
+        "id": "prepositions-3-8",
+        "word": "Endowed with",
+        "pos": "prep",
+        "bangla": "ভূষিত বা আশীর্বাদপুষ্ট",
+        "examTags": [
+          "BCS",
+          "DU",
+          "GST"
+        ],
+        "primaryNote": "Endowed + with (প্রাকৃতিক গুণ বা প্রতিভায় ভূষিত)",
+        "secondaryNote": "Blessed with ও Gifted with একই প্যাটার্ন অনুসরণ করে",
+        "example": "She is endowed with a melodious voice.",
+        "exampleBn": "সে এক সুমধুর কণ্ঠের অধিকারী।",
+        "mcqQuestion": "Bangladesh is endowed ___ fertile soil and rivers.",
+        "mcqAnswer": "with",
+        "mcqDistractors": [
+          "by",
+          "of",
+          "in"
+        ]
+      },
+      {
+        "id": "prepositions-3-9",
+        "word": "Infested with",
+        "pos": "prep",
+        "bangla": "উপদ্রুত বা পরিপূর্ণ (ক্ষতিকর কিছুতে)",
+        "examTags": [
+          "BCS",
+          "Medical",
+          "DU"
+        ],
+        "primaryNote": "Infested + with (পোকামাকড়, ইঁদুর বা দস্যুতে ভরা)",
+        "secondaryNote": "সর্বদা নেতিবাচক বা ক্ষতিকর প্রাণীর আধিক্যে বসে",
+        "example": "The old house was infested with rats.",
+        "exampleBn": "পুরনো বাড়িটি ইঁদুরের উপদ্রবে ভরা ছিল।",
+        "mcqQuestion": "The forest is infested ___ poisonous snakes.",
+        "mcqAnswer": "with",
+        "mcqDistractors": [
+          "by",
+          "of",
+          "in"
+        ]
+      },
+      {
+        "id": "prepositions-3-10",
+        "word": "Replete with",
+        "pos": "prep",
+        "bangla": "পরিপূর্ণ",
+        "examTags": [
+          "BCS",
+          "IBA",
+          "Bank"
+        ],
+        "primaryNote": "Replete + with (কোনো কিছুতে কানায় কানায় পূর্ণ)",
+        "secondaryNote": "Full-এর সাথে of, কিন্তু Filled ও Replete-এর সাথে with",
+        "example": "The book is replete with useful examples.",
+        "exampleBn": "বইটি উপকারী উদাহরণে পরিপূর্ণ।",
+        "mcqQuestion": "History is replete ___ tales of courage and sacrifice.",
+        "mcqAnswer": "with",
+        "mcqDistractors": [
+          "of",
+          "in",
+          "by"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "prepositions",
+    "packNumber": 4,
+    "title": "Essential 'For' Prepositions",
+    "banglaSubtitle": "সবচেয়ে কমন 'for' প্রিপজিশন",
+    "words": [
+      {
+        "id": "prepositions-4-1",
+        "word": "Accountable for",
+        "pos": "prep",
+        "bangla": "দায়ী বা জবাবদিহি করতে বাধ্য",
+        "examTags": [
+          "BCS",
+          "Bank",
+          "DU"
+        ],
+        "primaryNote": "Accountable + for (কোনো কাজের জন্য দায়ী)",
+        "secondaryNote": "ব্যক্তির কাছে জবাবদিহি বোঝালে Accountable to person বসে",
+        "example": "We are accountable for our actions.",
+        "exampleBn": "আমরা আমাদের কাজের জন্য দায়ী।",
+        "mcqQuestion": "The manager is accountable ___ the financial loss.",
+        "mcqAnswer": "for",
+        "mcqDistractors": [
+          "to",
+          "of",
+          "with"
+        ]
+      },
+      {
+        "id": "prepositions-4-2",
+        "word": "Apologize for",
+        "pos": "prep",
+        "bangla": "ক্ষমা চাওয়া (কোনো ভুলের জন্য)",
+        "examTags": [
+          "BCS",
+          "Primary",
+          "GST"
+        ],
+        "primaryNote": "Apologize + for (ভুলের জন্য ক্ষমা চাওয়া)",
+        "secondaryNote": "ব্যক্তির কাছে ক্ষমা চাইলে Apologize to person বসে",
+        "example": "He apologized for being late.",
+        "exampleBn": "সে দেরি হওয়ার জন্য ক্ষমা চাইল।",
+        "mcqQuestion": "You must apologize ___ your careless mistake.",
+        "mcqAnswer": "for",
+        "mcqDistractors": [
+          "to",
+          "about",
+          "of"
+        ]
+      },
+      {
+        "id": "prepositions-4-3",
+        "word": "Atone for",
+        "pos": "prep",
+        "bangla": "প্রায়শ্চিত্ত করা",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Atone + for (পাপ বা ভুলের প্রায়শ্চিত্ত করা)",
+        "secondaryNote": "বিসিএস ও ঢাবির খুবই প্রিয় একটি শব্দ",
+        "example": "He tried to atone for his past sins.",
+        "exampleBn": "সে তার অতীত পাপের প্রায়শ্চিত্ত করার চেষ্টা করেছিল।",
+        "mcqQuestion": "Nothing can atone ___ such a cruel betrayal.",
+        "mcqAnswer": "for",
+        "mcqDistractors": [
+          "of",
+          "to",
+          "with"
+        ]
+      },
+      {
+        "id": "prepositions-4-4",
+        "word": "Compensate for",
+        "pos": "prep",
+        "bangla": "ক্ষতিপূরণ দেওয়া",
+        "examTags": [
+          "BCS",
+          "Bank",
+          "DU"
+        ],
+        "primaryNote": "Compensate + for (ক্ষতির বিনিময়ে ক্ষতিপূরণ দেওয়া)",
+        "secondaryNote": "Make up for-এর সমার্থক",
+        "example": "Nothing can compensate for the loss of time.",
+        "exampleBn": "সময়ের ক্ষতির কোনো ক্ষতিপূরণ হয় না।",
+        "mcqQuestion": "The insurer will compensate ___ the damaged goods.",
+        "mcqAnswer": "for",
+        "mcqDistractors": [
+          "to",
+          "with",
+          "of"
+        ]
+      },
+      {
+        "id": "prepositions-4-5",
+        "word": "Eligible for",
+        "pos": "prep",
+        "bangla": "যোগ্য বা উপযুক্ত",
+        "examTags": [
+          "BCS",
+          "Bank",
+          "Primary"
+        ],
+        "primaryNote": "Eligible + for (কোনো পদ বা সুবিধার জন্য যোগ্য)",
+        "secondaryNote": "Illegible (অস্পষ্ট লেখা)-এর সাথে বানান গুলাবেন না",
+        "example": "He is eligible for the post.",
+        "exampleBn": "সে পদটির জন্য যোগ্য।",
+        "mcqQuestion": "Only graduates are eligible ___ this scholarship.",
+        "mcqAnswer": "for",
+        "mcqDistractors": [
+          "to",
+          "of",
+          "in"
+        ]
+      },
+      {
+        "id": "prepositions-4-6",
+        "word": "Long for",
+        "pos": "prep",
+        "bangla": "তীব্র আকাঙ্ক্ষা করা",
+        "examTags": [
+          "BCS",
+          "DU",
+          "GST"
+        ],
+        "primaryNote": "Long + for (কোনো কিছুর জন্য আকুল হওয়া)",
+        "secondaryNote": "এখানে 'long' একটি Verb, Adjective নয়",
+        "example": "People long for peace and stability.",
+        "exampleBn": "মানুষ শান্তি ও স্থিতিশীলতার জন্য আকুল।",
+        "mcqQuestion": "The exile longed ___ his native village.",
+        "mcqAnswer": "for",
+        "mcqDistractors": [
+          "to",
+          "after",
+          "of"
+        ]
+      },
+      {
+        "id": "prepositions-4-7",
+        "word": "Notorious for",
+        "pos": "prep",
+        "bangla": "কুখ্যাত",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Medical"
+        ],
+        "primaryNote": "Notorious + for (কোনো মন্দ কাজের জন্য কুখ্যাত)",
+        "secondaryNote": "ভালো কাজের জন্য বিখ্যাত হলে Famous for বসে",
+        "example": "The area is notorious for traffic jams.",
+        "exampleBn": "এলাকাটি যানজটের জন্য কুখ্যাত।",
+        "mcqQuestion": "That gang is notorious ___ highway robbery.",
+        "mcqAnswer": "for",
+        "mcqDistractors": [
+          "in",
+          "of",
+          "with"
+        ]
+      },
+      {
+        "id": "prepositions-4-8",
+        "word": "Qualified for",
+        "pos": "prep",
+        "bangla": "যোগ্যতাসম্পন্ন",
+        "examTags": [
+          "Bank",
+          "Primary",
+          "NTRCA"
+        ],
+        "primaryNote": "Qualified + for (কোনো পদের জন্য প্রয়োজনীয় যোগ্যতা থাকা)",
+        "secondaryNote": "Fit for এবং Suitable for-এর মতোই 'for' নেয়",
+        "example": "She is well qualified for the job.",
+        "exampleBn": "সে চাকরিটির জন্য সম্পূর্ণ যোগ্য।",
+        "mcqQuestion": "He is highly qualified ___ the teaching position.",
+        "mcqAnswer": "for",
+        "mcqDistractors": [
+          "to",
+          "in",
+          "with"
+        ]
+      },
+      {
+        "id": "prepositions-4-9",
+        "word": "Vouch for",
+        "pos": "prep",
+        "bangla": "জামিন হওয়া বা নিশ্চয়তা দেওয়া",
+        "examTags": [
+          "BCS",
+          "IBA",
+          "Bank"
+        ],
+        "primaryNote": "Vouch + for (কারো সততা বা সত্যতার নিশ্চয়তা দেওয়া)",
+        "secondaryNote": "ব্যাংক ও আইবিএ পরীক্ষায় প্রায়ই আসে",
+        "example": "I can vouch for his honesty.",
+        "exampleBn": "আমি তার সততার নিশ্চয়তা দিতে পারি।",
+        "mcqQuestion": "Can anyone vouch ___ the authenticity of this document?",
+        "mcqAnswer": "for",
+        "mcqDistractors": [
+          "of",
+          "to",
+          "by"
+        ]
+      },
+      {
+        "id": "prepositions-4-10",
+        "word": "Yearn for",
+        "pos": "prep",
+        "bangla": "ব্যাকুল হয়ে চাওয়া",
+        "examTags": [
+          "BCS",
+          "DU",
+          "IBA"
+        ],
+        "primaryNote": "Yearn + for (গভীর আবেগ নিয়ে কোনো কিছু চাওয়া)",
+        "secondaryNote": "Crave for ও Long for-এর সমার্থক",
+        "example": "She yearned for her mother's affection.",
+        "exampleBn": "সে তার মায়ের স্নেহের জন্য ব্যাকুল ছিল।",
+        "mcqQuestion": "Every captive yearns ___ freedom.",
+        "mcqAnswer": "for",
+        "mcqDistractors": [
+          "to",
+          "with",
+          "of"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "prepositions",
+    "packNumber": 5,
+    "title": "Essential 'In' Prepositions",
+    "banglaSubtitle": "সবচেয়ে কমন 'in' প্রিপজিশন",
+    "words": [
+      {
+        "id": "prepositions-5-1",
+        "word": "Absorbed in",
+        "pos": "prep",
+        "bangla": "নিমগ্ন বা মগ্ন",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Primary"
+        ],
+        "primaryNote": "Absorbed + in (কোনো চিন্তা বা কাজে গভীরভাবে মগ্ন)",
+        "secondaryNote": "Immersed in ও Engrossed in একই অর্থ দেয়",
+        "example": "He was absorbed in deep thought.",
+        "exampleBn": "সে গভীর চিন্তায় মগ্ন ছিল।",
+        "mcqQuestion": "She was completely absorbed ___ reading the novel.",
+        "mcqAnswer": "in",
+        "mcqDistractors": [
+          "at",
+          "with",
+          "on"
+        ]
+      },
+      {
+        "id": "prepositions-5-2",
+        "word": "Accomplished in",
+        "pos": "prep",
+        "bangla": "দক্ষ বা পারদর্শী",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Accomplished + in (শিল্প, সংগীত বা কোনো বিদ্যায় দক্ষ)",
+        "secondaryNote": "Skilled in-এর মতোই 'in' গ্রহণ করে",
+        "example": "She is accomplished in classical music.",
+        "exampleBn": "সে শাস্ত্রীয় সংগীতে পারদর্শী।",
+        "mcqQuestion": "The artist is accomplished ___ watercolor painting.",
+        "mcqAnswer": "in",
+        "mcqDistractors": [
+          "at",
+          "with",
+          "of"
+        ]
+      },
+      {
+        "id": "prepositions-5-3",
+        "word": "Confide in",
+        "pos": "prep",
+        "bangla": "বিশ্বাস করে গোপন কথা বলা",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Confide + in (ব্যক্তির ওপর আস্থা রেখে গোপন কথা বলা)",
+        "secondaryNote": "বিষয়ের ক্ষেত্রে 'confide something to someone' বসে",
+        "example": "You can confide in your true friend.",
+        "exampleBn": "তুমি তোমার প্রকৃত বন্ধুর কাছে গোপন কথা বলতে পারো।",
+        "mcqQuestion": "She felt she could confide ___ her elder sister.",
+        "mcqAnswer": "in",
+        "mcqDistractors": [
+          "to",
+          "with",
+          "on"
+        ]
+      },
+      {
+        "id": "prepositions-5-4",
+        "word": "Deficient in",
+        "pos": "prep",
+        "bangla": "ঘাটতি বা অভাবযুক্ত",
+        "examTags": [
+          "BCS",
+          "Medical",
+          "DU"
+        ],
+        "primaryNote": "Deficient + in (কোনো গুণ বা পুষ্টির ঘাটতি থাকা)",
+        "secondaryNote": "Deficiency-এর সাথে of বসে (Deficiency of vitamin)",
+        "example": "The soil is deficient in nitrogen.",
+        "exampleBn": "মাটিতে নাইট্রোজেনের ঘাটতি রয়েছে।",
+        "mcqQuestion": "His diet is deficient ___ essential vitamins.",
+        "mcqAnswer": "in",
+        "mcqDistractors": [
+          "of",
+          "with",
+          "from"
+        ]
+      },
+      {
+        "id": "prepositions-5-5",
+        "word": "Engrossed in",
+        "pos": "prep",
+        "bangla": "একান্তভাবে মগ্ন",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Engrossed + in (কোনো কাজে পুরোপুরি ডুবে থাকা)",
+        "secondaryNote": "বিসিএস ও ঢাবি ভর্তি পরীক্ষার কমন শব্দ",
+        "example": "The students were engrossed in their project.",
+        "exampleBn": "শিক্ষার্থীরা তাদের প্রজেক্টে ডুবে ছিল।",
+        "mcqQuestion": "He was so engrossed ___ his work that he forgot lunch.",
+        "mcqAnswer": "in",
+        "mcqDistractors": [
+          "with",
+          "on",
+          "at"
+        ]
+      },
+      {
+        "id": "prepositions-5-6",
+        "word": "Excel in",
+        "pos": "prep",
+        "bangla": "শ্রেষ্ঠত্ব অর্জন করা",
+        "examTags": [
+          "BCS",
+          "GST",
+          "Bank"
+        ],
+        "primaryNote": "Excel + in (কোনো ক্ষেত্রে অন্যদের চেয়ে ভালো করা)",
+        "secondaryNote": "Excel at-ও ব্যবহৃত হয়, তবে BD পরীক্ষায় Excel in সর্বাধিক গৃহীত",
+        "example": "She excels in mathematics.",
+        "exampleBn": "সে গণিতে অসাধারণ দক্ষ।",
+        "mcqQuestion": "He has always excelled ___ public speaking.",
+        "mcqAnswer": "in",
+        "mcqDistractors": [
+          "on",
+          "with",
+          "by"
+        ]
+      },
+      {
+        "id": "prepositions-5-7",
+        "word": "Indulge in",
+        "pos": "prep",
+        "bangla": "আসক্ত হওয়া বা প্রশ্রয় দেওয়া",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Indulge + in (বিলাসিতা বা মন্দ অভ্যাস করা)",
+        "secondaryNote": "Indulgent-এর সাথে to বসে (Indulgent to children)",
+        "example": "Do not indulge in idle gossip.",
+        "exampleBn": "অলস গালগল্পে মত্ত হয়ো না।",
+        "mcqQuestion": "He refused to indulge ___ corrupt practices.",
+        "mcqAnswer": "in",
+        "mcqDistractors": [
+          "with",
+          "to",
+          "into"
+        ]
+      },
+      {
+        "id": "prepositions-5-8",
+        "word": "Persist in",
+        "pos": "prep",
+        "bangla": "অবিচল থাকা বা লেগে থাকা",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Medical"
+        ],
+        "primaryNote": "Persist + in (বাধা সত্ত্বেও কোনো কাজে লেগে থাকা)",
+        "secondaryNote": "Insist-এর সাথে on, কিন্তু Persist-এর সাথে in বসে!",
+        "example": "He persisted in asking the same question.",
+        "exampleBn": "সে একই প্রশ্ন করতেই থাকল।",
+        "mcqQuestion": "If you persist ___ your efforts, you will succeed.",
+        "mcqAnswer": "in",
+        "mcqDistractors": [
+          "on",
+          "with",
+          "at"
+        ]
+      },
+      {
+        "id": "prepositions-5-9",
+        "word": "Proficient in",
+        "pos": "prep",
+        "bangla": "দক্ষ বা অভিজ্ঞ",
+        "examTags": [
+          "BCS",
+          "Bank",
+          "NTRCA"
+        ],
+        "primaryNote": "Proficient + in (কোনো ভাষা বা কাজে দক্ষ)",
+        "secondaryNote": "Efficient in-এর মতোই 'in' গ্রহণ করে",
+        "example": "She is proficient in spoken English.",
+        "exampleBn": "সে স্পোকেন ইংরেজিতে দক্ষ।",
+        "mcqQuestion": "Applicants must be proficient ___ computer operations.",
+        "mcqAnswer": "in",
+        "mcqDistractors": [
+          "at",
+          "with",
+          "for"
+        ]
+      },
+      {
+        "id": "prepositions-5-10",
+        "word": "Versed in",
+        "pos": "prep",
+        "bangla": "সুপণ্ডিত বা অভিজ্ঞ",
+        "examTags": [
+          "BCS",
+          "DU",
+          "IBA"
+        ],
+        "primaryNote": "Versed + in (কোনো বিষয়ে গভীর জ্ঞানসম্পন্ন)",
+        "secondaryNote": "সাধারণত 'well versed in' রূপে ব্যবহৃত হয়",
+        "example": "He is well versed in constitutional law.",
+        "exampleBn": "তিনি সাংবিধানিক আইনে সুপণ্ডিত।",
+        "mcqQuestion": "The professor is deeply versed ___ ancient history.",
+        "mcqAnswer": "in",
+        "mcqDistractors": [
+          "on",
+          "with",
+          "at"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "prepositions",
+    "packNumber": 6,
+    "title": "Essential 'At' & 'On' Prepositions",
+    "banglaSubtitle": "সবচেয়ে কমন 'at' ও 'on' প্রিপজিশন",
+    "words": [
+      {
+        "id": "prepositions-6-1",
+        "word": "Adept at",
+        "pos": "prep",
+        "bangla": "সুদক্ষ",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Adept + at/in (কোনো কাজে অত্যন্ত দক্ষ)",
+        "secondaryNote": "Adapt to (খাপ খাওয়ানো) ও Adopt (গ্রহণ করা)-এর সাথে গুলাবেন না",
+        "example": "She is adept at solving complex problems.",
+        "exampleBn": "সে জটিল সমস্যা সমাধানে সুদক্ষ।",
+        "mcqQuestion": "He is quite adept ___ negotiating tough deals.",
+        "mcqAnswer": "at",
+        "mcqDistractors": [
+          "with",
+          "to",
+          "for"
+        ]
+      },
+      {
+        "id": "prepositions-6-2",
+        "word": "Astonished at",
+        "pos": "prep",
+        "bangla": "বিস্মিত",
+        "examTags": [
+          "BCS",
+          "Primary",
+          "GST"
+        ],
+        "primaryNote": "Astonished + at (কোনো ঘটনা বা খবরে বিস্মিত)",
+        "secondaryNote": "Amazed at, Surprised at ও Wondered at একই নিয়ম মানে",
+        "example": "We were astonished at his sudden arrival.",
+        "exampleBn": "তার হঠাৎ আগমনে আমরা বিস্মিত হয়েছিলাম।",
+        "mcqQuestion": "Everyone was astonished ___ the magician's trick.",
+        "mcqAnswer": "at",
+        "mcqDistractors": [
+          "with",
+          "in",
+          "on"
+        ]
+      },
+      {
+        "id": "prepositions-6-3",
+        "word": "Good at",
+        "pos": "prep",
+        "bangla": "দক্ষ (কোনো বিষয়ে)",
+        "examTags": [
+          "BCS",
+          "Primary",
+          "NTRCA"
+        ],
+        "primaryNote": "Good + at (কোনো বিষয় বা কাজে দক্ষ)",
+        "secondaryNote": "ভুল করে 'good in English' বলবেন না; সঠিক হলো 'good at English'",
+        "example": "Rina is very good at mathematics.",
+        "exampleBn": "রিনা গণিতে খুব ভালো।",
+        "mcqQuestion": "My younger brother is very good ___ chess.",
+        "mcqAnswer": "at",
+        "mcqDistractors": [
+          "in",
+          "on",
+          "with"
+        ]
+      },
+      {
+        "id": "prepositions-6-4",
+        "word": "Marvel at",
+        "pos": "prep",
+        "bangla": "বিস্ময় প্রকাশ করা",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Marvel + at (কোনো কিছুর সৌন্দর্য বা দক্ষতায় অবাক হওয়া)",
+        "secondaryNote": "Wonder at-এর সমার্থক",
+        "example": "Tourists marvel at the beauty of Sundarbans.",
+        "exampleBn": "পর্যটকরা সুন্দরবনের সৌন্দর্যে বিস্মিত হয়।",
+        "mcqQuestion": "We marveled ___ the precision of the ancient architecture.",
+        "mcqAnswer": "at",
+        "mcqDistractors": [
+          "on",
+          "with",
+          "for"
+        ]
+      },
+      {
+        "id": "prepositions-6-5",
+        "word": "Sneer at",
+        "pos": "prep",
+        "bangla": "বিদ্রূপ বা উপহাস করা",
+        "examTags": [
+          "BCS",
+          "DU",
+          "IBA"
+        ],
+        "primaryNote": "Sneer + at (কাউকে তাচ্ছিল্য বা বিদ্রূপ করা)",
+        "secondaryNote": "Jeer at, Laugh at, Scoff at ও Mock at একইভাবে 'at' নেয়",
+        "example": "Never sneer at the poor.",
+        "exampleBn": "কখনো দরিদ্রদের উপহাস করো না।",
+        "mcqQuestion": "Critics initially sneered ___ his unconventional idea.",
+        "mcqAnswer": "at",
+        "mcqDistractors": [
+          "on",
+          "with",
+          "to"
+        ]
+      },
+      {
+        "id": "prepositions-6-6",
+        "word": "Bank on",
+        "pos": "prep",
+        "bangla": "নির্ভর করা",
+        "examTags": [
+          "BCS",
+          "Bank",
+          "DU"
+        ],
+        "primaryNote": "Bank + on (কারো সাহায্য বা সফলতার ওপর নির্ভর করা)",
+        "secondaryNote": "Count on, Depend on ও Rely on-এর সমার্থক",
+        "example": "You can always bank on my support.",
+        "exampleBn": "তুমি সবসময় আমার সমর্থনের ওপর নির্ভর করতে পারো।",
+        "mcqQuestion": "We are banking ___ good weather for the picnic.",
+        "mcqAnswer": "on",
+        "mcqDistractors": [
+          "in",
+          "at",
+          "with"
+        ]
+      },
+      {
+        "id": "prepositions-6-7",
+        "word": "Contingent on",
+        "pos": "prep",
+        "bangla": "নির্ভরশীল বা শর্তসাপেক্ষ",
+        "examTags": [
+          "BCS",
+          "IBA",
+          "Bank"
+        ],
+        "primaryNote": "Contingent + on/upon (কোনো শর্তের ওপর নির্ভরশীল)",
+        "secondaryNote": "ব্যাংক ও আইবিএ পরীক্ষার হাই-লেভেল প্রিপজিশন",
+        "example": "Our plan is contingent on the budget.",
+        "exampleBn": "আমাদের পরিকল্পনাটি বাজেটের ওপর নির্ভরশীল।",
+        "mcqQuestion": "The approval of the loan is contingent ___ proper collateral.",
+        "mcqAnswer": "on",
+        "mcqDistractors": [
+          "with",
+          "to",
+          "for"
+        ]
+      },
+      {
+        "id": "prepositions-6-8",
+        "word": "Embark on",
+        "pos": "prep",
+        "bangla": "নতুন কোনো কাজ বা যাত্রা শুরু করা",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Embark + on/upon (বড় কোনো উদ্যোগ বা যাত্রা শুরু করা)",
+        "secondaryNote": "ভর্তি ও ব্যাংক পরীক্ষায় প্রায়ই আসে",
+        "example": "She embarked on a new career.",
+        "exampleBn": "সে এক নতুন পেশাজীবন শুরু করল।",
+        "mcqQuestion": "The company is ready to embark ___ an ambitious project.",
+        "mcqAnswer": "on",
+        "mcqDistractors": [
+          "in",
+          "at",
+          "to"
+        ]
+      },
+      {
+        "id": "prepositions-6-9",
+        "word": "Insist on",
+        "pos": "prep",
+        "bangla": "জোর দেওয়া বা পীড়াপীড়ি করা",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Medical"
+        ],
+        "primaryNote": "Insist + on + noun/V-ing (কোনো বিষয়ে জোর দেওয়া)",
+        "secondaryNote": "Insist on-এর পর Verb আসলে V-ing হয় (insisted on going)",
+        "example": "He insisted on paying the bill.",
+        "exampleBn": "সে বিল পরিশোধ করার জন্য জোর দিল।",
+        "mcqQuestion": "My father insisted ___ my attending the seminar.",
+        "mcqAnswer": "on",
+        "mcqDistractors": [
+          "in",
+          "to",
+          "for"
+        ]
+      },
+      {
+        "id": "prepositions-6-10",
+        "word": "Rely on",
+        "pos": "prep",
+        "bangla": "আস্থা রাখা বা নির্ভর করা",
+        "examTags": [
+          "BCS",
+          "Primary",
+          "GST"
+        ],
+        "primaryNote": "Rely + on/upon (কারো বা কোনো কিছুর ওপর নির্ভর করা)",
+        "secondaryNote": "Depend on ও Count on-এর সমার্থক",
+        "example": "You should rely on your own strength.",
+        "exampleBn": "তোমার নিজের শক্তির ওপর নির্ভর করা উচিত।",
+        "mcqQuestion": "Do not rely ___ false promises.",
+        "mcqAnswer": "on",
+        "mcqDistractors": [
+          "in",
+          "with",
+          "at"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "prepositions",
+    "packNumber": 7,
+    "title": "Essential 'From' & 'By' Prepositions",
+    "banglaSubtitle": "সবচেয়ে কমন 'from' ও 'by' প্রিপজিশন",
+    "words": [
+      {
+        "id": "prepositions-7-1",
+        "word": "Abstain from",
+        "pos": "prep",
+        "bangla": "বিরত থাকা",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Medical"
+        ],
+        "primaryNote": "Abstain + from (মন্দ অভ্যাস, খাদ্য বা ভোটদান থেকে বিরত থাকা)",
+        "secondaryNote": "বিসিএস ও মেডিক্যাল পরীক্ষার অন্যতম কমন প্রশ্ন",
+        "example": "We should abstain from smoking.",
+        "exampleBn": "আমাদের ধূমপান থেকে বিরত থাকা উচিত।",
+        "mcqQuestion": "The doctor advised him to abstain ___ junk food.",
+        "mcqAnswer": "from",
+        "mcqDistractors": [
+          "of",
+          "with",
+          "off"
+        ]
+      },
+      {
+        "id": "prepositions-7-2",
+        "word": "Aloof from",
+        "pos": "prep",
+        "bangla": "দূরে থাকা বা বিচ্ছিন্ন",
+        "examTags": [
+          "BCS",
+          "DU",
+          "GST"
+        ],
+        "primaryNote": "Aloof + from (কোনো দল বা ঝামেলা থেকে দূরে থাকা)",
+        "secondaryNote": "সাধারণত 'keep aloof from' রূপে ব্যবহৃত হয়",
+        "example": "Keep aloof from bad company.",
+        "exampleBn": "অসৎ সঙ্গ থেকে দূরে থাকো।",
+        "mcqQuestion": "He always keeps himself aloof ___ office politics.",
+        "mcqAnswer": "from",
+        "mcqDistractors": [
+          "of",
+          "by",
+          "with"
+        ]
+      },
+      {
+        "id": "prepositions-7-3",
+        "word": "Debar from",
+        "pos": "prep",
+        "bangla": "নিষিদ্ধ বা বঞ্চিত করা",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Debar + from (কোনো অধিকার বা পরীক্ষা থেকে বহিষ্কার করা)",
+        "secondaryNote": "Prevent from ও Prohibit from-এর মতোই 'from + V-ing' নেয়",
+        "example": "He was debarred from sitting the exam.",
+        "exampleBn": "তাকে পরীক্ষায় বসা থেকে বিরত করা হয়েছিল।",
+        "mcqQuestion": "The player was debarred ___ participating in the tournament.",
+        "mcqAnswer": "from",
+        "mcqDistractors": [
+          "to",
+          "of",
+          "by"
+        ]
+      },
+      {
+        "id": "prepositions-7-4",
+        "word": "Desist from",
+        "pos": "prep",
+        "bangla": "ক্ষান্ত হওয়া বা বিরত থাকা",
+        "examTags": [
+          "BCS",
+          "IBA",
+          "Bank"
+        ],
+        "primaryNote": "Desist + from (কোনো কাজ করা থেকে ক্ষান্ত হওয়া)",
+        "secondaryNote": "Cease and desist আইনি ভাষাতেও বহুল ব্যবহৃত",
+        "example": "The court ordered him to desist from harassment.",
+        "exampleBn": "আদালত তাকে হয়রানি থেকে বিরত থাকার নির্দেশ দিলেন।",
+        "mcqQuestion": "Please desist ___ making such baseless accusations.",
+        "mcqAnswer": "from",
+        "mcqDistractors": [
+          "in",
+          "of",
+          "with"
+        ]
+      },
+      {
+        "id": "prepositions-7-5",
+        "word": "Refrain from",
+        "pos": "prep",
+        "bangla": "নিজেকে সংযত বা বিরত রাখা",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Primary"
+        ],
+        "primaryNote": "Refrain + from + V-ing (কোনো কাজ করা থেকে বিরত থাকা)",
+        "secondaryNote": "অর্থগতভাবে Abstain from-এর খুব কাছাকাছি",
+        "example": "Please refrain from talking in the library.",
+        "exampleBn": "অনুগ্রহ করে লাইব্রেরিতে কথা বলা থেকে বিরত থাকুন।",
+        "mcqQuestion": "Passengers are requested to refrain ___ smoking on board.",
+        "mcqAnswer": "from",
+        "mcqDistractors": [
+          "to",
+          "of",
+          "against"
+        ]
+      },
+      {
+        "id": "prepositions-7-6",
+        "word": "Abide by",
+        "pos": "prep",
+        "bangla": "মেনে চলা",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Medical"
+        ],
+        "primaryNote": "Abide + by (নিয়ম, আইন বা প্রতিশ্রুতি মেনে চলা)",
+        "secondaryNote": "ব্যক্তির সাথে থাকা বোঝালে Abide with এবং স্থানে থাকা বোঝালে Abide in/at বসে",
+        "example": "You must abide by the traffic rules.",
+        "exampleBn": "তোমাকে অবশ্যই ট্রাফিক নিয়ম মেনে চলতে হবে।",
+        "mcqQuestion": "Every citizen should abide ___ the law of the land.",
+        "mcqAnswer": "by",
+        "mcqDistractors": [
+          "with",
+          "to",
+          "on"
+        ]
+      },
+      {
+        "id": "prepositions-7-7",
+        "word": "Accompanied by",
+        "pos": "prep",
+        "bangla": "সঙ্গী হয়ে বা সাথে নিয়ে (ব্যক্তি)",
+        "examTags": [
+          "BCS",
+          "DU",
+          "GST"
+        ],
+        "primaryNote": "Accompanied + by (কোনো ব্যক্তির সাথে থাকা)",
+        "secondaryNote": "বস্তু বা ঘটনার সাথে যুক্ত হলে Accompanied with বসে (fever accompanied with headache)",
+        "example": "The minister was accompanied by his secretary.",
+        "exampleBn": "মন্ত্রীর সাথে তাঁর সচিব ছিলেন।",
+        "mcqQuestion": "She arrived at the function accompanied ___ her parents.",
+        "mcqAnswer": "by",
+        "mcqDistractors": [
+          "with",
+          "to",
+          "of"
+        ]
+      },
+      {
+        "id": "prepositions-7-8",
+        "word": "Bound by",
+        "pos": "prep",
+        "bangla": "আবদ্ধ বা বাধ্য",
+        "examTags": [
+          "BCS",
+          "Bank",
+          "DU"
+        ],
+        "primaryNote": "Bound + by (চুক্তি, আইন বা প্রতিশ্রুতিতে আবদ্ধ)",
+        "secondaryNote": "গন্তব্যের উদ্দেশ্যে যাত্রা বোঝালে Bound for বসে (bound for Dhaka)",
+        "example": "We are bound by the terms of the contract.",
+        "exampleBn": "আমরা চুক্তির শর্তে আবদ্ধ।",
+        "mcqQuestion": "As a doctor, he is bound ___ professional ethics.",
+        "mcqAnswer": "by",
+        "mcqDistractors": [
+          "with",
+          "for",
+          "to"
+        ]
+      },
+      {
+        "id": "prepositions-7-9",
+        "word": "Fascinated by",
+        "pos": "prep",
+        "bangla": "মুগ্ধ বা বিমোহিত",
+        "examTags": [
+          "DU",
+          "Bank",
+          "GST"
+        ],
+        "primaryNote": "Fascinated + by (কোনো দৃশ্য বা গল্পে মুগ্ধ)",
+        "secondaryNote": "Passive অর্থে ব্যক্তি বা বস্তুর দ্বারা মুগ্ধ বোঝাতে 'by' বসে",
+        "example": "The child was fascinated by the stars.",
+        "exampleBn": "শিশুটি তারাগুলো দেখে মুগ্ধ হয়েছিল।",
+        "mcqQuestion": "Foreign visitors are often fascinated ___ our hospitality.",
+        "mcqAnswer": "by",
+        "mcqDistractors": [
+          "in",
+          "on",
+          "to"
+        ]
+      },
+      {
+        "id": "prepositions-7-10",
+        "word": "Prompted by",
+        "pos": "prep",
+        "bangla": "অনুপ্রাণিত বা প্ররোচিত",
+        "examTags": [
+          "BCS",
+          "Bank",
+          "IBA"
+        ],
+        "primaryNote": "Prompted + by (কোনো আবেগ বা কারণে কোনো কাজ করতে উদ্বুদ্ধ)",
+        "secondaryNote": "Motivated by ও Driven by-এর সমার্থক",
+        "example": "He acted prompted by curiosity.",
+        "exampleBn": "সে কৌতূহলের বশবর্তী হয়ে কাজটি করেছিল।",
+        "mcqQuestion": "The donation was prompted ___ a deep sense of duty.",
+        "mcqAnswer": "by",
+        "mcqDistractors": [
+          "with",
+          "from",
+          "of"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "prepositions",
+    "packNumber": 8,
+    "title": "Confusing Preposition Pairs 1",
+    "banglaSubtitle": "কনফিউজিং প্রিপজিশন জোড়া (১)",
+    "words": [
+      {
+        "id": "prepositions-8-1",
+        "word": "Die of",
+        "pos": "prep",
+        "bangla": "রোগে মারা যাওয়া",
+        "examTags": [
+          "BCS",
+          "Medical",
+          "Primary"
+        ],
+        "primaryNote": "Die + of (কোনো রোগ, ক্ষুধা বা তৃষ্ণায় মারা যাওয়া)",
+        "secondaryNote": "Die of cholera / cancer / hunger",
+        "example": "The old man died of cholera.",
+        "exampleBn": "বৃদ্ধ লোকটি কলেরায় মারা গেলেন।",
+        "mcqQuestion": "Many people died ___ dengue fever last year.",
+        "mcqAnswer": "of",
+        "mcqDistractors": [
+          "from",
+          "by",
+          "with"
+        ]
+      },
+      {
+        "id": "prepositions-8-2",
+        "word": "Die from",
+        "pos": "prep",
+        "bangla": "কোনো কারণে (অতিভোজন/আঘাত) মারা যাওয়া",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Medical"
+        ],
+        "primaryNote": "Die + from (অতিভোজন, অতিরিক্ত পরিশ্রম বা আঘাতে মৃত্যু)",
+        "secondaryNote": "রোগ হলে Die of, কিন্তু অন্য কারণ হলে Die from",
+        "example": "He died from overeating.",
+        "exampleBn": "সে অতিভোজনে মারা গিয়েছিল।",
+        "mcqQuestion": "The laborer died ___ overwork and exhaustion.",
+        "mcqAnswer": "from",
+        "mcqDistractors": [
+          "of",
+          "by",
+          "for"
+        ]
+      },
+      {
+        "id": "prepositions-8-3",
+        "word": "Die for",
+        "pos": "prep",
+        "bangla": "দেশের বা মহৎ উদ্দেশ্যে প্রাণ দেওয়া",
+        "examTags": [
+          "BCS",
+          "Primary",
+          "NTRCA"
+        ],
+        "primaryNote": "Die + for (দেশ, আদর্শ বা মহৎ উদ্দেশ্যে জীবন উৎসর্গ)",
+        "secondaryNote": "দুর্ঘটনা বা বিষপানে মৃত্যু বোঝালে Die by বসে",
+        "example": "Our freedom fighters died for the country.",
+        "exampleBn": "আমাদের মুক্তিযোদ্ধারা দেশের জন্য প্রাণ দিয়েছেন।",
+        "mcqQuestion": "Brave patriots are always ready to die ___ their motherland.",
+        "mcqAnswer": "for",
+        "mcqDistractors": [
+          "of",
+          "from",
+          "by"
+        ]
+      },
+      {
+        "id": "prepositions-8-4",
+        "word": "Deal in",
+        "pos": "prep",
+        "bangla": "ব্যবসা করা",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Deal + in (কোনো পণ্যের ব্যবসা করা)",
+        "secondaryNote": "ব্যক্তি বা বিষয়ের সাথে আচরণ বোঝালে Deal with বসে",
+        "example": "His uncle deals in rice and jute.",
+        "exampleBn": "তার চাচা চাল ও পাটের ব্যবসা করেন।",
+        "mcqQuestion": "This merchant deals ___ imported garments.",
+        "mcqAnswer": "in",
+        "mcqDistractors": [
+          "with",
+          "on",
+          "at"
+        ]
+      },
+      {
+        "id": "prepositions-8-5",
+        "word": "Deal with",
+        "pos": "prep",
+        "bangla": "আচরণ করা বা মোকাবিলা করা",
+        "examTags": [
+          "BCS",
+          "DU",
+          "GST"
+        ],
+        "primaryNote": "Deal + with (ব্যক্তির সাথে আচরণ বা সমস্যা মোকাবিলা করা)",
+        "secondaryNote": "পণ্যের ব্যবসা বোঝালে Deal in বসে",
+        "example": "She knows how to deal with difficult clients.",
+        "exampleBn": "সে জানে কীভাবে কঠিন গ্রাহকদের সামলাতে হয়।",
+        "mcqQuestion": "This chapter deals ___ environmental pollution.",
+        "mcqAnswer": "with",
+        "mcqDistractors": [
+          "in",
+          "about",
+          "on"
+        ]
+      },
+      {
+        "id": "prepositions-8-6",
+        "word": "Agree with",
+        "pos": "prep",
+        "bangla": "ব্যক্তির সাথে একমত হওয়া",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Primary"
+        ],
+        "primaryNote": "Agree + with (কোনো ব্যক্তির সাথে একমত হওয়া)",
+        "secondaryNote": "কোনো নির্দিষ্ট পয়েন্টে একমত হলে Agree on a point বসে",
+        "example": "I agree with you on this matter.",
+        "exampleBn": "এই বিষয়ে আমি তোমার সাথে একমত।",
+        "mcqQuestion": "Do you agree ___ me about the new policy?",
+        "mcqAnswer": "with",
+        "mcqDistractors": [
+          "to",
+          "on",
+          "for"
+        ]
+      },
+      {
+        "id": "prepositions-8-7",
+        "word": "Agree to",
+        "pos": "prep",
+        "bangla": "প্রস্তাবে রাজি হওয়া",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Agree + to (কোনো প্রস্তাব বা শর্তে রাজি হওয়া)",
+        "secondaryNote": "ব্যক্তির সাথে Agree with, প্রস্তাবে Agree to",
+        "example": "He agreed to my proposal.",
+        "exampleBn": "সে আমার প্রস্তাবে রাজি হলো।",
+        "mcqQuestion": "The management finally agreed ___ the workers' demands.",
+        "mcqAnswer": "to",
+        "mcqDistractors": [
+          "with",
+          "for",
+          "at"
+        ]
+      },
+      {
+        "id": "prepositions-8-8",
+        "word": "Angry with",
+        "pos": "prep",
+        "bangla": "ব্যক্তির ওপর রাগান্বিত",
+        "examTags": [
+          "BCS",
+          "Medical",
+          "Primary"
+        ],
+        "primaryNote": "Angry + with (কোনো ব্যক্তির ওপর রাগ করা)",
+        "secondaryNote": "আচরণ বা বস্তুর ওপর রাগ করলে Angry at বসে",
+        "example": "The teacher was angry with the lazy student.",
+        "exampleBn": "শিক্ষক অলস ছাত্রটির ওপর রাগান্বিত ছিলেন।",
+        "mcqQuestion": "Why are you angry ___ your younger brother?",
+        "mcqAnswer": "with",
+        "mcqDistractors": [
+          "at",
+          "on",
+          "to"
+        ]
+      },
+      {
+        "id": "prepositions-8-9",
+        "word": "Angry at",
+        "pos": "prep",
+        "bangla": "আচরণ বা বিষয়ে রাগান্বিত",
+        "examTags": [
+          "BCS",
+          "DU",
+          "GST"
+        ],
+        "primaryNote": "Angry + at (কোনো আচরণ, কথা বা ঘটনায় রাগ করা)",
+        "secondaryNote": "ব্যক্তির ওপর Angry with, আচরণের ওপর Angry at",
+        "example": "He was angry at my rude remark.",
+        "exampleBn": "সে আমার রূঢ় মন্তব্যে রেগে গিয়েছিল।",
+        "mcqQuestion": "She was angry ___ his careless attitude.",
+        "mcqAnswer": "at",
+        "mcqDistractors": [
+          "with",
+          "on",
+          "by"
+        ]
+      },
+      {
+        "id": "prepositions-8-10",
+        "word": "Blind to",
+        "pos": "prep",
+        "bangla": "দোষের প্রতি উদাসীন বা না দেখা",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Blind + to (কারো দোষ বা বাস্তবতা দেখেও না দেখা)",
+        "secondaryNote": "চোখে অন্ধ বোঝালে Blind of বসে (Blind of one eye)",
+        "example": "He is blind to his son's faults.",
+        "exampleBn": "সে তার ছেলের দোষগুলো দেখেও দেখে না।",
+        "mcqQuestion": "Do not be blind ___ your own shortcomings.",
+        "mcqAnswer": "to",
+        "mcqDistractors": [
+          "of",
+          "in",
+          "with"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "prepositions",
+    "packNumber": 9,
+    "title": "Confusing Preposition Pairs 2",
+    "banglaSubtitle": "কনফিউজিং প্রিপজিশন জোড়া (২)",
+    "words": [
+      {
+        "id": "prepositions-9-1",
+        "word": "Blind of",
+        "pos": "prep",
+        "bangla": "চোখে অন্ধ",
+        "examTags": [
+          "BCS",
+          "Primary",
+          "NTRCA"
+        ],
+        "primaryNote": "Blind + of (এক বা দুই চোখে অন্ধ)",
+        "secondaryNote": "দোষের প্রতি অন্ধ হলে Blind to বসে",
+        "example": "The beggar is blind of one eye.",
+        "exampleBn": "ভিক্ষুকটি এক চোখে অন্ধ।",
+        "mcqQuestion": "The old man is blind ___ his left eye.",
+        "mcqAnswer": "of",
+        "mcqDistractors": [
+          "to",
+          "in",
+          "with"
+        ]
+      },
+      {
+        "id": "prepositions-9-2",
+        "word": "Consist of",
+        "pos": "prep",
+        "bangla": "গঠিত হওয়া",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Medical"
+        ],
+        "primaryNote": "Consist + of (কোনো উপাদান নিয়ে গঠিত হওয়া)",
+        "secondaryNote": "Consist of কখনো Passive হয় না; নিহিত থাকা বোঝালে Consist in বসে",
+        "example": "The committee consists of five members.",
+        "exampleBn": "কমিটি পাঁচজন সদস্য নিয়ে গঠিত।",
+        "mcqQuestion": "Water consists ___ hydrogen and oxygen.",
+        "mcqAnswer": "of",
+        "mcqDistractors": [
+          "in",
+          "with",
+          "by"
+        ]
+      },
+      {
+        "id": "prepositions-9-3",
+        "word": "Consist in",
+        "pos": "prep",
+        "bangla": "নিহিত থাকা",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Consist + in (প্রকৃত সুখ বা সাফল্য কোনো কিছুর মধ্যে নিহিত থাকা)",
+        "secondaryNote": "উপাদানে গঠিত হলে Consist of, নিহিত থাকলে Consist in",
+        "example": "True happiness consists in contentment.",
+        "exampleBn": "প্রকৃত সুখ সন্তুষ্টির মধ্যে নিহিত।",
+        "mcqQuestion": "Real success consists ___ honesty and perseverance.",
+        "mcqAnswer": "in",
+        "mcqDistractors": [
+          "of",
+          "with",
+          "on"
+        ]
+      },
+      {
+        "id": "prepositions-9-4",
+        "word": "Compare with",
+        "pos": "prep",
+        "bangla": "সমজাতীয় বস্তুর তুলনা করা",
+        "examTags": [
+          "BCS",
+          "DU",
+          "GST"
+        ],
+        "primaryNote": "Compare + with (একই জাতীয় দুটি ব্যক্তি বা বস্তুর তুলনা)",
+        "secondaryNote": "অসমজাতীয় বস্তুর উপমা দিতে Compare to বসে",
+        "example": "Compare Nazrul with Shelley.",
+        "exampleBn": "নজরুলের সাথে শেলির তুলনা করো।",
+        "mcqQuestion": "We can compare Dhaka ___ other mega cities.",
+        "mcqAnswer": "with",
+        "mcqDistractors": [
+          "to",
+          "by",
+          "from"
+        ]
+      },
+      {
+        "id": "prepositions-9-5",
+        "word": "Compare to",
+        "pos": "prep",
+        "bangla": "অসমজাতীয় বস্তুর সাথে তুলনা বা উপমা দেওয়া",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Compare + to (ভিন্ন জাতীয় দুটি জিনিসের সাদৃশ্য দেখানো)",
+        "secondaryNote": "যেমন: Anger is compared to fire",
+        "example": "Life is often compared to a journey.",
+        "exampleBn": "জীবনকে প্রায়ই একটি যাত্রার সাথে তুলনা করা হয়।",
+        "mcqQuestion": "The poet compared her face ___ the full moon.",
+        "mcqAnswer": "to",
+        "mcqDistractors": [
+          "with",
+          "for",
+          "at"
+        ]
+      },
+      {
+        "id": "prepositions-9-6",
+        "word": "Differ with",
+        "pos": "prep",
+        "bangla": "ব্যক্তির সাথে মতভেদ হওয়া",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Differ + with (কারো সাথে মতের অমিল হওয়া)",
+        "secondaryNote": "কোনো বস্তু থেকে ভিন্ন বোঝালে Differ from বসে",
+        "example": "I differ with you on this point.",
+        "exampleBn": "এই বিষয়ে তোমার সাথে আমার মতভেদ আছে।",
+        "mcqQuestion": "The lawyer differed ___ the judge on the interpretation.",
+        "mcqAnswer": "with",
+        "mcqDistractors": [
+          "from",
+          "to",
+          "by"
+        ]
+      },
+      {
+        "id": "prepositions-9-7",
+        "word": "Differ from",
+        "pos": "prep",
+        "bangla": "ভিন্ন বা আলাদা হওয়া",
+        "examTags": [
+          "BCS",
+          "Medical",
+          "Primary"
+        ],
+        "primaryNote": "Differ + from (একটি জিনিস অন্যটি থেকে আলাদা হওয়া)",
+        "secondaryNote": "Different-এর সাথেও সাধারণত from বসে",
+        "example": "Birds differ from mammals in many ways.",
+        "exampleBn": "পাখিরা অনেক দিক থেকে স্তন্যপায়ী প্রাণীদের চেয়ে আলাদা।",
+        "mcqQuestion": "British English differs ___ American English in spelling.",
+        "mcqAnswer": "from",
+        "mcqDistractors": [
+          "with",
+          "to",
+          "of"
+        ]
+      },
+      {
+        "id": "prepositions-9-8",
+        "word": "Part with",
+        "pos": "prep",
+        "bangla": "বস্তু ত্যাগ বা হাতছাড়া করা",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Part + with (কোনো প্রিয় বস্তু বা সম্পদ ছেড়ে দেওয়া)",
+        "secondaryNote": "ব্যক্তি থেকে বিদায় বা বিচ্ছিন্ন হলে Part from বসে",
+        "example": "A miser cannot part with his money.",
+        "exampleBn": "কৃপণ ব্যক্তি তার টাকা হাতছাড়া করতে পারে না।",
+        "mcqQuestion": "She hated to part ___ her childhood books.",
+        "mcqAnswer": "with",
+        "mcqDistractors": [
+          "from",
+          "of",
+          "by"
+        ]
+      },
+      {
+        "id": "prepositions-9-9",
+        "word": "Part from",
+        "pos": "prep",
+        "bangla": "ব্যক্তি থেকে বিচ্ছিন্ন হওয়া বা বিদায় নেওয়া",
+        "examTags": [
+          "BCS",
+          "DU",
+          "GST"
+        ],
+        "primaryNote": "Part + from (প্রিয়জন বা কোনো ব্যক্তি থেকে আলাদা হওয়া)",
+        "secondaryNote": "বস্তু হলে Part with, ব্যক্তি হলে Part from",
+        "example": "It was painful to part from my family.",
+        "exampleBn": "পরিবার থেকে বিচ্ছিন্ন হওয়া ছিল বেদনাদায়ক।",
+        "mcqQuestion": "The two friends parted ___ each other at the station.",
+        "mcqAnswer": "from",
+        "mcqDistractors": [
+          "with",
+          "to",
+          "off"
+        ]
+      },
+      {
+        "id": "prepositions-9-10",
+        "word": "Taste for",
+        "pos": "prep",
+        "bangla": "রুচি বা আগ্রহ",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Taste + for (সংগীত, সাহিত্য বা কোনো বিষয়ে রুচি)",
+        "secondaryNote": "অভিজ্ঞতা বোঝালে Taste of বসে (taste of freedom)",
+        "example": "She has a refined taste for music.",
+        "exampleBn": "সংগীতের প্রতি তার পরিশীলিত রুচি আছে।",
+        "mcqQuestion": "He has no taste ___ classical literature.",
+        "mcqAnswer": "for",
+        "mcqDistractors": [
+          "of",
+          "in",
+          "to"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "prepositions",
+    "packNumber": 10,
+    "title": "Medical & BCS Favorite Preps",
+    "banglaSubtitle": "মেডিক্যাল ও বিসিএস প্রিয় প্রিপজিশন",
+    "words": [
+      {
+        "id": "prepositions-10-1",
+        "word": "Immune to",
+        "pos": "prep",
+        "bangla": "রোগ প্রতিরোধী বা প্রভাবমুক্ত",
+        "examTags": [
+          "Medical",
+          "BCS",
+          "DU"
+        ],
+        "primaryNote": "Immune + to (কোনো রোগ বা সমালোচনার প্রভাবমুক্ত)",
+        "secondaryNote": "আইন বা কর থেকে অব্যাহতি বোঝালে Immune from-ও হয়",
+        "example": "He is immune to smallpox.",
+        "exampleBn": "তার গুটিবসন্তের বিরুদ্ধে রোগ প্রতিরোধ ক্ষমতা আছে।",
+        "mcqQuestion": "Vaccination makes children immune ___ polio.",
+        "mcqAnswer": "to",
+        "mcqDistractors": [
+          "against",
+          "with",
+          "of"
+        ]
+      },
+      {
+        "id": "prepositions-10-2",
+        "word": "Prone to",
+        "pos": "prep",
+        "bangla": "প্রবণ বা ঝুঁকিপূর্ণ",
+        "examTags": [
+          "Medical",
+          "BCS",
+          "Bank"
+        ],
+        "primaryNote": "Prone + to (কোনো রোগ, দুর্ঘটনা বা ভুলের প্রবণতা থাকা)",
+        "secondaryNote": "Liable to ও Susceptible to একই অর্থের কাছাকাছি",
+        "example": "Tired drivers are prone to accidents.",
+        "exampleBn": "ক্লান্ত চালকদের দুর্ঘটনার ঝুঁকি বেশি থাকে।",
+        "mcqQuestion": "Coastal areas are prone ___ severe cyclones.",
+        "mcqAnswer": "to",
+        "mcqDistractors": [
+          "for",
+          "with",
+          "in"
+        ]
+      },
+      {
+        "id": "prepositions-10-3",
+        "word": "Susceptible to",
+        "pos": "prep",
+        "bangla": "সংবেদনশীল বা সহজেই আক্রান্ত হয় এমন",
+        "examTags": [
+          "Medical",
+          "BCS",
+          "IBA"
+        ],
+        "primaryNote": "Susceptible + to (রোগ বা প্রভাবের প্রতি অতি সংবেদনশীল)",
+        "secondaryNote": "মেডিক্যাল ও বিসিএস উভয় পরীক্ষায় খুবই গুরুত্বপূর্ণ",
+        "example": "Elderly people are susceptible to infections.",
+        "exampleBn": "বয়স্ক ব্যক্তিরা সহজেই সংক্রমণে আক্রান্ত হন।",
+        "mcqQuestion": "Some patients are highly susceptible ___ respiratory diseases.",
+        "mcqAnswer": "to",
+        "mcqDistractors": [
+          "of",
+          "for",
+          "with"
+        ]
+      },
+      {
+        "id": "prepositions-10-4",
+        "word": "Allergic to",
+        "pos": "prep",
+        "bangla": "অ্যালার্জিযুক্ত বা অসহিষ্ণু",
+        "examTags": [
+          "Medical",
+          "DU",
+          "GST"
+        ],
+        "primaryNote": "Allergic + to (কোনো খাবার, ওষুধ বা ধুলায় অ্যালার্জি থাকা)",
+        "secondaryNote": "সর্বদা 'to' প্রিপজিশন গ্রহণ করে",
+        "example": "She is allergic to dust and pollen.",
+        "exampleBn": "তার ধুলা ও পরাগরেণুতে অ্যালার্জি আছে।",
+        "mcqQuestion": "The patient is allergic ___ penicillin.",
+        "mcqAnswer": "to",
+        "mcqDistractors": [
+          "with",
+          "from",
+          "of"
+        ]
+      },
+      {
+        "id": "prepositions-10-5",
+        "word": "Remedy for",
+        "pos": "prep",
+        "bangla": "প্রতিকার বা ওষুধ",
+        "examTags": [
+          "Medical",
+          "BCS",
+          "DU"
+        ],
+        "primaryNote": "Remedy + for (কোনো রোগ বা সমস্যার প্রতিকার)",
+        "secondaryNote": "Noun হিসেবে Remedy for এবং Cure for — দুটোতেই for বসে",
+        "example": "There is no easy remedy for poverty.",
+        "exampleBn": "দারিদ্র্যের কোনো সহজ প্রতিকার নেই।",
+        "mcqQuestion": "Rest is the best remedy ___ fatigue.",
+        "mcqAnswer": "for",
+        "mcqDistractors": [
+          "of",
+          "to",
+          "against"
+        ]
+      },
+      {
+        "id": "prepositions-10-6",
+        "word": "Cure for",
+        "pos": "prep",
+        "bangla": "রোগমুক্তির উপায় বা চিকিৎসা (Noun)",
+        "examTags": [
+          "Medical",
+          "BCS",
+          "Primary"
+        ],
+        "primaryNote": "Cure (noun) + for (কোনো রোগের চিকিৎসা)",
+        "secondaryNote": "Verb হিসেবে Cure someone of a disease (of বসে!)",
+        "example": "Scientists are searching for a cure for cancer.",
+        "exampleBn": "বিজ্ঞানীরা ক্যান্সারের চিকিৎসা খুঁজছেন।",
+        "mcqQuestion": "Doctors have yet to find a permanent cure ___ this ailment.",
+        "mcqAnswer": "for",
+        "mcqDistractors": [
+          "of",
+          "to",
+          "from"
+        ]
+      },
+      {
+        "id": "prepositions-10-7",
+        "word": "Recover from",
+        "pos": "prep",
+        "bangla": "আরোগ্য লাভ করা বা সেরে ওঠা",
+        "examTags": [
+          "Medical",
+          "BCS",
+          "GST"
+        ],
+        "primaryNote": "Recover + from (অসুস্থতা বা শোক কাটিয়ে ওঠা)",
+        "secondaryNote": "Come round ও Get over এর Phrasal সমার্থক",
+        "example": "He has recovered from typhoid.",
+        "exampleBn": "সে টাইফয়েড থেকে সেরে উঠেছে।",
+        "mcqQuestion": "It took her weeks to recover ___ the surgery.",
+        "mcqAnswer": "from",
+        "mcqDistractors": [
+          "of",
+          "with",
+          "off"
+        ]
+      },
+      {
+        "id": "prepositions-10-8",
+        "word": "Suffer from",
+        "pos": "prep",
+        "bangla": "রোগে বা কষ্টে ভোগা",
+        "examTags": [
+          "Medical",
+          "Primary",
+          "NTRCA"
+        ],
+        "primaryNote": "Suffer + from (কোনো রোগ বা সমস্যায় ভোগা)",
+        "secondaryNote": "ভুল করে 'suffering with fever' লিখবেন না; সঠিক হলো 'suffering from'",
+        "example": "He has been suffering from fever for three days.",
+        "exampleBn": "সে তিন দিন ধরে জ্বরে ভুগছে।",
+        "mcqQuestion": "Millions of people suffer ___ malnutrition worldwide.",
+        "mcqAnswer": "from",
+        "mcqDistractors": [
+          "with",
+          "of",
+          "by"
+        ]
+      },
+      {
+        "id": "prepositions-10-9",
+        "word": "Preside over",
+        "pos": "prep",
+        "bangla": "সভাপতিত্ব করা",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Preside + over (কোনো সভা বা অনুষ্ঠানে সভাপতিত্ব করা)",
+        "secondaryNote": "বিসিএস প্রিলিমিনারিতে বহুবার আসা প্রশ্ন",
+        "example": "The Principal presided over the meeting.",
+        "exampleBn": "অধ্যক্ষ সভায় সভাপতিত্ব করেছিলেন।",
+        "mcqQuestion": "The Chief Justice presided ___ the tribunal.",
+        "mcqAnswer": "over",
+        "mcqDistractors": [
+          "on",
+          "at",
+          "in"
+        ]
+      },
+      {
+        "id": "prepositions-10-10",
+        "word": "Confined to",
+        "pos": "prep",
+        "bangla": "সীমাবদ্ধ বা শয্যাশায়ী",
+        "examTags": [
+          "Medical",
+          "BCS",
+          "DU"
+        ],
+        "primaryNote": "Confined + to (বিছানা, ঘর বা সীমার মধ্যে আবদ্ধ)",
+        "secondaryNote": "Confined to bed — মেডিক্যাল ও বিসিএসের ক্লাসিক ফ্রেজ",
+        "example": "The patient is confined to bed.",
+        "exampleBn": "রোগী শয্যাশায়ী অবস্থায় আছেন।",
+        "mcqQuestion": "The discussion should be confined ___ the main topic.",
+        "mcqAnswer": "to",
+        "mcqDistractors": [
+          "in",
+          "within",
+          "at"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "prepositions",
+    "packNumber": 11,
+    "title": "DU & Bank Favorite Preps",
+    "banglaSubtitle": "ঢাবি ও ব্যাংক প্রিয় প্রিপজিশন",
+    "words": [
+      {
+        "id": "prepositions-11-1",
+        "word": "Akin to",
+        "pos": "prep",
+        "bangla": "সদৃশ বা সমজাতীয়",
+        "examTags": [
+          "DU",
+          "Bank",
+          "IBA"
+        ],
+        "primaryNote": "Akin + to (কোনো কিছুর সাথে সাদৃশ্যপূর্ণ)",
+        "secondaryNote": "Similar to-এর উন্নত ও পরীক্ষায় আসা রূপ",
+        "example": "Pity is often akin to love.",
+        "exampleBn": "করুণা প্রায়ই ভালোবাসার সদৃশ।",
+        "mcqQuestion": "What he felt was something akin ___ jealousy.",
+        "mcqAnswer": "to",
+        "mcqDistractors": [
+          "with",
+          "of",
+          "for"
+        ]
+      },
+      {
+        "id": "prepositions-11-2",
+        "word": "Tantamount to",
+        "pos": "prep",
+        "bangla": "সমতুল্য বা সমান",
+        "examTags": [
+          "DU",
+          "Bank",
+          "BCS"
+        ],
+        "primaryNote": "Tantamount + to (প্রভাব বা অর্থে কোনো কিছুর সমতুল্য)",
+        "secondaryNote": "Equivalent to-এর সমার্থক; ঢাবি ও ব্যাংকে বারবার আসে",
+        "example": "His silence is tantamount to refusal.",
+        "exampleBn": "তার নীরবতা প্রত্যাখ্যানেরই সমতুল্য।",
+        "mcqQuestion": "Ignoring the warning was tantamount ___ inviting disaster.",
+        "mcqAnswer": "to",
+        "mcqDistractors": [
+          "with",
+          "for",
+          "of"
+        ]
+      },
+      {
+        "id": "prepositions-11-3",
+        "word": "Oblivious of",
+        "pos": "prep",
+        "bangla": "বিস্মৃত বা অসচেতন",
+        "examTags": [
+          "DU",
+          "Bank",
+          "BCS"
+        ],
+        "primaryNote": "Oblivious + of/to (আশেপাশের ঘটনা বা বিপদ সম্পর্কে অসচেতন)",
+        "secondaryNote": "ঐতিহ্যগত BD exam ও Wren & Martin-এ 'oblivious of' সর্বাধিক গৃহীত",
+        "example": "He walked on, oblivious of the danger.",
+        "exampleBn": "বিপদ সম্পর্কে অসচেতন হয়েই সে হাঁটতে থাকল।",
+        "mcqQuestion": "The child played happily, oblivious ___ the storm outside.",
+        "mcqAnswer": "of",
+        "mcqDistractors": [
+          "from",
+          "with",
+          "about"
+        ]
+      },
+      {
+        "id": "prepositions-11-4",
+        "word": "Deprived of",
+        "pos": "prep",
+        "bangla": "বঞ্চিত",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Deprived + of (অধিকার বা সুযোগ থেকে বঞ্চিত)",
+        "secondaryNote": "কখনো 'deprived from' হবে না; সর্বদা 'deprived of'",
+        "example": "No child should be deprived of education.",
+        "exampleBn": "কোনো শিশুকে শিক্ষা থেকে বঞ্চিত করা উচিত নয়।",
+        "mcqQuestion": "The villagers were deprived ___ basic healthcare.",
+        "mcqAnswer": "of",
+        "mcqDistractors": [
+          "from",
+          "with",
+          "by"
+        ]
+      },
+      {
+        "id": "prepositions-11-5",
+        "word": "Cognizant of",
+        "pos": "prep",
+        "bangla": "অবগত বা জ্ঞাত",
+        "examTags": [
+          "Bank",
+          "IBA",
+          "DU"
+        ],
+        "primaryNote": "Cognizant + of (কোনো বিষয় সম্পর্কে সচেতন ও অবগত)",
+        "secondaryNote": "Aware of-এর ফরমাল রূপ",
+        "example": "The board is cognizant of the challenges.",
+        "exampleBn": "বোর্ড চ্যালেঞ্জগুলো সম্পর্কে অবগত।",
+        "mcqQuestion": "We must remain cognizant ___ our social responsibilities.",
+        "mcqAnswer": "of",
+        "mcqDistractors": [
+          "about",
+          "to",
+          "with"
+        ]
+      },
+      {
+        "id": "prepositions-11-6",
+        "word": "Enamored of",
+        "pos": "prep",
+        "bangla": "অনুরক্ত বা মুগ্ধ",
+        "examTags": [
+          "DU",
+          "IBA",
+          "Bank"
+        ],
+        "primaryNote": "Enamored + of (কোনো ব্যক্তি বা বস্তুর প্রেমে পড়া বা মুগ্ধ হওয়া)",
+        "secondaryNote": "ব্যাংক ও আইবিএ পরীক্ষায় বহুবার এসেছে",
+        "example": "He is enamored of her simplicity.",
+        "exampleBn": "সে তার সরলতায় মুগ্ধ।",
+        "mcqQuestion": "The young writer was enamored ___ the beauty of nature.",
+        "mcqAnswer": "of",
+        "mcqDistractors": [
+          "by",
+          "to",
+          "for"
+        ]
+      },
+      {
+        "id": "prepositions-11-7",
+        "word": "Sanguine of",
+        "pos": "prep",
+        "bangla": "আশাবাদী",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Sanguine + of (সাফল্য সম্পর্কে দৃঢ় আশাবাদী)",
+        "secondaryNote": "Confident of ও Hopeful of-এর মতোই 'of' নেয়",
+        "example": "I am sanguine of my success.",
+        "exampleBn": "আমি আমার সাফল্য সম্পর্কে আশাবাদী।",
+        "mcqQuestion": "The coach is sanguine ___ winning the final match.",
+        "mcqAnswer": "of",
+        "mcqDistractors": [
+          "about",
+          "for",
+          "with"
+        ]
+      },
+      {
+        "id": "prepositions-11-8",
+        "word": "Commensurate with",
+        "pos": "prep",
+        "bangla": "সামঞ্জস্যপূর্ণ বা আনুপাতিক",
+        "examTags": [
+          "Bank",
+          "IBA",
+          "BCS"
+        ],
+        "primaryNote": "Commensurate + with (যোগ্যতা বা কাজের সাথে মানানসই)",
+        "secondaryNote": "বেতন ও যোগ্যতার সামঞ্জস্য বোঝাতে সবচেয়ে বেশি ব্যবহৃত",
+        "example": "Salary will be commensurate with experience.",
+        "exampleBn": "বেতন অভিজ্ঞতার সাথে সামঞ্জস্যপূর্ণ হবে।",
+        "mcqQuestion": "The punishment must be commensurate ___ the crime.",
+        "mcqAnswer": "with",
+        "mcqDistractors": [
+          "to",
+          "for",
+          "of"
+        ]
+      },
+      {
+        "id": "prepositions-11-9",
+        "word": "Averse to",
+        "pos": "prep",
+        "bangla": "বিমুখ বা অনিচ্ছুক",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Averse + to (কোনো কাজের প্রতি অনীহা থাকা)",
+        "secondaryNote": "Adverse (প্রতিকূল)-এর সাথে গুলাবেন না; দুটোতেই 'to' বসে",
+        "example": "He is averse to hard work.",
+        "exampleBn": "সে কঠোর পরিশ্রমে বিমুখ।",
+        "mcqQuestion": "She is not averse ___ taking calculated risks.",
+        "mcqAnswer": "to",
+        "mcqDistractors": [
+          "from",
+          "with",
+          "of"
+        ]
+      },
+      {
+        "id": "prepositions-11-10",
+        "word": "Impervious to",
+        "pos": "prep",
+        "bangla": "অভেদ্য বা প্রভাবমুক্ত",
+        "examTags": [
+          "Bank",
+          "IBA",
+          "DU"
+        ],
+        "primaryNote": "Impervious + to (পানি, যুক্তি বা সমালোচনা ঢুকতে পারে না এমন)",
+        "secondaryNote": "Immune to-এর সমার্থক",
+        "example": "He is impervious to criticism.",
+        "exampleBn": "সমালোচনায় তার কিছু যায় আসে না।",
+        "mcqQuestion": "This coat is completely impervious ___ rain.",
+        "mcqAnswer": "to",
+        "mcqDistractors": [
+          "of",
+          "from",
+          "against"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "prepositions",
+    "packNumber": 12,
+    "title": "Adjective + Preposition 1",
+    "banglaSubtitle": "বিশেষণ + প্রিপজিশন (১)",
+    "words": [
+      {
+        "id": "prepositions-12-1",
+        "word": "Jealous of",
+        "pos": "prep",
+        "bangla": "ঈর্ষান্বিত",
+        "examTags": [
+          "BCS",
+          "Primary",
+          "GST"
+        ],
+        "primaryNote": "Jealous + of (অন্যের সাফল্যে ঈর্ষান্বিত)",
+        "secondaryNote": "Envious of-এর সমার্থক",
+        "example": "Do not be jealous of others' success.",
+        "exampleBn": "অন্যের সাফল্যে ঈর্ষান্বিত হয়ো না।",
+        "mcqQuestion": "He is secretly jealous ___ his colleague's promotion.",
+        "mcqAnswer": "of",
+        "mcqDistractors": [
+          "at",
+          "with",
+          "for"
+        ]
+      },
+      {
+        "id": "prepositions-12-2",
+        "word": "Envious of",
+        "pos": "prep",
+        "bangla": "পরশ্রীকাতর বা হিংসুটে",
+        "examTags": [
+          "BCS",
+          "DU",
+          "GST"
+        ],
+        "primaryNote": "Envious + of (অন্যের সম্পদ বা গুণে হিংসা করা)",
+        "secondaryNote": "Jealous of-এর মতোই সর্বদা 'of' নেয়",
+        "example": "She was envious of her neighbor's wealth.",
+        "exampleBn": "সে তার প্রতিবেশীর সম্পদে ঈর্ষান্বিত ছিল।",
+        "mcqQuestion": "Many were envious ___ his rapid rise to fame.",
+        "mcqAnswer": "of",
+        "mcqDistractors": [
+          "to",
+          "with",
+          "about"
+        ]
+      },
+      {
+        "id": "prepositions-12-3",
+        "word": "Proud of",
+        "pos": "prep",
+        "bangla": "গর্বিত",
+        "examTags": [
+          "Primary",
+          "NTRCA",
+          "GST"
+        ],
+        "primaryNote": "Proud + of (কোনো অর্জন বা পরিচয়ের জন্য গর্বিত)",
+        "secondaryNote": "Pride (noun)-এর সাথে in বসে (take pride in)",
+        "example": "We are proud of our heritage.",
+        "exampleBn": "আমরা আমাদের ঐতিহ্য নিয়ে গর্বিত।",
+        "mcqQuestion": "Her parents are very proud ___ her achievements.",
+        "mcqAnswer": "of",
+        "mcqDistractors": [
+          "for",
+          "with",
+          "in"
+        ]
+      },
+      {
+        "id": "prepositions-12-4",
+        "word": "Suspicious of",
+        "pos": "prep",
+        "bangla": "সন্দেহপ্রবণ",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Suspicious + of (কারো উদ্দেশ্য বা কথায় সন্দেহ করা)",
+        "secondaryNote": "Skeptical of-এর মতোই 'of' গ্রহণ করে",
+        "example": "The police were suspicious of his alibi.",
+        "exampleBn": "পুলিশ তার অজুহাত নিয়ে সন্দেহ করেছিল।",
+        "mcqQuestion": "She became suspicious ___ the stranger's motives.",
+        "mcqAnswer": "of",
+        "mcqDistractors": [
+          "about",
+          "with",
+          "at"
+        ]
+      },
+      {
+        "id": "prepositions-12-5",
+        "word": "Worthy of",
+        "pos": "prep",
+        "bangla": "যোগ্য",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Primary"
+        ],
+        "primaryNote": "Worthy + of (প্রশংসা বা সম্মানের যোগ্য)",
+        "secondaryNote": "Unworthy-এর সাথেও of বসে",
+        "example": "His honesty is worthy of praise.",
+        "exampleBn": "তার সততা প্রশংসার যোগ্য।",
+        "mcqQuestion": "This brave deed is worthy ___ our highest respect.",
+        "mcqAnswer": "of",
+        "mcqDistractors": [
+          "for",
+          "to",
+          "with"
+        ]
+      },
+      {
+        "id": "prepositions-12-6",
+        "word": "Beneficial to",
+        "pos": "prep",
+        "bangla": "উপকারী",
+        "examTags": [
+          "BCS",
+          "Medical",
+          "Primary"
+        ],
+        "primaryNote": "Beneficial + to (স্বাস্থ্য বা সমাজের জন্য উপকারী)",
+        "secondaryNote": "ভুল করে 'for' দেবেন না; স্ট্যান্ডার্ড হলো Beneficial to",
+        "example": "Regular exercise is beneficial to health.",
+        "exampleBn": "নিয়মিত ব্যায়াম স্বাস্থ্যের জন্য উপকারী।",
+        "mcqQuestion": "Morning walk is highly beneficial ___ the elderly.",
+        "mcqAnswer": "to",
+        "mcqDistractors": [
+          "for",
+          "with",
+          "of"
+        ]
+      },
+      {
+        "id": "prepositions-12-7",
+        "word": "Hostile to",
+        "pos": "prep",
+        "bangla": "শত্রুভাবাপন্ন বা বিরুদ্ধাচারী",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Hostile + to (কোনো প্রস্তাব বা ব্যক্তির প্রতি বিদ্বেষপূর্ণ)",
+        "secondaryNote": "Inimical to ও Antagonistic to একইভাবে 'to' নেয়",
+        "example": "They are hostile to any new reform.",
+        "exampleBn": "তারা যেকোনো নতুন সংস্কারের বিরোধী।",
+        "mcqQuestion": "The local tribe was hostile ___ the intruders.",
+        "mcqAnswer": "to",
+        "mcqDistractors": [
+          "against",
+          "with",
+          "for"
+        ]
+      },
+      {
+        "id": "prepositions-12-8",
+        "word": "Loyal to",
+        "pos": "prep",
+        "bangla": "অনুগত বা বিশ্বস্ত",
+        "examTags": [
+          "Primary",
+          "NTRCA",
+          "GST"
+        ],
+        "primaryNote": "Loyal + to (দেশ, বন্ধু বা প্রতিষ্ঠানের প্রতি অনুগত)",
+        "secondaryNote": "Faithful to ও True to-এর সমার্থক",
+        "example": "A dog is loyal to its master.",
+        "exampleBn": "কুকুর তার মনিবের প্রতি অনুগত।",
+        "mcqQuestion": "We must remain loyal ___ our country.",
+        "mcqAnswer": "to",
+        "mcqDistractors": [
+          "with",
+          "for",
+          "of"
+        ]
+      },
+      {
+        "id": "prepositions-12-9",
+        "word": "Superior to",
+        "pos": "prep",
+        "bangla": "শ্রেষ্ঠতর বা উৎকৃষ্ট",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Medical"
+        ],
+        "primaryNote": "Superior + to (তুলনায় শ্রেষ্ঠতর — কখনো 'than' বসে না)",
+        "secondaryNote": "Inferior, Senior, Junior, Preferable-এর পরও 'to' বসে",
+        "example": "This fabric is superior to that one.",
+        "exampleBn": "এই কাপড়টি ওটির চেয়ে উৎকৃষ্ট।",
+        "mcqQuestion": "Honesty is far superior ___ cleverness.",
+        "mcqAnswer": "to",
+        "mcqDistractors": [
+          "than",
+          "from",
+          "over"
+        ]
+      },
+      {
+        "id": "prepositions-12-10",
+        "word": "Prior to",
+        "pos": "prep",
+        "bangla": "পূর্বে বা আগে",
+        "examTags": [
+          "BCS",
+          "Bank",
+          "DU"
+        ],
+        "primaryNote": "Prior + to (কোনো ঘটনা বা সময়ের পূর্বে)",
+        "secondaryNote": "ল্যাটিন comparative adjective হওয়ায় 'than' না বসে 'to' বসে",
+        "example": "Finish the task prior to the deadline.",
+        "exampleBn": "নির্ধারিত সময়ের আগেই কাজটি শেষ করো।",
+        "mcqQuestion": "Please inform us at least a week prior ___ your arrival.",
+        "mcqAnswer": "to",
+        "mcqDistractors": [
+          "than",
+          "from",
+          "before"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "prepositions",
+    "packNumber": 13,
+    "title": "Adjective + Preposition 2",
+    "banglaSubtitle": "বিশেষণ + প্রিপজিশন (২)",
+    "words": [
+      {
+        "id": "prepositions-13-1",
+        "word": "Anxious about",
+        "pos": "prep",
+        "bangla": "উদ্বিগ্ন",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Medical"
+        ],
+        "primaryNote": "Anxious + about (কারো স্বাস্থ্য বা ফলাফল নিয়ে উদ্বিগ্ন)",
+        "secondaryNote": "তীব্র ইচ্ছা বোঝালে Anxious for বসে (anxious for the prize)",
+        "example": "Parents are anxious about their children's future.",
+        "exampleBn": "অভিভাবকরা তাদের সন্তানদের ভবিষ্যৎ নিয়ে উদ্বিগ্ন।",
+        "mcqQuestion": "She is very anxious ___ her mother's health.",
+        "mcqAnswer": "about",
+        "mcqDistractors": [
+          "of",
+          "with",
+          "on"
+        ]
+      },
+      {
+        "id": "prepositions-13-2",
+        "word": "Curious about",
+        "pos": "prep",
+        "bangla": "কৌতূহলী",
+        "examTags": [
+          "DU",
+          "GST",
+          "Primary"
+        ],
+        "primaryNote": "Curious + about (কোনো কিছু জানার জন্য কৌতূহলী)",
+        "secondaryNote": "Inquisitive about-এর সমার্থক",
+        "example": "Children are naturally curious about everything.",
+        "exampleBn": "শিশুরা স্বভাবতই সবকিছু সম্পর্কে কৌতূহলী।",
+        "mcqQuestion": "I am curious ___ what happened at the meeting.",
+        "mcqAnswer": "about",
+        "mcqDistractors": [
+          "of",
+          "with",
+          "for"
+        ]
+      },
+      {
+        "id": "prepositions-13-3",
+        "word": "Apprehensive of",
+        "pos": "prep",
+        "bangla": "আশঙ্কিত বা ভীত",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Apprehensive + of (কোনো বিপদ বা ব্যর্থতার আশঙ্কায় ভীত)",
+        "secondaryNote": "Fearful of-এর ফরমাল সমার্থক",
+        "example": "He is apprehensive of failure.",
+        "exampleBn": "সে ব্যর্থতার আশঙ্কায় ভীত।",
+        "mcqQuestion": "Investors are apprehensive ___ a sudden market crash.",
+        "mcqAnswer": "of",
+        "mcqDistractors": [
+          "for",
+          "with",
+          "to"
+        ]
+      },
+      {
+        "id": "prepositions-13-4",
+        "word": "Content with",
+        "pos": "prep",
+        "bangla": "সন্তুষ্ট বা পরিতৃপ্ত",
+        "examTags": [
+          "BCS",
+          "Primary",
+          "GST"
+        ],
+        "primaryNote": "Content + with (যা আছে তা নিয়েই সন্তুষ্ট)",
+        "secondaryNote": "Satisfied with ও Pleased with-এর সমার্থক",
+        "example": "Be content with what you have.",
+        "exampleBn": "তোমার যা আছে তা নিয়েই সন্তুষ্ট থাকো।",
+        "mcqQuestion": "The humble farmer was content ___ his simple life.",
+        "mcqAnswer": "with",
+        "mcqDistractors": [
+          "by",
+          "of",
+          "in"
+        ]
+      },
+      {
+        "id": "prepositions-13-5",
+        "word": "Disgusted with",
+        "pos": "prep",
+        "bangla": "বিরক্ত বা বীতশ্রদ্ধ",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Disgusted + with/at (কারো আচরণ বা পরিবেশে বিরক্ত)",
+        "secondaryNote": "ব্যক্তি বা জিনিসের ক্ষেত্রে সাধারণত 'disgusted with' বসে",
+        "example": "I am disgusted with his constant lies.",
+        "exampleBn": "তার ক্রমাগত মিথ্যায় আমি বিরক্ত।",
+        "mcqQuestion": "The passengers were disgusted ___ the poor service.",
+        "mcqAnswer": "with",
+        "mcqDistractors": [
+          "of",
+          "from",
+          "to"
+        ]
+      },
+      {
+        "id": "prepositions-13-6",
+        "word": "Familiar with",
+        "pos": "prep",
+        "bangla": "পরিচিত বা অবগত",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Familiar + with (কোনো বিষয় বা স্থানে পরিচিত)",
+        "secondaryNote": "কোনো বিষয় কারো কাছে পরিচিত হলে Familiar to person বসে (This face is familiar to me)",
+        "example": "Are you familiar with this software?",
+        "exampleBn": "তুমি কি এই সফটওয়্যারটির সাথে পরিচিত?",
+        "mcqQuestion": "He is quite familiar ___ the streets of Old Dhaka.",
+        "mcqAnswer": "with",
+        "mcqDistractors": [
+          "of",
+          "in",
+          "by"
+        ]
+      },
+      {
+        "id": "prepositions-13-7",
+        "word": "Eager for",
+        "pos": "prep",
+        "bangla": "আগ্রহী বা ব্যগ্র",
+        "examTags": [
+          "DU",
+          "GST",
+          "Primary"
+        ],
+        "primaryNote": "Eager + for (কোনো বস্তু বা সুযোগ পাওয়ার জন্য ব্যগ্র)",
+        "secondaryNote": "Verb-এর আগে Eager to + V1 বসে",
+        "example": "The students are eager for knowledge.",
+        "exampleBn": "শিক্ষার্থীরা জ্ঞানের জন্য ব্যগ্র।",
+        "mcqQuestion": "The crowd was eager ___ the final announcement.",
+        "mcqAnswer": "for",
+        "mcqDistractors": [
+          "of",
+          "with",
+          "in"
+        ]
+      },
+      {
+        "id": "prepositions-13-8",
+        "word": "Famous for",
+        "pos": "prep",
+        "bangla": "বিখ্যাত",
+        "examTags": [
+          "Primary",
+          "NTRCA",
+          "GST"
+        ],
+        "primaryNote": "Famous + for (ভালো কোনো বৈশিষ্ট্যের জন্য বিখ্যাত)",
+        "secondaryNote": "Renowned for ও Noted for একইভাবে 'for' নেয়",
+        "example": "Rajshahi is famous for its mangoes.",
+        "exampleBn": "রাজশাহী আমের জন্য বিখ্যাত।",
+        "mcqQuestion": "Sylhet is famous ___ its lush green tea gardens.",
+        "mcqAnswer": "for",
+        "mcqDistractors": [
+          "of",
+          "in",
+          "with"
+        ]
+      },
+      {
+        "id": "prepositions-13-9",
+        "word": "Responsible for",
+        "pos": "prep",
+        "bangla": "দায়ী বা দায়িত্বশীল",
+        "examTags": [
+          "BCS",
+          "Bank",
+          "Primary"
+        ],
+        "primaryNote": "Responsible + for (কোনো কাজ বা ঘটনার জন্য দায়ী)",
+        "secondaryNote": "ব্যক্তির কাছে দায়বদ্ধ বোঝালে Responsible to person বসে",
+        "example": "Who is responsible for this mistake?",
+        "exampleBn": "এই ভুলের জন্য কে দায়ী?",
+        "mcqQuestion": "Human activity is largely responsible ___ climate change.",
+        "mcqAnswer": "for",
+        "mcqDistractors": [
+          "of",
+          "to",
+          "by"
+        ]
+      },
+      {
+        "id": "prepositions-13-10",
+        "word": "Zealous for",
+        "pos": "prep",
+        "bangla": "অত্যন্ত উৎসাহী বা নিবেদিতপ্রাণ",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Zealous + for (কোনো মহৎ উদ্দেশ্যে অত্যন্ত আগ্রহী)",
+        "secondaryNote": "Jealous (ঈর্ষান্বিত)-এর সাথে উচ্চারণ গুলাবেন না",
+        "example": "He is zealous for social reform.",
+        "exampleBn": "তিনি সমাজ সংস্কারে অত্যন্ত উৎসাহী।",
+        "mcqQuestion": "The young activists are zealous ___ environmental protection.",
+        "mcqAnswer": "for",
+        "mcqDistractors": [
+          "of",
+          "with",
+          "to"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "prepositions",
+    "packNumber": 14,
+    "title": "Verb + Preposition 1",
+    "banglaSubtitle": "ক্রিয়া + প্রিপজিশন (১)",
+    "words": [
+      {
+        "id": "prepositions-14-1",
+        "word": "Acquiesce in",
+        "pos": "prep",
+        "bangla": "নীরবে সম্মত হওয়া",
+        "examTags": [
+          "BCS",
+          "IBA",
+          "Bank"
+        ],
+        "primaryNote": "Acquiesce + in (প্রতিবাদ না করে মেনে নেওয়া)",
+        "secondaryNote": "উচ্চতর পরীক্ষায় 'acquiesce in' খুবই কমন প্রশ্ন",
+        "example": "He quietly acquiesced in the decision.",
+        "exampleBn": "সে নীরবে সিদ্ধান্তটি মেনে নিল।",
+        "mcqQuestion": "They reluctantly acquiesced ___ the new terms.",
+        "mcqAnswer": "in",
+        "mcqDistractors": [
+          "to",
+          "with",
+          "on"
+        ]
+      },
+      {
+        "id": "prepositions-14-2",
+        "word": "Aspire to",
+        "pos": "prep",
+        "bangla": "উচ্চাকাঙ্ক্ষা পোষণ করা",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Aspire + to/after (উচ্চ পদ বা লক্ষ্যের আকাঙ্ক্ষা করা)",
+        "secondaryNote": "Aspire to + noun/V1 সবচেয়ে বেশি ব্যবহৃত",
+        "example": "She aspires to a diplomatic career.",
+        "exampleBn": "সে কূটনৈতিক পেশার উচ্চাকাঙ্ক্ষা পোষণ করে।",
+        "mcqQuestion": "Many young scholars aspire ___ greatness.",
+        "mcqAnswer": "to",
+        "mcqDistractors": [
+          "for",
+          "in",
+          "with"
+        ]
+      },
+      {
+        "id": "prepositions-14-3",
+        "word": "Attain to",
+        "pos": "prep",
+        "bangla": "অর্জন করা বা পৌঁছানো",
+        "examTags": [
+          "BCS",
+          "DU",
+          "GST"
+        ],
+        "primaryNote": "Attain + to (উচ্চ স্তর, জ্ঞান বা বয়সে পৌঁছানো)",
+        "secondaryNote": "Wren & Martin-এর ক্লাসিক Appropriate Preposition",
+        "example": "He attained to great eminence through hard work.",
+        "exampleBn": "কঠোর পরিশ্রমের মাধ্যমে সে উচ্চ মর্যাদায় পৌঁছেছিল।",
+        "mcqQuestion": "Few artists attain ___ such perfection in their lifetime.",
+        "mcqAnswer": "to",
+        "mcqDistractors": [
+          "in",
+          "at",
+          "with"
+        ]
+      },
+      {
+        "id": "prepositions-14-4",
+        "word": "Attribute to",
+        "pos": "prep",
+        "bangla": "আরোপ করা বা কৃতিত্ব দেওয়া",
+        "examTags": [
+          "BCS",
+          "Bank",
+          "DU"
+        ],
+        "primaryNote": "Attribute + something + to (কোনো ফলকে নির্দিষ্ট কারণের ওপর আরোপ করা)",
+        "secondaryNote": "Ascribe to-এর সমার্থক",
+        "example": "He attributes his success to his parents.",
+        "exampleBn": "সে তার সাফল্যের কৃতিত্ব তার মা-বাবাকে দেয়।",
+        "mcqQuestion": "Experts attribute the fire ___ an electrical short circuit.",
+        "mcqAnswer": "to",
+        "mcqDistractors": [
+          "for",
+          "with",
+          "by"
+        ]
+      },
+      {
+        "id": "prepositions-14-5",
+        "word": "Belong to",
+        "pos": "prep",
+        "bangla": "অধিকারে বা অন্তর্ভুক্ত থাকা",
+        "examTags": [
+          "Primary",
+          "NTRCA",
+          "GST"
+        ],
+        "primaryNote": "Belong + to (কারো মালিকানাধীন বা কোনো দলের সদস্য হওয়া)",
+        "secondaryNote": "Belong কখনো Continuous tense হয় না",
+        "example": "This book belongs to me.",
+        "exampleBn": "এই বইটি আমার।",
+        "mcqQuestion": "Which political party does he belong ___?",
+        "mcqAnswer": "to",
+        "mcqDistractors": [
+          "with",
+          "in",
+          "of"
+        ]
+      },
+      {
+        "id": "prepositions-14-6",
+        "word": "Commiserate with",
+        "pos": "prep",
+        "bangla": "সহানুভূতি বা সমবেদনা জানানো",
+        "examTags": [
+          "BCS",
+          "IBA",
+          "Bank"
+        ],
+        "primaryNote": "Commiserate + with (দুঃখিত ব্যক্তির প্রতি সমবেদনা প্রকাশ)",
+        "secondaryNote": "Sympathize with ও Condole with-এর সমার্থক",
+        "example": "Friends came to commiserate with him on his loss.",
+        "exampleBn": "বন্ধুরা তার ক্ষতিতে সমবেদনা জানাতে এসেছিল।",
+        "mcqQuestion": "We commiserated ___ the victims of the flood.",
+        "mcqAnswer": "with",
+        "mcqDistractors": [
+          "for",
+          "to",
+          "on"
+        ]
+      },
+      {
+        "id": "prepositions-14-7",
+        "word": "Condole with",
+        "pos": "prep",
+        "bangla": "শোক বা সমবেদনা প্রকাশ করা",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Condole + with (শোকার্ত ব্যক্তির প্রতি সমবেদনা জানানো)",
+        "secondaryNote": "কোনো শোকের ঘটনায় Condole with someone on/upon something বসে",
+        "example": "I condoled with him on his father's death.",
+        "exampleBn": "তার বাবার মৃত্যুতে আমি তাকে সমবেদনা জানিয়েছিলাম।",
+        "mcqQuestion": "The Prime Minister condoled ___ the bereaved family.",
+        "mcqAnswer": "with",
+        "mcqDistractors": [
+          "to",
+          "for",
+          "by"
+        ]
+      },
+      {
+        "id": "prepositions-14-8",
+        "word": "Congratulate on",
+        "pos": "prep",
+        "bangla": "অভিনন্দন জানানো",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Primary"
+        ],
+        "primaryNote": "Congratulate + someone + on (সাফল্যের জন্য অভিনন্দন জানানো)",
+        "secondaryNote": "ভুলেও 'congratulate for' বসাবেন না; সর্বদা 'on' বসে!",
+        "example": "I congratulated him on his brilliant result.",
+        "exampleBn": "আমি তাকে তার চমৎকার ফলাফলের জন্য অভিনন্দন জানালাম।",
+        "mcqQuestion": "Everyone congratulated her ___ winning the gold medal.",
+        "mcqAnswer": "on",
+        "mcqDistractors": [
+          "for",
+          "at",
+          "with"
+        ]
+      },
+      {
+        "id": "prepositions-14-9",
+        "word": "Dwell on",
+        "pos": "prep",
+        "bangla": "বিস্তারিত আলোচনা করা বা ভাবতে থাকা",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Dwell + on/upon (কোনো বিষয় নিয়ে দীর্ঘক্ষণ ভাবা বা বলা)",
+        "secondaryNote": "বসবাস করা বোঝালে Dwell in বসে (dwell in a village)",
+        "example": "Do not dwell on past mistakes.",
+        "exampleBn": "অতীতের ভুল নিয়ে পড়ে থেকো না।",
+        "mcqQuestion": "The speaker dwelt ___ the importance of female education.",
+        "mcqAnswer": "on",
+        "mcqDistractors": [
+          "in",
+          "at",
+          "with"
+        ]
+      },
+      {
+        "id": "prepositions-14-10",
+        "word": "Encroach on",
+        "pos": "prep",
+        "bangla": "অনধিকার প্রবেশ বা দখল করা",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Encroach + on/upon (অন্যের জমি বা অধিকারে হস্তক্ষেপ করা)",
+        "secondaryNote": "Intrude on ও Infringe on-এর সমার্থক",
+        "example": "Do not encroach on your neighbor's land.",
+        "exampleBn": "তোমার প্রতিবেশীর জমি দখল করো না।",
+        "mcqQuestion": "Illegal structures are encroaching ___ the riverbanks.",
+        "mcqAnswer": "on",
+        "mcqDistractors": [
+          "in",
+          "at",
+          "with"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "prepositions",
+    "packNumber": 15,
+    "title": "Verb + Preposition 2",
+    "banglaSubtitle": "ক্রিয়া + প্রিপজিশন (২)",
+    "words": [
+      {
+        "id": "prepositions-15-1",
+        "word": "Hanker after",
+        "pos": "prep",
+        "bangla": "লালায়িত হওয়া বা পেছনে ছোটা",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Primary"
+        ],
+        "primaryNote": "Hanker + after (অর্থ, খ্যাতি বা ক্ষমতার পেছনে ছোটা)",
+        "secondaryNote": "বিসিএস ও ভর্তি পরীক্ষার অন্যতম বিখ্যাত প্রশ্ন",
+        "example": "Do not hanker after wealth.",
+        "exampleBn": "সম্পদের পেছনে ছুটো না।",
+        "mcqQuestion": "Wise people never hanker ___ temporary fame.",
+        "mcqAnswer": "after",
+        "mcqDistractors": [
+          "for",
+          "to",
+          "on"
+        ]
+      },
+      {
+        "id": "prepositions-15-2",
+        "word": "Inquire into",
+        "pos": "prep",
+        "bangla": "তদন্ত করা",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Inquire + into (কোনো ঘটনা বা অভিযোগের তদন্ত করা)",
+        "secondaryNote": "খোঁজখবর নেওয়া বোঝালে Inquire after (health) বা Inquire about বসে",
+        "example": "The police will inquire into the matter.",
+        "exampleBn": "পুলিশ বিষয়টি তদন্ত করবে।",
+        "mcqQuestion": "A special committee was formed to inquire ___ the accident.",
+        "mcqAnswer": "into",
+        "mcqDistractors": [
+          "about",
+          "for",
+          "on"
+        ]
+      },
+      {
+        "id": "prepositions-15-3",
+        "word": "Interfere with",
+        "pos": "prep",
+        "bangla": "ব্যাঘাত ঘটানো বা হস্তক্ষেপ করা",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Interfere + with (কোনো কাজ বা যন্ত্রে ব্যাঘাত সৃষ্টি করা)",
+        "secondaryNote": "ব্যক্তিগত বিষয়ে নাক গলানো বোঝালে Interfere in বসে",
+        "example": "Noise can interfere with concentration.",
+        "exampleBn": "শব্দ মনোযোগে ব্যাঘাত ঘটাতে পারে।",
+        "mcqQuestion": "Do not interfere ___ the smooth functioning of the office.",
+        "mcqAnswer": "with",
+        "mcqDistractors": [
+          "on",
+          "to",
+          "by"
+        ]
+      },
+      {
+        "id": "prepositions-15-4",
+        "word": "Meddle in",
+        "pos": "prep",
+        "bangla": "অনধিকার চর্চা করা বা নাক গলানো",
+        "examTags": [
+          "BCS",
+          "DU",
+          "GST"
+        ],
+        "primaryNote": "Meddle + in (অন্যের বিষয়ে অযথা হস্তক্ষেপ করা)",
+        "secondaryNote": "কোনো বস্তু নাড়াচাড়া করা বোঝালে Meddle with বসে",
+        "example": "Never meddle in others' private affairs.",
+        "exampleBn": "কখনো অন্যের ব্যক্তিগত বিষয়ে নাক গলিও না।",
+        "mcqQuestion": "She dislikes people who meddle ___ her family matters.",
+        "mcqAnswer": "in",
+        "mcqDistractors": [
+          "on",
+          "to",
+          "at"
+        ]
+      },
+      {
+        "id": "prepositions-15-5",
+        "word": "Prevail over",
+        "pos": "prep",
+        "bangla": "জয়ী হওয়া বা প্রাধান্য বিস্তার করা",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Prevail + over (প্রতিপক্ষ বা বাধার ওপর জয়লাভ করা)",
+        "secondaryNote": "কাউকে রাজি করানো বোঝালে Prevail on/upon someone বসে",
+        "example": "Truth always prevails over falsehood.",
+        "exampleBn": "সত্য সর্বদা মিথ্যার ওপর জয়ী হয়।",
+        "mcqQuestion": "Good sense finally prevailed ___ blind anger.",
+        "mcqAnswer": "over",
+        "mcqDistractors": [
+          "on",
+          "against",
+          "with"
+        ]
+      },
+      {
+        "id": "prepositions-15-6",
+        "word": "Prohibit from",
+        "pos": "prep",
+        "bangla": "নিষেধ করা বা বারণ করা",
+        "examTags": [
+          "BCS",
+          "Medical",
+          "DU"
+        ],
+        "primaryNote": "Prohibit + someone + from + V-ing (কোনো কাজ করতে নিষেধ করা)",
+        "secondaryNote": "Prevent from ও Forbid + to V1 — পার্থক্যটা মনে রাখবেন",
+        "example": "The law prohibits people from hunting here.",
+        "exampleBn": "আইন এখানে শিকার করা নিষিদ্ধ করেছে।",
+        "mcqQuestion": "Visitors are prohibited ___ taking photographs inside the museum.",
+        "mcqAnswer": "from",
+        "mcqDistractors": [
+          "to",
+          "of",
+          "by"
+        ]
+      },
+      {
+        "id": "prepositions-15-7",
+        "word": "Remonstrate with",
+        "pos": "prep",
+        "bangla": "প্রতিবাদ করা বা আপত্তি জানানো",
+        "examTags": [
+          "BCS",
+          "IBA",
+          "Bank"
+        ],
+        "primaryNote": "Remonstrate + with (কারো ভুল আচরণের বিরুদ্ধে জোরালো প্রতিবাদ করা)",
+        "secondaryNote": "ব্যক্তির সাথে with, এবং বিষয়ের বিরুদ্ধে against বসে",
+        "example": "He remonstrated with his friend on his folly.",
+        "exampleBn": "সে তার বন্ধুর বোকামির বিরুদ্ধে প্রতিবাদ করল।",
+        "mcqQuestion": "The citizens remonstrated ___ the mayor over the tax hike.",
+        "mcqAnswer": "with",
+        "mcqDistractors": [
+          "to",
+          "against",
+          "for"
+        ]
+      },
+      {
+        "id": "prepositions-15-8",
+        "word": "Succumb to",
+        "pos": "prep",
+        "bangla": "নতি স্বীকার করা বা মৃত্যুবরণ করা",
+        "examTags": [
+          "BCS",
+          "Medical",
+          "Bank"
+        ],
+        "primaryNote": "Succumb + to (আঘাত, চাপ বা প্রলোভনের কাছে হার মানা)",
+        "secondaryNote": "Succumb to injuries (আঘাতে মৃত্যুবরণ করা) পত্রিকায় ও পরীক্ষায় খুব কমন",
+        "example": "The injured man succumbed to his wounds.",
+        "exampleBn": "আহত লোকটি ক্ষতের কারণে মারা গেলেন।",
+        "mcqQuestion": "He refused to succumb ___ political pressure.",
+        "mcqAnswer": "to",
+        "mcqDistractors": [
+          "by",
+          "under",
+          "with"
+        ]
+      },
+      {
+        "id": "prepositions-15-9",
+        "word": "Sympathize with",
+        "pos": "prep",
+        "bangla": "সহানুভূতি প্রকাশ করা",
+        "examTags": [
+          "BCS",
+          "Primary",
+          "GST"
+        ],
+        "primaryNote": "Sympathize + with (দুর্দশাগ্রস্ত ব্যক্তির প্রতি সহানুভূতি দেখানো)",
+        "secondaryNote": "Sympathy (noun)-এর সাথে for বসে (sympathy for the poor)",
+        "example": "We should sympathize with the needy.",
+        "exampleBn": "আমাদের অভাবীদের প্রতি সহানুভূতিশীল হওয়া উচিত।",
+        "mcqQuestion": "I deeply sympathize ___ you in your sorrow.",
+        "mcqAnswer": "with",
+        "mcqDistractors": [
+          "for",
+          "to",
+          "on"
+        ]
+      },
+      {
+        "id": "prepositions-15-10",
+        "word": "Tamper with",
+        "pos": "prep",
+        "bangla": "অবৈধভাবে পরিবর্তন বা নাড়াচাড়া করা",
+        "examTags": [
+          "BCS",
+          "Bank",
+          "DU"
+        ],
+        "primaryNote": "Tamper + with (নথি, তালা বা প্রমাণ বিকৃত করা)",
+        "secondaryNote": "ব্যাংক ও বিসিএস পরীক্ষায় অত্যন্ত জনপ্রিয়",
+        "example": "Someone tampered with the lock.",
+        "exampleBn": "কেউ তালাটি নাড়াচাড়া করেছে।",
+        "mcqQuestion": "He was arrested for tampering ___ official records.",
+        "mcqAnswer": "with",
+        "mcqDistractors": [
+          "in",
+          "on",
+          "at"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "prepositions",
+    "packNumber": 16,
+    "title": "Phrasal Verbs: Break, Bring, Call",
+    "banglaSubtitle": "ফ্রেজাল ভার্ব: Break, Bring, Call",
+    "words": [
+      {
+        "id": "prepositions-16-1",
+        "word": "Break down",
+        "pos": "phrasal",
+        "bangla": "ভেঙে পড়া বা বিকল হওয়া",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Primary"
+        ],
+        "primaryNote": "Break + down (যন্ত্র বিকল হওয়া বা মানসিকভাবে ভেঙে পড়া)",
+        "secondaryNote": "স্বাস্থ্য ভেঙে পড়া বোঝাতেও Break down ব্যবহৃত হয়",
+        "example": "His health broke down due to overwork.",
+        "exampleBn": "অতিরিক্ত পরিশ্রমে তার স্বাস্থ্য ভেঙে পড়েছে।",
+        "mcqQuestion": "Our bus broke ___ on the highway.",
+        "mcqAnswer": "down",
+        "mcqDistractors": [
+          "out",
+          "up",
+          "into"
+        ]
+      },
+      {
+        "id": "prepositions-16-2",
+        "word": "Break into",
+        "pos": "phrasal",
+        "bangla": "জোর করে প্রবেশ করা (সিঁধ কেটে)",
+        "examTags": [
+          "BCS",
+          "DU",
+          "GST"
+        ],
+        "primaryNote": "Break + into (তালা বা দরজা ভেঙে চুরি করতে ঢোকা)",
+        "secondaryNote": "চোরের প্রবেশ বোঝাতে সর্বদা Break into বসে",
+        "example": "A thief broke into the house last night.",
+        "exampleBn": "গত রাতে বাড়িতে চোর ঢুকেছিল।",
+        "mcqQuestion": "Burglars broke ___ the jewelry shop at midnight.",
+        "mcqAnswer": "into",
+        "mcqDistractors": [
+          "in",
+          "out",
+          "down"
+        ]
+      },
+      {
+        "id": "prepositions-16-3",
+        "word": "Break out",
+        "pos": "phrasal",
+        "bangla": "প্রাদুর্ভাব ঘটা (যুদ্ধ, আগুন বা মহামারি)",
+        "examTags": [
+          "BCS",
+          "Medical",
+          "Primary"
+        ],
+        "primaryNote": "Break + out (আগুন, যুদ্ধ বা রোগ হঠাৎ ছড়িয়ে পড়া)",
+        "secondaryNote": "বিসিএস ও প্রাইমারিতে সবচেয়ে বেশি আসা Phrasal Verb",
+        "example": "Cholera broke out in the village.",
+        "exampleBn": "গ্রামে কলেরা ছড়িয়ে পড়েছিল।",
+        "mcqQuestion": "A fierce fire broke ___ in the garment factory.",
+        "mcqAnswer": "out",
+        "mcqDistractors": [
+          "down",
+          "up",
+          "off"
+        ]
+      },
+      {
+        "id": "prepositions-16-4",
+        "word": "Break up",
+        "pos": "phrasal",
+        "bangla": "ছিন্ন হওয়া বা ছুটি হওয়া",
+        "examTags": [
+          "BCS",
+          "DU",
+          "GST"
+        ],
+        "primaryNote": "Break + up (সম্পর্ক ভেঙে যাওয়া বা স্কুল/সভা শেষ হওয়া)",
+        "secondaryNote": "Our school breaks up at 4 pm",
+        "example": "The meeting broke up at noon.",
+        "exampleBn": "দুপুরে সভাটি শেষ হলো।",
+        "mcqQuestion": "The college will break ___ for the Eid vacation tomorrow.",
+        "mcqAnswer": "up",
+        "mcqDistractors": [
+          "out",
+          "down",
+          "off"
+        ]
+      },
+      {
+        "id": "prepositions-16-5",
+        "word": "Bring about",
+        "pos": "phrasal",
+        "bangla": "ঘটানো",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Bring + about (কোনো পরিবর্তন বা ঘটনা ঘটানো)",
+        "secondaryNote": "Cause to happen অর্থে ব্যবহৃত হয়",
+        "example": "His pride brought about his ruin.",
+        "exampleBn": "তার অহংকার তার পতন ডেকে এনেছিল।",
+        "mcqQuestion": "Education can bring ___ positive social change.",
+        "mcqAnswer": "about",
+        "mcqDistractors": [
+          "up",
+          "out",
+          "in"
+        ]
+      },
+      {
+        "id": "prepositions-16-6",
+        "word": "Bring out",
+        "pos": "phrasal",
+        "bangla": "প্রকাশ করা",
+        "examTags": [
+          "BCS",
+          "DU",
+          "GST"
+        ],
+        "primaryNote": "Bring + out (বই বা পত্রিকা প্রকাশ করা, বা অর্থ স্পষ্ট করা)",
+        "secondaryNote": "Publish অর্থে পরীক্ষায় খুব আসে",
+        "example": "The publisher brought out a new edition.",
+        "exampleBn": "প্রকাশক একটি নতুন সংস্করণ প্রকাশ করেছেন।",
+        "mcqQuestion": "They plan to bring ___ a monthly literary magazine.",
+        "mcqAnswer": "out",
+        "mcqDistractors": [
+          "up",
+          "about",
+          "off"
+        ]
+      },
+      {
+        "id": "prepositions-16-7",
+        "word": "Bring up",
+        "pos": "phrasal",
+        "bangla": "লালন-পালন করা বা প্রসঙ্গ তোলা",
+        "examTags": [
+          "BCS",
+          "Primary",
+          "NTRCA"
+        ],
+        "primaryNote": "Bring + up (সন্তান লালন-পালন করা বা সভায় বিষয় উত্থাপন করা)",
+        "secondaryNote": "Rear / Educate অর্থে সবচেয়ে বেশি ব্যবহৃত",
+        "example": "She was brought up by her aunt.",
+        "exampleBn": "সে তার ফুপুর কাছে লালিত-পালিত হয়েছিল।",
+        "mcqQuestion": "It is not easy to bring ___ children in a big city.",
+        "mcqAnswer": "up",
+        "mcqDistractors": [
+          "out",
+          "about",
+          "in"
+        ]
+      },
+      {
+        "id": "prepositions-16-8",
+        "word": "Call for",
+        "pos": "phrasal",
+        "bangla": "দাবি করা বা প্রয়োজন হওয়া",
+        "examTags": [
+          "BCS",
+          "Bank",
+          "DU"
+        ],
+        "primaryNote": "Call + for (কোনো কিছুর প্রয়োজন বা দাবি করা)",
+        "secondaryNote": "Demand / Require অর্থে ব্যবহৃত হয়",
+        "example": "The situation calls for immediate action.",
+        "exampleBn": "পরিস্থিতি তাৎক্ষণিক পদক্ষেপ দাবি করে।",
+        "mcqQuestion": "Your success calls ___ a grand celebration.",
+        "mcqAnswer": "for",
+        "mcqDistractors": [
+          "off",
+          "on",
+          "in"
+        ]
+      },
+      {
+        "id": "prepositions-16-9",
+        "word": "Call off",
+        "pos": "phrasal",
+        "bangla": "বাতিল বা প্রত্যাহার করা",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Call + off (ধর্মঘট, খেলা বা অনুষ্ঠান বাতিল করা)",
+        "secondaryNote": "Put off (স্থগিত করা)-এর সাথে গুলাবেন না; Call off = Cancel",
+        "example": "The workers called off the strike.",
+        "exampleBn": "শ্রমিকরা ধর্মঘট প্রত্যাহার করে নিল।",
+        "mcqQuestion": "The match was called ___ due to heavy rain.",
+        "mcqAnswer": "off",
+        "mcqDistractors": [
+          "out",
+          "up",
+          "in"
+        ]
+      },
+      {
+        "id": "prepositions-16-10",
+        "word": "Call on",
+        "pos": "phrasal",
+        "bangla": "কারো সাথে দেখা করা",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Primary"
+        ],
+        "primaryNote": "Call + on (কোনো ব্যক্তির সাথে সাক্ষাৎ করা)",
+        "secondaryNote": "কোনো স্থানে যাওয়া বোঝালে Call at বসে (call at his house)",
+        "example": "I will call on you tomorrow.",
+        "exampleBn": "আমি আগামীকাল তোমার সাথে দেখা করব।",
+        "mcqQuestion": "The ambassador called ___ the Foreign Minister yesterday.",
+        "mcqAnswer": "on",
+        "mcqDistractors": [
+          "at",
+          "in",
+          "for"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "prepositions",
+    "packNumber": 17,
+    "title": "Phrasal Verbs: Come, Cut, Do",
+    "banglaSubtitle": "ফ্রেজাল ভার্ব: Come, Cut, Do",
+    "words": [
+      {
+        "id": "prepositions-17-1",
+        "word": "Come across",
+        "pos": "phrasal",
+        "bangla": "হঠাৎ দেখা বা খুঁজে পাওয়া",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Come + across (হঠাৎ কারো সাথে দেখা বা কোনো কিছু পাওয়া)",
+        "secondaryNote": "Meet by chance অর্থে ব্যবহৃত হয়",
+        "example": "I came across an old friend in the market.",
+        "exampleBn": "বাজারে আমার এক পুরনো বন্ধুর সাথে হঠাৎ দেখা হলো।",
+        "mcqQuestion": "While cleaning the attic, she came ___ an old diary.",
+        "mcqAnswer": "across",
+        "mcqDistractors": [
+          "by",
+          "round",
+          "off"
+        ]
+      },
+      {
+        "id": "prepositions-17-2",
+        "word": "Come by",
+        "pos": "phrasal",
+        "bangla": "পাওয়া বা অর্জন করা",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Come + by (কষ্ট করে বা হঠাৎ কোনো কিছু অর্জন করা)",
+        "secondaryNote": "Obtain / Get অর্থে ব্যবহৃত হয়",
+        "example": "Good jobs are hard to come by these days.",
+        "exampleBn": "আজকাল ভালো চাকরি পাওয়া কঠিন।",
+        "mcqQuestion": "How did you come ___ such a rare painting?",
+        "mcqAnswer": "by",
+        "mcqDistractors": [
+          "of",
+          "in",
+          "round"
+        ]
+      },
+      {
+        "id": "prepositions-17-3",
+        "word": "Come of",
+        "pos": "phrasal",
+        "bangla": "জন্মগ্রহণ করা বা উদ্ভূত হওয়া",
+        "examTags": [
+          "BCS",
+          "Primary",
+          "GST"
+        ],
+        "primaryNote": "Come + of (কোনো পরিবারে জন্মগ্রহণ করা)",
+        "secondaryNote": "Come off (সম্পন্ন হওয়া/খুলে পড়া)-এর সাথে বানান গুলাবেন না",
+        "example": "He comes of a respectable family.",
+        "exampleBn": "সে এক সম্ভ্রান্ত পরিবারে জন্মগ্রহণ করেছে।",
+        "mcqQuestion": "The poet came ___ a very humble background.",
+        "mcqAnswer": "of",
+        "mcqDistractors": [
+          "from",
+          "off",
+          "by"
+        ]
+      },
+      {
+        "id": "prepositions-17-4",
+        "word": "Come round",
+        "pos": "phrasal",
+        "bangla": "আরোগ্য লাভ করা বা জ্ঞান ফেরা",
+        "examTags": [
+          "BCS",
+          "Medical",
+          "DU"
+        ],
+        "primaryNote": "Come + round (অসুস্থতা থেকে সেরে ওঠা বা মত পরিবর্তন করা)",
+        "secondaryNote": "Recover অর্থে পরীক্ষায় খুব আসে",
+        "example": "The patient will come round soon.",
+        "exampleBn": "রোগী শীঘ্রই সেরে উঠবে।",
+        "mcqQuestion": "After fainting, she slowly came ___.",
+        "mcqAnswer": "round",
+        "mcqDistractors": [
+          "about",
+          "by",
+          "off"
+        ]
+      },
+      {
+        "id": "prepositions-17-5",
+        "word": "Come through",
+        "pos": "phrasal",
+        "bangla": "সফলভাবে উত্তীর্ণ হওয়া বা টিকে যাওয়া",
+        "examTags": [
+          "Bank",
+          "DU",
+          "IBA"
+        ],
+        "primaryNote": "Come + through (কঠিন বিপদ বা পরীক্ষা পেরিয়ে সফল হওয়া)",
+        "secondaryNote": "Survive / Succeed অর্থে ব্যবহৃত হয়",
+        "example": "He came through the crisis with flying colors.",
+        "exampleBn": "সে সংকটটি দারুণভাবে কাটিয়ে উঠেছে।",
+        "mcqQuestion": "Thankfully, the patient came ___ the risky operation safely.",
+        "mcqAnswer": "through",
+        "mcqDistractors": [
+          "by",
+          "of",
+          "down"
+        ]
+      },
+      {
+        "id": "prepositions-17-6",
+        "word": "Cut down",
+        "pos": "phrasal",
+        "bangla": "কমানো বা কেটে ফেলা",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Cut + down (খরচ বা পরিমাণ কমানো, অথবা গাছ কাটা)",
+        "secondaryNote": "Reduce অর্থে 'cut down on' ও ব্যবহৃত হয়",
+        "example": "You must cut down your expenses.",
+        "exampleBn": "তোমাকে অবশ্যই খরচ কমাতে হবে।",
+        "mcqQuestion": "The doctor told him to cut ___ his sugar intake.",
+        "mcqAnswer": "down",
+        "mcqDistractors": [
+          "off",
+          "out",
+          "in"
+        ]
+      },
+      {
+        "id": "prepositions-17-7",
+        "word": "Cut off",
+        "pos": "phrasal",
+        "bangla": "বিচ্ছিন্ন করা বা অকালে মারা যাওয়া",
+        "examTags": [
+          "BCS",
+          "DU",
+          "GST"
+        ],
+        "primaryNote": "Cut + off (সংযোগ বিচ্ছিন্ন করা বা অকালে প্রাণ হারানো)",
+        "secondaryNote": "He was cut off in the prime of life — বিখ্যাত বাক্য",
+        "example": "The flood cut off the village from the town.",
+        "exampleBn": "বন্যা গ্রামটিকে শহর থেকে বিচ্ছিন্ন করে দিয়েছে।",
+        "mcqQuestion": "Their electricity supply was cut ___ for non-payment.",
+        "mcqAnswer": "off",
+        "mcqDistractors": [
+          "down",
+          "out",
+          "up"
+        ]
+      },
+      {
+        "id": "prepositions-17-8",
+        "word": "Cut out for",
+        "pos": "phrasal",
+        "bangla": "উপযুক্ত হওয়া",
+        "examTags": [
+          "BCS",
+          "Bank",
+          "IBA"
+        ],
+        "primaryNote": "Cut + out + for (কোনো নির্দিষ্ট পেশা বা কাজের জন্য মানানসই)",
+        "secondaryNote": "Suited for অর্থে ব্যবহৃত হয়",
+        "example": "He is not cut out for teaching.",
+        "exampleBn": "সে শিক্ষকতার জন্য উপযুক্ত নয়।",
+        "mcqQuestion": "She seems naturally cut ___ leadership roles.",
+        "mcqAnswer": "out for",
+        "mcqDistractors": [
+          "down for",
+          "off for",
+          "up to"
+        ]
+      },
+      {
+        "id": "prepositions-17-9",
+        "word": "Do away with",
+        "pos": "phrasal",
+        "bangla": "বিলুপ্ত বা নির্মূল করা",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Do + away + with (কুপ্রথা বা পুরনো নিয়ম বাতিল করা)",
+        "secondaryNote": "Abolish অর্থে বিসিএস ও ব্যাংকে বারবার আসে",
+        "example": "We must do away with the dowry system.",
+        "exampleBn": "আমাদের অবশ্যই যৌতুক প্রথা নির্মূল করতে হবে।",
+        "mcqQuestion": "The new law aims to do ___ outdated colonial rules.",
+        "mcqAnswer": "away with",
+        "mcqDistractors": [
+          "out of",
+          "up with",
+          "off with"
+        ]
+      },
+      {
+        "id": "prepositions-17-10",
+        "word": "Do without",
+        "pos": "phrasal",
+        "bangla": "ছাড়াই চালিয়ে নেওয়া",
+        "examTags": [
+          "BCS",
+          "DU",
+          "GST"
+        ],
+        "primaryNote": "Do + without (কোনো কিছু ছাড়াই কাজ চালানো)",
+        "secondaryNote": "Dispense with-এর Phrasal সমার্থক",
+        "example": "We cannot do without clean water.",
+        "exampleBn": "আমরা বিশুদ্ধ পানি ছাড়া চলতে পারি না।",
+        "mcqQuestion": "I can easily do ___ luxuries, but not books.",
+        "mcqAnswer": "without",
+        "mcqDistractors": [
+          "away",
+          "out",
+          "over"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "prepositions",
+    "packNumber": 18,
+    "title": "Phrasal Verbs: Fall, Get, Give",
+    "banglaSubtitle": "ফ্রেজাল ভার্ব: Fall, Get, Give",
+    "words": [
+      {
+        "id": "prepositions-18-1",
+        "word": "Fall out",
+        "pos": "phrasal",
+        "bangla": "ঝগড়া করা বা বিবাদ হওয়া",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Fall + out (কারো সাথে ঝগড়া করে সম্পর্ক নষ্ট হওয়া)",
+        "secondaryNote": "Quarrel অর্থে ব্যবহৃত হয়",
+        "example": "Do not fall out with your friends over trifles.",
+        "exampleBn": "তুচ্ছ কারণে বন্ধুদের সাথে ঝগড়া করো না।",
+        "mcqQuestion": "The two brothers fell ___ over their father's property.",
+        "mcqAnswer": "out",
+        "mcqDistractors": [
+          "through",
+          "in",
+          "back"
+        ]
+      },
+      {
+        "id": "prepositions-18-2",
+        "word": "Fall through",
+        "pos": "phrasal",
+        "bangla": "ব্যর্থ হওয়া বা ভেস্তে যাওয়া",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Fall + through (পরিকল্পনা বা চুক্তি ব্যর্থ হওয়া)",
+        "secondaryNote": "Fail অর্থে বিসিএস ও ব্যাংকে খুবই কমন",
+        "example": "Our picnic plan fell through due to rain.",
+        "exampleBn": "বৃষ্টির কারণে আমাদের পিকনিকের পরিকল্পনা ভেস্তে গেল।",
+        "mcqQuestion": "The business deal fell ___ at the last minute.",
+        "mcqAnswer": "through",
+        "mcqDistractors": [
+          "out",
+          "down",
+          "off"
+        ]
+      },
+      {
+        "id": "prepositions-18-3",
+        "word": "Get along with",
+        "pos": "phrasal",
+        "bangla": "মানিয়ে চলা বা সুসম্পর্ক রাখা",
+        "examTags": [
+          "BCS",
+          "DU",
+          "GST"
+        ],
+        "primaryNote": "Get + along + with (কারো সাথে মিলেমিশে চলা)",
+        "secondaryNote": "Get on with-ও একই অর্থে ব্যবহৃত হয়",
+        "example": "She gets along with all her colleagues.",
+        "exampleBn": "সে তার সব সহকর্মীর সাথে মিলেমিশে চলে।",
+        "mcqQuestion": "It is easy to get ___ people who are polite.",
+        "mcqAnswer": "along with",
+        "mcqDistractors": [
+          "away from",
+          "over with",
+          "out of"
+        ]
+      },
+      {
+        "id": "prepositions-18-4",
+        "word": "Get over",
+        "pos": "phrasal",
+        "bangla": "কাটিয়ে ওঠা",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Medical"
+        ],
+        "primaryNote": "Get + over (শোক, অসুস্থতা বা বাধা কাটিয়ে ওঠা)",
+        "secondaryNote": "Overcome / Recover from অর্থে ব্যবহৃত হয়",
+        "example": "He soon got over his grief.",
+        "exampleBn": "সে শীঘ্রই তার শোক কাটিয়ে উঠল।",
+        "mcqQuestion": "She took months to get ___ the shock of the accident.",
+        "mcqAnswer": "over",
+        "mcqDistractors": [
+          "through",
+          "off",
+          "down"
+        ]
+      },
+      {
+        "id": "prepositions-18-5",
+        "word": "Get rid of",
+        "pos": "phrasal",
+        "bangla": "মুক্তি পাওয়া বা দূর করা",
+        "examTags": [
+          "BCS",
+          "Primary",
+          "NTRCA"
+        ],
+        "primaryNote": "Get + rid + of (অবাঞ্ছিত অভ্যাস বা ঝামেলা থেকে মুক্ত হওয়া)",
+        "secondaryNote": "Free oneself from অর্থে ব্যবহৃত হয়",
+        "example": "Try to get rid of your bad habits.",
+        "exampleBn": "তোমার খারাপ অভ্যাসগুলো ত্যাগ করার চেষ্টা করো।",
+        "mcqQuestion": "We must get ___ corruption to progress as a nation.",
+        "mcqAnswer": "rid of",
+        "mcqDistractors": [
+          "out from",
+          "away of",
+          "off from"
+        ]
+      },
+      {
+        "id": "prepositions-18-6",
+        "word": "Get through",
+        "pos": "phrasal",
+        "bangla": "উত্তীর্ণ হওয়া বা শেষ করা",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Get + through (পরীক্ষায় পাস করা বা কঠিন কাজ শেষ করা)",
+        "secondaryNote": "Pass / Complete অর্থে ব্যবহৃত হয়",
+        "example": "He got through the BCS preliminary exam.",
+        "exampleBn": "সে বিসিএস প্রিলিমিনারি পরীক্ষায় উত্তীর্ণ হয়েছে।",
+        "mcqQuestion": "She worked hard and got ___ the final interview.",
+        "mcqAnswer": "through",
+        "mcqDistractors": [
+          "over",
+          "into",
+          "by"
+        ]
+      },
+      {
+        "id": "prepositions-18-7",
+        "word": "Give away",
+        "pos": "phrasal",
+        "bangla": "বিতরণ করা বা গোপন কথা ফাঁস করা",
+        "examTags": [
+          "BCS",
+          "Primary",
+          "GST"
+        ],
+        "primaryNote": "Give + away (পুরস্কার বিতরণ করা বা রহস্য ফাঁস করে দেওয়া)",
+        "secondaryNote": "Distribute / Reveal অর্থে ব্যবহৃত হয়",
+        "example": "The Chief Guest gave away the prizes.",
+        "exampleBn": "প্রধান অতিথি পুরস্কার বিতরণ করলেন।",
+        "mcqQuestion": "The Principal will give ___ the medals to the winners.",
+        "mcqAnswer": "away",
+        "mcqDistractors": [
+          "in",
+          "off",
+          "out"
+        ]
+      },
+      {
+        "id": "prepositions-18-8",
+        "word": "Give in",
+        "pos": "phrasal",
+        "bangla": "নতি স্বীকার করা বা হার মানা",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Give + in (প্রবল চাপ বা শত্রুর কাছে আত্মসমর্পণ করা)",
+        "secondaryNote": "Yield / Surrender অর্থে বিসিএসের অতি কমন প্রশ্ন",
+        "example": "The rebels finally gave in.",
+        "exampleBn": "বিদ্রোহীরা অবশেষে আত্মসমর্পণ করল।",
+        "mcqQuestion": "Never give ___ to despair, no matter how hard life gets.",
+        "mcqAnswer": "in",
+        "mcqDistractors": [
+          "up",
+          "away",
+          "off"
+        ]
+      },
+      {
+        "id": "prepositions-18-9",
+        "word": "Give off",
+        "pos": "phrasal",
+        "bangla": "নির্গমন করা (গন্ধ, ধোঁয়া বা তাপ)",
+        "examTags": [
+          "BCS",
+          "Medical",
+          "DU"
+        ],
+        "primaryNote": "Give + off (গন্ধ, গ্যাস বা তাপ ছড়ানো)",
+        "secondaryNote": "Emit অর্থে বিজ্ঞান ও মেডিক্যাল প্রশ্নে প্রায়ই আসে",
+        "example": "Rotten eggs give off a foul smell.",
+        "exampleBn": "পচা ডিম থেকে দুর্গন্ধ বের হয়।",
+        "mcqQuestion": "Burning coal gives ___ harmful carbon monoxide.",
+        "mcqAnswer": "off",
+        "mcqDistractors": [
+          "up",
+          "in",
+          "away"
+        ]
+      },
+      {
+        "id": "prepositions-18-10",
+        "word": "Give up",
+        "pos": "phrasal",
+        "bangla": "ত্যাগ করা বা হাল ছেড়ে দেওয়া",
+        "examTags": [
+          "Primary",
+          "NTRCA",
+          "GST"
+        ],
+        "primaryNote": "Give + up (মন্দ অভ্যাস ত্যাগ করা বা চেষ্টা ছেড়ে দেওয়া)",
+        "secondaryNote": "Abandon / Quit অর্থে ব্যবহৃত হয়",
+        "example": "He gave up smoking last year.",
+        "exampleBn": "সে গত বছর ধূমপান ত্যাগ করেছে।",
+        "mcqQuestion": "A determined learner never gives ___ easily.",
+        "mcqAnswer": "up",
+        "mcqDistractors": [
+          "in",
+          "off",
+          "out"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "prepositions",
+    "packNumber": 19,
+    "title": "Phrasal Verbs: Go, Hold, Keep",
+    "banglaSubtitle": "ফ্রেজাল ভার্ব: Go, Hold, Keep",
+    "words": [
+      {
+        "id": "prepositions-19-1",
+        "word": "Go after",
+        "pos": "phrasal",
+        "bangla": "অনুসরণ করা বা পেছনে ছোটা",
+        "examTags": [
+          "DU",
+          "Bank",
+          "GST"
+        ],
+        "primaryNote": "Go + after (কোনো লক্ষ্য বা ব্যক্তির পেছনে ধাওয়া করা)",
+        "secondaryNote": "Pursue / Chase অর্থে ব্যবহৃত হয়",
+        "example": "The police went after the robber.",
+        "exampleBn": "পুলিশ ডাকাতটির পিছু নিল।",
+        "mcqQuestion": "She decided to go ___ her dream of becoming a pilot.",
+        "mcqAnswer": "after",
+        "mcqDistractors": [
+          "off",
+          "through",
+          "over"
+        ]
+      },
+      {
+        "id": "prepositions-19-2",
+        "word": "Go off",
+        "pos": "phrasal",
+        "bangla": "বিস্ফোরিত হওয়া বা বেজে ওঠা",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Go + off (বোমা ফাটা, অ্যালার্ম বাজা বা খাবার নষ্ট হওয়া)",
+        "secondaryNote": "Explode / Ring অর্থে পরীক্ষায় খুব আসে",
+        "example": "The bomb went off suddenly.",
+        "exampleBn": "বোমাটি হঠাৎ বিস্ফোরিত হলো।",
+        "mcqQuestion": "My alarm clock did not go ___ this morning.",
+        "mcqAnswer": "off",
+        "mcqDistractors": [
+          "out",
+          "up",
+          "down"
+        ]
+      },
+      {
+        "id": "prepositions-19-3",
+        "word": "Go through",
+        "pos": "phrasal",
+        "bangla": "মনোযোগ দিয়ে পড়া বা কষ্ট সহ্য করা",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Primary"
+        ],
+        "primaryNote": "Go + through (বই/নথি পড়া বা কঠিন অভিজ্ঞতার মধ্য দিয়ে যাওয়া)",
+        "secondaryNote": "Read carefully / Experience অর্থে ব্যবহৃত হয়",
+        "example": "Please go through the contract carefully.",
+        "exampleBn": "অনুগ্রহ করে চুক্তিটি মনোযোগ দিয়ে পড়ুন।",
+        "mcqQuestion": "I have gone ___ the entire syllabus twice.",
+        "mcqAnswer": "through",
+        "mcqDistractors": [
+          "into",
+          "by",
+          "off"
+        ]
+      },
+      {
+        "id": "prepositions-19-4",
+        "word": "Go with",
+        "pos": "phrasal",
+        "bangla": "মানানসই হওয়া বা একমত হওয়া",
+        "examTags": [
+          "DU",
+          "GST",
+          "Bank"
+        ],
+        "primaryNote": "Go + with (রঙ, পোশাক বা মতের সাথে মিল থাকা)",
+        "secondaryNote": "Match / Agree অর্থে ব্যবহৃত হয়",
+        "example": "This tie goes well with your suit.",
+        "exampleBn": "এই টাইটি তোমার স্যুটের সাথে দারুণ মানিয়েছে।",
+        "mcqQuestion": "Do you think these shoes go ___ this dress?",
+        "mcqAnswer": "with",
+        "mcqDistractors": [
+          "by",
+          "to",
+          "for"
+        ]
+      },
+      {
+        "id": "prepositions-19-5",
+        "word": "Hold back",
+        "pos": "phrasal",
+        "bangla": "আটকে রাখা বা গোপন করা",
+        "examTags": [
+          "BCS",
+          "Bank",
+          "DU"
+        ],
+        "primaryNote": "Hold + back (আবেগ, কান্না বা তথ্য চেপে রাখা)",
+        "secondaryNote": "Restrain / Conceal অর্থে ব্যবহৃত হয়",
+        "example": "She could not hold back her tears.",
+        "exampleBn": "সে তার চোখের পানি আটকে রাখতে পারল না।",
+        "mcqQuestion": "The witness seemed to be holding ___ crucial facts.",
+        "mcqAnswer": "back",
+        "mcqDistractors": [
+          "on",
+          "up",
+          "out"
+        ]
+      },
+      {
+        "id": "prepositions-19-6",
+        "word": "Hold on",
+        "pos": "phrasal",
+        "bangla": "অপেক্ষা করা বা শক্ত করে ধরে থাকা",
+        "examTags": [
+          "Primary",
+          "GST",
+          "Bank"
+        ],
+        "primaryNote": "Hold + on (ফোনে বা কাজে একটু অপেক্ষা করা)",
+        "secondaryNote": "Wait / Grip tightly অর্থে ব্যবহৃত হয়",
+        "example": "Please hold on for a moment.",
+        "exampleBn": "অনুগ্রহ করে এক মুহূর্ত অপেক্ষা করুন।",
+        "mcqQuestion": "Hold ___! I will check if the manager is in.",
+        "mcqAnswer": "on",
+        "mcqDistractors": [
+          "up",
+          "off",
+          "back"
+        ]
+      },
+      {
+        "id": "prepositions-19-7",
+        "word": "Hold up",
+        "pos": "phrasal",
+        "bangla": "দেরি করানো বা ছিনতাই করা",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Hold + up (যানজট বা বাধার কারণে বিলম্বিত হওয়া)",
+        "secondaryNote": "Delay অর্থে সবচেয়ে বেশি পরীক্ষায় আসে",
+        "example": "The train was held up by dense fog.",
+        "exampleBn": "ঘন কুয়াশার কারণে ট্রেনটি বিলম্বিত হয়েছিল।",
+        "mcqQuestion": "Sorry I am late; I was held ___ in traffic.",
+        "mcqAnswer": "up",
+        "mcqDistractors": [
+          "on",
+          "back",
+          "out"
+        ]
+      },
+      {
+        "id": "prepositions-19-8",
+        "word": "Keep on",
+        "pos": "phrasal",
+        "bangla": "চালিয়ে যাওয়া",
+        "examTags": [
+          "Primary",
+          "NTRCA",
+          "GST"
+        ],
+        "primaryNote": "Keep + on + V-ing (কোনো কাজ নিরবচ্ছিন্নভাবে চালিয়ে যাওয়া)",
+        "secondaryNote": "Continue অর্থে ব্যবহৃত হয়",
+        "example": "Keep on trying until you succeed.",
+        "exampleBn": "সফল না হওয়া পর্যন্ত চেষ্টা চালিয়ে যাও।",
+        "mcqQuestion": "Despite the rain, the players kept ___ playing.",
+        "mcqAnswer": "on",
+        "mcqDistractors": [
+          "up",
+          "in",
+          "out"
+        ]
+      },
+      {
+        "id": "prepositions-19-9",
+        "word": "Keep up with",
+        "pos": "phrasal",
+        "bangla": "তাল মিলিয়ে চলা",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Keep + up + with (সময়, প্রযুক্তি বা অন্যের গতির সাথে তাল মেলানো)",
+        "secondaryNote": "Match pace with অর্থে ব্যবহৃত হয়",
+        "example": "It is hard to keep up with modern technology.",
+        "exampleBn": "আধুনিক প্রযুক্তির সাথে তাল মিলিয়ে চলা কঠিন।",
+        "mcqQuestion": "Walk slower; I cannot keep ___ you.",
+        "mcqAnswer": "up with",
+        "mcqDistractors": [
+          "on with",
+          "away from",
+          "out of"
+        ]
+      },
+      {
+        "id": "prepositions-19-10",
+        "word": "Keep away from",
+        "pos": "phrasal",
+        "bangla": "দূরে থাকা",
+        "examTags": [
+          "Primary",
+          "GST",
+          "Medical"
+        ],
+        "primaryNote": "Keep + away + from (বিপদ বা অসৎ সঙ্গ থেকে দূরে থাকা)",
+        "secondaryNote": "Stay away from / Keep aloof from-এর সমার্থক",
+        "example": "Keep away from high-voltage wires.",
+        "exampleBn": "উচ্চ-ভোল্টেজের তার থেকে দূরে থাকো।",
+        "mcqQuestion": "Children should keep ___ fire and sharp objects.",
+        "mcqAnswer": "away from",
+        "mcqDistractors": [
+          "up with",
+          "on to",
+          "out for"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "prepositions",
+    "packNumber": 20,
+    "title": "Phrasal Verbs: Look, Make, Pass",
+    "banglaSubtitle": "ফ্রেজাল ভার্ব: Look, Make, Pass",
+    "words": [
+      {
+        "id": "prepositions-20-1",
+        "word": "Look after",
+        "pos": "phrasal",
+        "bangla": "দেখাশোনা করা",
+        "examTags": [
+          "BCS",
+          "Primary",
+          "NTRCA"
+        ],
+        "primaryNote": "Look + after (যত্ন নেওয়া বা দেখাশোনা করা)",
+        "secondaryNote": "Take care of-এর সমার্থক",
+        "example": "Who will look after the children?",
+        "exampleBn": "শিশুদের দেখাশোনা কে করবে?",
+        "mcqQuestion": "A nurse was hired to look ___ the elderly patient.",
+        "mcqAnswer": "after",
+        "mcqDistractors": [
+          "for",
+          "into",
+          "up"
+        ]
+      },
+      {
+        "id": "prepositions-20-2",
+        "word": "Look down upon",
+        "pos": "phrasal",
+        "bangla": "ঘৃণা বা অবজ্ঞা করা",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Primary"
+        ],
+        "primaryNote": "Look + down + upon (কাউকে হীন বা তুচ্ছ মনে করা)",
+        "secondaryNote": "Despise / Hate — বিসিএসের সবচেয়ে কমন ফ্রেজাল ভার্বগুলোর একটি",
+        "example": "Do not look down upon the poor.",
+        "exampleBn": "দরিদ্রদের অবজ্ঞা করো না।",
+        "mcqQuestion": "We should never look ___ manual laborers.",
+        "mcqAnswer": "down upon",
+        "mcqDistractors": [
+          "up to",
+          "forward to",
+          "out for"
+        ]
+      },
+      {
+        "id": "prepositions-20-3",
+        "word": "Look forward to",
+        "pos": "phrasal",
+        "bangla": "সাগ্রহে প্রতীক্ষা করা",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Look + forward + to + V-ing (আগ্রহ নিয়ে অপেক্ষা করা)",
+        "secondaryNote": "মনে রাখবেন: Look forward to-এর পর Verb হলে অবশ্যই V-ing বসে!",
+        "example": "I look forward to meeting you soon.",
+        "exampleBn": "আমি শীঘ্রই তোমার সাথে দেখা করার প্রতীক্ষায় আছি।",
+        "mcqQuestion": "We are looking ___ hearing from you.",
+        "mcqAnswer": "forward to",
+        "mcqDistractors": [
+          "up to",
+          "after",
+          "into"
+        ]
+      },
+      {
+        "id": "prepositions-20-4",
+        "word": "Look into",
+        "pos": "phrasal",
+        "bangla": "তদন্ত করা বা খতিয়ে দেখা",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Look + into (কোনো বিষয় বা অভিযোগ তদন্ত করা)",
+        "secondaryNote": "Investigate / Inquire into-এর সমার্থক",
+        "example": "The police are looking into the theft.",
+        "exampleBn": "পুলিশ চুরির ঘটনাটি তদন্ত করছে।",
+        "mcqQuestion": "The chairman promised to look ___ the complaint.",
+        "mcqAnswer": "into",
+        "mcqDistractors": [
+          "after",
+          "up",
+          "over"
+        ]
+      },
+      {
+        "id": "prepositions-20-5",
+        "word": "Look up to",
+        "pos": "phrasal",
+        "bangla": "শ্রদ্ধা বা সম্মান করা",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Look + up + to (কাউকে আদর্শ মনে করে শ্রদ্ধা করা)",
+        "secondaryNote": "Respect / Admire — Look down upon-এর ঠিক বিপরীত",
+        "example": "Young players look up to the captain.",
+        "exampleBn": "তরুণ খেলোয়াড়রা অধিনায়ককে শ্রদ্ধা করে।",
+        "mcqQuestion": "He has always looked ___ his elder brother as a role model.",
+        "mcqAnswer": "up to",
+        "mcqDistractors": [
+          "down upon",
+          "out for",
+          "into"
+        ]
+      },
+      {
+        "id": "prepositions-20-6",
+        "word": "Make out",
+        "pos": "phrasal",
+        "bangla": "বুঝতে পারা বা ঠাহর করা",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Make + out (অস্পষ্ট লেখা বা কথা বুঝতে পারা)",
+        "secondaryNote": "Understand / Decipher অর্থে ব্যবহৃত হয়",
+        "example": "I cannot make out his handwriting.",
+        "exampleBn": "আমি তার হাতের লেখা বুঝতে পারছি না।",
+        "mcqQuestion": "It was too foggy to make ___ the road signs.",
+        "mcqAnswer": "out",
+        "mcqDistractors": [
+          "up",
+          "off",
+          "over"
+        ]
+      },
+      {
+        "id": "prepositions-20-7",
+        "word": "Make up",
+        "pos": "phrasal",
+        "bangla": "মনস্থির করা বা বানিয়ে বলা বা মিটমাট করা",
+        "examTags": [
+          "BCS",
+          "DU",
+          "GST"
+        ],
+        "primaryNote": "Make + up (সিদ্ধান্ত নেওয়া: make up one's mind, বা গল্প বানানো)",
+        "secondaryNote": "Decide / Invent / Reconcile অর্থে ব্যবহৃত হয়",
+        "example": "He made up his mind to study abroad.",
+        "exampleBn": "সে বিদেশে পড়াশোনা করার সিদ্ধান্ত নিয়েছে।",
+        "mcqQuestion": "You must make ___ your mind before the deadline.",
+        "mcqAnswer": "up",
+        "mcqDistractors": [
+          "out",
+          "off",
+          "for"
+        ]
+      },
+      {
+        "id": "prepositions-20-8",
+        "word": "Make up for",
+        "pos": "phrasal",
+        "bangla": "ক্ষতিপূরণ করা বা পুষিয়ে নেওয়া",
+        "examTags": [
+          "BCS",
+          "Bank",
+          "DU"
+        ],
+        "primaryNote": "Make + up + for (হারানো সময় বা ক্ষতি পুষিয়ে দেওয়া)",
+        "secondaryNote": "Compensate for-এর Phrasal সমার্থক",
+        "example": "Hard work can make up for lost time.",
+        "exampleBn": "কঠোর পরিশ্রম হারানো সময় পুষিয়ে দিতে পারে।",
+        "mcqQuestion": "Nothing can make ___ the loss of a human life.",
+        "mcqAnswer": "up for",
+        "mcqDistractors": [
+          "out of",
+          "away with",
+          "off with"
+        ]
+      },
+      {
+        "id": "prepositions-20-9",
+        "word": "Pass away",
+        "pos": "phrasal",
+        "bangla": "মারা যাওয়া বা ইন্তেকাল করা",
+        "examTags": [
+          "BCS",
+          "Primary",
+          "NTRCA"
+        ],
+        "primaryNote": "Pass + away (ভদ্র বা সম্মানজনক ভাষায় মৃত্যুবরণ করা)",
+        "secondaryNote": "Die-এর মার্জিত Phrasal রূপ",
+        "example": "His grandfather passed away peacefully.",
+        "exampleBn": "তার দাদা শান্তিপূর্ণভাবে ইন্তেকাল করেছেন।",
+        "mcqQuestion": "The renowned scholar passed ___ at the age of ninety.",
+        "mcqAnswer": "away",
+        "mcqDistractors": [
+          "out",
+          "off",
+          "by"
+        ]
+      },
+      {
+        "id": "prepositions-20-10",
+        "word": "Pass out",
+        "pos": "phrasal",
+        "bangla": "অজ্ঞান হয়ে যাওয়া",
+        "examTags": [
+          "Medical",
+          "DU",
+          "GST"
+        ],
+        "primaryNote": "Pass + out (গরমে বা দুর্বলতায় জ্ঞান হারানো)",
+        "secondaryNote": "Faint / Lose consciousness অর্থে ব্যবহৃত হয়",
+        "example": "He almost passed out in the scorching heat.",
+        "exampleBn": "প্রচণ্ড গরমে সে প্রায় অজ্ঞান হয়ে গিয়েছিল।",
+        "mcqQuestion": "The runner passed ___ right after crossing the finish line.",
+        "mcqAnswer": "out",
+        "mcqDistractors": [
+          "away",
+          "off",
+          "over"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "prepositions",
+    "packNumber": 21,
+    "title": "Phrasal Verbs: Put, Run, Set",
+    "banglaSubtitle": "ফ্রেজাল ভার্ব: Put, Run, Set",
+    "words": [
+      {
+        "id": "prepositions-21-1",
+        "word": "Put off",
+        "pos": "phrasal",
+        "bangla": "স্থগিত রাখা বা খুলে ফেলা",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Put + off (কাজ বা সভা পরে করার জন্য স্থগিত রাখা)",
+        "secondaryNote": "Postpone অর্থে বিসিএস ও ঢাবিতে অত্যন্ত জনপ্রিয়",
+        "example": "Never put off till tomorrow what you can do today.",
+        "exampleBn": "আজকের কাজ কখনো আগামীকালের জন্য ফেলে রেখো না।",
+        "mcqQuestion": "The committee decided to put ___ the meeting until Monday.",
+        "mcqAnswer": "off",
+        "mcqDistractors": [
+          "out",
+          "on",
+          "down"
+        ]
+      },
+      {
+        "id": "prepositions-21-2",
+        "word": "Put on",
+        "pos": "phrasal",
+        "bangla": "পরিধান করা বা ভান করা",
+        "examTags": [
+          "Primary",
+          "NTRCA",
+          "GST"
+        ],
+        "primaryNote": "Put + on (জামা-কাপড় পরা বা ওজন বৃদ্ধি পাওয়া)",
+        "secondaryNote": "Wear-এর সমার্থক; বিপরীত হলো Take off",
+        "example": "Put on your coat before going out.",
+        "exampleBn": "বাইরে যাওয়ার আগে তোমার কোটটি পরে নাও।",
+        "mcqQuestion": "It is freezing outside; please put ___ a sweater.",
+        "mcqAnswer": "on",
+        "mcqDistractors": [
+          "off",
+          "out",
+          "up"
+        ]
+      },
+      {
+        "id": "prepositions-21-3",
+        "word": "Put out",
+        "pos": "phrasal",
+        "bangla": "নিভিয়ে ফেলা",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Primary"
+        ],
+        "primaryNote": "Put + out (আগুন বা বাতি নিভিয়ে দেওয়া)",
+        "secondaryNote": "Extinguish অর্থে ব্যবহৃত হয়",
+        "example": "The firefighters quickly put out the fire.",
+        "exampleBn": "দমকলকর্মীরা দ্রুত আগুন নিভিয়ে ফেলল।",
+        "mcqQuestion": "Please put ___ the lamp before going to sleep.",
+        "mcqAnswer": "out",
+        "mcqDistractors": [
+          "off",
+          "down",
+          "away"
+        ]
+      },
+      {
+        "id": "prepositions-21-4",
+        "word": "Put up with",
+        "pos": "phrasal",
+        "bangla": "সহ্য করা",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Put + up + with (বিরক্তিকর কিছু বা অন্যায় সহ্য করা)",
+        "secondaryNote": "Tolerate / Endure — বিসিএসের সুপার-হিট প্রশ্ন",
+        "example": "I cannot put up with such an insult.",
+        "exampleBn": "আমি এমন অপমান সহ্য করতে পারি না।",
+        "mcqQuestion": "How do you put ___ the constant noise from the street?",
+        "mcqAnswer": "up with",
+        "mcqDistractors": [
+          "off with",
+          "out with",
+          "in for"
+        ]
+      },
+      {
+        "id": "prepositions-21-5",
+        "word": "Run after",
+        "pos": "phrasal",
+        "bangla": "পেছনে ছোটা বা ধাওয়া করা",
+        "examTags": [
+          "BCS",
+          "Primary",
+          "GST"
+        ],
+        "primaryNote": "Run + after (অর্থ, খ্যাতি বা কারো পেছনে ছোটা)",
+        "secondaryNote": "Chase / Pursue অর্থে ব্যবহৃত হয়",
+        "example": "Do not run after worldly pleasures.",
+        "exampleBn": "পার্থিব সুখের পেছনে ছুটো না।",
+        "mcqQuestion": "The villagers ran ___ the pickpocket.",
+        "mcqAnswer": "after",
+        "mcqDistractors": [
+          "into",
+          "over",
+          "out"
+        ]
+      },
+      {
+        "id": "prepositions-21-6",
+        "word": "Run into",
+        "pos": "phrasal",
+        "bangla": "হঠাৎ দেখা হওয়া বা বিপদে পড়া",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Run + into (হঠাৎ পরিচিত কারো সাথে দেখা বা ঋণে/বিপদে জড়ানো)",
+        "secondaryNote": "Come across / Encounter অর্থে ব্যবহৃত হয়",
+        "example": "He ran into heavy debt.",
+        "exampleBn": "সে ভারী ঋণে জড়িয়ে পড়েছিল।",
+        "mcqQuestion": "I unexpectedly ran ___ my school teacher at the airport.",
+        "mcqAnswer": "into",
+        "mcqDistractors": [
+          "after",
+          "over",
+          "off"
+        ]
+      },
+      {
+        "id": "prepositions-21-7",
+        "word": "Run out of",
+        "pos": "phrasal",
+        "bangla": "ফুরিয়ে যাওয়া বা শেষ হয়ে যাওয়া",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Run + out + of (মজুদ, সময় বা জ্বালানি শেষ হয়ে যাওয়া)",
+        "secondaryNote": "Exhaust supply অর্থে ব্যবহৃত হয়",
+        "example": "We have run out of sugar.",
+        "exampleBn": "আমাদের চিনি ফুরিয়ে গেছে।",
+        "mcqQuestion": "Hurry up, we are running ___ time!",
+        "mcqAnswer": "out of",
+        "mcqDistractors": [
+          "into",
+          "over",
+          "away from"
+        ]
+      },
+      {
+        "id": "prepositions-21-8",
+        "word": "Set aside",
+        "pos": "phrasal",
+        "bangla": "সরিয়ে রাখা বা বাতিল করা",
+        "examTags": [
+          "BCS",
+          "Bank",
+          "DU"
+        ],
+        "primaryNote": "Set + aside (ভবিষ্যতের জন্য টাকা/সময় জমিয়ে রাখা বা রায় বাতিল করা)",
+        "secondaryNote": "Save / Annul অর্থে ব্যবহৃত হয়",
+        "example": "Set aside some money for emergencies.",
+        "exampleBn": "জরুরি প্রয়োজনের জন্য কিছু টাকা জমিয়ে রাখো।",
+        "mcqQuestion": "The High Court set ___ the lower court's verdict.",
+        "mcqAnswer": "aside",
+        "mcqDistractors": [
+          "up",
+          "in",
+          "out"
+        ]
+      },
+      {
+        "id": "prepositions-21-9",
+        "word": "Set in",
+        "pos": "phrasal",
+        "bangla": "শুরু হওয়া (ঋতু বা আবহাওয়া)",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Primary"
+        ],
+        "primaryNote": "Set + in (শীত, বর্ষা বা অন্ধকার শুরু হয়ে স্থায়ী হওয়া)",
+        "secondaryNote": "Begin (season/weather) অর্থে খুবই কমন",
+        "example": "Winter has set in early this year.",
+        "exampleBn": "এ বছর শীত আগেই শুরু হয়ে গেছে।",
+        "mcqQuestion": "Let us return home before darkness sets ___.",
+        "mcqAnswer": "in",
+        "mcqDistractors": [
+          "up",
+          "out",
+          "off"
+        ]
+      },
+      {
+        "id": "prepositions-21-10",
+        "word": "Set up",
+        "pos": "phrasal",
+        "bangla": "স্থাপন বা প্রতিষ্ঠা করা",
+        "examTags": [
+          "BCS",
+          "Bank",
+          "Primary"
+        ],
+        "primaryNote": "Set + up (স্কুল, ব্যবসা বা প্রতিষ্ঠান গড়ে তোলা)",
+        "secondaryNote": "Establish / Found অর্থে ব্যবহৃত হয়",
+        "example": "He set up a primary school in his village.",
+        "exampleBn": "তিনি তার গ্রামে একটি প্রাথমিক বিদ্যালয় স্থাপন করেছেন।",
+        "mcqQuestion": "The government plans to set ___ an IT park in the district.",
+        "mcqAnswer": "up",
+        "mcqDistractors": [
+          "in",
+          "off",
+          "aside"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "prepositions",
+    "packNumber": 22,
+    "title": "Phrasal Verbs: Stand, Take, Turn",
+    "banglaSubtitle": "ফ্রেজাল ভার্ব: Stand, Take, Turn",
+    "words": [
+      {
+        "id": "prepositions-22-1",
+        "word": "Stand by",
+        "pos": "phrasal",
+        "bangla": "পাশে দাঁড়ানো বা সমর্থন করা",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Primary"
+        ],
+        "primaryNote": "Stand + by (বিপদে কারো পাশে থাকা বা সমর্থন দেওয়া)",
+        "secondaryNote": "Support অর্থে ব্যবহৃত হয়",
+        "example": "True friends stand by you in hard times.",
+        "exampleBn": "প্রকৃত বন্ধুরা দুঃসময়ে তোমার পাশে দাঁড়ায়।",
+        "mcqQuestion": "Always stand ___ your family when they need you.",
+        "mcqAnswer": "by",
+        "mcqDistractors": [
+          "for",
+          "out",
+          "up"
+        ]
+      },
+      {
+        "id": "prepositions-22-2",
+        "word": "Stand for",
+        "pos": "phrasal",
+        "bangla": "প্রতীক হওয়া বা বোঝানো",
+        "examTags": [
+          "BCS",
+          "Primary",
+          "GST"
+        ],
+        "primaryNote": "Stand + for (সংক্ষিপ্ত রূপের পূর্ণ অর্থ বোঝানো বা আদর্শের পক্ষে থাকা)",
+        "secondaryNote": "Represent অর্থে ব্যবহৃত হয়",
+        "example": "What does UNESCO stand for?",
+        "exampleBn": "UNESCO বলতে কী বোঝায়?",
+        "mcqQuestion": "White pigeons stand ___ peace.",
+        "mcqAnswer": "for",
+        "mcqDistractors": [
+          "by",
+          "out",
+          "in"
+        ]
+      },
+      {
+        "id": "prepositions-22-3",
+        "word": "Stand out",
+        "pos": "phrasal",
+        "bangla": "লক্ষণীয় বা ব্যতিক্রমী হওয়া",
+        "examTags": [
+          "DU",
+          "Bank",
+          "IBA"
+        ],
+        "primaryNote": "Stand + out (ভিড়ের মধ্যে বিশেষ গুণে আলাদা হয়ে ওঠা)",
+        "secondaryNote": "Be prominent অর্থে ব্যবহৃত হয়",
+        "example": "Her essay stood out from all the rest.",
+        "exampleBn": "তার রচনাটি সবার চেয়ে আলাদাভাবে নজর কেড়েছিল।",
+        "mcqQuestion": "His bold design really stands ___ among the competitors.",
+        "mcqAnswer": "out",
+        "mcqDistractors": [
+          "by",
+          "for",
+          "down"
+        ]
+      },
+      {
+        "id": "prepositions-22-4",
+        "word": "Take after",
+        "pos": "phrasal",
+        "bangla": "সদৃশ হওয়া (চেহারা বা স্বভাবে)",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Primary"
+        ],
+        "primaryNote": "Take + after (মা-বাবা বা পূর্বপুরুষের মতো দেখতে হওয়া)",
+        "secondaryNote": "Resemble অর্থে বিসিএস ও ঢাবিতে অসংখ্যবার এসেছে",
+        "example": "The boy takes after his father.",
+        "exampleBn": "ছেলেটি তার বাবার মতো দেখতে হয়েছে।",
+        "mcqQuestion": "She takes ___ her mother in both looks and temperament.",
+        "mcqAnswer": "after",
+        "mcqDistractors": [
+          "over",
+          "up",
+          "off"
+        ]
+      },
+      {
+        "id": "prepositions-22-5",
+        "word": "Take off",
+        "pos": "phrasal",
+        "bangla": "খুলে ফেলা বা উড্ডয়ন করা",
+        "examTags": [
+          "BCS",
+          "Primary",
+          "GST"
+        ],
+        "primaryNote": "Take + off (জুতো/পোশাক খোলা বা বিমান আকাশে ওড়া)",
+        "secondaryNote": "Remove / Leave the ground অর্থে ব্যবহৃত হয়",
+        "example": "The plane took off on time.",
+        "exampleBn": "বিমানটি সময়মতো উড্ডয়ন করল।",
+        "mcqQuestion": "Please take ___ your shoes before entering the room.",
+        "mcqAnswer": "off",
+        "mcqDistractors": [
+          "out",
+          "up",
+          "down"
+        ]
+      },
+      {
+        "id": "prepositions-22-6",
+        "word": "Take over",
+        "pos": "phrasal",
+        "bangla": "দায়িত্ব গ্রহণ করা বা দখল নেওয়া",
+        "examTags": [
+          "BCS",
+          "Bank",
+          "DU"
+        ],
+        "primaryNote": "Take + over (কোনো পদ, প্রতিষ্ঠান বা দায়িত্ব বুঝে নেওয়া)",
+        "secondaryNote": "Assume control অর্থে ব্যবহৃত হয়",
+        "example": "The new CEO will take over next month.",
+        "exampleBn": "নতুন সিইও আগামী মাসে দায়িত্ব গ্রহণ করবেন।",
+        "mcqQuestion": "A multinational firm took ___ the local company.",
+        "mcqAnswer": "over",
+        "mcqDistractors": [
+          "after",
+          "up",
+          "in"
+        ]
+      },
+      {
+        "id": "prepositions-22-7",
+        "word": "Take up",
+        "pos": "phrasal",
+        "bangla": "শুরু করা (শখ বা পেশা) বা জায়গা নেওয়া",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Take + up (নতুন শখ, পেশা বা কাজ হাতে নেওয়া)",
+        "secondaryNote": "Start a hobby/job অর্থে ব্যবহৃত হয়",
+        "example": "She took up painting after retirement.",
+        "exampleBn": "অবসরের পর তিনি ছবি আঁকা শুরু করেছেন।",
+        "mcqQuestion": "This large sofa takes ___ too much space in the room.",
+        "mcqAnswer": "up",
+        "mcqDistractors": [
+          "off",
+          "over",
+          "after"
+        ]
+      },
+      {
+        "id": "prepositions-22-8",
+        "word": "Turn down",
+        "pos": "phrasal",
+        "bangla": "প্রত্যাখ্যান করা বা কমানো",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Turn + down (প্রস্তাব বা আবেদন নাকচ করা, অথবা শব্দ কমানো)",
+        "secondaryNote": "Reject / Refuse — অত্যন্ত হাই-ইল্ড ফ্রেজাল ভার্ব",
+        "example": "He turned down the job offer.",
+        "exampleBn": "সে চাকরির প্রস্তাবটি প্রত্যাখ্যান করল।",
+        "mcqQuestion": "The bank turned ___ his loan application.",
+        "mcqAnswer": "down",
+        "mcqDistractors": [
+          "out",
+          "up",
+          "off"
+        ]
+      },
+      {
+        "id": "prepositions-22-9",
+        "word": "Turn out",
+        "pos": "phrasal",
+        "bangla": "প্রমাণিত হওয়া বা উপস্থিত হওয়া",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Turn + out (শেষ পর্যন্ত কোনো কিছু প্রমাণিত হওয়া বা ফলাফল দাঁড়ানো)",
+        "secondaryNote": "Prove to be / Produce অর্থে ব্যবহৃত হয়",
+        "example": "The rumor turned out to be false.",
+        "exampleBn": "গুজবটি মিথ্যা প্রমাণিত হলো।",
+        "mcqQuestion": "Thousands of voters turned ___ to cast their ballots.",
+        "mcqAnswer": "out",
+        "mcqDistractors": [
+          "down",
+          "off",
+          "in"
+        ]
+      },
+      {
+        "id": "prepositions-22-10",
+        "word": "Turn up",
+        "pos": "phrasal",
+        "bangla": "উপস্থিত হওয়া বা হঠাৎ পাওয়া যাওয়া",
+        "examTags": [
+          "BCS",
+          "DU",
+          "GST"
+        ],
+        "primaryNote": "Turn + up (কোনো অনুষ্ঠানে বা মিটিংয়ে উপস্থিত হওয়া)",
+        "secondaryNote": "Appear / Arrive অর্থে ব্যবহৃত হয়",
+        "example": "He promised to come, but he never turned up.",
+        "exampleBn": "সে আসার প্রতিশ্রুতি দিয়েছিল, কিন্তু কখনোই উপস্থিত হয়নি।",
+        "mcqQuestion": "Only half of the invited guests turned ___ at the party.",
+        "mcqAnswer": "up",
+        "mcqDistractors": [
+          "down",
+          "off",
+          "over"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "prepositions",
+    "packNumber": 23,
+    "title": "High-Yield Phrasal Mix 1",
+    "banglaSubtitle": "হাই-ইল্ড ফ্রেজাল মিক্স (১)",
+    "words": [
+      {
+        "id": "prepositions-23-1",
+        "word": "Act on",
+        "pos": "phrasal",
+        "bangla": "অনুযায়ী কাজ করা বা প্রভাব ফেলা",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Medical"
+        ],
+        "primaryNote": "Act + on/upon (উপদেশ বা তথ্যের ভিত্তিতে কাজ করা)",
+        "secondaryNote": "ওষুধের কার্যকারিতা বোঝাতেও Act on বসে",
+        "example": "I acted on my teacher's advice.",
+        "exampleBn": "আমি আমার শিক্ষকের উপদেশ অনুযায়ী কাজ করেছি।",
+        "mcqQuestion": "The police acted ___ a secret tip-off and caught the gang.",
+        "mcqAnswer": "on",
+        "mcqDistractors": [
+          "in",
+          "for",
+          "with"
+        ]
+      },
+      {
+        "id": "prepositions-23-2",
+        "word": "Back up",
+        "pos": "phrasal",
+        "bangla": "সমর্থন করা বা ব্যাকআপ রাখা",
+        "examTags": [
+          "Bank",
+          "DU",
+          "GST"
+        ],
+        "primaryNote": "Back + up (কারো বক্তব্য সমর্থন করা বা ডেটা সংরক্ষণ করা)",
+        "secondaryNote": "Support অর্থে ব্যবহৃত হয়",
+        "example": "Always back up your arguments with facts.",
+        "exampleBn": "সবসময় তথ্য-প্রমাণ দিয়ে তোমার যুক্তি সমর্থন করো।",
+        "mcqQuestion": "My colleagues backed me ___ during the heated debate.",
+        "mcqAnswer": "up",
+        "mcqDistractors": [
+          "out",
+          "down",
+          "off"
+        ]
+      },
+      {
+        "id": "prepositions-23-3",
+        "word": "Bear out",
+        "pos": "phrasal",
+        "bangla": "সত্যতা সমর্থন বা প্রমাণ করা",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Bear + out (কোনো দাবি বা তথ্যের সত্যতা প্রমাণ করা)",
+        "secondaryNote": "Confirm / Corroborate — বিসিএসের অত্যন্ত কমন প্রশ্ন",
+        "example": "The evidence bears out his statement.",
+        "exampleBn": "প্রমাণগুলো তার বক্তব্যের সত্যতা নিশ্চিত করে।",
+        "mcqQuestion": "Recent statistics bear ___ the economist's prediction.",
+        "mcqAnswer": "out",
+        "mcqDistractors": [
+          "with",
+          "up",
+          "down"
+        ]
+      },
+      {
+        "id": "prepositions-23-4",
+        "word": "Bear with",
+        "pos": "phrasal",
+        "bangla": "ধৈর্য ধরে সহ্য করা",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Bear + with (কারো বিলম্ব বা ত্রুটি ধৈর্য ধরে সহ্য করা)",
+        "secondaryNote": "Be patient with অর্থে ব্যবহৃত হয়",
+        "example": "Please bear with me for a few minutes.",
+        "exampleBn": "অনুগ্রহ করে কয়েক মিনিট আমার সাথে ধৈর্য ধরুন।",
+        "mcqQuestion": "We had to bear ___ his rude remarks for the sake of peace.",
+        "mcqAnswer": "with",
+        "mcqDistractors": [
+          "out",
+          "on",
+          "up"
+        ]
+      },
+      {
+        "id": "prepositions-23-5",
+        "word": "Blow up",
+        "pos": "phrasal",
+        "bangla": "বিস্ফোরণে উড়িয়ে দেওয়া বা রেগে যাওয়া",
+        "examTags": [
+          "BCS",
+          "DU",
+          "GST"
+        ],
+        "primaryNote": "Blow + up (বিস্ফোরিত হওয়া বা হঠাৎ প্রচণ্ড রেগে যাওয়া)",
+        "secondaryNote": "Explode অর্থে ব্যবহৃত হয়",
+        "example": "The soldiers blew up the bridge.",
+        "exampleBn": "সৈন্যরা সেতুটি বিস্ফোরণে উড়িয়ে দিল।",
+        "mcqQuestion": "The gas cylinder blew ___ with a deafening sound.",
+        "mcqAnswer": "up",
+        "mcqDistractors": [
+          "out",
+          "off",
+          "down"
+        ]
+      },
+      {
+        "id": "prepositions-23-6",
+        "word": "Carry on",
+        "pos": "phrasal",
+        "bangla": "চালিয়ে যাওয়া",
+        "examTags": [
+          "BCS",
+          "Primary",
+          "NTRCA"
+        ],
+        "primaryNote": "Carry + on (কোনো কাজ বা ব্যবসা চালিয়ে যাওয়া)",
+        "secondaryNote": "Continue অর্থে ব্যবহৃত হয়",
+        "example": "Carry on with your good work.",
+        "exampleBn": "তোমার ভালো কাজ চালিয়ে যাও।",
+        "mcqQuestion": "Despite the loss, he carried ___ his father's business.",
+        "mcqAnswer": "on",
+        "mcqDistractors": [
+          "out",
+          "off",
+          "away"
+        ]
+      },
+      {
+        "id": "prepositions-23-7",
+        "word": "Carry out",
+        "pos": "phrasal",
+        "bangla": "বাস্তবায়ন বা পালন করা",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Carry + out (আদেশ, পরিকল্পনা বা গবেষণা বাস্তবায়ন করা)",
+        "secondaryNote": "Execute / Obey অর্থে বিসিএস ও ব্যাংকে বারবার আসে",
+        "example": "Soldiers must carry out their captain's orders.",
+        "exampleBn": "সৈন্যদের অবশ্যই অধিনায়কের আদেশ পালন করতে হয়।",
+        "mcqQuestion": "Scientists carried ___ a series of experiments.",
+        "mcqAnswer": "out",
+        "mcqDistractors": [
+          "on",
+          "off",
+          "over"
+        ]
+      },
+      {
+        "id": "prepositions-23-8",
+        "word": "Cast aside",
+        "pos": "phrasal",
+        "bangla": "ছুড়ে ফেলা বা ত্যাগ করা",
+        "examTags": [
+          "BCS",
+          "DU",
+          "IBA"
+        ],
+        "primaryNote": "Cast + aside (অপ্রয়োজনীয় মনে করে দূরে সরিয়ে রাখা)",
+        "secondaryNote": "Discard / Reject অর্থে ব্যবহৃত হয়",
+        "example": "Cast aside all your fears and move forward.",
+        "exampleBn": "তোমার সব ভয় দূরে সরিয়ে সামনে এগিয়ে যাও।",
+        "mcqQuestion": "Once rich, he heartlessly cast ___ his old friends.",
+        "mcqAnswer": "aside",
+        "mcqDistractors": [
+          "out",
+          "down",
+          "in"
+        ]
+      },
+      {
+        "id": "prepositions-23-9",
+        "word": "Check in",
+        "pos": "phrasal",
+        "bangla": "হোটেল বা বিমানবন্দরে নাম নিবন্ধন করা",
+        "examTags": [
+          "Bank",
+          "DU",
+          "GST"
+        ],
+        "primaryNote": "Check + in (হোটেলে ওঠা বা ফ্লাইটের আগে নিবন্ধন করা)",
+        "secondaryNote": "হোটেল ছাড়াকে Check out বলে",
+        "example": "We checked in at the hotel at 2 pm.",
+        "exampleBn": "আমরা দুপুর ২টায় হোটেলে চেক-ইন করেছি।",
+        "mcqQuestion": "Passengers must check ___ at least two hours before departure.",
+        "mcqAnswer": "in",
+        "mcqDistractors": [
+          "up",
+          "on",
+          "over"
+        ]
+      },
+      {
+        "id": "prepositions-23-10",
+        "word": "Clear up",
+        "pos": "phrasal",
+        "bangla": "পরিষ্কার হওয়া বা মীমাংসা করা",
+        "examTags": [
+          "DU",
+          "Bank",
+          "GST"
+        ],
+        "primaryNote": "Clear + up (আবহাওয়া ভালো হওয়া বা ভুল বোঝাবুঝি দূর করা)",
+        "secondaryNote": "Clarify / Become bright অর্থে ব্যবহৃত হয়",
+        "example": "I hope the weather clears up soon.",
+        "exampleBn": "আশা করি আবহাওয়া শীঘ্রই পরিষ্কার হয়ে যাবে।",
+        "mcqQuestion": "Let us talk and clear ___ this misunderstanding.",
+        "mcqAnswer": "up",
+        "mcqDistractors": [
+          "off",
+          "out",
+          "away"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "prepositions",
+    "packNumber": 24,
+    "title": "High-Yield Phrasal Mix 2",
+    "banglaSubtitle": "হাই-ইল্ড ফ্রেজাল মিক্স (২)",
+    "words": [
+      {
+        "id": "prepositions-24-1",
+        "word": "Draw up",
+        "pos": "phrasal",
+        "bangla": "খসড়া তৈরি করা",
+        "examTags": [
+          "BCS",
+          "Bank",
+          "DU"
+        ],
+        "primaryNote": "Draw + up (চুক্তি, তালিকা বা পরিকল্পনার খসড়া প্রণয়ন করা)",
+        "secondaryNote": "Draft / Prepare অর্থে ব্যাংক পরীক্ষায় খুব আসে",
+        "example": "The lawyer drew up a legal contract.",
+        "exampleBn": "আইনজীবী একটি আইনি চুক্তির খসড়া তৈরি করলেন।",
+        "mcqQuestion": "The committee drew ___ a comprehensive action plan.",
+        "mcqAnswer": "up",
+        "mcqDistractors": [
+          "out",
+          "in",
+          "back"
+        ]
+      },
+      {
+        "id": "prepositions-24-2",
+        "word": "Drop out",
+        "pos": "phrasal",
+        "bangla": "ঝরে পড়া বা মাঝপথে ছেড়ে দেওয়া",
+        "examTags": [
+          "BCS",
+          "DU",
+          "GST"
+        ],
+        "primaryNote": "Drop + out (স্কুল, কলেজ বা প্রতিযোগিতা থেকে সরে যাওয়া)",
+        "secondaryNote": "Withdraw অর্থে ব্যবহৃত হয়",
+        "example": "Poverty forced many children to drop out of school.",
+        "exampleBn": "দারিদ্র্য অনেক শিশুকে স্কুল থেকে ঝরে পড়তে বাধ্য করেছে।",
+        "mcqQuestion": "Due to an injury, he had to drop ___ of the marathon.",
+        "mcqAnswer": "out",
+        "mcqDistractors": [
+          "off",
+          "in",
+          "down"
+        ]
+      },
+      {
+        "id": "prepositions-24-3",
+        "word": "Figure out",
+        "pos": "phrasal",
+        "bangla": "বুঝতে পারা বা সমাধান খুঁজে বের করা",
+        "examTags": [
+          "DU",
+          "Bank",
+          "IBA"
+        ],
+        "primaryNote": "Figure + out (চিন্তা করে কোনো সমস্যার সমাধান বের করা)",
+        "secondaryNote": "Understand / Solve অর্থে ব্যবহৃত হয়",
+        "example": "I cannot figure out why the machine stopped.",
+        "exampleBn": "যন্ত্রটি কেন বন্ধ হয়ে গেল তা আমি বুঝতে পারছি না।",
+        "mcqQuestion": "It took me an hour to figure ___ the math puzzle.",
+        "mcqAnswer": "out",
+        "mcqDistractors": [
+          "up",
+          "in",
+          "over"
+        ]
+      },
+      {
+        "id": "prepositions-24-4",
+        "word": "Find out",
+        "pos": "phrasal",
+        "bangla": "খুঁজে বের করা বা জানতে পারা",
+        "examTags": [
+          "Primary",
+          "NTRCA",
+          "GST"
+        ],
+        "primaryNote": "Find + out (তথ্য বা সত্য আবিষ্কার করা)",
+        "secondaryNote": "Discover অর্থে ব্যবহৃত হয়",
+        "example": "We must find out the truth.",
+        "exampleBn": "আমাদের অবশ্যই সত্যটি খুঁজে বের করতে হবে।",
+        "mcqQuestion": "Please call the station to find ___ when the train leaves.",
+        "mcqAnswer": "out",
+        "mcqDistractors": [
+          "up",
+          "in",
+          "off"
+        ]
+      },
+      {
+        "id": "prepositions-24-5",
+        "word": "Hand over",
+        "pos": "phrasal",
+        "bangla": "হস্তান্তর করা",
+        "examTags": [
+          "BCS",
+          "Bank",
+          "Primary"
+        ],
+        "primaryNote": "Hand + over (দায়িত্ব, ক্ষমতা বা কোনো বস্তু অন্যের হাতে তুলে দেওয়া)",
+        "secondaryNote": "Transfer / Deliver অর্থে ব্যবহৃত হয়",
+        "example": "The thief was handed over to the police.",
+        "exampleBn": "চোরটিকে পুলিশের হাতে সোপর্দ করা হয়েছিল।",
+        "mcqQuestion": "The outgoing chairman handed ___ charge to his successor.",
+        "mcqAnswer": "over",
+        "mcqDistractors": [
+          "out",
+          "in",
+          "up"
+        ]
+      },
+      {
+        "id": "prepositions-24-6",
+        "word": "Lay off",
+        "pos": "phrasal",
+        "bangla": "চাকরিচ্যুত বা ছাঁটাই করা",
+        "examTags": [
+          "Bank",
+          "IBA",
+          "BCS"
+        ],
+        "primaryNote": "Lay + off (আর্থিক সংকটে কর্মীদের সাময়িক বা স্থায়ীভাবে ছাঁটাই করা)",
+        "secondaryNote": "Dismiss workers — ব্যাংক ও অর্থনীতিবিষয়ক প্রশ্নে খুব কমন",
+        "example": "The factory laid off fifty workers.",
+        "exampleBn": "কারখানাটি ৫০ জন শ্রমিককে ছাঁটাই করেছে।",
+        "mcqQuestion": "Because of the recession, many tech firms had to lay ___ staff.",
+        "mcqAnswer": "off",
+        "mcqDistractors": [
+          "down",
+          "out",
+          "up"
+        ]
+      },
+      {
+        "id": "prepositions-24-7",
+        "word": "Let down",
+        "pos": "phrasal",
+        "bangla": "হতাশ করা",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Let + down (কারো আশা বা বিশ্বাস ভঙ্গ করা)",
+        "secondaryNote": "Disappoint অর্থে ব্যবহৃত হয়",
+        "example": "Work hard and do not let your parents down.",
+        "exampleBn": "কঠোর পরিশ্রম করো এবং মা-বাবাকে হতাশ করো না।",
+        "mcqQuestion": "I trusted him completely, but he let me ___.",
+        "mcqAnswer": "down",
+        "mcqDistractors": [
+          "off",
+          "out",
+          "in"
+        ]
+      },
+      {
+        "id": "prepositions-24-8",
+        "word": "Live up to",
+        "pos": "phrasal",
+        "bangla": "প্রত্যাশা পূরণ করা",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Live + up + to (কারো আশা, মানদণ্ড বা সুনাম বজায় রাখা)",
+        "secondaryNote": "Meet expectations অর্থে ব্যবহৃত হয়",
+        "example": "The movie did not live up to my expectations.",
+        "exampleBn": "সিনেমাটি আমার প্রত্যাশা পূরণ করতে পারেনি।",
+        "mcqQuestion": "He always tries to live ___ his family's noble reputation.",
+        "mcqAnswer": "up to",
+        "mcqDistractors": [
+          "on with",
+          "out of",
+          "down to"
+        ]
+      },
+      {
+        "id": "prepositions-24-9",
+        "word": "Pull through",
+        "pos": "phrasal",
+        "bangla": "বিপদ বা গুরুতর অসুস্থতা থেকে সেরে ওঠা",
+        "examTags": [
+          "BCS",
+          "Medical",
+          "Bank"
+        ],
+        "primaryNote": "Pull + through (গুরুতর অসুস্থতা বা সংকট কাটিয়ে বেঁচে ওঠা)",
+        "secondaryNote": "Recover from serious illness অর্থে ব্যবহৃত হয়",
+        "example": "The doctors hope he will pull through.",
+        "exampleBn": "ডাক্তাররা আশা করছেন তিনি সেরে উঠবেন।",
+        "mcqQuestion": "It was a critical surgery, but the patient managed to pull ___.",
+        "mcqAnswer": "through",
+        "mcqDistractors": [
+          "off",
+          "down",
+          "out"
+        ]
+      },
+      {
+        "id": "prepositions-24-10",
+        "word": "Work out",
+        "pos": "phrasal",
+        "bangla": "সমাধান করা বা ব্যায়াম করা বা সফল হওয়া",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Work + out (সমস্যা সমাধান করা, পরিকল্পনা করা বা শরীরচর্চা করা)",
+        "secondaryNote": "Solve / Exercise / Succeed অর্থে ব্যবহৃত হয়",
+        "example": "Everything will work out in the end.",
+        "exampleBn": "শেষ পর্যন্ত সবকিছু ঠিক হয়ে যাবে।",
+        "mcqQuestion": "Can you work ___ the total cost of the trip?",
+        "mcqAnswer": "out",
+        "mcqDistractors": [
+          "up",
+          "off",
+          "in"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "prepositions",
+    "packNumber": 25,
+    "title": "Final Preposition & Phrasal Master",
+    "banglaSubtitle": "ফাইনাল প্রিপজিশন মাস্টার প্যাক",
+    "words": [
+      {
+        "id": "prepositions-25-1",
+        "word": "Accede to",
+        "pos": "prep",
+        "bangla": "সম্মত হওয়া বা মেনে নেওয়া",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Accede + to (কোনো অনুরোধ, দাবি বা প্রস্তাবে রাজি হওয়া)",
+        "secondaryNote": "Agree to-এর ফরমাল রূপ — বিসিএসের সুপার-কমন প্রশ্ন",
+        "example": "The authority acceded to our request.",
+        "exampleBn": "কর্তৃপক্ষ আমাদের অনুরোধে সম্মত হয়েছে।",
+        "mcqQuestion": "The management finally acceded ___ the employees' demands.",
+        "mcqAnswer": "to",
+        "mcqDistractors": [
+          "with",
+          "for",
+          "in"
+        ]
+      },
+      {
+        "id": "prepositions-25-2",
+        "word": "Connive at",
+        "pos": "prep",
+        "bangla": "দেখেও না দেখার ভান করা (অন্যায়কে প্রশ্রয় দেওয়া)",
+        "examTags": [
+          "BCS",
+          "DU",
+          "IBA"
+        ],
+        "primaryNote": "Connive + at (কারো অপরাধ বা ভুল উপেক্ষা করে প্রশ্রয় দেওয়া)",
+        "secondaryNote": "Wink at-এর সমার্থক; বিসিএস প্রিলির ক্লাসিক প্রশ্ন",
+        "example": "A good teacher never connives at cheating.",
+        "exampleBn": "একজন ভালো শিক্ষক কখনো নকল করাকে প্রশ্রয় দেন না।",
+        "mcqQuestion": "Corrupt officials often connive ___ illegal activities.",
+        "mcqAnswer": "at",
+        "mcqDistractors": [
+          "with",
+          "in",
+          "on"
+        ]
+      },
+      {
+        "id": "prepositions-25-3",
+        "word": "Exempt from",
+        "pos": "prep",
+        "bangla": "অব্যাহতিপ্রাপ্ত বা মুক্ত",
+        "examTags": [
+          "BCS",
+          "Bank",
+          "DU"
+        ],
+        "primaryNote": "Exempt + from (কর, জরিমানা বা দায়িত্ব থেকে অব্যাহতি দেওয়া)",
+        "secondaryNote": "Free from-এর আইনি ও ফরমাল রূপ",
+        "example": "Charitable trusts are exempt from income tax.",
+        "exampleBn": "দাতব্য ট্রাস্টগুলো আয়কর থেকে অব্যাহতিপ্রাপ্ত।",
+        "mcqQuestion": "Senior citizens are exempt ___ paying the entry fee.",
+        "mcqAnswer": "from",
+        "mcqDistractors": [
+          "of",
+          "with",
+          "by"
+        ]
+      },
+      {
+        "id": "prepositions-25-4",
+        "word": "Repent of",
+        "pos": "prep",
+        "bangla": "অনুতাপ করা",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Primary"
+        ],
+        "primaryNote": "Repent + of (নিজের পাপ বা ভুলের জন্য অনুতপ্ত হওয়া)",
+        "secondaryNote": "Repentance-এর সাথে for বসে (repentance for sin)",
+        "example": "He repented of his past folly.",
+        "exampleBn": "সে তার অতীতের বোকামির জন্য অনুতাপ করেছিল।",
+        "mcqQuestion": "You will one day repent ___ wasting your youth.",
+        "mcqAnswer": "of",
+        "mcqDistractors": [
+          "for",
+          "about",
+          "at"
+        ]
+      },
+      {
+        "id": "prepositions-25-5",
+        "word": "Vie with",
+        "pos": "prep",
+        "bangla": "প্রতিযোগিতা করা",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Vie + with (কারো সাথে তীব্র প্রতিযোগিতা করা)",
+        "secondaryNote": "Compete with-এর সমার্থক; কোনো পুরস্কারের জন্য হলে Vie for বসে",
+        "example": "Several teams are vying with each other for the cup.",
+        "exampleBn": "কাপটির জন্য বেশ কয়েকটি দল একে অপরের সাথে প্রতিযোগিতা করছে।",
+        "mcqQuestion": "Local brands now vie ___ international companies in quality.",
+        "mcqAnswer": "with",
+        "mcqDistractors": [
+          "against",
+          "to",
+          "on"
+        ]
+      },
+      {
+        "id": "prepositions-25-6",
+        "word": "Abound in",
+        "pos": "prep",
+        "bangla": "প্রচুর পরিমাণে থাকা",
+        "examTags": [
+          "BCS",
+          "DU",
+          "GST"
+        ],
+        "primaryNote": "Abound + in (কোনো স্থানে প্রচুর পরিমাণে থাকা — Fish abounds in this river)",
+        "secondaryNote": "স্থান Subject হলে Abound with বসে (This river abounds with fish)",
+        "example": "Fish abounds in the rivers of Bangladesh.",
+        "exampleBn": "বাংলাদেশের নদীগুলোতে প্রচুর মাছ পাওয়া যায়।",
+        "mcqQuestion": "Natural resources abound ___ this mountainous region.",
+        "mcqAnswer": "in",
+        "mcqDistractors": [
+          "of",
+          "by",
+          "on"
+        ]
+      },
+      {
+        "id": "prepositions-25-7",
+        "word": "Ward off",
+        "pos": "phrasal",
+        "bangla": "প্রতিহত করা বা দূরে সরিয়ে রাখা",
+        "examTags": [
+          "BCS",
+          "Medical",
+          "Bank"
+        ],
+        "primaryNote": "Ward + off (বিপদ, রোগ বা আক্রমণ প্রতিহত করা)",
+        "secondaryNote": "Fend off / Prevent অর্থে ব্যবহৃত হয়",
+        "example": "Vitamin C helps ward off colds.",
+        "exampleBn": "ভিটামিন সি সর্দি-কাশি প্রতিহত করতে সাহায্য করে।",
+        "mcqQuestion": "We must take precautions to ward ___ dengue mosquitoes.",
+        "mcqAnswer": "off",
+        "mcqDistractors": [
+          "out",
+          "away",
+          "down"
+        ]
+      },
+      {
+        "id": "prepositions-25-8",
+        "word": "Wipe out",
+        "pos": "phrasal",
+        "bangla": "সম্পূর্ণ ধ্বংস বা নিশ্চিহ্ন করা",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Wipe + out (রোগ, দারিদ্র্য বা কোনো জাতিকে সম্পূর্ণ নিশ্চিহ্ন করা)",
+        "secondaryNote": "Eradicate / Destroy completely অর্থে ব্যবহৃত হয়",
+        "example": "Smallpox has been wiped out globally.",
+        "exampleBn": "গুটিবসন্ত বিশ্বব্যাপী নির্মূল হয়েছে।",
+        "mcqQuestion": "The massive cyclone nearly wiped ___ the coastal village.",
+        "mcqAnswer": "out",
+        "mcqDistractors": [
+          "off",
+          "away",
+          "up"
+        ]
+      },
+      {
+        "id": "prepositions-25-9",
+        "word": "Zero in on",
+        "pos": "phrasal",
+        "bangla": "মূল লক্ষ্যে মনোযোগ নিবদ্ধ করা",
+        "examTags": [
+          "Bank",
+          "IBA",
+          "DU"
+        ],
+        "primaryNote": "Zero + in + on (নির্দিষ্ট কোনো সমস্যা বা লক্ষ্যের ওপর পুরো মনোযোগ দেওয়া)",
+        "secondaryNote": "Focus closely on অর্থে আধুনিক ব্যাংক পরীক্ষায় আসে",
+        "example": "Investigators zeroed in on the main suspect.",
+        "exampleBn": "তদন্তকারীরা মূল সন্দেহভাজনের ওপর নজর নিবদ্ধ করলেন।",
+        "mcqQuestion": "The team needs to zero ___ the root cause of the delay.",
+        "mcqAnswer": "in on",
+        "mcqDistractors": [
+          "out of",
+          "up to",
+          "off on"
+        ]
+      },
+      {
+        "id": "prepositions-25-10",
+        "word": "Step down",
+        "pos": "phrasal",
+        "bangla": "পদত্যাগ করা বা সরে দাঁড়ানো",
+        "examTags": [
+          "BCS",
+          "Bank",
+          "DU"
+        ],
+        "primaryNote": "Step + down (উচ্চ পদ বা নেতৃত্ব থেকে স্বেচ্ছায় সরে দাঁড়ানো)",
+        "secondaryNote": "Resign অর্থে ব্যবহৃত হয়",
+        "example": "The director stepped down after ten years.",
+        "exampleBn": "দশ বছর পর পরিচালক পদত্যাগ করলেন।",
+        "mcqQuestion": "Facing public criticism, the minister decided to step ___.",
+        "mcqAnswer": "down",
+        "mcqDistractors": [
+          "off",
+          "out",
+          "aside"
+        ]
+      }
+    ]
+  }
+]

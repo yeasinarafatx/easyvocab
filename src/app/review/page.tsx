@@ -10,9 +10,12 @@ import { isEnglishTranscriptMatch } from "@/lib/speechMatch";
 import { playSound } from "@/lib/sounds";
 import {
   getActiveWeakWordsSync,
+  getWeakWordCategory,
+  getWeakWordCategoryLabel,
   markWeakWordMastered,
   resolveWeakWordMode,
   syncWeakWordsWithCloud,
+  type WeakWordCategory,
   type WeakWordItem,
 } from "@/lib/weakWords";
 
@@ -39,6 +42,7 @@ interface SpeechRecognitionLike {
 
 export default function WeakWordsReviewPage() {
   const [queue, setQueue] = useState<WeakWordItem[]>(() => getActiveWeakWordsSync());
+  const [activeCategory, setActiveCategory] = useState<WeakWordCategory>("all");
   const [clearedCount, setClearedCount] = useState(0);
   const [typedValue, setTypedValue] = useState("");
   const [showHint, setShowHint] = useState(false);
@@ -111,7 +115,26 @@ export default function WeakWordsReviewPage() {
     };
   }, []);
 
-  const activeWord = queue[0];
+  const categoryCounts = useMemo(() => {
+    const counts: Record<WeakWordCategory, number> = {
+      all: queue.length,
+      ielts: 0,
+      bdexam: 0,
+      spoken: 0,
+      core: 0,
+    };
+    for (const item of queue) {
+      counts[getWeakWordCategory(item.stage)] += 1;
+    }
+    return counts;
+  }, [queue]);
+
+  const filteredQueue = useMemo(() => {
+    if (activeCategory === "all") return queue;
+    return queue.filter((item) => getWeakWordCategory(item.stage) === activeCategory);
+  }, [queue, activeCategory]);
+
+  const activeWord = filteredQueue[0];
   const activeMode = resolveWeakWordMode(activeWord);
   const totalSession = clearedCount + queue.length;
   const progressPercent = useMemo(() => {
@@ -310,7 +333,7 @@ export default function WeakWordsReviewPage() {
           isTouchDevice && showCustomKeyboard ? "pb-64" : ""
         }`}
       >
-        <section className="mx-auto w-full rounded-3xl border border-amber-300/25 bg-gradient-to-br from-slate-900/88 via-[#181e2c]/90 to-[#122531]/88 p-5 shadow-2xl shadow-black/40 backdrop-blur-xl sm:p-8">
+        <section className="mx-auto w-full rounded-3xl border border-amber-300/30 bg-gradient-to-b from-amber-400/14 via-[#151824]/95 to-[#070b14]/98 p-4 shadow-2xl shadow-black/55 shadow-[inset_0_1px_0_rgba(255,255,255,0.14)] backdrop-blur-xl sm:p-8">
           <div className="flex flex-wrap items-center justify-between gap-3 border-b border-white/10 pb-4">
             <div className="min-w-0">
               <p className="text-[11px] font-bold uppercase tracking-[0.2em] text-amber-300">
@@ -327,6 +350,37 @@ export default function WeakWordsReviewPage() {
               ← Dashboard
             </Link>
           </div>
+
+          {/* Module Category Filter Tabs */}
+          {queue.length > 0 ? (
+            <div className="mt-4 flex flex-wrap gap-1.5">
+              {(["all", "ielts", "bdexam", "spoken", "core"] as WeakWordCategory[]).map((cat) => {
+                const count = categoryCounts[cat];
+                if (cat !== "all" && count === 0) return null;
+                const isSelected = activeCategory === cat;
+                return (
+                  <button
+                    key={cat}
+                    type="button"
+                    onClick={() => {
+                      setActiveCategory(cat);
+                      setTypedValue("");
+                      setShowHint(false);
+                      setCardFlipped(false);
+                      setSpeakStatus("idle");
+                    }}
+                    className={`cursor-pointer rounded-xl border px-3 py-1.5 text-xs font-extrabold transition ${
+                      isSelected
+                        ? "border-amber-300/60 bg-amber-400 text-[#090d16]"
+                        : "border-white/15 bg-white/[0.06] text-slate-200 hover:border-white/30 hover:bg-white/10"
+                    }`}
+                  >
+                    {getWeakWordCategoryLabel(cat)} ({count})
+                  </button>
+                );
+              })}
+            </div>
+          ) : null}
 
           {totalSession > 0 ? (
             <div className="mt-4">

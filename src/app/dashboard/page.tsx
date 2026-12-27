@@ -11,7 +11,7 @@ import StreakModal from "@/components/StreakModal";
 import { isStandaloneApp } from "@/lib/pwaInstall";
 import {
   extractProfilePrefsFromUser,
-  getAvatarById,
+  resolveUserAvatarSrc,
   type UserProfilePrefs,
 } from "@/lib/avatarProfile";
 import { getLocalStreakSync, getStudyDaysSync, syncStreakFromCloud } from "@/lib/activityTracker";
@@ -77,6 +77,7 @@ export default function DashboardPage() {
   const [dailyStreak, setDailyStreak] = useState<number>(() => getLocalStreakSync());
   const [studyDays, setStudyDays] = useState<string[]>(() => getStudyDaysSync());
   const [streakModalOpen, setStreakModalOpen] = useState(false);
+  const [extraModuleWords, setExtraModuleWords] = useState(0);
   const [menuOpen, setMenuOpen] = useState(false);
   const [installBannerOpen, setInstallBannerOpen] = useState(false);
   const [upgradeModalOpen, setUpgradeModalOpen] = useState(false);
@@ -301,8 +302,20 @@ export default function DashboardPage() {
           patternsDone++;
         }
       }
+      let extraPacksDone = 0;
+      for (let i = 0; i < window.localStorage.length; i++) {
+        const k = window.localStorage.key(i);
+        if (
+          k &&
+          (k.startsWith("completed_ieltsvocab_") || k.startsWith("completed_bdexam_")) &&
+          window.localStorage.getItem(k) === "true"
+        ) {
+          extraPacksDone++;
+        }
+      }
       setCompletedCount(counts);
       setPatternsCompletedCount(patternsDone);
+      setExtraModuleWords(extraPacksDone * 10);
     };
 
     refreshFromLocal();
@@ -437,24 +450,35 @@ export default function DashboardPage() {
       completedCount.Advanced * 20 +
       completedCount.Exam * 20 +
       completedCount.Spoken * 10 +
-      patternsCompletedCount * 10
+      patternsCompletedCount * 10 +
+      extraModuleWords
     );
-  }, [completedCount, patternsCompletedCount]);
+  }, [completedCount, patternsCompletedCount, extraModuleWords]);
 
   const totalWordsTarget = useMemo(() => {
     return stages.reduce((sum, stage) => sum + stage.totalWords, 0);
   }, []);
 
+  const nextMilestoneTarget = useMemo(() => {
+    const tiers = [50, 100, 250, 500, 750, 1000, 1500, 2000, 3000, 4000];
+    return tiers.find((t) => totalWordsLearned < t) ?? tiers[tiers.length - 1];
+  }, [totalWordsLearned]);
+
+  const milestonePercent = useMemo(() => {
+    if (nextMilestoneTarget <= 0) return 0;
+    return Math.min(100, Math.round((totalWordsLearned / nextMilestoneTarget) * 100));
+  }, [totalWordsLearned, nextMilestoneTarget]);
+
+  const milestoneRemaining = Math.max(0, nextMilestoneTarget - totalWordsLearned);
+
   const unlockedBadgeCount = useMemo(() => {
-    if (totalWordsTarget <= 0) return 0;
-    return Math.min(10, Math.floor((totalWordsLearned / totalWordsTarget) * 10));
-  }, [totalWordsLearned, totalWordsTarget]);
+    const tiers = [50, 100, 250, 500, 750, 1000, 1500, 2000, 3000, 4000];
+    return tiers.filter((t) => totalWordsLearned >= t).length;
+  }, [totalWordsLearned]);
 
   const nextBadgeWordsNeeded = useMemo(() => {
-    if (unlockedBadgeCount >= 10) return 0;
-    const nextThreshold = Math.ceil(((unlockedBadgeCount + 1) / 10) * totalWordsTarget);
-    return Math.max(0, nextThreshold - totalWordsLearned);
-  }, [unlockedBadgeCount, totalWordsLearned, totalWordsTarget]);
+    return milestoneRemaining;
+  }, [milestoneRemaining]);
 
   const stageLookup = useMemo(() => {
     const lookup = {} as Record<StageName, (typeof stageStatus)[number]>;
@@ -716,7 +740,7 @@ export default function DashboardPage() {
                     >
                       <div className="h-14 w-14 overflow-hidden rounded-full border-2 border-cyan-300/80 bg-slate-900 shadow-[0_0_24px_rgba(34,211,238,0.35)] transition group-hover:scale-105 sm:h-20 sm:w-20 lg:h-[88px] lg:w-[88px]">
                         <img
-                          src={getAvatarById(profilePrefs.avatarId).src}
+                          src={resolveUserAvatarSrc(userId, profilePrefs.avatarId)}
                           alt={userName || "Profile"}
                           className="h-full w-full object-cover"
                         />
@@ -749,7 +773,7 @@ export default function DashboardPage() {
                 <div className="grid min-w-0 grid-cols-2 gap-2 border-t border-white/10 pt-3.5 sm:gap-3">
                   <Link
                     href="/profile"
-                    className="group flex min-w-0 flex-col justify-between rounded-xl border border-cyan-300/30 bg-slate-950/45 p-2.5 transition hover:border-cyan-200/60 hover:bg-cyan-400/10 sm:p-3.5"
+                    className="group flex min-w-0 flex-col justify-between rounded-xl border border-cyan-300/35 bg-gradient-to-b from-cyan-400/18 to-[#070b14]/95 p-2.5 shadow-lg shadow-black/35 shadow-[inset_0_1px_0_rgba(255,255,255,0.12)] transition hover:border-cyan-200/70 hover:from-cyan-400/26 sm:p-3.5"
                   >
                     <div className="flex items-center justify-between gap-1">
                       <span className="truncate text-[10px] font-bold text-cyan-200 sm:text-xs">My Profile</span>
@@ -765,48 +789,51 @@ export default function DashboardPage() {
 
                   <Link
                     href="/profile"
-                    className="group flex min-w-0 flex-col justify-between rounded-xl border border-emerald-300/28 bg-slate-950/45 p-2.5 transition hover:border-emerald-200/55 hover:bg-emerald-400/10 sm:p-3.5"
+                    className="group flex min-w-0 flex-col justify-between rounded-xl border border-emerald-300/35 bg-gradient-to-b from-emerald-400/18 to-[#070b14]/95 p-2.5 shadow-lg shadow-black/35 shadow-[inset_0_1px_0_rgba(255,255,255,0.12)] transition hover:border-emerald-200/70 hover:from-emerald-400/26 sm:p-3.5"
                   >
                     <div className="flex items-center justify-between gap-1">
-                      <span className="truncate text-[10px] font-bold text-emerald-200 sm:text-xs">মোট প্রগ্রেস</span>
+                      <span className="truncate text-[10px] font-bold text-emerald-200 sm:text-xs">মাইলস্টোন লক্ষ্য</span>
                       <span className="shrink-0 text-[11px] font-extrabold text-emerald-300 sm:text-xs">
-                        {Math.round((totalWordsLearned / totalWordsTarget) * 100)}%
+                        {milestonePercent}%
                       </span>
                     </div>
                     <p className="mt-1 truncate text-xs font-extrabold text-white sm:mt-1.5 sm:text-base">
-                      {totalWordsLearned} / {totalWordsTarget} শব্দ
+                      {totalWordsLearned} / {nextMilestoneTarget} শব্দ
                     </p>
                     <div className="mt-1.5 h-1.5 overflow-hidden rounded-full bg-white/10 sm:mt-2">
                       <div
-                        className="h-full rounded-full bg-gradient-to-r from-cyan-300 to-emerald-400 transition-all duration-500"
-                        style={{ width: `${Math.min(100, Math.round((totalWordsLearned / totalWordsTarget) * 100))}%` }}
+                        className="h-full rounded-full bg-emerald-400 transition-all duration-500"
+                        style={{ width: `${milestonePercent}%` }}
                       />
                     </div>
+                    <p className="mt-1 truncate text-[9.5px] font-semibold text-emerald-200/80 sm:text-[10.5px]">
+                      {milestoneRemaining > 0 ? `আর ${milestoneRemaining} শব্দ বাকি` : "সব মাইলস্টোন সম্পন্ন"}
+                    </p>
                   </Link>
                 </div>
               </div>
 
               <div className="flex min-w-0 flex-col justify-between gap-3.5">
-                <div className="relative flex flex-1 flex-col justify-center overflow-hidden rounded-2xl border border-white/15 bg-gradient-to-br from-cyan-300/10 via-white/5 to-emerald-300/10 p-3 shadow-lg shadow-black/20 sm:p-4">
-                  <div className="absolute -right-6 -top-6 h-20 w-20 rounded-full bg-cyan-300/20 blur-2xl" />
-                  <div className="absolute -bottom-8 -left-8 h-20 w-20 rounded-full bg-emerald-300/20 blur-2xl" />
+                <div className="relative flex flex-1 flex-col justify-center overflow-hidden rounded-2xl border border-cyan-300/25 bg-gradient-to-br from-cyan-400/[0.12] via-slate-900/80 to-emerald-400/[0.12] p-3 shadow-xl shadow-black/30 sm:p-4">
+                  <div className="absolute -right-6 -top-6 h-24 w-24 rounded-full bg-cyan-300/25 blur-2xl" />
+                  <div className="absolute -bottom-8 -left-8 h-24 w-24 rounded-full bg-emerald-300/20 blur-2xl" />
 
-                  <div className="relative grid min-w-0 grid-cols-3 gap-2 text-center text-[10px] leading-tight sm:gap-3.5 sm:text-xs">
-                    <div className="flex min-w-0 flex-col items-center justify-center rounded-xl border border-cyan-200/20 bg-gradient-to-br from-cyan-300/12 to-slate-900/65 px-2 py-2.5 shadow-lg shadow-black/20 sm:px-3 sm:py-3.5">
-                      <img src="/icons/premium/star-front-premium.svg" alt="Words learned" className="h-5 w-5 sm:h-6 sm:w-6" />
-                      <p className="mt-1.5 truncate text-slate-100">Words</p>
-                      <p className="mt-1 text-base font-extrabold text-emerald-200 sm:text-xl">{totalWordsLearned}</p>
+                  <div className="relative grid min-w-0 grid-cols-3 gap-2 text-center text-[10px] leading-tight sm:gap-3 sm:text-xs">
+                    <div className="flex min-w-0 flex-col items-center justify-center rounded-xl border border-cyan-300/35 bg-gradient-to-b from-cyan-400/18 to-slate-950/85 px-2 py-2.5 shadow-lg shadow-black/30 sm:px-3 sm:py-3.5">
+                      <img src="/icons/premium/star-front-premium.svg" alt="Words learned" className="h-5 w-5 drop-shadow sm:h-6 sm:w-6" />
+                      <p className="mt-1.5 truncate font-bold text-cyan-100">Words</p>
+                      <p className="mt-1 text-base font-black text-cyan-200 sm:text-2xl">{totalWordsLearned}</p>
                     </div>
-                    <div className="flex min-w-0 flex-col items-center justify-center rounded-xl border border-emerald-200/20 bg-gradient-to-br from-emerald-300/10 to-slate-900/65 px-2 py-2.5 shadow-lg shadow-black/20 sm:px-3 sm:py-3.5">
-                      <img src="/icons/premium/clock-front-premium.svg" alt="Last studied" className="h-5 w-5 sm:h-6 sm:w-6" />
-                      <p className="mt-1.5 truncate text-slate-100">Last Studied</p>
-                      <p className="mt-1 truncate text-xs font-extrabold text-violet-100 sm:text-lg">{lastStudiedTime ?? "Never"}</p>
+                    <div className="flex min-w-0 flex-col items-center justify-center rounded-xl border border-emerald-300/35 bg-gradient-to-b from-emerald-400/18 to-slate-950/85 px-2 py-2.5 shadow-lg shadow-black/30 sm:px-3 sm:py-3.5">
+                      <img src="/icons/premium/clock-front-premium.svg" alt="Last studied" className="h-5 w-5 drop-shadow sm:h-6 sm:w-6" />
+                      <p className="mt-1.5 truncate font-bold text-emerald-100">Last Studied</p>
+                      <p className="mt-1 truncate text-xs font-black text-emerald-200 sm:text-lg">{lastStudiedTime ?? "Never"}</p>
                     </div>
-                    <Link href="/badges" className="flex min-w-0 flex-col items-center justify-center rounded-xl border border-cyan-200/20 bg-gradient-to-br from-cyan-300/12 to-slate-900/65 px-2 py-2.5 shadow-lg shadow-black/20 transition hover:border-cyan-100 hover:from-cyan-300/20 sm:px-3 sm:py-3.5">
-                      <img src="/icons/premium/trophy-front-premium.svg" alt="Badges" className="h-5 w-5 sm:h-6 sm:w-6" />
-                      <p className="mt-1.5 truncate text-slate-100">Badges</p>
-                      <p className="mt-1 text-base font-extrabold text-amber-100 sm:text-xl">{unlockedBadgeCount}/10</p>
-                      <p className="mt-0.5 truncate text-[9px] text-slate-300 sm:text-[10px]">{nextBadgeWordsNeeded > 0 ? `${nextBadgeWordsNeeded} left` : "All unlocked"}</p>
+                    <Link href="/badges" className="flex min-w-0 flex-col items-center justify-center rounded-xl border border-amber-300/35 bg-gradient-to-b from-amber-400/18 to-slate-950/85 px-2 py-2.5 shadow-lg shadow-black/30 transition hover:border-amber-200 hover:from-amber-400/28 sm:px-3 sm:py-3.5">
+                      <img src="/icons/premium/trophy-front-premium.svg" alt="Badges" className="h-5 w-5 drop-shadow sm:h-6 sm:w-6" />
+                      <p className="mt-1.5 truncate font-bold text-amber-100">Badges</p>
+                      <p className="mt-1 text-base font-black text-amber-200 sm:text-2xl">{unlockedBadgeCount}/10</p>
+                      <p className="mt-0.5 truncate text-[9px] font-semibold text-amber-100/80 sm:text-[10px]">{nextBadgeWordsNeeded > 0 ? `${nextBadgeWordsNeeded} left` : "All unlocked"}</p>
                     </Link>
                   </div>
                 </div>
@@ -846,20 +873,27 @@ export default function DashboardPage() {
             {weakWordsCount > 0 ? (
               <Link
                 href="/review"
-                className="flex min-w-0 flex-col gap-3 rounded-2xl border border-rose-300/35 bg-gradient-to-r from-rose-500/14 via-amber-400/10 to-slate-900/80 p-3.5 shadow-lg shadow-black/20 transition hover:border-rose-200/60 sm:flex-row sm:items-center sm:justify-between sm:p-5"
+                className="flex min-w-0 flex-col gap-3 rounded-2xl border border-rose-300/35 bg-gradient-to-b from-rose-500/18 via-[#191119]/94 to-[#070b14]/98 p-3.5 shadow-xl shadow-black/40 shadow-[inset_0_1px_0_rgba(255,255,255,0.12)] transition hover:border-rose-200/70 sm:flex-row sm:items-center sm:justify-between sm:p-5"
               >
-                <div className="min-w-0">
-                  <p className="text-[11px] font-bold uppercase tracking-wider text-rose-300">
-                    Smart Mistake Review
-                  </p>
-                  <p className="mt-0.5 text-base font-extrabold text-white">
-                    🎯 {weakWordsCount}টি কঠিন শব্দ রিভিশনের অপেক্ষায়
-                  </p>
-                  <p className="mt-0.5 text-xs text-slate-300">
-                    ভুল হওয়া শব্দগুলো আগে ক্লিয়ার করুন।
-                  </p>
+                <div className="flex min-w-0 items-center gap-3">
+                  <img
+                    src="/icons/tracks/mistake-review-3d.svg"
+                    alt="Smart Mistake Review"
+                    className="h-11 w-11 shrink-0 rounded-xl shadow-md sm:h-12 sm:w-12"
+                  />
+                  <div className="min-w-0">
+                    <p className="text-[11px] font-bold uppercase tracking-wider text-rose-300">
+                      Smart Mistake Review
+                    </p>
+                    <p className="mt-0.5 text-base font-extrabold text-white">
+                      {weakWordsCount}টি কঠিন শব্দ রিভিশনের অপেক্ষায়
+                    </p>
+                    <p className="mt-0.5 text-xs text-slate-300">
+                      ভুল হওয়া শব্দগুলো আগে ক্লিয়ার করুন।
+                    </p>
+                  </div>
                 </div>
-                <span className="inline-flex shrink-0 items-center justify-center rounded-xl bg-gradient-to-r from-amber-300 to-emerald-300 px-4 py-2 text-xs font-extrabold text-[#0f0f1a]">
+                <span className="inline-flex shrink-0 items-center justify-center rounded-xl bg-amber-400 px-4 py-2 text-xs font-black text-[#090d16] transition hover:bg-amber-300">
                   প্র্যাকটিস করুন →
                 </span>
               </Link>
@@ -867,23 +901,30 @@ export default function DashboardPage() {
 
             <Link
               href="/saved"
-              className="flex min-w-0 flex-col gap-3 rounded-2xl border border-amber-300/35 bg-gradient-to-r from-amber-400/14 via-cyan-400/8 to-slate-900/80 p-3.5 shadow-lg shadow-black/20 transition hover:border-amber-200/65 sm:flex-row sm:items-center sm:justify-between sm:p-5"
+              className="flex min-w-0 flex-col gap-3 rounded-2xl border border-amber-300/35 bg-gradient-to-b from-amber-400/18 via-[#1a1610]/94 to-[#070b14]/98 p-3.5 shadow-xl shadow-black/40 shadow-[inset_0_1px_0_rgba(255,255,255,0.12)] transition hover:border-amber-200/70 sm:flex-row sm:items-center sm:justify-between sm:p-5"
             >
-              <div className="min-w-0">
-                <p className="text-[11px] font-bold uppercase tracking-wider text-amber-300">
-                  Saved Words • ফেভারিট লিস্ট
-                </p>
-                <p className="mt-0.5 text-base font-extrabold text-white">
-                  ★ পছন্দের শব্দ{" "}
-                  <span className="ml-1 inline-flex rounded-full border border-amber-300/45 bg-amber-400/20 px-2 py-0.5 text-xs font-extrabold text-amber-200 align-middle">
-                    {savedWordsCount}টি
-                  </span>
-                </p>
-                <p className="mt-0.5 text-xs text-slate-300">
-                  {savedWordsCount > 0
-                    ? "সেভ করা শব্দের উচ্চারণ, Synonym ও Antonym এক ক্লিকে দেখুন।"
-                    : "যেকোনো লেভেলে ☆ সেভ ট্যাপ করে পছন্দের শব্দের লিস্ট বানান।"}
-                </p>
+              <div className="flex min-w-0 items-center gap-3">
+                <img
+                  src="/icons/tracks/saved-bookmark-3d.svg"
+                  alt="Saved Words"
+                  className="h-11 w-11 shrink-0 rounded-xl shadow-md sm:h-12 sm:w-12"
+                />
+                <div className="min-w-0">
+                  <p className="text-[11px] font-bold uppercase tracking-wider text-amber-300">
+                    Saved Words • ফেভারিট লিস্ট
+                  </p>
+                  <p className="mt-0.5 text-base font-extrabold text-white">
+                    পছন্দের শব্দ{" "}
+                    <span className="ml-1 inline-flex rounded-full border border-amber-300/45 bg-amber-400/20 px-2 py-0.5 text-xs font-extrabold text-amber-200 align-middle">
+                      {savedWordsCount}টি
+                    </span>
+                  </p>
+                  <p className="mt-0.5 text-xs text-slate-300">
+                    {savedWordsCount > 0
+                      ? "সেভ করা শব্দের উচ্চারণ, Synonym ও Antonym এক ক্লিকে দেখুন।"
+                      : "যেকোনো লেভেলে সেভ ট্যাপ করে পছন্দের শব্দের লিস্ট বানান।"}
+                  </p>
+                </div>
               </div>
               <span className="inline-flex shrink-0 items-center justify-center rounded-xl border border-amber-300/45 bg-amber-400/20 px-4 py-2 text-xs font-extrabold text-amber-100 transition hover:bg-amber-400/30">
                 লিস্ট দেখুন →
@@ -891,187 +932,200 @@ export default function DashboardPage() {
             </Link>
           </div>
 
-          <div className="mt-5 grid min-w-0 grid-cols-1 gap-3.5 sm:mt-6 sm:gap-4 lg:grid-cols-3">
-            {/* 1. Basic Spoken English */}
+          {/* ================================================================
+              TIER 1: 3 CLEAN FLAGSHIP TRACKS (MINIMAL TEXT, MAX BREATHING SPACE)
+             ================================================================ */}
+          <div className="mt-5 grid min-w-0 grid-cols-1 gap-4 sm:mt-6 lg:grid-cols-3">
+            {/* 01 · Spoken English */}
             <Link
               href="/stage/spoken"
-              className="group flex min-w-0 flex-col justify-between rounded-2xl border border-emerald-300/35 bg-gradient-to-br from-emerald-300/16 via-[#214044]/90 to-[#1f3837]/95 p-5 shadow-xl shadow-black/20 transition hover:border-emerald-200 hover:from-emerald-300/24 hover:to-[#214245] sm:p-6"
+              className="group flex min-w-0 flex-col justify-between rounded-2xl border border-emerald-300/40 bg-gradient-to-b from-emerald-400/22 via-[#0c1e22]/94 to-[#070b14]/98 p-5 shadow-xl shadow-black/50 shadow-[inset_0_1px_0_rgba(255,255,255,0.14)] transition hover:border-emerald-200/80 hover:from-emerald-400/30 sm:p-6"
             >
               <div>
-                <div className="mb-4 flex items-start justify-between gap-3">
-                  <div className="h-14 w-14 shrink-0 overflow-hidden rounded-2xl border border-emerald-300/40 bg-[#10262A] shadow-lg shadow-emerald-950/50 transition-transform duration-300 group-hover:scale-105 sm:h-16 sm:w-16">
+                <div className="mb-5 flex items-center justify-between gap-2">
+                  <div className="h-14 w-14 shrink-0 overflow-hidden rounded-2xl border border-emerald-300/45 bg-[#0a1a1d] shadow-lg transition-transform duration-300 group-hover:scale-105">
                     <img
                       src="/icons/tracks/spoken-track.jpg?v=2"
-                      alt="Basic Spoken English"
+                      alt="Spoken English"
                       className="h-full w-full object-cover"
                     />
                   </div>
-                  <span className="shrink-0 rounded-full border border-emerald-300/35 bg-emerald-400/15 px-2.5 py-1 text-[11px] font-bold text-emerald-200">
+                  <span className="rounded-full border border-emerald-300/45 bg-emerald-400/18 px-2.5 py-1 text-[10.5px] font-extrabold text-emerald-200">
                     01 · Spoken
                   </span>
                 </div>
 
-                <h2 className="break-words text-xl font-extrabold text-emerald-100 sm:text-2xl">
-                  Basic Spoken English
+                <h2 className="text-xl font-black tracking-tight text-white sm:text-2xl">
+                  Spoken English
                 </h2>
-                <p className="mt-1.5 text-xs leading-relaxed text-slate-200 sm:text-sm">
-                  ২০টি প্যাটার্ন প্যাক ও ২০টি রিয়েল-লাইফ মিশন
+                <p className="mt-1.5 text-xs font-medium text-slate-300 sm:text-sm">
+                  200 Patterns · 20 Real-Life Missions
                 </p>
               </div>
 
-              <div className="mt-5">
-                <div>
-                  <div className="mb-2 flex items-center justify-between text-xs text-slate-100">
-                    <p>Progress</p>
-                    <p>{Math.round(stageLookup.Spoken?.progressPercent ?? 0)}%</p>
-                  </div>
-                  <div className="h-3 overflow-hidden rounded-full bg-slate-200/15">
-                    <div
-                      className="h-full rounded-full bg-gradient-to-r from-emerald-300 to-cyan-300 transition-all"
-                      style={{ width: `${stageLookup.Spoken?.progressPercent ?? 0}%` }}
-                    />
-                  </div>
+              <div className="mt-6">
+                <div className="mb-3 flex items-center justify-between text-[11px] font-bold text-slate-300">
+                  <span>Progress</span>
+                  <span className="text-emerald-300">{Math.round(stageLookup.Spoken?.progressPercent ?? 0)}%</span>
                 </div>
-
-                <div className="mt-5 rounded-xl border border-emerald-300/45 bg-emerald-300/15 px-4 py-2.5 text-center text-sm font-semibold text-emerald-100 transition group-hover:bg-emerald-300/25">
-                  শুরু করুন
+                <div className="mb-4 h-2 overflow-hidden rounded-full bg-white/10">
+                  <div
+                    className="h-full rounded-full bg-gradient-to-r from-emerald-300 to-cyan-300"
+                    style={{ width: `${stageLookup.Spoken?.progressPercent ?? 0}%` }}
+                  />
+                </div>
+                <div className="rounded-xl bg-emerald-400 py-2.5 text-center text-xs font-black text-[#090d16] shadow-md transition group-hover:bg-emerald-300 sm:text-sm">
+                  শুরু করুন →
                 </div>
               </div>
             </Link>
 
-            {/* 2. IELTS • ADMISSION • SAT */}
+            {/* 02 · IELTS Master */}
             <Link
-              href="/core"
-              className="group flex min-w-0 flex-col justify-between rounded-2xl border border-cyan-200/35 bg-gradient-to-br from-cyan-300/18 via-[#2a3546]/90 to-[#1f2a38]/95 p-5 shadow-xl shadow-black/20 transition hover:border-cyan-100 hover:from-cyan-300/24 hover:to-[#24354a] sm:p-6"
+              href="/ielts"
+              className="group flex min-w-0 flex-col justify-between rounded-2xl border border-cyan-300/40 bg-gradient-to-b from-cyan-400/22 via-[#0d192b]/94 to-[#070b14]/98 p-5 shadow-xl shadow-black/50 shadow-[inset_0_1px_0_rgba(255,255,255,0.14)] transition hover:border-cyan-200/80 hover:from-cyan-400/30 sm:p-6"
             >
               <div>
-                <div className="mb-4 flex items-start justify-between gap-3">
-                  <div className="h-14 w-14 shrink-0 overflow-hidden rounded-2xl border border-cyan-300/40 bg-[#132232] shadow-lg shadow-cyan-950/50 transition-transform duration-300 group-hover:scale-105 sm:h-16 sm:w-16">
+                <div className="mb-5 flex items-center justify-between gap-2">
+                  <div className="h-14 w-14 shrink-0 overflow-hidden rounded-2xl border border-cyan-300/45 bg-[#0c1828] shadow-lg transition-transform duration-300 group-hover:scale-105">
                     <img
                       src="/icons/tracks/academic-track.jpg"
-                      alt="IELTS Admission SAT"
+                      alt="IELTS Master"
                       className="h-full w-full object-cover"
                     />
                   </div>
-                  <span className="shrink-0 rounded-full border border-cyan-300/35 bg-cyan-400/15 px-2.5 py-1 text-[11px] font-bold text-cyan-100">
-                    02 · Academic
+                  <span className="rounded-full border border-cyan-300/45 bg-cyan-400/18 px-2.5 py-1 text-[10.5px] font-extrabold text-cyan-100">
+                    02 · IELTS
                   </span>
                 </div>
 
-                <h2 className="break-words text-xl font-extrabold text-white sm:text-2xl">
-                  IELTS • ADMISSION • SAT
+                <h2 className="text-xl font-black tracking-tight text-white sm:text-2xl">
+                  IELTS Master
                 </h2>
-                <p className="mt-1.5 text-xs leading-relaxed text-slate-200 sm:text-sm">
-                  Beginner, Intermediate, Advanced • 800 words
+                <p className="mt-1.5 text-xs font-medium text-slate-300 sm:text-sm">
+                  30 CDI Mock Tests · 1,000 Band 8 Vocab
                 </p>
               </div>
 
-              <div className="mt-5">
-                <div>
-                  <div className="mb-2 flex items-center justify-between text-xs text-slate-100">
-                    <p>Progress</p>
-                    <p>{Math.round(coreProgressPercent)}%</p>
-                  </div>
-                  <div className="h-3 overflow-hidden rounded-full bg-slate-200/15">
-                    <div
-                      className="h-full rounded-full bg-gradient-to-r from-cyan-300 to-emerald-300 transition-all"
-                      style={{ width: `${coreProgressPercent}%` }}
-                    />
-                  </div>
+              <div className="mt-6">
+                <div className="mb-4 flex items-center gap-2 text-[11px] font-bold text-cyan-200/90">
+                  <span className="rounded-md border border-cyan-300/35 bg-cyan-400/15 px-2 py-0.5">Reading</span>
+                  <span className="rounded-md border border-cyan-300/35 bg-cyan-400/15 px-2 py-0.5">Listening</span>
+                  <span className="rounded-md border border-cyan-300/35 bg-cyan-400/15 px-2 py-0.5">Band 8+</span>
                 </div>
-
-                <div className="mt-5 rounded-xl border border-white/25 bg-white/15 px-4 py-2.5 text-center text-sm font-semibold text-cyan-100 transition group-hover:bg-white/22">
-                  শুরু করুন
+                <div className="rounded-xl bg-cyan-400 py-2.5 text-center text-xs font-black text-[#090d16] shadow-md transition group-hover:bg-cyan-300 sm:text-sm">
+                  প্রবেশ করুন →
                 </div>
               </div>
             </Link>
 
-            {/* 3. JOB • ADMISSION • GRE */}
+            {/* 03 · Admission & Job */}
             <Link
-              href="/stage/exam"
-              className="group flex min-w-0 flex-col justify-between rounded-2xl border border-amber-300/35 bg-gradient-to-br from-amber-300/18 via-[#3d382c]/90 to-[#252a2d]/95 p-5 shadow-xl shadow-black/20 transition hover:border-amber-200 hover:from-amber-300/24 hover:to-[#2a3236] sm:p-6"
+              href="/bd-exam-vocab"
+              className="group flex min-w-0 flex-col justify-between rounded-2xl border border-amber-300/40 bg-gradient-to-b from-amber-400/22 via-[#1f1a11]/94 to-[#070b14]/98 p-5 shadow-xl shadow-black/50 shadow-[inset_0_1px_0_rgba(255,255,255,0.14)] transition hover:border-amber-200/80 hover:from-amber-400/30 sm:p-6"
             >
               <div>
-                <div className="mb-4 flex items-start justify-between gap-3">
-                  <div className="h-14 w-14 shrink-0 overflow-hidden rounded-2xl border border-amber-300/40 bg-[#262119] shadow-lg shadow-amber-950/50 transition-transform duration-300 group-hover:scale-105 sm:h-16 sm:w-16">
+                <div className="mb-5 flex items-center justify-between gap-2">
+                  <div className="h-14 w-14 shrink-0 overflow-hidden rounded-2xl border border-amber-300/45 bg-[#1b160e] shadow-lg transition-transform duration-300 group-hover:scale-105">
                     <img
                       src="/icons/tracks/career-track.jpg?v=2"
-                      alt="Job Admission GRE"
+                      alt="Admission and Job"
                       className="h-full w-full object-cover"
                     />
                   </div>
-                  <span className="shrink-0 rounded-full border border-amber-300/35 bg-amber-400/15 px-2.5 py-1 text-[11px] font-bold text-amber-200">
-                    03 · Career
+                  <span className="rounded-full border border-amber-300/45 bg-amber-400/18 px-2.5 py-1 text-[10.5px] font-extrabold text-amber-200">
+                    03 · Admission &amp; Job
                   </span>
                 </div>
 
-                <h2 className="break-words text-xl font-extrabold text-amber-200 sm:text-2xl">
-                  JOB • ADMISSION • GRE
+                <h2 className="text-xl font-black tracking-tight text-amber-100 sm:text-2xl">
+                  Admission &amp; Job
                 </h2>
-                <p className="mt-1.5 text-xs leading-relaxed text-slate-200 sm:text-sm">
-                  BCS, Job &amp; competitive exam track • 600 words
+                <p className="mt-1.5 text-xs font-medium text-slate-300 sm:text-sm">
+                  1,000 Exam Questions · Live Model Tests
                 </p>
               </div>
 
-              <div className="mt-5">
-                <div>
-                  <div className="mb-2 flex items-center justify-between text-xs text-slate-100">
-                    <p>Progress</p>
-                    <p>{Math.round(stageLookup.Exam?.progressPercent ?? 0)}%</p>
-                  </div>
-                  <div className="h-3 overflow-hidden rounded-full bg-slate-200/15">
-                    <div
-                      className="h-full rounded-full bg-gradient-to-r from-amber-300 to-emerald-300 transition-all"
-                      style={{ width: `${stageLookup.Exam?.progressPercent ?? 0}%` }}
-                    />
-                  </div>
+              <div className="mt-6">
+                <div className="mb-4 flex items-center gap-2 text-[11px] font-bold text-amber-200/90">
+                  <span className="rounded-md border border-amber-300/35 bg-amber-400/15 px-2 py-0.5">DU · GST</span>
+                  <span className="rounded-md border border-amber-300/35 bg-amber-400/15 px-2 py-0.5">BCS</span>
+                  <span className="rounded-md border border-amber-300/35 bg-amber-400/15 px-2 py-0.5">Bank · Med</span>
                 </div>
-
-                <div className="mt-5 rounded-xl border border-amber-300/45 bg-amber-300/15 px-4 py-2.5 text-center text-sm font-semibold text-amber-100 transition group-hover:bg-amber-300/25">
-                  শুরু করুন
+                <div className="rounded-xl bg-amber-400 py-2.5 text-center text-xs font-black text-[#090d16] shadow-md transition group-hover:bg-amber-300 sm:text-sm">
+                  প্রবেশ করুন →
                 </div>
               </div>
             </Link>
           </div>
 
-          {/* Dedicated IELTS Hub (IELTS 1000 Band 8.0 Vocab + 30 Computer-Delivered Mock Tests) */}
-          <div className="mt-4 rounded-2xl border border-cyan-300/35 bg-gradient-to-r from-cyan-400/14 via-slate-900/90 to-emerald-400/14 p-4 shadow-xl shadow-black/25 sm:mt-5 sm:p-5">
-            <div className="flex flex-wrap items-center gap-2">
-              <span className="rounded-full border border-emerald-300/45 bg-emerald-400/20 px-2.5 py-0.5 text-[10.5px] font-extrabold uppercase tracking-wider text-emerald-200">
-                DEDICATED IELTS ZONE
-              </span>
-              <span className="text-[11px] font-bold text-cyan-200">
-                Reading · Listening · Writing · Speaking
+          {/* ================================================================
+              TIER 2: VOCABULARY FOUNDATION (CLEAN, SPACIOUS 2-COL)
+             ================================================================ */}
+          <div className="mt-7 border-t border-white/10 pt-6">
+            <div className="mb-3.5 flex items-center justify-between gap-2">
+              <h3 className="text-sm font-extrabold tracking-wide text-slate-200 sm:text-base">
+                Vocabulary Foundation
+              </h3>
+              <span className="text-[11px] font-semibold text-slate-400">
+                1,400 Core Words
               </span>
             </div>
-            <h2 className="mt-1.5 text-lg font-extrabold text-white sm:text-xl">
-              🎓 Complete IELTS Preparation Hub
-            </h2>
-            <p className="mt-0.5 text-xs font-medium text-slate-300 sm:text-sm">
-              ১,০০০ ভেরিফায়েড Band 8.0 ভোকাবুলারি + ৩০টি আসল Computer-Delivered IELTS Mock Test।
-            </p>
 
-            <div className="mt-3.5 grid grid-cols-1 gap-2.5 sm:grid-cols-2">
+            <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 sm:gap-4">
               <Link
-                href="/ielts-vocab"
-                className="flex items-center justify-between gap-2 rounded-xl border border-emerald-300/40 bg-emerald-400/15 px-4 py-3 text-xs font-extrabold text-emerald-100 transition hover:bg-emerald-400/25 sm:text-sm"
+                href="/core"
+                className="group flex items-center justify-between gap-4 rounded-2xl border border-cyan-300/35 bg-gradient-to-b from-cyan-400/16 via-[#0d1828]/94 to-[#070b14]/98 p-4 shadow-xl shadow-black/40 shadow-[inset_0_1px_0_rgba(255,255,255,0.12)] transition hover:border-cyan-200/75 hover:from-cyan-400/24 sm:p-5"
               >
-                <span>🎯 IELTS 1000 Band 8.0 Vocab</span>
-                <span>→</span>
+                <div className="min-w-0 flex-1">
+                  <p className="text-sm font-extrabold text-white sm:text-base">
+                    Academic Core · 800 Words
+                  </p>
+                  <p className="mt-0.5 text-xs text-slate-300">
+                    Beginner · Intermediate · Advanced
+                  </p>
+                  <div className="mt-3 h-1.5 overflow-hidden rounded-full bg-white/10">
+                    <div
+                      className="h-full rounded-full bg-gradient-to-r from-cyan-300 to-emerald-300"
+                      style={{ width: `${coreProgressPercent}%` }}
+                    />
+                  </div>
+                </div>
+                <div className="shrink-0 text-right">
+                  <p className="text-sm font-black text-cyan-200">{Math.round(coreProgressPercent)}%</p>
+                  <p className="mt-1 text-xs font-bold text-slate-400 group-hover:text-white">→</p>
+                </div>
               </Link>
+
               <Link
-                href="/ielts-mock"
-                className="flex items-center justify-between gap-2 rounded-xl bg-gradient-to-r from-cyan-300 to-emerald-300 px-4 py-3 text-xs font-extrabold text-[#0f0f1a] shadow-md transition hover:brightness-110 sm:text-sm"
+                href="/stage/exam"
+                className="group flex items-center justify-between gap-4 rounded-2xl border border-amber-300/35 bg-gradient-to-b from-amber-400/16 via-[#1e1a12]/94 to-[#070b14]/98 p-4 shadow-xl shadow-black/40 shadow-[inset_0_1px_0_rgba(255,255,255,0.12)] transition hover:border-amber-200/75 hover:from-amber-400/24 sm:p-5"
               >
-                <span>💻 30 IELTS Mock Tests (CDI)</span>
-                <span>→</span>
+                <div className="min-w-0 flex-1">
+                  <p className="text-sm font-extrabold text-amber-100 sm:text-base">
+                    GRE &amp; Career Core · 600 Words
+                  </p>
+                  <p className="mt-0.5 text-xs text-slate-300">
+                    GRE · IBA · Competitive Exams
+                  </p>
+                  <div className="mt-3 h-1.5 overflow-hidden rounded-full bg-white/10">
+                    <div
+                      className="h-full rounded-full bg-gradient-to-r from-amber-300 to-emerald-300"
+                      style={{ width: `${stageLookup.Exam?.progressPercent ?? 0}%` }}
+                    />
+                  </div>
+                </div>
+                <div className="shrink-0 text-right">
+                  <p className="text-sm font-black text-amber-200">{Math.round(stageLookup.Exam?.progressPercent ?? 0)}%</p>
+                  <p className="mt-1 text-xs font-bold text-slate-400 group-hover:text-white">→</p>
+                </div>
               </Link>
             </div>
           </div>
 
           <div className="mt-8 border-t border-white/10 pt-8">
             <div className="mb-4 flex items-center justify-between">
-              <h3 className="text-lg font-semibold text-slate-100">📚 Resources</h3>
+              <h3 className="text-base font-extrabold tracking-wide text-slate-100 sm:text-lg">Resources</h3>
               <div className="flex items-center gap-3">
                 <a
                   href="https://www.facebook.com/share/17SRhrV411/"
@@ -1090,14 +1144,14 @@ export default function DashboardPage() {
             <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
               <Link
                 href="/resources/free"
-                className="rounded-2xl border border-cyan-300/35 bg-gradient-to-br from-cyan-300/18 via-[#2a3546]/90 to-[#1f2a38]/95 p-5 shadow-xl shadow-black/20 transition hover:border-cyan-100 hover:from-cyan-300/24 hover:to-[#24354a]"
+                className="rounded-2xl border border-cyan-300/40 bg-gradient-to-b from-cyan-400/20 via-[#0d192b]/94 to-[#070b14]/98 p-5 shadow-xl shadow-black/45 shadow-[inset_0_1px_0_rgba(255,255,255,0.14)] transition hover:border-cyan-200/80 hover:from-cyan-400/28"
               >
-                <div className="mb-4 inline-flex h-12 w-12 items-center justify-center rounded-2xl border border-cyan-300/35 bg-cyan-300/12 shadow-lg shadow-cyan-300/10">
+                <div className="mb-4 inline-flex h-12 w-12 items-center justify-center rounded-2xl border border-cyan-300/40 bg-gradient-to-b from-cyan-400/22 to-slate-950/90 shadow-md">
                   <img src="/icons/premium/fav-folder-front-premium.svg" alt="Free Resources" className="h-7 w-7" />
                 </div>
-                <h3 className="text-xl font-bold text-cyan-200">🎁 Free Resources</h3>
-                <p className="mt-2 text-sm text-slate-300">বিনামূল্যে PDF এবং ebook সংগ্রহ</p>
-                <div className="mt-4 rounded-lg border border-cyan-300/45 bg-cyan-300/15 px-4 py-2.5 text-center text-sm font-semibold text-cyan-100">
+                <h3 className="text-xl font-black text-cyan-200">Free Resources</h3>
+                <p className="mt-1.5 text-sm text-slate-300">বিনামূল্যে PDF এবং ebook সংগ্রহ</p>
+                <div className="mt-4 rounded-xl border border-cyan-300/45 bg-cyan-400/18 px-4 py-2.5 text-center text-sm font-extrabold text-cyan-100">
                   Download Now
                 </div>
               </Link>
@@ -1109,14 +1163,14 @@ export default function DashboardPage() {
                     trackMetaEvent("Lead", { content_name: "Dashboard Paid Resources Redirect to Payment" });
                   }
                 }}
-                className="rounded-2xl border border-amber-300/35 bg-gradient-to-br from-amber-300/18 via-[#3d382c]/90 to-[#252a2d]/95 p-5 shadow-xl shadow-black/20 transition hover:border-amber-200 hover:from-amber-300/24 hover:to-[#2a3236]"
+                className="rounded-2xl border border-amber-300/40 bg-gradient-to-b from-amber-400/20 via-[#1f1a11]/94 to-[#070b14]/98 p-5 shadow-xl shadow-black/45 shadow-[inset_0_1px_0_rgba(255,255,255,0.14)] transition hover:border-amber-200/80 hover:from-amber-400/28"
               >
-                <div className="mb-4 inline-flex h-12 w-12 items-center justify-center rounded-2xl border border-amber-300/35 bg-amber-300/12 shadow-lg shadow-amber-300/10">
+                <div className="mb-4 inline-flex h-12 w-12 items-center justify-center rounded-2xl border border-amber-300/40 bg-gradient-to-b from-amber-400/22 to-slate-950/90 shadow-md">
                   <img src="/icons/premium/trophy-front-premium.svg" alt="Premium Resources" className="h-7 w-7" />
                 </div>
-                <h3 className="text-xl font-bold text-amber-200">Premium Resources</h3>
-                <p className="mt-2 text-sm text-slate-300">প্রিমিয়াম সদস্যদের জন্য বিশেষ সামগ্রী</p>
-                <div className="mt-4 rounded-lg border border-amber-300/45 bg-amber-300/15 px-4 py-2.5 text-center text-sm font-semibold text-amber-100">
+                <h3 className="text-xl font-black text-amber-200">Premium Resources</h3>
+                <p className="mt-1.5 text-sm text-slate-300">প্রিমিয়াম সদস্যদের জন্য বিশেষ সামগ্রী</p>
+                <div className="mt-4 rounded-xl border border-amber-300/45 bg-amber-400/18 px-4 py-2.5 text-center text-sm font-extrabold text-amber-100">
                   {premiumState === "premium" ? "Access Now" : "Upgrade for Access"}
                 </div>
               </Link>

@@ -109,27 +109,27 @@ export default function IeltsVocabLobbyPage() {
 
       <main className="relative z-10 mx-auto w-full max-w-6xl px-2.5 py-3.5 sm:px-6 sm:py-8 lg:px-10">
         <section className="rounded-2xl border border-cyan-200/20 bg-gradient-to-br from-slate-900/85 via-slate-900/75 to-[#122531]/75 p-3.5 shadow-2xl shadow-black/40 backdrop-blur-xl sm:rounded-3xl sm:p-8">
-          {/* Header */}
-          <div className="flex flex-wrap items-start justify-between gap-2.5 border-b border-white/10 pb-4 sm:pb-6">
-            <div className="min-w-0">
+          {/* Header — Clean Top-Right Action Alignment */}
+          <div className="flex flex-col gap-3 border-b border-white/10 pb-4 sm:flex-row sm:items-start sm:justify-between sm:pb-6">
+            <div className="min-w-0 flex-1">
               <p className="text-[10.5px] font-extrabold uppercase tracking-[0.2em] text-cyan-200 sm:text-xs">
                 Dedicated IELTS Band 8.0 Vault
               </p>
-              <h1 className="mt-1 text-xl font-black leading-tight text-white sm:text-3xl">
-                🎯 IELTS 1000 Verified Vocab
+              <h1 className="mt-1 text-xl font-black leading-tight text-white sm:text-2xl lg:text-3xl">
+                IELTS 1000 Band 8.0 Vocabulary
               </h1>
               <p className="mt-1 text-xs font-medium text-slate-300 sm:text-sm">
                 ৪টি মডিউল × ২৫ সিকোয়েন্সিয়াল কনটেক্সট প্যাক · Band 5.5 → Band 8.0 আপগ্রেড।
               </p>
             </div>
 
-            <div className="flex items-center gap-2">
+            <div className="flex shrink-0 items-center gap-2">
               <button
                 type="button"
                 onClick={() => setScienceOpen(true)}
                 className="cursor-pointer rounded-xl border border-cyan-300/40 bg-cyan-400/15 px-3 py-1.5 text-xs font-extrabold text-cyan-100 transition hover:bg-cyan-400/25 sm:px-3.5 sm:py-2"
               >
-                🔬 রিসার্চ ও সোর্স
+                রিসার্চ ও সোর্স
               </button>
               <Link
                 href="/dashboard"
@@ -143,14 +143,14 @@ export default function IeltsVocabLobbyPage() {
           {/* Compact Progress Strip */}
           <div className="mt-3.5 flex flex-wrap items-center justify-between gap-2 rounded-xl border border-white/12 bg-slate-950/55 px-3.5 py-2.5">
             <div className="flex items-center gap-2 text-xs font-bold text-slate-200 sm:text-sm">
-              <span>📊 শেখা হয়েছে:</span>
+              <span>শেখা হয়েছে:</span>
               <span className="font-black text-emerald-300">{totalWordsMastered} / 1000 শব্দ</span>
             </div>
             <Link
               href="/ielts-mock"
-              className="rounded-lg border border-emerald-300/40 bg-emerald-400/15 px-2.5 py-1 text-[11px] font-extrabold text-emerald-200 transition hover:bg-emerald-400/25"
+              className="rounded-lg bg-cyan-400 px-3 py-1.5 text-[11px] font-black text-[#090d16] transition hover:bg-cyan-300"
             >
-              🎓 ৩০টি IELTS Mock Test →
+              ৩০টি IELTS Mock Test →
             </Link>
           </div>
 
@@ -169,8 +169,8 @@ export default function IeltsVocabLobbyPage() {
                   onClick={() => selectModule(m.id)}
                   className={`flex cursor-pointer flex-col justify-between rounded-xl border p-2.5 text-left transition sm:rounded-2xl sm:p-3.5 ${
                     isSelected
-                      ? `${m.accentBorder} bg-gradient-to-br ${m.accentBg} shadow-md`
-                      : "border-white/12 bg-white/[0.04] hover:bg-white/[0.08]"
+                      ? `${m.accentBorder} bg-gradient-to-b from-cyan-400/24 via-[#0d192a]/94 to-[#070b14]/98 shadow-lg shadow-black/45 shadow-[inset_0_1px_0_rgba(255,255,255,0.16)]`
+                      : "border-white/14 bg-gradient-to-b from-white/[0.08] to-[#070b14]/90 hover:border-white/25 hover:from-white/[0.12]"
                   }`}
                 >
                   <div className="flex items-center justify-between gap-1">
@@ -220,7 +220,7 @@ export default function IeltsVocabLobbyPage() {
                     onClick={() =>
                       trackMetaEvent("Lead", { content_name: `Locked IELTS Vocab ${key}` })
                     }
-                    className="group flex h-full flex-col justify-between rounded-2xl border border-amber-300/30 bg-gradient-to-br from-amber-300/10 to-[#2a241d]/90 p-3.5 transition hover:border-amber-200/60"
+                    className="group flex h-full flex-col justify-between rounded-2xl border border-amber-300/35 bg-gradient-to-b from-amber-400/18 via-[#1e1a12]/94 to-[#070b14]/98 p-3.5 shadow-lg shadow-black/40 shadow-[inset_0_1px_0_rgba(255,255,255,0.12)] transition hover:border-amber-200/75 hover:from-amber-400/26"
                   >
                     <div>
                       <div className="flex items-center justify-between gap-2">
@@ -275,7 +275,7 @@ export default function IeltsVocabLobbyPage() {
                 <Link
                   key={key}
                   href={`/ielts-vocab/${activeModule}-${pack.packNumber}`}
-                  className="group flex h-full flex-col justify-between rounded-2xl border border-cyan-200/35 bg-gradient-to-br from-cyan-300/12 to-[#1c2c3c]/95 p-3.5 shadow-lg shadow-black/20 transition hover:border-cyan-100/70"
+                  className="group flex h-full flex-col justify-between rounded-2xl border border-cyan-300/40 bg-gradient-to-b from-cyan-400/20 via-[#0d192b]/94 to-[#070b14]/98 p-3.5 shadow-xl shadow-black/45 shadow-[inset_0_1px_0_rgba(255,255,255,0.14)] transition hover:border-cyan-200/80 hover:from-cyan-400/28"
                 >
                   <div>
                     <div className="flex items-center justify-between gap-2">

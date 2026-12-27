@@ -1,0 +1,5702 @@
+[
+  {
+    "module": "synonyms",
+    "packNumber": 1,
+    "title": "High-Frequency Core 1",
+    "banglaSubtitle": "সবচেয়ে কমন মৌলিক শব্দ (১)",
+    "words": [
+      {
+        "id": "synonyms-1-1",
+        "word": "Ubiquitous",
+        "pos": "adj",
+        "bangla": "সর্বব্যাপী",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Omnipresent, Pervasive",
+        "secondaryNote": "Rare, Scarce",
+        "example": "Smartphones have become ubiquitous in modern daily life.",
+        "exampleBn": "আধুনিক দৈনন্দিন জীবনে স্মার্টফোন সর্বব্যাপী হয়ে উঠেছে।",
+        "mcqQuestion": "What is the synonym of 'Ubiquitous'?",
+        "mcqAnswer": "Omnipresent",
+        "mcqDistractors": [
+          "Scarce",
+          "Hidden",
+          "Ancient"
+        ]
+      },
+      {
+        "id": "synonyms-1-2",
+        "word": "Pragmatic",
+        "pos": "adj",
+        "bangla": "বাস্তববাদী",
+        "examTags": [
+          "BCS",
+          "IBA",
+          "Bank"
+        ],
+        "primaryNote": "Practical, Realistic",
+        "secondaryNote": "Idealistic, Impractical",
+        "example": "The committee adopted a pragmatic approach to solve traffic congestion.",
+        "exampleBn": "যানজট নিরসনে কমিটি একটি বাস্তববাদী পদক্ষেপ গ্রহণ করেছে।",
+        "mcqQuestion": "What is the synonym of 'Pragmatic'?",
+        "mcqAnswer": "Practical",
+        "mcqDistractors": [
+          "Dogmatic",
+          "Idealistic",
+          "Reckless"
+        ]
+      },
+      {
+        "id": "synonyms-1-3",
+        "word": "Ambiguous",
+        "pos": "adj",
+        "bangla": "দ্ব্যর্থবোধক, অস্পষ্ট",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Medical"
+        ],
+        "primaryNote": "Vague, Unclear, Equivocal",
+        "secondaryNote": "Clear, Explicit",
+        "example": "His ambiguous reply left the interviewers completely confused.",
+        "exampleBn": "তার অস্পষ্ট উত্তর সাক্ষাৎকার গ্রহণকারীদের বিভ্রান্ত করেছিল।",
+        "mcqQuestion": "Which word is the antonym of 'Ambiguous'?",
+        "mcqAnswer": "Explicit",
+        "mcqDistractors": [
+          "Vague",
+          "Obscure",
+          "Doubtful"
+        ]
+      },
+      {
+        "id": "synonyms-1-4",
+        "word": "Meticulous",
+        "pos": "adj",
+        "bangla": "খুঁতখুঁতে, অতি সতর্ক",
+        "examTags": [
+          "BCS",
+          "IBA",
+          "DU"
+        ],
+        "primaryNote": "Thorough, Careful, Precise",
+        "secondaryNote": "Careless, Sloppy",
+        "example": "She is meticulous about checking every figure in the report.",
+        "exampleBn": "প্রতিবেদনের প্রতিটি সংখ্যা যাচাইয়ে তিনি অত্যন্ত সতর্ক।",
+        "mcqQuestion": "What is the synonym of 'Meticulous'?",
+        "mcqAnswer": "Thorough",
+        "mcqDistractors": [
+          "Careless",
+          "Hasty",
+          "Indifferent"
+        ]
+      },
+      {
+        "id": "synonyms-1-5",
+        "word": "Resilient",
+        "pos": "adj",
+        "bangla": "স্থিতিস্থাপক, ঘুরে দাঁড়াতে সক্ষম",
+        "examTags": [
+          "DU",
+          "Bank",
+          "GST"
+        ],
+        "primaryNote": "Tough, Flexible, Adaptable",
+        "secondaryNote": "Fragile, Weak",
+        "example": "Coastal communities proved remarkably resilient after the severe cyclone.",
+        "exampleBn": "ভয়াবহ ঘূর্ণিঝড়ের পর উপকূলীয় মানুষ অসাধারণভাবে ঘুরে দাঁড়িয়েছে।",
+        "mcqQuestion": "What is the antonym of 'Resilient'?",
+        "mcqAnswer": "Fragile",
+        "mcqDistractors": [
+          "Strong",
+          "Flexible",
+          "Enduring"
+        ]
+      },
+      {
+        "id": "synonyms-1-6",
+        "word": "Mitigate",
+        "pos": "verb",
+        "bangla": "প্রশমিত করা, তীব্রতা কমানো",
+        "examTags": [
+          "BCS",
+          "IBA",
+          "Bank"
+        ],
+        "primaryNote": "Lessen, Alleviate, Reduce",
+        "secondaryNote": "Aggravate, Intensify",
+        "example": "Planting trees along rivers helps mitigate flood damage.",
+        "exampleBn": "নদীর তীরে গাছ লাগালে বন্যার ক্ষয়ক্ষতি কমে আসে।",
+        "mcqQuestion": "What is the synonym of 'Mitigate'?",
+        "mcqAnswer": "Alleviate",
+        "mcqDistractors": [
+          "Aggravate",
+          "Provoke",
+          "Expand"
+        ]
+      },
+      {
+        "id": "synonyms-1-7",
+        "word": "Alleviate",
+        "pos": "verb",
+        "bangla": "উপশম করা, লাঘব করা",
+        "examTags": [
+          "BCS",
+          "Medical",
+          "DU"
+        ],
+        "primaryNote": "Relieve, Ease, Soothe",
+        "secondaryNote": "Worsen, Exacerbate",
+        "example": "The new medicine quickly helped alleviate his chronic pain.",
+        "exampleBn": "নতুন ওষুধটি দ্রুত তার দীর্ঘস্থায়ী ব্যথা উপশম করেছিল।",
+        "mcqQuestion": "Which word is the antonym of 'Alleviate'?",
+        "mcqAnswer": "Exacerbate",
+        "mcqDistractors": [
+          "Relieve",
+          "Comfort",
+          "Lessen"
+        ]
+      },
+      {
+        "id": "synonyms-1-8",
+        "word": "Exacerbate",
+        "pos": "verb",
+        "bangla": "আরও খারাপ বা তীব্র করা",
+        "examTags": [
+          "IBA",
+          "Bank",
+          "BCS"
+        ],
+        "primaryNote": "Worsen, Aggravate, Intensify",
+        "secondaryNote": "Improve, Mitigate",
+        "example": "Rising fuel prices will exacerbate the country's inflation problem.",
+        "exampleBn": "জ্বালানির দাম বাড়লে দেশের মুদ্রাস্ফীতি আরও তীব্র হবে।",
+        "mcqQuestion": "What is the synonym of 'Exacerbate'?",
+        "mcqAnswer": "Aggravate",
+        "mcqDistractors": [
+          "Soothe",
+          "Resolve",
+          "Diminish"
+        ]
+      },
+      {
+        "id": "synonyms-1-9",
+        "word": "Plausible",
+        "pos": "adj",
+        "bangla": "বিশ্বাসযোগ্য, যুক্তিসংগত",
+        "examTags": [
+          "BCS",
+          "DU",
+          "JU"
+        ],
+        "primaryNote": "Believable, Credible, Reasonable",
+        "secondaryNote": "Implausible, Unlikely",
+        "example": "The witness gave a plausible explanation for his sudden absence.",
+        "exampleBn": "সাক্ষী তার হঠাৎ অনুপস্থিতির একটি বিশ্বাসযোগ্য ব্যাখ্যা দিয়েছিলেন।",
+        "mcqQuestion": "What is the synonym of 'Plausible'?",
+        "mcqAnswer": "Credible",
+        "mcqDistractors": [
+          "Absurd",
+          "Impossible",
+          "Hostile"
+        ]
+      },
+      {
+        "id": "synonyms-1-10",
+        "word": "Inevitable",
+        "pos": "adj",
+        "bangla": "অনিবার্য, যা এড়ানো যায় না",
+        "examTags": [
+          "BCS",
+          "Primary",
+          "NTRCA"
+        ],
+        "primaryNote": "Unavoidable, Certain, Inescapable",
+        "secondaryNote": "Avoidable, Uncertain",
+        "example": "Technological change is inevitable in a rapidly developing economy.",
+        "exampleBn": "দ্রুত বিকাশমান অর্থনীতিতে প্রযুক্তিগত পরিবর্তন অনিবার্য।",
+        "mcqQuestion": "Which word is the antonym of 'Inevitable'?",
+        "mcqAnswer": "Avoidable",
+        "mcqDistractors": [
+          "Certain",
+          "Compulsory",
+          "Urgent"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "synonyms",
+    "packNumber": 2,
+    "title": "High-Frequency Core 2",
+    "banglaSubtitle": "সবচেয়ে কমন মৌলিক শব্দ (২)",
+    "words": [
+      {
+        "id": "synonyms-2-1",
+        "word": "Abundant",
+        "pos": "adj",
+        "bangla": "প্রচুর, পর্যাপ্ত",
+        "examTags": [
+          "BCS",
+          "Primary",
+          "Medical"
+        ],
+        "primaryNote": "Plentiful, Ample, Copious",
+        "secondaryNote": "Scarce, Meager",
+        "example": "Bangladesh has abundant fertile land for growing winter crops.",
+        "exampleBn": "শীতকালীন ফসল চাষের জন্য বাংলাদেশে প্রচুর উর্বর জমি রয়েছে।",
+        "mcqQuestion": "What is the antonym of 'Abundant'?",
+        "mcqAnswer": "Scarce",
+        "mcqDistractors": [
+          "Plentiful",
+          "Ample",
+          "Rich"
+        ]
+      },
+      {
+        "id": "synonyms-2-2",
+        "word": "Obsolete",
+        "pos": "adj",
+        "bangla": "অপ্রচলিত, সেকেলে",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Outdated, Antiquated, Outmoded",
+        "secondaryNote": "Modern, Current",
+        "example": "Typewriters became obsolete after personal computers entered offices.",
+        "exampleBn": "অফিসে কম্পিউটার আসার পর টাইপরাইটার অপ্রচলিত হয়ে পড়েছে।",
+        "mcqQuestion": "What is the synonym of 'Obsolete'?",
+        "mcqAnswer": "Outdated",
+        "mcqDistractors": [
+          "Contemporary",
+          "Novel",
+          "Essential"
+        ]
+      },
+      {
+        "id": "synonyms-2-3",
+        "word": "Prominent",
+        "pos": "adj",
+        "bangla": "বিশিষ্ট, খ্যাতিমান",
+        "examTags": [
+          "DU",
+          "GST",
+          "Primary"
+        ],
+        "primaryNote": "Notable, Eminent, Conspicuous",
+        "secondaryNote": "Obscure, Unknown",
+        "example": "Several prominent economists attended the national budget seminar.",
+        "exampleBn": "জাতীয় বাজেট সেমিনারে কয়েকজন বিশিষ্ট অর্থনীতিবিদ উপস্থিত ছিলেন।",
+        "mcqQuestion": "Which word is the antonym of 'Prominent'?",
+        "mcqAnswer": "Obscure",
+        "mcqDistractors": [
+          "Famous",
+          "Leading",
+          "Visible"
+        ]
+      },
+      {
+        "id": "synonyms-2-4",
+        "word": "Reluctant",
+        "pos": "adj",
+        "bangla": "অনিচ্ছুক, বিমুখ",
+        "examTags": [
+          "BCS",
+          "DU",
+          "NTRCA"
+        ],
+        "primaryNote": "Unwilling, Hesitant, Loath",
+        "secondaryNote": "Eager, Willing",
+        "example": "He was reluctant to accept the transfer to another city.",
+        "exampleBn": "অন্য শহরে বদলি মেনে নিতে তিনি অনিচ্ছুক ছিলেন।",
+        "mcqQuestion": "What is the synonym of 'Reluctant'?",
+        "mcqAnswer": "Unwilling",
+        "mcqDistractors": [
+          "Eager",
+          "Enthusiastic",
+          "Prompt"
+        ]
+      },
+      {
+        "id": "synonyms-2-5",
+        "word": "Crucial",
+        "pos": "adj",
+        "bangla": "অত্যন্ত গুরুত্বপূর্ণ, নির্ণায়ক",
+        "examTags": [
+          "DU",
+          "Medical",
+          "Primary"
+        ],
+        "primaryNote": "Vital, Critical, Pivotal",
+        "secondaryNote": "Trivial, Minor",
+        "example": "Regular revision plays a crucial role in BCS exam success.",
+        "exampleBn": "বিসিএস পরীক্ষায় সাফল্যের জন্য নিয়মিত রিভিশন অত্যন্ত গুরুত্বপূর্ণ।",
+        "mcqQuestion": "Which word is the antonym of 'Crucial'?",
+        "mcqAnswer": "Trivial",
+        "mcqDistractors": [
+          "Vital",
+          "Decisive",
+          "Essential"
+        ]
+      },
+      {
+        "id": "synonyms-2-6",
+        "word": "Adequate",
+        "pos": "adj",
+        "bangla": "পর্যাপ্ত, যথেষ্ট",
+        "examTags": [
+          "BCS",
+          "RU",
+          "Primary"
+        ],
+        "primaryNote": "Sufficient, Enough, Satisfactory",
+        "secondaryNote": "Insufficient, Deficient",
+        "example": "The hospital lacked adequate oxygen cylinders during the emergency.",
+        "exampleBn": "জরুরি অবস্থায় হাসপাতালটিতে পর্যাপ্ত অক্সিজেন সিলিন্ডার ছিল না।",
+        "mcqQuestion": "What is the synonym of 'Adequate'?",
+        "mcqAnswer": "Sufficient",
+        "mcqDistractors": [
+          "Deficient",
+          "Excessive",
+          "Minimal"
+        ]
+      },
+      {
+        "id": "synonyms-2-7",
+        "word": "Coherent",
+        "pos": "adj",
+        "bangla": "সুসংগত, যুক্তিপূর্ণ",
+        "examTags": [
+          "IBA",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Logical, Consistent, Clear",
+        "secondaryNote": "Incoherent, Disjointed",
+        "example": "She presented a coherent argument during the parliamentary debate.",
+        "exampleBn": "সংসদীয় বিতর্কে তিনি একটি সুসংগত যুক্তি উপস্থাপন করেছিলেন।",
+        "mcqQuestion": "What is the synonym of 'Coherent'?",
+        "mcqAnswer": "Logical",
+        "mcqDistractors": [
+          "Confused",
+          "Scattered",
+          "Vague"
+        ]
+      },
+      {
+        "id": "synonyms-2-8",
+        "word": "Versatile",
+        "pos": "adj",
+        "bangla": "বহুমুখী প্রতিভাসম্পন্ন",
+        "examTags": [
+          "BCS",
+          "CU",
+          "Bank"
+        ],
+        "primaryNote": "Adaptable, All-round, Multifaceted",
+        "secondaryNote": "Limited, Inflexible",
+        "example": "A versatile player can perform well in multiple team positions.",
+        "exampleBn": "একজন বহুমুখী খেলোয়াড় দলের একাধিক পজিশনে ভালো খেলতে পারে।",
+        "mcqQuestion": "What is the antonym of 'Versatile'?",
+        "mcqAnswer": "Inflexible",
+        "mcqDistractors": [
+          "Skillful",
+          "Adaptable",
+          "Talented"
+        ]
+      },
+      {
+        "id": "synonyms-2-9",
+        "word": "Comprehensive",
+        "pos": "adj",
+        "bangla": "ব্যাপক, সর্বাঙ্গীণ",
+        "examTags": [
+          "BCS",
+          "Bank",
+          "GST"
+        ],
+        "primaryNote": "Thorough, Complete, Extensive",
+        "secondaryNote": "Partial, Incomplete",
+        "example": "The ministry published a comprehensive report on primary education.",
+        "exampleBn": "মন্ত্রণালয় প্রাথমিক শিক্ষার ওপর একটি সর্বাঙ্গীণ প্রতিবেদন প্রকাশ করেছে।",
+        "mcqQuestion": "What is the synonym of 'Comprehensive'?",
+        "mcqAnswer": "Extensive",
+        "mcqDistractors": [
+          "Narrow",
+          "Brief",
+          "Shallow"
+        ]
+      },
+      {
+        "id": "synonyms-2-10",
+        "word": "Arbitrary",
+        "pos": "adj",
+        "bangla": "খেয়ালখুশিমতো, স্বেচ্ছাচারী",
+        "examTags": [
+          "BCS",
+          "IBA",
+          "JU"
+        ],
+        "primaryNote": "Random, Capricious, Unreasonable",
+        "secondaryNote": "Rational, Systematic",
+        "example": "Citizens protested against the arbitrary arrest of local journalists.",
+        "exampleBn": "স্থানীয় সাংবাদিকদের স্বেচ্ছাচারী গ্রেপ্তারের বিরুদ্ধে নাগরিকেরা প্রতিবাদ করেছে।",
+        "mcqQuestion": "Which word is the antonym of 'Arbitrary'?",
+        "mcqAnswer": "Rational",
+        "mcqDistractors": [
+          "Random",
+          "Whimsical",
+          "Unfair"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "synonyms",
+    "packNumber": 3,
+    "title": "Character & Virtues",
+    "banglaSubtitle": "চরিত্র ও মানবিক গুণাবলি",
+    "words": [
+      {
+        "id": "synonyms-3-1",
+        "word": "Benevolent",
+        "pos": "adj",
+        "bangla": "পরোপকারী, দয়ালু",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Medical"
+        ],
+        "primaryNote": "Kind, Charitable, Generous",
+        "secondaryNote": "Malevolent, Cruel",
+        "example": "A benevolent donor funded scholarships for fifty rural students.",
+        "exampleBn": "একজন পরোপকারী দাতা পঞ্চাশজন গ্রামীণ শিক্ষার্থীর বৃত্তির ব্যবস্থা করেছেন।",
+        "mcqQuestion": "What is the antonym of 'Benevolent'?",
+        "mcqAnswer": "Malevolent",
+        "mcqDistractors": [
+          "Generous",
+          "Gracious",
+          "Helpful"
+        ]
+      },
+      {
+        "id": "synonyms-3-2",
+        "word": "Magnanimous",
+        "pos": "adj",
+        "bangla": "উদারচেতা, মহৎপ্রাণ",
+        "examTags": [
+          "BCS",
+          "IBA",
+          "Bank"
+        ],
+        "primaryNote": "Generous, Noble, Forgiving",
+        "secondaryNote": "Petty, Mean",
+        "example": "The champion was magnanimous in praising his defeated opponent.",
+        "exampleBn": "চ্যাম্পিয়ন উদারতার সাথে তার পরাজিত প্রতিপক্ষের প্রশংসা করেছেন।",
+        "mcqQuestion": "What is the synonym of 'Magnanimous'?",
+        "mcqAnswer": "Generous",
+        "mcqDistractors": [
+          "Vindictive",
+          "Selfish",
+          "Stingy"
+        ]
+      },
+      {
+        "id": "synonyms-3-3",
+        "word": "Altruistic",
+        "pos": "adj",
+        "bangla": "নিঃস্বার্থ, পরার্থপর",
+        "examTags": [
+          "DU",
+          "IBA",
+          "Bank"
+        ],
+        "primaryNote": "Selfless, Humanitarian, Philanthropic",
+        "secondaryNote": "Selfish, Egoistic",
+        "example": "Volunteers worked with purely altruistic motives during the flood.",
+        "exampleBn": "বন্যার সময় স্বেচ্ছাসেবীরা সম্পূর্ণ নিঃস্বার্থভাবে কাজ করেছেন।",
+        "mcqQuestion": "Which word is the antonym of 'Altruistic'?",
+        "mcqAnswer": "Selfish",
+        "mcqDistractors": [
+          "Charitable",
+          "Noble",
+          "Kind"
+        ]
+      },
+      {
+        "id": "synonyms-3-4",
+        "word": "Candid",
+        "pos": "adj",
+        "bangla": "অকপট, স্পষ্টভাষী",
+        "examTags": [
+          "BCS",
+          "DU",
+          "GST"
+        ],
+        "primaryNote": "Frank, Honest, Outspoken",
+        "secondaryNote": "Deceptive, Evasive",
+        "example": "We appreciated her candid feedback on the draft proposal.",
+        "exampleBn": "খসড়া প্রস্তাবের ওপর তার অকপট মতামত আমরা প্রশংসা করেছি।",
+        "mcqQuestion": "What is the synonym of 'Candid'?",
+        "mcqAnswer": "Frank",
+        "mcqDistractors": [
+          "Secretive",
+          "Cunning",
+          "Shy"
+        ]
+      },
+      {
+        "id": "synonyms-3-5",
+        "word": "Humble",
+        "pos": "adj",
+        "bangla": "বিনয়ী, নম্র",
+        "examTags": [
+          "Primary",
+          "NTRCA",
+          "Medical"
+        ],
+        "primaryNote": "Modest, Meek, Unassuming",
+        "secondaryNote": "Arrogant, Proud",
+        "example": "Despite winning national awards, the scientist remained deeply humble.",
+        "exampleBn": "জাতীয় পুরস্কার পাওয়া সত্ত্বেও বিজ্ঞানী অত্যন্ত বিনয়ী ছিলেন।",
+        "mcqQuestion": "What is the antonym of 'Humble'?",
+        "mcqAnswer": "Arrogant",
+        "mcqDistractors": [
+          "Modest",
+          "Polite",
+          "Gentle"
+        ]
+      },
+      {
+        "id": "synonyms-3-6",
+        "word": "Integrity",
+        "pos": "noun",
+        "bangla": "সততা, নৈতিক দৃঢ়তা",
+        "examTags": [
+          "BCS",
+          "Bank",
+          "DU"
+        ],
+        "primaryNote": "Honesty, Uprightness, Probity",
+        "secondaryNote": "Corruption, Dishonesty",
+        "example": "Public servants must uphold integrity in all financial decisions.",
+        "exampleBn": "সরকারি কর্মকর্তাদের সব আর্থিক সিদ্ধান্তে সততা বজায় রাখতে হবে।",
+        "mcqQuestion": "What is the synonym of 'Integrity'?",
+        "mcqAnswer": "Honesty",
+        "mcqDistractors": [
+          "Deceit",
+          "Greed",
+          "Bias"
+        ]
+      },
+      {
+        "id": "synonyms-3-7",
+        "word": "Diligent",
+        "pos": "adj",
+        "bangla": "পরিশ্রমী, অধ্যবসায়ী",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Primary"
+        ],
+        "primaryNote": "Hardworking, Industrious, Assiduous",
+        "secondaryNote": "Lazy, Negligent",
+        "example": "Diligent students rarely fail to achieve their academic targets.",
+        "exampleBn": "পরিশ্রমী শিক্ষার্থীরা কদাচিৎ তাদের পড়াশোনার লক্ষ্যে ব্যর্থ হয়।",
+        "mcqQuestion": "Which word is the antonym of 'Diligent'?",
+        "mcqAnswer": "Negligent",
+        "mcqDistractors": [
+          "Careful",
+          "Active",
+          "Steady"
+        ]
+      },
+      {
+        "id": "synonyms-3-8",
+        "word": "Conscientious",
+        "pos": "adj",
+        "bangla": "বিবেকবান, কর্তব্যনিষ্ঠ",
+        "examTags": [
+          "IBA",
+          "Bank",
+          "BCS"
+        ],
+        "primaryNote": "Dutiful, Scrupulous, Careful",
+        "secondaryNote": "Careless, Irresponsible",
+        "example": "A conscientious doctor listens patiently to every patient's symptoms.",
+        "exampleBn": "একজন কর্তব্যনিষ্ঠ চিকিৎসক ধৈর্য ধরে প্রতিটি রোগীর উপসর্গ শোনেন।",
+        "mcqQuestion": "What is the synonym of 'Conscientious'?",
+        "mcqAnswer": "Scrupulous",
+        "mcqDistractors": [
+          "Reckless",
+          "Indifferent",
+          "Casual"
+        ]
+      },
+      {
+        "id": "synonyms-3-9",
+        "word": "Gracious",
+        "pos": "adj",
+        "bangla": "সদয়, বিনীত ও শালীন",
+        "examTags": [
+          "DU",
+          "RU",
+          "NTRCA"
+        ],
+        "primaryNote": "Courteous, Polite, Kind",
+        "secondaryNote": "Rude, Ungracious",
+        "example": "The host greeted every guest with a warm, gracious smile.",
+        "exampleBn": "অতিথিসেবক প্রতিটি অতিথিকে উষ্ণ ও শালীন হাসিতে বরণ করলেন।",
+        "mcqQuestion": "What is the antonym of 'Gracious'?",
+        "mcqAnswer": "Rude",
+        "mcqDistractors": [
+          "Polite",
+          "Warm",
+          "Merciful"
+        ]
+      },
+      {
+        "id": "synonyms-3-10",
+        "word": "Virtuous",
+        "pos": "adj",
+        "bangla": "সৎ, ধার্মিক, পুণ্যবান",
+        "examTags": [
+          "Primary",
+          "GST",
+          "BCS"
+        ],
+        "primaryNote": "Righteous, Moral, Ethical",
+        "secondaryNote": "Wicked, Immoral",
+        "example": "History remembers virtuous leaders who served without personal greed.",
+        "exampleBn": "ইতিহাস সেই সৎ নেতাদের মনে রাখে যারা ব্যক্তিগত লোভ ছাড়াই সেবা করেছেন।",
+        "mcqQuestion": "What is the synonym of 'Virtuous'?",
+        "mcqAnswer": "Righteous",
+        "mcqDistractors": [
+          "Corrupt",
+          "Sinful",
+          "Greedy"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "synonyms",
+    "packNumber": 4,
+    "title": "Criticism & Flaws",
+    "banglaSubtitle": "সমালোচনা ও নেতিবাচক গুণ",
+    "words": [
+      {
+        "id": "synonyms-4-1",
+        "word": "Arrogant",
+        "pos": "adj",
+        "bangla": "অহংকারী, উদ্ধত",
+        "examTags": [
+          "BCS",
+          "Primary",
+          "Medical"
+        ],
+        "primaryNote": "Haughty, Conceited, Proud",
+        "secondaryNote": "Modest, Humble",
+        "example": "His arrogant behavior alienated most of his loyal colleagues.",
+        "exampleBn": "তার উদ্ধত আচরণ অধিকাংশ বিশ্বস্ত সহকর্মীকে দূরে সরিয়ে দিয়েছিল।",
+        "mcqQuestion": "What is the synonym of 'Arrogant'?",
+        "mcqAnswer": "Haughty",
+        "mcqDistractors": [
+          "Meek",
+          "Polite",
+          "Timid"
+        ]
+      },
+      {
+        "id": "synonyms-4-2",
+        "word": "Malicious",
+        "pos": "adj",
+        "bangla": "বিদ্বেষপরায়ণ, ক্ষতিকর",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Spiteful, Malevolent, Vindictive",
+        "secondaryNote": "Benevolent, Kind",
+        "example": "Spreading malicious rumors online is a punishable legal offense.",
+        "exampleBn": "অনলাইনে বিদ্বেষমূলক গুজব ছড়ানো একটি দণ্ডনীয় অপরাধ।",
+        "mcqQuestion": "Which word is the antonym of 'Malicious'?",
+        "mcqAnswer": "Benevolent",
+        "mcqDistractors": [
+          "Spiteful",
+          "Cruel",
+          "Harmful"
+        ]
+      },
+      {
+        "id": "synonyms-4-3",
+        "word": "Cynical",
+        "pos": "adj",
+        "bangla": "সন্দেহপ্রবণ, দোষদর্শী",
+        "examTags": [
+          "IBA",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Skeptical, Distrustful, Pessimistic",
+        "secondaryNote": "Optimistic, Trusting",
+        "example": "Voters grew cynical after repeated broken promises by politicians.",
+        "exampleBn": "রাজনীতিবিদদের বারবার ভঙ্গ হওয়া প্রতিশ্রুতিতে ভোটাররা সন্দেহপ্রবণ হয়ে পড়েছেন।",
+        "mcqQuestion": "What is the synonym of 'Cynical'?",
+        "mcqAnswer": "Skeptical",
+        "mcqDistractors": [
+          "Hopeful",
+          "Naive",
+          "Cheerful"
+        ]
+      },
+      {
+        "id": "synonyms-4-4",
+        "word": "Callous",
+        "pos": "adj",
+        "bangla": "অনুভূতিহীন, নির্দয়",
+        "examTags": [
+          "BCS",
+          "IBA",
+          "JU"
+        ],
+        "primaryNote": "Insensitive, Heartless, Unfeeling",
+        "secondaryNote": "Compassionate, Sympathetic",
+        "example": "The manager's callous remarks deeply hurt the injured worker.",
+        "exampleBn": "ম্যানেজারের নির্দয় মন্তব্য আহত শ্রমিকটিকে গভীরভাবে ব্যথিত করেছিল।",
+        "mcqQuestion": "Which word is the antonym of 'Callous'?",
+        "mcqAnswer": "Compassionate",
+        "mcqDistractors": [
+          "Cruel",
+          "Rigid",
+          "Blunt"
+        ]
+      },
+      {
+        "id": "synonyms-4-5",
+        "word": "Superficial",
+        "pos": "adj",
+        "bangla": "ভাসা-ভাসা, অগভীর",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Medical"
+        ],
+        "primaryNote": "Shallow, Surface-level, Cursory",
+        "secondaryNote": "Profound, Deep",
+        "example": "A superficial reading of the passage will miss key details.",
+        "exampleBn": "অনুচ্ছেদটি ভাসা-ভাসা পড়লে মূল তথ্যগুলো চোখ এড়িয়ে যাবে।",
+        "mcqQuestion": "What is the antonym of 'Superficial'?",
+        "mcqAnswer": "Profound",
+        "mcqDistractors": [
+          "Shallow",
+          "External",
+          "Brief"
+        ]
+      },
+      {
+        "id": "synonyms-4-6",
+        "word": "Petty",
+        "pos": "adj",
+        "bangla": "তুচ্ছ, সংকীর্ণমনা",
+        "examTags": [
+          "DU",
+          "Bank",
+          "GST"
+        ],
+        "primaryNote": "Trivial, Minor, Narrow-minded",
+        "secondaryNote": "Significant, Magnanimous",
+        "example": "They wasted valuable meeting time arguing over petty issues.",
+        "exampleBn": "তারা তুচ্ছ বিষয় নিয়ে তর্ক করে সভার মূল্যবান সময় নষ্ট করেছে।",
+        "mcqQuestion": "What is the synonym of 'Petty'?",
+        "mcqAnswer": "Trivial",
+        "mcqDistractors": [
+          "Vital",
+          "Grand",
+          "Urgent"
+        ]
+      },
+      {
+        "id": "synonyms-4-7",
+        "word": "Censure",
+        "pos": "verb",
+        "bangla": "তীব্র নিন্দা করা, তিরস্কার করা",
+        "examTags": [
+          "BCS",
+          "IBA",
+          "Bank"
+        ],
+        "primaryNote": "Criticize, Condemn, Reprimand",
+        "secondaryNote": "Praise, Commend",
+        "example": "The council voted to censure the officer for gross misconduct.",
+        "exampleBn": "গুরুতর অসদাচরণের জন্য পরিষদ কর্মকর্তাটিকে নিন্দা জানানোর ভোট দেয়।",
+        "mcqQuestion": "What is the antonym of 'Censure'?",
+        "mcqAnswer": "Commend",
+        "mcqDistractors": [
+          "Blame",
+          "Scold",
+          "Condemn"
+        ]
+      },
+      {
+        "id": "synonyms-4-8",
+        "word": "Disparage",
+        "pos": "verb",
+        "bangla": "হেয় করা, অবমূল্যায়ন করা",
+        "examTags": [
+          "IBA",
+          "Bank",
+          "BCS"
+        ],
+        "primaryNote": "Belittle, Denigrate, Underrate",
+        "secondaryNote": "Praise, Extol",
+        "example": "Good leaders never disparage the honest efforts of their teammates.",
+        "exampleBn": "ভালো নেতারা কখনোই সহকর্মীদের সৎ প্রচেষ্টাকে হেয় করেন না।",
+        "mcqQuestion": "What is the synonym of 'Disparage'?",
+        "mcqAnswer": "Belittle",
+        "mcqDistractors": [
+          "Applaud",
+          "Elevate",
+          "Support"
+        ]
+      },
+      {
+        "id": "synonyms-4-9",
+        "word": "Rebuke",
+        "pos": "verb",
+        "bangla": "ভর্ৎসনা করা, তিরস্কার করা",
+        "examTags": [
+          "BCS",
+          "DU",
+          "NTRCA"
+        ],
+        "primaryNote": "Scold, Reprimand, Admonish",
+        "secondaryNote": "Compliment, Praise",
+        "example": "The principal had to rebuke the students for breaking rules.",
+        "exampleBn": "নিয়ম ভাঙার জন্য অধ্যক্ষ শিক্ষার্থীদের ভর্ৎসনা করতে বাধ্য হন।",
+        "mcqQuestion": "What is the synonym of 'Rebuke'?",
+        "mcqAnswer": "Reprimand",
+        "mcqDistractors": [
+          "Reward",
+          "Forgive",
+          "Flatter"
+        ]
+      },
+      {
+        "id": "synonyms-4-10",
+        "word": "Flagrant",
+        "pos": "adj",
+        "bangla": "জঘন্য, প্রকাশ্য ও নির্লজ্জ",
+        "examTags": [
+          "IBA",
+          "Bank",
+          "RU"
+        ],
+        "primaryNote": "Blatant, Glaring, Outrageous",
+        "secondaryNote": "Subtle, Concealed",
+        "example": "The company was fined for a flagrant violation of safety laws.",
+        "exampleBn": "নিরাপত্তা আইনের প্রকাশ্য লঙ্ঘনের দায়ে কোম্পানিটিকে জরিমানা করা হয়।",
+        "mcqQuestion": "What is the synonym of 'Flagrant'?",
+        "mcqAnswer": "Blatant",
+        "mcqDistractors": [
+          "Hidden",
+          "Minor",
+          "Polite"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "synonyms",
+    "packNumber": 5,
+    "title": "Growth & Decline",
+    "banglaSubtitle": "বৃদ্ধি, উন্নতি ও পতন",
+    "words": [
+      {
+        "id": "synonyms-5-1",
+        "word": "Proliferate",
+        "pos": "verb",
+        "bangla": "দ্রুত সংখ্যায় বৃদ্ধি পাওয়া",
+        "examTags": [
+          "IBA",
+          "Bank",
+          "BCS"
+        ],
+        "primaryNote": "Multiply, Expand, Escalate",
+        "secondaryNote": "Dwindle, Decrease",
+        "example": "Online learning platforms began to proliferate across Bangladesh.",
+        "exampleBn": "বাংলাদেশ জুড়ে অনলাইন শিক্ষার প্ল্যাটফর্ম দ্রুত বৃদ্ধি পেতে শুরু করেছে।",
+        "mcqQuestion": "What is the synonym of 'Proliferate'?",
+        "mcqAnswer": "Multiply",
+        "mcqDistractors": [
+          "Shrink",
+          "Vanish",
+          "Halt"
+        ]
+      },
+      {
+        "id": "synonyms-5-2",
+        "word": "Augment",
+        "pos": "verb",
+        "bangla": "বৃদ্ধি করা, বাড়ানো",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Increase, Enhance, Enlarge",
+        "secondaryNote": "Diminish, Reduce",
+        "example": "He took freelance work to augment his monthly household income.",
+        "exampleBn": "মাসিক আয় বাড়ানোর জন্য তিনি ফ্রিল্যান্স কাজ শুরু করেছেন।",
+        "mcqQuestion": "Which word is the antonym of 'Augment'?",
+        "mcqAnswer": "Diminish",
+        "mcqDistractors": [
+          "Expand",
+          "Boost",
+          "Multiply"
+        ]
+      },
+      {
+        "id": "synonyms-5-3",
+        "word": "Flourish",
+        "pos": "verb",
+        "bangla": "সমৃদ্ধ হওয়া, বিকশিত হওয়া",
+        "examTags": [
+          "BCS",
+          "Primary",
+          "GST"
+        ],
+        "primaryNote": "Thrive, Prosper, Bloom",
+        "secondaryNote": "Wither, Decline",
+        "example": "Small handicraft businesses flourish during festive holiday seasons.",
+        "exampleBn": "উৎসবের মৌসুমে ক্ষুদ্র হস্তশিল্প ব্যবসাগুলো সমৃদ্ধ হয়ে ওঠে।",
+        "mcqQuestion": "What is the synonym of 'Flourish'?",
+        "mcqAnswer": "Thrive",
+        "mcqDistractors": [
+          "Decay",
+          "Falter",
+          "Collapse"
+        ]
+      },
+      {
+        "id": "synonyms-5-4",
+        "word": "Escalate",
+        "pos": "verb",
+        "bangla": "তীব্রতর হওয়া, দ্রুত বেড়ে যাওয়া",
+        "examTags": [
+          "DU",
+          "Bank",
+          "JU"
+        ],
+        "primaryNote": "Intensify, Surge, Heighten",
+        "secondaryNote": "De-escalate, Subside",
+        "example": "Minor border disputes can quickly escalate into serious diplomatic crises.",
+        "exampleBn": "ছোটখাটো সীমান্ত বিরোধ দ্রুত বড় কূটনৈতিক সংকটে রূপ নিতে পারে।",
+        "mcqQuestion": "Which word is the antonym of 'Escalate'?",
+        "mcqAnswer": "Subside",
+        "mcqDistractors": [
+          "Surge",
+          "Mount",
+          "Inflame"
+        ]
+      },
+      {
+        "id": "synonyms-5-5",
+        "word": "Dwindle",
+        "pos": "verb",
+        "bangla": "ক্রমে কমে যাওয়া, হ্রাস পাওয়া",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Shrink, Diminish, Decline",
+        "secondaryNote": "Grow, Increase",
+        "example": "Our emergency water supply began to dwindle after three days.",
+        "exampleBn": "তিন দিন পর আমাদের জরুরি পানির মজুত ক্রমে কমে আসতে শুরু করল।",
+        "mcqQuestion": "What is the synonym of 'Dwindle'?",
+        "mcqAnswer": "Diminish",
+        "mcqDistractors": [
+          "Swell",
+          "Prosper",
+          "Accumulate"
+        ]
+      },
+      {
+        "id": "synonyms-5-6",
+        "word": "Deteriorate",
+        "pos": "verb",
+        "bangla": "অবনতি ঘটা, খারাপ হয়ে যাওয়া",
+        "examTags": [
+          "BCS",
+          "Medical",
+          "DU"
+        ],
+        "primaryNote": "Worsen, Decline, Degrade",
+        "secondaryNote": "Improve, Recover",
+        "example": "Air quality tends to deteriorate sharply during dry winter months.",
+        "exampleBn": "শুষ্ক শীতকালে বাতাসের মান দ্রুত অবনতি ঘটে।",
+        "mcqQuestion": "Which word is the antonym of 'Deteriorate'?",
+        "mcqAnswer": "Improve",
+        "mcqDistractors": [
+          "Degrade",
+          "Weaken",
+          "Spoil"
+        ]
+      },
+      {
+        "id": "synonyms-5-7",
+        "word": "Subside",
+        "pos": "verb",
+        "bangla": "কমে যাওয়া, প্রশমিত হওয়া",
+        "examTags": [
+          "BCS",
+          "RU",
+          "Bank"
+        ],
+        "primaryNote": "Abate, Recede, Diminish",
+        "secondaryNote": "Rise, Intensify",
+        "example": "Villagers returned home once the floodwaters started to subside.",
+        "exampleBn": "বন্যার পানি কমতে শুরু করলে গ্রামবাসীরা বাড়ি ফিরে আসে।",
+        "mcqQuestion": "What is the synonym of 'Subside'?",
+        "mcqAnswer": "Abate",
+        "mcqDistractors": [
+          "Escalate",
+          "Overflow",
+          "Erupt"
+        ]
+      },
+      {
+        "id": "synonyms-5-8",
+        "word": "Wane",
+        "pos": "verb",
+        "bangla": "ক্ষীণ হওয়া, হ্রাস পাওয়া",
+        "examTags": [
+          "IBA",
+          "BCS",
+          "DU"
+        ],
+        "primaryNote": "Decline, Fade, Decrease",
+        "secondaryNote": "Wax, Grow",
+        "example": "Public interest in the controversy began to wane after a week.",
+        "exampleBn": "এক সপ্তাহ পর বিতর্কটির প্রতি জনগণের আগ্রহ কমতে শুরু করল।",
+        "mcqQuestion": "Which word is the antonym of 'Wane'?",
+        "mcqAnswer": "Wax",
+        "mcqDistractors": [
+          "Fade",
+          "Shrink",
+          "Weaken"
+        ]
+      },
+      {
+        "id": "synonyms-5-9",
+        "word": "Curtail",
+        "pos": "verb",
+        "bangla": "সংক্ষিপ্ত করা, কমিয়ে আনা",
+        "examTags": [
+          "BCS",
+          "Bank",
+          "IBA"
+        ],
+        "primaryNote": "Reduce, Cut short, Restrict",
+        "secondaryNote": "Extend, Prolong",
+        "example": "The company had to curtail unnecessary travel expenses this quarter.",
+        "exampleBn": "এই ত্রৈমাসিকে কোম্পানিকে অপ্রয়োজনীয় ভ্রমণ ব্যয় কমাতে হয়েছে।",
+        "mcqQuestion": "What is the synonym of 'Curtail'?",
+        "mcqAnswer": "Restrict",
+        "mcqDistractors": [
+          "Extend",
+          "Expand",
+          "Lengthen"
+        ]
+      },
+      {
+        "id": "synonyms-5-10",
+        "word": "Stagnate",
+        "pos": "verb",
+        "bangla": "স্থবির হয়ে পড়া",
+        "examTags": [
+          "Bank",
+          "DU",
+          "CU"
+        ],
+        "primaryNote": "Stall, Stand still, Languish",
+        "secondaryNote": "Progress, Advance",
+        "example": "Without continuous innovation, any competitive business will soon stagnate.",
+        "exampleBn": "ধারাবাহিক উদ্ভাবন ছাড়া যেকোনো প্রতিযোগিতামূলক ব্যবসা শীঘ্রই স্থবির হয়ে পড়বে।",
+        "mcqQuestion": "Which word is the antonym of 'Stagnate'?",
+        "mcqAnswer": "Progress",
+        "mcqDistractors": [
+          "Halt",
+          "Linger",
+          "Decay"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "synonyms",
+    "packNumber": 6,
+    "title": "Clarity & Confusion",
+    "banglaSubtitle": "স্পষ্টতা ও অস্পষ্টতা",
+    "words": [
+      {
+        "id": "synonyms-6-1",
+        "word": "Lucid",
+        "pos": "adj",
+        "bangla": "প্রাঞ্জল, সুস্পষ্ট",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Medical"
+        ],
+        "primaryNote": "Clear, Intelligible, Transparent",
+        "secondaryNote": "Obscure, Confusing",
+        "example": "The professor gave a lucid explanation of quantum mechanics.",
+        "exampleBn": "অধ্যাপক কোয়ান্টাম বলবিদ্যার একটি সুস্পষ্ট ব্যাখ্যা দিয়েছিলেন।",
+        "mcqQuestion": "What is the synonym of 'Lucid'?",
+        "mcqAnswer": "Clear",
+        "mcqDistractors": [
+          "Muddled",
+          "Vague",
+          "Dark"
+        ]
+      },
+      {
+        "id": "synonyms-6-2",
+        "word": "Explicit",
+        "pos": "adj",
+        "bangla": "সুস্পষ্ট, খোলাখুলি",
+        "examTags": [
+          "BCS",
+          "IBA",
+          "Bank"
+        ],
+        "primaryNote": "Clear, Direct, Unambiguous",
+        "secondaryNote": "Implicit, Vague",
+        "example": "The contract contains explicit instructions regarding overtime payment.",
+        "exampleBn": "চুক্তিপত্রে ওভারটাইম ভাতা সম্পর্কে সুস্পষ্ট নির্দেশনা রয়েছে।",
+        "mcqQuestion": "Which word is the antonym of 'Explicit'?",
+        "mcqAnswer": "Implicit",
+        "mcqDistractors": [
+          "Direct",
+          "Plain",
+          "Exact"
+        ]
+      },
+      {
+        "id": "synonyms-6-3",
+        "word": "Transparent",
+        "pos": "adj",
+        "bangla": "স্বচ্ছ, স্পষ্ট",
+        "examTags": [
+          "DU",
+          "Primary",
+          "Bank"
+        ],
+        "primaryNote": "Clear, Open, Translucent",
+        "secondaryNote": "Opaque, Secretive",
+        "example": "A transparent recruitment process builds strong public trust.",
+        "exampleBn": "স্বচ্ছ নিয়োগ প্রক্রিয়া জনগণের দৃঢ় আস্থা তৈরি করে।",
+        "mcqQuestion": "What is the antonym of 'Transparent'?",
+        "mcqAnswer": "Opaque",
+        "mcqDistractors": [
+          "Clear",
+          "Visible",
+          "Bright"
+        ]
+      },
+      {
+        "id": "synonyms-6-4",
+        "word": "Pellucid",
+        "pos": "adj",
+        "bangla": "অতি স্বচ্ছ, নির্মল ও স্পষ্ট",
+        "examTags": [
+          "IBA",
+          "Bank",
+          "BCS"
+        ],
+        "primaryNote": "Crystal-clear, Limpid, Lucid",
+        "secondaryNote": "Murky, Turbid",
+        "example": "Her pellucid prose made the complex legal theory easy to grasp.",
+        "exampleBn": "তার অতি স্বচ্ছ গদ্য জটিল আইনি তত্ত্বটিকে সহজেই বোধগম্য করেছিল।",
+        "mcqQuestion": "What is the synonym of 'Pellucid'?",
+        "mcqAnswer": "Limpid",
+        "mcqDistractors": [
+          "Murky",
+          "Cloudy",
+          "Dense"
+        ]
+      },
+      {
+        "id": "synonyms-6-5",
+        "word": "Obscure",
+        "pos": "adj",
+        "bangla": "অস্পষ্ট, অখ্যাত",
+        "examTags": [
+          "BCS",
+          "DU",
+          "JU"
+        ],
+        "primaryNote": "Unclear, Vague, Unknown",
+        "secondaryNote": "Clear, Prominent",
+        "example": "The ancient inscription contained several obscure historical references.",
+        "exampleBn": "প্রাচীন শিলালিপিতে বেশ কয়েকটি অস্পষ্ট ঐতিহাসিক ইঙ্গিত ছিল।",
+        "mcqQuestion": "What is the synonym of 'Obscure'?",
+        "mcqAnswer": "Vague",
+        "mcqDistractors": [
+          "Obvious",
+          "Renowned",
+          "Bright"
+        ]
+      },
+      {
+        "id": "synonyms-6-6",
+        "word": "Cryptic",
+        "pos": "adj",
+        "bangla": "রহস্যময়, দুর্বোধ্য",
+        "examTags": [
+          "IBA",
+          "Bank",
+          "DU"
+        ],
+        "primaryNote": "Mysterious, Enigmatic, Puzzling",
+        "secondaryNote": "Clear, Straightforward",
+        "example": "He left a cryptic note on the desk before disappearing.",
+        "exampleBn": "অদৃশ্য হওয়ার আগে তিনি ডেস্কে একটি রহস্যময় চিরকুট রেখে গেছেন।",
+        "mcqQuestion": "Which word is the antonym of 'Cryptic'?",
+        "mcqAnswer": "Straightforward",
+        "mcqDistractors": [
+          "Enigmatic",
+          "Secret",
+          "Coded"
+        ]
+      },
+      {
+        "id": "synonyms-6-7",
+        "word": "Equivocal",
+        "pos": "adj",
+        "bangla": "সন্দেহজনক, দ্ব্যর্থক",
+        "examTags": [
+          "BCS",
+          "IBA",
+          "Bank"
+        ],
+        "primaryNote": "Ambiguous, Uncertain, Evasive",
+        "secondaryNote": "Unequivocal, Definite",
+        "example": "The spokesperson gave an equivocal answer to avoid media controversy.",
+        "exampleBn": "গণমাধ্যমের বিতর্ক এড়াতে মুখপাত্র একটি দ্ব্যর্থক উত্তর দিয়েছিলেন।",
+        "mcqQuestion": "What is the synonym of 'Equivocal'?",
+        "mcqAnswer": "Ambiguous",
+        "mcqDistractors": [
+          "Definite",
+          "Certain",
+          "Plain"
+        ]
+      },
+      {
+        "id": "synonyms-6-8",
+        "word": "Bewilder",
+        "pos": "verb",
+        "bangla": "হতবুদ্ধি করা, বিভ্রান্ত করা",
+        "examTags": [
+          "BCS",
+          "Medical",
+          "GST"
+        ],
+        "primaryNote": "Confuse, Perplex, Baffle",
+        "secondaryNote": "Clarify, Enlighten",
+        "example": "The sudden rule changes seemed to bewilder all the candidates.",
+        "exampleBn": "হঠাৎ নিয়ম পরিবর্তন সব পরীক্ষার্থীকে বিভ্রান্ত করে দিয়েছিল।",
+        "mcqQuestion": "What is the synonym of 'Bewilder'?",
+        "mcqAnswer": "Perplex",
+        "mcqDistractors": [
+          "Explain",
+          "Guide",
+          "Assure"
+        ]
+      },
+      {
+        "id": "synonyms-6-9",
+        "word": "Muddle",
+        "pos": "verb",
+        "bangla": "গুলিয়ে ফেলা, বিশৃঙ্খল করা",
+        "examTags": [
+          "DU",
+          "RU",
+          "Bank"
+        ],
+        "primaryNote": "Confuse, Jumble, Mix up",
+        "secondaryNote": "Organize, Clarify",
+        "example": "Do not muddle the official files with your personal notes.",
+        "exampleBn": "অফিশিয়াল ফাইলগুলোর সাথে তোমার ব্যক্তিগত নোট গুলিয়ে ফেলো না।",
+        "mcqQuestion": "Which word is the antonym of 'Muddle'?",
+        "mcqAnswer": "Organize",
+        "mcqDistractors": [
+          "Jumble",
+          "Tangle",
+          "Confuse"
+        ]
+      },
+      {
+        "id": "synonyms-6-10",
+        "word": "Elucidate",
+        "pos": "verb",
+        "bangla": "ব্যাখ্যা করে স্পষ্ট করা",
+        "examTags": [
+          "BCS",
+          "IBA",
+          "DU"
+        ],
+        "primaryNote": "Explain, Clarify, Illuminate",
+        "secondaryNote": "Confuse, Obscure",
+        "example": "The diagram helps elucidate how the solar battery system operates.",
+        "exampleBn": "সৌর ব্যাটারি কীভাবে কাজ করে তা স্পষ্ট করতে চিত্রটি সাহায্য করে।",
+        "mcqQuestion": "What is the synonym of 'Elucidate'?",
+        "mcqAnswer": "Clarify",
+        "mcqDistractors": [
+          "Complicate",
+          "Hide",
+          "Distort"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "synonyms",
+    "packNumber": 7,
+    "title": "Power & Authority",
+    "banglaSubtitle": "ক্ষমতা, শাসন ও নেতৃত্ব",
+    "words": [
+      {
+        "id": "synonyms-7-1",
+        "word": "Sovereign",
+        "pos": "adj",
+        "bangla": "সার্বভৌম, স্বাধীন",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Primary"
+        ],
+        "primaryNote": "Independent, Autonomous, Supreme",
+        "secondaryNote": "Dependent, Subordinate",
+        "example": "Bangladesh emerged as a sovereign nation in December 1971.",
+        "exampleBn": "১৯৭১ সালের ডিসেম্বরে বাংলাদেশ একটি সার্বভৌম রাষ্ট্র হিসেবে আত্মপ্রকাশ করে।",
+        "mcqQuestion": "What is the synonym of 'Sovereign'?",
+        "mcqAnswer": "Autonomous",
+        "mcqDistractors": [
+          "Subordinate",
+          "Inferior",
+          "Captive"
+        ]
+      },
+      {
+        "id": "synonyms-7-2",
+        "word": "Autocratic",
+        "pos": "adj",
+        "bangla": "স্বৈরাচারী, একনায়কতান্ত্রিক",
+        "examTags": [
+          "BCS",
+          "DU",
+          "CU"
+        ],
+        "primaryNote": "Dictatorial, Despotic, Tyrannical",
+        "secondaryNote": "Democratic, Participatory",
+        "example": "Citizens eventually overthrew the autocratic ruler after years of oppression.",
+        "exampleBn": "বছরের পর বছর নিপীড়নের পর নাগরিকেরা স্বৈরাচারী শাসককে উৎখাত করে।",
+        "mcqQuestion": "Which word is the antonym of 'Autocratic'?",
+        "mcqAnswer": "Democratic",
+        "mcqDistractors": [
+          "Dictatorial",
+          "Absolute",
+          "Strict"
+        ]
+      },
+      {
+        "id": "synonyms-7-3",
+        "word": "Hegemony",
+        "pos": "noun",
+        "bangla": "আধিপত্য, প্রভুত্ব",
+        "examTags": [
+          "IBA",
+          "BCS",
+          "Bank"
+        ],
+        "primaryNote": "Dominance, Supremacy, Leadership",
+        "secondaryNote": "Subordination, Weakness",
+        "example": "Regional powers often compete for economic hegemony over trade routes.",
+        "exampleBn": "বাণিজ্য পথের ওপর অর্থনৈতিক আধিপত্যের জন্য আঞ্চলিক শক্তিগুলো প্রতিযোগিতা করে।",
+        "mcqQuestion": "What is the synonym of 'Hegemony'?",
+        "mcqAnswer": "Dominance",
+        "mcqDistractors": [
+          "Equality",
+          "Submission",
+          "Harmony"
+        ]
+      },
+      {
+        "id": "synonyms-7-4",
+        "word": "Mandate",
+        "pos": "noun",
+        "bangla": "আনুষ্ঠানিক আদেশ, জনগণের রায়",
+        "examTags": [
+          "BCS",
+          "Bank",
+          "DU"
+        ],
+        "primaryNote": "Authority, Command, Directive",
+        "secondaryNote": "Prohibition, Denial",
+        "example": "The newly elected government received a clear mandate for reform.",
+        "exampleBn": "নবনির্বাচিত সরকার সংস্কারের জন্য স্পষ্ট জনরায় লাভ করেছে।",
+        "mcqQuestion": "What is the synonym of 'Mandate'?",
+        "mcqAnswer": "Directive",
+        "mcqDistractors": [
+          "Request",
+          "Refusal",
+          "Doubt"
+        ]
+      },
+      {
+        "id": "synonyms-7-5",
+        "word": "Subjugate",
+        "pos": "verb",
+        "bangla": "বশীভূত করা, পরাধীন করা",
+        "examTags": [
+          "BCS",
+          "IBA",
+          "JU"
+        ],
+        "primaryNote": "Conquer, Dominate, Enslave",
+        "secondaryNote": "Liberate, Free",
+        "example": "Colonial armies tried to subjugate the local population by force.",
+        "exampleBn": "ঔপনিবেশিক বাহিনী জোর করে স্থানীয় জনগণকে বশীভূত করতে চেয়েছিল।",
+        "mcqQuestion": "Which word is the antonym of 'Subjugate'?",
+        "mcqAnswer": "Liberate",
+        "mcqDistractors": [
+          "Conquer",
+          "Suppress",
+          "Control"
+        ]
+      },
+      {
+        "id": "synonyms-7-6",
+        "word": "Usurp",
+        "pos": "verb",
+        "bangla": "জোরপূর্বক ক্ষমতা দখল করা",
+        "examTags": [
+          "BCS",
+          "IBA",
+          "Bank"
+        ],
+        "primaryNote": "Seize, Take over, Appropriate",
+        "secondaryNote": "Relinquish, Surrender",
+        "example": "The rebellious general plotted to usurp the constitutional throne.",
+        "exampleBn": "বিদ্রোহী জেনারেল সাংবিধানিক ক্ষমতা জোরপূর্বক দখলের ষড়যন্ত্র করেছিল।",
+        "mcqQuestion": "What is the synonym of 'Usurp'?",
+        "mcqAnswer": "Seize",
+        "mcqDistractors": [
+          "Surrender",
+          "Inherit",
+          "Bestow"
+        ]
+      },
+      {
+        "id": "synonyms-7-7",
+        "word": "Despotic",
+        "pos": "adj",
+        "bangla": "স্বেচ্ছাচারী, অত্যাচারী",
+        "examTags": [
+          "DU",
+          "BCS",
+          "NTRCA"
+        ],
+        "primaryNote": "Tyrannical, Oppressive, Autocratic",
+        "secondaryNote": "Benevolent, Democratic",
+        "example": "Despotic regimes systematically silence independent newspapers and critics.",
+        "exampleBn": "অত্যাচারী শাসনব্যবস্থা পরিকল্পিতভাবে স্বাধীন সংবাদপত্র ও সমালোচকদের স্তব্ধ করে।",
+        "mcqQuestion": "What is the synonym of 'Despotic'?",
+        "mcqAnswer": "Tyrannical",
+        "mcqDistractors": [
+          "Fair",
+          "Liberal",
+          "Mild"
+        ]
+      },
+      {
+        "id": "synonyms-7-8",
+        "word": "Imperious",
+        "pos": "adj",
+        "bangla": "কর্তৃত্বপরায়ণ, দাম্ভিক",
+        "examTags": [
+          "IBA",
+          "Bank",
+          "BCS"
+        ],
+        "primaryNote": "Domineering, Bossy, Overbearing",
+        "secondaryNote": "Humble, Submissive",
+        "example": "His imperious tone made junior staff afraid to ask questions.",
+        "exampleBn": "তার কর্তৃত্বপরায়ণ সুরে জুনিয়র কর্মীরা প্রশ্ন করতে ভয় পেত।",
+        "mcqQuestion": "Which word is the antonym of 'Imperious'?",
+        "mcqAnswer": "Submissive",
+        "mcqDistractors": [
+          "Commanding",
+          "Arrogant",
+          "Forceful"
+        ]
+      },
+      {
+        "id": "synonyms-7-9",
+        "word": "Subservient",
+        "pos": "adj",
+        "bangla": "অধীনস্থ, তোষামোদকারী",
+        "examTags": [
+          "BCS",
+          "Bank",
+          "DU"
+        ],
+        "primaryNote": "Submissive, Obedient, Servile",
+        "secondaryNote": "Independent, Dominant",
+        "example": "An independent judiciary must never become subservient to political pressure.",
+        "exampleBn": "স্বাধীন বিচার বিভাগ কখনোই রাজনৈতিক চাপের অধীনস্থ হতে পারে না।",
+        "mcqQuestion": "What is the synonym of 'Subservient'?",
+        "mcqAnswer": "Submissive",
+        "mcqDistractors": [
+          "Defiant",
+          "Sovereign",
+          "Bold"
+        ]
+      },
+      {
+        "id": "synonyms-7-10",
+        "word": "Eminent",
+        "pos": "adj",
+        "bangla": "প্রখ্যাত, স্বনামধন্য",
+        "examTags": [
+          "BCS",
+          "Medical",
+          "DU"
+        ],
+        "primaryNote": "Distinguished, Renowned, Celebrated",
+        "secondaryNote": "Obscure, Ordinary",
+        "example": "An eminent cardiologist delivered the keynote lecture at the conference.",
+        "exampleBn": "সম্মেলনে একজন প্রখ্যাত হৃদরোগ বিশেষজ্ঞ মূল প্রবন্ধ উপস্থাপন করেন।",
+        "mcqQuestion": "What is the synonym of 'Eminent'?",
+        "mcqAnswer": "Distinguished",
+        "mcqDistractors": [
+          "Unknown",
+          "Inferior",
+          "Trivial"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "synonyms",
+    "packNumber": 8,
+    "title": "Calm & Anger",
+    "banglaSubtitle": "শান্ত ভাব ও ক্রোধ",
+    "words": [
+      {
+        "id": "synonyms-8-1",
+        "word": "Serene",
+        "pos": "adj",
+        "bangla": "শান্ত, নির্মল, স্থির",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Medical"
+        ],
+        "primaryNote": "Calm, Peaceful, Tranquil",
+        "secondaryNote": "Agitated, Turbulent",
+        "example": "The morning lake looked remarkably serene under the golden sunlight.",
+        "exampleBn": "সোনালি রোদে সকালের হ্রদটি অসাধারণ শান্ত দেখাচ্ছিল।",
+        "mcqQuestion": "What is the antonym of 'Serene'?",
+        "mcqAnswer": "Turbulent",
+        "mcqDistractors": [
+          "Peaceful",
+          "Quiet",
+          "Gentle"
+        ]
+      },
+      {
+        "id": "synonyms-8-2",
+        "word": "Placid",
+        "pos": "adj",
+        "bangla": "শান্তশিষ্ট, ধীরস্থির",
+        "examTags": [
+          "BCS",
+          "IBA",
+          "Bank"
+        ],
+        "primaryNote": "Calm, Quiet, Unruffled",
+        "secondaryNote": "Stormy, Excitable",
+        "example": "She maintained a placid expression even during the heated argument.",
+        "exampleBn": "উত্তপ্ত তর্কের মাঝেও তিনি শান্ত অভিব্যক্তি বজায় রেখেছিলেন।",
+        "mcqQuestion": "What is the synonym of 'Placid'?",
+        "mcqAnswer": "Unruffled",
+        "mcqDistractors": [
+          "Furious",
+          "Anxious",
+          "Noisy"
+        ]
+      },
+      {
+        "id": "synonyms-8-3",
+        "word": "Tranquil",
+        "pos": "adj",
+        "bangla": "প্রশান্ত, নিস্তরঙ্গ",
+        "examTags": [
+          "DU",
+          "GST",
+          "Primary"
+        ],
+        "primaryNote": "Peaceful, Serene, Quiet",
+        "secondaryNote": "Chaotic, Noisy",
+        "example": "Tourists visit the hills seeking a tranquil escape from city noise.",
+        "exampleBn": "শহরের কোলাহল থেকে প্রশান্তি খুঁজতে পর্যটকেরা পাহাড়ে যান।",
+        "mcqQuestion": "Which word is the antonym of 'Tranquil'?",
+        "mcqAnswer": "Chaotic",
+        "mcqDistractors": [
+          "Calm",
+          "Still",
+          "Silent"
+        ]
+      },
+      {
+        "id": "synonyms-8-4",
+        "word": "Composure",
+        "pos": "noun",
+        "bangla": "মানসিক স্থিরতা, ধৈর্য",
+        "examTags": [
+          "BCS",
+          "Bank",
+          "DU"
+        ],
+        "primaryNote": "Calmness, Poise, Self-control",
+        "secondaryNote": "Agitation, Panic",
+        "example": "The pilot kept his composure and landed the plane safely.",
+        "exampleBn": "পাইলট মানসিক স্থিরতা বজায় রেখে নিরাপদে বিমানটি অবতরণ করান।",
+        "mcqQuestion": "What is the synonym of 'Composure'?",
+        "mcqAnswer": "Poise",
+        "mcqDistractors": [
+          "Panic",
+          "Fury",
+          "Haste"
+        ]
+      },
+      {
+        "id": "synonyms-8-5",
+        "word": "Placate",
+        "pos": "verb",
+        "bangla": "শান্ত করা, তুষ্ট করা",
+        "examTags": [
+          "IBA",
+          "BCS",
+          "Bank"
+        ],
+        "primaryNote": "Pacify, Appease, Soothe",
+        "secondaryNote": "Provoke, Enrage",
+        "example": "Management offered a bonus to placate the angry factory workers.",
+        "exampleBn": "ক্ষুব্ধ কারখানা শ্রমিকদের শান্ত করতে কর্তৃপক্ষ বোনাস ঘোষণা করে।",
+        "mcqQuestion": "What is the synonym of 'Placate'?",
+        "mcqAnswer": "Appease",
+        "mcqDistractors": [
+          "Irritate",
+          "Provoke",
+          "Offend"
+        ]
+      },
+      {
+        "id": "synonyms-8-6",
+        "word": "Appease",
+        "pos": "verb",
+        "bangla": "প্রশমিত করা, সন্তুষ্ট করা",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Pacify, Calm, Conciliate",
+        "secondaryNote": "Aggravate, Incite",
+        "example": "The apology failed to appease the dissatisfied customers.",
+        "exampleBn": "ক্ষমা প্রার্থনা অসন্তুষ্ট গ্রাহকদের সন্তুষ্ট করতে ব্যর্থ হয়েছিল।",
+        "mcqQuestion": "Which word is the antonym of 'Appease'?",
+        "mcqAnswer": "Incite",
+        "mcqDistractors": [
+          "Soothe",
+          "Calm",
+          "Satisfy"
+        ]
+      },
+      {
+        "id": "synonyms-8-7",
+        "word": "Irate",
+        "pos": "adj",
+        "bangla": "অত্যন্ত ক্রুদ্ধ, রাগান্বিত",
+        "examTags": [
+          "BCS",
+          "DU",
+          "RU"
+        ],
+        "primaryNote": "Furious, Angry, Enraged",
+        "secondaryNote": "Calm, Pleased",
+        "example": "An irate passenger demanded an immediate refund for the cancelled flight.",
+        "exampleBn": "একজন ক্রুদ্ধ যাত্রী বাতিল হওয়া ফ্লাইটের টাকা তাৎক্ষণিক ফেরত চাইলেন।",
+        "mcqQuestion": "What is the synonym of 'Irate'?",
+        "mcqAnswer": "Furious",
+        "mcqDistractors": [
+          "Content",
+          "Calm",
+          "Cheerful"
+        ]
+      },
+      {
+        "id": "synonyms-8-8",
+        "word": "Wrath",
+        "pos": "noun",
+        "bangla": "প্রচণ্ড ক্রোধ, রোষ",
+        "examTags": [
+          "BCS",
+          "Primary",
+          "NTRCA"
+        ],
+        "primaryNote": "Fury, Rage, Anger",
+        "secondaryNote": "Delight, Calmness",
+        "example": "Corrupt officials eventually face the wrath of the general public.",
+        "exampleBn": "দুর্নীতিগ্রস্ত কর্মকর্তারা অবশেষে সাধারণ মানুষের রোষের মুখে পড়েন।",
+        "mcqQuestion": "What is the synonym of 'Wrath'?",
+        "mcqAnswer": "Rage",
+        "mcqDistractors": [
+          "Mercy",
+          "Joy",
+          "Patience"
+        ]
+      },
+      {
+        "id": "synonyms-8-9",
+        "word": "Indignant",
+        "pos": "adj",
+        "bangla": "অবিচারের কারণে ক্ষুব্ধ",
+        "examTags": [
+          "IBA",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Resentful, Outraged, Offended",
+        "secondaryNote": "Pleased, Content",
+        "example": "She felt indignant when someone else claimed credit for her work.",
+        "exampleBn": "তার কাজের কৃতিত্ব অন্য কেউ দাবি করায় তিনি ক্ষুব্ধ হয়েছিলেন।",
+        "mcqQuestion": "Which word is the antonym of 'Indignant'?",
+        "mcqAnswer": "Content",
+        "mcqDistractors": [
+          "Outraged",
+          "Bitter",
+          "Offended"
+        ]
+      },
+      {
+        "id": "synonyms-8-10",
+        "word": "Vehement",
+        "pos": "adj",
+        "bangla": "প্রবল, তীব্র আবেগপূর্ণ",
+        "examTags": [
+          "BCS",
+          "IBA",
+          "Bank"
+        ],
+        "primaryNote": "Passionate, Forceful, Intense",
+        "secondaryNote": "Mild, Apathetic",
+        "example": "The proposal faced vehement opposition from environmental activists.",
+        "exampleBn": "প্রস্তাবটি পরিবেশকর্মীদের কাছ থেকে প্রবল বিরোধিতার মুখে পড়েছিল।",
+        "mcqQuestion": "What is the synonym of 'Vehement'?",
+        "mcqAnswer": "Forceful",
+        "mcqDistractors": [
+          "Gentle",
+          "Weak",
+          "Indifferent"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "synonyms",
+    "packNumber": 9,
+    "title": "Truth & Deception",
+    "banglaSubtitle": "সত্যতা ও প্রতারণা",
+    "words": [
+      {
+        "id": "synonyms-9-1",
+        "word": "Veracity",
+        "pos": "noun",
+        "bangla": "সত্যবাদিতা, সত্যতা",
+        "examTags": [
+          "BCS",
+          "IBA",
+          "Bank"
+        ],
+        "primaryNote": "Truthfulness, Accuracy, Honesty",
+        "secondaryNote": "Falsehood, Deceit",
+        "example": "Journalists must verify the veracity of every viral news report.",
+        "exampleBn": "সাংবাদিকদের প্রতিটি ভাইরাল সংবাদের সত্যতা যাচাই করতে হবে।",
+        "mcqQuestion": "What is the synonym of 'Veracity'?",
+        "mcqAnswer": "Truthfulness",
+        "mcqDistractors": [
+          "Deception",
+          "Fiction",
+          "Doubt"
+        ]
+      },
+      {
+        "id": "synonyms-9-2",
+        "word": "Authentic",
+        "pos": "adj",
+        "bangla": "খাঁটি, প্রামাণিক",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Primary"
+        ],
+        "primaryNote": "Genuine, Real, Bona fide",
+        "secondaryNote": "Fake, Spurious",
+        "example": "Experts confirmed that the ancient manuscript is completely authentic.",
+        "exampleBn": "বিশেষজ্ঞরা নিশ্চিত করেছেন যে প্রাচীন পাণ্ডুলিপিটি সম্পূর্ণ খাঁটি।",
+        "mcqQuestion": "Which word is the antonym of 'Authentic'?",
+        "mcqAnswer": "Spurious",
+        "mcqDistractors": [
+          "Genuine",
+          "Original",
+          "Valid"
+        ]
+      },
+      {
+        "id": "synonyms-9-3",
+        "word": "Genuine",
+        "pos": "adj",
+        "bangla": "আসল, অকৃত্রিম",
+        "examTags": [
+          "Primary",
+          "Medical",
+          "GST"
+        ],
+        "primaryNote": "Real, Authentic, Sincere",
+        "secondaryNote": "Counterfeit, Artificial",
+        "example": "She expressed genuine concern for the flood-affected villagers.",
+        "exampleBn": "তিনি বন্যাদুর্গত গ্রামবাসীদের জন্য অকৃত্রিম উদ্বেগ প্রকাশ করেছেন।",
+        "mcqQuestion": "What is the antonym of 'Genuine'?",
+        "mcqAnswer": "Counterfeit",
+        "mcqDistractors": [
+          "Sincere",
+          "True",
+          "Pure"
+        ]
+      },
+      {
+        "id": "synonyms-9-4",
+        "word": "Candor",
+        "pos": "noun",
+        "bangla": "অকপটতা, সরলতা",
+        "examTags": [
+          "IBA",
+          "Bank",
+          "BCS"
+        ],
+        "primaryNote": "Frankness, Honesty, Openness",
+        "secondaryNote": "Deceit, Evasiveness",
+        "example": "His refreshing candor won the respect of the entire audience.",
+        "exampleBn": "তার অকপটতা পুরো দর্শকদের শ্রদ্ধা অর্জন করেছিল।",
+        "mcqQuestion": "What is the synonym of 'Candor'?",
+        "mcqAnswer": "Frankness",
+        "mcqDistractors": [
+          "Hypocrisy",
+          "Secrecy",
+          "Flattery"
+        ]
+      },
+      {
+        "id": "synonyms-9-5",
+        "word": "Fallacy",
+        "pos": "noun",
+        "bangla": "ভ্রান্ত ধারণা, যুক্তিদোষ",
+        "examTags": [
+          "BCS",
+          "DU",
+          "IBA"
+        ],
+        "primaryNote": "Misconception, Delusion, Error",
+        "secondaryNote": "Truth, Fact",
+        "example": "It is a common fallacy that wealth always guarantees happiness.",
+        "exampleBn": "সম্পদ সব সময় সুখ নিশ্চিত করে—এটি একটি প্রচলিত ভ্রান্ত ধারণা।",
+        "mcqQuestion": "What is the synonym of 'Fallacy'?",
+        "mcqAnswer": "Misconception",
+        "mcqDistractors": [
+          "Reality",
+          "Proof",
+          "Evidence"
+        ]
+      },
+      {
+        "id": "synonyms-9-6",
+        "word": "Spurious",
+        "pos": "adj",
+        "bangla": "ভেজাল, জাল, কৃত্রিম",
+        "examTags": [
+          "BCS",
+          "IBA",
+          "Bank"
+        ],
+        "primaryNote": "Fake, Counterfeit, Bogus",
+        "secondaryNote": "Genuine, Authentic",
+        "example": "Police seized a large shipment of spurious medicines from the warehouse.",
+        "exampleBn": "পুলিশ গুদাম থেকে বিপুল পরিমাণ নকল ওষুধ জব্দ করেছে।",
+        "mcqQuestion": "What is the synonym of 'Spurious'?",
+        "mcqAnswer": "Bogus",
+        "mcqDistractors": [
+          "Valid",
+          "Authentic",
+          "Pure"
+        ]
+      },
+      {
+        "id": "synonyms-9-7",
+        "word": "Duplicity",
+        "pos": "noun",
+        "bangla": "কপটতা, দ্বিমুখী আচরণ",
+        "examTags": [
+          "IBA",
+          "Bank",
+          "BCS"
+        ],
+        "primaryNote": "Deceitfulness, Double-dealing, Hypocrisy",
+        "secondaryNote": "Honesty, Sincerity",
+        "example": "His duplicity was exposed when both sides compared his emails.",
+        "exampleBn": "উভয় পক্ষ তার ইমেইল মিলিয়ে দেখলে তার কপটতা ধরা পড়ে।",
+        "mcqQuestion": "Which word is the antonym of 'Duplicity'?",
+        "mcqAnswer": "Sincerity",
+        "mcqDistractors": [
+          "Fraud",
+          "Trickery",
+          "Deceit"
+        ]
+      },
+      {
+        "id": "synonyms-9-8",
+        "word": "Deceitful",
+        "pos": "adj",
+        "bangla": "প্রতারণাপূর্ণ, ধোঁকাবাজ",
+        "examTags": [
+          "DU",
+          "NTRCA",
+          "Primary"
+        ],
+        "primaryNote": "Dishonest, Fraudulent, Misleading",
+        "secondaryNote": "Honest, Trustworthy",
+        "example": "Consumers should stay alert against deceitful online advertisements.",
+        "exampleBn": "প্রতারণাপূর্ণ অনলাইন বিজ্ঞাপন থেকে ক্রেতাদের সতর্ক থাকতে হবে।",
+        "mcqQuestion": "What is the synonym of 'Deceitful'?",
+        "mcqAnswer": "Fraudulent",
+        "mcqDistractors": [
+          "Loyal",
+          "Candid",
+          "Fair"
+        ]
+      },
+      {
+        "id": "synonyms-9-9",
+        "word": "Fabricate",
+        "pos": "verb",
+        "bangla": "বানিয়ে বলা, জাল করা",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Invent, Forge, Concoct",
+        "secondaryNote": "Verify, Tell the truth",
+        "example": "The accused tried to fabricate an alibi with forged receipts.",
+        "exampleBn": "অভিযুক্ত ব্যক্তি জাল রসিদ দিয়ে একটি মিথ্যা অজুহাত বানানোর চেষ্টা করেছিল।",
+        "mcqQuestion": "What is the synonym of 'Fabricate'?",
+        "mcqAnswer": "Concoct",
+        "mcqDistractors": [
+          "Confirm",
+          "Destroy",
+          "Reveal"
+        ]
+      },
+      {
+        "id": "synonyms-9-10",
+        "word": "Clandestine",
+        "pos": "adj",
+        "bangla": "গোপন, গুপ্ত",
+        "examTags": [
+          "BCS",
+          "IBA",
+          "DU"
+        ],
+        "primaryNote": "Secret, Covert, Surreptitious",
+        "secondaryNote": "Open, Public",
+        "example": "The two diplomats held a clandestine meeting outside the capital.",
+        "exampleBn": "দুই কূটনীতিক রাজধানীর বাইরে একটি গোপন বৈঠক করেছিলেন।",
+        "mcqQuestion": "Which word is the antonym of 'Clandestine'?",
+        "mcqAnswer": "Open",
+        "mcqDistractors": [
+          "Covert",
+          "Hidden",
+          "Private"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "synonyms",
+    "packNumber": 10,
+    "title": "Wealth & Scarcity",
+    "banglaSubtitle": "প্রাচুর্য ও অভাব",
+    "words": [
+      {
+        "id": "synonyms-10-1",
+        "word": "Affluent",
+        "pos": "adj",
+        "bangla": "ধনী, সচ্ছল",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Wealthy, Prosperous, Rich",
+        "secondaryNote": "Poor, Destitute",
+        "example": "Charity hospitals serve patients who cannot afford affluent private clinics.",
+        "exampleBn": "দাতব্য হাসপাতালগুলো সেই রোগীদের সেবা দেয় যারা ব্যয়বহুল ক্লিনিকে যেতে পারে না।",
+        "mcqQuestion": "What is the synonym of 'Affluent'?",
+        "mcqAnswer": "Prosperous",
+        "mcqDistractors": [
+          "Needy",
+          "Bankrupt",
+          "Meager"
+        ]
+      },
+      {
+        "id": "synonyms-10-2",
+        "word": "Opulent",
+        "pos": "adj",
+        "bangla": "জাঁকজমকপূর্ণ, অত্যন্ত বিত্তশালী",
+        "examTags": [
+          "IBA",
+          "Bank",
+          "BCS"
+        ],
+        "primaryNote": "Luxurious, Sumptuous, Wealthy",
+        "secondaryNote": "Modest, Impoverished",
+        "example": "The palace was decorated with opulent chandeliers and marble floors.",
+        "exampleBn": "প্রাসাদটি জাঁকজমকপূর্ণ ঝাড়বাতি ও মার্বেল মেঝে দিয়ে সাজানো ছিল।",
+        "mcqQuestion": "Which word is the antonym of 'Opulent'?",
+        "mcqAnswer": "Impoverished",
+        "mcqDistractors": [
+          "Lavish",
+          "Grand",
+          "Wealthy"
+        ]
+      },
+      {
+        "id": "synonyms-10-3",
+        "word": "Lavish",
+        "pos": "adj",
+        "bangla": "অপব্যয়ী, অঢেল, জাঁকালো",
+        "examTags": [
+          "BCS",
+          "DU",
+          "GST"
+        ],
+        "primaryNote": "Extravagant, Generous, Profuse",
+        "secondaryNote": "Frugal, Stingy",
+        "example": "They hosted a lavish wedding banquet for five hundred guests.",
+        "exampleBn": "তারা পাঁচশ অতিথির জন্য এক জাঁকালো বিয়ের ভোজের আয়োজন করেছিল।",
+        "mcqQuestion": "What is the antonym of 'Lavish'?",
+        "mcqAnswer": "Frugal",
+        "mcqDistractors": [
+          "Generous",
+          "Abundant",
+          "Rich"
+        ]
+      },
+      {
+        "id": "synonyms-10-4",
+        "word": "Lucrative",
+        "pos": "adj",
+        "bangla": "লাভজনক, অর্থকরী",
+        "examTags": [
+          "BCS",
+          "Bank",
+          "IBA"
+        ],
+        "primaryNote": "Profitable, Rewarding, Gainful",
+        "secondaryNote": "Unprofitable, Loss-making",
+        "example": "Software export has become a highly lucrative sector in Bangladesh.",
+        "exampleBn": "বাংলাদেশে সফটওয়্যার রপ্তানি একটি অত্যন্ত লাভজনক খাতে পরিণত হয়েছে।",
+        "mcqQuestion": "What is the synonym of 'Lucrative'?",
+        "mcqAnswer": "Profitable",
+        "mcqDistractors": [
+          "Costly",
+          "Worthless",
+          "Risky"
+        ]
+      },
+      {
+        "id": "synonyms-10-5",
+        "word": "Copious",
+        "pos": "adj",
+        "bangla": "প্রচুর, বিপুল",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Medical"
+        ],
+        "primaryNote": "Abundant, Plentiful, Ample",
+        "secondaryNote": "Scarce, Sparse",
+        "example": "The researcher took copious notes throughout the three-hour lecture.",
+        "exampleBn": "গবেষক তিন ঘণ্টার বক্তৃতাজুড়ে প্রচুর নোট নিয়েছিলেন।",
+        "mcqQuestion": "Which word is the antonym of 'Copious'?",
+        "mcqAnswer": "Sparse",
+        "mcqDistractors": [
+          "Ample",
+          "Plentiful",
+          "Generous"
+        ]
+      },
+      {
+        "id": "synonyms-10-6",
+        "word": "Destitute",
+        "pos": "adj",
+        "bangla": "নিঃস্ব, অতি দরিদ্র",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Primary"
+        ],
+        "primaryNote": "Penniless, Impoverished, Indigent",
+        "secondaryNote": "Wealthy, Affluent",
+        "example": "The relief fund provides shelter and food for destitute families.",
+        "exampleBn": "ত্রাণ তহবিল নিঃস্ব পরিবারগুলোর জন্য আশ্রয় ও খাদ্যের ব্যবস্থা করে।",
+        "mcqQuestion": "What is the synonym of 'Destitute'?",
+        "mcqAnswer": "Impoverished",
+        "mcqDistractors": [
+          "Affluent",
+          "Comfortable",
+          "Generous"
+        ]
+      },
+      {
+        "id": "synonyms-10-7",
+        "word": "Indigent",
+        "pos": "adj",
+        "bangla": "অভাবী, দরিদ্র",
+        "examTags": [
+          "IBA",
+          "Bank",
+          "BCS"
+        ],
+        "primaryNote": "Poor, Needy, Destitute",
+        "secondaryNote": "Rich, Opulent",
+        "example": "Free legal aid is guaranteed for indigent defendants in court.",
+        "exampleBn": "আদালতে দরিদ্র বিবাদীদের জন্য বিনামূল্যে আইনি সহায়তা নিশ্চিত করা হয়।",
+        "mcqQuestion": "What is the synonym of 'Indigent'?",
+        "mcqAnswer": "Needy",
+        "mcqDistractors": [
+          "Angry",
+          "Native",
+          "Wealthy"
+        ]
+      },
+      {
+        "id": "synonyms-10-8",
+        "word": "Meager",
+        "pos": "adj",
+        "bangla": "অপ্রতুল, সামান্য",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Scanty, Inadequate, Sparse",
+        "secondaryNote": "Abundant, Plentiful",
+        "example": "The family struggled to survive on his meager daily wages.",
+        "exampleBn": "তার সামান্য দৈনিক মজুরিতে সংসার চালানো পরিবারটির জন্য কঠিন ছিল।",
+        "mcqQuestion": "Which word is the antonym of 'Meager'?",
+        "mcqAnswer": "Plentiful",
+        "mcqDistractors": [
+          "Scanty",
+          "Thin",
+          "Small"
+        ]
+      },
+      {
+        "id": "synonyms-10-9",
+        "word": "Dearth",
+        "pos": "noun",
+        "bangla": "অভাব, স্বল্পতা",
+        "examTags": [
+          "BCS",
+          "IBA",
+          "Bank"
+        ],
+        "primaryNote": "Scarcity, Shortage, Lack",
+        "secondaryNote": "Abundance, Surplus",
+        "example": "There is no dearth of talented engineers in our universities.",
+        "exampleBn": "আমাদের বিশ্ববিদ্যালয়গুলোতে মেধাবী প্রকৌশলীর কোনো অভাব নেই।",
+        "mcqQuestion": "What is the synonym of 'Dearth'?",
+        "mcqAnswer": "Scarcity",
+        "mcqDistractors": [
+          "Surplus",
+          "Death",
+          "Wealth"
+        ]
+      },
+      {
+        "id": "synonyms-10-10",
+        "word": "Frugal",
+        "pos": "adj",
+        "bangla": "মিতব্যয়ী, হিসাবি",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Thrifty, Economical, Sparing",
+        "secondaryNote": "Extravagant, Wasteful",
+        "example": "By living a frugal lifestyle, she saved enough to buy land.",
+        "exampleBn": "মিতব্যয়ী জীবনযাপন করে তিনি জমি কেনার মতো অর্থ জমিয়েছেন।",
+        "mcqQuestion": "Which word is the antonym of 'Frugal'?",
+        "mcqAnswer": "Extravagant",
+        "mcqDistractors": [
+          "Thrifty",
+          "Careful",
+          "Economical"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "synonyms",
+    "packNumber": 11,
+    "title": "Speech & Silence",
+    "banglaSubtitle": "বক্তৃতা, বাগ্মিতা ও নীরবতা",
+    "words": [
+      {
+        "id": "synonyms-11-1",
+        "word": "Eloquent",
+        "pos": "adj",
+        "bangla": "বাগ্মী, সুবক্তা",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Articulate, Fluent, Expressive",
+        "secondaryNote": "Inarticulate, Halting",
+        "example": "Her eloquent speech inspired thousands of young volunteers.",
+        "exampleBn": "তার বাগ্মী বক্তৃতা হাজার হাজার তরুণ স্বেচ্ছাসেবীকে অনুপ্রাণিত করেছিল।",
+        "mcqQuestion": "What is the synonym of 'Eloquent'?",
+        "mcqAnswer": "Articulate",
+        "mcqDistractors": [
+          "Silent",
+          "Mumbling",
+          "Rude"
+        ]
+      },
+      {
+        "id": "synonyms-11-2",
+        "word": "Articulate",
+        "pos": "adj",
+        "bangla": "স্পষ্টভাষী, গুছিয়ে বলতে সক্ষম",
+        "examTags": [
+          "IBA",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Fluent, Eloquent, Clear",
+        "secondaryNote": "Inarticulate, Unclear",
+        "example": "An articulate candidate performs well in viva voce examinations.",
+        "exampleBn": "একজন স্পষ্টভাষী প্রার্থী মৌখিক পরীক্ষায় ভালো ফল করে।",
+        "mcqQuestion": "Which word is the antonym of 'Articulate'?",
+        "mcqAnswer": "Inarticulate",
+        "mcqDistractors": [
+          "Fluent",
+          "Clear",
+          "Vocal"
+        ]
+      },
+      {
+        "id": "synonyms-11-3",
+        "word": "Loquacious",
+        "pos": "adj",
+        "bangla": "বাচাল, বেশি কথা বলে এমন",
+        "examTags": [
+          "BCS",
+          "IBA",
+          "Bank"
+        ],
+        "primaryNote": "Talkative, Garrulous, Chatty",
+        "secondaryNote": "Taciturn, Reticent",
+        "example": "Our loquacious neighbor kept talking for nearly two hours.",
+        "exampleBn": "আমাদের বাচাল প্রতিবেশী প্রায় দুই ঘণ্টা ধরে কথা বলেই চললেন।",
+        "mcqQuestion": "What is the synonym of 'Loquacious'?",
+        "mcqAnswer": "Talkative",
+        "mcqDistractors": [
+          "Quiet",
+          "Shy",
+          "Brief"
+        ]
+      },
+      {
+        "id": "synonyms-11-4",
+        "word": "Garrulous",
+        "pos": "adj",
+        "bangla": "বকবকে, অতিরিক্ত বাচাল",
+        "examTags": [
+          "IBA",
+          "BCS",
+          "DU"
+        ],
+        "primaryNote": "Talkative, Loquacious, Wordy",
+        "secondaryNote": "Taciturn, Concise",
+        "example": "The garrulous tour guide shared endless stories during the bus ride.",
+        "exampleBn": "বকবকে ট্যুর গাইড বাস ভ্রমণে অসংখ্য গল্প শুনিয়েছেন।",
+        "mcqQuestion": "Which word is the antonym of 'Garrulous'?",
+        "mcqAnswer": "Taciturn",
+        "mcqDistractors": [
+          "Chatty",
+          "Wordy",
+          "Loud"
+        ]
+      },
+      {
+        "id": "synonyms-11-5",
+        "word": "Verbose",
+        "pos": "adj",
+        "bangla": "শব্দবহুল, অযথা দীর্ঘ",
+        "examTags": [
+          "BCS",
+          "IBA",
+          "Bank"
+        ],
+        "primaryNote": "Wordy, Long-winded, Prolix",
+        "secondaryNote": "Concise, Succinct",
+        "example": "Editors cut two pages from his overly verbose essay.",
+        "exampleBn": "সম্পাদকরা তার অযথা দীর্ঘ রচনা থেকে দুই পৃষ্ঠা বাদ দিয়েছেন।",
+        "mcqQuestion": "What is the antonym of 'Verbose'?",
+        "mcqAnswer": "Concise",
+        "mcqDistractors": [
+          "Wordy",
+          "Lengthy",
+          "Repetitive"
+        ]
+      },
+      {
+        "id": "synonyms-11-6",
+        "word": "Concise",
+        "pos": "adj",
+        "bangla": "সংক্ষিপ্ত ও সারগর্ভ",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Primary"
+        ],
+        "primaryNote": "Brief, Succinct, Terse",
+        "secondaryNote": "Verbose, Lengthy",
+        "example": "Write a concise summary of the passage in fifty words.",
+        "exampleBn": "পঞ্চাশ শব্দের মধ্যে অনুচ্ছেদটির একটি সংক্ষিপ্ত সারমর্ম লেখো।",
+        "mcqQuestion": "What is the synonym of 'Concise'?",
+        "mcqAnswer": "Succinct",
+        "mcqDistractors": [
+          "Rambling",
+          "Verbose",
+          "Vague"
+        ]
+      },
+      {
+        "id": "synonyms-11-7",
+        "word": "Laconic",
+        "pos": "adj",
+        "bangla": "স্বল্পভাষী, অতি সংক্ষিপ্ত",
+        "examTags": [
+          "IBA",
+          "BCS",
+          "Bank"
+        ],
+        "primaryNote": "Brief, Terse, Concise",
+        "secondaryNote": "Verbose, Loquacious",
+        "example": "His laconic reply of 'Yes' ended the long discussion immediately.",
+        "exampleBn": "তার সংক্ষিপ্ত 'হ্যাঁ' উত্তরে দীর্ঘ আলোচনা তৎক্ষণাৎ শেষ হয়ে যায়।",
+        "mcqQuestion": "What is the synonym of 'Laconic'?",
+        "mcqAnswer": "Terse",
+        "mcqDistractors": [
+          "Talkative",
+          "Flowery",
+          "Detailed"
+        ]
+      },
+      {
+        "id": "synonyms-11-8",
+        "word": "Taciturn",
+        "pos": "adj",
+        "bangla": "স্বল্পভাষী, গম্ভীর ও নীরব",
+        "examTags": [
+          "BCS",
+          "IBA",
+          "DU"
+        ],
+        "primaryNote": "Reserved, Reticent, Uncommunicative",
+        "secondaryNote": "Talkative, Loquacious",
+        "example": "Though taciturn by nature, he is always helpful to friends.",
+        "exampleBn": "স্বভাবে স্বল্পভাষী হলেও তিনি বন্ধুদের প্রতি সব সময় সাহায্যপরায়ণ।",
+        "mcqQuestion": "Which word is the antonym of 'Taciturn'?",
+        "mcqAnswer": "Loquacious",
+        "mcqDistractors": [
+          "Silent",
+          "Reserved",
+          "Quiet"
+        ]
+      },
+      {
+        "id": "synonyms-11-9",
+        "word": "Reticent",
+        "pos": "adj",
+        "bangla": "সংযতবাক, চাপা স্বভাবের",
+        "examTags": [
+          "IBA",
+          "Bank",
+          "DU"
+        ],
+        "primaryNote": "Reserved, Taciturn, Quiet",
+        "secondaryNote": "Outspoken, Talkative",
+        "example": "She remained reticent about her personal plans after graduation.",
+        "exampleBn": "স্নাতক শেষের ব্যক্তিগত পরিকল্পনা নিয়ে তিনি চাপা স্বভাবের ছিলেন।",
+        "mcqQuestion": "What is the synonym of 'Reticent'?",
+        "mcqAnswer": "Reserved",
+        "mcqDistractors": [
+          "Boastful",
+          "Candid",
+          "Noisy"
+        ]
+      },
+      {
+        "id": "synonyms-11-10",
+        "word": "Succinct",
+        "pos": "adj",
+        "bangla": "সংক্ষিপ্ত ও স্পষ্ট",
+        "examTags": [
+          "BCS",
+          "IBA",
+          "Bank"
+        ],
+        "primaryNote": "Concise, Brief, Compact",
+        "secondaryNote": "Wordy, Prolix",
+        "example": "The judge delivered a succinct verdict that clarified the law.",
+        "exampleBn": "বিচারক একটি সংক্ষিপ্ত ও স্পষ্ট রায় দিয়ে আইনটি ব্যাখ্যা করলেন।",
+        "mcqQuestion": "What is the synonym of 'Succinct'?",
+        "mcqAnswer": "Brief",
+        "mcqDistractors": [
+          "Verbose",
+          "Endless",
+          "Confusing"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "synonyms",
+    "packNumber": 12,
+    "title": "Time & Permanence",
+    "banglaSubtitle": "সময়, ক্ষণস্থায়িত্ব ও স্থায়িত্ব",
+    "words": [
+      {
+        "id": "synonyms-12-1",
+        "word": "Ephemeral",
+        "pos": "adj",
+        "bangla": "ক্ষণস্থায়ী, স্বল্পস্থায়ী",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Transient, Short-lived, Fleeting",
+        "secondaryNote": "Permanent, Eternal",
+        "example": "Fame on social media is often intense but ephemeral.",
+        "exampleBn": "সামাজিক যোগাযোগমাধ্যমের খ্যাতি প্রায়ই তীব্র হলেও ক্ষণস্থায়ী।",
+        "mcqQuestion": "What is the synonym of 'Ephemeral'?",
+        "mcqAnswer": "Transient",
+        "mcqDistractors": [
+          "Permanent",
+          "Ancient",
+          "Harmful"
+        ]
+      },
+      {
+        "id": "synonyms-12-2",
+        "word": "Transient",
+        "pos": "adj",
+        "bangla": "অস্থায়ী, ক্ষণিক",
+        "examTags": [
+          "BCS",
+          "Medical",
+          "DU"
+        ],
+        "primaryNote": "Temporary, Ephemeral, Fleeting",
+        "secondaryNote": "Permanent, Lasting",
+        "example": "Most winter tourists are transient visitors staying only two nights.",
+        "exampleBn": "শীতকালীন অধিকাংশ পর্যটকই মাত্র দুই রাতের জন্য অস্থায়ী অতিথি।",
+        "mcqQuestion": "Which word is the antonym of 'Transient'?",
+        "mcqAnswer": "Permanent",
+        "mcqDistractors": [
+          "Brief",
+          "Passing",
+          "Short"
+        ]
+      },
+      {
+        "id": "synonyms-12-3",
+        "word": "Fleeting",
+        "pos": "adj",
+        "bangla": "ক্ষণভঙ্গুর, দ্রুত মিলিয়ে যায় এমন",
+        "examTags": [
+          "DU",
+          "GST",
+          "NTRCA"
+        ],
+        "primaryNote": "Brief, Momentary, Ephemeral",
+        "secondaryNote": "Enduring, Lasting",
+        "example": "We caught only a fleeting glimpse of the rare Bengal tiger.",
+        "exampleBn": "আমরা বিরল বেঙ্গল টাইগারটিকে মাত্র এক ঝলক দেখতে পেয়েছিলাম।",
+        "mcqQuestion": "What is the synonym of 'Fleeting'?",
+        "mcqAnswer": "Momentary",
+        "mcqDistractors": [
+          "Eternal",
+          "Steady",
+          "Slow"
+        ]
+      },
+      {
+        "id": "synonyms-12-4",
+        "word": "Perpetual",
+        "pos": "adj",
+        "bangla": "চিরস্থায়ী, অবিরাম",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Eternal, Everlasting, Continuous",
+        "secondaryNote": "Temporary, Intermittent",
+        "example": "Farmers near the coast live in perpetual fear of rising tides.",
+        "exampleBn": "উপকূলীয় কৃষকেরা ক্রমবর্ধমান জোয়ারের অবিরাম আতঙ্কে বসবাস করেন।",
+        "mcqQuestion": "Which word is the antonym of 'Perpetual'?",
+        "mcqAnswer": "Temporary",
+        "mcqDistractors": [
+          "Endless",
+          "Constant",
+          "Eternal"
+        ]
+      },
+      {
+        "id": "synonyms-12-5",
+        "word": "Perennial",
+        "pos": "adj",
+        "bangla": "চিরন্তন, বারোমাসি",
+        "examTags": [
+          "BCS",
+          "IBA",
+          "Bank"
+        ],
+        "primaryNote": "Enduring, Everlasting, Recurring",
+        "secondaryNote": "Ephemeral, Temporary",
+        "example": "Waterlogging has become a perennial problem in major cities.",
+        "exampleBn": "বড় শহরগুলোতে জলাবদ্ধতা একটি স্থায়ী সমস্যায় পরিণত হয়েছে।",
+        "mcqQuestion": "What is the synonym of 'Perennial'?",
+        "mcqAnswer": "Everlasting",
+        "mcqDistractors": [
+          "Rare",
+          "Momentary",
+          "Fragile"
+        ]
+      },
+      {
+        "id": "synonyms-12-6",
+        "word": "Enduring",
+        "pos": "adj",
+        "bangla": "দীর্ঘস্থায়ী, টেকসই",
+        "examTags": [
+          "DU",
+          "Primary",
+          "Bank"
+        ],
+        "primaryNote": "Lasting, Permanent, Durable",
+        "secondaryNote": "Fleeting, Short-lived",
+        "example": "Rabindranath Tagore's songs hold an enduring place in Bengali culture.",
+        "exampleBn": "বাঙালি সংস্কৃতিতে রবীন্দ্রনাথ ঠাকুরের গানের দীর্ঘস্থায়ী স্থান রয়েছে।",
+        "mcqQuestion": "What is the antonym of 'Enduring'?",
+        "mcqAnswer": "Short-lived",
+        "mcqDistractors": [
+          "Durable",
+          "Lasting",
+          "Solid"
+        ]
+      },
+      {
+        "id": "synonyms-12-7",
+        "word": "Archaic",
+        "pos": "adj",
+        "bangla": "অতি প্রাচীন, সেকেলে",
+        "examTags": [
+          "BCS",
+          "DU",
+          "JU"
+        ],
+        "primaryNote": "Ancient, Outdated, Obsolete",
+        "secondaryNote": "Modern, Contemporary",
+        "example": "Parliament voted to replace the archaic colonial-era banking law.",
+        "exampleBn": "সংসদ ঔপনিবেশিক আমলের সেকেলে ব্যাংকিং আইন পরিবর্তনের পক্ষে ভোট দিয়েছে।",
+        "mcqQuestion": "What is the synonym of 'Archaic'?",
+        "mcqAnswer": "Outdated",
+        "mcqDistractors": [
+          "Modern",
+          "Fresh",
+          "Current"
+        ]
+      },
+      {
+        "id": "synonyms-12-8",
+        "word": "Contemporary",
+        "pos": "adj",
+        "bangla": "সমসাময়িক, আধুনিক",
+        "examTags": [
+          "BCS",
+          "DU",
+          "GST"
+        ],
+        "primaryNote": "Modern, Current, Coeval",
+        "secondaryNote": "Ancient, Archaic",
+        "example": "The gallery exhibits works by young contemporary Bangladeshi painters.",
+        "exampleBn": "গ্যালারিটিতে তরুণ সমসাময়িক বাংলাদেশি চিত্রশিল্পীদের কাজ প্রদর্শিত হচ্ছে।",
+        "mcqQuestion": "Which word is the antonym of 'Contemporary'?",
+        "mcqAnswer": "Archaic",
+        "mcqDistractors": [
+          "Modern",
+          "Present",
+          "Recent"
+        ]
+      },
+      {
+        "id": "synonyms-12-9",
+        "word": "Sporadic",
+        "pos": "adj",
+        "bangla": "বিক্ষিপ্ত, মাঝে মাঝে ঘটে এমন",
+        "examTags": [
+          "BCS",
+          "IBA",
+          "Bank"
+        ],
+        "primaryNote": "Occasional, Irregular, Scattered",
+        "secondaryNote": "Continuous, Frequent",
+        "example": "Forecasters predicted sporadic rainfall across northern districts today.",
+        "exampleBn": "আবহাওয়াবিদেরা আজ উত্তরাঞ্চলের জেলাগুলোতে বিক্ষিপ্ত বৃষ্টির পূর্বাভাস দিয়েছেন।",
+        "mcqQuestion": "What is the synonym of 'Sporadic'?",
+        "mcqAnswer": "Irregular",
+        "mcqDistractors": [
+          "Constant",
+          "Steady",
+          "Frequent"
+        ]
+      },
+      {
+        "id": "synonyms-12-10",
+        "word": "Incessant",
+        "pos": "adj",
+        "bangla": "বিরামহীন, অনবরত",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Medical"
+        ],
+        "primaryNote": "Unceasing, Continuous, Nonstop",
+        "secondaryNote": "Intermittent, Sporadic",
+        "example": "Incessant monsoon rain flooded several low-lying neighborhoods.",
+        "exampleBn": "বিরামহীন মৌসুমি বৃষ্টিতে বেশ কয়েকটি নিচু এলাকা প্লাবিত হয়েছে।",
+        "mcqQuestion": "Which word is the antonym of 'Incessant'?",
+        "mcqAnswer": "Intermittent",
+        "mcqDistractors": [
+          "Endless",
+          "Constant",
+          "Perpetual"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "synonyms",
+    "packNumber": 13,
+    "title": "Courage & Fear",
+    "banglaSubtitle": "সাহস, বীরত্ব ও ভয়",
+    "words": [
+      {
+        "id": "synonyms-13-1",
+        "word": "Audacious",
+        "pos": "adj",
+        "bangla": "দুঃসাহসী, নির্ভীক",
+        "examTags": [
+          "BCS",
+          "IBA",
+          "Bank"
+        ],
+        "primaryNote": "Bold, Daring, Fearless",
+        "secondaryNote": "Timid, Cautious",
+        "example": "The rescue team launched an audacious mission during the storm.",
+        "exampleBn": "উদ্ধারকারী দলটি ঝড়ের মধ্যেই একটি দুঃসাহসী অভিযান শুরু করে।",
+        "mcqQuestion": "What is the synonym of 'Audacious'?",
+        "mcqAnswer": "Daring",
+        "mcqDistractors": [
+          "Timid",
+          "Cowardly",
+          "Meek"
+        ]
+      },
+      {
+        "id": "synonyms-13-2",
+        "word": "Valiant",
+        "pos": "adj",
+        "bangla": "বীরত্বপূর্ণ, সাহসী",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Primary"
+        ],
+        "primaryNote": "Brave, Courageous, Heroic",
+        "secondaryNote": "Cowardly, Fearful",
+        "example": "We honor the valiant freedom fighters who sacrificed their lives.",
+        "exampleBn": "আমরা সেই বীর মুক্তিযোদ্ধাদের শ্রদ্ধা জানাই যারা জীবন উৎসর্গ করেছেন।",
+        "mcqQuestion": "Which word is the antonym of 'Valiant'?",
+        "mcqAnswer": "Cowardly",
+        "mcqDistractors": [
+          "Heroic",
+          "Bold",
+          "Fearless"
+        ]
+      },
+      {
+        "id": "synonyms-13-3",
+        "word": "Intrepid",
+        "pos": "adj",
+        "bangla": "নির্ভীক, অকুতোভয়",
+        "examTags": [
+          "BCS",
+          "IBA",
+          "Bank"
+        ],
+        "primaryNote": "Fearless, Dauntless, Brave",
+        "secondaryNote": "Timid, Cowardly",
+        "example": "Intrepid journalists reported live from the cyclone-hit coastal island.",
+        "exampleBn": "নির্ভীক সাংবাদিকেরা ঘূর্ণিঝড়-কবলিত উপকূলীয় দ্বীপ থেকে সরাসরি সংবাদ পরিবেশন করেন।",
+        "mcqQuestion": "What is the synonym of 'Intrepid'?",
+        "mcqAnswer": "Fearless",
+        "mcqDistractors": [
+          "Afraid",
+          "Hesitant",
+          "Nervous"
+        ]
+      },
+      {
+        "id": "synonyms-13-4",
+        "word": "Dauntless",
+        "pos": "adj",
+        "bangla": "অদম্য, নির্ভীক",
+        "examTags": [
+          "IBA",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Fearless, Undaunted, Resolute",
+        "secondaryNote": "Timid, Faint-hearted",
+        "example": "Her dauntless spirit carried her through every financial hardship.",
+        "exampleBn": "তার অদম্য মনোবল তাকে প্রতিটি আর্থিক সংকট পার করে এনেছে।",
+        "mcqQuestion": "Which word is the antonym of 'Dauntless'?",
+        "mcqAnswer": "Timid",
+        "mcqDistractors": [
+          "Brave",
+          "Resolute",
+          "Bold"
+        ]
+      },
+      {
+        "id": "synonyms-13-5",
+        "word": "Fortitude",
+        "pos": "noun",
+        "bangla": "মানসিক দৃঢ়তা, সাহস ও সহিষ্ণুতা",
+        "examTags": [
+          "BCS",
+          "IBA",
+          "Bank"
+        ],
+        "primaryNote": "Courage, Resilience, Grit",
+        "secondaryNote": "Weakness, Cowardice",
+        "example": "She endured her prolonged illness with remarkable fortitude.",
+        "exampleBn": "তিনি অসাধারণ মানসিক দৃঢ়তার সাথে দীর্ঘ অসুস্থতা সহ্য করেছেন।",
+        "mcqQuestion": "What is the synonym of 'Fortitude'?",
+        "mcqAnswer": "Resilience",
+        "mcqDistractors": [
+          "Fear",
+          "Fragility",
+          "Despair"
+        ]
+      },
+      {
+        "id": "synonyms-13-6",
+        "word": "Timid",
+        "pos": "adj",
+        "bangla": "ভীরু, লাজুক",
+        "examTags": [
+          "BCS",
+          "Primary",
+          "Medical"
+        ],
+        "primaryNote": "Shy, Fearful, Faint-hearted",
+        "secondaryNote": "Bold, Confident",
+        "example": "The timid child hid behind his mother when strangers arrived.",
+        "exampleBn": "অপরিচিত লোক আসায় ভীরু শিশুটি মায়ের পেছনে লুকিয়ে পড়ল।",
+        "mcqQuestion": "Which word is the antonym of 'Timid'?",
+        "mcqAnswer": "Bold",
+        "mcqDistractors": [
+          "Shy",
+          "Nervous",
+          "Quiet"
+        ]
+      },
+      {
+        "id": "synonyms-13-7",
+        "word": "Cowardly",
+        "pos": "adj",
+        "bangla": "কাপুরুষোচিত, ভীরু",
+        "examTags": [
+          "Primary",
+          "NTRCA",
+          "GST"
+        ],
+        "primaryNote": "Craven, Spineless, Timid",
+        "secondaryNote": "Brave, Valiant",
+        "example": "Abandoning a friend in danger is considered a cowardly act.",
+        "exampleBn": "বিপদে বন্ধুকে ফেলে পালানো একটি কাপুরুষোচিত কাজ বলে গণ্য হয়।",
+        "mcqQuestion": "What is the synonym of 'Cowardly'?",
+        "mcqAnswer": "Craven",
+        "mcqDistractors": [
+          "Heroic",
+          "Noble",
+          "Daring"
+        ]
+      },
+      {
+        "id": "synonyms-13-8",
+        "word": "Apprehensive",
+        "pos": "adj",
+        "bangla": "শঙ্কিত, উদ্বিগ্ন",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Anxious, Worried, Fearful",
+        "secondaryNote": "Confident, Calm",
+        "example": "Many candidates feel apprehensive right before entering the exam hall.",
+        "exampleBn": "পরীক্ষার হলে ঢোকার ঠিক আগে অনেক পরীক্ষার্থী উদ্বিগ্ন বোধ করে।",
+        "mcqQuestion": "What is the synonym of 'Apprehensive'?",
+        "mcqAnswer": "Anxious",
+        "mcqDistractors": [
+          "Assured",
+          "Relaxed",
+          "Eager"
+        ]
+      },
+      {
+        "id": "synonyms-13-9",
+        "word": "Trepidation",
+        "pos": "noun",
+        "bangla": "আতঙ্ক, ভীতি, কম্পন",
+        "examTags": [
+          "IBA",
+          "Bank",
+          "BCS"
+        ],
+        "primaryNote": "Fear, Dread, Apprehension",
+        "secondaryNote": "Calmness, Confidence",
+        "example": "He approached the viva board with a mixture of hope and trepidation.",
+        "exampleBn": "তিনি আশা ও ভীতির মিশ্র অনুভূতি নিয়ে ভাইভা বোর্ডের সামনে গেলেন।",
+        "mcqQuestion": "What is the synonym of 'Trepidation'?",
+        "mcqAnswer": "Dread",
+        "mcqDistractors": [
+          "Courage",
+          "Joy",
+          "Relief"
+        ]
+      },
+      {
+        "id": "synonyms-13-10",
+        "word": "Intimidate",
+        "pos": "verb",
+        "bangla": "ভয় দেখানো, হুমকি দেওয়া",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Frighten, Bully, Threaten",
+        "secondaryNote": "Encourage, Reassure",
+        "example": "Strict laws protect witnesses from criminals who try to intimidate them.",
+        "exampleBn": "অপরাধীদের ভয়ভীতি থেকে সাক্ষীদের সুরক্ষা দিতে কঠোর আইন রয়েছে।",
+        "mcqQuestion": "Which word is the antonym of 'Intimidate'?",
+        "mcqAnswer": "Reassure",
+        "mcqDistractors": [
+          "Threaten",
+          "Bully",
+          "Alarm"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "synonyms",
+    "packNumber": 14,
+    "title": "Law & Justice",
+    "banglaSubtitle": "আইন, বিচার ও অপরাধ",
+    "words": [
+      {
+        "id": "synonyms-14-1",
+        "word": "Acquit",
+        "pos": "verb",
+        "bangla": "বেকসুর খালাস দেওয়া",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Exonerate, Absolve, Clear",
+        "secondaryNote": "Convict, Condemn",
+        "example": "The High Court decided to acquit him due to lack of evidence.",
+        "exampleBn": "প্রমাণের অভাবে হাইকোর্ট তাকে বেকসুর খালাস দেওয়ার সিদ্ধান্ত নেন।",
+        "mcqQuestion": "What is the antonym of 'Acquit'?",
+        "mcqAnswer": "Convict",
+        "mcqDistractors": [
+          "Clear",
+          "Release",
+          "Pardon"
+        ]
+      },
+      {
+        "id": "synonyms-14-2",
+        "word": "Exonerate",
+        "pos": "verb",
+        "bangla": "অভিযোগ থেকে মুক্ত করা",
+        "examTags": [
+          "BCS",
+          "IBA",
+          "Bank"
+        ],
+        "primaryNote": "Absolve, Acquit, Vindicate",
+        "secondaryNote": "Blame, Incriminate",
+        "example": "New DNA evidence helped exonerate the wrongly imprisoned man.",
+        "exampleBn": "নতুন ডিএনএ প্রমাণ অন্যায়ভাবে কারাবন্দী লোকটিকে নির্দোষ প্রমাণে সাহায্য করেছে।",
+        "mcqQuestion": "What is the synonym of 'Exonerate'?",
+        "mcqAnswer": "Absolve",
+        "mcqDistractors": [
+          "Accuse",
+          "Punish",
+          "Indict"
+        ]
+      },
+      {
+        "id": "synonyms-14-3",
+        "word": "Indict",
+        "pos": "verb",
+        "bangla": "আনুষ্ঠানিকভাবে অভিযুক্ত করা",
+        "examTags": [
+          "BCS",
+          "IBA",
+          "Bank"
+        ],
+        "primaryNote": "Charge, Accuse, Arraign",
+        "secondaryNote": "Acquit, Exonerate",
+        "example": "The tribunal voted to indict three officials for financial fraud.",
+        "exampleBn": "আর্থিক জালিয়াতির দায়ে ট্রাইব্যুনাল তিন কর্মকর্তাকে অভিযুক্ত করেছে।",
+        "mcqQuestion": "What is the synonym of 'Indict'?",
+        "mcqAnswer": "Charge",
+        "mcqDistractors": [
+          "Pardon",
+          "Release",
+          "Defend"
+        ]
+      },
+      {
+        "id": "synonyms-14-4",
+        "word": "Illicit",
+        "pos": "adj",
+        "bangla": "অবৈধ, বেআইনি",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Illegal, Unlawful, Forbidden",
+        "secondaryNote": "Legal, Legitimate",
+        "example": "Border guards cracked down on the illicit trade of narcotics.",
+        "exampleBn": "সীমান্তরক্ষীরা অবৈধ মাদক ব্যবসার বিরুদ্ধে কঠোর অভিযান চালিয়েছে।",
+        "mcqQuestion": "Which word is the antonym of 'Illicit'?",
+        "mcqAnswer": "Legitimate",
+        "mcqDistractors": [
+          "Illegal",
+          "Secret",
+          "Wrong"
+        ]
+      },
+      {
+        "id": "synonyms-14-5",
+        "word": "Legitimate",
+        "pos": "adj",
+        "bangla": "বৈধ, আইনসংগত",
+        "examTags": [
+          "DU",
+          "Bank",
+          "GST"
+        ],
+        "primaryNote": "Lawful, Valid, Legal",
+        "secondaryNote": "Illicit, Invalid",
+        "example": "Workers have a legitimate right to demand safe factory conditions.",
+        "exampleBn": "নিরাপদ কারখানা পরিবেশ দাবি করা শ্রমিকদের একটি বৈধ অধিকার।",
+        "mcqQuestion": "What is the synonym of 'Legitimate'?",
+        "mcqAnswer": "Lawful",
+        "mcqDistractors": [
+          "Fake",
+          "Forbidden",
+          "Corrupt"
+        ]
+      },
+      {
+        "id": "synonyms-14-6",
+        "word": "Repeal",
+        "pos": "verb",
+        "bangla": "আইন বাতিল বা রদ করা",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Revoke, Abolish, Annul",
+        "secondaryNote": "Enact, Enforce",
+        "example": "Lawmakers agreed to repeal the outdated taxation statute.",
+        "exampleBn": "আইনপ্রণেতারা সেকেলে কর আইনটি বাতিল করতে সম্মত হয়েছেন।",
+        "mcqQuestion": "Which word is the antonym of 'Repeal'?",
+        "mcqAnswer": "Enact",
+        "mcqDistractors": [
+          "Cancel",
+          "Revoke",
+          "Abolish"
+        ]
+      },
+      {
+        "id": "synonyms-14-7",
+        "word": "Litigate",
+        "pos": "verb",
+        "bangla": "মামলা করা, আদালতে লড়া",
+        "examTags": [
+          "IBA",
+          "Bank",
+          "JU"
+        ],
+        "primaryNote": "Sue, Prosecute, Contest in court",
+        "secondaryNote": "Settle, Mediate",
+        "example": "Both companies chose to mediate rather than litigate for years.",
+        "exampleBn": "বছরের পর বছর মামলা চালানোর চেয়ে উভয় কোম্পানি মধ্যস্থতা বেছে নিল।",
+        "mcqQuestion": "What is the synonym of 'Litigate'?",
+        "mcqAnswer": "Prosecute",
+        "mcqDistractors": [
+          "Forgive",
+          "Agree",
+          "Ignore"
+        ]
+      },
+      {
+        "id": "synonyms-14-8",
+        "word": "Culprit",
+        "pos": "noun",
+        "bangla": "অপরাধী, দোষী ব্যক্তি",
+        "examTags": [
+          "BCS",
+          "Primary",
+          "NTRCA"
+        ],
+        "primaryNote": "Offender, Wrongdoer, Perpetrator",
+        "secondaryNote": "Victim, Innocent",
+        "example": "CCTV footage quickly helped police identify the main culprit.",
+        "exampleBn": "সিসিটিভি ফুটেজ পুলিশকে দ্রুত মূল অপরাধীকে শনাক্ত করতে সাহায্য করেছে।",
+        "mcqQuestion": "What is the synonym of 'Culprit'?",
+        "mcqAnswer": "Offender",
+        "mcqDistractors": [
+          "Witness",
+          "Judge",
+          "Victim"
+        ]
+      },
+      {
+        "id": "synonyms-14-9",
+        "word": "Impartial",
+        "pos": "adj",
+        "bangla": "নিরপেক্ষ, পক্ষপাতহীন",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Unbiased, Neutral, Fair",
+        "secondaryNote": "Biased, Partial",
+        "example": "Every citizen deserves a fair trial before an impartial judge.",
+        "exampleBn": "প্রতিটি নাগরিক একজন নিরপেক্ষ বিচারকের কাছে ন্যায়বিচার পাওয়ার অধিকারী।",
+        "mcqQuestion": "Which word is the antonym of 'Impartial'?",
+        "mcqAnswer": "Biased",
+        "mcqDistractors": [
+          "Fair",
+          "Neutral",
+          "Just"
+        ]
+      },
+      {
+        "id": "synonyms-14-10",
+        "word": "Verdict",
+        "pos": "noun",
+        "bangla": "বিচারের রায়, সিদ্ধান্ত",
+        "examTags": [
+          "BCS",
+          "Primary",
+          "DU"
+        ],
+        "primaryNote": "Judgment, Ruling, Decision",
+        "secondaryNote": "Indecision, Doubt",
+        "example": "The crowd waited silently outside the court for the final verdict.",
+        "exampleBn": "চূড়ান্ত রায়ের জন্য জনতা আদালতের বাইরে নীরবে অপেক্ষা করছিল।",
+        "mcqQuestion": "What is the synonym of 'Verdict'?",
+        "mcqAnswer": "Judgment",
+        "mcqDistractors": [
+          "Appeal",
+          "Crime",
+          "Doubt"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "synonyms",
+    "packNumber": 15,
+    "title": "Science & Logic",
+    "banglaSubtitle": "বিজ্ঞান, যুক্তি ও বিশ্লেষণ",
+    "words": [
+      {
+        "id": "synonyms-15-1",
+        "word": "Empirical",
+        "pos": "adj",
+        "bangla": "অভিজ্ঞতা ও পরীক্ষাভিত্তিক",
+        "examTags": [
+          "IBA",
+          "BCS",
+          "Medical"
+        ],
+        "primaryNote": "Experimental, Observational, Practical",
+        "secondaryNote": "Theoretical, Speculative",
+        "example": "Scientists require empirical evidence before accepting any new medical claim.",
+        "exampleBn": "যেকোনো নতুন চিকিৎসা দাবি মানার আগে বিজ্ঞানীরা পরীক্ষাভিত্তিক প্রমাণ চান।",
+        "mcqQuestion": "What is the antonym of 'Empirical'?",
+        "mcqAnswer": "Theoretical",
+        "mcqDistractors": [
+          "Experimental",
+          "Observed",
+          "Tested"
+        ]
+      },
+      {
+        "id": "synonyms-15-2",
+        "word": "Hypothesis",
+        "pos": "noun",
+        "bangla": "অনুমান, প্রকল্প",
+        "examTags": [
+          "DU",
+          "Medical",
+          "GST"
+        ],
+        "primaryNote": "Theory, Assumption, Premise",
+        "secondaryNote": "Proof, Fact",
+        "example": "The laboratory experiments were designed to test her initial hypothesis.",
+        "exampleBn": "তার প্রাথমিক অনুমানটি যাচাই করার জন্য গবেষণাগারে পরীক্ষাগুলো সাজানো হয়েছিল।",
+        "mcqQuestion": "What is the synonym of 'Hypothesis'?",
+        "mcqAnswer": "Assumption",
+        "mcqDistractors": [
+          "Certainty",
+          "Result",
+          "Law"
+        ]
+      },
+      {
+        "id": "synonyms-15-3",
+        "word": "Scrutinize",
+        "pos": "verb",
+        "bangla": "খুঁটিয়ে পরীক্ষা করা",
+        "examTags": [
+          "BCS",
+          "IBA",
+          "Bank"
+        ],
+        "primaryNote": "Examine, Inspect, Analyze",
+        "secondaryNote": "Ignore, Glance over",
+        "example": "Auditors will scrutinize every bank transaction from the past year.",
+        "exampleBn": "নিরীক্ষকেরা গত বছরের প্রতিটি ব্যাংক লেনদেন খুঁটিয়ে পরীক্ষা করবেন।",
+        "mcqQuestion": "What is the synonym of 'Scrutinize'?",
+        "mcqAnswer": "Inspect",
+        "mcqDistractors": [
+          "Neglect",
+          "Skim",
+          "Approve"
+        ]
+      },
+      {
+        "id": "synonyms-15-4",
+        "word": "Deduce",
+        "pos": "verb",
+        "bangla": "যুক্তি দ্বারা সিদ্ধান্তে পৌঁছানো",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Infer, Conclude, Derive",
+        "secondaryNote": "Guess, Assume",
+        "example": "From the footprints, investigators could deduce the intruder's escape route.",
+        "exampleBn": "পায়ের ছাপ দেখে তদন্তকারীরা অনুপ্রবেশকারীর পালানোর পথ অনুমান করতে পেরেছিলেন।",
+        "mcqQuestion": "What is the synonym of 'Deduce'?",
+        "mcqAnswer": "Infer",
+        "mcqDistractors": [
+          "Confuse",
+          "Refute",
+          "Destroy"
+        ]
+      },
+      {
+        "id": "synonyms-15-5",
+        "word": "Corroborate",
+        "pos": "verb",
+        "bangla": "সত্যতা সমর্থন বা প্রমাণ করা",
+        "examTags": [
+          "IBA",
+          "BCS",
+          "Bank"
+        ],
+        "primaryNote": "Confirm, Substantiate, Verify",
+        "secondaryNote": "Contradict, Refute",
+        "example": "Two independent witnesses came forward to corroborate the driver's statement.",
+        "exampleBn": "চালকের বক্তব্য সমর্থন করতে দুজন নিরপেক্ষ সাক্ষী এগিয়ে আসেন।",
+        "mcqQuestion": "Which word is the antonym of 'Corroborate'?",
+        "mcqAnswer": "Contradict",
+        "mcqDistractors": [
+          "Confirm",
+          "Support",
+          "Verify"
+        ]
+      },
+      {
+        "id": "synonyms-15-6",
+        "word": "Refute",
+        "pos": "verb",
+        "bangla": "যুক্তি দিয়ে খণ্ডন করা",
+        "examTags": [
+          "BCS",
+          "IBA",
+          "DU"
+        ],
+        "primaryNote": "Disprove, Rebut, Contradict",
+        "secondaryNote": "Prove, Confirm",
+        "example": "The scientist presented fresh data to refute the flawed theory.",
+        "exampleBn": "ত্রুটিপূর্ণ তত্ত্বটি খণ্ডন করতে বিজ্ঞানী নতুন তথ্য উপস্থাপন করেন।",
+        "mcqQuestion": "What is the synonym of 'Refute'?",
+        "mcqAnswer": "Disprove",
+        "mcqDistractors": [
+          "Accept",
+          "Verify",
+          "Endorse"
+        ]
+      },
+      {
+        "id": "synonyms-15-7",
+        "word": "Anomaly",
+        "pos": "noun",
+        "bangla": "ব্যতিক্রম, অসংগতি",
+        "examTags": [
+          "IBA",
+          "Bank",
+          "Medical"
+        ],
+        "primaryNote": "Irregularity, Deviation, Oddity",
+        "secondaryNote": "Norm, Standard",
+        "example": "Engineers noticed a strange temperature anomaly inside the power turbine.",
+        "exampleBn": "প্রকৌশলীরা পাওয়ার টারবাইনের ভেতরে তাপমাত্রার অদ্ভুত অসংগতি লক্ষ করেন।",
+        "mcqQuestion": "What is the synonym of 'Anomaly'?",
+        "mcqAnswer": "Irregularity",
+        "mcqDistractors": [
+          "Routine",
+          "Pattern",
+          "Norm"
+        ]
+      },
+      {
+        "id": "synonyms-15-8",
+        "word": "Catalyst",
+        "pos": "noun",
+        "bangla": "অনুঘটক, পরিবর্তনের উদ্দীপক",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Medical"
+        ],
+        "primaryNote": "Stimulus, Trigger, Accelerator",
+        "secondaryNote": "Hindrance, Deterrent",
+        "example": "High-speed internet acted as a catalyst for rural e-commerce growth.",
+        "exampleBn": "উচ্চগতির ইন্টারনেট গ্রামীণ ই-কমার্স বিকাশে অনুঘটক হিসেবে কাজ করেছে।",
+        "mcqQuestion": "Which word is the antonym of 'Catalyst'?",
+        "mcqAnswer": "Deterrent",
+        "mcqDistractors": [
+          "Trigger",
+          "Spark",
+          "Boost"
+        ]
+      },
+      {
+        "id": "synonyms-15-9",
+        "word": "Rigorous",
+        "pos": "adj",
+        "bangla": "কঠোর, সূক্ষ্ম ও নিখুঁত",
+        "examTags": [
+          "IBA",
+          "Medical",
+          "Bank"
+        ],
+        "primaryNote": "Strict, Thorough, Demanding",
+        "secondaryNote": "Lax, Lenient",
+        "example": "Every new vaccine undergoes rigorous clinical testing before approval.",
+        "exampleBn": "অনুমোদনের আগে প্রতিটি নতুন টিকা কঠোর ক্লিনিক্যাল পরীক্ষার মধ্য দিয়ে যায়।",
+        "mcqQuestion": "What is the antonym of 'Rigorous'?",
+        "mcqAnswer": "Lax",
+        "mcqDistractors": [
+          "Thorough",
+          "Strict",
+          "Exact"
+        ]
+      },
+      {
+        "id": "synonyms-15-10",
+        "word": "Paradigm",
+        "pos": "noun",
+        "bangla": "আদর্শ নমুনা, দৃষ্টান্ত",
+        "examTags": [
+          "IBA",
+          "Bank",
+          "DU"
+        ],
+        "primaryNote": "Model, Pattern, Archetype",
+        "secondaryNote": "Anomaly, Exception",
+        "example": "Artificial intelligence is creating a new paradigm in medical diagnosis.",
+        "exampleBn": "কৃত্রিম বুদ্ধিমত্তা রোগ নির্ণয়ে একটি নতুন দৃষ্টান্ত তৈরি করছে।",
+        "mcqQuestion": "What is the synonym of 'Paradigm'?",
+        "mcqAnswer": "Model",
+        "mcqDistractors": [
+          "Chaos",
+          "Error",
+          "Rumor"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "synonyms",
+    "packNumber": 16,
+    "title": "Society & Politics",
+    "banglaSubtitle": "সমাজ, রাষ্ট্র ও রাজনীতি",
+    "words": [
+      {
+        "id": "synonyms-16-1",
+        "word": "Reform",
+        "pos": "verb",
+        "bangla": "সংস্কার করা, উন্নত করা",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Primary"
+        ],
+        "primaryNote": "Improve, Amend, Overhaul",
+        "secondaryNote": "Preserve, Worsen",
+        "example": "Educators called for urgent steps to reform the examination system.",
+        "exampleBn": "শিক্ষাবিদেরা পরীক্ষা পদ্ধতি সংস্কারে জরুরি পদক্ষেপের আহ্বান জানিয়েছেন।",
+        "mcqQuestion": "What is the synonym of 'Reform'?",
+        "mcqAnswer": "Amend",
+        "mcqDistractors": [
+          "Ruin",
+          "Neglect",
+          "Repeat"
+        ]
+      },
+      {
+        "id": "synonyms-16-2",
+        "word": "Consensus",
+        "pos": "noun",
+        "bangla": "ঐকমত্য, সর্বসম্মতি",
+        "examTags": [
+          "BCS",
+          "IBA",
+          "Bank"
+        ],
+        "primaryNote": "Agreement, Harmony, Unanimity",
+        "secondaryNote": "Disagreement, Dissent",
+        "example": "All political parties reached a consensus on the climate action bill.",
+        "exampleBn": "জলবায়ু কর্মপরিকল্পনা বিলে সব রাজনৈতিক দল ঐকমত্যে পৌঁছেছে।",
+        "mcqQuestion": "Which word is the antonym of 'Consensus'?",
+        "mcqAnswer": "Dissent",
+        "mcqDistractors": [
+          "Unity",
+          "Accord",
+          "Harmony"
+        ]
+      },
+      {
+        "id": "synonyms-16-3",
+        "word": "Coalition",
+        "pos": "noun",
+        "bangla": "জোট, সম্মিলিত দল",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Alliance, Union, Partnership",
+        "secondaryNote": "Division, Isolation",
+        "example": "A broad coalition of civic groups organized the river cleanup drive.",
+        "exampleBn": "নাগরিক সংগঠনগুলোর একটি বৃহৎ জোট নদী পরিষ্কার অভিযান আয়োজন করে।",
+        "mcqQuestion": "What is the synonym of 'Coalition'?",
+        "mcqAnswer": "Alliance",
+        "mcqDistractors": [
+          "Rivalry",
+          "Split",
+          "Conflict"
+        ]
+      },
+      {
+        "id": "synonyms-16-4",
+        "word": "Propaganda",
+        "pos": "noun",
+        "bangla": "অপপ্রচার, উদ্দেশ্যমূলক প্রচারণা",
+        "examTags": [
+          "BCS",
+          "DU",
+          "JU"
+        ],
+        "primaryNote": "Disinformation, Publicity, Indoctrination",
+        "secondaryNote": "Truth, Fact",
+        "example": "Critical readers can easily distinguish facts from political propaganda.",
+        "exampleBn": "সচেতন পাঠকেরা সহজেই সত্য ও রাজনৈতিক অপপ্রচারের পার্থক্য বুঝতে পারে।",
+        "mcqQuestion": "What is the synonym of 'Propaganda'?",
+        "mcqAnswer": "Disinformation",
+        "mcqDistractors": [
+          "Evidence",
+          "Neutrality",
+          "Science"
+        ]
+      },
+      {
+        "id": "synonyms-16-5",
+        "word": "Dissent",
+        "pos": "noun",
+        "bangla": "ভিন্নমত, দ্বিমত",
+        "examTags": [
+          "BCS",
+          "IBA",
+          "Bank"
+        ],
+        "primaryNote": "Disagreement, Opposition, Protest",
+        "secondaryNote": "Agreement, Consensus",
+        "example": "Healthy democracies protect the right to peaceful political dissent.",
+        "exampleBn": "সুস্থ গণতন্ত্র শান্তিপূর্ণ রাজনৈতিক ভিন্নমতের অধিকার রক্ষা করে।",
+        "mcqQuestion": "What is the antonym of 'Dissent'?",
+        "mcqAnswer": "Consensus",
+        "mcqDistractors": [
+          "Protest",
+          "Conflict",
+          "Debate"
+        ]
+      },
+      {
+        "id": "synonyms-16-6",
+        "word": "Marginalize",
+        "pos": "verb",
+        "bangla": "প্রান্তিক করা, কোণঠাসা করা",
+        "examTags": [
+          "IBA",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Exclude, Sideline, Alienate",
+        "secondaryNote": "Include, Empower",
+        "example": "Inclusive policies ensure we never marginalize rural minority communities.",
+        "exampleBn": "অন্তর্ভুক্তিমূলক নীতি নিশ্চিত করে যেন গ্রামীণ সংখ্যালঘুরা প্রান্তিক না হয়।",
+        "mcqQuestion": "Which word is the antonym of 'Marginalize'?",
+        "mcqAnswer": "Empower",
+        "mcqDistractors": [
+          "Sideline",
+          "Isolate",
+          "Exclude"
+        ]
+      },
+      {
+        "id": "synonyms-16-7",
+        "word": "Egalitarian",
+        "pos": "adj",
+        "bangla": "সমতাবাদী, সাম্যের নীতিতে বিশ্বাসী",
+        "examTags": [
+          "IBA",
+          "BCS",
+          "DU"
+        ],
+        "primaryNote": "Equal, Democratic, Fair",
+        "secondaryNote": "Elitist, Hierarchical",
+        "example": "The constitution envisions an egalitarian society with equal opportunity.",
+        "exampleBn": "সংবিধান সমান সুযোগসম্পন্ন একটি সমতাবাদী সমাজের স্বপ্ন দেখে।",
+        "mcqQuestion": "What is the synonym of 'Egalitarian'?",
+        "mcqAnswer": "Democratic",
+        "mcqDistractors": [
+          "Elitist",
+          "Autocratic",
+          "Biased"
+        ]
+      },
+      {
+        "id": "synonyms-16-8",
+        "word": "Secular",
+        "pos": "adj",
+        "bangla": "ধর্মনিরপেক্ষ, ইহজাগতিক",
+        "examTags": [
+          "BCS",
+          "DU",
+          "CU"
+        ],
+        "primaryNote": "Non-religious, Worldly, Temporal",
+        "secondaryNote": "Religious, Sacred",
+        "example": "Public universities offer secular education open to students of all faiths.",
+        "exampleBn": "সরকারি বিশ্ববিদ্যালয়গুলো সব ধর্মের শিক্ষার্থীদের জন্য ধর্মনিরপেক্ষ শিক্ষা দেয়।",
+        "mcqQuestion": "Which word is the antonym of 'Secular'?",
+        "mcqAnswer": "Sacred",
+        "mcqDistractors": [
+          "Worldly",
+          "Civic",
+          "Modern"
+        ]
+      },
+      {
+        "id": "synonyms-16-9",
+        "word": "Civic",
+        "pos": "adj",
+        "bangla": "নাগরিক, পৌর",
+        "examTags": [
+          "DU",
+          "Primary",
+          "GST"
+        ],
+        "primaryNote": "Municipal, Public, Civil",
+        "secondaryNote": "Private, Personal",
+        "example": "Keeping public streets clean is a basic civic responsibility.",
+        "exampleBn": "জনসাধারণের রাস্তা পরিষ্কার রাখা একটি মৌলিক নাগরিক দায়িত্ব।",
+        "mcqQuestion": "What is the synonym of 'Civic'?",
+        "mcqAnswer": "Municipal",
+        "mcqDistractors": [
+          "Private",
+          "Secret",
+          "Rural"
+        ]
+      },
+      {
+        "id": "synonyms-16-10",
+        "word": "Ostracize",
+        "pos": "verb",
+        "bangla": "একঘরে করা, সমাজচ্যুত করা",
+        "examTags": [
+          "BCS",
+          "IBA",
+          "Bank"
+        ],
+        "primaryNote": "Banish, Exclude, Shun",
+        "secondaryNote": "Welcome, Embrace",
+        "example": "Villagers refused to ostracize the whistleblower who exposed local graft.",
+        "exampleBn": "স্থানীয় দুর্নীতি ফাঁস করা ব্যক্তিকে একঘরে করতে গ্রামবাসীরা অস্বীকৃতি জানায়।",
+        "mcqQuestion": "What is the synonym of 'Ostracize'?",
+        "mcqAnswer": "Banish",
+        "mcqDistractors": [
+          "Welcome",
+          "Praise",
+          "Invite"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "synonyms",
+    "packNumber": 17,
+    "title": "Emotion & Empathy",
+    "banglaSubtitle": "আবেগ, সহানুভূতি ও মন",
+    "words": [
+      {
+        "id": "synonyms-17-1",
+        "word": "Compassion",
+        "pos": "noun",
+        "bangla": "করুণা, গভীর সমবেদনা",
+        "examTags": [
+          "BCS",
+          "Medical",
+          "Primary"
+        ],
+        "primaryNote": "Empathy, Pity, Sympathy",
+        "secondaryNote": "Cruelty, Indifference",
+        "example": "Nurses treated the disaster victims with tireless care and compassion.",
+        "exampleBn": "নার্সরা অক্লান্ত যত্ন ও গভীর সমবেদনা দিয়ে দুর্যোগে আহতদের সেবা করেছেন।",
+        "mcqQuestion": "What is the antonym of 'Compassion'?",
+        "mcqAnswer": "Indifference",
+        "mcqDistractors": [
+          "Kindness",
+          "Mercy",
+          "Empathy"
+        ]
+      },
+      {
+        "id": "synonyms-17-2",
+        "word": "Sympathy",
+        "pos": "noun",
+        "bangla": "সহানুভূতি, সহমর্মিতা",
+        "examTags": [
+          "Primary",
+          "NTRCA",
+          "GST"
+        ],
+        "primaryNote": "Compassion, Empathy, Condolence",
+        "secondaryNote": "Apathy, Hostility",
+        "example": "Neighbors offered their heartfelt sympathy to the bereaved family.",
+        "exampleBn": "প্রতিবেশীরা শোকাহত পরিবারের প্রতি আন্তরিক সহানুভূতি জানিয়েছেন।",
+        "mcqQuestion": "Which word is the antonym of 'Sympathy'?",
+        "mcqAnswer": "Apathy",
+        "mcqDistractors": [
+          "Pity",
+          "Care",
+          "Warmth"
+        ]
+      },
+      {
+        "id": "synonyms-17-3",
+        "word": "Apathy",
+        "pos": "noun",
+        "bangla": "উদাসীনতা, অনীহা",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Indifference, Unconcern, Lethargy",
+        "secondaryNote": "Enthusiasm, Zeal",
+        "example": "Low voter turnout reflected widespread public apathy toward local elections.",
+        "exampleBn": "কম ভোটার উপস্থিতি স্থানীয় নির্বাচনে জনগণের ব্যাপক উদাসীনতাকে ফুটিয়ে তুলেছে।",
+        "mcqQuestion": "What is the synonym of 'Apathy'?",
+        "mcqAnswer": "Indifference",
+        "mcqDistractors": [
+          "Passion",
+          "Concern",
+          "Eagerness"
+        ]
+      },
+      {
+        "id": "synonyms-17-4",
+        "word": "Melancholy",
+        "pos": "noun",
+        "bangla": "বিষাদ, গভীর মনঃকষ্ট",
+        "examTags": [
+          "BCS",
+          "DU",
+          "RU"
+        ],
+        "primaryNote": "Sadness, Gloom, Sorrow",
+        "secondaryNote": "Joy, Euphoria",
+        "example": "A quiet sense of melancholy filled the house after her departure.",
+        "exampleBn": "তার চলে যাওয়ার পর বাড়িটিতে এক নীরব বিষাদ নেমে এল।",
+        "mcqQuestion": "What is the synonym of 'Melancholy'?",
+        "mcqAnswer": "Gloom",
+        "mcqDistractors": [
+          "Delight",
+          "Mirth",
+          "Hope"
+        ]
+      },
+      {
+        "id": "synonyms-17-5",
+        "word": "Euphoria",
+        "pos": "noun",
+        "bangla": "পরমানন্দ, তীব্র উল্লাস",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Medical"
+        ],
+        "primaryNote": "Elation, Ecstasy, Joy",
+        "secondaryNote": "Despair, Melancholy",
+        "example": "The stadium erupted in euphoria when Bangladesh won the final.",
+        "exampleBn": "বাংলাদেশ ফাইনাল জেতায় পুরো স্টেডিয়াম তীব্র উল্লাসে ফেটে পড়ল।",
+        "mcqQuestion": "Which word is the antonym of 'Euphoria'?",
+        "mcqAnswer": "Despair",
+        "mcqDistractors": [
+          "Elation",
+          "Bliss",
+          "Triumph"
+        ]
+      },
+      {
+        "id": "synonyms-17-6",
+        "word": "Nostalgia",
+        "pos": "noun",
+        "bangla": "অতীত স্মৃতিকাতরতা",
+        "examTags": [
+          "DU",
+          "Bank",
+          "GST"
+        ],
+        "primaryNote": "Longing, Wistfulness, Homesickness",
+        "secondaryNote": "Indifference, Detachment",
+        "example": "Old campus photographs always fill alumni with warm nostalgia.",
+        "exampleBn": "পুরোনো ক্যাম্পাসের ছবি সব সময় প্রাক্তন শিক্ষার্থীদের স্মৃতিকাতর করে তোলে।",
+        "mcqQuestion": "What is the synonym of 'Nostalgia'?",
+        "mcqAnswer": "Longing",
+        "mcqDistractors": [
+          "Anger",
+          "Fear",
+          "Hatred"
+        ]
+      },
+      {
+        "id": "synonyms-17-7",
+        "word": "Remorse",
+        "pos": "noun",
+        "bangla": "অনুশোচনা, অনুতাপ",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Regret, Guilt, Contrition",
+        "secondaryNote": "Indifference, Satisfaction",
+        "example": "The defendant showed genuine remorse for his reckless mistake.",
+        "exampleBn": "আসামি তার বেপরোয়া ভুলের জন্য আন্তরিক অনুশোচনা প্রকাশ করেছে।",
+        "mcqQuestion": "What is the synonym of 'Remorse'?",
+        "mcqAnswer": "Contrition",
+        "mcqDistractors": [
+          "Pride",
+          "Delight",
+          "Revenge"
+        ]
+      },
+      {
+        "id": "synonyms-17-8",
+        "word": "Despair",
+        "pos": "noun",
+        "bangla": "হতাশা, নিরাশা",
+        "examTags": [
+          "BCS",
+          "Primary",
+          "NTRCA"
+        ],
+        "primaryNote": "Hopelessness, Despondency, Gloom",
+        "secondaryNote": "Hope, Optimism",
+        "example": "Even after repeated failures, she refused to surrender to despair.",
+        "exampleBn": "বারবার ব্যর্থ হয়েও তিনি হতাশার কাছে হার মানেননি।",
+        "mcqQuestion": "Which word is the antonym of 'Despair'?",
+        "mcqAnswer": "Optimism",
+        "mcqDistractors": [
+          "Gloom",
+          "Sorrow",
+          "Misery"
+        ]
+      },
+      {
+        "id": "synonyms-17-9",
+        "word": "Ecstasy",
+        "pos": "noun",
+        "bangla": "অতিশয় আনন্দ, উচ্ছ্বাস",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Medical"
+        ],
+        "primaryNote": "Rapture, Bliss, Euphoria",
+        "secondaryNote": "Agony, Misery",
+        "example": "Receiving her medical admission result filled her heart with ecstasy.",
+        "exampleBn": "মেডিক্যাল ভর্তির ফল পেয়ে তার মন আনন্দে ভরে উঠেছিল।",
+        "mcqQuestion": "What is the synonym of 'Ecstasy'?",
+        "mcqAnswer": "Bliss",
+        "mcqDistractors": [
+          "Agony",
+          "Boredom",
+          "Dread"
+        ]
+      },
+      {
+        "id": "synonyms-17-10",
+        "word": "Solace",
+        "pos": "noun",
+        "bangla": "সান্ত্বনা, মানসিক স্বস্তি",
+        "examTags": [
+          "BCS",
+          "IBA",
+          "DU"
+        ],
+        "primaryNote": "Comfort, Consolation, Relief",
+        "secondaryNote": "Distress, Torment",
+        "example": "He found quiet solace in reading poetry during difficult times.",
+        "exampleBn": "কঠিন সময়ে কবিতা পড়ে তিনি নীরব সান্ত্বনা খুঁজে পেতেন।",
+        "mcqQuestion": "What is the synonym of 'Solace'?",
+        "mcqAnswer": "Consolation",
+        "mcqDistractors": [
+          "Anguish",
+          "Alarm",
+          "Fury"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "synonyms",
+    "packNumber": 18,
+    "title": "Effort & Laziness",
+    "banglaSubtitle": "পরিশ্রম, উদ্যম ও অলসতা",
+    "words": [
+      {
+        "id": "synonyms-18-1",
+        "word": "Assiduous",
+        "pos": "adj",
+        "bangla": "অধ্যবসায়ী, একনিষ্ঠ পরিশ্রমী",
+        "examTags": [
+          "BCS",
+          "IBA",
+          "Bank"
+        ],
+        "primaryNote": "Diligent, Industrious, Persevering",
+        "secondaryNote": "Lazy, Negligent",
+        "example": "Her assiduous preparation earned her top rank in the merit list.",
+        "exampleBn": "তার একনিষ্ঠ প্রস্তুতি তাকে মেধাতালিকায় শীর্ষ স্থান এনে দিয়েছে।",
+        "mcqQuestion": "What is the synonym of 'Assiduous'?",
+        "mcqAnswer": "Diligent",
+        "mcqDistractors": [
+          "Idle",
+          "Careless",
+          "Timid"
+        ]
+      },
+      {
+        "id": "synonyms-18-2",
+        "word": "Industrious",
+        "pos": "adj",
+        "bangla": "কর্মঠ, পরিশ্রমী",
+        "examTags": [
+          "BCS",
+          "Primary",
+          "DU"
+        ],
+        "primaryNote": "Hardworking, Diligent, Productive",
+        "secondaryNote": "Indolent, Lazy",
+        "example": "Industrious farmers worked from dawn to dusk to save the harvest.",
+        "exampleBn": "কর্মঠ কৃষকেরা ফসল বাঁচাতে ভোর থেকে সন্ধ্যা পর্যন্ত পরিশ্রম করেছেন।",
+        "mcqQuestion": "Which word is the antonym of 'Industrious'?",
+        "mcqAnswer": "Indolent",
+        "mcqDistractors": [
+          "Active",
+          "Busy",
+          "Diligent"
+        ]
+      },
+      {
+        "id": "synonyms-18-3",
+        "word": "Persevere",
+        "pos": "verb",
+        "bangla": "অধ্যবসায়ের সাথে লেগে থাকা",
+        "examTags": [
+          "DU",
+          "Bank",
+          "Primary"
+        ],
+        "primaryNote": "Persist, Endure, Keep going",
+        "secondaryNote": "Quit, Surrender",
+        "example": "Candidates who persevere through setbacks eventually clear tough exams.",
+        "exampleBn": "ব্যর্থতার মাঝেও যারা লেগে থাকে তারা অবশেষে কঠিন পরীক্ষায় উত্তীর্ণ হয়।",
+        "mcqQuestion": "What is the synonym of 'Persevere'?",
+        "mcqAnswer": "Persist",
+        "mcqDistractors": [
+          "Quit",
+          "Hesitate",
+          "Yield"
+        ]
+      },
+      {
+        "id": "synonyms-18-4",
+        "word": "Zeal",
+        "pos": "noun",
+        "bangla": "প্রবল আগ্রহ, উদ্যম",
+        "examTags": [
+          "BCS",
+          "DU",
+          "NTRCA"
+        ],
+        "primaryNote": "Enthusiasm, Passion, Fervor",
+        "secondaryNote": "Apathy, Indifference",
+        "example": "The young teacher approached every classroom lesson with remarkable zeal.",
+        "exampleBn": "তরুণ শিক্ষক প্রবল আগ্রহ নিয়ে প্রতিটি শ্রেণিকক্ষের পাঠদান করতেন।",
+        "mcqQuestion": "Which word is the antonym of 'Zeal'?",
+        "mcqAnswer": "Apathy",
+        "mcqDistractors": [
+          "Fervor",
+          "Energy",
+          "Eagerness"
+        ]
+      },
+      {
+        "id": "synonyms-18-5",
+        "word": "Endeavor",
+        "pos": "noun",
+        "bangla": "প্রচেষ্টা, উদ্যোগ",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Effort, Attempt, Enterprise",
+        "secondaryNote": "Idleness, Neglect",
+        "example": "We wish you every success in your new academic endeavor.",
+        "exampleBn": "তোমার নতুন শিক্ষামূলক উদ্যোগে আমরা সর্বাত্মক সাফল্য কামনা করি।",
+        "mcqQuestion": "What is the synonym of 'Endeavor'?",
+        "mcqAnswer": "Attempt",
+        "mcqDistractors": [
+          "Failure",
+          "Rest",
+          "Delay"
+        ]
+      },
+      {
+        "id": "synonyms-18-6",
+        "word": "Indolent",
+        "pos": "adj",
+        "bangla": "অলস, নিষ্ক্রিয়",
+        "examTags": [
+          "BCS",
+          "IBA",
+          "Bank"
+        ],
+        "primaryNote": "Lazy, Idle, Slothful",
+        "secondaryNote": "Industrious, Energetic",
+        "example": "An indolent attitude toward daily study quickly leads to poor grades.",
+        "exampleBn": "দৈনিক পড়াশোনায় অলস মনোভাব দ্রুত খারাপ ফলাফলের দিকে নিয়ে যায়।",
+        "mcqQuestion": "What is the synonym of 'Indolent'?",
+        "mcqAnswer": "Slothful",
+        "mcqDistractors": [
+          "Vigorous",
+          "Eager",
+          "Diligent"
+        ]
+      },
+      {
+        "id": "synonyms-18-7",
+        "word": "Lethargic",
+        "pos": "adj",
+        "bangla": "অবসন্ন, নিস্তেজ",
+        "examTags": [
+          "BCS",
+          "Medical",
+          "DU"
+        ],
+        "primaryNote": "Sluggish, Drowsy, Listless",
+        "secondaryNote": "Energetic, Vigorous",
+        "example": "Extreme summer humidity made everyone feel tired and lethargic.",
+        "exampleBn": "অতিরিক্ত গ্রীষ্মকালীন আর্দ্রতা সবাইকে ক্লান্ত ও নিস্তেজ করে তুলেছিল।",
+        "mcqQuestion": "Which word is the antonym of 'Lethargic'?",
+        "mcqAnswer": "Energetic",
+        "mcqDistractors": [
+          "Sluggish",
+          "Sleepy",
+          "Weak"
+        ]
+      },
+      {
+        "id": "synonyms-18-8",
+        "word": "Sluggish",
+        "pos": "adj",
+        "bangla": "মন্থর, ঢিলেঢালা",
+        "examTags": [
+          "Bank",
+          "DU",
+          "GST"
+        ],
+        "primaryNote": "Slow, Inactive, Lethargic",
+        "secondaryNote": "Brisk, Swift",
+        "example": "Export growth remained sluggish during the global economic slowdown.",
+        "exampleBn": "বৈশ্বিক অর্থনৈতিক মন্দার সময় রপ্তানি প্রবৃদ্ধি মন্থর ছিল।",
+        "mcqQuestion": "What is the antonym of 'Sluggish'?",
+        "mcqAnswer": "Brisk",
+        "mcqDistractors": [
+          "Slow",
+          "Dull",
+          "Lazy"
+        ]
+      },
+      {
+        "id": "synonyms-18-9",
+        "word": "Procrastinate",
+        "pos": "verb",
+        "bangla": "গড়িমসি করা, কাজ পিছিয়ে দেওয়া",
+        "examTags": [
+          "BCS",
+          "IBA",
+          "DU"
+        ],
+        "primaryNote": "Delay, Postpone, Stall",
+        "secondaryNote": "Expedite, Hurry",
+        "example": "Students who procrastinate often panic on the night before exams.",
+        "exampleBn": "যে শিক্ষার্থীরা গড়িমসি করে তারা প্রায়ই পরীক্ষার আগের রাতে আতঙ্কিত হয়।",
+        "mcqQuestion": "What is the synonym of 'Procrastinate'?",
+        "mcqAnswer": "Postpone",
+        "mcqDistractors": [
+          "Accelerate",
+          "Finish",
+          "Advance"
+        ]
+      },
+      {
+        "id": "synonyms-18-10",
+        "word": "Torpid",
+        "pos": "adj",
+        "bangla": "জড়, নিস্তেজ, অসাড়",
+        "examTags": [
+          "IBA",
+          "Bank",
+          "BCS"
+        ],
+        "primaryNote": "Inactive, Dormant, Sluggish",
+        "secondaryNote": "Lively, Energetic",
+        "example": "After a heavy lunch, the tourists felt too torpid to walk.",
+        "exampleBn": "ভারী দুপুরের খাবারের পর পর্যটকেরা হাঁটার মতো শক্তি পাচ্ছিল না।",
+        "mcqQuestion": "Which word is the antonym of 'Torpid'?",
+        "mcqAnswer": "Lively",
+        "mcqDistractors": [
+          "Dormant",
+          "Lazy",
+          "Numb"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "synonyms",
+    "packNumber": 19,
+    "title": "Change & Stability",
+    "banglaSubtitle": "পরিবর্তনশীলতা ও স্থিরতা",
+    "words": [
+      {
+        "id": "synonyms-19-1",
+        "word": "Volatile",
+        "pos": "adj",
+        "bangla": "অস্থির, দ্রুত পরিবর্তনশীল",
+        "examTags": [
+          "BCS",
+          "Bank",
+          "IBA"
+        ],
+        "primaryNote": "Unstable, Unpredictable, Explosive",
+        "secondaryNote": "Stable, Steady",
+        "example": "Investors remain cautious in a volatile international currency market.",
+        "exampleBn": "অস্থির আন্তর্জাতিক মুদ্রাবাজারে বিনিয়োগকারীরা সতর্ক থাকেন।",
+        "mcqQuestion": "What is the antonym of 'Volatile'?",
+        "mcqAnswer": "Stable",
+        "mcqDistractors": [
+          "Unpredictable",
+          "Shifting",
+          "Fragile"
+        ]
+      },
+      {
+        "id": "synonyms-19-2",
+        "word": "Fickle",
+        "pos": "adj",
+        "bangla": "চঞ্চলমতি, অস্থির",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Changeable, Capricious, Inconstant",
+        "secondaryNote": "Steadfast, Loyal",
+        "example": "Public popularity can be remarkably fickle in modern politics.",
+        "exampleBn": "আধুনিক রাজনীতিতে জনসাধারণের জনপ্রিয়তা অত্যন্ত পরিবর্তনশীল হতে পারে।",
+        "mcqQuestion": "What is the synonym of 'Fickle'?",
+        "mcqAnswer": "Inconstant",
+        "mcqDistractors": [
+          "Loyal",
+          "Steady",
+          "Firm"
+        ]
+      },
+      {
+        "id": "synonyms-19-3",
+        "word": "Capricious",
+        "pos": "adj",
+        "bangla": "খামখেয়ালি, খণ্ডমতি",
+        "examTags": [
+          "BCS",
+          "IBA",
+          "Bank"
+        ],
+        "primaryNote": "Whimsical, Fickle, Erratic",
+        "secondaryNote": "Consistent, Predictable",
+        "example": "The capricious spring weather shifted from sunshine to hail within minutes.",
+        "exampleBn": "খামখেয়ালি বসন্তের আবহাওয়া কয়েক মিনিটেই রোদ থেকে শিলাবৃষ্টিতে বদলে গেল।",
+        "mcqQuestion": "Which word is the antonym of 'Capricious'?",
+        "mcqAnswer": "Consistent",
+        "mcqDistractors": [
+          "Whimsical",
+          "Erratic",
+          "Sudden"
+        ]
+      },
+      {
+        "id": "synonyms-19-4",
+        "word": "Mutable",
+        "pos": "adj",
+        "bangla": "পরিবর্তনশীল",
+        "examTags": [
+          "BCS",
+          "Medical",
+          "DU"
+        ],
+        "primaryNote": "Changeable, Variable, Alterable",
+        "secondaryNote": "Immutable, Fixed",
+        "example": "Certain respiratory viruses are highly mutable across different seasons.",
+        "exampleBn": "কিছু শ্বাসতন্ত্রের ভাইরাস বিভিন্ন ঋতুতে অত্যন্ত পরিবর্তনশীল।",
+        "mcqQuestion": "What is the antonym of 'Mutable'?",
+        "mcqAnswer": "Immutable",
+        "mcqDistractors": [
+          "Variable",
+          "Flexible",
+          "Dynamic"
+        ]
+      },
+      {
+        "id": "synonyms-19-5",
+        "word": "Fluctuate",
+        "pos": "verb",
+        "bangla": "ওঠানামা করা",
+        "examTags": [
+          "BCS",
+          "Bank",
+          "GST"
+        ],
+        "primaryNote": "Vary, Oscillate, Shift",
+        "secondaryNote": "Stabilize, Remain steady",
+        "example": "Vegetable prices fluctuate sharply during heavy monsoon floods.",
+        "exampleBn": "বর্ষার ভারী বন্যার সময় সবজির দাম ব্যাপকভাবে ওঠানামা করে।",
+        "mcqQuestion": "What is the synonym of 'Fluctuate'?",
+        "mcqAnswer": "Oscillate",
+        "mcqDistractors": [
+          "Freeze",
+          "Stabilize",
+          "Settle"
+        ]
+      },
+      {
+        "id": "synonyms-19-6",
+        "word": "Steadfast",
+        "pos": "adj",
+        "bangla": "অবিচল, দৃঢ়প্রতিজ্ঞ",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Primary"
+        ],
+        "primaryNote": "Resolute, Unwavering, Loyal",
+        "secondaryNote": "Fickle, Wavering",
+        "example": "She remained steadfast in her commitment to free rural schooling.",
+        "exampleBn": "গ্রামীণ অবৈতনিক শিক্ষার প্রতিশ্রুতিতে তিনি অবিচল ছিলেন।",
+        "mcqQuestion": "What is the synonym of 'Steadfast'?",
+        "mcqAnswer": "Unwavering",
+        "mcqDistractors": [
+          "Fickle",
+          "Doubtful",
+          "Weak"
+        ]
+      },
+      {
+        "id": "synonyms-19-7",
+        "word": "Immutable",
+        "pos": "adj",
+        "bangla": "অপরিবর্তনীয়",
+        "examTags": [
+          "IBA",
+          "BCS",
+          "DU"
+        ],
+        "primaryNote": "Unchangeable, Fixed, Permanent",
+        "secondaryNote": "Mutable, Variable",
+        "example": "The fundamental laws of gravity remain immutable everywhere on Earth.",
+        "exampleBn": "পৃথিবীর সর্বত্র মহাকর্ষের মৌলিক সূত্রগুলো অপরিবর্তনীয়।",
+        "mcqQuestion": "What is the synonym of 'Immutable'?",
+        "mcqAnswer": "Unchangeable",
+        "mcqDistractors": [
+          "Flexible",
+          "Temporary",
+          "Uncertain"
+        ]
+      },
+      {
+        "id": "synonyms-19-8",
+        "word": "Equilibrium",
+        "pos": "noun",
+        "bangla": "ভারসাম্য, সাম্যাবস্থা",
+        "examTags": [
+          "BCS",
+          "Medical",
+          "Bank"
+        ],
+        "primaryNote": "Balance, Stability, Symmetry",
+        "secondaryNote": "Imbalance, Instability",
+        "example": "Supply and demand eventually reach equilibrium in a free market.",
+        "exampleBn": "মুক্ত বাজারে জোগান ও চাহিদা অবশেষে ভারসাম্যে পৌঁছায়।",
+        "mcqQuestion": "Which word is the antonym of 'Equilibrium'?",
+        "mcqAnswer": "Imbalance",
+        "mcqDistractors": [
+          "Stability",
+          "Balance",
+          "Poise"
+        ]
+      },
+      {
+        "id": "synonyms-19-9",
+        "word": "Rigid",
+        "pos": "adj",
+        "bangla": "অনমনীয়, কঠোর",
+        "examTags": [
+          "BCS",
+          "Primary",
+          "RU"
+        ],
+        "primaryNote": "Stiff, Inflexible, Strict",
+        "secondaryNote": "Flexible, Pliable",
+        "example": "Overly rigid office policies can discourage creative problem-solving.",
+        "exampleBn": "অতিরিক্ত কঠোর অফিস নীতি সৃজনশীল সমাধানকে নিরুৎসাহিত করতে পারে।",
+        "mcqQuestion": "What is the antonym of 'Rigid'?",
+        "mcqAnswer": "Flexible",
+        "mcqDistractors": [
+          "Stiff",
+          "Hard",
+          "Strict"
+        ]
+      },
+      {
+        "id": "synonyms-19-10",
+        "word": "Adaptable",
+        "pos": "adj",
+        "bangla": "অভিযোজনক্ষম, মানিয়ে নিতে সক্ষম",
+        "examTags": [
+          "DU",
+          "Bank",
+          "Medical"
+        ],
+        "primaryNote": "Flexible, Versatile, Adjustable",
+        "secondaryNote": "Rigid, Inflexible",
+        "example": "Modern graduates must be adaptable to fast-changing workplace tools.",
+        "exampleBn": "দ্রুত পরিবর্তনশীল কর্মক্ষেত্রের প্রযুক্তির সাথে আধুনিক স্নাতকদের মানিয়ে নিতে হবে।",
+        "mcqQuestion": "What is the synonym of 'Adaptable'?",
+        "mcqAnswer": "Flexible",
+        "mcqDistractors": [
+          "Stubborn",
+          "Rigid",
+          "Static"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "synonyms",
+    "packNumber": 20,
+    "title": "Conflict & Harmony",
+    "banglaSubtitle": "সংঘাত, বিবাদ ও সম্প্রীতি",
+    "words": [
+      {
+        "id": "synonyms-20-1",
+        "word": "Hostile",
+        "pos": "adj",
+        "bangla": "শত্রুভাবাপন্ন, বিরূপ",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Primary"
+        ],
+        "primaryNote": "Antagonistic, Unfriendly, Aggressive",
+        "secondaryNote": "Friendly, Amicable",
+        "example": "The proposal received a hostile reception from opposing lawmakers.",
+        "exampleBn": "বিরোধী আইনপ্রণেতাদের কাছ থেকে প্রস্তাবটি বিরূপ প্রতিক্রিয়া পেল।",
+        "mcqQuestion": "Which word is the antonym of 'Hostile'?",
+        "mcqAnswer": "Amicable",
+        "mcqDistractors": [
+          "Bitter",
+          "Fierce",
+          "Unfriendly"
+        ]
+      },
+      {
+        "id": "synonyms-20-2",
+        "word": "Belligerent",
+        "pos": "adj",
+        "bangla": "যুদ্ধংদেহী, কলহপ্রিয়",
+        "examTags": [
+          "BCS",
+          "IBA",
+          "Bank"
+        ],
+        "primaryNote": "Aggressive, Hostile, Combative",
+        "secondaryNote": "Peaceful, Conciliatory",
+        "example": "Diplomats urged both belligerent factions to accept a ceasefire.",
+        "exampleBn": "কূটনীতিকেরা উভয় যুদ্ধংদেহী পক্ষকে যুদ্ধবিরতি মেনে নেওয়ার আহ্বান জানান।",
+        "mcqQuestion": "What is the synonym of 'Belligerent'?",
+        "mcqAnswer": "Combative",
+        "mcqDistractors": [
+          "Peaceful",
+          "Friendly",
+          "Calm"
+        ]
+      },
+      {
+        "id": "synonyms-20-3",
+        "word": "Animosity",
+        "pos": "noun",
+        "bangla": "শত্রুতা, বিদ্বেষ",
+        "examTags": [
+          "BCS",
+          "IBA",
+          "Bank"
+        ],
+        "primaryNote": "Hostility, Enmity, Hatred",
+        "secondaryNote": "Goodwill, Friendship",
+        "example": "Decades of rivalry created deep animosity between the two families.",
+        "exampleBn": "দশকের পর দশক প্রতিদ্বন্দ্বিতা দুটি পরিবারের মধ্যে গভীর বিদ্বেষ সৃষ্টি করেছে।",
+        "mcqQuestion": "Which word is the antonym of 'Animosity'?",
+        "mcqAnswer": "Goodwill",
+        "mcqDistractors": [
+          "Enmity",
+          "Malice",
+          "Hatred"
+        ]
+      },
+      {
+        "id": "synonyms-20-4",
+        "word": "Discord",
+        "pos": "noun",
+        "bangla": "অনৈক্য, কলহ",
+        "examTags": [
+          "BCS",
+          "DU",
+          "NTRCA"
+        ],
+        "primaryNote": "Disagreement, Strife, Conflict",
+        "secondaryNote": "Harmony, Concord",
+        "example": "Unfair distribution of duties caused bitter discord within the committee.",
+        "exampleBn": "দায়িত্বের অন্যায্য বণ্টন কমিটির ভেতরে তিক্ত অনৈক্য তৈরি করেছিল।",
+        "mcqQuestion": "What is the antonym of 'Discord'?",
+        "mcqAnswer": "Concord",
+        "mcqDistractors": [
+          "Strife",
+          "Clash",
+          "Friction"
+        ]
+      },
+      {
+        "id": "synonyms-20-5",
+        "word": "Friction",
+        "pos": "noun",
+        "bangla": "মনোমালিন্য, দ্বন্দ্ব",
+        "examTags": [
+          "DU",
+          "Bank",
+          "GST"
+        ],
+        "primaryNote": "Conflict, Tension, Disagreement",
+        "secondaryNote": "Harmony, Cooperation",
+        "example": "Poor communication often creates unnecessary friction among team members.",
+        "exampleBn": "দুর্বল যোগাযোগ প্রায়ই দলের সদস্যদের মধ্যে অপ্রয়োজনীয় দ্বন্দ্ব সৃষ্টি করে।",
+        "mcqQuestion": "What is the synonym of 'Friction'?",
+        "mcqAnswer": "Tension",
+        "mcqDistractors": [
+          "Unity",
+          "Peace",
+          "Comfort"
+        ]
+      },
+      {
+        "id": "synonyms-20-6",
+        "word": "Amicable",
+        "pos": "adj",
+        "bangla": "বন্ধুত্বপূর্ণ, সৌহার্দ্যপূর্ণ",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Friendly, Cordial, Harmonious",
+        "secondaryNote": "Hostile, Acrimonious",
+        "example": "Both neighbors reached an amicable settlement over the boundary wall.",
+        "exampleBn": "উভয় প্রতিবেশী সীমানা প্রাচীর নিয়ে সৌহার্দ্যপূর্ণ সমাধানে পৌঁছেছেন।",
+        "mcqQuestion": "What is the synonym of 'Amicable'?",
+        "mcqAnswer": "Cordial",
+        "mcqDistractors": [
+          "Hostile",
+          "Bitter",
+          "Harsh"
+        ]
+      },
+      {
+        "id": "synonyms-20-7",
+        "word": "Concord",
+        "pos": "noun",
+        "bangla": "সম্প্রীতি, ঐক্য",
+        "examTags": [
+          "BCS",
+          "DU",
+          "JU"
+        ],
+        "primaryNote": "Harmony, Agreement, Accord",
+        "secondaryNote": "Discord, Conflict",
+        "example": "Communities thrive when people of all backgrounds live in concord.",
+        "exampleBn": "সব শ্রেণির মানুষ সম্প্রীতির সাথে বসবাস করলে সমাজ সমৃদ্ধ হয়।",
+        "mcqQuestion": "Which word is the antonym of 'Concord'?",
+        "mcqAnswer": "Discord",
+        "mcqDistractors": [
+          "Accord",
+          "Peace",
+          "Unity"
+        ]
+      },
+      {
+        "id": "synonyms-20-8",
+        "word": "Reconcile",
+        "pos": "verb",
+        "bangla": "মীমাংসা করা, মিটমাট করা",
+        "examTags": [
+          "BCS",
+          "Bank",
+          "DU"
+        ],
+        "primaryNote": "Resolve, Settle, Harmonize",
+        "secondaryNote": "Estrange, Alienate",
+        "example": "Elders stepped in to reconcile the two estranged business partners.",
+        "exampleBn": "বয়োজ্যেষ্ঠরা দুই বিচ্ছিন্ন ব্যবসায়িক অংশীদারের মধ্যে মিটমাট করতে এগিয়ে আসেন।",
+        "mcqQuestion": "What is the synonym of 'Reconcile'?",
+        "mcqAnswer": "Harmonize",
+        "mcqDistractors": [
+          "Divide",
+          "Provoke",
+          "Separate"
+        ]
+      },
+      {
+        "id": "synonyms-20-9",
+        "word": "Truce",
+        "pos": "noun",
+        "bangla": "সাময়িক যুদ্ধবিরতি, সন্ধি",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Primary"
+        ],
+        "primaryNote": "Ceasefire, Armistice, Peace",
+        "secondaryNote": "War, Hostility",
+        "example": "The warring sides declared a temporary truce to deliver food aid.",
+        "exampleBn": "খাদ্য সহায়তা পৌঁছাতে যুদ্ধরত পক্ষগুলো সাময়িক যুদ্ধবিরতি ঘোষণা করেছে।",
+        "mcqQuestion": "What is the synonym of 'Truce'?",
+        "mcqAnswer": "Armistice",
+        "mcqDistractors": [
+          "Invasion",
+          "Battle",
+          "Riot"
+        ]
+      },
+      {
+        "id": "synonyms-20-10",
+        "word": "Pacify",
+        "pos": "verb",
+        "bangla": "শান্ত করা, দমন করা",
+        "examTags": [
+          "BCS",
+          "Medical",
+          "Bank"
+        ],
+        "primaryNote": "Calm, Soothe, Appease",
+        "secondaryNote": "Agitate, Provoke",
+        "example": "Community leaders spoke calmly to pacify the protesting crowd.",
+        "exampleBn": "বিক্ষুব্ধ জনতাকে শান্ত করতে স্থানীয় নেতারা ধীরস্থিরভাবে কথা বললেন।",
+        "mcqQuestion": "Which word is the antonym of 'Pacify'?",
+        "mcqAnswer": "Agitate",
+        "mcqDistractors": [
+          "Soothe",
+          "Quiet",
+          "Calm"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "synonyms",
+    "packNumber": 21,
+    "title": "Knowledge & Ignorance",
+    "banglaSubtitle": "জ্ঞান, প্রজ্ঞা ও অজ্ঞতা",
+    "words": [
+      {
+        "id": "synonyms-21-1",
+        "word": "Erudite",
+        "pos": "adj",
+        "bangla": "পাণ্ডিত্যপূর্ণ, বিদ্বান",
+        "examTags": [
+          "BCS",
+          "IBA",
+          "Bank"
+        ],
+        "primaryNote": "Scholarly, Learned, Knowledgeable",
+        "secondaryNote": "Ignorant, Uneducated",
+        "example": "The erudite professor wrote twelve authoritative books on Bengali history.",
+        "exampleBn": "বিদ্বান অধ্যাপক বাংলার ইতিহাসের ওপর বারোটি প্রামাণ্য গ্রন্থ লিখেছেন।",
+        "mcqQuestion": "What is the synonym of 'Erudite'?",
+        "mcqAnswer": "Scholarly",
+        "mcqDistractors": [
+          "Ignorant",
+          "Foolish",
+          "Naive"
+        ]
+      },
+      {
+        "id": "synonyms-21-2",
+        "word": "Sagacious",
+        "pos": "adj",
+        "bangla": "বিচক্ষণ, প্রজ্ঞাবান",
+        "examTags": [
+          "BCS",
+          "IBA",
+          "Bank"
+        ],
+        "primaryNote": "Wise, Shrewd, Discerning",
+        "secondaryNote": "Foolish, Unwise",
+        "example": "Her sagacious advice saved the startup from a costly investment.",
+        "exampleBn": "তার বিচক্ষণ পরামর্শ স্টার্টআপটিকে একটি ব্যয়বহুল ক্ষতির হাত থেকে বাঁচিয়েছে।",
+        "mcqQuestion": "Which word is the antonym of 'Sagacious'?",
+        "mcqAnswer": "Foolish",
+        "mcqDistractors": [
+          "Wise",
+          "Astute",
+          "Clever"
+        ]
+      },
+      {
+        "id": "synonyms-21-3",
+        "word": "Astute",
+        "pos": "adj",
+        "bangla": "তীক্ষ্ণবুদ্ধি, চতুর",
+        "examTags": [
+          "IBA",
+          "Bank",
+          "DU"
+        ],
+        "primaryNote": "Shrewd, Sharp, Perceptive",
+        "secondaryNote": "Naive, Gullible",
+        "example": "An astute investor recognizes market risks well before others do.",
+        "exampleBn": "একজন তীক্ষ্ণবুদ্ধি বিনিয়োগকারী অন্যদের আগেই বাজারের ঝুঁকি বুঝতে পারেন।",
+        "mcqQuestion": "What is the synonym of 'Astute'?",
+        "mcqAnswer": "Perceptive",
+        "mcqDistractors": [
+          "Gullible",
+          "Slow",
+          "Clumsy"
+        ]
+      },
+      {
+        "id": "synonyms-21-4",
+        "word": "Shrewd",
+        "pos": "adj",
+        "bangla": "বিচক্ষণ, ধূর্ত ও বুদ্ধিমান",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Astute, Clever, Sharp",
+        "secondaryNote": "Foolish, Naive",
+        "example": "The captain made a shrewd bowling change in the final over.",
+        "exampleBn": "শেষ ওভারে অধিনায়ক একটি বিচক্ষণ বোলিং পরিবর্তন এনেছিলেন।",
+        "mcqQuestion": "What is the synonym of 'Shrewd'?",
+        "mcqAnswer": "Astute",
+        "mcqDistractors": [
+          "Simple",
+          "Careless",
+          "Dull"
+        ]
+      },
+      {
+        "id": "synonyms-21-5",
+        "word": "Insightful",
+        "pos": "adj",
+        "bangla": "অন্তর্দৃষ্টিসম্পন্ন, গভীর জ্ঞানপূর্ণ",
+        "examTags": [
+          "DU",
+          "Bank",
+          "GST"
+        ],
+        "primaryNote": "Perceptive, Discerning, Astute",
+        "secondaryNote": "Superficial, Unobservant",
+        "example": "Her insightful analysis revealed the root cause of urban inflation.",
+        "exampleBn": "তার অন্তর্দৃষ্টিসম্পন্ন বিশ্লেষণ শহরের মুদ্রাস্ফীতির মূল কারণ উদ্ঘাটন করেছে।",
+        "mcqQuestion": "Which word is the antonym of 'Insightful'?",
+        "mcqAnswer": "Superficial",
+        "mcqDistractors": [
+          "Deep",
+          "Sharp",
+          "Wise"
+        ]
+      },
+      {
+        "id": "synonyms-21-6",
+        "word": "Naive",
+        "pos": "adj",
+        "bangla": "সরলমনা, অনভিজ্ঞ",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Medical"
+        ],
+        "primaryNote": "Innocent, Gullible, Inexperienced",
+        "secondaryNote": "Sophisticated, Shrewd",
+        "example": "It would be naive to trust an unverified online loan offer.",
+        "exampleBn": "যাচাইহীন অনলাইন ঋণের প্রস্তাবে বিশ্বাস করা অনভিজ্ঞতার পরিচয় হবে।",
+        "mcqQuestion": "What is the antonym of 'Naive'?",
+        "mcqAnswer": "Shrewd",
+        "mcqDistractors": [
+          "Innocent",
+          "Simple",
+          "Trusting"
+        ]
+      },
+      {
+        "id": "synonyms-21-7",
+        "word": "Oblivious",
+        "pos": "adj",
+        "bangla": "অজ্ঞাত, বেখেয়াল",
+        "examTags": [
+          "BCS",
+          "IBA",
+          "Bank"
+        ],
+        "primaryNote": "Unaware, Unmindful, Ignorant",
+        "secondaryNote": "Aware, Conscious",
+        "example": "Absorbed in his phone, he remained oblivious to the approaching bus.",
+        "exampleBn": "ফোনে মগ্ন থাকায় তিনি এগিয়ে আসা বাসটির ব্যাপারে বেখেয়াল ছিলেন।",
+        "mcqQuestion": "What is the synonym of 'Oblivious'?",
+        "mcqAnswer": "Unaware",
+        "mcqDistractors": [
+          "Alert",
+          "Vigilant",
+          "Mindful"
+        ]
+      },
+      {
+        "id": "synonyms-21-8",
+        "word": "Ignorant",
+        "pos": "adj",
+        "bangla": "অজ্ঞ, অশিক্ষিত",
+        "examTags": [
+          "Primary",
+          "NTRCA",
+          "BCS"
+        ],
+        "primaryNote": "Uninformed, Unaware, Illiterate",
+        "secondaryNote": "Knowledgeable, Informed",
+        "example": "Many citizens remain ignorant of their basic consumer protection rights.",
+        "exampleBn": "অনেক নাগরিক তাদের মৌলিক ভোক্তা অধিকার সম্পর্কে অজ্ঞ রয়ে গেছেন।",
+        "mcqQuestion": "Which word is the antonym of 'Ignorant'?",
+        "mcqAnswer": "Informed",
+        "mcqDistractors": [
+          "Unaware",
+          "Blind",
+          "Naive"
+        ]
+      },
+      {
+        "id": "synonyms-21-9",
+        "word": "Novice",
+        "pos": "noun",
+        "bangla": "নবিশ, অনভিজ্ঞ ব্যক্তি",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Beginner, Tyro, Apprentice",
+        "secondaryNote": "Expert, Veteran",
+        "example": "Even a novice programmer can learn Python within a few weeks.",
+        "exampleBn": "একজন নবিশ প্রোগ্রামারও কয়েক সপ্তাহের মধ্যে পাইথন শিখতে পারে।",
+        "mcqQuestion": "What is the antonym of 'Novice'?",
+        "mcqAnswer": "Veteran",
+        "mcqDistractors": [
+          "Beginner",
+          "Learner",
+          "Amateur"
+        ]
+      },
+      {
+        "id": "synonyms-21-10",
+        "word": "Pedantic",
+        "pos": "adj",
+        "bangla": "পণ্ডিতম্মন্য, খুঁটিনাটি নিয়ে বাড়াবাড়ি করে এমন",
+        "examTags": [
+          "IBA",
+          "BCS",
+          "Bank"
+        ],
+        "primaryNote": "Bookish, Over-exacting, Didactic",
+        "secondaryNote": "Practical, Casual",
+        "example": "His pedantic focus on minor commas annoyed the entire editorial team.",
+        "exampleBn": "সামান্য কমা নিয়ে তার বাড়াবাড়ি পুরো সম্পাদকীয় দলকে বিরক্ত করেছিল।",
+        "mcqQuestion": "What is the synonym of 'Pedantic'?",
+        "mcqAnswer": "Bookish",
+        "mcqDistractors": [
+          "Casual",
+          "Simple",
+          "Ignorant"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "synonyms",
+    "packNumber": 22,
+    "title": "Health & Decay",
+    "banglaSubtitle": "সুস্থতা, রোগ ও ক্ষয়",
+    "words": [
+      {
+        "id": "synonyms-22-1",
+        "word": "Robust",
+        "pos": "adj",
+        "bangla": "সবল, সুদৃঢ়, স্বাস্থ্যবান",
+        "examTags": [
+          "BCS",
+          "Medical",
+          "Bank"
+        ],
+        "primaryNote": "Strong, Sturdy, Vigorous",
+        "secondaryNote": "Frail, Weak",
+        "example": "Regular exercise and balanced food help build a robust immune system.",
+        "exampleBn": "নিয়মিত ব্যায়াম ও সুষম খাবার একটি সবল রোগপ্রতিরোধ ব্যবস্থা গড়ে তোলে।",
+        "mcqQuestion": "What is the antonym of 'Robust'?",
+        "mcqAnswer": "Frail",
+        "mcqDistractors": [
+          "Sturdy",
+          "Healthy",
+          "Tough"
+        ]
+      },
+      {
+        "id": "synonyms-22-2",
+        "word": "Vigorous",
+        "pos": "adj",
+        "bangla": "তেজস্বী, প্রাণবন্ত, সবল",
+        "examTags": [
+          "BCS",
+          "Medical",
+          "DU"
+        ],
+        "primaryNote": "Energetic, Strong, Forceful",
+        "secondaryNote": "Weak, Feeble",
+        "example": "Doctors recommend thirty minutes of vigorous walking every morning.",
+        "exampleBn": "চিকিৎসকেরা প্রতিদিন সকালে ত্রিশ মিনিট দ্রুত হাঁটার পরামর্শ দেন।",
+        "mcqQuestion": "What is the synonym of 'Vigorous'?",
+        "mcqAnswer": "Energetic",
+        "mcqDistractors": [
+          "Feeble",
+          "Tired",
+          "Dull"
+        ]
+      },
+      {
+        "id": "synonyms-22-3",
+        "word": "Salubrious",
+        "pos": "adj",
+        "bangla": "স্বাস্থ্যকর, উপকারী",
+        "examTags": [
+          "BCS",
+          "Medical",
+          "IBA"
+        ],
+        "primaryNote": "Healthful, Wholesome, Beneficial",
+        "secondaryNote": "Unhealthy, Noxious",
+        "example": "The cool mountain air provided a salubrious environment for recovery.",
+        "exampleBn": "শীতল পাহাড়ি বাতাস সুস্থ হয়ে ওঠার জন্য স্বাস্থ্যকর পরিবেশ দিয়েছিল।",
+        "mcqQuestion": "Which word is the antonym of 'Salubrious'?",
+        "mcqAnswer": "Noxious",
+        "mcqDistractors": [
+          "Wholesome",
+          "Clean",
+          "Fresh"
+        ]
+      },
+      {
+        "id": "synonyms-22-4",
+        "word": "Wholesome",
+        "pos": "adj",
+        "bangla": "পুষ্টিকর, স্বাস্থ্যসম্মত",
+        "examTags": [
+          "Medical",
+          "Primary",
+          "DU"
+        ],
+        "primaryNote": "Healthy, Nutritious, Salubrious",
+        "secondaryNote": "Unwholesome, Harmful",
+        "example": "School canteens should serve wholesome meals instead of sugary snacks.",
+        "exampleBn": "স্কুল ক্যান্টিনগুলোতে মিষ্টি স্ন্যাকসের বদলে পুষ্টিকর খাবার পরিবেশন করা উচিত।",
+        "mcqQuestion": "What is the synonym of 'Wholesome'?",
+        "mcqAnswer": "Nutritious",
+        "mcqDistractors": [
+          "Toxic",
+          "Stale",
+          "Harmful"
+        ]
+      },
+      {
+        "id": "synonyms-22-5",
+        "word": "Convalesce",
+        "pos": "verb",
+        "bangla": "রোগমুক্তির পর ধীরে ধীরে সুস্থ হওয়া",
+        "examTags": [
+          "Medical",
+          "BCS",
+          "Bank"
+        ],
+        "primaryNote": "Recover, Recuperate, Heal",
+        "secondaryNote": "Relapse, Deteriorate",
+        "example": "The patient stayed at home for two weeks to convalesce.",
+        "exampleBn": "রোগী পুরোপুরি সুস্থ হয়ে ওঠার জন্য দুই সপ্তাহ বাড়িতে বিশ্রাম নিলেন।",
+        "mcqQuestion": "What is the synonym of 'Convalesce'?",
+        "mcqAnswer": "Recuperate",
+        "mcqDistractors": [
+          "Worsen",
+          "Collapse",
+          "Infect"
+        ]
+      },
+      {
+        "id": "synonyms-22-6",
+        "word": "Frail",
+        "pos": "adj",
+        "bangla": "দুর্বল, ভঙ্গুর",
+        "examTags": [
+          "BCS",
+          "Medical",
+          "Primary"
+        ],
+        "primaryNote": "Weak, Fragile, Delicate",
+        "secondaryNote": "Strong, Robust",
+        "example": "The elderly man looked frail after recovering from severe pneumonia.",
+        "exampleBn": "তীব্র নিউমোনিয়া থেকে সেরে ওঠার পর বৃদ্ধ লোকটিকে দুর্বল দেখাচ্ছিল।",
+        "mcqQuestion": "What is the synonym of 'Frail'?",
+        "mcqAnswer": "Fragile",
+        "mcqDistractors": [
+          "Sturdy",
+          "Solid",
+          "Healthy"
+        ]
+      },
+      {
+        "id": "synonyms-22-7",
+        "word": "Debilitate",
+        "pos": "verb",
+        "bangla": "দুর্বল বা নিস্তেজ করে ফেলা",
+        "examTags": [
+          "Medical",
+          "IBA",
+          "BCS"
+        ],
+        "primaryNote": "Weaken, Enfeeble, Exhaust",
+        "secondaryNote": "Strengthen, Invigorate",
+        "example": "Severe dengue fever can debilitate a healthy adult for weeks.",
+        "exampleBn": "তীব্র ডেঙ্গু জ্বর একজন সুস্থ প্রাপ্তবয়স্ককে কয়েক সপ্তাহ দুর্বল করে দিতে পারে।",
+        "mcqQuestion": "Which word is the antonym of 'Debilitate'?",
+        "mcqAnswer": "Invigorate",
+        "mcqDistractors": [
+          "Weaken",
+          "Drain",
+          "Exhaust"
+        ]
+      },
+      {
+        "id": "synonyms-22-8",
+        "word": "Chronic",
+        "pos": "adj",
+        "bangla": "দীর্ঘস্থায়ী, পুরাতন (রোগ বা সমস্যা)",
+        "examTags": [
+          "Medical",
+          "BCS",
+          "DU"
+        ],
+        "primaryNote": "Persistent, Long-standing, Habitual",
+        "secondaryNote": "Acute, Temporary",
+        "example": "Air pollution has worsened chronic asthma among city children.",
+        "exampleBn": "বায়ুদূষণ শহরের শিশুদের দীর্ঘস্থায়ী হাঁপানি আরও বাড়িয়ে দিয়েছে।",
+        "mcqQuestion": "What is the antonym of 'Chronic'?",
+        "mcqAnswer": "Acute",
+        "mcqDistractors": [
+          "Constant",
+          "Severe",
+          "Persistent"
+        ]
+      },
+      {
+        "id": "synonyms-22-9",
+        "word": "Noxious",
+        "pos": "adj",
+        "bangla": "বিষাক্ত, স্বাস্থ্যের জন্য ক্ষতিকর",
+        "examTags": [
+          "BCS",
+          "Medical",
+          "Bank"
+        ],
+        "primaryNote": "Harmful, Toxic, Poisonous",
+        "secondaryNote": "Harmless, Salubrious",
+        "example": "Factories must filter noxious fumes before releasing them into air.",
+        "exampleBn": "বাতাসে ছাড়ার আগে কারখানাগুলোকে বিষাক্ত ধোঁয়া পরিশোধন করতে হবে।",
+        "mcqQuestion": "What is the synonym of 'Noxious'?",
+        "mcqAnswer": "Toxic",
+        "mcqDistractors": [
+          "Pure",
+          "Healing",
+          "Mild"
+        ]
+      },
+      {
+        "id": "synonyms-22-10",
+        "word": "Putrid",
+        "pos": "adj",
+        "bangla": "পচা, দুর্গন্ধযুক্ত",
+        "examTags": [
+          "Medical",
+          "DU",
+          "BCS"
+        ],
+        "primaryNote": "Rotten, Decayed, Foul",
+        "secondaryNote": "Fresh, Fragrant",
+        "example": "A putrid odor rose from the stagnant garbage drain.",
+        "exampleBn": "বদ্ধ আবর্জনার নর্দমা থেকে পচা দুর্গন্ধ ছড়াচ্ছিল।",
+        "mcqQuestion": "Which word is the antonym of 'Putrid'?",
+        "mcqAnswer": "Fragrant",
+        "mcqDistractors": [
+          "Rotten",
+          "Foul",
+          "Stale"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "synonyms",
+    "packNumber": 23,
+    "title": "IBA & Bank High-Level 1",
+    "banglaSubtitle": "আইবিএ ও ব্যাংক অ্যাডভান্সড (১)",
+    "words": [
+      {
+        "id": "synonyms-23-1",
+        "word": "Equanimity",
+        "pos": "noun",
+        "bangla": "মানসিক ভারসাম্য, স্থৈর্য",
+        "examTags": [
+          "IBA",
+          "Bank",
+          "BCS"
+        ],
+        "primaryNote": "Composure, Calmness, Serenity",
+        "secondaryNote": "Agitation, Anxiety",
+        "example": "She faced both victory and defeat with admirable equanimity.",
+        "exampleBn": "তিনি জয় ও পরাজয় উভয়কেই প্রশংসনীয় মানসিক স্থৈর্যের সাথে গ্রহণ করেছেন।",
+        "mcqQuestion": "What is the synonym of 'Equanimity'?",
+        "mcqAnswer": "Composure",
+        "mcqDistractors": [
+          "Panic",
+          "Anger",
+          "Haste"
+        ]
+      },
+      {
+        "id": "synonyms-23-2",
+        "word": "Enervate",
+        "pos": "verb",
+        "bangla": "শক্তিহীন বা দুর্বল করা",
+        "examTags": [
+          "IBA",
+          "Bank",
+          "BCS"
+        ],
+        "primaryNote": "Weaken, Exhaust, Debilitate",
+        "secondaryNote": "Energize, Invigorate",
+        "example": "Continuous heatwaves enervate outdoor laborers by midday.",
+        "exampleBn": "টানা তাপপ্রবাহ দুপুরের মধ্যেই খোলা জায়গার শ্রমিকদের নিস্তেজ করে ফেলে।",
+        "mcqQuestion": "Which word is the antonym of 'Enervate'?",
+        "mcqAnswer": "Energize",
+        "mcqDistractors": [
+          "Exhaust",
+          "Drain",
+          "Weaken"
+        ]
+      },
+      {
+        "id": "synonyms-23-3",
+        "word": "Obfuscate",
+        "pos": "verb",
+        "bangla": "অস্পষ্ট করা, বিভ্রান্তি ছড়ানো",
+        "examTags": [
+          "IBA",
+          "Bank",
+          "BCS"
+        ],
+        "primaryNote": "Confuse, Obscure, Muddy",
+        "secondaryNote": "Clarify, Elucidate",
+        "example": "Complex jargon was used to obfuscate the hidden bank charges.",
+        "exampleBn": "গোপন ব্যাংক চার্জগুলো অস্পষ্ট রাখতে জটিল পরিভাষা ব্যবহার করা হয়েছিল।",
+        "mcqQuestion": "What is the antonym of 'Obfuscate'?",
+        "mcqAnswer": "Clarify",
+        "mcqDistractors": [
+          "Confuse",
+          "Hide",
+          "Blur"
+        ]
+      },
+      {
+        "id": "synonyms-23-4",
+        "word": "Fastidious",
+        "pos": "adj",
+        "bangla": "অতি খুঁতখুঁতে, সহজে সন্তুষ্ট হয় না এমন",
+        "examTags": [
+          "IBA",
+          "Bank",
+          "DU"
+        ],
+        "primaryNote": "Fussy, Meticulous, Particular",
+        "secondaryNote": "Careless, Easygoing",
+        "example": "The fastidious chef rejected any ingredient that was not fresh.",
+        "exampleBn": "খুঁতখুঁতে রাঁধুনি তাজা নয় এমন যেকোনো উপাদানই বাতিল করে দিতেন।",
+        "mcqQuestion": "What is the synonym of 'Fastidious'?",
+        "mcqAnswer": "Meticulous",
+        "mcqDistractors": [
+          "Sloppy",
+          "Casual",
+          "Hasty"
+        ]
+      },
+      {
+        "id": "synonyms-23-5",
+        "word": "Iconoclast",
+        "pos": "noun",
+        "bangla": "প্রচলিত প্রথা বা সংস্কার ভঙ্গকারী",
+        "examTags": [
+          "IBA",
+          "Bank",
+          "BCS"
+        ],
+        "primaryNote": "Rebel, Nonconformist, Dissenter",
+        "secondaryNote": "Conformist, Traditionalist",
+        "example": "As an artistic iconoclast, he challenged rigid classical painting rules.",
+        "exampleBn": "শিল্পকলার প্রথাভঙ্গকারী হিসেবে তিনি কঠোর ধ্রুপদি নিয়মকে চ্যালেঞ্জ করেছেন।",
+        "mcqQuestion": "Which word is the antonym of 'Iconoclast'?",
+        "mcqAnswer": "Conformist",
+        "mcqDistractors": [
+          "Rebel",
+          "Critic",
+          "Pioneer"
+        ]
+      },
+      {
+        "id": "synonyms-23-6",
+        "word": "Parsimonious",
+        "pos": "adj",
+        "bangla": "অতি কৃপণ, ব্যয়কুণ্ঠ",
+        "examTags": [
+          "IBA",
+          "Bank",
+          "BCS"
+        ],
+        "primaryNote": "Stingy, Miserly, Penurious",
+        "secondaryNote": "Generous, Lavish",
+        "example": "The parsimonious landlord refused to repair the leaking roof.",
+        "exampleBn": "কৃপণ বাড়িওয়ালা ছাদের ফাটল মেরামত করতে অস্বীকৃতি জানালেন।",
+        "mcqQuestion": "What is the synonym of 'Parsimonious'?",
+        "mcqAnswer": "Stingy",
+        "mcqDistractors": [
+          "Generous",
+          "Wealthy",
+          "Charitable"
+        ]
+      },
+      {
+        "id": "synonyms-23-7",
+        "word": "Recalcitrant",
+        "pos": "adj",
+        "bangla": "অবাধ্য, একগুঁয়ে",
+        "examTags": [
+          "IBA",
+          "Bank",
+          "BCS"
+        ],
+        "primaryNote": "Defiant, Unruly, Obstinate",
+        "secondaryNote": "Obedient, Compliant",
+        "example": "Regulators imposed heavy fines on the recalcitrant polluting factory.",
+        "exampleBn": "নিয়ন্ত্রক সংস্থা অবাধ্য দূষণকারী কারখানাটিকে ভারী জরিমানা করেছে।",
+        "mcqQuestion": "Which word is the antonym of 'Recalcitrant'?",
+        "mcqAnswer": "Compliant",
+        "mcqDistractors": [
+          "Stubborn",
+          "Defiant",
+          "Unruly"
+        ]
+      },
+      {
+        "id": "synonyms-23-8",
+        "word": "Sycophant",
+        "pos": "noun",
+        "bangla": "চাটুকার, তোষামোদকারী",
+        "examTags": [
+          "IBA",
+          "BCS",
+          "Bank"
+        ],
+        "primaryNote": "Flatterer, Toady, Yes-man",
+        "secondaryNote": "Critic, Detractor",
+        "example": "Wise leaders surround themselves with honest advisors, not sycophants.",
+        "exampleBn": "বিচক্ষণ নেতারা চাটুকারদের নয়, সৎ উপদেষ্টাদের পাশে রাখেন।",
+        "mcqQuestion": "What is the synonym of 'Sycophant'?",
+        "mcqAnswer": "Flatterer",
+        "mcqDistractors": [
+          "Opponent",
+          "Mentor",
+          "Rival"
+        ]
+      },
+      {
+        "id": "synonyms-23-9",
+        "word": "Quixotic",
+        "pos": "adj",
+        "bangla": "অবাস্তব কল্পনাপ্রবণ",
+        "examTags": [
+          "IBA",
+          "Bank",
+          "DU"
+        ],
+        "primaryNote": "Idealistic, Impractical, Visionary",
+        "secondaryNote": "Pragmatic, Realistic",
+        "example": "Critics dismissed his plan to build a floating city as quixotic.",
+        "exampleBn": "সমালোচকেরা ভাসমান শহর গড়ার তার পরিকল্পনাকে অবাস্তব বলে উড়িয়ে দিলেন।",
+        "mcqQuestion": "Which word is the antonym of 'Quixotic'?",
+        "mcqAnswer": "Pragmatic",
+        "mcqDistractors": [
+          "Dreamy",
+          "Romantic",
+          "Fanciful"
+        ]
+      },
+      {
+        "id": "synonyms-23-10",
+        "word": "Vindicate",
+        "pos": "verb",
+        "bangla": "নির্দোষ বা সঠিক প্রমাণ করা",
+        "examTags": [
+          "BCS",
+          "IBA",
+          "Bank"
+        ],
+        "primaryNote": "Justify, Exonerate, Clear",
+        "secondaryNote": "Blame, Condemn",
+        "example": "The audit report served to vindicate the honest finance director.",
+        "exampleBn": "নিরীক্ষা প্রতিবেদনটি সৎ অর্থ পরিচালককে নির্দোষ প্রমাণ করেছে।",
+        "mcqQuestion": "What is the synonym of 'Vindicate'?",
+        "mcqAnswer": "Justify",
+        "mcqDistractors": [
+          "Accuse",
+          "Punish",
+          "Convict"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "synonyms",
+    "packNumber": 24,
+    "title": "IBA & Bank High-Level 2",
+    "banglaSubtitle": "আইবিএ ও ব্যাংক অ্যাডভান্সড (২)",
+    "words": [
+      {
+        "id": "synonyms-24-1",
+        "word": "Ameliorate",
+        "pos": "verb",
+        "bangla": "উন্নত করা, অবস্থার উন্নতি ঘটানো",
+        "examTags": [
+          "BCS",
+          "IBA",
+          "Bank"
+        ],
+        "primaryNote": "Improve, Enhance, Mitigate",
+        "secondaryNote": "Worsen, Aggravate",
+        "example": "New microcredit programs aim to ameliorate rural living standards.",
+        "exampleBn": "নতুন ক্ষুদ্রঋণ কর্মসূচি গ্রামীণ জীবনযাত্রার মান উন্নত করার লক্ষ্য রাখে।",
+        "mcqQuestion": "What is the synonym of 'Ameliorate'?",
+        "mcqAnswer": "Improve",
+        "mcqDistractors": [
+          "Worsen",
+          "Destroy",
+          "Neglect"
+        ]
+      },
+      {
+        "id": "synonyms-24-2",
+        "word": "Cacophony",
+        "pos": "noun",
+        "bangla": "কর্কশ শব্দ, কোলাহল",
+        "examTags": [
+          "IBA",
+          "Bank",
+          "DU"
+        ],
+        "primaryNote": "Discord, Clamor, Harsh noise",
+        "secondaryNote": "Euphony, Harmony",
+        "example": "A cacophony of car horns echoed across the busy intersection.",
+        "exampleBn": "ব্যস্ত মোড়জুড়ে গাড়ির হর্নের কর্কশ কোলাহল প্রতিধ্বনিত হচ্ছিল।",
+        "mcqQuestion": "Which word is the antonym of 'Cacophony'?",
+        "mcqAnswer": "Euphony",
+        "mcqDistractors": [
+          "Noise",
+          "Din",
+          "Clamor"
+        ]
+      },
+      {
+        "id": "synonyms-24-3",
+        "word": "Diffident",
+        "pos": "adj",
+        "bangla": "আত্মবিশ্বাসহীন, লাজুক",
+        "examTags": [
+          "IBA",
+          "BCS",
+          "Bank"
+        ],
+        "primaryNote": "Shy, Modest, Hesitant",
+        "secondaryNote": "Confident, Assertive",
+        "example": "Though brilliant, he felt too diffident to speak on stage.",
+        "exampleBn": "মেধাবী হওয়া সত্ত্বেও মঞ্চে কথা বলতে তিনি খুব সংকোচ বোধ করতেন।",
+        "mcqQuestion": "What is the antonym of 'Diffident'?",
+        "mcqAnswer": "Assertive",
+        "mcqDistractors": [
+          "Timid",
+          "Shy",
+          "Unsure"
+        ]
+      },
+      {
+        "id": "synonyms-24-4",
+        "word": "Esoteric",
+        "pos": "adj",
+        "bangla": "গূঢ়, কেবল বিশেষজ্ঞদের বোধগম্য",
+        "examTags": [
+          "IBA",
+          "Bank",
+          "BCS"
+        ],
+        "primaryNote": "Abstruse, Obscure, Arcane",
+        "secondaryNote": "Common, Accessible",
+        "example": "The lecture covered esoteric topics in advanced theoretical physics.",
+        "exampleBn": "বক্তৃতাটিতে উচ্চতর তাত্ত্বিক পদার্থবিদ্যার গূঢ় বিষয় আলোচনা করা হয়েছিল।",
+        "mcqQuestion": "What is the synonym of 'Esoteric'?",
+        "mcqAnswer": "Arcane",
+        "mcqDistractors": [
+          "Popular",
+          "Simple",
+          "Public"
+        ]
+      },
+      {
+        "id": "synonyms-24-5",
+        "word": "Gregarious",
+        "pos": "adj",
+        "bangla": "মিশুক, সঙ্গপ্রিয়",
+        "examTags": [
+          "BCS",
+          "IBA",
+          "Bank"
+        ],
+        "primaryNote": "Sociable, Outgoing, Convivial",
+        "secondaryNote": "Reclusive, Introverted",
+        "example": "His gregarious personality helped him make friends on day one.",
+        "exampleBn": "তার মিশুক ব্যক্তিত্ব প্রথম দিনেই তাকে অনেক বন্ধু তৈরি করতে সাহায্য করেছে।",
+        "mcqQuestion": "Which word is the antonym of 'Gregarious'?",
+        "mcqAnswer": "Reclusive",
+        "mcqDistractors": [
+          "Sociable",
+          "Friendly",
+          "Lively"
+        ]
+      },
+      {
+        "id": "synonyms-24-6",
+        "word": "Harangue",
+        "pos": "noun",
+        "bangla": "দীর্ঘ ও আক্রমণাত্মক বক্তৃতা",
+        "examTags": [
+          "IBA",
+          "Bank",
+          "BCS"
+        ],
+        "primaryNote": "Tirade, Diatribe, Rant",
+        "secondaryNote": "Praise, Eulogy",
+        "example": "The coach delivered a loud harangue after the team's careless defeat.",
+        "exampleBn": "দলের অসতর্ক পরাজয়ের পর কোচ এক দীর্ঘ ও কড়া বক্তৃতা দিলেন।",
+        "mcqQuestion": "What is the synonym of 'Harangue'?",
+        "mcqAnswer": "Tirade",
+        "mcqDistractors": [
+          "Whisper",
+          "Praise",
+          "Lullaby"
+        ]
+      },
+      {
+        "id": "synonyms-24-7",
+        "word": "Inimical",
+        "pos": "adj",
+        "bangla": "ক্ষতিকর, প্রতিকূল, শত্রুভাবাপন্ন",
+        "examTags": [
+          "IBA",
+          "Bank",
+          "BCS"
+        ],
+        "primaryNote": "Hostile, Harmful, Adverse",
+        "secondaryNote": "Friendly, Favorable",
+        "example": "Excessive debt is inimical to long-term national economic stability.",
+        "exampleBn": "অতিরিক্ত ঋণ দীর্ঘমেয়াদি জাতীয় অর্থনৈতিক স্থিতিশীলতার জন্য ক্ষতিকর।",
+        "mcqQuestion": "What is the synonym of 'Inimical'?",
+        "mcqAnswer": "Adverse",
+        "mcqDistractors": [
+          "Helpful",
+          "Kind",
+          "Supportive"
+        ]
+      },
+      {
+        "id": "synonyms-24-8",
+        "word": "Juxtapose",
+        "pos": "verb",
+        "bangla": "তুলনার জন্য পাশাপাশি রাখা",
+        "examTags": [
+          "IBA",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Place side by side, Compare, Contrast",
+        "secondaryNote": "Separate, Isolate",
+        "example": "The exhibition chose to juxtapose modern skyscrapers with historic mosques.",
+        "exampleBn": "প্রদর্শনীতে আধুনিক আকাশচুম্বী ভবনের পাশে ঐতিহাসিক মসজিদের ছবি রাখা হয়েছিল।",
+        "mcqQuestion": "What is the synonym of 'Juxtapose'?",
+        "mcqAnswer": "Compare",
+        "mcqDistractors": [
+          "Separate",
+          "Hide",
+          "Erase"
+        ]
+      },
+      {
+        "id": "synonyms-24-9",
+        "word": "Mendacious",
+        "pos": "adj",
+        "bangla": "মিথ্যাবাদী, অসত্য",
+        "examTags": [
+          "IBA",
+          "Bank",
+          "BCS"
+        ],
+        "primaryNote": "Untruthful, Dishonest, Deceitful",
+        "secondaryNote": "Truthful, Honest",
+        "example": "Fact-checkers exposed the mendacious claims made in the viral video.",
+        "exampleBn": "ফ্যাক্ট-চেকাররা ভাইরাল ভিডিওটির মিথ্যা দাবিগুলো ফাঁস করে দিয়েছে।",
+        "mcqQuestion": "Which word is the antonym of 'Mendacious'?",
+        "mcqAnswer": "Truthful",
+        "mcqDistractors": [
+          "False",
+          "Cunning",
+          "Sly"
+        ]
+      },
+      {
+        "id": "synonyms-24-10",
+        "word": "Ostentatious",
+        "pos": "adj",
+        "bangla": "লোকদেখানো, জাঁকজমকপ্রিয়",
+        "examTags": [
+          "IBA",
+          "BCS",
+          "Bank"
+        ],
+        "primaryNote": "Showy, Pretentious, Flamboyant",
+        "secondaryNote": "Modest, Unassuming",
+        "example": "Despite his immense wealth, he avoided ostentatious displays of luxury.",
+        "exampleBn": "বিপুল সম্পদ থাকা সত্ত্বেও তিনি লোকদেখানো বিলাসিতা এড়িয়ে চলতেন।",
+        "mcqQuestion": "What is the synonym of 'Ostentatious'?",
+        "mcqAnswer": "Showy",
+        "mcqDistractors": [
+          "Humble",
+          "Plain",
+          "Simple"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "synonyms",
+    "packNumber": 25,
+    "title": "Final Revision Master Pack",
+    "banglaSubtitle": "ফাইনাল রিভিশন মাস্টার প্যাক",
+    "words": [
+      {
+        "id": "synonyms-25-1",
+        "word": "Prudent",
+        "pos": "adj",
+        "bangla": "বিচক্ষণ, দূরদর্শী",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Wise, Sensible, Cautious",
+        "secondaryNote": "Reckless, Imprudent",
+        "example": "Saving a portion of every salary is a prudent financial habit.",
+        "exampleBn": "প্রতি মাসের বেতন থেকে কিছু অংশ সঞ্চয় করা একটি বিচক্ষণ আর্থিক অভ্যাস।",
+        "mcqQuestion": "What is the antonym of 'Prudent'?",
+        "mcqAnswer": "Reckless",
+        "mcqDistractors": [
+          "Careful",
+          "Wise",
+          "Thrifty"
+        ]
+      },
+      {
+        "id": "synonyms-25-2",
+        "word": "Admonish",
+        "pos": "verb",
+        "bangla": "মৃদু তিরস্কার করা, সতর্ক করা",
+        "examTags": [
+          "BCS",
+          "IBA",
+          "Bank"
+        ],
+        "primaryNote": "Reprimand, Warn, Scold",
+        "secondaryNote": "Praise, Applaud",
+        "example": "The referee had to admonish the player for repeated fouls.",
+        "exampleBn": "বারবার ফাউল করার জন্য রেফারি খেলোয়াড়টিকে সতর্ক করতে বাধ্য হন।",
+        "mcqQuestion": "What is the synonym of 'Admonish'?",
+        "mcqAnswer": "Reprimand",
+        "mcqDistractors": [
+          "Praise",
+          "Reward",
+          "Ignore"
+        ]
+      },
+      {
+        "id": "synonyms-25-3",
+        "word": "Bolster",
+        "pos": "verb",
+        "bangla": "শক্তিশালী করা, সমর্থন জোগানো",
+        "examTags": [
+          "IBA",
+          "Bank",
+          "BCS"
+        ],
+        "primaryNote": "Strengthen, Support, Reinforce",
+        "secondaryNote": "Undermine, Weaken",
+        "example": "Higher remittance inflows helped bolster the central bank's reserves.",
+        "exampleBn": "অধিক রেমিট্যান্স প্রবাহ কেন্দ্রীয় ব্যাংকের রিজার্ভ শক্তিশালী করতে সাহায্য করেছে।",
+        "mcqQuestion": "Which word is the antonym of 'Bolster'?",
+        "mcqAnswer": "Undermine",
+        "mcqDistractors": [
+          "Support",
+          "Boost",
+          "Fortify"
+        ]
+      },
+      {
+        "id": "synonyms-25-4",
+        "word": "Deter",
+        "pos": "verb",
+        "bangla": "নিরুৎসাহিত করা, বিরত রাখা",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Discourage, Prevent, Dissuade",
+        "secondaryNote": "Encourage, Prompt",
+        "example": "Strict traffic fines are intended to deter reckless highway driving.",
+        "exampleBn": "মহাসড়কে বেপরোয়া গাড়ি চালানো থেকে বিরত রাখতে কঠোর জরিমানা করা হয়।",
+        "mcqQuestion": "What is the synonym of 'Deter'?",
+        "mcqAnswer": "Discourage",
+        "mcqDistractors": [
+          "Inspire",
+          "Urge",
+          "Assist"
+        ]
+      },
+      {
+        "id": "synonyms-25-5",
+        "word": "Emulate",
+        "pos": "verb",
+        "bangla": "অনুকরণ করে সমকক্ষ হওয়ার চেষ্টা করা",
+        "examTags": [
+          "BCS",
+          "IBA",
+          "DU"
+        ],
+        "primaryNote": "Imitate, Follow, Mirror",
+        "secondaryNote": "Neglect, Shun",
+        "example": "Young entrepreneurs often try to emulate successful global innovators.",
+        "exampleBn": "তরুণ উদ্যোক্তারা প্রায়ই সফল বৈশ্বিক উদ্ভাবকদের অনুকরণ করার চেষ্টা করেন।",
+        "mcqQuestion": "What is the synonym of 'Emulate'?",
+        "mcqAnswer": "Imitate",
+        "mcqDistractors": [
+          "Avoid",
+          "Reject",
+          "Criticize"
+        ]
+      },
+      {
+        "id": "synonyms-25-6",
+        "word": "Feasible",
+        "pos": "adj",
+        "bangla": "বাস্তবায়নযোগ্য, সম্ভবপর",
+        "examTags": [
+          "BCS",
+          "Bank",
+          "GST"
+        ],
+        "primaryNote": "Workable, Practical, Viable",
+        "secondaryNote": "Impractical, Impossible",
+        "example": "Engineers confirmed that the solar irrigation project is economically feasible.",
+        "exampleBn": "প্রকৌশলীরা নিশ্চিত করেছেন যে সৌর সেচ প্রকল্পটি অর্থনৈতিকভাবে বাস্তবায়নযোগ্য।",
+        "mcqQuestion": "Which word is the antonym of 'Feasible'?",
+        "mcqAnswer": "Impractical",
+        "mcqDistractors": [
+          "Viable",
+          "Possible",
+          "Workable"
+        ]
+      },
+      {
+        "id": "synonyms-25-7",
+        "word": "Hamper",
+        "pos": "verb",
+        "bangla": "বাধাগ্রস্ত করা, ব্যাহত করা",
+        "examTags": [
+          "BCS",
+          "DU",
+          "Primary"
+        ],
+        "primaryNote": "Hinder, Obstruct, Impede",
+        "secondaryNote": "Facilitate, Aid",
+        "example": "Dense winter fog can severely hamper ferry movement on rivers.",
+        "exampleBn": "ঘন শীতকালীন কুয়াশা নদীতে ফেরি চলাচল মারাত্মকভাবে ব্যাহত করতে পারে।",
+        "mcqQuestion": "What is the antonym of 'Hamper'?",
+        "mcqAnswer": "Facilitate",
+        "mcqDistractors": [
+          "Obstruct",
+          "Delay",
+          "Block"
+        ]
+      },
+      {
+        "id": "synonyms-25-8",
+        "word": "Impair",
+        "pos": "verb",
+        "bangla": "ক্ষতিগ্রস্ত করা, দুর্বল করা",
+        "examTags": [
+          "BCS",
+          "Medical",
+          "Bank"
+        ],
+        "primaryNote": "Damage, Weaken, Diminish",
+        "secondaryNote": "Enhance, Improve",
+        "example": "Chronic lack of sleep can seriously impair memory and concentration.",
+        "exampleBn": "দীর্ঘস্থায়ী ঘুমের অভাব স্মৃতিশক্তি ও মনোযোগ মারাত্মকভাবে ক্ষতিগ্রস্ত করতে পারে।",
+        "mcqQuestion": "What is the synonym of 'Impair'?",
+        "mcqAnswer": "Damage",
+        "mcqDistractors": [
+          "Repair",
+          "Boost",
+          "Heal"
+        ]
+      },
+      {
+        "id": "synonyms-25-9",
+        "word": "Nuance",
+        "pos": "noun",
+        "bangla": "সূক্ষ্ম পার্থক্য বা ভাবার্থ",
+        "examTags": [
+          "IBA",
+          "DU",
+          "Bank"
+        ],
+        "primaryNote": "Subtlety, Shade, Distinction",
+        "secondaryNote": "Obviousness, Coarseness",
+        "example": "Skilled translators capture every cultural nuance of the original poem.",
+        "exampleBn": "দক্ষ অনুবাদকেরা মূল কবিতার প্রতিটি সাংস্কৃতিক সূক্ষ্মতা ফুটিয়ে তোলেন।",
+        "mcqQuestion": "What is the synonym of 'Nuance'?",
+        "mcqAnswer": "Subtlety",
+        "mcqDistractors": [
+          "Blunder",
+          "Noise",
+          "Crowd"
+        ]
+      },
+      {
+        "id": "synonyms-25-10",
+        "word": "Tenacious",
+        "pos": "adj",
+        "bangla": "নাছোড়বান্দা, দৃঢ়সংকল্প",
+        "examTags": [
+          "BCS",
+          "IBA",
+          "Bank"
+        ],
+        "primaryNote": "Persistent, Determined, Resolute",
+        "secondaryNote": "Weak, Yielding",
+        "example": "Her tenacious pursuit of justice eventually changed the unfair policy.",
+        "exampleBn": "ন্যায়বিচারের প্রতি তার দৃঢ়সংকল্প প্রচেষ্টা অবশেষে অন্যায্য নীতিটি বদলে দিয়েছে।",
+        "mcqQuestion": "Which word is the antonym of 'Tenacious'?",
+        "mcqAnswer": "Yielding",
+        "mcqDistractors": [
+          "Firm",
+          "Stubborn",
+          "Determined"
+        ]
+      }
+    ]
+  }
+]

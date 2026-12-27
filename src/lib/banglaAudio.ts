@@ -238,6 +238,7 @@ export function playBanglaMeaning(params: {
   file: string;
   index: number;
   text: string;
+  rate?: number;
   onEnded?: () => void;
 }) {
   if (typeof window === "undefined") return;
@@ -252,9 +253,11 @@ export function playBanglaMeaning(params: {
     return;
   }
 
+  const fallbackRate = params.rate ? Math.min(1.5, Math.max(0.75, params.rate * 1.18)) : 1.28;
+
   // Dynamic Bangla text with no R2 slot uses live Bangla MP3 TTS endpoint directly
   if (params.index < 0) {
-    playBanglaText(trimmed, 1.32, params.onEnded);
+    playBanglaText(trimmed, params.rate ? fallbackRate : 1.32, params.onEnded);
     return;
   }
 
@@ -264,19 +267,28 @@ export function playBanglaMeaning(params: {
   // For missions: if R2 MP3 isn't preloaded yet, play live Bangla MP3 synchronously inside user click gesture
   // so Safari/Chrome never loses gesture activation on a 404 fallback!
   if (missingAudioUrls.has(url) || (params.stage === "missions" && !cachedR2)) {
-    playBanglaText(trimmed, 1.28, params.onEnded);
+    playBanglaText(trimmed, fallbackRate, params.onEnded);
     return;
   }
 
   const playbackSrc = cachedR2 ?? url;
+  const r2Rate =
+    params.rate ??
+    (params.stage === "missions"
+      ? 1.12
+      : params.stage.startsWith("ielts")
+        ? 1
+        : params.stage === "patterns"
+          ? 1.06
+          : 1);
 
   playAudioUrl(
     playbackSrc,
     () => {
       missingAudioUrls.add(url);
-      playBanglaText(trimmed, 1.28, params.onEnded);
+      playBanglaText(trimmed, fallbackRate, params.onEnded);
     },
-    params.stage === "missions" ? 1.12 : params.stage === "patterns" ? 1.06 : 1,
+    r2Rate,
     params.onEnded
   );
 }

@@ -134,19 +134,27 @@ export default function FreeResourcesPage() {
       <div className="pointer-events-none absolute -left-20 top-12 h-72 w-72 rounded-full bg-cyan-400/20 blur-3xl" />
       <div className="pointer-events-none absolute -right-24 bottom-0 h-80 w-80 rounded-full bg-emerald-300/15 blur-3xl" />
 
-      <main className="relative z-10 mx-auto w-full max-w-6xl px-4 py-10 sm:px-6 lg:px-8">
-        <div className="rounded-3xl border border-cyan-200/20 bg-gradient-to-br from-slate-900/80 via-slate-900/70 to-[#122531]/70 p-8 shadow-2xl shadow-black/35 backdrop-blur-xl">
-          <div className="mb-8 border-b border-white/10 pb-6">
-            <p className="text-xs font-semibold uppercase tracking-[0.2em] text-cyan-200">Library</p>
-            <h1 className="mt-2 text-4xl font-extrabold text-cyan-100">🎁 Free Resources</h1>
-            <p className="mt-3 text-slate-300">সকল বিনামূল্যে শিক্ষা সামগ্রী ডাউনলোড করুন</p>
-            <div className="mt-4">
+      <main className="relative z-10 mx-auto w-full max-w-6xl px-3 py-6 sm:px-6 sm:py-10 lg:px-8">
+        <div className="rounded-3xl border border-cyan-300/30 bg-gradient-to-b from-cyan-400/14 via-[#0d192a]/95 to-[#070b14]/98 p-5 shadow-2xl shadow-black/55 shadow-[inset_0_1px_0_rgba(255,255,255,0.14)] backdrop-blur-xl sm:p-8">
+          <div className="mb-7 flex flex-col gap-3 border-b border-white/10 pb-6 sm:flex-row sm:items-start sm:justify-between">
+            <div className="min-w-0 flex-1">
+              <p className="text-xs font-semibold uppercase tracking-[0.2em] text-cyan-200">Library</p>
+              <h1 className="mt-1.5 text-2xl font-black text-cyan-100 sm:text-4xl">Free Resources</h1>
+              <p className="mt-2 text-xs text-slate-300 sm:text-sm">সকল বিনামূল্যে শিক্ষা সামগ্রী ডাউনলোড করুন</p>
+            </div>
+            <div className="flex shrink-0 flex-wrap items-center gap-2">
               <Link
                 href="/payment"
                 onClick={() => trackMetaEvent("Lead", { content_name: "Free Resources Upgrade CTA" })}
-                className="inline-flex items-center rounded-lg bg-gradient-to-r from-amber-300 to-amber-400 px-4 py-2 text-sm font-semibold text-[#0f0f1a] shadow-md hover:brightness-105"
+                className="inline-flex items-center rounded-xl bg-amber-400 px-3.5 py-2 text-xs font-black text-[#090d16] shadow-md transition hover:bg-amber-300 sm:text-sm"
               >
                 Upgrade to Premium
+              </Link>
+              <Link
+                href="/dashboard"
+                className="inline-flex items-center rounded-xl border border-white/20 bg-white/10 px-3.5 py-2 text-xs font-bold text-slate-100 transition hover:bg-white/20 sm:text-sm"
+              >
+                ← ড্যাশবোর্ড
               </Link>
             </div>
           </div>

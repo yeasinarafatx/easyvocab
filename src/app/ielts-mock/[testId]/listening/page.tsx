@@ -11,6 +11,7 @@ import {
   type CdiContrast,
   type CdiTextSize,
 } from "@/components/IeltsCdiModals";
+import ExamQuitModal from "@/components/ExamQuitModal";
 import IeltsQuestionBlock from "@/components/IeltsQuestionBlock";
 import IeltsResultPanel from "@/components/IeltsResultPanel";
 import PremiumLockedNotice from "@/components/PremiumLockedNotice";
@@ -55,6 +56,7 @@ export default function IeltsListeningExamPage() {
   const [optionsOpen, setOptionsOpen] = useState(false);
   const [helpOpen, setHelpOpen] = useState(false);
   const [submitModalOpen, setSubmitModalOpen] = useState(false);
+  const [quitModalOpen, setQuitModalOpen] = useState(false);
   const [strictExamMode, setStrictExamMode] = useState(false);
   const [playedParts, setPlayedParts] = useState<Set<number>>(new Set());
 
@@ -367,12 +369,22 @@ export default function IeltsListeningExamPage() {
       <header className={`sticky top-0 z-30 shrink-0 border-b px-3 py-2 sm:px-5 ${theme.headerBg}`}>
         <div className="flex flex-wrap items-center justify-between gap-2">
           <div className="flex min-w-0 items-center gap-2.5">
-            <Link
-              href="/ielts-mock"
-              className={`rounded border px-2 py-1 text-xs font-bold transition hover:opacity-80 ${theme.border} ${theme.subtleBg}`}
-            >
-              ← Exit
-            </Link>
+            {!submitted ? (
+              <button
+                type="button"
+                onClick={() => setQuitModalOpen(true)}
+                className={`cursor-pointer rounded border px-2 py-1 text-xs font-bold transition hover:opacity-80 ${theme.border} ${theme.subtleBg}`}
+              >
+                ← Exit
+              </button>
+            ) : (
+              <Link
+                href="/ielts-mock"
+                className={`rounded border px-2 py-1 text-xs font-bold transition hover:opacity-80 ${theme.border} ${theme.subtleBg}`}
+              >
+                ← Exit
+              </Link>
+            )}
             <span className="rounded bg-[#e11d48] px-2 py-0.5 text-sm font-black tracking-tight text-white">
               IELTS
             </span>
@@ -669,6 +681,15 @@ export default function IeltsListeningExamPage() {
           .map((q) => q.number)}
         flaggedNumbers={Array.from(flagged).sort((a, b) => a - b)}
         onJumpToQuestion={handleJumpToQuestion}
+      />
+      <ExamQuitModal
+        open={quitModalOpen}
+        title="IELTS Listening এক্সাম থেকে বের হবেন?"
+        onStay={() => setQuitModalOpen(false)}
+        onQuit={() => {
+          setQuitModalOpen(false);
+          router.push("/ielts-mock");
+        }}
       />
     </div>
   );

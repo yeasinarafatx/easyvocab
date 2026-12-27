@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <linearGradient id="bgGold" x1="64" y1="0" x2="64" y2="128" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3b2b10"/>
+      <stop offset="55%" stop-color="#17130d"/>
+      <stop offset="100%" stop-color="#090a10"/>
+    </linearGradient>
+    <radialGradient id="topGlow" cx="64" cy="14" r="76" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#fbbf24" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ribbonMain" x1="36" y1="22" x2="92" y2="106" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fef08a"/>
+      <stop offset="38%" stop-color="#fbbf24"/>
+      <stop offset="100%" stop-color="#d97706"/>
+    </linearGradient>
+    <linearGradient id="ribbonShine" x1="40" y1="22" x2="72" y2="70" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="dropShadow" x="20" y="16" width="88" height="104" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="8" stdDeviation="7" flood-color="#000000" flood-opacity="0.55"/>
+    </filter>
+  </defs>
+  <rect width="128" height="128" rx="28" fill="url(#bgGold)"/>
+  <rect width="128" height="128" rx="28" fill="url(#topGlow)"/>
+  <rect x="1.5" y="1.5" width="125" height="125" rx="26.5" stroke="#fcd34d" stroke-opacity="0.35" stroke-width="3"/>
+  <g filter="url(#dropShadow)">
+    <path d="M40 31C40 26.5817 43.5817 23 48 23H80C84.4183 23 88 26.5817 88 31V99.5C88 103.05 83.91 105.05 81.1 102.88L64 89.65L46.9 102.88C44.09 105.05 40 103.05 40 99.5V31Z" fill="url(#ribbonMain)"/>
+    <path d="M44 31C44 28.7909 45.7909 27 48 27H80C82.2091 27 84 28.7909 84 31V49C74 56 54 61 44 59V31Z" fill="url(#ribbonShine)"/>
+    <path d="M48 24.5H80C83.5899 24.5 86.5 27.4101 86.5 31V98.5C86.5 100.8 83.85 102.1 82.02 100.7L64 86.75L45.98 100.7C44.15 102.1 41.5 100.8 41.5 98.5V31C41.5 27.4101 44.4101 24.5 48 24.5Z" stroke="#fef9c3" stroke-opacity="0.5" stroke-width="1.5"/>
+  </g>
+</svg>

@@ -43,6 +43,23 @@ export default function SaveWordButton({
     playSound(nextSaved ? "next" : "prev");
   };
 
+  const BookmarkIcon = ({ size = "h-3.5 w-3.5" }: { size?: string }) => (
+    <svg
+      viewBox="0 0 24 24"
+      fill={saved ? "currentColor" : "none"}
+      stroke="currentColor"
+      strokeWidth={2.2}
+      className={size}
+      aria-hidden
+    >
+      <path
+        strokeLinecap="round"
+        strokeLinejoin="round"
+        d="M17.593 3.322c1.1.128 1.907 1.077 1.907 2.185V21L12 17.25 4.5 21V5.507c0-1.108.806-2.057 1.907-2.185a48.507 48.507 0 0 1 11.186 0Z"
+      />
+    </svg>
+  );
+
   if (mini) {
     return (
       <button
@@ -57,7 +74,7 @@ export default function SaveWordButton({
             : "border-white/20 bg-white/10 text-slate-200 hover:border-amber-300/45 hover:bg-amber-400/12"
         } ${className}`}
       >
-        <span className="text-xs leading-none sm:text-sm">{saved ? "★" : "☆"}</span>
+        <BookmarkIcon size="h-3.5 w-3.5" />
         <span>{saved ? "সেভড" : "সেভ"}</span>
       </button>
     );
@@ -71,13 +88,13 @@ export default function SaveWordButton({
         onClick={handleToggle}
         aria-label={saved ? "পছন্দের লিস্ট থেকে সরান" : "পছন্দের লিস্টে সেভ করুন"}
         title={saved ? "সেভ করা আছে (সরাতে ট্যাপ করুন)" : "পছন্দের শব্দে সেভ করুন"}
-        className={`inline-flex h-9 min-w-[78px] items-center justify-center gap-1 rounded-xl border px-2.5 text-xs font-bold transition-colors duration-150 cursor-pointer sm:h-10 sm:min-w-[92px] sm:px-3 sm:text-sm ${
+        className={`inline-flex h-9 min-w-[78px] items-center justify-center gap-1.5 rounded-xl border px-2.5 text-xs font-bold transition-colors duration-150 cursor-pointer sm:h-10 sm:min-w-[92px] sm:px-3 sm:text-sm ${
           saved
             ? "border-amber-300/60 bg-amber-400/20 text-amber-200 shadow-[0_0_12px_rgba(251,191,36,0.2)]"
             : "border-white/20 bg-white/10 text-slate-200 hover:border-amber-300/45 hover:bg-amber-400/12 hover:text-amber-100"
         } ${className}`}
       >
-        <span className="text-sm leading-none sm:text-base">{saved ? "★" : "☆"}</span>
+        <BookmarkIcon size="h-4 w-4" />
         <span>{saved ? "সেভড" : "সেভ"}</span>
       </button>
     );
@@ -94,7 +111,7 @@ export default function SaveWordButton({
           : "border-white/20 bg-white/10 text-slate-200 hover:border-amber-300/45 hover:bg-amber-400/12 hover:text-amber-100"
       } ${className}`}
     >
-      <span className="text-base leading-none">{saved ? "★" : "☆"}</span>
+      <BookmarkIcon size="h-4 w-4" />
       <span>{saved ? "সেভ করা আছে" : "পছন্দে সেভ করুন"}</span>
     </button>
   );

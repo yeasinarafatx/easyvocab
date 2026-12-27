@@ -4,9 +4,10 @@ import Link from "next/link";
 import { useParams, useRouter } from "next/navigation";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import PremiumLockedNotice from "@/components/PremiumLockedNotice";
+import SaveWordButton from "@/components/SaveWordButton";
 import { trackModuleActivity } from "@/lib/activityTracker";
-import { playBanglaMeaning, stopBanglaAudio } from "@/lib/banglaAudio";
-import { stopEnglishAudio } from "@/lib/englishAudio";
+import { playBanglaMeaning, preloadBanglaAudio, stopBanglaAudio } from "@/lib/banglaAudio";
+import { playEnglishWord, preloadEnglishAudio, stopEnglishAudio } from "@/lib/englishAudio";
 import {
   getIeltsVocabStorageKey,
   IELTS_VOCAB_MODULES,
@@ -17,6 +18,7 @@ import {
 import { fetchPremiumSnapshot, getCachedPremiumSnapshotSync } from "@/lib/premium";
 import { saveLevelProgress } from "@/lib/progressSync";
 import { playSound } from "@/lib/sounds";
+import { recordWeakWord } from "@/lib/weakWords";
 
 type ActiveTab = "learn" | "challenge" | "done";
 type ChallengeStage = "match" | "spotfix";
@@ -34,7 +36,7 @@ export default function IeltsVocabPackPage() {
   const params = useParams<{ packId: string }>();
   const router = useRouter();
   const packId = params?.packId ?? "reading-1";
-  const parsed = parseIeltsVocabPackId(packId);
+  const parsed = useMemo(() => parseIeltsVocabPackId(packId), [packId]);
 
   const initialSnap = getCachedPremiumSnapshotSync();
   const isFreePack = parsed?.packNumber === 1;
@@ -50,6 +52,14 @@ export default function IeltsVocabPackPage() {
   const [tab, setTab] = useState<ActiveTab>("learn");
   const [wordIndex, setWordIndex] = useState(0);
   const [autoAudio, setAutoAudio] = useState(true);
+  const [bnSpeed, setBnSpeed] = useState<0.85 | 1 | 1.15>(() => {
+    if (typeof window === "undefined") return 1;
+    const saved = window.localStorage.getItem("vocabspeak_ielts_bn_speed");
+    if (saved === "0.85") return 0.85;
+    if (saved === "1.15") return 1.15;
+    return 1;
+  });
+  const [showExample, setShowExample] = useState(false);
   const [typingInput, setTypingInput] = useState("");
   const [typingCorrect, setTypingCorrect] = useState(false);
 
@@ -68,11 +78,16 @@ export default function IeltsVocabPackPage() {
   const [spotCursor, setSpotCursor] = useState(0);
   const [spotOptions, setSpotOptions] = useState<string[]>([]);
   const [spotFeedback, setSpotFeedback] = useState<{ correct: boolean; picked: string } | null>(null);
+  const [quitOpen, setQuitOpen] = useState(false);
 
   const [totalAttempts, setTotalAttempts] = useState(0);
   const [correctCount, setCorrectCount] = useState(0);
   const completedSavedRef = useRef(false);
   const timerRef = useRef<number | null>(null);
+  const typingInputRef = useRef<HTMLInputElement | null>(null);
+
+  const audioStage = parsed ? `ielts${parsed.module}` : "ieltsreading";
+  const audioFile = parsed ? `level_${String(parsed.packNumber).padStart(2, "0")}` : "level_01";
 
   const stopAllSpeech = useCallback(() => {
     if (timerRef.current) {
@@ -89,24 +104,45 @@ export default function IeltsVocabPackPage() {
   useEffect(() => () => stopAllSpeech(), [stopAllSpeech]);
 
   const speakEnglish = useCallback(
-    (text: string) => {
-      if (typeof window === "undefined" || !("speechSynthesis" in window) || !text.trim()) return;
-      stopAllSpeech();
-      const utt = new SpeechSynthesisUtterance(text.trim());
-      utt.lang = "en-GB";
-      utt.rate = 0.95;
-      window.speechSynthesis.speak(utt);
-    },
-    [stopAllSpeech]
-  );
-
-  const speakBangla = useCallback(
-    (text: string) => {
+    (text: string, idx: number) => {
       if (!text.trim()) return;
       stopAllSpeech();
-      playBanglaMeaning({ stage: "patterns", file: "level_01", index: -1, text });
+      playEnglishWord({
+        stage: audioStage,
+        file: audioFile,
+        index: idx,
+        text: text.trim(),
+        rate: 1.05,
+      });
     },
-    [stopAllSpeech]
+    [stopAllSpeech, audioStage, audioFile]
+  );
+
+  const cycleBnSpeed = useCallback(() => {
+    setBnSpeed((prev) => {
+      const next: 0.85 | 1 | 1.15 = prev === 1 ? 0.85 : prev === 0.85 ? 1.15 : 1;
+      try {
+        window.localStorage.setItem("vocabspeak_ielts_bn_speed", String(next));
+      } catch {
+        // ignore
+      }
+      return next;
+    });
+  }, []);
+
+  const speakBangla = useCallback(
+    (text: string, idx: number, overrideRate?: number) => {
+      if (!text.trim()) return;
+      stopAllSpeech();
+      playBanglaMeaning({
+        stage: audioStage,
+        file: audioFile,
+        index: idx,
+        text: text.trim(),
+        rate: overrideRate ?? bnSpeed,
+      });
+    },
+    [stopAllSpeech, audioStage, audioFile, bnSpeed]
   );
 
   useEffect(() => {
@@ -198,6 +234,9 @@ export default function IeltsVocabPackPage() {
         setTypingCorrect(false);
         resetChallenge(data.words);
         setLoading(false);
+        const indices = data.words.map((_, i) => i);
+        preloadEnglishAudio(audioStage, audioFile, indices);
+        preloadBanglaAudio(audioStage, audioFile, indices);
       })
       .catch((err) => {
         if (!active) return;
@@ -208,7 +247,7 @@ export default function IeltsVocabPackPage() {
     return () => {
       active = false;
     };
-  }, [packId, parsed, resetChallenge]);
+  }, [packId, parsed, resetChallenge, audioStage, audioFile]);
 
   const words = useMemo(() => packData?.words ?? [], [packData]);
   const activeWord = words[wordIndex];
@@ -236,10 +275,11 @@ export default function IeltsVocabPackPage() {
     }
   }, [tab, passedPack, parsed]);
 
-  const handleGoWord = (nextIdx: number) => {
+  const handleGoWord = (nextIdx: number, opts?: { refocusInput?: boolean }) => {
     stopAllSpeech();
     setTypingInput("");
     setTypingCorrect(false);
+    setShowExample(false);
     if (nextIdx < 0) return;
     if (nextIdx >= words.length) {
       playSound("next");
@@ -249,7 +289,12 @@ export default function IeltsVocabPackPage() {
     playSound(nextIdx > wordIndex ? "next" : "prev");
     setWordIndex(nextIdx);
     if (autoAudio && words[nextIdx]) {
-      speakEnglish(words[nextIdx].word);
+      speakEnglish(words[nextIdx].word, nextIdx);
+    }
+    if (opts?.refocusInput) {
+      window.requestAnimationFrame(() => {
+        typingInputRef.current?.focus();
+      });
     }
   };
 
@@ -264,12 +309,21 @@ export default function IeltsVocabPackPage() {
     }
   };
 
+  const handleTypingKeyDown = (e: React.KeyboardEvent<HTMLInputElement>) => {
+    if (e.key !== "Enter" || !activeWord) return;
+    const isExact = typingInput.trim().toLowerCase() === activeWord.word.trim().toLowerCase();
+    if (typingCorrect || isExact) {
+      e.preventDefault();
+      handleGoWord(wordIndex + 1, { refocusInput: true });
+    }
+  };
+
   const evaluatePair = (leftIdx: number, rightIdx: number) => {
     setTotalAttempts((p) => p + 1);
     if (leftIdx === rightIdx) {
       setCorrectCount((p) => p + 1);
       playSound("swipe");
-      if (words[leftIdx]) speakEnglish(words[leftIdx].word);
+      if (words[leftIdx]) speakEnglish(words[leftIdx].word, leftIdx);
 
       const nextMatched = new Set(matchedSet);
       nextMatched.add(leftIdx);
@@ -292,6 +346,20 @@ export default function IeltsVocabPackPage() {
       }
     } else {
       playSound("prev");
+      const missed = words[leftIdx];
+      if (missed) {
+        recordWeakWord({
+          stage: audioStage,
+          file: audioFile,
+          wordIndex: leftIdx,
+          word: missed.word,
+          bangla: missed.bangla,
+          phonetic: missed.phonetic,
+          pos: missed.pos,
+          example: missed.example,
+          sourceMode: "typing",
+        });
+      }
       setWrongPair({ left: leftIdx, right: rightIdx });
       timerRef.current = window.setTimeout(() => {
         setSelectedLeft(null);
@@ -312,9 +380,20 @@ export default function IeltsVocabPackPage() {
     if (isRight) {
       setCorrectCount((p) => p + 1);
       playSound("swipe");
-      speakEnglish(targetWord.word);
+      speakEnglish(targetWord.word, targetIdx);
     } else {
       playSound("prev");
+      recordWeakWord({
+        stage: audioStage,
+        file: audioFile,
+        wordIndex: targetIdx,
+        word: targetWord.word,
+        bangla: targetWord.bangla,
+        phonetic: targetWord.phonetic,
+        pos: targetWord.pos,
+        example: targetWord.example,
+        sourceMode: "typing",
+      });
     }
     setSpotFeedback({ correct: isRight, picked });
   };
@@ -417,21 +496,31 @@ export default function IeltsVocabPackPage() {
       <div className="pointer-events-none absolute -left-20 top-8 h-72 w-72 rounded-full bg-cyan-400/20 blur-3xl" />
       <div className="pointer-events-none absolute -right-24 bottom-0 h-80 w-80 rounded-full bg-emerald-300/15 blur-3xl" />
 
-      <main className="relative z-10 mx-auto flex min-h-[100dvh] w-full max-w-2xl flex-col justify-center px-2.5 py-3 sm:px-6 sm:py-7">
-        <section className="w-full rounded-2xl border border-cyan-200/20 bg-gradient-to-br from-slate-900/90 via-slate-900/80 to-[#122531]/85 p-3 shadow-2xl shadow-black/45 backdrop-blur-xl sm:rounded-3xl sm:p-6">
+      <main className="relative z-10 mx-auto flex min-h-[100dvh] w-full max-w-3xl flex-col justify-center px-2.5 py-3.5 sm:px-6 sm:py-7">
+        <section className="w-full rounded-2xl border border-cyan-300/30 bg-gradient-to-b from-cyan-400/14 via-[#0d1828]/95 to-[#070b14]/98 px-3 py-3.5 shadow-2xl shadow-black/55 shadow-[inset_0_1px_0_rgba(255,255,255,0.14)] backdrop-blur-xl sm:rounded-3xl sm:p-6">
           {/* Top Bar */}
           <div className="flex items-center justify-between gap-2">
-            <Link
-              href={backHref}
-              onClick={stopAllSpeech}
-              className="shrink-0 rounded-xl border border-white/20 bg-white/10 px-2.5 py-1.5 text-xs font-bold text-slate-100 hover:bg-white/20 sm:px-3.5 sm:py-2"
-            >
-              ← প্যাক
-            </Link>
+            {tab === "challenge" ? (
+              <button
+                type="button"
+                onClick={() => setQuitOpen(true)}
+                className="shrink-0 cursor-pointer rounded-xl border border-white/20 bg-white/10 px-2.5 py-1 text-xs font-bold text-slate-100 hover:bg-white/20 sm:px-3.5 sm:py-1.5"
+              >
+                ← ব্যাক
+              </button>
+            ) : (
+              <Link
+                href={backHref}
+                onClick={stopAllSpeech}
+                className="shrink-0 rounded-xl border border-white/20 bg-white/10 px-2.5 py-1 text-xs font-bold text-slate-100 hover:bg-white/20 sm:px-3.5 sm:py-1.5"
+              >
+                ← প্যাক
+              </Link>
+            )}
             <p className="min-w-0 truncate text-center text-xs font-extrabold text-white sm:text-sm">
               {modMeta?.emoji} Pack {parsed.packNumber}: {packData.title}
             </p>
-            <span className="shrink-0 rounded-lg border border-white/15 bg-white/8 px-2 py-1 text-[11px] font-bold text-slate-300">
+            <span className="shrink-0 rounded-lg border border-white/15 bg-white/8 px-2 py-0.5 text-[11px] font-bold text-slate-300">
               {tab === "learn"
                 ? `${wordIndex + 1}/${words.length}`
                 : tab === "challenge"
@@ -443,14 +532,14 @@ export default function IeltsVocabPackPage() {
           </div>
 
           {/* 2 Clean Tabs: 1. শিখো | 2. ব্যান্ড ৮ চ্যালেঞ্জ */}
-          <div className="mt-3 grid grid-cols-2 gap-1.5 rounded-xl border border-white/10 bg-slate-950/60 p-1">
+          <div className="mt-2 grid grid-cols-2 gap-1.5 rounded-xl border border-white/10 bg-slate-950/60 p-1 sm:mt-3">
             <button
               type="button"
               onClick={() => {
                 stopAllSpeech();
                 setTab("learn");
               }}
-              className={`cursor-pointer rounded-lg px-2.5 py-2 text-xs font-extrabold transition sm:text-sm ${
+              className={`cursor-pointer rounded-lg px-2 py-1.5 text-xs font-extrabold transition sm:py-2 sm:text-sm ${
                 tab === "learn"
                   ? "bg-emerald-400/25 text-emerald-100 shadow-sm"
                   : "text-slate-300 hover:bg-white/10"
@@ -465,7 +554,7 @@ export default function IeltsVocabPackPage() {
                 if (tab === "done") resetChallenge(words);
                 setTab("challenge");
               }}
-              className={`cursor-pointer rounded-lg px-2.5 py-2 text-xs font-extrabold transition sm:text-sm ${
+              className={`cursor-pointer rounded-lg px-2 py-1.5 text-xs font-extrabold transition sm:py-2 sm:text-sm ${
                 tab === "challenge" || tab === "done"
                   ? "bg-gradient-to-r from-cyan-300 to-emerald-300 text-[#0f0f1a] shadow-sm"
                   : "text-slate-300 hover:bg-white/10"
@@ -476,26 +565,30 @@ export default function IeltsVocabPackPage() {
           </div>
 
           {/* ================================================================
-              TAB 1: 1-GLANCE BAND 5.5 -> BAND 8.0 STUDY CARD + OPTIONAL SPELLING
+              TAB 1: 1-GLANCE BAND 5.5 -> BAND 8.0 STUDY CARD (FITS 1 PHONE SCREEN)
              ================================================================ */}
           {tab === "learn" && activeWord ? (
-            <div className="mt-3.5 space-y-3">
+            <div className="mt-2 space-y-2 sm:mt-3 sm:space-y-3">
               {/* Main Upgrade Card */}
-              <div className="rounded-2xl border border-cyan-300/30 bg-gradient-to-br from-[#172d40] via-[#132232] to-[#122b34] p-4 shadow-xl sm:p-5">
-                {/* Top Header Row: Band 5.5 -> Band 8.0 + Audio Buttons (Full-Width Text Below) */}
-                <div className="flex flex-wrap items-center justify-between gap-2 border-b border-white/10 pb-2.5">
-                  <div className="flex items-center gap-1.5 text-[11px] font-bold">
-                    <span className="rounded-md border border-rose-300/30 bg-rose-500/15 px-2 py-0.5 text-rose-200 line-through">
-                      {activeWord.band6}
+              <div className="rounded-2xl border border-cyan-300/35 bg-gradient-to-b from-cyan-400/16 via-[#0c1a2a]/95 to-[#070b14]/98 p-2.5 shadow-xl shadow-black/45 shadow-[inset_0_1px_0_rgba(255,255,255,0.12)] sm:p-5">
+                {/* Top Row: POS + IPA + Audio Controls */}
+                <div className="flex flex-wrap items-center justify-between gap-1.5 border-b border-white/10 pb-2">
+                  <div className="flex min-w-0 items-center gap-1.5">
+                    <span className="shrink-0 rounded-md border border-cyan-300/35 bg-cyan-400/15 px-1.5 py-0.5 text-[10px] font-extrabold uppercase text-cyan-200">
+                      {activeWord.pos}
                     </span>
-                    <span className="text-emerald-300">→ Band 8.0</span>
+                    {activeWord.phonetic ? (
+                      <span className="truncate font-mono text-[11px] font-semibold text-cyan-200/85 sm:text-xs">
+                        {activeWord.phonetic}
+                      </span>
+                    ) : null}
                   </div>
 
-                  <div className="flex items-center gap-1">
+                  <div className="flex shrink-0 items-center gap-1">
                     <button
                       type="button"
                       onClick={() => setAutoAudio((v) => !v)}
-                      className={`cursor-pointer rounded-lg border px-2 py-1 text-[10.5px] font-bold ${
+                      className={`cursor-pointer rounded-lg border px-1.5 py-1 text-[10px] font-bold sm:px-2 sm:text-[11px] ${
                         autoAudio
                           ? "border-cyan-300/45 bg-cyan-400/18 text-cyan-100"
                           : "border-white/15 bg-white/8 text-slate-400"
@@ -505,70 +598,105 @@ export default function IeltsVocabPackPage() {
                     </button>
                     <button
                       type="button"
-                      onClick={() => speakEnglish(activeWord.word)}
-                      className="cursor-pointer rounded-lg border border-white/20 bg-white/12 px-2 py-1 text-[11px] font-bold text-white hover:bg-white/20"
+                      onClick={() => speakEnglish(activeWord.word, wordIndex)}
+                      className="cursor-pointer rounded-lg border border-white/20 bg-white/12 px-2 py-1 text-[10.5px] font-bold text-white hover:bg-white/20 sm:px-2.5 sm:text-[11px]"
                     >
                       🔊 EN
                     </button>
                     <button
                       type="button"
-                      onClick={() => speakBangla(activeWord.bangla)}
-                      className="cursor-pointer rounded-lg border border-emerald-300/35 bg-emerald-400/15 px-2 py-1 text-[11px] font-bold text-emerald-200 hover:bg-emerald-400/25"
+                      onClick={() => speakBangla(activeWord.bangla, wordIndex)}
+                      className="cursor-pointer rounded-lg border border-emerald-300/35 bg-emerald-400/15 px-2 py-1 text-[10.5px] font-bold text-emerald-200 hover:bg-emerald-400/25 sm:px-2.5 sm:text-[11px]"
                     >
                       🔊 বাংলা
                     </button>
+                    <button
+                      type="button"
+                      onClick={cycleBnSpeed}
+                      title="বাংলা অডিও স্পিড পরিবর্তন করুন (স্লো / স্বাভাবিক / ফাস্ট)"
+                      className="cursor-pointer rounded-lg border border-amber-300/35 bg-amber-400/12 px-1.5 py-1 text-[10px] font-extrabold text-amber-200 hover:bg-amber-400/25 sm:px-2 sm:text-[11px]"
+                    >
+                      {bnSpeed === 0.85 ? "🐢 স্লো" : bnSpeed === 1.15 ? "⚡ ফাস্ট" : "1x"}
+                    </button>
+                    <SaveWordButton
+                      mini
+                      wordData={{
+                        stage: audioStage,
+                        file: audioFile,
+                        wordIndex,
+                        word: activeWord.word,
+                        bangla: activeWord.bangla,
+                        phonetic: activeWord.phonetic,
+                        pos: activeWord.pos,
+                        example: activeWord.example,
+                        example_bn: activeWord.exampleBn,
+                      }}
+                    />
                   </div>
                 </div>
 
-                {/* Word + IPA + Bangla */}
-                <div className="mt-3">
-                  <div className="flex flex-wrap items-baseline gap-2">
-                    <h1 className="break-words text-2xl font-black tracking-wide text-white sm:text-3xl">
-                      {activeWord.word}
-                    </h1>
-                    <span className="rounded-md border border-cyan-300/30 bg-cyan-400/12 px-2 py-0.5 text-[10px] font-bold uppercase text-cyan-200">
-                      {activeWord.pos}
+                {/* Symmetrical Full-Width Band 5.5 -> Band 8.0 Upgrade (Zero Mid-Word Wrapping) */}
+                <div className="mt-2.5 space-y-2">
+                  {/* Band 5.5 Simple Row */}
+                  <div className="flex items-center justify-between gap-2 rounded-xl border border-amber-300/25 bg-amber-400/[0.08] px-3 py-1.5">
+                    <span className="shrink-0 text-[10px] font-extrabold uppercase tracking-wider text-amber-200/90">
+                      Band 5.5
+                    </span>
+                    <span className="min-w-0 text-right text-xs font-bold text-amber-100 sm:text-sm">
+                      {activeWord.band6}
                     </span>
                   </div>
-                  <div className="mt-1 flex flex-wrap items-baseline gap-x-3 gap-y-0.5">
-                    <p className="text-lg font-extrabold text-emerald-300 sm:text-xl">
+
+                  {/* Band 8.0 Hero Box (Full Width + Bangla Meaning Right Below) */}
+                  <div className="rounded-xl border border-emerald-300/40 bg-emerald-400/[0.11] px-3 py-2.5 text-center sm:py-3.5">
+                    <p className="text-[10px] font-extrabold uppercase tracking-widest text-emerald-300">
+                      ✨ Band 8.0 Upgrade
+                    </p>
+                    <h1 className="mt-1 text-xl font-black tracking-wide text-white sm:text-2xl">
+                      {activeWord.word}
+                    </h1>
+                    <p className="mt-1 text-sm font-extrabold text-emerald-300 sm:text-base">
                       {activeWord.bangla}
                     </p>
-                    {activeWord.phonetic ? (
-                      <p className="font-mono text-xs font-semibold text-cyan-200/85">
-                        {activeWord.phonetic}
-                      </p>
-                    ) : null}
                   </div>
                 </div>
 
-                {/* Power Collocation */}
-                <div className="mt-3 rounded-xl border border-amber-300/25 bg-amber-400/[0.08] px-3 py-2">
-                  <p className="text-[10px] font-extrabold uppercase tracking-wider text-amber-200">
-                    📌 IELTS Collocation (রেডি ফ্রেজ)
-                  </p>
-                  <p className="mt-0.5 text-xs font-extrabold text-white sm:text-sm">
-                    {activeWord.collocation}
-                  </p>
+                {/* Short Power Phrase (Collocation) + Optional 1-Tap Example */}
+                <div className="mt-2 rounded-xl border border-white/10 bg-slate-950/55 px-3 py-2">
+                  <div className="flex items-center justify-between gap-2">
+                    <p className="min-w-0 text-xs font-bold text-slate-100 sm:text-sm">
+                      <span className="text-amber-300">📌</span> {activeWord.collocation}
+                    </p>
+                    <button
+                      type="button"
+                      onClick={() => setShowExample((v) => !v)}
+                      className="shrink-0 cursor-pointer rounded-md border border-white/15 bg-white/8 px-2 py-0.5 text-[10px] font-bold text-cyan-200 hover:bg-white/15"
+                    >
+                      {showExample ? "লুকান ▴" : "বাক্য ▾"}
+                    </button>
+                  </div>
+                  {showExample ? (
+                    <div className="mt-1.5 border-t border-white/10 pt-1.5">
+                      <p className="text-xs font-semibold leading-snug text-white sm:text-sm">
+                        {activeWord.example}
+                      </p>
+                      <p className="mt-0.5 text-[11px] font-medium leading-snug text-cyan-200/95 sm:text-xs">
+                        {activeWord.exampleBn}
+                      </p>
+                    </div>
+                  ) : null}
                 </div>
 
-                {/* 1-Line Real IELTS Example */}
-                <div className="mt-2.5 rounded-xl border border-white/10 bg-slate-950/55 px-3 py-2.5">
-                  <p className="text-xs font-bold leading-snug text-white sm:text-sm">
-                    {activeWord.example}
-                  </p>
-                  <p className="mt-1 text-[11.5px] font-semibold leading-snug text-cyan-200/95">
-                    {activeWord.exampleBn}
-                  </p>
-                </div>
-
-                {/* Optional Spelling Practice Box (Never Forces Mobile Keyboard) */}
-                <div className="mt-3 flex items-center gap-2">
+                {/* Compact Optional Spelling Practice */}
+                <div className="mt-2 flex items-center gap-1.5 sm:mt-2.5 sm:gap-2">
                   <input
+                    ref={typingInputRef}
                     type="text"
+                    enterKeyHint="next"
                     value={typingInput}
                     onChange={(e) => handleTypingChange(e.target.value)}
-                    placeholder={`⌨️ বানান প্র্যাকটিস (ঐচ্ছিক): ${activeWord.word}`}
+                    onKeyDown={handleTypingKeyDown}
+                    placeholder="এখানে বানান লিখুন..."
                     autoComplete="off"
                     spellCheck={false}
                     className={`min-w-0 flex-1 rounded-xl border px-3 py-2 text-xs font-bold focus:outline-none sm:text-sm ${
@@ -578,27 +706,31 @@ export default function IeltsVocabPackPage() {
                     }`}
                   />
                   {typingCorrect ? (
-                    <span className="shrink-0 rounded-lg border border-emerald-300/50 bg-emerald-400/20 px-2.5 py-2 text-xs font-extrabold text-emerald-200">
-                      ✓ ঠিক!
-                    </span>
+                    <button
+                      type="button"
+                      onClick={() => handleGoWord(wordIndex + 1, { refocusInput: true })}
+                      className="shrink-0 cursor-pointer rounded-lg border border-emerald-300/60 bg-emerald-400/25 px-2.5 py-2 text-[11px] font-extrabold text-emerald-100 hover:bg-emerald-400/35 sm:text-xs"
+                    >
+                      ✓ Enter ↵
+                    </button>
                   ) : null}
                 </div>
               </div>
 
               {/* Navigation */}
-              <div className="grid grid-cols-2 gap-2.5">
+              <div className="grid grid-cols-2 gap-2">
                 <button
                   type="button"
                   disabled={wordIndex === 0}
                   onClick={() => handleGoWord(wordIndex - 1)}
-                  className="cursor-pointer rounded-xl border border-white/20 bg-white/10 px-4 py-2.5 text-xs font-bold text-slate-100 hover:bg-white/20 disabled:opacity-35 sm:text-sm"
+                  className="cursor-pointer rounded-xl border border-white/20 bg-white/10 px-3 py-2 text-xs font-bold text-slate-100 hover:bg-white/20 disabled:opacity-35 sm:px-4 sm:py-2.5 sm:text-sm"
                 >
                   ← Previous
                 </button>
                 <button
                   type="button"
                   onClick={() => handleGoWord(wordIndex + 1)}
-                  className="cursor-pointer rounded-xl bg-gradient-to-r from-cyan-300 to-emerald-300 px-4 py-2.5 text-xs font-extrabold text-[#0f0f1a] shadow-lg hover:brightness-110 sm:text-sm"
+                  className="cursor-pointer rounded-xl bg-gradient-to-r from-cyan-300 to-emerald-300 px-3 py-2 text-xs font-extrabold text-[#0f0f1a] shadow-lg hover:brightness-110 sm:px-4 sm:py-2.5 sm:text-sm"
                 >
                   {wordIndex < words.length - 1 ? "Next →" : "🎮 চ্যালেঞ্জ শুরু →"}
                 </button>
@@ -822,6 +954,56 @@ export default function IeltsVocabPackPage() {
           ) : null}
         </section>
       </main>
+
+      {quitOpen ? (
+        <div
+          className="fixed inset-0 z-50 flex items-center justify-center bg-black/75 p-3 backdrop-blur-sm"
+          onClick={() => setQuitOpen(false)}
+        >
+          <div
+            role="dialog"
+            aria-modal="true"
+            onClick={(e) => e.stopPropagation()}
+            className="flex max-h-[90dvh] w-full max-w-sm flex-col overflow-hidden rounded-2xl border border-rose-400/40 bg-slate-900 text-slate-100 shadow-2xl"
+          >
+            <div className="flex shrink-0 items-center justify-between border-b border-white/10 px-4 py-3">
+              <h3 className="text-sm font-extrabold text-rose-200">চ্যালেঞ্জ থেকে বের হবেন?</h3>
+              <button
+                type="button"
+                onClick={() => setQuitOpen(false)}
+                className="flex h-7 w-7 cursor-pointer items-center justify-center rounded-full bg-white/10 text-xs font-bold"
+              >
+                ✕
+              </button>
+            </div>
+            <div className="p-4 text-center">
+              <p className="text-xs font-semibold leading-relaxed text-slate-200 sm:text-sm">
+                এখন ব্যাক করলে চলমান চ্যালেঞ্জের স্কোর সেভ হবে না। আপনি কি বের হতে চান?
+              </p>
+            </div>
+            <div className="flex shrink-0 gap-2 border-t border-white/10 bg-slate-950/50 p-3">
+              <button
+                type="button"
+                onClick={() => setQuitOpen(false)}
+                className="flex-1 cursor-pointer rounded-xl bg-gradient-to-r from-cyan-300 to-emerald-300 py-2 text-xs font-black text-[#0f0f1a]"
+              >
+                চালিয়ে যান
+              </button>
+              <button
+                type="button"
+                onClick={() => {
+                  stopAllSpeech();
+                  setQuitOpen(false);
+                  router.push(backHref);
+                }}
+                className="flex-1 cursor-pointer rounded-xl border border-rose-400/45 bg-rose-500/20 py-2 text-xs font-extrabold text-rose-100"
+              >
+                হ্যাঁ, বের হন
+              </button>
+            </div>
+          </div>
+        </div>
+      ) : null}
     </div>
   );
 }
