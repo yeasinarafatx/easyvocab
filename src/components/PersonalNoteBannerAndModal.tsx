@@ -5,10 +5,11 @@ import { supabase } from "@/lib/supabase";
 
 type PersonalNote = {
   email: string;
-  title: string;
-  message: string;
   bannerText: string;
   bannerVisible?: boolean;
+  popupId?: string;
+  title: string;
+  message: string;
   popupEnabled?: boolean;
   popupMode?: "once" | "every_visit";
   updatedAt: string;
@@ -48,17 +49,19 @@ export default function PersonalNoteBannerAndModal({
 
         if (typeof window !== "undefined") {
           const hideKey = `vocabspeak_note_hide_banner_${fetched.email}`;
-          const muteKey = `vocabspeak_note_mute_popup_${fetched.updatedAt}`;
+          const popIdentifier = fetched.popupId || fetched.updatedAt;
+          const muteKey = `vocabspeak_note_mute_popup_${popIdentifier}`;
           const isHidden = window.localStorage.getItem(hideKey) === "1";
           const isMuted = window.localStorage.getItem(muteKey) === "1";
           setBannerHiddenByUser(isHidden);
           setPopupMutedByUser(isMuted);
 
-          const isPopupEnabled = fetched.popupEnabled !== false;
-          const mode = fetched.popupMode === "once" ? "once" : "every_visit";
+          const hasPopupMessage = Boolean(fetched.message?.trim());
+          const isPopupEnabled = fetched.popupEnabled !== false && hasPopupMessage;
+          const mode = fetched.popupMode === "every_visit" ? "every_visit" : "once";
 
           if (showPopup && isPopupEnabled && !isMuted) {
-            const seenKey = `vocabspeak_personal_note_seen_${fetched.updatedAt}`;
+            const seenKey = `vocabspeak_personal_popup_seen_${popIdentifier}`;
             const storage = mode === "once" ? window.localStorage : window.sessionStorage;
             if (!storage.getItem(seenKey)) {
               setModalOpen(true);
@@ -79,7 +82,9 @@ export default function PersonalNoteBannerAndModal({
 
   if (!note) return null;
 
-  const isBannerAllowedByAdmin = note.bannerVisible !== false;
+  const hasBannerText = Boolean(note.bannerText?.trim());
+  const isBannerAllowedByAdmin = note.bannerVisible !== false && hasBannerText;
+  const popIdentifier = note.popupId || note.updatedAt;
 
   const handleToggleBannerHide = () => {
     const next = !bannerHiddenByUser;
@@ -97,7 +102,7 @@ export default function PersonalNoteBannerAndModal({
     const next = !popupMutedByUser;
     setPopupMutedByUser(next);
     try {
-      const muteKey = `vocabspeak_note_mute_popup_${note.updatedAt}`;
+      const muteKey = `vocabspeak_note_mute_popup_${popIdentifier}`;
       if (next) window.localStorage.setItem(muteKey, "1");
       else window.localStorage.removeItem(muteKey);
     } catch {
@@ -107,38 +112,28 @@ export default function PersonalNoteBannerAndModal({
 
   return (
     <>
+      {/* 1. Calm Lifetime Permanent Text under Profile / Dashboard badges */}
       {isBannerAllowedByAdmin ? (
         bannerHiddenByUser ? (
           <div className={`mt-1.5 flex items-center gap-1.5 ${className}`}>
             <button
               type="button"
               onClick={handleToggleBannerHide}
-              className="inline-flex cursor-pointer items-center gap-1 rounded-full border border-amber-300/30 bg-amber-400/10 px-2.5 py-0.5 text-[10px] font-bold text-amber-200 transition hover:border-amber-300/55 hover:bg-amber-400/20"
-              title="স্পেশাল নোট দেখান"
+              className="inline-flex cursor-pointer items-center gap-1 rounded-full border border-amber-300/25 bg-amber-400/10 px-2.5 py-0.5 text-[10px] font-bold text-amber-200 transition hover:border-amber-300/50 hover:bg-amber-400/20"
+              title="নোট দেখান"
             >
-              <span>💌</span>
+              <span>✨</span>
               <span>নোট দেখুন</span>
             </button>
           </div>
         ) : (
           <div
-            className={`mt-2 flex w-full items-center gap-1.5 rounded-xl border border-amber-300/35 bg-gradient-to-r from-amber-400/14 via-rose-400/10 to-cyan-400/10 px-2.5 py-1.5 shadow-sm ${className}`}
+            className={`mt-2 flex w-full items-center justify-between gap-2 rounded-xl border border-amber-300/30 bg-gradient-to-r from-amber-400/12 via-emerald-400/8 to-cyan-400/10 px-3 py-1.5 shadow-sm ${className}`}
           >
-            <button
-              type="button"
-              onClick={() => setModalOpen(true)}
-              className="flex min-w-0 flex-1 cursor-pointer items-center gap-1.5 text-left text-[11px] font-bold leading-snug text-amber-100 transition hover:text-white sm:text-xs"
-            >
-              <span className="shrink-0">💌</span>
-              <span className="truncate">{note.bannerText || note.message}</span>
-            </button>
-            <button
-              type="button"
-              onClick={() => setModalOpen(true)}
-              className="shrink-0 cursor-pointer rounded-full border border-amber-300/40 bg-amber-400/15 px-2 py-0.5 text-[10px] font-extrabold text-amber-200 transition hover:bg-amber-400/25"
-            >
-              পড়ুন
-            </button>
+            <p className="min-w-0 flex-1 break-words text-[11px] font-semibold leading-snug text-amber-100 sm:text-xs">
+              <span className="mr-1.5">✨</span>
+              <span>{note.bannerText}</span>
+            </p>
             <button
               type="button"
               onClick={handleToggleBannerHide}
@@ -152,7 +147,8 @@ export default function PersonalNoteBannerAndModal({
         )
       ) : null}
 
-      {modalOpen ? (
+      {/* 2. Independent Admin Popup Modal (disappears once seen if mode='once') */}
+      {modalOpen && note.message?.trim() ? (
         <div
           className="fixed inset-0 z-50 flex items-center justify-center bg-black/75 p-2.5 backdrop-blur-sm sm:p-4"
           onClick={() => setModalOpen(false)}
@@ -192,27 +188,19 @@ export default function PersonalNoteBannerAndModal({
               </div>
 
               {/* User Accessibility Controls */}
-              <div className="mt-3 flex flex-wrap items-center justify-between gap-2 text-[11px] text-slate-300">
-                <label className="inline-flex cursor-pointer items-center gap-1.5 font-semibold">
-                  <input
-                    type="checkbox"
-                    checked={popupMutedByUser}
-                    onChange={handleTogglePopupMute}
-                    className="h-3.5 w-3.5 accent-amber-400"
-                  />
-                  <span>অটো পপআপ বন্ধ রাখুন</span>
-                </label>
-
-                {isBannerAllowedByAdmin ? (
-                  <button
-                    type="button"
-                    onClick={handleToggleBannerHide}
-                    className="cursor-pointer font-bold text-cyan-200 underline hover:text-cyan-100"
-                  >
-                    {bannerHiddenByUser ? "ড্যাশবোর্ডে নোট দেখান" : "ড্যাশবোর্ড থেকে লুকান"}
-                  </button>
-                ) : null}
-              </div>
+              {note.popupMode === "every_visit" ? (
+                <div className="mt-3 flex items-center justify-between text-[11px] text-slate-300">
+                  <label className="inline-flex cursor-pointer items-center gap-1.5 font-semibold">
+                    <input
+                      type="checkbox"
+                      checked={popupMutedByUser}
+                      onChange={handleTogglePopupMute}
+                      className="h-3.5 w-3.5 accent-amber-400"
+                    />
+                    <span>এই পপআপ আর দেখাবেন না</span>
+                  </label>
+                </div>
+              ) : null}
             </div>
 
             {/* Pinned Footer */}

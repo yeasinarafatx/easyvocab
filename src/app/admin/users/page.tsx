@@ -49,7 +49,7 @@ export default function AdminUsersPage() {
   const [noteMessage, setNoteMessage] = useState("");
   const [noteBannerVisible, setNoteBannerVisible] = useState(true);
   const [notePopupEnabled, setNotePopupEnabled] = useState(true);
-  const [notePopupMode, setNotePopupMode] = useState<"once" | "every_visit">("every_visit");
+  const [notePopupMode, setNotePopupMode] = useState<"once" | "every_visit">("once");
   const [previewOpen, setPreviewOpen] = useState(false);
   const [savingNote, setSavingNote] = useState(false);
 
@@ -120,8 +120,8 @@ export default function AdminUsersPage() {
       setError("সঠিক ইমেইল দিন।");
       return;
     }
-    if (!noteMessage.trim()) {
-      setError("নোটের মেসেজ লিখুন।");
+    if (!noteBanner.trim() && !noteMessage.trim()) {
+      setError("অন্তত পার্মানেন্ট টেক্সট অথবা পপআপ মেসেজ লিখুন।");
       return;
     }
     setSavingNote(true);
@@ -140,12 +140,13 @@ export default function AdminUsersPage() {
         },
         body: JSON.stringify({
           email: cleanEmail,
-          title: noteTitle.trim() || "তোমার জন্য একটি স্পেশাল নোট 💛",
-          bannerText: noteBanner.trim() || noteMessage.trim(),
-          message: noteMessage.trim(),
+          bannerText: noteBanner.trim(),
           bannerVisible: noteBannerVisible,
+          title: noteTitle.trim() || "তোমার জন্য একটি স্পেশাল নোট 💛",
+          message: noteMessage.trim(),
           popupEnabled: notePopupEnabled,
           popupMode: notePopupMode,
+          issueNewPopup: Boolean(noteMessage.trim()),
         }),
       });
       const payload = (await res.json()) as { ok?: boolean; error?: string };
@@ -419,54 +420,70 @@ export default function AdminUsersPage() {
               </div>
             </div>
 
-            <div className="mt-3">
-              <label className="block text-[11px] font-bold text-slate-300">
-                ড্যাশবোর্ডে ছোট্ট ১-লাইন লেখা (অপশনাল — খালি রাখলে মূল মেসেজই দেখাবে)
-              </label>
+            {/* 1. Lifetime Permanent Text Section */}
+            <div className="mt-3.5 rounded-xl border border-emerald-300/20 bg-emerald-400/[0.04] p-3">
+              <div className="flex flex-wrap items-center justify-between gap-2">
+                <label className="text-xs font-extrabold text-emerald-200">
+                  ১. পার্মানেন্ট টেক্সট (ড্যাশবোর্ড ও প্রোফাইলের নিচে থাকবে)
+                </label>
+                <label className="inline-flex cursor-pointer items-center gap-1.5 text-[11px] font-bold text-slate-200">
+                  <input
+                    type="checkbox"
+                    checked={noteBannerVisible}
+                    onChange={(e) => setNoteBannerVisible(e.target.checked)}
+                    className="h-3.5 w-3.5 accent-emerald-400"
+                  />
+                  <span>দেখান (Visible)</span>
+                </label>
+              </div>
               <input
                 type="text"
                 value={noteBanner}
                 onChange={(e) => setNoteBanner(e.target.value)}
-                placeholder="যেমন: তোমার জন্য সবসময় শুভকামনা 💛"
-                className="mt-1 w-full rounded-xl border border-white/15 bg-slate-950/80 px-3 py-2 text-xs text-white placeholder:text-slate-500 focus:border-amber-300/60 focus:outline-none sm:text-sm"
+                placeholder="যেমন: তোমার জন্য সবসময় শুভকামনা 💛 (বা ছোট্ট কোনো সাজেশন)"
+                className="mt-2 w-full rounded-xl border border-white/15 bg-slate-950/80 px-3 py-2 text-xs text-white placeholder:text-slate-500 focus:border-emerald-300/60 focus:outline-none sm:text-sm"
               />
             </div>
 
-            <div className="mt-3">
-              <label className="block text-[11px] font-bold text-slate-300">সম্পূর্ণ পপআপ মেসেজ</label>
+            {/* 2. Independent Popup Section */}
+            <div className="mt-3 rounded-xl border border-amber-300/20 bg-amber-400/[0.04] p-3">
+              <div className="flex flex-wrap items-center justify-between gap-2">
+                <label className="text-xs font-extrabold text-amber-200">
+                  ২. আলাদা পপআপ মেসেজ (নতুন মেসেজ দিলে ইউজার নতুন পপআপ দেখবে)
+                </label>
+                <label className="inline-flex cursor-pointer items-center gap-1.5 text-[11px] font-bold text-slate-200">
+                  <input
+                    type="checkbox"
+                    checked={notePopupEnabled}
+                    onChange={(e) => setNotePopupEnabled(e.target.checked)}
+                    className="h-3.5 w-3.5 accent-amber-400"
+                  />
+                  <span>পপআপ চালু</span>
+                </label>
+              </div>
+
               <textarea
                 rows={3}
                 value={noteMessage}
                 onChange={(e) => setNoteMessage(e.target.value)}
-                placeholder="আপনার পছন্দের মেসেজ এখানে লিখুন..."
-                className="mt-1 w-full rounded-xl border border-white/15 bg-slate-950/80 px-3 py-2 text-xs text-white placeholder:text-slate-500 focus:border-amber-300/60 focus:outline-none sm:text-sm"
+                placeholder="নতুন কোনো পপআপ মেসেজ লিখুন (একবার দেখার পর চলে যাবে — চাইলে প্রতিবারও সেট করতে পারবেন)..."
+                className="mt-2 w-full rounded-xl border border-white/15 bg-slate-950/80 px-3 py-2 text-xs text-white placeholder:text-slate-500 focus:border-amber-300/60 focus:outline-none sm:text-sm"
               />
-            </div>
-
-            {/* Banner + Popup ON/OFF & Frequency Controls */}
-            <div className="mt-3 flex flex-wrap items-center gap-3 rounded-xl border border-white/10 bg-black/25 px-3 py-2.5">
-              <label className="inline-flex cursor-pointer items-center gap-2 text-xs font-bold text-slate-200">
-                <input
-                  type="checkbox"
-                  checked={noteBannerVisible}
-                  onChange={(e) => setNoteBannerVisible(e.target.checked)}
-                  className="h-4 w-4 accent-emerald-400"
-                />
-                <span>ড্যাশবোর্ডে টেক্সট দেখান</span>
-              </label>
-
-              <label className="inline-flex cursor-pointer items-center gap-2 text-xs font-bold text-slate-200">
-                <input
-                  type="checkbox"
-                  checked={notePopupEnabled}
-                  onChange={(e) => setNotePopupEnabled(e.target.checked)}
-                  className="h-4 w-4 accent-amber-400"
-                />
-                <span>পপআপ চালু রাখুন</span>
-              </label>
 
               {notePopupEnabled ? (
-                <div className="flex items-center gap-1.5">
+                <div className="mt-2 flex flex-wrap items-center gap-2">
+                  <span className="text-[11px] font-bold text-slate-400">কতবার দেখাবে:</span>
+                  <button
+                    type="button"
+                    onClick={() => setNotePopupMode("once")}
+                    className={`cursor-pointer rounded-lg border px-2.5 py-1 text-[11px] font-bold transition ${
+                      notePopupMode === "once"
+                        ? "border-cyan-300/60 bg-cyan-400/20 text-cyan-100"
+                        : "border-white/15 bg-white/5 text-slate-300 hover:bg-white/10"
+                    }`}
+                  >
+                    শুধু একবার (সিন করলে চলে যাবে)
+                  </button>
                   <button
                     type="button"
                     onClick={() => setNotePopupMode("every_visit")}
@@ -477,17 +494,6 @@ export default function AdminUsersPage() {
                     }`}
                   >
                     প্রতিবার অ্যাপ খুললে
-                  </button>
-                  <button
-                    type="button"
-                    onClick={() => setNotePopupMode("once")}
-                    className={`cursor-pointer rounded-lg border px-2.5 py-1 text-[11px] font-bold transition ${
-                      notePopupMode === "once"
-                        ? "border-cyan-300/60 bg-cyan-400/20 text-cyan-100"
-                        : "border-white/15 bg-white/5 text-slate-300 hover:bg-white/10"
-                    }`}
-                  >
-                    শুধু একবার
                   </button>
                 </div>
               ) : null}
