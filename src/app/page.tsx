@@ -190,7 +190,7 @@ export default function Home() {
       <div className="pointer-events-none absolute -right-20 bottom-0 h-80 w-80 rounded-full bg-emerald-300/15 blur-3xl" />
 
       <main className="relative z-10 mx-auto flex min-h-screen w-full max-w-6xl items-start px-3 py-5 sm:px-6 sm:py-10 lg:px-10">
-        <section className="w-full min-w-0 rounded-2xl border border-cyan-200/20 bg-gradient-to-br from-slate-900/80 via-[#1a2030]/78 to-[#10262c]/74 p-4 shadow-2xl shadow-black/35 backdrop-blur-xl sm:rounded-3xl sm:p-8 lg:p-10">
+        <section className="w-full min-w-0 rounded-2xl border border-cyan-300/25 bg-gradient-to-b from-cyan-400/[0.09] via-[#0c1626]/94 to-[#070b14]/98 p-4 shadow-2xl shadow-black/55 shadow-[inset_0_1px_0_rgba(255,255,255,0.14)] backdrop-blur-xl sm:rounded-3xl sm:p-8 lg:p-10">
           {/* logo: show on mobile here (hidden on lg); desktop logo is inside pricing card */}
           <div className="mb-4 flex justify-center sm:mb-6 lg:hidden">
             <img
@@ -248,7 +248,7 @@ export default function Home() {
               />
             </div>
 
-            <div className="flex min-w-0 flex-col rounded-2xl border border-cyan-300/35 bg-gradient-to-b from-slate-900/90 via-[#131d2b]/92 to-slate-950/92 px-4 py-5 shadow-[0_16px_44px_rgba(8,145,178,0.22)] backdrop-blur-xl sm:px-7 sm:py-7">
+            <div className="flex min-w-0 flex-col rounded-2xl border border-cyan-300/40 bg-gradient-to-b from-cyan-400/16 via-[#0d192a]/95 to-[#070b14]/98 px-4 py-5 shadow-2xl shadow-black/50 shadow-[inset_0_1px_0_rgba(255,255,255,0.16)] backdrop-blur-xl sm:px-7 sm:py-7">
               <div className="mb-3 hidden justify-center lg:flex">
                 <img
                   src="/og/og-image.png"
@@ -442,7 +442,7 @@ export default function Home() {
           </section>
 
           <section className="mt-8 border-t border-cyan-200/15 pt-8 sm:mt-14 sm:pt-12">
-            <div className="mx-auto max-w-3xl rounded-2xl border border-cyan-300/30 bg-gradient-to-br from-slate-900/85 via-[#1b2735]/94 to-[#112f36]/88 p-4 text-white shadow-2xl shadow-black/35 backdrop-blur-sm sm:rounded-[2rem] sm:p-7 sm:backdrop-blur-xl">
+            <div className="mx-auto max-w-3xl rounded-2xl border border-cyan-300/35 bg-gradient-to-b from-cyan-400/14 via-[#0d192b]/95 to-[#070b14]/98 p-4 text-white shadow-2xl shadow-black/50 shadow-[inset_0_1px_0_rgba(255,255,255,0.14)] backdrop-blur-xl sm:rounded-[2rem] sm:p-7">
               <div className="flex items-center gap-3 border-b border-cyan-200/20 pb-4 sm:gap-4 sm:pb-5">
                 <img
                   src="/logos/vocabspeak-mark.png"
@@ -496,7 +496,7 @@ export default function Home() {
           </section>
 
           <section className="mt-8 border-t border-cyan-200/15 pt-8 sm:mt-14 sm:pt-12">
-            <div className="relative overflow-hidden rounded-2xl border border-cyan-300/25 bg-gradient-to-br from-slate-900/85 via-[#182433]/90 to-[#10292f]/88 px-3.5 py-5 shadow-2xl shadow-black/30 backdrop-blur-xl sm:rounded-[2rem] sm:px-6 sm:py-8 lg:px-8">
+            <div className="relative overflow-hidden rounded-2xl border border-cyan-300/30 bg-gradient-to-b from-cyan-400/12 via-[#0d192a]/94 to-[#070b14]/98 px-3.5 py-5 shadow-2xl shadow-black/50 shadow-[inset_0_1px_0_rgba(255,255,255,0.14)] backdrop-blur-xl sm:rounded-[2rem] sm:px-6 sm:py-8 lg:px-8">
               <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_top,rgba(34,211,238,0.16),transparent_45%)]" />
               <div className="relative">
                 <div className="mx-auto max-w-2xl text-center">
@@ -550,7 +550,7 @@ export default function Home() {
                   return (
                     <article
                       key={item.id ?? `${item.question}-${index}`}
-                      className="rounded-xl border border-cyan-300/30 bg-gradient-to-br from-slate-900/85 to-[#1b2b38]/95 text-white shadow-lg shadow-black/30 backdrop-blur-sm transition-colors duration-300 hover:border-cyan-200/55 sm:rounded-2xl sm:backdrop-blur-lg"
+                      className="rounded-xl border border-cyan-300/35 bg-gradient-to-b from-cyan-400/14 via-[#0d192a]/94 to-[#070b14]/98 text-white shadow-xl shadow-black/45 shadow-[inset_0_1px_0_rgba(255,255,255,0.14)] backdrop-blur-xl transition-colors duration-300 hover:border-cyan-200/70 sm:rounded-2xl"
                     >
                       <button
                         type="button"
@@ -731,12 +731,31 @@ export default function Home() {
               ))}
             </div>
 
-            <p className="mt-5 font-semibold text-slate-100">
-              Vocab Speak <span className="ml-1.5 rounded-full border border-cyan-300/35 bg-cyan-400/15 px-2 py-0.5 text-[11px] font-bold text-cyan-200">Version 2.8</span>
+            {/* Legal & Trust Footer Links */}
+            <nav
+              aria-label="Legal and company links"
+              className="mt-6 flex flex-wrap items-center justify-center gap-x-5 gap-y-2 border-t border-white/10 pt-5 text-xs font-bold text-slate-200 sm:text-sm"
+            >
+              <Link href="/about" className="transition hover:text-cyan-200">
+                আমাদের সম্পর্কে
+              </Link>
+              <Link href="/terms" className="transition hover:text-cyan-200">
+                শর্তাবলী
+              </Link>
+              <Link href="/refund" className="transition hover:text-cyan-200">
+                অর্থ ফেরত নীতি
+              </Link>
+              <Link href="/privacy" className="transition hover:text-cyan-200">
+                প্রাইভেসি পলিসি
+              </Link>
+            </nav>
+
+            <p className="mt-4 font-semibold text-slate-100">
+              Vocab Speak <span className="ml-1.5 rounded-full border border-cyan-300/35 bg-cyan-400/15 px-2 py-0.5 text-[11px] font-bold text-cyan-200">Version 4.5</span>
             </p>
             <p className="mt-1">© 2026 Vocab Speak. All rights reserved.</p>
 
-            <div className="mx-auto mt-4 max-w-xl rounded-3xl border border-cyan-100/14 bg-slate-900/55 px-4 py-4 shadow-lg shadow-black/25 sm:px-6 sm:py-5">
+            <div className="mx-auto mt-4 max-w-xl rounded-3xl border border-cyan-300/25 bg-gradient-to-b from-cyan-400/12 via-[#0d192a]/92 to-[#070b14]/98 px-4 py-4 shadow-xl shadow-black/45 shadow-[inset_0_1px_0_rgba(255,255,255,0.12)] sm:px-6 sm:py-5">
               <div className="flex flex-col items-center gap-2 text-center">
                 <p className="text-[11px] font-semibold uppercase tracking-[0.28em] text-cyan-100/90 sm:text-xs">
                   Verified payment via

@@ -80,6 +80,7 @@ export default function PaymentPage() {
 
   const [latestRequest, setLatestRequest] = useState<LatestRequest | null>(null);
   const [submitting, setSubmitting] = useState(false);
+  const [agreedToTerms, setAgreedToTerms] = useState(false);
   const [autoVerifying, setAutoVerifying] = useState(false);
   const [unlockedSuccess, setUnlockedSuccess] = useState(false);
   const [copiedNumber, setCopiedNumber] = useState(false);
@@ -703,10 +704,36 @@ export default function PaymentPage() {
                     />
                   </div>
 
+                  {/* Mandatory Legal & Policy Consent Checkbox */}
+                  <label className="flex cursor-pointer items-start gap-2.5 rounded-xl border border-white/15 bg-slate-950/65 p-3 text-xs leading-relaxed text-slate-200 transition hover:border-cyan-300/40">
+                    <input
+                      type="checkbox"
+                      checked={agreedToTerms}
+                      onChange={(e) => setAgreedToTerms(e.target.checked)}
+                      disabled={submitting || autoVerifying || hasPending}
+                      className="mt-0.5 h-4 w-4 shrink-0 cursor-pointer accent-cyan-400"
+                    />
+                    <span>
+                      আমি VocabSpeak-এর{" "}
+                      <Link href="/terms" target="_blank" className="font-bold text-cyan-300 underline hover:text-cyan-200">
+                        শর্তাবলী (Terms)
+                      </Link>
+                      ,{" "}
+                      <Link href="/refund" target="_blank" className="font-bold text-cyan-300 underline hover:text-cyan-200">
+                        রিফান্ড নীতি
+                      </Link>{" "}
+                      এবং{" "}
+                      <Link href="/privacy" target="_blank" className="font-bold text-cyan-300 underline hover:text-cyan-200">
+                        প্রাইভেসি পলিসি
+                      </Link>{" "}
+                      পড়েছি ও সম্মত হচ্ছি। আমি জানি যে এই অ্যাকাউন্ট হস্তান্তরযোগ্য নয় এবং শেয়ার করলে অ্যাকাউন্ট ব্যান হতে পারে।
+                    </span>
+                  </label>
+
                   <button
                     type="submit"
-                    disabled={submitting || autoVerifying || hasPending}
-                    className="w-full cursor-pointer rounded-xl bg-gradient-to-r from-cyan-300 to-emerald-300 px-5 py-3.5 text-sm font-extrabold text-[#0f0f1a] shadow-lg shadow-cyan-500/20 transition hover:brightness-105 active:scale-[0.99] disabled:cursor-not-allowed disabled:opacity-60"
+                    disabled={submitting || autoVerifying || hasPending || !agreedToTerms}
+                    className="w-full cursor-pointer rounded-xl bg-cyan-400 px-5 py-3.5 text-sm font-black text-[#090d16] shadow-lg shadow-cyan-500/20 transition hover:bg-cyan-300 active:scale-[0.99] disabled:cursor-not-allowed disabled:opacity-45"
                   >
                     {submitting
                       ? "সাবমিট হচ্ছে..."
