@@ -8,6 +8,7 @@ type PersonalNote = {
   title: string;
   message: string;
   bannerText: string;
+  bannerVisible?: boolean;
   popupEnabled?: boolean;
   popupMode?: "once" | "every_visit";
   updatedAt: string;
@@ -22,6 +23,8 @@ export default function PersonalNoteBannerAndModal({
 }) {
   const [note, setNote] = useState<PersonalNote | null>(null);
   const [modalOpen, setModalOpen] = useState(false);
+  const [bannerHiddenByUser, setBannerHiddenByUser] = useState(false);
+  const [popupMutedByUser, setPopupMutedByUser] = useState(false);
 
   useEffect(() => {
     let active = true;
@@ -40,17 +43,27 @@ export default function PersonalNoteBannerAndModal({
         const payload = (await res.json()) as { ok?: boolean; note?: PersonalNote | null };
         if (!active || !payload.note) return;
 
-        setNote(payload.note);
+        const fetched = payload.note;
+        setNote(fetched);
 
-        const isPopupEnabled = payload.note.popupEnabled !== false;
-        const mode = payload.note.popupMode === "once" ? "once" : "every_visit";
+        if (typeof window !== "undefined") {
+          const hideKey = `vocabspeak_note_hide_banner_${fetched.email}`;
+          const muteKey = `vocabspeak_note_mute_popup_${fetched.updatedAt}`;
+          const isHidden = window.localStorage.getItem(hideKey) === "1";
+          const isMuted = window.localStorage.getItem(muteKey) === "1";
+          setBannerHiddenByUser(isHidden);
+          setPopupMutedByUser(isMuted);
 
-        if (showPopup && isPopupEnabled && typeof window !== "undefined") {
-          const seenKey = `vocabspeak_personal_note_seen_${payload.note.updatedAt}`;
-          const storage = mode === "once" ? window.localStorage : window.sessionStorage;
-          if (!storage.getItem(seenKey)) {
-            setModalOpen(true);
-            storage.setItem(seenKey, "1");
+          const isPopupEnabled = fetched.popupEnabled !== false;
+          const mode = fetched.popupMode === "once" ? "once" : "every_visit";
+
+          if (showPopup && isPopupEnabled && !isMuted) {
+            const seenKey = `vocabspeak_personal_note_seen_${fetched.updatedAt}`;
+            const storage = mode === "once" ? window.localStorage : window.sessionStorage;
+            if (!storage.getItem(seenKey)) {
+              setModalOpen(true);
+              storage.setItem(seenKey, "1");
+            }
           }
         }
       } catch {
@@ -66,21 +79,78 @@ export default function PersonalNoteBannerAndModal({
 
   if (!note) return null;
 
+  const isBannerAllowedByAdmin = note.bannerVisible !== false;
+
+  const handleToggleBannerHide = () => {
+    const next = !bannerHiddenByUser;
+    setBannerHiddenByUser(next);
+    try {
+      const hideKey = `vocabspeak_note_hide_banner_${note.email}`;
+      if (next) window.localStorage.setItem(hideKey, "1");
+      else window.localStorage.removeItem(hideKey);
+    } catch {
+      // ignore
+    }
+  };
+
+  const handleTogglePopupMute = () => {
+    const next = !popupMutedByUser;
+    setPopupMutedByUser(next);
+    try {
+      const muteKey = `vocabspeak_note_mute_popup_${note.updatedAt}`;
+      if (next) window.localStorage.setItem(muteKey, "1");
+      else window.localStorage.removeItem(muteKey);
+    } catch {
+      // ignore
+    }
+  };
+
   return (
     <>
-      <button
-        type="button"
-        onClick={() => setModalOpen(true)}
-        className={`mt-2 flex w-full cursor-pointer items-center justify-between gap-2 rounded-xl border border-amber-300/35 bg-gradient-to-r from-amber-400/14 via-rose-400/10 to-cyan-400/10 px-2.5 py-1.5 text-left shadow-sm transition hover:border-amber-300/60 hover:brightness-110 active:scale-[0.99] ${className}`}
-      >
-        <span className="flex min-w-0 items-center gap-1.5 text-[11px] font-bold leading-snug text-amber-100 sm:text-xs">
-          <span className="shrink-0">💌</span>
-          <span className="truncate">{note.bannerText || note.message}</span>
-        </span>
-        <span className="shrink-0 rounded-full border border-amber-300/40 bg-amber-400/15 px-2 py-0.5 text-[10px] font-extrabold text-amber-200">
-          পড়ুন
-        </span>
-      </button>
+      {isBannerAllowedByAdmin ? (
+        bannerHiddenByUser ? (
+          <div className={`mt-1.5 flex items-center gap-1.5 ${className}`}>
+            <button
+              type="button"
+              onClick={handleToggleBannerHide}
+              className="inline-flex cursor-pointer items-center gap-1 rounded-full border border-amber-300/30 bg-amber-400/10 px-2.5 py-0.5 text-[10px] font-bold text-amber-200 transition hover:border-amber-300/55 hover:bg-amber-400/20"
+              title="স্পেশাল নোট দেখান"
+            >
+              <span>💌</span>
+              <span>নোট দেখুন</span>
+            </button>
+          </div>
+        ) : (
+          <div
+            className={`mt-2 flex w-full items-center gap-1.5 rounded-xl border border-amber-300/35 bg-gradient-to-r from-amber-400/14 via-rose-400/10 to-cyan-400/10 px-2.5 py-1.5 shadow-sm ${className}`}
+          >
+            <button
+              type="button"
+              onClick={() => setModalOpen(true)}
+              className="flex min-w-0 flex-1 cursor-pointer items-center gap-1.5 text-left text-[11px] font-bold leading-snug text-amber-100 transition hover:text-white sm:text-xs"
+            >
+              <span className="shrink-0">💌</span>
+              <span className="truncate">{note.bannerText || note.message}</span>
+            </button>
+            <button
+              type="button"
+              onClick={() => setModalOpen(true)}
+              className="shrink-0 cursor-pointer rounded-full border border-amber-300/40 bg-amber-400/15 px-2 py-0.5 text-[10px] font-extrabold text-amber-200 transition hover:bg-amber-400/25"
+            >
+              পড়ুন
+            </button>
+            <button
+              type="button"
+              onClick={handleToggleBannerHide}
+              aria-label="নোট লুকান"
+              title="লুকিয়ে রাখুন"
+              className="flex h-5 w-5 shrink-0 cursor-pointer items-center justify-center rounded-full border border-white/15 bg-white/5 text-[10px] font-bold text-slate-300 transition hover:bg-white/15 hover:text-white"
+            >
+              ✕
+            </button>
+          </div>
+        )
+      ) : null}
 
       {modalOpen ? (
         <div
@@ -95,7 +165,7 @@ export default function PersonalNoteBannerAndModal({
           >
             {/* Pinned Header */}
             <div className="flex shrink-0 items-center justify-between gap-2 border-b border-white/10 px-4 py-3">
-              <div className="flex items-center gap-2 min-w-0">
+              <div className="flex min-w-0 items-center gap-2">
                 <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-xl border border-amber-300/40 bg-amber-400/15 text-base">
                   💌
                 </span>
@@ -113,12 +183,35 @@ export default function PersonalNoteBannerAndModal({
               </button>
             </div>
 
-            {/* Scrollable Body (compact so fits 1 screen on phones) */}
+            {/* Body */}
             <div className="overflow-y-auto px-4 py-4 sm:px-5 sm:py-5">
               <div className="rounded-xl border border-amber-300/20 bg-white/[0.04] p-3.5 sm:p-4">
                 <p className="whitespace-pre-line break-words text-sm font-semibold leading-relaxed text-slate-100 sm:text-[15px]">
                   {note.message}
                 </p>
+              </div>
+
+              {/* User Accessibility Controls */}
+              <div className="mt-3 flex flex-wrap items-center justify-between gap-2 text-[11px] text-slate-300">
+                <label className="inline-flex cursor-pointer items-center gap-1.5 font-semibold">
+                  <input
+                    type="checkbox"
+                    checked={popupMutedByUser}
+                    onChange={handleTogglePopupMute}
+                    className="h-3.5 w-3.5 accent-amber-400"
+                  />
+                  <span>অটো পপআপ বন্ধ রাখুন</span>
+                </label>
+
+                {isBannerAllowedByAdmin ? (
+                  <button
+                    type="button"
+                    onClick={handleToggleBannerHide}
+                    className="cursor-pointer font-bold text-cyan-200 underline hover:text-cyan-100"
+                  >
+                    {bannerHiddenByUser ? "ড্যাশবোর্ডে নোট দেখান" : "ড্যাশবোর্ড থেকে লুকান"}
+                  </button>
+                ) : null}
               </div>
             </div>
 

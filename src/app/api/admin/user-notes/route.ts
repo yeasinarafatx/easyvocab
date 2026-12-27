@@ -16,6 +16,7 @@ export type PersonalUserNoteRecord = {
   title: string;
   message: string;
   bannerText: string;
+  bannerVisible: boolean;
   popupEnabled: boolean;
   popupMode: "once" | "every_visit";
   updatedAt: string;
@@ -91,6 +92,7 @@ export async function POST(request: Request) {
       title?: string;
       message?: string;
       bannerText?: string;
+      bannerVisible?: boolean;
       popupEnabled?: boolean;
       popupMode?: "once" | "every_visit";
     };
@@ -99,6 +101,7 @@ export async function POST(request: Request) {
     const message = (body.message || "").trim();
     const title = (body.title || "তোমার জন্য একটি স্পেশাল নোট 💛").trim();
     const bannerText = (body.bannerText || message).trim();
+    const bannerVisible = typeof body.bannerVisible === "boolean" ? body.bannerVisible : true;
     const popupEnabled = typeof body.popupEnabled === "boolean" ? body.popupEnabled : true;
     const popupMode: "once" | "every_visit" = body.popupMode === "once" ? "once" : "every_visit";
 
@@ -115,6 +118,7 @@ export async function POST(request: Request) {
       title,
       message: message || bannerText,
       bannerText,
+      bannerVisible,
       popupEnabled,
       popupMode,
       updatedAt: new Date().toISOString(),

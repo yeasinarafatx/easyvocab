@@ -22,6 +22,7 @@ type PersonalNoteItem = {
   title: string;
   message: string;
   bannerText: string;
+  bannerVisible?: boolean;
   popupEnabled?: boolean;
   popupMode?: "once" | "every_visit";
   updatedAt: string;
@@ -46,6 +47,7 @@ export default function AdminUsersPage() {
   const [noteTitle, setNoteTitle] = useState("তোমার জন্য একটি স্পেশাল নোট 💛");
   const [noteBanner, setNoteBanner] = useState("");
   const [noteMessage, setNoteMessage] = useState("");
+  const [noteBannerVisible, setNoteBannerVisible] = useState(true);
   const [notePopupEnabled, setNotePopupEnabled] = useState(true);
   const [notePopupMode, setNotePopupMode] = useState<"once" | "every_visit">("every_visit");
   const [previewOpen, setPreviewOpen] = useState(false);
@@ -141,6 +143,7 @@ export default function AdminUsersPage() {
           title: noteTitle.trim() || "তোমার জন্য একটি স্পেশাল নোট 💛",
           bannerText: noteBanner.trim() || noteMessage.trim(),
           message: noteMessage.trim(),
+          bannerVisible: noteBannerVisible,
           popupEnabled: notePopupEnabled,
           popupMode: notePopupMode,
         }),
@@ -161,6 +164,33 @@ export default function AdminUsersPage() {
     }
   };
 
+  const handleQuickToggleBanner = async (pn: PersonalNoteItem) => {
+    const { data: sessionData } = await supabase.auth.getSession();
+    const token = sessionData.session?.access_token;
+    if (!token) return;
+    const nextVisible = pn.bannerVisible === false ? true : false;
+    const res = await fetch("/api/admin/user-notes", {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+        Authorization: `Bearer ${token}`,
+      },
+      body: JSON.stringify({
+        email: pn.email,
+        title: pn.title,
+        bannerText: pn.bannerText,
+        message: pn.message,
+        bannerVisible: nextVisible,
+        popupEnabled: pn.popupEnabled !== false,
+        popupMode: pn.popupMode ?? "every_visit",
+      }),
+    });
+    if (res.ok) {
+      setNotice(`${pn.email}-এর ড্যাশবোর্ড টেক্সট ${nextVisible ? "দেখানো (ON)" : "হাইড (OFF)"} করা হয়েছে।`);
+      await loadPersonalNotes(token);
+    }
+  };
+
   const handleQuickTogglePopup = async (pn: PersonalNoteItem) => {
     const { data: sessionData } = await supabase.auth.getSession();
     const token = sessionData.session?.access_token;
@@ -177,12 +207,13 @@ export default function AdminUsersPage() {
         title: pn.title,
         bannerText: pn.bannerText,
         message: pn.message,
+        bannerVisible: pn.bannerVisible !== false,
         popupEnabled: nextEnabled,
         popupMode: pn.popupMode ?? "every_visit",
       }),
     });
     if (res.ok) {
-      setNotice(`${pn.email}-এর পপআপ ${nextEnabled ? "চালু (ON)" : "বন্ধ (OFF)"} করা হয়েছে। (ড্যাশবোর্ড টেক্সট পার্মানেন্ট থাকবে)`);
+      setNotice(`${pn.email}-এর পপআপ ${nextEnabled ? "চালু (ON)" : "বন্ধ (OFF)"} করা হয়েছে।`);
       await loadPersonalNotes(token);
     }
   };
@@ -412,8 +443,18 @@ export default function AdminUsersPage() {
               />
             </div>
 
-            {/* Popup ON/OFF & Frequency Controls */}
+            {/* Banner + Popup ON/OFF & Frequency Controls */}
             <div className="mt-3 flex flex-wrap items-center gap-3 rounded-xl border border-white/10 bg-black/25 px-3 py-2.5">
+              <label className="inline-flex cursor-pointer items-center gap-2 text-xs font-bold text-slate-200">
+                <input
+                  type="checkbox"
+                  checked={noteBannerVisible}
+                  onChange={(e) => setNoteBannerVisible(e.target.checked)}
+                  className="h-4 w-4 accent-emerald-400"
+                />
+                <span>ড্যাশবোর্ডে টেক্সট দেখান</span>
+              </label>
+
               <label className="inline-flex cursor-pointer items-center gap-2 text-xs font-bold text-slate-200">
                 <input
                   type="checkbox"
@@ -421,7 +462,7 @@ export default function AdminUsersPage() {
                   onChange={(e) => setNotePopupEnabled(e.target.checked)}
                   className="h-4 w-4 accent-amber-400"
                 />
-                <span>পপআপ চালু রাখুন (চাইলে যেকোনো সময় অফ করতে পারবেন)</span>
+                <span>পপআপ চালু রাখুন</span>
               </label>
 
               {notePopupEnabled ? (
@@ -489,6 +530,7 @@ export default function AdminUsersPage() {
               <div className="mt-3.5 space-y-2 border-t border-white/10 pt-3">
                 {personalNotes.map((pn) => {
                   const popOn = pn.popupEnabled !== false;
+                  const bannerOn = pn.bannerVisible !== false;
                   return (
                     <div
                       key={pn.email}
@@ -497,6 +539,15 @@ export default function AdminUsersPage() {
                       <div className="min-w-0 flex-1">
                         <div className="flex flex-wrap items-center gap-1.5">
                           <p className="truncate text-xs font-extrabold text-amber-200">{pn.email}</p>
+                          <span
+                            className={`rounded-full border px-2 py-0.5 text-[9.5px] font-bold ${
+                              bannerOn
+                                ? "border-cyan-300/40 bg-cyan-400/15 text-cyan-200"
+                                : "border-slate-500/40 bg-slate-700/30 text-slate-300"
+                            }`}
+                          >
+                            {bannerOn ? "Text: ON" : "Text: Hidden"}
+                          </span>
                           <span
                             className={`rounded-full border px-2 py-0.5 text-[9.5px] font-bold ${
                               popOn
@@ -509,7 +560,18 @@ export default function AdminUsersPage() {
                         </div>
                         <p className="truncate text-[11px] text-slate-300">{pn.bannerText || pn.message}</p>
                       </div>
-                      <div className="flex items-center gap-1.5">
+                      <div className="flex flex-wrap items-center gap-1.5">
+                        <button
+                          type="button"
+                          onClick={() => void handleQuickToggleBanner(pn)}
+                          className={`cursor-pointer rounded-lg border px-2.5 py-1 text-[11px] font-bold ${
+                            bannerOn
+                              ? "border-slate-400/35 bg-white/10 text-slate-200 hover:bg-white/20"
+                              : "border-cyan-300/35 bg-cyan-400/15 text-cyan-200 hover:bg-cyan-400/25"
+                          }`}
+                        >
+                          {bannerOn ? "Hide Text" : "Show Text"}
+                        </button>
                         <button
                           type="button"
                           onClick={() => void handleQuickTogglePopup(pn)}
@@ -528,6 +590,7 @@ export default function AdminUsersPage() {
                             setNoteTitle(pn.title);
                             setNoteBanner(pn.bannerText);
                             setNoteMessage(pn.message);
+                            setNoteBannerVisible(pn.bannerVisible !== false);
                             setNotePopupEnabled(pn.popupEnabled !== false);
                             setNotePopupMode(pn.popupMode === "once" ? "once" : "every_visit");
                           }}
