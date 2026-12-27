@@ -478,51 +478,54 @@ export default function AdminReferralsPage() {
       <div className="pointer-events-none absolute -left-20 top-12 h-72 w-72 rounded-full bg-cyan-400/20 blur-3xl" />
       <div className="pointer-events-none absolute -right-24 bottom-0 h-80 w-80 rounded-full bg-emerald-300/15 blur-3xl" />
 
-      <main className="relative z-10 mx-auto w-full max-w-7xl px-4 py-10 sm:px-6 lg:px-10">
-        <section className="rounded-3xl border border-emerald-200/25 bg-gradient-to-br from-slate-900/80 via-slate-900/72 to-[#122531]/70 p-6 shadow-2xl shadow-black/35 backdrop-blur-xl sm:p-8">
+      <main className="relative z-10 mx-auto w-full max-w-7xl px-3 py-5 sm:px-6 sm:py-10 lg:px-10">
+        <section className="rounded-2xl border border-emerald-300/30 bg-gradient-to-b from-emerald-400/10 via-[#0a151e]/96 to-[#050811]/98 p-4 shadow-2xl shadow-black/60 shadow-[inset_0_1px_0_rgba(255,255,255,0.12)] backdrop-blur-xl sm:rounded-3xl sm:p-8">
           <div className="flex flex-wrap items-center justify-between gap-3 border-b border-white/10 pb-5">
             <div>
-              <p className="text-xs font-semibold uppercase tracking-[0.2em] text-emerald-200">Admin Panel</p>
-              <h1 className="mt-2 text-3xl font-extrabold">Referral Monitor</h1>
-              <p className="mt-2 text-sm text-slate-300">Creator registry, code status, sales ledger, and weekly/monthly payout batches.</p>
+              <p className="text-[11px] font-extrabold uppercase tracking-[0.2em] text-emerald-300">Admin Panel</p>
+              <h1 className="mt-1 text-2xl font-black text-white sm:text-3xl">Referral Monitor</h1>
+              <p className="mt-1 text-xs text-slate-300 sm:text-sm">Creator registry, code status, sales ledger, and weekly/monthly payout batches.</p>
             </div>
             <div className="flex flex-wrap gap-2">
               <button
                 type="button"
                 onClick={() => void loadData()}
-                className="rounded-lg border border-white/25 bg-white/15 px-4 py-2 text-sm font-semibold text-slate-100 transition hover:bg-white/20"
+                className="cursor-pointer rounded-xl border border-emerald-300/35 bg-emerald-400/15 px-3.5 py-2 text-xs font-bold text-emerald-100 transition hover:bg-emerald-400/25 sm:text-sm"
               >
-                Refresh
+                ⟳ Refresh
               </button>
-              <Link href="/admin/reviews" className="rounded-lg border border-amber-300/35 bg-amber-300/12 px-4 py-2 text-sm font-semibold text-amber-100 transition hover:bg-amber-300/20">
-                Payment Review
+              <Link href="/admin/reviews" className="rounded-xl border border-amber-300/35 bg-amber-400/12 px-3.5 py-2 text-xs font-bold text-amber-100 transition hover:bg-amber-400/20 sm:text-sm">
+                🧾 Payment Review
               </Link>
-              <Link href="/dashboard" className="rounded-lg border border-white/25 bg-white/15 px-4 py-2 text-sm font-semibold text-slate-100 transition hover:bg-white/20">
-                Dashboard
+              <Link href="/admin/users" className="rounded-xl border border-cyan-300/35 bg-cyan-400/12 px-3.5 py-2 text-xs font-bold text-cyan-100 transition hover:bg-cyan-400/20 sm:text-sm">
+                👥 Users
+              </Link>
+              <Link href="/dashboard" className="rounded-xl border border-white/20 bg-white/10 px-3.5 py-2 text-xs font-bold text-slate-100 transition hover:bg-white/20 sm:text-sm">
+                ← Dashboard
               </Link>
             </div>
           </div>
 
-          <div className="mt-5 grid gap-3 sm:grid-cols-2 xl:grid-cols-5">
+          <div className="mt-5 grid grid-cols-2 gap-3 sm:grid-cols-3 xl:grid-cols-5">
             {[
-              { label: "Creators", value: totals.creators },
-              { label: "Active Codes", value: totals.activeCreators },
-              { label: "Sales", value: totals.totalSales },
-              { label: "Unpaid Commission", value: `৳${Math.round(totals.unpaidCommission).toLocaleString("en-US")}` },
-              { label: "Paid Commission", value: `৳${Math.round(totals.paidCommission).toLocaleString("en-US")}` },
+              { label: "Creators", value: totals.creators, accent: "border-cyan-300/25 from-cyan-400/12 text-cyan-200" },
+              { label: "Active Codes", value: totals.activeCreators, accent: "border-emerald-300/25 from-emerald-400/12 text-emerald-200" },
+              { label: "Total Sales", value: totals.totalSales, accent: "border-violet-300/25 from-violet-400/12 text-violet-200" },
+              { label: "Unpaid Commission", value: `৳${Math.round(totals.unpaidCommission).toLocaleString("en-US")}`, accent: "border-amber-300/30 from-amber-400/14 text-amber-200" },
+              { label: "Paid Commission", value: `৳${Math.round(totals.paidCommission).toLocaleString("en-US")}`, accent: "border-emerald-300/30 from-emerald-400/14 text-emerald-300" },
             ].map((item) => (
-              <div key={item.label} className="rounded-2xl border border-white/10 bg-white/5 p-4">
-                <p className="text-xs font-semibold uppercase tracking-[0.16em] text-slate-400">{item.label}</p>
-                <p className="mt-2 text-2xl font-extrabold text-cyan-100">{item.value}</p>
+              <div key={item.label} className={`rounded-2xl border bg-gradient-to-b via-[#0b1322]/95 to-[#060912]/98 p-4 shadow-lg shadow-black/40 shadow-[inset_0_1px_0_rgba(255,255,255,0.1)] ${item.accent}`}>
+                <p className="text-[10.5px] font-extrabold uppercase tracking-[0.15em] text-slate-400">{item.label}</p>
+                <p className="mt-1.5 text-xl font-black sm:text-2xl">{item.value}</p>
               </div>
             ))}
           </div>
 
-          {notice ? <p className="mt-4 rounded-xl border border-emerald-300/30 bg-emerald-300/10 px-4 py-3 text-sm text-emerald-100">{notice}</p> : null}
-          {error ? <p className="mt-4 rounded-xl border border-rose-300/30 bg-rose-300/10 px-4 py-3 text-sm text-rose-100">{error}</p> : null}
+          {notice ? <p className="mt-4 rounded-xl border border-emerald-300/35 bg-emerald-400/15 px-4 py-3 text-sm font-semibold text-emerald-100">{notice}</p> : null}
+          {error ? <p className="mt-4 rounded-xl border border-rose-300/35 bg-rose-400/15 px-4 py-3 text-sm font-semibold text-rose-100">{error}</p> : null}
 
-          <div className="mt-8 grid gap-6 lg:grid-cols-[1fr_1.1fr]">
-            <form onSubmit={handleSaveCreator} className="rounded-2xl border border-emerald-200/20 bg-white/5 p-5">
+          <div className="mt-7 grid gap-6 lg:grid-cols-[1fr_1.1fr]">
+            <form onSubmit={handleSaveCreator} className="rounded-2xl border border-emerald-300/25 bg-gradient-to-b from-emerald-400/10 via-[#0b1521]/95 to-[#060912]/98 p-5 shadow-xl shadow-black/45 shadow-[inset_0_1px_0_rgba(255,255,255,0.1)]">
               <div className="flex items-center justify-between gap-3 border-b border-white/10 pb-4">
                 <div>
                   <h2 className="text-xl font-extrabold">Creator Setup</h2>

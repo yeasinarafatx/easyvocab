@@ -5,6 +5,7 @@ import { useRouter } from "next/navigation";
 import { useEffect, useMemo, useState } from "react";
 import AvatarOnboardingModal from "@/components/AvatarOnboardingModal";
 import ProfileShareModal from "@/components/ProfileShareModal";
+import PersonalNoteBannerAndModal from "@/components/PersonalNoteBannerAndModal";
 import PushNotificationPrompt from "@/components/PushNotificationPrompt";
 import {
   extractProfilePrefsFromUser,
@@ -471,6 +472,8 @@ export default function ProfilePage() {
                     🔥 {streak} দিন স্ট্রিক
                   </span>
                 </div>
+
+                <PersonalNoteBannerAndModal showPopup={false} className="mt-2.5 max-w-md" />
               </div>
             </div>
 

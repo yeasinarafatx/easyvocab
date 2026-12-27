@@ -31,27 +31,27 @@ export default function RefundPage() {
           </div>
 
           <div className="mt-6 space-y-4 text-sm leading-7 text-slate-200 sm:text-[15px]">
-            <div className="rounded-2xl border border-white/10 bg-slate-950/55 p-4 sm:p-5">
-              <p>
-                VocabSpeak একটি সম্পূর্ণ ডিজিটাল শিক্ষামূলক পণ্য, যার প্রিমিয়াম অ্যাক্সেস পেমেন্টের সাথে সাথেই আপনার অ্যাকাউন্টে চালু হয়ে যায়। তাই একবার প্রিমিয়াম কেনা এবং অ্যাক্সেস বিতরণ সম্পন্ন হয়ে গেলে কোনো ধরনের অর্থ ফেরত (Refund) প্রযোজ্য নয়।
+            <div className="rounded-2xl border border-emerald-300/25 bg-emerald-400/[0.06] p-4 sm:p-5">
+              <h2 className="text-sm font-extrabold text-emerald-200 sm:text-base">
+                আগে ফ্রি ব্যবহার করে দেখুন, তারপর সিদ্ধান্ত নিন
+              </h2>
+              <p className="mt-1.5 text-xs leading-6 text-slate-200 sm:text-sm">
+                কেনার আগে যেন আপনি VocabSpeak-এর মান নিয়ে ১০০% সন্তুষ্ট হতে পারেন, সেজন্য প্রতিটি মডিউলের প্রথম প্যাক, IELTS Mock Test 01 এবং BD Live Model Test (২৫ মার্ক) সবার জন্য একদম ফ্রি রাখা হয়েছে।
               </p>
             </div>
 
-            <div className="rounded-2xl border border-emerald-300/25 bg-emerald-400/[0.06] p-4 sm:p-5">
-              <h2 className="text-sm font-extrabold text-emerald-200 sm:text-base">
-                পেমেন্ট করার আগে ফ্রি ট্রায়াল নিন
-              </h2>
-              <p className="mt-1.5 text-xs leading-6 text-slate-200 sm:text-sm">
-                কেনার আগে যাতে আপনি অ্যাপের মান নিয়ে ১০০% নিশ্চিত হতে পারেন, সেজন্য প্রতিটি মডিউলের প্রথম প্যাক, IELTS Mock Test 01, BD Live Model Test (২৫ মার্ক) এবং লাইভ ডেমো সবার জন্য ফ্রি রাখা হয়েছে।
+            <div className="rounded-2xl border border-white/10 bg-slate-950/55 p-4 sm:p-5">
+              <p>
+                VocabSpeak একটি ইনস্ট্যান্ট ডিজিটাল লার্নিং প্ল্যাটফর্ম — পেমেন্ট সম্পন্ন হওয়ার সাথে সাথেই আপনার ব্যক্তিগত অ্যাকাউন্টে আজীবনের (Lifetime) সব প্রিমিয়াম মডিউল, ৩০টি IELTS Mock ও রিসোর্স স্বয়ংক্রিয়ভাবে আনলক হয়ে যায়। ডিজিটাল পণ্য তাৎক্ষণিকভাবে সরবরাহ হয়ে যাওয়ায় অ্যাক্সেস চালু হওয়ার পর সাধারণত অর্থ ফেরত (Refund) প্রযোজ্য হয় না।
               </p>
             </div>
 
             <div className="rounded-2xl border border-amber-300/25 bg-amber-400/[0.06] p-4 sm:p-5">
               <h2 className="text-sm font-extrabold text-amber-200 sm:text-base">
-                ব্যতিক্রম (ডাবল পেমেন্ট বা টেকনিক্যাল ত্রুটি)
+                আমরা সবসময় আপনার পাশে আছি (ডাবল পেমেন্ট বা টেকনিক্যাল সহায়তা)
               </h2>
               <p className="mt-1.5 text-xs leading-6 text-slate-200 sm:text-sm">
-                যদি ভুলবশত একই অ্যাকাউন্টের জন্য দুবার টাকা কাটা যায় অথবা পেমেন্টের পর প্রযুক্তিগত কারণে অ্যাক্সেস চালু না হয়, তবে ২৪ ঘণ্টার মধ্যে ট্রানজেকশন আইডিসহ আমাদের Facebook সাপোর্টে যোগাযোগ করলে আমরা যাচাই করে তাৎক্ষণিক সমাধান বা অতিরিক্ত অর্থ ফেরত দেব।
+                ভুলবশত দুবার টাকা কাটা গেলে অথবা পেমেন্টের পর কোনো প্রযুক্তিগত কারণে অ্যাক্সেস চালু হতে দেরি হলে, ২৪ ঘণ্টার মধ্যে ট্রানজেকশন আইডিসহ আমাদের সাপোর্টে জানালেই আমরা দ্রুত যাচাই করে তাৎক্ষণিক অ্যাক্সেস অথবা অতিরিক্ত অর্থ ফেরত নিশ্চিত করব।
               </p>
             </div>
           </div>

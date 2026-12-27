@@ -119,35 +119,31 @@ export default function BdExamVocabLobbyPage() {
 
       <main className="relative z-10 mx-auto w-full max-w-6xl px-2.5 py-3.5 sm:px-6 sm:py-8 lg:px-10">
         <section className="rounded-2xl border border-amber-200/20 bg-gradient-to-br from-slate-900/85 via-slate-900/75 to-[#1d222e]/80 p-3.5 shadow-2xl shadow-black/40 backdrop-blur-xl sm:rounded-3xl sm:p-8">
-          {/* Header — Clean Top-Right Action Alignment */}
-          <div className="flex flex-col gap-3 border-b border-white/10 pb-4 sm:flex-row sm:items-start sm:justify-between sm:pb-6">
-            <div className="min-w-0 flex-1">
-              <p className="text-[10.5px] font-extrabold uppercase tracking-[0.2em] text-amber-200 sm:text-xs">
-                DU · IBA · JU · RU · CU · GST · Medical · BCS · Bank · Primary
-              </p>
-              <h1 className="mt-1 text-xl font-black leading-tight text-white sm:text-2xl lg:text-3xl">
-                Admission &amp; Job 1000 Common English Questions
-              </h1>
-              <p className="mt-1 text-xs font-medium text-slate-300 sm:text-sm">
-                বিগত ২০ বছরের DU, Medical, GST, BCS ও Bank প্রশ্ন-প্যাটার্নের ১,০০০ ভেরিফাইড প্রশ্ন ব্যাংক ও লাইভ মডেল টেস্ট।
-              </p>
-            </div>
+          {/* Clean Separated Top Bar (Back on Left, Validity on Right — Zero Accidental Taps) */}
+          <div className="flex items-center justify-between gap-2 border-b border-white/10 pb-3.5 sm:pb-4">
+            <Link
+              href="/dashboard"
+              className="rounded-xl border border-white/20 bg-white/10 px-3 py-1.5 text-xs font-bold text-slate-100 transition hover:bg-white/20 sm:px-4 sm:py-2 sm:text-sm"
+            >
+              ← ড্যাশবোর্ড
+            </Link>
+            <button
+              type="button"
+              onClick={() => setValidityOpen(true)}
+              className="cursor-pointer rounded-xl border border-amber-300/40 bg-amber-400/15 px-3 py-1.5 text-xs font-extrabold text-amber-100 transition hover:bg-amber-400/25 sm:px-3.5 sm:py-2"
+            >
+              ভ্যালিডিটি ও সোর্স
+            </button>
+          </div>
 
-            <div className="flex shrink-0 items-center gap-2">
-              <button
-                type="button"
-                onClick={() => setValidityOpen(true)}
-                className="cursor-pointer rounded-xl border border-amber-300/40 bg-amber-400/15 px-3 py-1.5 text-xs font-extrabold text-amber-100 transition hover:bg-amber-400/25 sm:px-3.5 sm:py-2"
-              >
-                ভ্যালিডিটি ও সোর্স
-              </button>
-              <Link
-                href="/dashboard"
-                className="rounded-xl border border-white/20 bg-white/10 px-3 py-1.5 text-xs font-bold text-slate-100 transition hover:bg-white/20 sm:px-4 sm:py-2 sm:text-sm"
-              >
-                ← ড্যাশবোর্ড
-              </Link>
-            </div>
+          {/* Minimalist Title */}
+          <div className="mt-3.5 sm:mt-5">
+            <h1 className="text-xl font-black tracking-tight text-white sm:text-3xl">
+              Admission &amp; Job
+            </h1>
+            <p className="mt-1 text-xs font-medium text-slate-300 sm:text-sm">
+              DU · Medical · GST · BCS · Bank — ১,০০০ কমন ইংলিশ প্রশ্ন ব্যাংক
+            </p>
           </div>
 
           {/* Progress Strip + Live Model Test CTA */}

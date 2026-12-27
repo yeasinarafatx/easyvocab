@@ -215,7 +215,7 @@ export default function AdminReviewsPage() {
       <div className="pointer-events-none absolute -right-24 bottom-0 h-80 w-80 rounded-full bg-amber-300/15 blur-3xl" />
 
       <main className="relative z-10 mx-auto w-full max-w-5xl px-3 py-5 sm:px-6 sm:py-10 lg:px-8">
-        <section className="rounded-2xl border border-amber-200/25 bg-gradient-to-br from-slate-900/88 via-[#141f30]/90 to-[#11252e]/88 p-4 shadow-2xl shadow-black/40 backdrop-blur-xl sm:rounded-3xl sm:p-7">
+        <section className="rounded-2xl border border-amber-300/30 bg-gradient-to-b from-amber-400/10 via-[#0d1422]/96 to-[#050811]/98 p-4 shadow-2xl shadow-black/60 shadow-[inset_0_1px_0_rgba(255,255,255,0.12)] backdrop-blur-xl sm:rounded-3xl sm:p-7">
           {/* Header */}
           <div className="flex flex-col gap-4 border-b border-white/10 pb-5 sm:flex-row sm:items-center sm:justify-between">
             <div className="min-w-0">

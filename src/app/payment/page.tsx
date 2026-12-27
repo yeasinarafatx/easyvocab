@@ -64,6 +64,7 @@ export default function PaymentPage() {
   const [sessionReady, setSessionReady] = useState(false);
   const [hasSession, setHasSession] = useState(false);
   const [userId, setUserId] = useState<string | null>(null);
+  const [isPremiumUser, setIsPremiumUser] = useState(false);
 
   const [step, setStep] = useState<CheckoutStep>("select");
   const [method, setMethod] = useState<PaymentMethod>("bkash");
@@ -242,11 +243,7 @@ export default function PaymentPage() {
 
       if (!mounted) return;
 
-      if (profile?.is_premium) {
-        router.replace("/dashboard");
-        return;
-      }
-
+      setIsPremiumUser(Boolean(profile?.is_premium));
       setSessionReady(true);
       await loadLatestRequest(user.id);
     };
@@ -436,9 +433,9 @@ export default function PaymentPage() {
       <div className="pointer-events-none absolute -right-24 bottom-0 h-80 w-80 rounded-full bg-emerald-300/14 blur-3xl" />
 
       <main className="relative z-10 mx-auto w-full max-w-2xl px-3 py-5 sm:px-6 sm:py-8">
-        <section className="overflow-hidden rounded-3xl border border-cyan-200/22 bg-gradient-to-br from-slate-900/90 via-[#121a2d]/90 to-[#0f242c]/88 shadow-2xl shadow-black/50 backdrop-blur-xl">
+        <section className="overflow-hidden rounded-3xl border border-cyan-300/25 bg-gradient-to-b from-[#0a1220]/98 via-[#0c1526]/96 to-[#060912]/98 shadow-2xl shadow-black/60 shadow-[inset_0_1px_0_rgba(255,255,255,0.12)] backdrop-blur-xl">
           {/* Gateway Top Bar */}
-          <div className="flex items-center justify-between gap-3 border-b border-white/10 bg-slate-950/60 px-4 py-3.5 sm:px-6">
+          <div className="flex items-center justify-between gap-3 border-b border-white/10 bg-[#050811]/90 px-4 py-3.5 sm:px-6">
             <div className="flex items-center gap-2.5">
               <img
                 src="/logos/vocabspeak-mark.png"
@@ -459,23 +456,42 @@ export default function PaymentPage() {
           </div>
 
           <div className="p-4 sm:p-6">
+            {isPremiumUser ? (
+              <div className="mb-4 flex flex-wrap items-center justify-between gap-2 rounded-2xl border border-emerald-300/35 bg-gradient-to-b from-emerald-400/14 via-[#0a1a1f]/95 to-[#060912]/98 px-4 py-3 shadow-lg">
+                <div>
+                  <p className="text-xs font-extrabold text-emerald-200 sm:text-sm">
+                    ✓ আপনার Lifetime Premium অ্যাক্টিভ আছে
+                  </p>
+                  <p className="mt-0.5 text-[11px] text-slate-300">
+                    আপনি চাইলে নিচ থেকে পেমেন্ট গেটওয়ে ও আপনার পেমেন্ট তথ্য দেখতে পারবেন।
+                  </p>
+                </div>
+                <Link
+                  href="/dashboard"
+                  className="rounded-xl bg-emerald-400 px-3.5 py-1.5 text-xs font-black text-[#090d16] transition hover:bg-emerald-300"
+                >
+                  অ্যাপে যান →
+                </Link>
+              </div>
+            ) : null}
+
             {/* Order Summary Strip */}
-            <div className="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-white/12 bg-slate-950/55 px-4 py-3">
+            <div className="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-cyan-300/20 bg-gradient-to-b from-cyan-400/10 via-[#0b1525]/95 to-[#060a14]/98 px-4 py-3.5 shadow-[inset_0_1px_0_rgba(255,255,255,0.1)]">
               <div>
-                <p className="text-[11px] font-bold uppercase tracking-wider text-slate-400">
+                <p className="text-[11px] font-bold uppercase tracking-wider text-cyan-200/90">
                   Lifetime Premium Access
                 </p>
-                <p className="mt-0.5 text-sm font-extrabold text-white">
-                  ১০০+ লেভেল • ২০০০+ শব্দ • সব প্রিমিয়াম ফিচার
+                <p className="mt-0.5 text-xs font-extrabold text-white sm:text-sm">
+                  ৩০টি IELTS Mock · ৪,০০০+ শব্দ ও প্রশ্ন · Spoken + Admission/Job
                 </p>
               </div>
               <div className="text-right">
                 {appliedReferral ? (
                   <p className="text-xs font-bold text-slate-400 line-through">৳{BASE_AMOUNT}</p>
                 ) : null}
-                <p className="text-2xl font-black text-emerald-300">৳{amount}</p>
+                <p className="text-2xl font-black text-amber-300">৳{amount}</p>
                 {appliedReferral ? (
-                  <p className="text-[11px] font-extrabold text-amber-300">
+                  <p className="text-[11px] font-extrabold text-emerald-300">
                     {appliedReferral.discountPercent}% ছাড় (৳{savedAmount} সাশ্রয়!)
                   </p>
                 ) : (
@@ -704,8 +720,8 @@ export default function PaymentPage() {
                     />
                   </div>
 
-                  {/* Mandatory Legal & Policy Consent Checkbox */}
-                  <label className="flex cursor-pointer items-start gap-2.5 rounded-xl border border-white/15 bg-slate-950/65 p-3 text-xs leading-relaxed text-slate-200 transition hover:border-cyan-300/40">
+                  {/* Polite, Positive Policy Consent Checkbox */}
+                  <label className="flex cursor-pointer items-start gap-2.5 rounded-xl border border-cyan-300/20 bg-slate-950/65 p-3 text-xs leading-relaxed text-slate-200 transition hover:border-cyan-300/45">
                     <input
                       type="checkbox"
                       checked={agreedToTerms}
@@ -726,7 +742,7 @@ export default function PaymentPage() {
                       <Link href="/privacy" target="_blank" className="font-bold text-cyan-300 underline hover:text-cyan-200">
                         প্রাইভেসি পলিসি
                       </Link>{" "}
-                      পড়েছি ও সম্মত হচ্ছি। আমি জানি যে এই অ্যাকাউন্ট হস্তান্তরযোগ্য নয় এবং শেয়ার করলে অ্যাকাউন্ট ব্যান হতে পারে।
+                      পড়েছি ও সম্মত হচ্ছি — আমার ব্যক্তিগত লাইফটাইম প্রিমিয়াম অ্যাকাউন্ট চালু করতে প্রস্তুত।
                     </span>
                   </label>
 

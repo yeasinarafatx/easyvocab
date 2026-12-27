@@ -38,10 +38,18 @@ export default function LandingVideo({
     }
   };
 
+  const fallbackThumb = () => {
+    if (thumbnailSrc.includes("maxresdefault")) {
+      setThumbnailSrc(`https://img.youtube.com/vi/${resolvedId}/sddefault.jpg`);
+    } else if (thumbnailSrc.includes("sddefault")) {
+      setThumbnailSrc(`https://img.youtube.com/vi/${resolvedId}/hqdefault.jpg`);
+    }
+  };
+
   return (
     <div
-      className={`w-full border border-cyan-200/18 bg-gradient-to-br from-slate-900/85 via-[#162430]/88 to-[#102c31]/72 shadow-2xl shadow-black/30 backdrop-blur-xl ${
-        compact ? "rounded-2xl p-2" : "rounded-3xl p-2 sm:p-2"
+      className={`w-full border border-cyan-300/30 bg-gradient-to-b from-cyan-400/12 via-[#0d192a]/95 to-[#070b14]/98 shadow-2xl shadow-black/50 shadow-[inset_0_1px_0_rgba(255,255,255,0.14)] backdrop-blur-xl ${
+        compact ? "rounded-2xl p-2" : "rounded-3xl p-2.5 sm:p-3"
       } ${className}`}
     >
       {title ? (
@@ -54,18 +62,19 @@ export default function LandingVideo({
         </p>
       ) : null}
 
-      <div className="relative aspect-video w-full overflow-hidden rounded-2xl bg-black">
+      <div className="relative aspect-video w-full overflow-hidden rounded-2xl bg-[#070b14]">
         {!playing ? (
           <>
             <img
               src={thumbnailSrc}
               alt={title}
-              className="absolute inset-0 h-full w-full object-cover"
-              onError={() => {
-                if (thumbnailSrc.includes("maxresdefault")) {
-                  setThumbnailSrc(`https://img.youtube.com/vi/${resolvedId}/hqdefault.jpg`);
+              className="absolute inset-0 h-full w-full scale-[1.01] object-cover"
+              onLoad={(e) => {
+                if (e.currentTarget.naturalWidth <= 120) {
+                  fallbackThumb();
                 }
               }}
+              onError={fallbackThumb}
             />
 
             <button

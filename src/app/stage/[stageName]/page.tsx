@@ -277,7 +277,7 @@ export default function StagePage() {
       <div className="pointer-events-none absolute -right-24 bottom-0 h-80 w-80 rounded-full bg-emerald-300/15 blur-3xl" />
 
       <main className="relative z-10 mx-auto w-full max-w-6xl px-2.5 py-4 sm:px-6 sm:py-8 lg:px-10">
-        <section className="rounded-2xl border border-cyan-200/20 bg-gradient-to-br from-slate-900/80 via-slate-900/70 to-[#122531]/70 p-3.5 shadow-2xl shadow-black/35 backdrop-blur-xl sm:rounded-3xl sm:p-8 lg:p-10">
+        <section className="rounded-2xl border border-cyan-300/25 bg-gradient-to-b from-cyan-400/10 via-[#0a1322]/96 to-[#050811]/98 p-3.5 shadow-2xl shadow-black/65 shadow-[inset_0_1px_0_rgba(255,255,255,0.14)] backdrop-blur-xl sm:rounded-3xl sm:p-8 lg:p-10">
           <div className="flex flex-col gap-3 border-b border-white/10 pb-4 sm:gap-4 sm:pb-7">
             <div className="flex items-center justify-between gap-2.5">
               <div className="min-w-0">
@@ -518,7 +518,7 @@ export default function StagePage() {
                     return (
                       <div
                         key={mission.slug}
-                        className="group flex h-full flex-col justify-between rounded-2xl border border-cyan-200/35 bg-gradient-to-br from-cyan-300/14 to-[#20303f]/95 p-4 shadow-lg shadow-black/20 transition hover:border-cyan-100/70"
+                        className="group flex h-full flex-col justify-between rounded-2xl border border-cyan-300/35 bg-gradient-to-b from-cyan-400/16 via-[#0c192b]/95 to-[#060912]/98 p-4 shadow-xl shadow-black/45 shadow-[inset_0_1px_0_rgba(255,255,255,0.14)] transition hover:-translate-y-0.5 hover:border-cyan-200/70"
                       >
                         <div>
                           <div className="flex items-center justify-between gap-2">
@@ -598,7 +598,7 @@ export default function StagePage() {
                     return (
                       <div
                         key={levelId}
-                        className="group flex h-full flex-col justify-between rounded-2xl border border-cyan-200/35 bg-gradient-to-br from-cyan-300/14 to-[#20303f]/95 p-4 shadow-lg shadow-black/20 transition hover:border-cyan-100/70"
+                        className="group flex h-full flex-col justify-between rounded-2xl border border-cyan-300/35 bg-gradient-to-b from-cyan-400/16 via-[#0c192b]/95 to-[#060912]/98 p-4 shadow-xl shadow-black/45 shadow-[inset_0_1px_0_rgba(255,255,255,0.14)] transition hover:-translate-y-0.5 hover:border-cyan-200/70"
                       >
                         <div>
                           <div className="flex items-center justify-between gap-2">
@@ -657,10 +657,10 @@ export default function StagePage() {
                   : !isPremiumLocked && unlockedLevelIds.has(levelId);
                 const isCompleted = completedLevelIds.has(levelId);
                 const cardClassName = isUnlocked
-                  ? "group rounded-xl border border-cyan-200/35 bg-gradient-to-br from-cyan-300/16 to-[#2b3442]/95 p-4 shadow-lg shadow-black/20 transition hover:border-cyan-100 hover:from-cyan-300/22 hover:to-[#24384a]"
+                  ? "group rounded-2xl border border-cyan-300/35 bg-gradient-to-b from-cyan-400/16 via-[#0c192b]/95 to-[#060912]/98 p-4 shadow-xl shadow-black/45 shadow-[inset_0_1px_0_rgba(255,255,255,0.14)] transition hover:-translate-y-0.5 hover:border-cyan-200/70 hover:from-cyan-400/24"
                   : isPremiumLocked
-                    ? "rounded-xl border border-amber-200/35 bg-gradient-to-br from-amber-300/16 to-[#3c3026]/95 p-4 shadow-lg shadow-black/20 transition hover:border-amber-100 hover:from-amber-300/22 hover:to-[#4a2f20]"
-                  : "rounded-xl border border-white/15 bg-gradient-to-br from-slate-500/10 to-slate-900/75 p-4 opacity-75";
+                    ? "rounded-2xl border border-amber-300/35 bg-gradient-to-b from-amber-400/16 via-[#1d170f]/95 to-[#060912]/98 p-4 shadow-xl shadow-black/45 shadow-[inset_0_1px_0_rgba(255,255,255,0.12)] transition hover:-translate-y-0.5 hover:border-amber-200/70"
+                  : "rounded-2xl border border-white/12 bg-gradient-to-b from-white/[0.05] via-[#0c1220]/90 to-[#060912]/95 p-4 opacity-70 shadow-inner";
 
                 const cardContent = (
                   <>

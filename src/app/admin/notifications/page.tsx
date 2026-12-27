@@ -373,7 +373,7 @@ export default function AdminNotificationsPage() {
       <div className="pointer-events-none absolute -right-24 bottom-0 h-80 w-80 rounded-full bg-emerald-400/12 blur-3xl" />
 
       <main className="relative z-10 mx-auto w-full max-w-5xl px-3 py-5 sm:px-6 sm:py-8">
-        <section className="rounded-3xl border border-cyan-200/20 bg-slate-900/80 p-4 shadow-2xl shadow-black/40 backdrop-blur-xl sm:p-7">
+        <section className="rounded-3xl border border-cyan-300/25 bg-gradient-to-b from-cyan-400/10 via-[#0a1322]/96 to-[#050811]/98 p-4 shadow-2xl shadow-black/60 shadow-[inset_0_1px_0_rgba(255,255,255,0.12)] backdrop-blur-xl sm:p-7">
           {/* Header */}
           <div className="flex flex-wrap items-center justify-between gap-3">
             <div>

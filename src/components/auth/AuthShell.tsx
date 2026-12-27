@@ -25,8 +25,8 @@ export default function AuthShell({
       <div className="pointer-events-none absolute -left-20 top-12 h-72 w-72 rounded-full bg-cyan-400/20 blur-3xl" />
       <div className="pointer-events-none absolute -right-24 bottom-0 h-80 w-80 rounded-full bg-emerald-300/15 blur-3xl" />
 
-      <main className="relative z-10 mx-auto flex min-h-screen w-full max-w-5xl items-center justify-center px-4 py-10 sm:px-6 lg:px-8">
-        <section className="w-full max-w-md rounded-3xl border border-white/15 bg-white/10 p-6 shadow-2xl shadow-black/30 backdrop-blur-xl sm:p-8">
+      <main className="relative z-10 mx-auto flex min-h-screen w-full max-w-5xl items-center justify-center px-3 py-8 sm:px-6 lg:px-8">
+        <section className="w-full max-w-md rounded-3xl border border-cyan-300/25 bg-gradient-to-b from-cyan-400/12 via-[#0a1322]/96 to-[#050811]/98 p-6 shadow-2xl shadow-black/65 shadow-[inset_0_1px_0_rgba(255,255,255,0.14)] backdrop-blur-xl sm:p-8">
           <Link href="/" className="mx-auto mb-6 flex w-fit justify-center">
             <img
               src="/logos/easy-vocab-auth-desktop.png"

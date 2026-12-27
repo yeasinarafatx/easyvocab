@@ -93,7 +93,7 @@ export default function IeltsMockLobbyPage() {
       <div className="pointer-events-none absolute -right-24 bottom-0 h-80 w-80 rounded-full bg-emerald-300/15 blur-3xl" />
 
       <main className="relative z-10 mx-auto w-full max-w-6xl px-2.5 py-4 sm:px-6 sm:py-8 lg:px-10">
-        <section className="rounded-2xl border border-cyan-200/20 bg-gradient-to-br from-slate-900/85 via-slate-900/75 to-[#122531]/75 p-4 shadow-2xl shadow-black/40 backdrop-blur-xl sm:rounded-3xl sm:p-8">
+        <section className="rounded-2xl border border-cyan-300/30 bg-gradient-to-b from-cyan-400/10 via-[#0a1424]/96 to-[#050811]/98 p-4 shadow-2xl shadow-black/65 shadow-[inset_0_1px_0_rgba(255,255,255,0.14)] backdrop-blur-xl sm:rounded-3xl sm:p-8">
           {/* Header */}
           <div className="flex flex-wrap items-start justify-between gap-3 border-b border-white/10 pb-5">
             <div className="min-w-0">
@@ -123,17 +123,17 @@ export default function IeltsMockLobbyPage() {
 
           {/* User IELTS Stats Strip */}
           <div className="mt-4 grid grid-cols-3 gap-2 sm:gap-3">
-            <div className="rounded-xl border border-white/12 bg-slate-950/55 p-3 text-center">
+            <div className="rounded-2xl border border-white/15 bg-gradient-to-b from-white/[0.08] via-[#0c1322]/95 to-[#060912]/98 p-3 text-center shadow-lg shadow-black/40 shadow-[inset_0_1px_0_rgba(255,255,255,0.1)]">
               <p className="text-[10.5px] font-bold text-slate-400 sm:text-xs">মোট টেস্ট</p>
               <p className="mt-1 text-lg font-black text-white sm:text-2xl">{summary.totalAttempts}</p>
             </div>
-            <div className="rounded-xl border border-cyan-300/25 bg-cyan-400/[0.07] p-3 text-center">
+            <div className="rounded-2xl border border-cyan-300/30 bg-gradient-to-b from-cyan-400/14 via-[#0c1828]/95 to-[#060912]/98 p-3 text-center shadow-lg shadow-black/40 shadow-[inset_0_1px_0_rgba(255,255,255,0.12)]">
               <p className="text-[10.5px] font-bold text-cyan-200 sm:text-xs">সেরা Listening</p>
               <p className="mt-1 text-lg font-black text-cyan-100 sm:text-2xl">
                 {summary.bestListening !== null ? `Band ${formatBand(summary.bestListening)}` : "—"}
               </p>
             </div>
-            <div className="rounded-xl border border-emerald-300/25 bg-emerald-400/[0.07] p-3 text-center">
+            <div className="rounded-2xl border border-emerald-300/30 bg-gradient-to-b from-emerald-400/14 via-[#0b1b20]/95 to-[#060912]/98 p-3 text-center shadow-lg shadow-black/40 shadow-[inset_0_1px_0_rgba(255,255,255,0.12)]">
               <p className="text-[10.5px] font-bold text-emerald-200 sm:text-xs">সেরা Reading</p>
               <p className="mt-1 text-lg font-black text-emerald-100 sm:text-2xl">
                 {summary.bestReading !== null ? `Band ${formatBand(summary.bestReading)}` : "—"}
@@ -207,10 +207,10 @@ export default function IeltsMockLobbyPage() {
                 return (
                   <div
                     key={test.slug}
-                    className={`flex flex-col justify-between rounded-2xl border p-4 shadow-lg shadow-black/20 transition ${
+                    className={`flex flex-col justify-between rounded-2xl border p-4 shadow-xl shadow-black/45 shadow-[inset_0_1px_0_rgba(255,255,255,0.12)] transition hover:-translate-y-0.5 ${
                       locked
-                        ? "border-amber-300/25 bg-gradient-to-br from-amber-400/[0.06] to-slate-900/85"
-                        : "border-cyan-200/30 bg-gradient-to-br from-cyan-400/[0.09] via-slate-900/85 to-[#122634]/90 hover:border-cyan-200/55"
+                        ? "border-amber-300/30 bg-gradient-to-b from-amber-400/14 via-[#1a150f]/95 to-[#060912]/98"
+                        : "border-cyan-300/35 bg-gradient-to-b from-cyan-400/14 via-[#0b1727]/95 to-[#060912]/98 hover:border-cyan-200/70"
                     }`}
                   >
                     <div>

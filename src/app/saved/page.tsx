@@ -228,8 +228,8 @@ export default function SavedWordsPage() {
       <div className="pointer-events-none absolute -left-20 top-8 h-72 w-72 rounded-full bg-amber-400/15 blur-3xl" />
       <div className="pointer-events-none absolute -right-24 bottom-0 h-80 w-80 rounded-full bg-cyan-400/15 blur-3xl" />
 
-      <main className="relative z-10 mx-auto w-full max-w-4xl px-3 py-5 sm:px-6 sm:py-8 lg:px-8">
-        <section className="rounded-3xl border border-amber-300/25 bg-gradient-to-br from-slate-900/85 via-slate-900/75 to-[#162230]/80 p-4 shadow-2xl shadow-black/40 backdrop-blur-xl sm:p-7">
+      <main className="relative z-10 mx-auto w-full max-w-4xl px-2.5 py-4 sm:px-6 sm:py-8 lg:px-8">
+        <section className="rounded-2xl border border-amber-300/30 bg-gradient-to-b from-amber-400/12 via-[#0f1320]/96 to-[#050811]/98 p-4 shadow-2xl shadow-black/65 shadow-[inset_0_1px_0_rgba(255,255,255,0.14)] backdrop-blur-xl sm:rounded-3xl sm:p-7">
           {/* Header */}
           <div className="flex flex-wrap items-center justify-between gap-3">
             <div>
@@ -430,7 +430,7 @@ export default function SavedWordsPage() {
             aria-modal="true"
             aria-label={activeWord.word}
             onClick={(e) => e.stopPropagation()}
-            className="flex max-h-[90dvh] w-full max-w-md flex-col overflow-hidden rounded-2xl border border-amber-300/30 bg-gradient-to-br from-[#121829] via-[#152235] to-[#11282d] shadow-2xl shadow-black/70 sm:max-w-lg sm:rounded-3xl"
+            className="flex max-h-[90dvh] w-full max-w-md flex-col overflow-hidden rounded-2xl border border-amber-300/35 bg-gradient-to-b from-amber-400/12 via-[#0e1524]/98 to-[#050811]/98 shadow-2xl shadow-black/80 shadow-[inset_0_1px_0_rgba(255,255,255,0.14)] backdrop-blur-xl sm:max-w-lg sm:rounded-3xl"
           >
             {/* Pinned Top Bar (Never Scrolls Out of View) */}
             <div className="flex shrink-0 items-center justify-between gap-2 border-b border-white/10 px-3.5 py-2.5 sm:px-5 sm:py-3.5">

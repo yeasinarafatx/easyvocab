@@ -109,35 +109,31 @@ export default function IeltsVocabLobbyPage() {
 
       <main className="relative z-10 mx-auto w-full max-w-6xl px-2.5 py-3.5 sm:px-6 sm:py-8 lg:px-10">
         <section className="rounded-2xl border border-cyan-200/20 bg-gradient-to-br from-slate-900/85 via-slate-900/75 to-[#122531]/75 p-3.5 shadow-2xl shadow-black/40 backdrop-blur-xl sm:rounded-3xl sm:p-8">
-          {/* Header — Clean Top-Right Action Alignment */}
-          <div className="flex flex-col gap-3 border-b border-white/10 pb-4 sm:flex-row sm:items-start sm:justify-between sm:pb-6">
-            <div className="min-w-0 flex-1">
-              <p className="text-[10.5px] font-extrabold uppercase tracking-[0.2em] text-cyan-200 sm:text-xs">
-                Dedicated IELTS Band 8.0 Vault
-              </p>
-              <h1 className="mt-1 text-xl font-black leading-tight text-white sm:text-2xl lg:text-3xl">
-                IELTS 1000 Band 8.0 Vocabulary
-              </h1>
-              <p className="mt-1 text-xs font-medium text-slate-300 sm:text-sm">
-                ৪টি মডিউল × ২৫ সিকোয়েন্সিয়াল কনটেক্সট প্যাক · Band 5.5 → Band 8.0 আপগ্রেড।
-              </p>
-            </div>
+          {/* Clean Separated Top Bar (Back on Left, Research on Right — Zero Accidental Taps) */}
+          <div className="flex items-center justify-between gap-2 border-b border-white/10 pb-3.5 sm:pb-4">
+            <Link
+              href="/dashboard"
+              className="rounded-xl border border-white/20 bg-white/10 px-3 py-1.5 text-xs font-bold text-slate-100 transition hover:bg-white/20 sm:px-4 sm:py-2 sm:text-sm"
+            >
+              ← ড্যাশবোর্ড
+            </Link>
+            <button
+              type="button"
+              onClick={() => setScienceOpen(true)}
+              className="cursor-pointer rounded-xl border border-cyan-300/40 bg-cyan-400/15 px-3 py-1.5 text-xs font-extrabold text-cyan-100 transition hover:bg-cyan-400/25 sm:px-3.5 sm:py-2"
+            >
+              রিসার্চ ও সোর্স
+            </button>
+          </div>
 
-            <div className="flex shrink-0 items-center gap-2">
-              <button
-                type="button"
-                onClick={() => setScienceOpen(true)}
-                className="cursor-pointer rounded-xl border border-cyan-300/40 bg-cyan-400/15 px-3 py-1.5 text-xs font-extrabold text-cyan-100 transition hover:bg-cyan-400/25 sm:px-3.5 sm:py-2"
-              >
-                রিসার্চ ও সোর্স
-              </button>
-              <Link
-                href="/dashboard"
-                className="rounded-xl border border-white/20 bg-white/10 px-3 py-1.5 text-xs font-bold text-slate-100 transition hover:bg-white/20 sm:px-4 sm:py-2 sm:text-sm"
-              >
-                ← ড্যাশবোর্ড
-              </Link>
-            </div>
+          {/* Minimalist Title */}
+          <div className="mt-3.5 sm:mt-5">
+            <h1 className="text-xl font-black tracking-tight text-white sm:text-3xl">
+              IELTS Band 8.0 Vocab
+            </h1>
+            <p className="mt-1 text-xs font-medium text-slate-300 sm:text-sm">
+              Reading · Writing · Listening · Speaking — ১,০০০ ভেরিফাইড শব্দ
+            </p>
           </div>
 
           {/* Compact Progress Strip */}

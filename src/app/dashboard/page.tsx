@@ -6,6 +6,7 @@ import { useRouter } from "next/navigation";
 import AvatarOnboardingModal from "@/components/AvatarOnboardingModal";
 import InstallAppBanner from "@/components/InstallAppBanner";
 import PremiumUpgradeModal from "@/components/PremiumUpgradeModal";
+import PersonalNoteBannerAndModal from "@/components/PersonalNoteBannerAndModal";
 import PushNotificationPrompt from "@/components/PushNotificationPrompt";
 import StreakModal from "@/components/StreakModal";
 import { isStandaloneApp } from "@/lib/pwaInstall";
@@ -614,19 +615,17 @@ export default function DashboardPage() {
                         <span>🏠</span>
                         <span>Product Page</span>
                       </Link>
-                      {premiumState !== "premium" ? (
-                        <Link
-                          href="/payment"
-                          onClick={() => {
-                            setMenuOpen(false);
-                            trackMetaEvent("Lead", { content_name: "Dashboard Payment CTA" });
-                          }}
-                          className="flex items-center gap-2.5 rounded-xl px-3 py-2.5 text-sm font-semibold text-cyan-100 transition hover:bg-white/10"
-                        >
-                          <span>💳</span>
-                          <span>Upgrade to Premium</span>
-                        </Link>
-                      ) : null}
+                      <Link
+                        href="/payment"
+                        onClick={() => {
+                          setMenuOpen(false);
+                          trackMetaEvent("Lead", { content_name: "Dashboard Payment CTA" });
+                        }}
+                        className="flex items-center gap-2.5 rounded-xl px-3 py-2.5 text-sm font-semibold text-cyan-100 transition hover:bg-white/10"
+                      >
+                        <span>💳</span>
+                        <span>{premiumState === "premium" ? "Payment & Receipt" : "Upgrade to Premium"}</span>
+                      </Link>
                       {!isStandaloneApp() ? (
                         <button
                           type="button"
@@ -765,6 +764,8 @@ export default function DashboardPage() {
                           </span>
                         ) : null}
                       </div>
+
+                      <PersonalNoteBannerAndModal showPopup />
                     </div>
                   </div>
                 </div>

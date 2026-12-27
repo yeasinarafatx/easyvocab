@@ -17,6 +17,14 @@ type AdminUserItem = {
 
 type FilterTab = "all" | "premium" | "free";
 
+type PersonalNoteItem = {
+  email: string;
+  title: string;
+  message: string;
+  bannerText: string;
+  updatedAt: string;
+};
+
 export default function AdminUsersPage() {
   const router = useRouter();
   const [loading, setLoading] = useState(true);
@@ -27,6 +35,29 @@ export default function AdminUsersPage() {
   const [busyUserId, setBusyUserId] = useState<string | null>(null);
   const [notice, setNotice] = useState<string | null>(null);
   const [error, setError] = useState<string | null>(null);
+
+  // Permanent Personal User Note state
+  const [personalNotes, setPersonalNotes] = useState<PersonalNoteItem[]>([]);
+  const [noteEmail, setNoteEmail] = useState("");
+  const [noteTitle, setNoteTitle] = useState("তোমার জন্য একটি স্পেশাল নোট 💛");
+  const [noteBanner, setNoteBanner] = useState("");
+  const [noteMessage, setNoteMessage] = useState("");
+  const [savingNote, setSavingNote] = useState(false);
+
+  const loadPersonalNotes = useCallback(async (token: string) => {
+    try {
+      const res = await fetch("/api/admin/user-notes", {
+        headers: { Authorization: `Bearer ${token}` },
+      });
+      if (!res.ok) return;
+      const payload = (await res.json()) as { ok?: boolean; notes?: PersonalNoteItem[] };
+      if (payload.ok && Array.isArray(payload.notes)) {
+        setPersonalNotes(payload.notes);
+      }
+    } catch {
+      // ignore
+    }
+  }, []);
 
   const loadUsers = useCallback(async () => {
     setError(null);
@@ -61,8 +92,70 @@ export default function AdminUsersPage() {
 
     setIsAdmin(true);
     setUsers(payload.users ?? []);
+    void loadPersonalNotes(token);
     setLoading(false);
-  }, [router]);
+  }, [router, loadPersonalNotes]);
+
+  const handleSavePersonalNote = async (e: React.FormEvent) => {
+    e.preventDefault();
+    setNotice(null);
+    setError(null);
+    const cleanEmail = noteEmail.trim().toLowerCase();
+    if (!cleanEmail || !cleanEmail.includes("@")) {
+      setError("সঠিক ইমেইল দিন।");
+      return;
+    }
+    if (!noteMessage.trim()) {
+      setError("নোটের মেসেজ লিখুন।");
+      return;
+    }
+    setSavingNote(true);
+    try {
+      const { data: sessionData } = await supabase.auth.getSession();
+      const token = sessionData.session?.access_token;
+      if (!token) {
+        router.replace("/login");
+        return;
+      }
+      const res = await fetch("/api/admin/user-notes", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          Authorization: `Bearer ${token}`,
+        },
+        body: JSON.stringify({
+          email: cleanEmail,
+          title: noteTitle.trim() || "তোমার জন্য একটি স্পেশাল নোট 💛",
+          bannerText: noteBanner.trim() || noteMessage.trim(),
+          message: noteMessage.trim(),
+        }),
+      });
+      const payload = (await res.json()) as { ok?: boolean; error?: string };
+      if (!res.ok || !payload.ok) {
+        setError(payload.error || "নোট সেভ করা যায়নি।");
+        return;
+      }
+      setNotice(`💌 ${cleanEmail}-এর জন্য সারাজীবনের স্পেশাল নোট সেভ হয়েছে! অ্যাপ খুললেই পপআপ + ড্যাশবোর্ডে দেখাবে।`);
+      await loadPersonalNotes(token);
+    } finally {
+      setSavingNote(false);
+    }
+  };
+
+  const handleDeletePersonalNote = async (email: string) => {
+    if (!window.confirm(`${email}-এর স্পেশাল নোট মুছে ফেলতে চান?`)) return;
+    const { data: sessionData } = await supabase.auth.getSession();
+    const token = sessionData.session?.access_token;
+    if (!token) return;
+    const res = await fetch(`/api/admin/user-notes?email=${encodeURIComponent(email)}`, {
+      method: "DELETE",
+      headers: { Authorization: `Bearer ${token}` },
+    });
+    if (res.ok) {
+      setNotice(`🗑️ ${email}-এর স্পেশাল নোট মুছে ফেলা হয়েছে।`);
+      await loadPersonalNotes(token);
+    }
+  };
 
   useEffect(() => {
     void loadUsers();
@@ -182,15 +275,16 @@ export default function AdminUsersPage() {
       <div className="pointer-events-none absolute -right-24 bottom-0 h-80 w-80 rounded-full bg-rose-400/12 blur-3xl" />
 
       <main className="relative z-10 mx-auto w-full max-w-5xl px-3 py-5 sm:px-6 sm:py-8">
-        <section className="rounded-3xl border border-cyan-200/20 bg-slate-900/80 p-4 shadow-2xl shadow-black/40 backdrop-blur-xl sm:p-7">
+        <section className="rounded-2xl border border-cyan-300/25 bg-gradient-to-b from-cyan-400/10 via-[#0a1322]/96 to-[#050811]/98 p-4 shadow-2xl shadow-black/60 shadow-[inset_0_1px_0_rgba(255,255,255,0.12)] backdrop-blur-xl sm:rounded-3xl sm:p-7">
           {/* Header */}
           <div className="flex flex-wrap items-center justify-between gap-3">
             <div>
-              <h1 className="text-xl font-extrabold text-white sm:text-2xl">
-                👥 User Access Manager
+              <p className="text-[11px] font-extrabold uppercase tracking-[0.2em] text-cyan-300">Admin Panel</p>
+              <h1 className="mt-1 text-xl font-black text-white sm:text-2xl">
+                👥 Users, Access &amp; Personal Notes
               </h1>
               <p className="mt-1 text-xs text-slate-300 sm:text-sm">
-                যেকোনো ইউজারের Premium অ্যাক্সেস ১ ক্লিকে অন বা অফ করুন (অফ করলে সে আবার পেমেন্ট করে অ্যাক্সেস নিতে পারবে)।
+                ইউজারের Premium অ্যাক্সেস ম্যানেজ করুন অথবা যেকোনো নির্দিষ্ট ইমেইলে সারাজীবনের স্পেশাল নোট পাঠান।
               </p>
             </div>
             <div className="flex items-center gap-2">
@@ -209,6 +303,122 @@ export default function AdminUsersPage() {
               </Link>
             </div>
           </div>
+
+          {/* Permanent Personal User Note Box */}
+          <form
+            onSubmit={handleSavePersonalNote}
+            className="mt-5 rounded-2xl border border-amber-300/30 bg-gradient-to-b from-amber-400/12 via-[#17121e]/95 to-[#060912]/98 p-4 shadow-xl shadow-black/45 shadow-[inset_0_1px_0_rgba(255,255,255,0.1)] sm:p-5"
+          >
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <div>
+                <h2 className="text-sm font-black text-amber-200 sm:text-base">
+                  💌 স্পেশাল পার্সোনাল নোট (Lifetime Popup + Dashboard Banner)
+                </h2>
+                <p className="mt-0.5 text-[11px] text-slate-300 sm:text-xs">
+                  নির্দিষ্ট ইমেইলের ইউজার অ্যাপে ঢুকলেই পপআপ দেখবে এবং তার ড্যাশবোর্ডের প্রিমিয়াম ব্যাজের নিচে নোটটি সারাজীবন থেকে যাবে।
+                </p>
+              </div>
+            </div>
+
+            <div className="mt-3.5 grid gap-3 sm:grid-cols-2">
+              <div>
+                <label className="block text-[11px] font-bold text-slate-300">ইউজারের ইমেইল</label>
+                <input
+                  type="email"
+                  value={noteEmail}
+                  onChange={(e) => setNoteEmail(e.target.value)}
+                  placeholder="user@gmail.com (অথবা নিচের লিস্ট থেকে 💌 চাপুন)"
+                  className="mt-1 w-full rounded-xl border border-white/15 bg-slate-950/80 px-3 py-2 text-xs text-white placeholder:text-slate-500 focus:border-amber-300/60 focus:outline-none sm:text-sm"
+                />
+              </div>
+              <div>
+                <label className="block text-[11px] font-bold text-slate-300">পপআপ টাইটেল</label>
+                <input
+                  type="text"
+                  value={noteTitle}
+                  onChange={(e) => setNoteTitle(e.target.value)}
+                  placeholder="তোমার জন্য একটি স্পেশাল নোট 💛"
+                  className="mt-1 w-full rounded-xl border border-white/15 bg-slate-950/80 px-3 py-2 text-xs text-white placeholder:text-slate-500 focus:border-amber-300/60 focus:outline-none sm:text-sm"
+                />
+              </div>
+            </div>
+
+            <div className="mt-3">
+              <label className="block text-[11px] font-bold text-slate-300">
+                ড্যাশবোর্ডে ছোট্ট ১-লাইন লেখা (অপশনাল — খালি রাখলে মূল মেসেজই দেখাবে)
+              </label>
+              <input
+                type="text"
+                value={noteBanner}
+                onChange={(e) => setNoteBanner(e.target.value)}
+                placeholder="যেমন: তোমার জন্য সবসময় শুভকামনা 💛"
+                className="mt-1 w-full rounded-xl border border-white/15 bg-slate-950/80 px-3 py-2 text-xs text-white placeholder:text-slate-500 focus:border-amber-300/60 focus:outline-none sm:text-sm"
+              />
+            </div>
+
+            <div className="mt-3">
+              <label className="block text-[11px] font-bold text-slate-300">সম্পূর্ণ পপআপ মেসেজ</label>
+              <textarea
+                rows={3}
+                value={noteMessage}
+                onChange={(e) => setNoteMessage(e.target.value)}
+                placeholder="আপনার পছন্দের মেসেজ এখানে লিখুন..."
+                className="mt-1 w-full rounded-xl border border-white/15 bg-slate-950/80 px-3 py-2 text-xs text-white placeholder:text-slate-500 focus:border-amber-300/60 focus:outline-none sm:text-sm"
+              />
+            </div>
+
+            <div className="mt-3 flex flex-wrap items-center justify-between gap-2">
+              <button
+                type="submit"
+                disabled={savingNote}
+                className="cursor-pointer rounded-xl bg-gradient-to-r from-amber-300 to-orange-400 px-4 py-2 text-xs font-black text-[#0f0f1a] shadow-md shadow-amber-500/20 transition hover:brightness-110 disabled:opacity-50 sm:text-sm"
+              >
+                {savingNote ? "সেভ হচ্ছে..." : "💌 পার্মানেন্ট নোট সেভ করুন"}
+              </button>
+              {personalNotes.length > 0 ? (
+                <span className="text-[11px] font-bold text-amber-200/90">
+                  অ্যাক্টিভ নোট: {personalNotes.length}টি
+                </span>
+              ) : null}
+            </div>
+
+            {personalNotes.length > 0 ? (
+              <div className="mt-3.5 space-y-2 border-t border-white/10 pt-3">
+                {personalNotes.map((pn) => (
+                  <div
+                    key={pn.email}
+                    className="flex flex-wrap items-center justify-between gap-2 rounded-xl border border-amber-300/20 bg-black/30 px-3 py-2"
+                  >
+                    <div className="min-w-0 flex-1">
+                      <p className="truncate text-xs font-extrabold text-amber-200">{pn.email}</p>
+                      <p className="truncate text-[11px] text-slate-300">{pn.bannerText || pn.message}</p>
+                    </div>
+                    <div className="flex items-center gap-1.5">
+                      <button
+                        type="button"
+                        onClick={() => {
+                          setNoteEmail(pn.email);
+                          setNoteTitle(pn.title);
+                          setNoteBanner(pn.bannerText);
+                          setNoteMessage(pn.message);
+                        }}
+                        className="cursor-pointer rounded-lg border border-cyan-300/35 bg-cyan-400/15 px-2.5 py-1 text-[11px] font-bold text-cyan-100 hover:bg-cyan-400/25"
+                      >
+                        Edit
+                      </button>
+                      <button
+                        type="button"
+                        onClick={() => void handleDeletePersonalNote(pn.email)}
+                        className="cursor-pointer rounded-lg border border-rose-400/35 bg-rose-500/15 px-2.5 py-1 text-[11px] font-bold text-rose-200 hover:bg-rose-500/25"
+                      >
+                        Delete
+                      </button>
+                    </div>
+                  </div>
+                ))}
+              </div>
+            ) : null}
+          </form>
 
           {/* Search & Filter Tabs */}
           <div className="mt-5 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
@@ -291,22 +501,44 @@ export default function AdminUsersPage() {
                       </p>
                     </div>
 
-                    <button
-                      type="button"
-                      disabled={isBusy}
-                      onClick={() => void handleToggleAccess(u)}
-                      className={`w-full shrink-0 cursor-pointer rounded-xl border px-4 py-2 text-xs font-extrabold transition active:scale-95 disabled:opacity-50 sm:w-auto ${
-                        u.isPremium
-                          ? "border-rose-400/45 bg-rose-500/15 text-rose-200 hover:bg-rose-500/25"
-                          : "border-emerald-300/50 bg-emerald-400/20 text-emerald-100 hover:bg-emerald-400/30"
-                      }`}
-                    >
-                      {isBusy
-                        ? "আপডেট হচ্ছে..."
-                        : u.isPremium
-                          ? "🚫 অ্যাক্সেস বন্ধ করুন"
-                          : "✅ প্রিমিয়াম দিন"}
-                    </button>
+                    <div className="flex w-full shrink-0 items-center gap-2 sm:w-auto">
+                      <button
+                        type="button"
+                        onClick={() => {
+                          setNoteEmail(u.email);
+                          const existing = personalNotes.find(
+                            (n) => n.email.toLowerCase() === u.email.toLowerCase()
+                          );
+                          if (existing) {
+                            setNoteTitle(existing.title);
+                            setNoteBanner(existing.bannerText);
+                            setNoteMessage(existing.message);
+                          }
+                          window.scrollTo({ top: 0, behavior: "smooth" });
+                        }}
+                        className="cursor-pointer rounded-xl border border-amber-300/40 bg-amber-400/15 px-3 py-2 text-xs font-extrabold text-amber-200 transition hover:bg-amber-400/25 active:scale-95"
+                        title="এই ইউজারকে পার্মানেন্ট নোট পাঠান"
+                      >
+                        💌 নোট
+                      </button>
+
+                      <button
+                        type="button"
+                        disabled={isBusy}
+                        onClick={() => void handleToggleAccess(u)}
+                        className={`flex-1 cursor-pointer rounded-xl border px-4 py-2 text-xs font-extrabold transition active:scale-95 disabled:opacity-50 sm:flex-none ${
+                          u.isPremium
+                            ? "border-rose-400/45 bg-rose-500/15 text-rose-200 hover:bg-rose-500/25"
+                            : "border-emerald-300/50 bg-emerald-400/20 text-emerald-100 hover:bg-emerald-400/30"
+                        }`}
+                      >
+                        {isBusy
+                          ? "আপডেট হচ্ছে..."
+                          : u.isPremium
+                            ? "🚫 অ্যাক্সেস বন্ধ করুন"
+                            : "✅ প্রিমিয়াম দিন"}
+                      </button>
+                    </div>
                   </div>
                 );
               })

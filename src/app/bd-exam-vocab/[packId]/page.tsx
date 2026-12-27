@@ -6,7 +6,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import PremiumLockedNotice from "@/components/PremiumLockedNotice";
 import SaveWordButton from "@/components/SaveWordButton";
 import { trackModuleActivity } from "@/lib/activityTracker";
-import { playBanglaMeaning, stopBanglaAudio } from "@/lib/banglaAudio";
+import { playBanglaMeaning, preloadBanglaAudio, stopBanglaAudio } from "@/lib/banglaAudio";
 import {
   BD_EXAM_MODULES,
   getBdExamStorageKey,
@@ -14,7 +14,7 @@ import {
   type BdExamPackData,
   type BdExamWord,
 } from "@/lib/bdExamVocab";
-import { stopEnglishAudio } from "@/lib/englishAudio";
+import { playEnglishWord, preloadEnglishAudio, stopEnglishAudio } from "@/lib/englishAudio";
 import { fetchPremiumSnapshot, getCachedPremiumSnapshotSync } from "@/lib/premium";
 import { saveLevelProgress } from "@/lib/progressSync";
 import { playSound } from "@/lib/sounds";
@@ -111,39 +111,39 @@ export default function BdExamVocabPackPage() {
     });
   }, []);
 
+  const audioStage = parsed ? `bd${parsed.module}` : "bdsynonyms";
+  const audioLevelFile = parsed ? `level_${String(parsed.packNumber).padStart(2, "0")}` : "level_01";
+
   const speakEnglish = useCallback(
-    (text: string) => {
-      if (typeof window === "undefined" || !("speechSynthesis" in window) || !text.trim()) return;
+    (text: string, idx: number) => {
+      if (!text.trim()) return;
       stopAllSpeech();
       const cleaned = text.replace(/\s*\/\s*/g, ", ").trim();
-      const utt = new SpeechSynthesisUtterance(cleaned);
-      utt.lang = "en-GB";
-      utt.rate = 0.94;
-      const voices = window.speechSynthesis.getVoices();
-      const preferred =
-        voices.find((v) => /google uk english|samantha|daniel|serena/i.test(v.name)) ||
-        voices.find((v) => v.lang.toLowerCase().startsWith("en-gb")) ||
-        voices.find((v) => v.lang.toLowerCase().startsWith("en-us"));
-      if (preferred) utt.voice = preferred;
-      window.speechSynthesis.speak(utt);
+      playEnglishWord({
+        stage: audioStage,
+        file: audioLevelFile,
+        index: idx,
+        text: cleaned,
+        rate: 0.96,
+      });
     },
-    [stopAllSpeech]
+    [stopAllSpeech, audioStage, audioLevelFile]
   );
 
   const speakBangla = useCallback(
-    (text: string) => {
+    (text: string, idx: number) => {
       if (!text.trim()) return;
       stopAllSpeech();
       const cleaned = text.replace(/\s*\/\s*/g, ", ").trim();
       playBanglaMeaning({
-        stage: "patterns",
-        file: "level_01",
-        index: -1,
+        stage: audioStage,
+        file: audioLevelFile,
+        index: idx,
         text: cleaned,
-        rate: bnSpeed === 1 ? 0.92 : bnSpeed === 0.85 ? 0.82 : 1.06,
+        rate: bnSpeed,
       });
     },
-    [stopAllSpeech, bnSpeed]
+    [stopAllSpeech, bnSpeed, audioStage, audioLevelFile]
   );
 
   useEffect(() => {
@@ -232,6 +232,9 @@ export default function BdExamVocabPackPage() {
         setTypingCorrect(false);
         resetExam(data.words);
         setLoading(false);
+        const indices = data.words.map((_, i) => i);
+        preloadEnglishAudio(audioStage, audioLevelFile, indices);
+        preloadBanglaAudio(audioStage, audioLevelFile, indices);
       })
       .catch((err) => {
         if (!active) return;
@@ -284,7 +287,7 @@ export default function BdExamVocabPackPage() {
     playSound(nextIdx > wordIndex ? "next" : "prev");
     setWordIndex(nextIdx);
     if (autoAudio && words[nextIdx]) {
-      speakEnglish(words[nextIdx].word);
+      speakEnglish(words[nextIdx].word, nextIdx);
     }
     if (opts?.refocusInput) {
       window.requestAnimationFrame(() => {
@@ -318,7 +321,7 @@ export default function BdExamVocabPackPage() {
     if (leftIdx === rightIdx) {
       setCorrectCount((p) => p + 1);
       playSound("swipe");
-      if (words[leftIdx]) speakEnglish(words[leftIdx].word);
+      if (words[leftIdx]) speakEnglish(words[leftIdx].word, leftIdx);
 
       const nextMatched = new Set(matchedSet);
       nextMatched.add(leftIdx);
@@ -606,14 +609,14 @@ export default function BdExamVocabPackPage() {
                     </button>
                     <button
                       type="button"
-                      onClick={() => speakEnglish(activeWord.word)}
+                      onClick={() => speakEnglish(activeWord.word, wordIndex)}
                       className="cursor-pointer rounded-lg border border-white/20 bg-white/12 px-2 py-1 text-[10.5px] font-bold text-white hover:bg-white/20 sm:px-2.5 sm:text-[11px]"
                     >
                       🔊 EN
                     </button>
                     <button
                       type="button"
-                      onClick={() => speakBangla(activeWord.bangla)}
+                      onClick={() => speakBangla(activeWord.bangla, wordIndex)}
                       className="cursor-pointer rounded-lg border border-emerald-300/35 bg-emerald-400/15 px-2 py-1 text-[10.5px] font-bold text-emerald-200 hover:bg-emerald-400/25 sm:px-2.5 sm:text-[11px]"
                     >
                       🔊 বাংলা

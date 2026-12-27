@@ -244,7 +244,7 @@ export default function AdminAnalyticsPage() {
     <div className="min-h-screen bg-[#0f0f1a] px-3 py-5 text-slate-100 sm:px-6 sm:py-8">
       <div className="mx-auto max-w-5xl space-y-5">
         {/* Clean Mobile Header */}
-        <header className="flex flex-col gap-3 rounded-2xl border border-cyan-200/20 bg-slate-900/80 p-4 sm:flex-row sm:items-center sm:justify-between sm:p-6">
+        <header className="flex flex-col gap-3 rounded-2xl border border-cyan-300/25 bg-gradient-to-b from-cyan-400/10 via-[#0a1322]/96 to-[#050811]/98 p-4 shadow-xl shadow-black/50 shadow-[inset_0_1px_0_rgba(255,255,255,0.12)] sm:flex-row sm:items-center sm:justify-between sm:p-6">
           <div>
             <p className="text-xs font-bold uppercase tracking-widest text-amber-300">Admin Insights</p>
             <h1 className="mt-1 text-xl font-extrabold sm:text-2xl">📊 Retention & Module Analytics</h1>
